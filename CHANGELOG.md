@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.3.0 - 2026-11-28
+
+- **Arquitetura de Publicações `T20_valido` & 1ª Publicação: *A Voz das Marés* (`PUB-VOZ-DAS-MARES`, `scripts/legacy-revalidator.js`, `scripts/inject-pub-voz-mares.js`, `scripts/validate-pub-voz-mares-compliance.js`)**:
+  - **Descoberta e Revalidação Legada (`scripts/catalogo-init.js`, `scripts/legacy-revalidator.js`, `openspec/specs/publicacoes-t20-valido/spec.md`)**:
+    - Registradas as **26 publicações individuais** de `T20_valido` no catálogo cumulativo sem disparo de download *cloud-only* do OneDrive.
+    - Criado motor compartilhado de revalidação e migração determinística (`legacy-revalidator.js`), preservando `_id`s canônicos, corrigindo esquemas v13/v14 (`BaseEffect`, `duracao`, `34/34` perícias, ícones de `valid-system-icons.json`, `equipado: false`), substituindo tokens por 2-Minute Tabletop PNG e expurgando cópias antigas dos packs legados raiz após migração verificada.
+  - **A Voz das Marés (`packs/publicacoes/a-voz-das-mares/pub-voz-mares-*`, `90` packs declarados em `module.json`)**:
+    - **`pub-voz-mares-ameacas`**: migrados e revalidados os **8 atores legados** (*Minotauro Agiota*, *Lacedon Lacerado* com `Int -5`, *Canceronte Filhote*, *Seguidor de Nerites*, *Nerites* com *Símbolo Sagrado de Oceano*, *Kobold Patrulheiro* com *Balas x10*, *Gali-Gali*, *Capanga de Deenar*) com tokens 2MTT em `assets/tokens/` (e removidos de `Ameacas_T20`), além do perigo complexo inédito *Sala de Mangue (Perigo Complexo ND 1)*.
+    - **`pub-voz-mares-armas`, `equipamentos`, `consumiveis`, `tesouros`**: 15 itens segregados por subtipo (*Espada Longa*, *Espada Longa Certeira*, *Lança*, *Lança Certeira*, *Cota de Malha*, *Couraça*, *Couraça Reforçada*, *Voz das Marés*, *Dado de Nimb*, *Bálsamo Restaurador*, *Essência de Mana*, *Óleo de Baleia*, *Poção de Curar Ferimentos*, *Braceletes de Ouro*, *Pérola Negra*).
+    - **`pub-voz-mares-diarios`, `tabelas` & `macros`**: diário completo de 6 páginas com links `@UUID`, 3 tabelas (`Tabela 1-1`, `Tabela 1-2`, `Tabela 2-1`) e macro interativa *Rastreador: Teste Estendido, Sala de Mangue & Ar Molhado*.
+  - **Qualidade & Catálogo (`6.138` artefatos totais, `311` processados pelo agente)**: AVRL convergindo na Iteração #1 (`0` erros), `validate:fidelity` (`2.840/0`), `validate:pub:voz-mares` (`159/0`), rastreabilidade PDF **100% (`29/29`)** e auditoria cega DataModel v13+v14 **29/29 aprovados**.
+
 ## v2.2.0 - 2026-11-28
 
 - **Revista Tormenta 20 — Fúlgor dos Deuses, Edições 30, 31 e 32 (`RT20-030`, `RT20-031`, `RT20-032`)**:

@@ -416,6 +416,58 @@ async function runFidelityAudit() {
       expectedSpells: ['Comando', 'Curar Ferimentos', 'Dispersar as Trevas', 'Imobilizar', 'Marca da Obediência', 'Raio Solar', 'Santuário', 'Selo de Mana'],
       expectedSpellRolls: ['Curar Ferimentos', 'Marca da Obediência', 'Raio Solar'],
       expectedResistencias: 'imunidade a caído, flanqueado e veneno, maior que a morte, redução de dano 10, resistência a magia +5'
+    },
+    // --- Kit Introdutório T20: A Voz das Marés (PUB-VOZ-DAS-MARES) ---
+    {
+      id: '2BmrArallXxZUgPR',
+      name: 'Minotauro Agiota',
+      expectedPowers: ['Valentão'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: '4G73juhBKoLBCKaD',
+      name: 'Lacedon Lacerado',
+      expectedCd: 13,
+      expectedPowers: ['Lacerado', 'Paralisia'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'NwYa6TWEc2vbjkZs',
+      name: 'Canceronte Filhote',
+      expectedPowers: ['Autotomia', 'Quebrar Tudo!'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'Og81NruQOj2Z0Huo',
+      name: 'Seguidor de Nerites',
+      expectedPowers: ['Caçador Submarino', 'Cria das Águas', 'Dependência de Água'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'ZLEu4zaPuBFhLFj7',
+      name: 'Nerites',
+      expectedCd: 14,
+      expectedPowers: ['Ataque Pesado', 'Cria das Águas', 'Sopro do Mar', 'Dependência de Água'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'ibK1Kdj9vZTj7q9N',
+      name: 'Kobold Patrulheiro',
+      hasRanged: true,
+      rangedName: 'Funda',
+      expectedPowers: ['Peste Oportunista'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'vSx6ZihEZ6Aw8OT8',
+      name: 'Gali-Gali',
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'wcLwUURAQA1o8akm',
+      name: 'Capanga de Deenar',
+      expectedPowers: ['Cria das Águas', 'Valentão Marinho', 'Dependência de Água'],
+      expectedResistencias: 'Nenhuma'
     }
   ];
 
