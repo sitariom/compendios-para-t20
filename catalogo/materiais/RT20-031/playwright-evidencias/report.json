@@ -1,0 +1,189 @@
+{
+  "material_id": "RT20-031",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.2.0",
+    "packsCount": 82,
+    "packFoldersCount": 24
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-11-28T16:13:38.838Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "checks": [
+    {
+      "id": "actor:rt20-031:fld31CorrentesIn",
+      "nome": "Correntes Invisíveis (Perigo Complexo ND 11)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31CorrentesIn.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-031:fld31EnxameFullg",
+      "nome": "Enxame Fullgori (Perigo Complexo ND 9)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31EnxameFullg.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-031:fld31IscoFullgor",
+      "nome": "Isco do Fullgor",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31IscoFullgor.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-031:fld31JardineiroD",
+      "nome": "Jardineiro Dourado",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31JardineiroD.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-031:fld31LisandraDet",
+      "nome": "Lisandra Deturpada",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31LisandraDet.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-031:fld31NaturezaDet",
+      "nome": "Natureza Deturpada (Perigo Complexo ND 11)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31NaturezaDet.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-031:fld31RastrosCaca",
+      "nome": "Rastros da Caça (Perigo Complexo ND 11)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31RastrosCaca.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-031:fld31SantuarioSo",
+      "nome": "Santuário em Sofrimento (Perigo Complexo ND 11)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31SantuarioSo.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "journalentry:rt20-031:fld31DiarioPecad",
+      "nome": "Fúlgor dos Deuses — Edição 31: Pecados do Pai",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\JournalEntry_fld31DiarioPecad.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "item:rt20-031:fld31EstilhaFull",
+      "nome": "Estilhas Cristalinas do Fullgor (Edição 31)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_fld31EstilhaFull.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "macro:rt20-031:fld31MacroPecado",
+      "nome": "Rastreador: Pontos de Deturpação & Casulos de Lisandra (Edição 31)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Macro_fld31MacroPecado.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "item:rt20-031:fld31BencaoLisDi",
+      "nome": "Vínculo de Greenleaf: Bênção de Lisandra",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_fld31BencaoLisDi.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true
+    },
+    {
+      "id": "rolltable:rt20-031:fld31TabFrasesLi",
+      "nome": "Lisandra Deturpada — Frases de Combate (Edição 31)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\RollTable_fld31TabFrasesLi.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    }
+  ]
+}

@@ -14,4 +14,4 @@
 - [x] 3.2 Executar `npm run ci:quality`, `npm run catalogo:init`, `node scripts/catalogo-extract.js --material RT20-030`, `node scripts/catalogo-runner.js --material RT20-030 --blind-audit` e `npx codegraph index` com 0 erros e rastreabilidade PDF 100%.
 
 ## Fase 4 — Validação Playwright / Consolidação
-- [ ] 4.1 Validar atualização e renderização via Playwright quando aplicável e sincronizar `catalogo/CATALOGO.md`.
+- [x] 4.1 Validar atualização e renderização via Playwright quando aplicável e sincronizar `catalogo/CATALOGO.md`.

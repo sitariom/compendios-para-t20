@@ -1,6 +1,6 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-11-28T14:51:10.123Z`
+> Atualizado em: `2026-11-28T16:15:48.516Z`
 
 ## Resumo Executivo
 - **Total de Artefatos nos Compêndios:** 6117 (**282** criados pelo agente em DB #226–#232 e Fúlgor #25–#32; **5835** do acervo legado manual pré-catálogo)
@@ -23,9 +23,9 @@
 | `RT20-027` | Fúlgor dos Deuses — Edição 27: Dia e Noite | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 27 | 6 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-028` | Fúlgor dos Deuses — Edição 28: Aço e Arcano | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 28 | 3 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-029` | Fúlgor dos Deuses — Edição 29: Dor Profunda | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 29 | 4 | 4 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `RT20-030` | Fúlgor dos Deuses — Edição 30: Guerra e Paz | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 30 | 7 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `RT20-031` | Fúlgor dos Deuses — Edição 31: Pecados do Pai | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 31 | 8 | 3 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `RT20-032` | Fúlgor dos Deuses — Edição 32: Como um Deus | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 32 | 6 | 4 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `RT20-030` | Fúlgor dos Deuses — Edição 30: Guerra e Paz | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 30 | 7 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-031` | Fúlgor dos Deuses — Edição 31: Pecados do Pai | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 31 | 8 | 3 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-032` | Fúlgor dos Deuses — Edição 32: Como um Deus | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 32 | 6 | 4 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 
 ## 2. Acervo Legado Manual (Catalogado Retroativamente — Preservado nos Packs Base)
 | ID | Coleção / Publicação | Atores | Itens | Magias | Diários | Tabelas | Macros | Playlists | Status |
