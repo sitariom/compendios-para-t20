@@ -1,19 +1,20 @@
 {
   "versao": "2.0.0",
   "resumo": {
-    "gerado_em": "2026-11-28T16:15:48.516Z",
-    "total_materiais": 203,
-    "total_artefatos": 6117,
-    "criados_agente": 282,
-    "legado_manual": 5835,
+    "gerado_em": "2026-11-28T18:24:19.194Z",
+    "total_materiais": 228,
+    "total_artefatos": 6138,
+    "criados_agente": 311,
+    "legado_manual": 5827,
     "materiais_processados_pendentes_validacao": 0,
-    "materiais_legado_manual": 70,
-    "materiais_registrados_a_processar": 118
+    "materiais_legado_manual": 69,
+    "materiais_registrados_a_processar": 143
   },
   "fontes": {
     "fullgor": "C:/Users/simoe/OneDrive/Documentos/t20/T20/Fullgor_dos_Deuses",
     "dbEdicoes": "C:/Users/simoe/OneDrive/Documentos/t20/T20/dragao_brasil/Edicoes_Completas",
-    "dbAcervo": "C:/Users/simoe/OneDrive/Documentos/t20/T20/DB_Acervo_Completo"
+    "dbAcervo": "C:/Users/simoe/OneDrive/Documentos/t20/T20/DB_Acervo_Completo",
+    "t20Valido": "C:/Users/simoe/OneDrive/Documentos/t20/T20/T20_valido"
   },
   "materiais": {
     "DB-0112": {
@@ -37,7 +38,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -70,7 +71,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -103,7 +104,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -136,7 +137,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -169,7 +170,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -202,7 +203,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -235,7 +236,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -268,7 +269,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -301,7 +302,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -334,7 +335,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -367,7 +368,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -400,7 +401,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -433,7 +434,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -466,7 +467,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -499,7 +500,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -532,7 +533,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -565,7 +566,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -598,7 +599,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -631,7 +632,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -664,7 +665,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -697,7 +698,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -730,7 +731,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -763,7 +764,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -796,7 +797,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -829,7 +830,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -862,7 +863,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -895,7 +896,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -928,7 +929,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -961,7 +962,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -994,7 +995,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1027,7 +1028,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1060,7 +1061,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1093,7 +1094,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1126,7 +1127,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1159,7 +1160,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1192,7 +1193,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1225,7 +1226,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1258,7 +1259,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1291,7 +1292,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1324,7 +1325,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1357,7 +1358,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1390,7 +1391,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1423,7 +1424,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1456,7 +1457,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1489,7 +1490,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1522,7 +1523,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1555,7 +1556,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1588,7 +1589,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1621,7 +1622,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1654,7 +1655,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1687,7 +1688,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1720,7 +1721,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1753,7 +1754,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1786,7 +1787,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1819,7 +1820,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1852,7 +1853,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1885,7 +1886,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1918,7 +1919,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1951,7 +1952,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1984,7 +1985,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2017,7 +2018,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2050,7 +2051,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2083,7 +2084,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2116,7 +2117,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2149,7 +2150,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2182,7 +2183,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2215,7 +2216,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2248,7 +2249,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2281,7 +2282,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2314,7 +2315,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2347,7 +2348,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2380,7 +2381,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2413,7 +2414,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2446,7 +2447,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2479,7 +2480,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2512,7 +2513,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2545,7 +2546,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2578,7 +2579,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2611,7 +2612,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2644,7 +2645,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2677,7 +2678,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2710,7 +2711,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2743,7 +2744,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2776,7 +2777,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2809,7 +2810,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2842,7 +2843,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2875,7 +2876,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2908,7 +2909,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2941,7 +2942,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2974,7 +2975,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3007,7 +3008,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3040,7 +3041,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3073,7 +3074,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3106,7 +3107,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3139,7 +3140,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3172,7 +3173,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3205,7 +3206,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3238,7 +3239,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3271,7 +3272,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3304,7 +3305,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3337,7 +3338,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3370,7 +3371,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3403,7 +3404,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3436,7 +3437,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3469,7 +3470,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3502,7 +3503,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3535,7 +3536,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3568,7 +3569,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3601,7 +3602,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3634,7 +3635,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3667,7 +3668,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3700,7 +3701,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3733,7 +3734,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3766,7 +3767,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3797,7 +3798,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (4/4)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 4,
         "atores": 3,
@@ -3828,7 +3829,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (5/5)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 5,
         "atores": 5,
@@ -3859,7 +3860,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "92% (24/26)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 26,
         "atores": 4,
@@ -3890,7 +3891,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "95% (19/20)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 20,
         "atores": 4,
@@ -3921,7 +3922,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (29/29)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 29,
         "atores": 14,
@@ -3952,7 +3953,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "91% (32/35)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 35,
         "atores": 10,
@@ -3983,7 +3984,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (35/35)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 35,
         "atores": 15,
@@ -4014,7 +4015,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 88,
         "atores": 88,
@@ -4045,7 +4046,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 6,
         "atores": 6,
@@ -4076,7 +4077,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 4,
         "atores": 0,
@@ -4107,7 +4108,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 489,
         "atores": 489,
@@ -4138,7 +4139,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 9,
         "atores": 0,
@@ -4169,7 +4170,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 13,
         "atores": 0,
@@ -4200,7 +4201,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 141,
         "atores": 0,
@@ -4231,7 +4232,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -4262,7 +4263,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 61,
         "atores": 61,
@@ -4293,7 +4294,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 68,
         "atores": 68,
@@ -4324,7 +4325,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 9,
         "atores": 0,
@@ -4355,7 +4356,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 72,
         "atores": 0,
@@ -4386,7 +4387,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -4417,7 +4418,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 5,
         "atores": 0,
@@ -4448,7 +4449,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -4479,7 +4480,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 186,
         "atores": 0,
@@ -4510,7 +4511,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 65,
         "atores": 65,
@@ -4541,7 +4542,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 3,
         "atores": 0,
@@ -4572,7 +4573,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 17,
         "atores": 0,
@@ -4603,7 +4604,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 79,
         "atores": 79,
@@ -4634,7 +4635,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 12,
         "atores": 0,
@@ -4665,7 +4666,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 564,
         "atores": 564,
@@ -4696,7 +4697,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 191,
         "atores": 191,
@@ -4727,7 +4728,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -4758,7 +4759,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 4,
         "atores": 0,
@@ -4789,7 +4790,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 197,
         "atores": 0,
@@ -4820,7 +4821,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 3,
         "atores": 0,
@@ -4851,7 +4852,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 11,
         "atores": 0,
@@ -4882,7 +4883,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 8,
         "atores": 0,
@@ -4913,7 +4914,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 29,
         "atores": 29,
@@ -4944,7 +4945,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 56,
         "atores": 56,
@@ -4975,7 +4976,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -5006,7 +5007,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 148,
         "atores": 0,
@@ -5037,7 +5038,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 248,
         "atores": 0,
@@ -5068,7 +5069,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 183,
         "atores": 0,
@@ -5099,7 +5100,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 199,
         "atores": 0,
@@ -5130,7 +5131,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 117,
         "atores": 117,
@@ -5161,7 +5162,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 99,
         "atores": 99,
@@ -5192,7 +5193,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -5223,7 +5224,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 8,
         "atores": 0,
@@ -5254,7 +5255,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 10,
         "atores": 0,
@@ -5285,7 +5286,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -5316,7 +5317,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 26,
         "atores": 0,
@@ -5347,7 +5348,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 1,
         "atores": 1,
@@ -5378,7 +5379,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 7,
         "atores": 0,
@@ -5409,7 +5410,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 27,
         "atores": 0,
@@ -5440,7 +5441,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 39,
         "atores": 0,
@@ -5471,7 +5472,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -5502,7 +5503,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 9,
         "atores": 0,
@@ -5533,7 +5534,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 43,
         "atores": 43,
@@ -5564,7 +5565,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -5595,7 +5596,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 12,
         "atores": 0,
@@ -5626,7 +5627,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 13,
         "atores": 0,
@@ -5657,7 +5658,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 50,
         "atores": 50,
@@ -5688,7 +5689,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 137,
         "atores": 0,
@@ -5719,7 +5720,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 7,
         "atores": 0,
@@ -5750,7 +5751,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 1509,
         "atores": 0,
@@ -5781,7 +5782,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 86,
         "atores": 0,
@@ -5812,7 +5813,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -5843,7 +5844,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 34,
         "atores": 0,
@@ -5874,7 +5875,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -5906,7 +5907,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 16,
         "atores": 16,
@@ -5937,7 +5938,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 80,
         "atores": 80,
@@ -5968,7 +5969,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 68,
         "atores": 0,
@@ -5999,7 +6000,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -6030,7 +6031,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 49,
         "atores": 0,
@@ -6061,7 +6062,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 49,
         "atores": 0,
@@ -6092,7 +6093,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 126,
         "atores": 0,
@@ -6123,7 +6124,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -6135,34 +6136,859 @@
         "playlists": 0
       }
     },
-    "LEGADO-VOZ-DAS-MARES": {
-      "id": "LEGADO-VOZ-DAS-MARES",
-      "titulo": "Legado Manual — Voz das Marés",
-      "serie": "Voz das Marés",
+    "PUB-A-LIBERTACAO-DE-VALKARIA": {
+      "id": "PUB-A-LIBERTACAO-DE-VALKARIA",
+      "titulo": "A Libertação de Valkária",
+      "serie": "Tormenta 20 — Livros & Aventuras",
       "campanha": null,
       "edicao": null,
-      "tipo_publicacao": "legado_manual",
-      "origem_tipo": "LEGADO_MANUAL",
+      "tipo_publicacao": "campanha",
+      "origem_tipo": "FONTE_DESCOBERTA",
       "hierarquia": [
-        "Acervo Geral / Legado (Pré-Catálogo)",
-        "Voz das Marés"
+        "Tormenta 20 — Livros & Aventuras",
+        "A Libertação de Valkária"
       ],
-      "arquivo_fonte": null,
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_A_Libertacao_de_Valkaria.pdf",
+      "tamanho_bytes": 79519166,
+      "modificado_em": "2025-05-01T03:58:56.000Z",
       "hash_fonte": null,
-      "status": "LEGADO_MANUAL",
-      "auditoria_cega": "NAO_APLICAVEL_LEGADO",
-      "playwright_status": "NAO_APLICAVEL_LEGADO",
-      "cobertura_pdf": "N/A (Legado Manual)",
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
-        "total": 8,
-        "atores": 8,
+        "total": 0,
+        "atores": 0,
         "itens": 0,
         "magias": 0,
         "diarios": 0,
         "tabelas": 0,
         "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-AMEACAS-DE-ARTON": {
+      "id": "PUB-AMEACAS-DE-ARTON",
+      "titulo": "Ameaças de Arton",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Ameaças de Arton"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Ameacas_de_Arton.pdf",
+      "tamanho_bytes": 89894152,
+      "modificado_em": "2023-12-19T13:55:19.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-ATLAS-DE-ARTON": {
+      "id": "PUB-ATLAS-DE-ARTON",
+      "titulo": "Atlas de Arton",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Atlas de Arton"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Atlas_de_Arton.pdf",
+      "tamanho_bytes": 95393144,
+      "modificado_em": "2023-12-19T13:55:15.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-BESTIARIO-DE-ARTON": {
+      "id": "PUB-BESTIARIO-DE-ARTON",
+      "titulo": "Bestiário de Arton",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Bestiário de Arton"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Bestiario_de_Arton.pdf",
+      "tamanho_bytes": 84397091,
+      "modificado_em": "2026-11-20T02:50:44.644Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-BESTIARIO-FOLCLORE": {
+      "id": "PUB-BESTIARIO-FOLCLORE",
+      "titulo": "Bestiário do Folclore Brasileiro",
+      "serie": "Cenários Compatíveis (T20 JdA)",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Cenários Compatíveis (T20 JdA)",
+        "Bestiário do Folclore Brasileiro"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Bestiario_do_folclore_brasileiro.pdf",
+      "tamanho_bytes": 33717229,
+      "modificado_em": "2026-04-16T01:23:39.139Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-COLECAO-ARTON-ENCARTES": {
+      "id": "PUB-COLECAO-ARTON-ENCARTES",
+      "titulo": "Coleção Arton — Encartes",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "suplemento",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Coleção Arton — Encartes"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Colecao_Arton_Encartes.pdf",
+      "tamanho_bytes": 7289130,
+      "modificado_em": "2025-05-22T07:15:24.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-CORACAO-DE-RUBI": {
+      "id": "PUB-CORACAO-DE-RUBI",
+      "titulo": "Coração de Rubi",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "campanha",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Coração de Rubi"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Coracao_de_Rubi.pdf",
+      "tamanho_bytes": 14249974,
+      "modificado_em": "2023-11-14T02:07:30.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-DEUSES-DE-ARTON": {
+      "id": "PUB-DEUSES-DE-ARTON",
+      "titulo": "Deuses de Arton",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Deuses de Arton"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Deuses_de_Arton.pdf",
+      "tamanho_bytes": 100070893,
+      "modificado_em": "2025-05-21T23:38:46.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-DUELO-DE-DRAGOES": {
+      "id": "PUB-DUELO-DE-DRAGOES",
+      "titulo": "Duelo de Dragões",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "campanha",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Duelo de Dragões"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Duelo_De_Dragoes.pdf",
+      "tamanho_bytes": 132397094,
+      "modificado_em": "2025-11-06T01:08:21.532Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-ENCARTES-MUNDOS-DOS-DEUSES": {
+      "id": "PUB-ENCARTES-MUNDOS-DOS-DEUSES",
+      "titulo": "Encartes Mundos dos Deuses",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "suplemento",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Encartes Mundos dos Deuses"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Encartes_Mundos_dos_Deuses - Digital.pdf",
+      "tamanho_bytes": 12937774,
+      "modificado_em": "2025-05-21T17:08:44.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-FAQ-123": {
+      "id": "PUB-FAQ-123",
+      "titulo": "Tormenta 20 FAQ 1.2 (v3)",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "suplemento",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Tormenta 20 FAQ 1.2 (v3)"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20-faq-1.2-3.pdf",
+      "tamanho_bytes": 3954269,
+      "modificado_em": "2023-03-28T03:49:58.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-FIM-DOS-TEMPOS-1": {
+      "id": "PUB-FIM-DOS-TEMPOS-1",
+      "titulo": "Fim dos Tempos — Arco 1",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "campanha",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Fim dos Tempos — Arco 1"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Fim_dos_Tempos_Arco_1.pdf",
+      "tamanho_bytes": 69171034,
+      "modificado_em": "2023-01-05T14:34:47.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-FIM-DOS-TEMPOS-2": {
+      "id": "PUB-FIM-DOS-TEMPOS-2",
+      "titulo": "Fim dos Tempos — Arco 2",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "campanha",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Fim dos Tempos — Arco 2"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Fim_dos_Tempos_Arco_2.pdf",
+      "tamanho_bytes": 75039338,
+      "modificado_em": "2025-12-08T18:55:10.680Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-FULLGOR-DOS-DEUSES": {
+      "id": "PUB-FULLGOR-DOS-DEUSES",
+      "titulo": "Fúlgor dos Deuses (Compilado)",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "campanha",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Fúlgor dos Deuses (Compilado)"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Fullgor_dos_Deuses.pdf",
+      "tamanho_bytes": 32622033,
+      "modificado_em": "2026-03-14T19:38:51.209Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-GHANOR-LIVRO-DAS-BUSCAS": {
+      "id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
+      "titulo": "A Lenda de Ghanor — O Livro das Buscas",
+      "serie": "Cenários Compatíveis (T20 JdA)",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "aventura",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Cenários Compatíveis (T20 JdA)",
+        "A Lenda de Ghanor — O Livro das Buscas"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Lenda_Ghanor_RPG_O_Livro_das_Buscas.pdf",
+      "tamanho_bytes": 9469649,
+      "modificado_em": "2025-10-05T21:35:10.663Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-GHANOR-RPG": {
+      "id": "PUB-GHANOR-RPG",
+      "titulo": "A Lenda de Ghanor RPG",
+      "serie": "Cenários Compatíveis (T20 JdA)",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Cenários Compatíveis (T20 JdA)",
+        "A Lenda de Ghanor RPG"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Lenda_Ghanor_RPG.pdf",
+      "tamanho_bytes": 82718574,
+      "modificado_em": "2023-01-05T00:04:23.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-GHANOR-SO-AVENTURAS": {
+      "id": "PUB-GHANOR-SO-AVENTURAS",
+      "titulo": "A Lenda de Ghanor — Só Aventuras",
+      "serie": "Cenários Compatíveis (T20 JdA)",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "aventura",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Cenários Compatíveis (T20 JdA)",
+        "A Lenda de Ghanor — Só Aventuras"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_A-Lenda-de-Ghanor-So-aventuras.pdf",
+      "tamanho_bytes": 7633330,
+      "modificado_em": "2026-08-24T05:09:42.911Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-GUERRA-ARTONIANA": {
+      "id": "PUB-GUERRA-ARTONIANA",
+      "titulo": "Guerra Artoniana",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "campanha",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Guerra Artoniana"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Guerra_Artoniana.pdf",
+      "tamanho_bytes": 56427079,
+      "modificado_em": "2025-04-21T01:48:51.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-GUIA-DE-DEUSES-MENORES": {
+      "id": "PUB-GUIA-DE-DEUSES-MENORES",
+      "titulo": "Guia de Deuses Menores",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "suplemento",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Guia de Deuses Menores"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Guia_de_Deuses_Menores.pdf",
+      "tamanho_bytes": 22735732,
+      "modificado_em": "2025-05-21T23:14:56.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-GUIA-DE-NPCS": {
+      "id": "PUB-GUIA-DE-NPCS",
+      "titulo": "Guia de NPCs",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "suplemento",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Guia de NPCs"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Guia_de_NPCs.pdf",
+      "tamanho_bytes": 19104514,
+      "modificado_em": "2024-05-26T18:27:39.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-HEROIS-DE-ARTON": {
+      "id": "PUB-HEROIS-DE-ARTON",
+      "titulo": "Heróis de Arton",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Heróis de Arton"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Herois_de_Arton.pdf",
+      "tamanho_bytes": 68445887,
+      "modificado_em": "2025-05-21T23:38:43.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-LIVRO-BASICO": {
+      "id": "PUB-LIVRO-BASICO",
+      "titulo": "Tormenta 20 — Livro Básico (JdA)",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Tormenta 20 — Livro Básico (JdA)"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20-JdA_livro_basico.pdf",
+      "tamanho_bytes": 89430581,
+      "modificado_em": "2025-05-23T00:55:59.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-SKYFALL-RPG": {
+      "id": "PUB-SKYFALL-RPG",
+      "titulo": "Skyfall RPG",
+      "serie": "Cenários Compatíveis (T20 JdA)",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "livro",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Cenários Compatíveis (T20 JdA)",
+        "Skyfall RPG"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Skyfall_RPG.pdf",
+      "tamanho_bytes": 32387466,
+      "modificado_em": "2026-02-13T01:25:15.570Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-SO-AVENTURAS-T20": {
+      "id": "PUB-SO-AVENTURAS-T20",
+      "titulo": "Só Aventuras T20",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "aventura",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Só Aventuras T20"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_So_Aventuras_T20.pdf",
+      "tamanho_bytes": 19903825,
+      "modificado_em": "2023-03-14T00:50:41.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-UMA-VISITA-A-VECTORA": {
+      "id": "PUB-UMA-VISITA-A-VECTORA",
+      "titulo": "Uma Visita a Vectora",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "aventura",
+      "origem_tipo": "FONTE_DESCOBERTA",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "Uma Visita a Vectora"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Uma_visita_a_Vectora.pdf",
+      "tamanho_bytes": 16769529,
+      "modificado_em": "2026-07-28T20:41:19.000Z",
+      "hash_fonte": null,
+      "status": "REGISTRADO",
+      "auditoria_cega": "PENDENTE",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "0%",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 0,
+        "atores": 0,
+        "itens": 0,
+        "magias": 0,
+        "diarios": 0,
+        "tabelas": 0,
+        "macros": 0,
+        "playlists": 0
+      }
+    },
+    "PUB-VOZ-DAS-MARES": {
+      "id": "PUB-VOZ-DAS-MARES",
+      "titulo": "A Voz das Marés",
+      "serie": "Tormenta 20 — Livros & Aventuras",
+      "campanha": null,
+      "edicao": null,
+      "tipo_publicacao": "aventura",
+      "origem_tipo": "CRIADO_AGENTE",
+      "hierarquia": [
+        "Tormenta 20 — Livros & Aventuras",
+        "A Voz das Marés"
+      ],
+      "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_A_Voz_das_Mares.pdf",
+      "hash_fonte": "sha256:14f94716b5943604651317ffb6a5f1ef8180378f353f1424eced3bfcf4043573",
+      "status": "VALIDADO",
+      "auditoria_cega": "CONCLUIDA",
+      "playwright_status": "PENDENTE",
+      "cobertura_pdf": "100% (29/29)",
+      "iteracoes_loop": 0,
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
+      "contagem": {
+        "total": 29,
+        "atores": 9,
+        "itens": 15,
+        "magias": 0,
+        "diarios": 1,
+        "tabelas": 3,
+        "macros": 1,
         "playlists": 0
       }
     },
@@ -6188,7 +7014,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -6222,7 +7048,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -6256,7 +7082,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -6290,7 +7116,7 @@
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -6322,7 +7148,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (7/7)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 7,
         "atores": 7,
@@ -6354,7 +7180,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (28/28)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 28,
         "atores": 6,
@@ -6386,7 +7212,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (17/17)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 17,
         "atores": 6,
@@ -6418,7 +7244,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "93% (13/14)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 14,
         "atores": 3,
@@ -6450,7 +7276,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (13/13)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 13,
         "atores": 4,
@@ -6482,7 +7308,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (18/18)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 18,
         "atores": 7,
@@ -6514,7 +7340,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (16/16)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 16,
         "atores": 8,
@@ -6546,7 +7372,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (15/15)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-11-28T16:15:48.516Z",
+      "atualizado_em": "2026-11-28T18:24:19.194Z",
       "contagem": {
         "total": 15,
         "atores": 6,

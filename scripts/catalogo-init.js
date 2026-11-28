@@ -24,7 +24,8 @@ const MATERIAIS_DIR = path.join(CATALOGO_DIR, 'materiais');
 const SOURCE_PATHS = {
   fullgor: process.env.T20_FULLGOR_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/Fullgor_dos_Deuses',
   dbEdicoes: process.env.T20_DB_EDICOES_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/dragao_brasil/Edicoes_Completas',
-  dbAcervo: process.env.DB_ACERVO_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/DB_Acervo_Completo'
+  dbAcervo: process.env.DB_ACERVO_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/DB_Acervo_Completo',
+  t20Valido: process.env.T20_VALIDO_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/T20_valido'
 };
 
 const DOC_TYPE_TO_PACK_SLUG = {
@@ -86,6 +87,35 @@ const EDITION_METADATA = {
   'RT20-032': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 32, titulo: 'Fúlgor dos Deuses — Edição 32: Como um Deus', pdfMatch: /RT20-32/i }
 };
 
+const T20_VALIDO_CATALOG = [
+  { id: 'PUB-VOZ-DAS-MARES', scriptSlug: 'voz-mares', packPrefix: 'pub-voz-mares', tipo_publicacao: 'aventura', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'A Voz das Marés', file: 'Tormenta_20_JdA_A_Voz_das_Mares.pdf' },
+  { id: 'PUB-FAQ-123', scriptSlug: 'faq-123', packPrefix: 'pub-faq-123', tipo_publicacao: 'suplemento', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Tormenta 20 FAQ 1.2 (v3)', file: 'Tormenta_20-faq-1.2-3.pdf' },
+  { id: 'PUB-COLECAO-ARTON-ENCARTES', scriptSlug: 'colecao-arton-encartes', packPrefix: 'pub-col-arton', tipo_publicacao: 'suplemento', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Coleção Arton — Encartes', file: 'Tormenta_20_JdA_Colecao_Arton_Encartes.pdf' },
+  { id: 'PUB-GHANOR-SO-AVENTURAS', scriptSlug: 'ghanor-so-aventuras', packPrefix: 'pub-gha-av', tipo_publicacao: 'aventura', serie: 'Cenários Compatíveis (T20 JdA)', titulo: 'A Lenda de Ghanor — Só Aventuras', file: 'Tormenta_20_JdA_compativel_A-Lenda-de-Ghanor-So-aventuras.pdf' },
+  { id: 'PUB-GHANOR-LIVRO-DAS-BUSCAS', scriptSlug: 'ghanor-livro-buscas', packPrefix: 'pub-gha-buscas', tipo_publicacao: 'aventura', serie: 'Cenários Compatíveis (T20 JdA)', titulo: 'A Lenda de Ghanor — O Livro das Buscas', file: 'Tormenta_20_JdA_compativel_Lenda_Ghanor_RPG_O_Livro_das_Buscas.pdf' },
+  { id: 'PUB-ENCARTES-MUNDOS-DOS-DEUSES', scriptSlug: 'encartes-mundos-deuses', packPrefix: 'pub-enc-deuses', tipo_publicacao: 'suplemento', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Encartes Mundos dos Deuses', file: 'Tormenta_20_JdA_Encartes_Mundos_dos_Deuses - Digital.pdf' },
+  { id: 'PUB-CORACAO-DE-RUBI', scriptSlug: 'coracao-rubi', packPrefix: 'pub-cor-rubi', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Coração de Rubi', file: 'Tormenta_20_JdA_Coracao_de_Rubi.pdf' },
+  { id: 'PUB-UMA-VISITA-A-VECTORA', scriptSlug: 'uma-visita-vectora', packPrefix: 'pub-vis-vectora', tipo_publicacao: 'aventura', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Uma Visita a Vectora', file: 'Tormenta_20_JdA_Uma_visita_a_Vectora.pdf' },
+  { id: 'PUB-GUIA-DE-NPCS', scriptSlug: 'guia-npcs', packPrefix: 'pub-guia-npcs', tipo_publicacao: 'suplemento', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Guia de NPCs', file: 'Tormenta_20_JdA_Guia_de_NPCs.pdf' },
+  { id: 'PUB-SO-AVENTURAS-T20', scriptSlug: 'so-aventuras-t20', packPrefix: 'pub-so-av', tipo_publicacao: 'aventura', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Só Aventuras T20', file: 'Tormenta_20_JdA_So_Aventuras_T20.pdf' },
+  { id: 'PUB-GUIA-DE-DEUSES-MENORES', scriptSlug: 'guia-deuses-menores', packPrefix: 'pub-deuses-men', tipo_publicacao: 'suplemento', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Guia de Deuses Menores', file: 'Tormenta_20_JdA_Guia_de_Deuses_Menores.pdf' },
+  { id: 'PUB-SKYFALL-RPG', scriptSlug: 'skyfall-rpg', packPrefix: 'pub-skyfall', tipo_publicacao: 'livro', serie: 'Cenários Compatíveis (T20 JdA)', titulo: 'Skyfall RPG', file: 'Tormenta_20_JdA_compativel_Skyfall_RPG.pdf' },
+  { id: 'PUB-FULLGOR-DOS-DEUSES', scriptSlug: 'fullgor-dos-deuses', packPrefix: 'pub-fullgor', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Fúlgor dos Deuses (Compilado)', file: 'Tormenta_20_JdA_Fullgor_dos_Deuses.pdf' },
+  { id: 'PUB-BESTIARIO-FOLCLORE', scriptSlug: 'bestiario-folclore', packPrefix: 'pub-folclore', tipo_publicacao: 'livro', serie: 'Cenários Compatíveis (T20 JdA)', titulo: 'Bestiário do Folclore Brasileiro', file: 'Tormenta_20_JdA_compativel_Bestiario_do_folclore_brasileiro.pdf' },
+  { id: 'PUB-GUERRA-ARTONIANA', scriptSlug: 'guerra-artoniana', packPrefix: 'pub-guerra-art', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Guerra Artoniana', file: 'Tormenta_20_JdA_Guerra_Artoniana.pdf' },
+  { id: 'PUB-HEROIS-DE-ARTON', scriptSlug: 'herois-de-arton', packPrefix: 'pub-herois-art', tipo_publicacao: 'livro', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Heróis de Arton', file: 'Tormenta_20_JdA_Herois_de_Arton.pdf' },
+  { id: 'PUB-FIM-DOS-TEMPOS-1', scriptSlug: 'fim-dos-tempos-1', packPrefix: 'pub-fdt-arco1', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Fim dos Tempos — Arco 1', file: 'Tormenta_20_JdA_Fim_dos_Tempos_Arco_1.pdf' },
+  { id: 'PUB-FIM-DOS-TEMPOS-2', scriptSlug: 'fim-dos-tempos-2', packPrefix: 'pub-fdt-arco2', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Fim dos Tempos — Arco 2', file: 'Tormenta_20_JdA_Fim_dos_Tempos_Arco_2.pdf' },
+  { id: 'PUB-A-LIBERTACAO-DE-VALKARIA', scriptSlug: 'libertacao-valkaria', packPrefix: 'pub-lib-valk', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'A Libertação de Valkária', file: 'Tormenta_20_JdA_A_Libertacao_de_Valkaria.pdf' },
+  { id: 'PUB-GHANOR-RPG', scriptSlug: 'ghanor-rpg', packPrefix: 'pub-ghanor-rpg', tipo_publicacao: 'livro', serie: 'Cenários Compatíveis (T20 JdA)', titulo: 'A Lenda de Ghanor RPG', file: 'Tormenta_20_JdA_compativel_Lenda_Ghanor_RPG.pdf' },
+  { id: 'PUB-BESTIARIO-DE-ARTON', scriptSlug: 'bestiario-de-arton', packPrefix: 'pub-best-art', tipo_publicacao: 'livro', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Bestiário de Arton', file: 'Tormenta_20_JdA_Bestiario_de_Arton.pdf' },
+  { id: 'PUB-LIVRO-BASICO', scriptSlug: 'livro-basico', packPrefix: 'pub-livro-base', tipo_publicacao: 'livro', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Tormenta 20 — Livro Básico (JdA)', file: 'Tormenta_20-JdA_livro_basico.pdf' },
+  { id: 'PUB-AMEACAS-DE-ARTON', scriptSlug: 'ameacas-de-arton', packPrefix: 'pub-ameacas-art', tipo_publicacao: 'livro', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Ameaças de Arton', file: 'Tormenta_20_JdA_Ameacas_de_Arton.pdf' },
+  { id: 'PUB-ATLAS-DE-ARTON', scriptSlug: 'atlas-de-arton', packPrefix: 'pub-atlas-art', tipo_publicacao: 'livro', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Atlas de Arton', file: 'Tormenta_20_JdA_Atlas_de_Arton.pdf' },
+  { id: 'PUB-DEUSES-DE-ARTON', scriptSlug: 'deuses-de-arton', packPrefix: 'pub-deuses-art', tipo_publicacao: 'livro', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Deuses de Arton', file: 'Tormenta_20_JdA_Deuses_de_Arton.pdf' },
+  { id: 'PUB-DUELO-DE-DRAGOES', scriptSlug: 'duelo-de-dragoes', packPrefix: 'pub-duelo-drag', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Duelo de Dragões', file: 'Tormenta_20_JdA_Duelo_De_Dragoes.pdf' }
+];
+
 // Entidades de DB #226 e RT20 #25 criadas antes da padronização por prefixo de ID
 const EXPLICIT_EDITION_IDS = {
   YuNalZOnONBoAq70: 'DB-0226', // Regras de Reputação (DB #226)
@@ -129,7 +159,7 @@ function sha256File(filePath) {
 function collectScriptIdMap() {
   const map = new Map(Object.entries(EXPLICIT_EDITION_IDS));
   const scriptsDir = __dirname;
-  const files = fs.readdirSync(scriptsDir).filter(f => /^(inject|rebuild|validate)-(db|fullgor)/.test(f));
+  const files = fs.readdirSync(scriptsDir).filter(f => /^(inject|rebuild|validate)-(db|fullgor|pub-)/.test(f));
 
   const scriptPriority = (name) => {
     if (name.startsWith('inject-')) return 0;
@@ -144,6 +174,10 @@ function collectScriptIdMap() {
     const flMatch = file.match(/fullgor(2[5-9]|3[0-9])/i);
     if (dbMatch) matId = `DB-0${dbMatch[1]}`;
     else if (flMatch) matId = `RT20-0${flMatch[1]}`;
+    else {
+      const pubEntry = T20_VALIDO_CATALOG.find(p => file.includes(`pub-${p.scriptSlug}`));
+      if (pubEntry) matId = pubEntry.id;
+    }
     if (!matId) continue;
 
     const txt = fs.readFileSync(path.join(scriptsDir, file), 'utf8');
@@ -156,7 +190,8 @@ function collectScriptIdMap() {
 }
 
 function resolveTargetPack(materialId, docCategory, itemSubType) {
-  const prefix = materialId.toLowerCase(); // ex.: db-0231, rt20-028
+  const pubMeta = T20_VALIDO_CATALOG.find(p => p.id === materialId);
+  const prefix = pubMeta ? pubMeta.packPrefix : materialId.toLowerCase(); // ex.: db-0231, rt20-028, pub-voz-mares
   const slugFn = DOC_TYPE_TO_PACK_SLUG[docCategory];
   const suffix = slugFn ? slugFn(itemSubType) : 'docs';
   return `${prefix}-${suffix}`;
@@ -214,6 +249,26 @@ function discoverPdfFiles() {
           campanha: null,
           edicao: isMainDb ? edNum : null,
           titulo: (edNum && isMainDb) ? `Dragão Brasil #${edNum}` : f.replace(/\.pdf$/i, ''),
+          arquivo: full
+        });
+      }
+    }
+  }
+
+  if (SOURCE_PATHS.t20Valido && fs.existsSync(SOURCE_PATHS.t20Valido)) {
+    const pubByFile = new Map(T20_VALIDO_CATALOG.map(p => [p.file.toLowerCase(), p]));
+    for (const full of collectPdfsRecursive(SOURCE_PATHS.t20Valido)) {
+      const f = path.basename(full);
+      const known = pubByFile.get(f.toLowerCase());
+      const id = known ? known.id : `PUB-${slugify(f.replace(/\.pdf$/i, '')).toUpperCase()}`;
+      if (!byId.has(id)) {
+        byId.set(id, {
+          id,
+          serie: known ? known.serie : 'Tormenta 20 — Livros & Aventuras',
+          campanha: null,
+          edicao: null,
+          tipo_publicacao: known ? known.tipo_publicacao : 'livro',
+          titulo: known ? known.titulo : f.replace(/\.pdf$/i, ''),
           arquivo: full
         });
       }
@@ -384,8 +439,25 @@ async function main() {
   const artefatosList = [];
   const now = new Date().toISOString();
 
-  // 1. Registrar todas as edições criadas pelo agente (DB #226-#232 e RT20 #25-#28)
-  for (const [matId, meta] of Object.entries(EDITION_METADATA)) {
+  // 1. Registrar todas as edições e publicações criadas/processadas pelo agente
+  const activePublications = new Map(Object.entries(EDITION_METADATA));
+  for (const pub of T20_VALIDO_CATALOG) {
+    const injectScriptPath = path.join(__dirname, `inject-pub-${pub.scriptSlug}.js`);
+    const prevMat = existingCatalogo.materiais?.[pub.id];
+    const alreadyProcessed = fs.existsSync(injectScriptPath) || prevMat?.origem_tipo === 'CRIADO_AGENTE';
+    if (alreadyProcessed) {
+      activePublications.set(pub.id, {
+        serie: pub.serie,
+        campanha: null,
+        edicao: null,
+        tipo_publicacao: pub.tipo_publicacao,
+        titulo: pub.titulo,
+        packPrefix: pub.packPrefix
+      });
+    }
+  }
+
+  for (const [matId, meta] of activePublications.entries()) {
     const pdf = pdfById.get(matId);
     const hash = pdf ? sha256File(pdf.arquivo) : null;
     const prev = existingCatalogo.materiais?.[matId];
@@ -401,11 +473,11 @@ async function main() {
       serie: meta.serie,
       campanha: meta.campanha,
       edicao: meta.edicao,
-      tipo_publicacao: 'revista',
+      tipo_publicacao: meta.tipo_publicacao || 'revista',
       origem_tipo: 'CRIADO_AGENTE',
       hierarquia: meta.campanha
         ? [meta.serie, meta.campanha, `Edição ${meta.edicao}`]
-        : [meta.serie, `Edição ${meta.edicao}`],
+        : (meta.edicao ? [meta.serie, `Edição ${meta.edicao}`] : [meta.serie, meta.titulo]),
       arquivo_fonte: pdf ? pdf.arquivo : null,
       hash_fonte: hash,
       status: initialStatus,
@@ -417,9 +489,28 @@ async function main() {
     });
   }
 
+  // Mapa rápido pack hierárquico -> material_id (prioritário para evitar falso vínculo por citação em scripts)
+  const packPrefixToMatId = new Map();
+  for (const matId of activePublications.keys()) {
+    const pubMeta = T20_VALIDO_CATALOG.find(p => p.id === matId);
+    packPrefixToMatId.set(pubMeta ? `${pubMeta.packPrefix}-` : `${matId.toLowerCase()}-`, matId);
+  }
+  const LEGACY_ROOT_NAMES = new Set(['Ameacas_T20', 'Itens_T20', 'Macros_T20', 'Tabelas_T20', 'Diarios_T20', 'Playlist_T20']);
+
   // 2. Classificar todos os documentos reais em packs/
   for (const doc of allDocs) {
-    let matId = idToEdition.get(doc._id) || null;
+    let matId = null;
+    if (!LEGACY_ROOT_NAMES.has(doc.pack)) {
+      for (const [pfx, mId] of packPrefixToMatId.entries()) {
+        if (doc.pack.startsWith(pfx)) {
+          matId = mId;
+          break;
+        }
+      }
+    }
+    if (!matId && LEGACY_ROOT_NAMES.has(doc.pack)) {
+      matId = idToEdition.get(doc._id) || null;
+    }
     let isAgentCreated = Boolean(matId);
 
     // Se está na pasta Fullgor dos Deuses e não foi atribuído a 25..28, pertence ao legado RT20 #21-#24
@@ -502,7 +593,7 @@ async function main() {
       serie: pdf.serie,
       campanha: pdf.campanha,
       edicao: pdf.edicao,
-      tipo_publicacao: 'revista',
+      tipo_publicacao: pdf.tipo_publicacao || 'revista',
       origem_tipo: 'FONTE_DESCOBERTA',
       hierarquia: pdf.campanha
         ? [pdf.serie, pdf.campanha, `Edição ${pdf.edicao}`]
@@ -567,18 +658,21 @@ async function main() {
     JSON.stringify({ versao: '2.0.0', gerado_em: now, total: artefatosList.length, artefatos: artefatosList }, null, 2)
   );
 
+  const descobertasPubs = Object.values(materiaisObj).filter(m => m.origem_tipo === 'FONTE_DESCOBERTA' && m.id.startsWith('PUB-'));
+  const descobertasRevistas = Object.values(materiaisObj).filter(m => m.origem_tipo === 'FONTE_DESCOBERTA' && !m.id.startsWith('PUB-'));
+
   const md = [
     '# Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT',
     '',
     `> Atualizado em: \`${now}\``,
     '',
     '## Resumo Executivo',
-    `- **Total de Artefatos nos Compêndios:** ${resumo.total_artefatos} (**${resumo.criados_agente}** criados pelo agente em DB #226–#232 e Fúlgor #25–#32; **${resumo.legado_manual}** do acervo legado manual pré-catálogo)`,
+    `- **Total de Artefatos nos Compêndios:** ${resumo.total_artefatos} (**${resumo.criados_agente}** processados pelo agente em compêndios hierárquicos; **${resumo.legado_manual}** no acervo legado manual)`,
     `- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** ${resumo.materiais_processados_pendentes_validacao}`,
     `- **Publicações / Coleções Legado Manual (catalogadas retroativamente):** ${resumo.materiais_legado_manual}`,
-    `- **Fontes Descobertas a Processar (\`REGISTRADO\`):** ${resumo.materiais_registrados_a_processar}`,
+    `- **Fontes Descobertas a Processar (\`REGISTRADO\`):** ${resumo.materiais_registrados_a_processar} (**${descobertasPubs.length}** em \`T20_valido\`; **${descobertasRevistas.length}** revistas)`,
     '',
-    '## 1. Edições Processadas pelo Agente (Migração Hierárquica + Validação Dual)',
+    '## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)',
     '| ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |',
     '|---|---|---|---:|---:|---:|---:|---:|---:|---|---|---|',
     ...Object.values(materiaisObj)
@@ -593,14 +687,20 @@ async function main() {
       .map(m => `| \`${m.id}\` | ${m.titulo} | ${m.contagem.atores} | ${m.contagem.itens} | ${m.contagem.magias} | ${m.contagem.diarios} | ${m.contagem.tabelas} | ${m.contagem.macros} | ${m.contagem.playlists} | \`${m.status}\` |`),
     '',
     '## 3. Fila de Materiais Descobertos a Processar (`REGISTRADO`)',
+    '',
+    '### 3.1 Publicações Individuais & Livros (`T20_valido`)',
     '| ID | Material | Hierarquia Prevista | Status |',
     '|---|---|---|---|',
-    ...Object.values(materiaisObj)
-      .filter(m => m.origem_tipo === 'FONTE_DESCOBERTA')
+    ...descobertasPubs.map(m => `| \`${m.id}\` | ${m.titulo} | ${m.hierarquia.join(' → ')} | \`${m.status}\` |`),
+    '',
+    '### 3.2 Dragão Brasil & Revistas',
+    '| ID | Material | Hierarquia Prevista | Status |',
+    '|---|---|---|---|',
+    ...descobertasRevistas
       .slice(0, 60)
       .map(m => `| \`${m.id}\` | ${m.titulo} | ${m.hierarquia.join(' → ')} | \`${m.status}\` |`),
-    ...(resumo.materiais_registrados_a_processar > 60
-      ? ['', `_... e mais ${resumo.materiais_registrados_a_processar - 60} edições da Dragão Brasil em \`catalogo/catalogo.json\`._`]
+    ...(descobertasRevistas.length > 60
+      ? ['', `_... e mais ${descobertasRevistas.length - 60} edições da Dragão Brasil em \`catalogo/catalogo.json\`._`]
       : []),
     ''
   ];

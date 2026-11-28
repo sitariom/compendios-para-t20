@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "authors": [
     {
       "name": "sitariom",
@@ -591,6 +591,62 @@
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-32/rt20-032-tabelas",
       "type": "RollTable",
       "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-ameacas",
+      "label": "Ameaças & Perigos (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-armas",
+      "label": "Armas (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-consumiveis",
+      "label": "Consumíveis (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-diarios",
+      "label": "Diários (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-equipamentos",
+      "label": "Equipamentos & Relíquias (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-macros",
+      "label": "Macros (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-tabelas",
+      "label": "Tabelas (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-tesouros",
+      "label": "Tesouros (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tesouros",
+      "type": "Item",
+      "system": "tormenta20"
     }
   ],
   "url": "https://github.com/sitariom/compendios-para-t20",
@@ -798,6 +854,28 @@
             "db-0229-equipamentos",
             "db-0229-poderes",
             "db-0229-tabelas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tormenta 20 — Livros & Aventuras",
+      "sorting": "a",
+      "color": "#1b5e20",
+      "packs": [],
+      "folders": [
+        {
+          "name": "A Voz das Marés",
+          "sorting": "m",
+          "packs": [
+            "pub-voz-mares-ameacas",
+            "pub-voz-mares-armas",
+            "pub-voz-mares-consumiveis",
+            "pub-voz-mares-diarios",
+            "pub-voz-mares-equipamentos",
+            "pub-voz-mares-macros",
+            "pub-voz-mares-tabelas",
+            "pub-voz-mares-tesouros"
           ]
         }
       ]

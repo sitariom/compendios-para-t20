@@ -65,7 +65,7 @@ const CREATED_ITEM_IDS = (() => {
   const scriptsDir = __dirname;
   try {
     for (const f of fs.readdirSync(scriptsDir)) {
-      if (!/^(inject|rebuild)-(db22[6-9]|db23[0-9]|fullgor).*\.js$/.test(f)) continue;
+      if (!/^(inject|rebuild)-(db22[6-9]|db23[0-9]|fullgor|pub-).*\.js$/.test(f)) continue;
       const txt = fs.readFileSync(path.join(scriptsDir, f), 'utf8');
       for (const m of txt.matchAll(/['"]([a-zA-Z0-9]{16})['"]/g)) {
         ids.add(m[1]);
