@@ -1,0 +1,380 @@
+{
+  "material_id": "PUB-COLECAO-ARTON-ENCARTES",
+  "cobertura_pdf": "95% (18/19)",
+  "gerado_em": "2026-11-28T20:53:21.671Z",
+  "artefatos": [
+    {
+      "artefato_id": "actor:pub-colecao-arton-encartes:JXiITgEfK6d7L7fw",
+      "nome": "Shatrur",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-ameacas.Actor.JXiITgEfK6d7L7fw",
+      "pack_destino_hierarquico": "pub-col-arton-ameacas",
+      "paginas_pdf": [
+        11,
+        12
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-colecao-arton-encartes:arEC9ghmprJ6VMhR",
+      "nome": "Orc do Rosnado",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-ameacas.Actor.arEC9ghmprJ6VMhR",
+      "pack_destino_hierarquico": "pub-col-arton-ameacas",
+      "paginas_pdf": [
+        11,
+        12
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-colecao-arton-encartes:lmZnrFbOJLNpTflR",
+      "nome": "Soldado",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-ameacas.Actor.lmZnrFbOJLNpTflR",
+      "pack_destino_hierarquico": "pub-col-arton-ameacas",
+      "paginas_pdf": [
+        3,
+        4
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-colecao-arton-encartes:sjv7gBGpUd8gTlXa",
+      "nome": "Guardião",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-ameacas.Actor.sjv7gBGpUd8gTlXa",
+      "pack_destino_hierarquico": "pub-col-arton-ameacas",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:27SYpe5hVypaJkNN",
+      "nome": "Desengripante Ósseo",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.27SYpe5hVypaJkNN",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:8W86r0JoJbqXo3KV",
+      "nome": "Lubrificante de Ouvido",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.8W86r0JoJbqXo3KV",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:BstDI4Arm9IhFItt",
+      "nome": "Panaceia para Todos os Males",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.BstDI4Arm9IhFItt",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:D3d44x5IQyLP5tFw",
+      "nome": "Primer Defesa Blindada",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.D3d44x5IQyLP5tFw",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        3,
+        12,
+        14,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:H4MGaPbzlPCO45nJ",
+      "nome": "Essência de Mana (Concentrada)",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.H4MGaPbzlPCO45nJ",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        2,
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:QK2NoWkYVVt9LXpu",
+      "nome": "Poção da Coragem",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.QK2NoWkYVVt9LXpu",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:S7H1tzpMy3rRwUJ0",
+      "nome": "Cosmético Feérico",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.S7H1tzpMy3rRwUJ0",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:Vx8uenRWQ1woKlPt",
+      "nome": "Essência de Mana (Aguada)",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.Vx8uenRWQ1woKlPt",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        2,
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:fqeh9UZHBIxikzK9",
+      "nome": "Essência de Mana (Pura)",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.fqeh9UZHBIxikzK9",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        2,
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:jHGWkW6xIodNddSm",
+      "nome": "Perfume Purpúrea",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.jHGWkW6xIodNddSm",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-colecao-arton-encartes:qao6mSSNJkGzBbts",
+      "nome": "Desescamidificador",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-consumiveis.Item.qao6mSSNJkGzBbts",
+      "pack_destino_hierarquico": "pub-col-arton-consumiveis",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:pub-colecao-arton-encartes:pubColArtDiario1",
+      "nome": "Coleção Arton — Encartes (Compilado Completo)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-diarios.JournalEntry.pubColArtDiario1",
+      "pack_destino_hierarquico": "pub-col-arton-diarios",
+      "paginas_pdf": [],
+      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:pub-colecao-arton-encartes:pubColArtTabLogi",
+      "nome": "Empório Purpúrea — Falha Logística nas Essências",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-tabelas.RollTable.pubColArtTabLogi",
+      "pack_destino_hierarquico": "pub-col-arton-tabelas",
+      "paginas_pdf": [
+        10,
+        13,
+        14
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:pub-colecao-arton-encartes:pubColArtTabMasc",
+      "nome": "A Noite das Máscaras — Rumores e Encontros em Ahlen",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-tabelas.RollTable.pubColArtTabMasc",
+      "pack_destino_hierarquico": "pub-col-arton-tabelas",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:pub-colecao-arton-encartes:pubColArtTabProc",
+      "nome": "Cartazes da Supremacia Purista — Alvo Procurado",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-col-arton-tabelas.RollTable.pubColArtTabProc",
+      "pack_destino_hierarquico": "pub-col-arton-tabelas",
+      "paginas_pdf": [
+        2,
+        6,
+        15,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    }
+  ]
+}

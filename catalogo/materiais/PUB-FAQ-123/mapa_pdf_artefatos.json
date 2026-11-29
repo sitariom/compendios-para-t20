@@ -1,0 +1,88 @@
+{
+  "material_id": "PUB-FAQ-123",
+  "cobertura_pdf": "100% (2/2)",
+  "gerado_em": "2026-11-28T20:19:57.428Z",
+  "artefatos": [
+    {
+      "artefato_id": "journalentry:pub-faq-123:pubFaq123Diario1",
+      "nome": "Tormenta 20 FAQ 1.2 (v3) — Dúvidas Frequentes",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-faq-123-diarios.JournalEntry.pubFaq123Diario1",
+      "pack_destino_hierarquico": "pub-faq-123-diarios",
+      "paginas_pdf": [
+        1,
+        2,
+        4,
+        6,
+        11,
+        12,
+        15,
+        17,
+        19,
+        21,
+        22,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        49,
+        51,
+        52,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        66,
+        67,
+        68
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "macro:pub-faq-123:pubFaq123Macro01",
+      "nome": "Buscador Rápido: Dúvidas Frequentes (FAQ T20 1.2)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-faq-123-macros.Macro.pubFaq123Macro01",
+      "pack_destino_hierarquico": "pub-faq-123-macros",
+      "paginas_pdf": [
+        1,
+        2,
+        12,
+        45,
+        55
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    }
+  ]
+}

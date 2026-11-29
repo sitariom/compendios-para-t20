@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "authors": [
     {
       "name": "sitariom",
@@ -647,6 +647,104 @@
       "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tesouros",
       "type": "Item",
       "system": "tormenta20"
+    },
+    {
+      "name": "pub-faq-123-diarios",
+      "label": "Diários (FAQ T20 1.2)",
+      "path": "packs/publicacoes/faq-123/pub-faq-123-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-faq-123-macros",
+      "label": "Macros (FAQ T20 1.2)",
+      "path": "packs/publicacoes/faq-123/pub-faq-123-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-ameacas",
+      "label": "Ameaças (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-consumiveis",
+      "label": "Consumíveis — Empório Purpúrea (Coleção Arton)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-diarios",
+      "label": "Diários (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-tabelas",
+      "label": "Tabelas (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-ameacas",
+      "label": "Ameaças & Perigos (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-armas",
+      "label": "Armas (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-equipamentos",
+      "label": "Equipamentos & Trajes (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-poderes",
+      "label": "Parceiros & Tatuagens (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-diarios",
+      "label": "Diários (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-tabelas",
+      "label": "Tabelas (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-enc-deuses-diarios",
+      "label": "Diários (Encartes Mundos dos Deuses)",
+      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-enc-deuses-tabelas",
+      "label": "Tabelas (Encartes Mundos dos Deuses)",
+      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
     }
   ],
   "url": "https://github.com/sitariom/compendios-para-t20",
@@ -876,6 +974,52 @@
             "pub-voz-mares-macros",
             "pub-voz-mares-tabelas",
             "pub-voz-mares-tesouros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 FAQ 1.2 (v3)",
+          "sorting": "m",
+          "packs": [
+            "pub-faq-123-diarios",
+            "pub-faq-123-macros"
+          ]
+        },
+        {
+          "name": "Coleção Arton — Encartes",
+          "sorting": "m",
+          "packs": [
+            "pub-col-arton-ameacas",
+            "pub-col-arton-consumiveis",
+            "pub-col-arton-diarios",
+            "pub-col-arton-tabelas"
+          ]
+        },
+        {
+          "name": "Encartes Mundos dos Deuses",
+          "sorting": "m",
+          "packs": [
+            "pub-enc-deuses-diarios",
+            "pub-enc-deuses-tabelas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cenários Compatíveis (T20 JdA)",
+      "sorting": "a",
+      "color": "#4e342e",
+      "packs": [],
+      "folders": [
+        {
+          "name": "A Lenda de Ghanor — Só Aventuras",
+          "sorting": "m",
+          "packs": [
+            "pub-gha-av-ameacas",
+            "pub-gha-av-armas",
+            "pub-gha-av-equipamentos",
+            "pub-gha-av-poderes",
+            "pub-gha-av-diarios",
+            "pub-gha-av-tabelas"
           ]
         }
       ]

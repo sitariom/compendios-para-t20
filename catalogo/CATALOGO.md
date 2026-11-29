@@ -1,12 +1,12 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-11-28T18:24:19.194Z`
+> Atualizado em: `2026-11-28T23:03:40.353Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 6138 (**311** processados pelo agente em compêndios hierárquicos; **5827** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 6192 (**381** processados pelo agente em compêndios hierárquicos; **5811** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 69
-- **Fontes Descobertas a Processar (`REGISTRADO`):** 143 (**25** em `T20_valido`; **118** revistas)
+- **Fontes Descobertas a Processar (`REGISTRADO`):** 139 (**21** em `T20_valido`; **118** revistas)
 
 ## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)
 | ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |
@@ -18,6 +18,10 @@
 | `DB-0230` | Dragão Brasil #230 | Dragão Brasil → Edição 230 | 14 | 9 | 0 | 2 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0231` | Dragão Brasil #231 | Dragão Brasil → Edição 231 | 10 | 18 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0232` | Dragão Brasil #232 | Dragão Brasil → Edição 232 | 15 | 13 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | 4 | 11 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | 27 | 16 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
 | `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 15 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
 | `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 7 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-026` | Fúlgor dos Deuses — Edição 26: Forja da Vingança | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 26 | 6 | 17 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -34,7 +38,7 @@
 | `LEGADO-A-LIBERTACAO-DE-VALKARIA` | Legado Manual — A Libertação de Valkária | 88 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-ADAPTADO-PARA-T20` | Legado Manual — Adaptado para T20 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-ADVENTURE-MUSIC` | Legado Manual — Adventure Music | 0 | 0 | 0 | 0 | 0 | 0 | 4 | `LEGADO_MANUAL` |
-| `LEGADO-AMEACAS-DE-ARTON` | Legado Manual — Ameaças de Arton | 489 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
+| `LEGADO-AMEACAS-DE-ARTON` | Legado Manual — Ameaças de Arton | 485 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-ANIMAIS` | Legado Manual — Animais | 0 | 9 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-ARMADILHAS` | Legado Manual — Armadilhas | 0 | 13 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-ARMAS` | Legado Manual — Armas | 0 | 141 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
@@ -46,7 +50,7 @@
 | `LEGADO-COMPLICACOES` | Legado Manual — Complicações | 0 | 1 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-COMPLICACOES-IDADE` | Legado Manual — Complicações idade | 0 | 5 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-CONDICOES-E-PERICIAS` | Legado Manual — Condições e Perícias | 0 | 0 | 0 | 2 | 0 | 0 | 0 | `LEGADO_MANUAL` |
-| `LEGADO-CONSUMIVEL` | Legado Manual — Consumível | 0 | 186 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
+| `LEGADO-CONSUMIVEL` | Legado Manual — Consumível | 0 | 174 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-CORACAO-DE-RUBI` | Legado Manual — Coração de Rubi | 65 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-CRIAR-PERSONAGEM` | Legado Manual — Criar Personagem | 0 | 0 | 0 | 0 | 3 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-CRITICOS-T20` | Legado Manual — Críticos T20 | 0 | 0 | 0 | 0 | 17 | 0 | 0 | `LEGADO_MANUAL` |
@@ -111,18 +115,14 @@
 | `PUB-ATLAS-DE-ARTON` | Atlas de Arton | Tormenta 20 — Livros & Aventuras → Atlas de Arton | `REGISTRADO` |
 | `PUB-BESTIARIO-DE-ARTON` | Bestiário de Arton | Tormenta 20 — Livros & Aventuras → Bestiário de Arton | `REGISTRADO` |
 | `PUB-BESTIARIO-FOLCLORE` | Bestiário do Folclore Brasileiro | Cenários Compatíveis (T20 JdA) → Bestiário do Folclore Brasileiro | `REGISTRADO` |
-| `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | `REGISTRADO` |
 | `PUB-CORACAO-DE-RUBI` | Coração de Rubi | Tormenta 20 — Livros & Aventuras → Coração de Rubi | `REGISTRADO` |
 | `PUB-DEUSES-DE-ARTON` | Deuses de Arton | Tormenta 20 — Livros & Aventuras → Deuses de Arton | `REGISTRADO` |
 | `PUB-DUELO-DE-DRAGOES` | Duelo de Dragões | Tormenta 20 — Livros & Aventuras → Duelo de Dragões | `REGISTRADO` |
-| `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | `REGISTRADO` |
-| `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | `REGISTRADO` |
 | `PUB-FIM-DOS-TEMPOS-1` | Fim dos Tempos — Arco 1 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 1 | `REGISTRADO` |
 | `PUB-FIM-DOS-TEMPOS-2` | Fim dos Tempos — Arco 2 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 2 | `REGISTRADO` |
 | `PUB-FULLGOR-DOS-DEUSES` | Fúlgor dos Deuses (Compilado) | Tormenta 20 — Livros & Aventuras → Fúlgor dos Deuses (Compilado) | `REGISTRADO` |
 | `PUB-GHANOR-LIVRO-DAS-BUSCAS` | A Lenda de Ghanor — O Livro das Buscas | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — O Livro das Buscas | `REGISTRADO` |
 | `PUB-GHANOR-RPG` | A Lenda de Ghanor RPG | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor RPG | `REGISTRADO` |
-| `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | `REGISTRADO` |
 | `PUB-GUERRA-ARTONIANA` | Guerra Artoniana | Tormenta 20 — Livros & Aventuras → Guerra Artoniana | `REGISTRADO` |
 | `PUB-GUIA-DE-DEUSES-MENORES` | Guia de Deuses Menores | Tormenta 20 — Livros & Aventuras → Guia de Deuses Menores | `REGISTRADO` |
 | `PUB-GUIA-DE-NPCS` | Guia de NPCs | Tormenta 20 — Livros & Aventuras → Guia de NPCs | `REGISTRADO` |
