@@ -30,3 +30,35 @@ Todos os artefatos de *A Voz das Marés* (Kit Introdutório de Tormenta20) SHALL
 - **GIVEN** os compêndios `pub-voz-mares-*` e as 20 páginas extraídas de `Tormenta_20_JdA_A_Voz_das_Mares.pdf`
 - **WHEN** `npm run validate:pub:voz-mares`, `npm run ci:quality` e `catalogo-runner.js --material PUB-VOZ-DAS-MARES --blind-audit` executam
 - **THEN** 100% dos documentos passam nos DataModels Tormenta20 v13 e v14 com 0 erros e 0 cópias remanescentes em `Ameacas_T20`
+
+### Requirement: Tormenta 20 FAQ 1.2 (`PUB-FAQ-123`) em Compêndios Hierárquicos
+Todas as respostas e esclarecimentos das 68 páginas de *Dúvidas Frequentes de Tormenta20 (v1.2)* SHALL residir em `packs/publicacoes/faq-123/pub-faq-123-diarios` (10 páginas organizadas por capítulo) acompanhadas de macro de busca rápida em `pub-faq-123-macros`.
+
+#### Scenario: Auditoria canônica de PUB-FAQ-123
+- **GIVEN** `Tormenta_20-faq-1.2-3.pdf` extraído integralmente (68 páginas)
+- **WHEN** `npm run validate:pub:faq-123`, `npm run ci:quality` e `catalogo-runner.js --material PUB-FAQ-123 --blind-audit` executam
+- **THEN** todos os documentos passam nos DataModels Tormenta20 v13+v14 com 0 erros e rastreabilidade PDF de 100%
+
+### Requirement: Coleção Arton — Encartes (`PUB-COLECAO-ARTON-ENCARTES`) em Compêndios Hierárquicos
+Todos os artefatos de *Coleção Arton — Encartes* (16 páginas) SHALL residir sob `packs/publicacoes/colecao-arton-encartes/pub-col-arton-*`, incluindo os 4 atores legados revalidados de `Ameacas_T20` (*Shatrur*, *Orc do Rosnado*, *Soldado*, *Guardião*), os 11 preparados alquímicos do *Empório Purpúrea* migrados e deduplicados de `Itens_T20`, diário completo em 8 páginas e 3 tabelas de rolagem.
+
+#### Scenario: Auditoria canônica de Coleção Arton — Encartes
+- **GIVEN** os compêndios `pub-col-arton-*` e as 16 páginas extraídas de `Tormenta_20_JdA_Colecao_Arton_Encartes.pdf`
+- **WHEN** `npm run validate:pub:colecao-arton-encartes`, `npm run ci:quality` e `catalogo-runner.js --material PUB-COLECAO-ARTON-ENCARTES --blind-audit` executam
+- **THEN** 100% dos documentos passam nos DataModels Tormenta20 v13+v14 com 0 erros, 0 cópias residuais em `Ameacas_T20` ou `Itens_T20` e rastreabilidade PDF de 100%
+
+### Requirement: A Lenda de Ghanor — Só Aventuras (`PUB-GHANOR-SO-AVENTURAS`) em Compêndios Hierárquicos
+Todo o conteúdo jogável de *A Lenda de Ghanor — Só Aventuras* (115 páginas) SHALL residir sob `packs/publicacoes/ghanor-so-aventuras/pub-gha-av-*`, cobrindo 22 criaturas/NPCs e 5 perigos complexos em `pub-gha-av-ameacas`, armas/equipamentos/poderes em packs segregados por subtipo, diário completo de 6 capítulos e 3 tabelas de rolagem.
+
+#### Scenario: Auditoria canônica de PUB-GHANOR-SO-AVENTURAS
+- **GIVEN** os compêndios `pub-gha-av-*` e as 115 páginas extraídas de `Tormenta_20_JdA_compativel_A-Lenda-de-Ghanor-So-aventuras.pdf`
+- **WHEN** `npm run validate:pub:ghanor-so-aventuras`, `npm run ci:quality` e `catalogo-runner.js --material PUB-GHANOR-SO-AVENTURAS --blind-audit` executam
+- **THEN** 100% dos documentos passam nos DataModels Tormenta20 v13+v14 com 0 erros e rastreabilidade PDF de 100%
+
+### Requirement: Encartes Mundos dos Deuses (`PUB-ENCARTES-MUNDOS-DOS-DEUSES`) em Compêndios Hierárquicos
+Todo o compêndio planar das 42 páginas de *Encartes Mundos dos Deuses* SHALL residir sob `packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-*`, organizado em `pub-enc-deuses-diarios` (21 páginas para Símbolos Sagrados + 20 Mundos Divinos) e `pub-enc-deuses-tabelas` (`1d20` de mundos divinos).
+
+#### Scenario: Auditoria canônica de Encartes Mundos dos Deuses
+- **GIVEN** os compêndios `pub-enc-deuses-*` e as 42 páginas extraídas de `Tormenta_20_JdA_Encartes_Mundos_dos_Deuses - Digital.pdf`
+- **WHEN** `npm run validate:pub:encartes-mundos-deuses`, `npm run ci:quality` e `catalogo-runner.js --material PUB-ENCARTES-MUNDOS-DOS-DEUSES --blind-audit` executam
+- **THEN** 100% dos documentos passam nos DataModels Tormenta20 v13+v14 com 0 erros e rastreabilidade PDF de 100%

@@ -468,6 +468,74 @@ async function runFidelityAudit() {
       name: 'Capanga de Deenar',
       expectedPowers: ['Cria das Águas', 'Valentão Marinho', 'Dependência de Água'],
       expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'JXiITgEfK6d7L7fw',
+      name: 'Shatrur',
+      expectedCd: 22,
+      expectedPowers: ['Bando do Rosnado', 'Grito de Guerra', 'Escudo Atordoante', 'Estocada Atroz'],
+      expectedResistencias: 'Imunidade a atordoado e cansaço; +2 contra medo e efeitos mentais'
+    },
+    {
+      id: 'arEC9ghmprJ6VMhR',
+      name: 'Orc do Rosnado',
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'lmZnrFbOJLNpTflR',
+      name: 'Soldado',
+      expectedPowers: ['Valentia'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'sjv7gBGpUd8gTlXa',
+      name: 'Guardião',
+      expectedPowers: ['Valentia'],
+      expectedResistencias: 'Nenhuma'
+    },
+    {
+      id: 'ghaAv01Makron070',
+      name: 'Makrônanos, o Dissonante',
+      expectedCd: 24,
+      expectedPowers: ['Campo de Terror Absoluto']
+    },
+    {
+      id: 'ghaAv02Elegas030',
+      name: 'Elegast',
+      expectedCd: 19,
+      expectedPowers: ['Armadura Arcana', 'Bola de Fogo', 'Explosão de Chamas', 'Primor Atlético']
+    },
+    {
+      id: 'ghaAv02ZortWt050',
+      name: 'Zort-Wert',
+      expectedCd: 22,
+      expectedPowers: ['Amedrontar*', 'Armadura Arcana', 'Crânio Voador*', 'Toque Vampírico*']
+    },
+    {
+      id: 'ghaAv03DomUmb060',
+      name: 'Dom Úmbrio Medius IV',
+      expectedCd: 22,
+      expectedPowers: ['Estrategista', 'Condão']
+    },
+    {
+      id: 'ghaAv03Verme1800',
+      name: 'Verme da Areia (Só Aventuras)',
+      expectedCd: 45,
+      expectedPowers: ['Agarrar Aprimorado & Engolir', 'Bote Subterrâneo']
+    },
+    {
+      id: 'ghaAv03Turba0200',
+      name: 'Turba (Só Aventuras)',
+      hasRanged: true,
+      rangedName: '[Bando] Arma Simples (Distância)',
+      expectedPowers: ['Bando']
+    },
+    {
+      id: 'ghaAv03Pelot0300',
+      name: 'Pelotão (Só Aventuras)',
+      hasRanged: true,
+      rangedName: '[Bando] Arma Marcial (Distância)',
+      expectedPowers: ['Bando']
     }
   ];
 

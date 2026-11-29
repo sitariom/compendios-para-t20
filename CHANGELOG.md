@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.4.0 - 2026-11-28
+
+- **Publicações `T20_valido` #2–#5 — Migração Legada, Revalidação e Compêndios Hierárquicos (`104` packs declarados em `module.json`)**:
+  - **`PUB-FAQ-123` — Tormenta 20 FAQ 1.2 (`packs/publicacoes/faq-123/pub-faq-123-*`, `scripts/inject-pub-faq-123.js`, `scripts/validate-pub-faq-123-compliance.js`)**:
+    - Diário completo estruturado com 10 capítulos cobrindo integralmente as 68 páginas de esclarecimentos e erratas do Supremo Tribunal Regreiro, acompanhado de macro interativa de busca rápida (`Buscador Rápido: Dúvidas Frequentes`).
+  - **`PUB-COLECAO-ARTON-ENCARTES` — Coleção Arton: Encartes (`packs/publicacoes/colecao-arton-encartes/pub-col-arton-*`, `scripts/inject-pub-colecao-arton-encartes.js`, `scripts/validate-pub-colecao-arton-encartes-compliance.js`)**:
+    - Migrados e revalidados os **4 atores legados** de `Ameacas_T20/Ameaças de Arton / Encarte` (*Shatrur* ND 6 com *Couro Batido Reforçado* e `Escudo Pesado` restaurado, *Orc do Rosnado* ND —, *Soldado* ND 1, *Guardião* ND 3) com tokens PNG 2MTT distintos em `assets/tokens/` e remoção limpa da pasta vazia em `Ameacas_T20`.
+    - Migrados, revalidados e deduplicados os **11 preparados alquímicos do *Empório Purpúrea*** originalmente dispersos em `Itens_T20/Consumível` (consolidando a duplicata `77CAlj6vSwNj19TQ` em `Vx8uenRWQ1woKlPt`), com `ativacao.custo = 0`, rolagens de PM (`1d4`/`2d4`/`3d4`) e `ActiveEffect`s canônicos (`BaseEffect`), removendo os 12 registros antigos de `Itens_T20`.
+    - Diário compilado de 8 páginas cobrindo integralmente as 16 páginas do PDF (Corte de Shivara, Exército do Reinado, Heráldica, Noite das Máscaras, Triunphus, Shatrur, Empório Purpúrea e Procurados Puristas) e 3 tabelas de rolagem.
+  - **`PUB-GHANOR-SO-AVENTURAS` — A Lenda de Ghanor: Só Aventuras (`packs/publicacoes/ghanor-so-aventuras/pub-gha-av-*`, `scripts/inject-pub-ghanor-so-aventuras.js`, `scripts/validate-pub-ghanor-so-aventuras-compliance.js`)**:
+    - Nova série **`Cenários Compatíveis (T20 JdA)`** em `module.json` com **22 ameaças e NPCs** (de *Alceu* e *Makrônanos* a *Verme da Areia ND 18*, *Turba* e *Pelotão*) dotados de tokens 2MTT PNG distintos e **5 perigos complexos** (`hazard`).
+    - 4 armas especiais (*A Misericórdia de São Bernardo*, *Paradoxo*, *Pactífice*, *Harmonia Marcial*), 5 equipamentos/trajes (*O Sino de Býtovenn*, *Giornea Prieno*, *Zimarra Falsteri*, *Farsetto Mediusano*, *Brunea Banhada a Ouro*), 7 parceiros e *Tatuagens de Marujo*, diário em 6 capítulos (115 páginas) e 3 tabelas de rolagem.
+  - **`PUB-ENCARTES-MUNDOS-DOS-DEUSES` — Encartes Mundos dos Deuses (`packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-*`, `scripts/inject-pub-encartes-mundos-deuses.js`, `scripts/validate-pub-encartes-mundos-deuses-compliance.js`)**:
+    - Diário completo com 21 páginas cobrindo as 42 páginas do encarte (Símbolos Sagrados do Panteão + 20 dossiês dos Mundos Divinos) e tabela `1d20` *Destino Planar*.
+  - **Qualidade & Catálogo Cumulativo (`6.192` artefatos totais, `381` criados pelo agente, `5.811` legado remanescente)**:
+    - Hardening de `scripts/legacy-revalidator.js` (pareamento por `_id + type` e deduplicação de `actor.items`), `openspec validate --specs` (11/11), AVRL convergindo em Iteração #1 (`0` erros), `validate:all` (`0` erros) e DataModels v13+v14 100% aprovados em todas as publicações processadas.
+
 ## v2.3.0 - 2026-11-28
 
 - **Arquitetura de Publicações `T20_valido` & 1ª Publicação: *A Voz das Marés* (`PUB-VOZ-DAS-MARES`, `scripts/legacy-revalidator.js`, `scripts/inject-pub-voz-mares.js`, `scripts/validate-pub-voz-mares-compliance.js`)**:

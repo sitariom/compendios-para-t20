@@ -373,9 +373,15 @@ function revalidateLegacyActor(bundle, overrides = {}) {
   actor.system = sys;
 
   // 6. Normalizar subdocumentos existentes + aplicar overrides/substituições
-  const itemOverridesByName = new Map();
+  const itemOverridesById = new Map();
+  const itemOverridesByKey = new Map();
   for (const rep of (overrides.replaceOrAddItems || [])) {
-    itemOverridesByName.set(String(rep.name).toLowerCase(), rep);
+    if (rep._id) itemOverridesById.set(rep._id, rep);
+    const typeKey = `${String(rep.name).toLowerCase()}::${rep.type || ''}`;
+    itemOverridesByKey.set(typeKey, rep);
+    if (!itemOverridesByKey.has(String(rep.name).toLowerCase())) {
+      itemOverridesByKey.set(String(rep.name).toLowerCase(), rep);
+    }
   }
 
   const normalizedItems = [];
@@ -391,15 +397,21 @@ function revalidateLegacyActor(bundle, overrides = {}) {
     }
   }
 
-  const handledNames = new Set();
+  const handledIds = new Set();
+  const handledTypeKeys = new Set();
   for (const rawItem of (bundle.subDocs || [])) {
     const keyLower = String(rawItem.name || '').toLowerCase();
-    const overrideItem = itemOverridesByName.get(keyLower);
+    const typeKey = `${keyLower}::${rawItem.type || ''}`;
+    const overrideItem = (rawItem._id && itemOverridesById.get(rawItem._id))
+      || itemOverridesByKey.get(typeKey)
+      || (itemOverridesByKey.get(keyLower)?.type === rawItem.type ? itemOverridesByKey.get(keyLower) : null);
+
     let finalItem = overrideItem
-      ? normalizeEmbeddedItem({ ...overrideItem, _id: overrideItem._id || rawItem._id }, actor.type === 'npc')
+      ? normalizeEmbeddedItem({ ...overrideItem, _id: rawItem._id || overrideItem._id }, actor.type === 'npc')
       : normalizeEmbeddedItem(rawItem, actor.type === 'npc');
 
-    handledNames.add(keyLower);
+    handledIds.add(finalItem._id);
+    handledTypeKeys.add(`${String(finalItem.name || '').toLowerCase()}::${finalItem.type || ''}`);
 
     // Preserva/normaliza efeitos do subitem
     const effSources = overrideItem?.rawEffects || legacyEffByItemId.get(rawItem._id) || [];
@@ -415,8 +427,8 @@ function revalidateLegacyActor(bundle, overrides = {}) {
 
   // Adiciona novos subitens declarados em replaceOrAddItems que não existiam no legado
   for (const rep of (overrides.replaceOrAddItems || [])) {
-    const keyLower = String(rep.name || '').toLowerCase();
-    if (handledNames.has(keyLower)) continue;
+    const typeKey = `${String(rep.name || '').toLowerCase()}::${rep.type || ''}`;
+    if ((rep._id && handledIds.has(rep._id)) || handledTypeKeys.has(typeKey)) continue;
     const finalItem = normalizeEmbeddedItem(rep, actor.type === 'npc');
     const effIds = [];
     for (const rawEff of (rep.rawEffects || [])) {
@@ -425,6 +437,8 @@ function revalidateLegacyActor(bundle, overrides = {}) {
       subEffectsOut.push({ itemId: finalItem._id, effect: effDoc });
     }
     finalItem.effects = effIds;
+    handledIds.add(finalItem._id);
+    handledTypeKeys.add(typeKey);
     normalizedItems.push(finalItem);
   }
 
@@ -437,7 +451,16 @@ function revalidateLegacyActor(bundle, overrides = {}) {
     }
   }
 
-  actor.items = normalizedItems.map(i => i._id);
+  // Deduplica por _id para garantir paridade exata com !actors.items! no LevelDB
+  const dedupedItems = [];
+  const seenItemIds = new Set();
+  for (const it of normalizedItems) {
+    if (seenItemIds.has(it._id)) continue;
+    seenItemIds.add(it._id);
+    dedupedItems.push(it);
+  }
+
+  actor.items = dedupedItems.map(i => i._id);
   const actorEffectsOut = (bundle.actorEffects || []).map(eff =>
     normalizeActiveEffect(eff, actor.img, `Actor.${actorId}`)
   );
@@ -445,7 +468,7 @@ function revalidateLegacyActor(bundle, overrides = {}) {
 
   return {
     actor,
-    subDocs: normalizedItems,
+    subDocs: dedupedItems,
     subEffects: subEffectsOut,
     actorEffects: actorEffectsOut
   };

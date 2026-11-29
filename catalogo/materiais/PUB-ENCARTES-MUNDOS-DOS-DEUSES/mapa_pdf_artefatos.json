@@ -1,0 +1,62 @@
+{
+  "material_id": "PUB-ENCARTES-MUNDOS-DOS-DEUSES",
+  "cobertura_pdf": "100% (2/2)",
+  "gerado_em": "2026-11-28T21:48:30.168Z",
+  "artefatos": [
+    {
+      "artefato_id": "journalentry:pub-encartes-mundos-dos-deuses:pubEncDeusesJrn1",
+      "nome": "Mundos dos Deuses — O Panteão e os 20 Reinos Divinos",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-enc-deuses-diarios.JournalEntry.pubEncDeusesJrn1",
+      "pack_destino_hierarquico": "pub-enc-deuses-diarios",
+      "paginas_pdf": [
+        4,
+        6,
+        12,
+        16,
+        22,
+        26,
+        34,
+        36,
+        38,
+        42
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:pub-encartes-mundos-dos-deuses:pubEncDeusesTab1",
+      "nome": "Destino Planar — Os 20 Mundos Divinos do Panteão",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-enc-deuses-tabelas.RollTable.pubEncDeusesTab1",
+      "pack_destino_hierarquico": "pub-enc-deuses-tabelas",
+      "paginas_pdf": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        26,
+        32,
+        40,
+        42
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    }
+  ]
+}
