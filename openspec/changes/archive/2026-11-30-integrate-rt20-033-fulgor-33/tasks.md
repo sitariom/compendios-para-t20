@@ -3,7 +3,7 @@
 ## Fase 1 — Especificação e Ativos Visuais
 - [x] 1.1 Extrair integralmente `RT20-33.pdf` (23 páginas) em `catalogo/materiais/RT20-033/extracao.json`.
 - [x] 1.2 Produzir `catalogo/materiais/RT20-033/digest.md` com rastreabilidade por página (statblocks verbatim, tabelas de perícia, bênçãos, visões, lacunas).
-- [ ] 1.3 Selecionar tokens 2-Minute Tabletop definitivos para `Probo` e `Klunc, o Bárbaro` e registrar a substituição provisória em `pendencias.md` (bloqueado por arte: nenhum placeholder é aceito).
+- [x] 1.3 Tokens 2-Minute Tabletop selecionados por semântica: `Probo` → `defensor-rochoso-desperto` (construct de pedra com runas), `Klunc` → `gaardak` (brutamontes com peles, após comparar candidatos do acervo); arte definitiva e substituições documentadas em `pendencias.md`.
 - [x] 1.4 Validar `openspec validate integrate-rt20-033-fulgor-33 --strict` e atualizar `openspec/specs/fulgor-dos-deuses-campaign/spec.md`.
 
 ## Fase 2 — Infraestrutura Hierárquica & Injeção Canônica
@@ -22,4 +22,4 @@
 - [x] 4.1 `CHANGELOG.md` com a versão 2.5.0 (RT20-033).
 - [x] 4.2 Delta de spec em `openspec/specs/fulgor-dos-deuses-campaign` (requisito da Edição 33 com 2 criaturas, 5 perigos, 1 tabela, 1 macro e ausência de packs de itens).
 - [x] 4.3 `openspec validate --specs` com 0 falhas e decisão persistida (Engram/Hindsight).
-- [ ] 4.4 Release `v2.5.0` (commit, PR, tag) — depende de autorização explícita.
+- [x] 4.4 Release `v2.5.0` publicada (commit `960cf4f`, tag `v2.5.0`, workflow Release Creation OK, `module.json`+`module.zip` no Release) e Playwright ao vivo **APROVADO (16 amostras)** no mundo `teste-compendios-para-t20` do servidor `lipesrpg.com.br`.
