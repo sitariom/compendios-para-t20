@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.6.0 - em preparação
+
+- **Edições 21 a 24 de Fúlgor dos Deuses migradas do legado manual para packs hierárquicos**: `RT20-021` (A Cripta de Keenn), `RT20-022`, `RT20-023` (Glória à Humanidade) e `RT20-024`. `module.json` passou de 108 para **126 packs** (18 novos: `rt20-02N-{ameacas,diarios,tabelas,macros}` em todas e `poderes` nas edições 22 e 24). Cada edição foi extraída do PDF (`100%` de rastreabilidade), digerida com página de origem, injetada por script próprio e validada por validador próprio:
+  - `RT20-021`: 5 criaturas (Gorlogg do Rancor, Cicatriz de Keenn, Guardião das Cinzas, Protetor de Keenn, Protetor Fullgori) + 2 perigos complexos (Runas Protetoras ND 1, Renascer Dourado ND 9), diário de 7 páginas, 2 tabelas, 1 macro — **750 checagens / 0 erros**.
+  - `RT20-022`: Slark, Slark Fullgori, Avatar da Promessa + 2 perigos (Golem Caído ND 2, Fuga das Minas), 3 tabelas, macro e a parceira **Miriane de Thyatis** — **549 / 0**.
+  - `RT20-023`: 6 criaturas (Carvarel Enfraquecido, Carvarel Fullgori, Cultista/Espião/Acólito da Pureza Divina, Ídolo Fullgori) + Ritual Purista (ND 4) e Gema da Purificação, 2 tabelas, macro — **908 / 0**.
+  - `RT20-024`: Emissária Deturpada, Zumbis Fullgori, Criança do Solo Mudo + 6 perigos, 4 tabelas (1d6/1d8/1d4/1d6), 6 itens (2 parceiros + 4 benefícios), macro — **901 / 0**.
+- **Legado manual eliminado**: os **16 atores soltos** da pasta `Fullgor dos Deuses` em `Ameacas_T20` foram substituídos pelas fichas canônicas das quatro edições e removidos do pack base (97 subdocumentos + 15 efeitos órfãos), com backup íntegro em `catalogo/materiais/_legado-fullgor-pre25/backup-atores-legado.json` e mapa `ator → edição`. `LEGADO-RT20-FULLGOR-PRE25` deixou de existir em `catalogo/catalogo.json`.
+- **Ajustes de fidelidade e pipeline**:
+  - `detalhes.equipamento` do Avatar da Promessa alinhado ao canônico `MONITORED_EQUIPAMENTOS` (`Promessa das Cinzas`, sem o ponto final da frase do PDF).
+  - Ícone quebrado `poderes/ameacas/ataque-corte.webp` (Arma da Ira, RT20-021) trocado por um path verificado do sistema.
+  - Validador de RT20-021 passa a aceitar o preenchimento canônico do AVRL para ficha **sem** linha de resistências (`Nenhuma`), em vez de exigir string vazia.
+- **Validação executada**: `audit` **100% de integridade (126 packs)** · `validate:fidelity` **3188/0** · `validate:conformance` **613/0** · `avrl` **convergência na iteração #1** · `validate:fullgor21|22|23|24` **0 erros** · `catalogo-runner --blind-audit` **11/11, 11/11, 12/12 e 21/21 validados, 0 bloqueados**.
+
 ## v2.5.0 - 2026-11-30
 
 - **Revista Tormenta 20 #33 — Fúlgor dos Deuses: Visita à Memória (`RT20-033`, `scripts/inject-fullgor33.js`, `scripts/validate-fullgor33-compliance.js`)**:

@@ -1,0 +1,249 @@
+{
+  "material_id": "RT20-033",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.4.3",
+    "confirmedDialog": false,
+    "versionAfter": "2.5.0",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.5.0",
+    "packsCount": 108,
+    "packFoldersCount": 32
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-11-30T19:27:28.534Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "checks": [
+    {
+      "id": "actor:rt20-033:fld33BatalhasHis",
+      "nome": "Batalhas Históricas (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33BatalhasHis.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-033:fld33CartorioCom",
+      "nome": "O Cartório da Compreensão (Desafio Social, sem ND)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33CartorioCom.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-033:fld33KluncBarbar",
+      "nome": "Klunc, o Bárbaro",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33KluncBarbar.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-033:fld33ProboPatrul",
+      "nome": "Probo",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33ProboPatrul.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-033:fld33RuinaLembra",
+      "nome": "A Ruína que Lembra (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33RuinaLembra.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-033:fld33SelvaDePedr",
+      "nome": "Selva de Pedra (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33SelvaDePedr.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-033:fld33TomosInfini",
+      "nome": "Tomos Infinitos (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33TomosInfini.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "journalentry:rt20-033:fld33DiarioVisit",
+      "nome": "Fúlgor dos Deuses — Edição 33: Visita à Memória",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\JournalEntry_fld33DiarioVisit.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "rolltable:rt20-033:fld33TabVisaoTom",
+      "nome": "Visões do Tomo da Memória (Edição 33)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\RollTable_fld33TabVisaoTom.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "macro:rt20-033:fld33MacroVisita",
+      "nome": "Visita à Memória — Perigos & Visões (Edição 33)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Macro_fld33MacroVisita.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "9datoVGzI4P4y4pv",
+      "nome": "Klunc mais Klunc (Klunc, o Bárbaro)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Item_9datoVGzI4P4y4pv.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "HKMpN9sWOaQsTtSO",
+      "nome": "Ler seus Direitos (Probo)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Item_HKMpN9sWOaQsTtSO.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "JMzw4yWBH41CwW4W",
+      "nome": "Dissipar Magia (Probo)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Item_JMzw4yWBH41CwW4W.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "RmiDUP8MaXschcFa",
+      "nome": "Disfarce Ilusório (Probo)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Item_RmiDUP8MaXschcFa.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "S2yTV2yGr8wtBp4y",
+      "nome": "Silêncio (Probo)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Item_S2yTV2yGr8wtBp4y.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "ulVVgZ0sBN9KCm4Y",
+      "nome": "Imobilizar (Probo)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Item_ulVVgZ0sBN9KCm4Y.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    }
+  ]
+}

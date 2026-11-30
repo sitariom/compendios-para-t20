@@ -529,6 +529,10 @@ const STRICT_ACTOR_IDS = new Set([
   'fld30ElanorLumVA', 'fld30DaliriaMara', 'fld30DevotoMarah', 'fld30CoralBranco', // Ed. 30
   'fld31IscoFullgor', 'fld31JardineiroD', 'fld31LisandraDet', // Ed. 31
   'fld32TurbaEnfure', 'fld32VigiaDevolu', 'fld32LysenneEuch', 'fld32EucharionFu', // Ed. 32
+  'fld021GorloggRan', 'fld021CicatrizKe', 'fld021GuardiaoCi', 'fld021ProtetorKe', 'fld021ProtetorFu', // Ed. 21
+  'fld022SlarkMedio', 'fld022SlarkFullg', 'fld022AvatarProm', // Ed. 22
+  'fld023CarvEnfraq', 'fld023CarvFullgo', 'fld023CultPurist', 'fld023EspiPurist', 'fld023AcolPurist', 'fld023IdoloFullg', // Ed. 23
+  'fld24EmissariaDe', 'fld24ZumbisFullg', 'fld24CriancaSolo', // Ed. 24
   'fld33ProboPatrul', 'fld33KluncBarbar' // Ed. 33
 ]);
 

@@ -1,12 +1,12 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-11-30T18:12:17.009Z`
+> Atualizado em: `2026-11-30T20:33:40.806Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 6202 (**391** processados pelo agente em compêndios hierárquicos; **5811** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 6241 (**446** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
-- **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 69
-- **Fontes Descobertas a Processar (`REGISTRADO`):** 140 (**21** em `T20_valido`; **119** revistas)
+- **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
+- **Fontes Descobertas a Processar (`REGISTRADO`):** 136 (**21** em `T20_valido`; **115** revistas)
 
 ## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)
 | ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |
@@ -23,6 +23,10 @@
 | `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
 | `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | 27 | 16 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 15 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `RT20-021` | Fúlgor dos Deuses — Edição 21 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 21 | 7 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `RT20-022` | Fúlgor dos Deuses — Edição 22 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 22 | 5 | 1 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `RT20-023` | Fúlgor dos Deuses — Edição 23 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 23 | 8 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `RT20-024` | Fúlgor dos Deuses — Edição 24 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 24 | 9 | 6 | 0 | 1 | 4 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
 | `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 7 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-026` | Fúlgor dos Deuses — Edição 26: Forja da Vingança | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 26 | 6 | 17 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-027` | Fúlgor dos Deuses — Edição 27: Dia e Noite | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 27 | 6 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -31,7 +35,7 @@
 | `RT20-030` | Fúlgor dos Deuses — Edição 30: Guerra e Paz | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 30 | 7 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-031` | Fúlgor dos Deuses — Edição 31: Pecados do Pai | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 31 | 8 | 3 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-032` | Fúlgor dos Deuses — Edição 32: Como um Deus | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 32 | 6 | 4 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `RT20-033` | Fúlgor dos Deuses — Edição 33: Visita à Memória | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 33 | 7 | 0 | 0 | 1 | 1 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `RT20-033` | Fúlgor dos Deuses — Edição 33: Visita à Memória | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 33 | 7 | 0 | 0 | 1 | 1 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 
 ## 2. Acervo Legado Manual (Catalogado Retroativamente — Preservado nos Packs Base)
 | ID | Coleção / Publicação | Atores | Itens | Magias | Diários | Tabelas | Macros | Playlists | Status |
@@ -97,7 +101,6 @@
 | `LEGADO-PODERES-IDADE` | Legado Manual — Poderes idade | 0 | 1 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-RACAS` | Legado Manual — Raças | 0 | 33 | 1 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-RAIZ` | Legado Manual — (raiz) | 0 | 0 | 0 | 1 | 1 | 0 | 4 | `LEGADO_MANUAL` |
-| `LEGADO-RT20-FULLGOR-PRE25` | Revista Tormenta 20 — Fúlgor dos Deuses (#21–#24 Legado Manual) | 16 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-SO-AVENTURAS-T20` | Legado Manual — Só Aventuras T20 | 80 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-TABELAS-DE-TESOUROS` | Legado Manual — Tabelas de Tesouros | 0 | 0 | 0 | 0 | 68 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-TABELAS-T20` | Legado Manual — Tabelas T20 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | `LEGADO_MANUAL` |
@@ -197,4 +200,4 @@
 | `DB-0170` | Dragão Brasil #170 | Dragão Brasil → Edição 170 | `REGISTRADO` |
 | `DB-0171` | Dragão Brasil #171 | Dragão Brasil → Edição 171 | `REGISTRADO` |
 
-_... e mais 59 edições da Dragão Brasil em `catalogo/catalogo.json`._
+_... e mais 55 edições da Dragão Brasil em `catalogo/catalogo.json`._

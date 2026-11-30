@@ -24,7 +24,7 @@
     "validate:pub:ghanor-so-aventuras": "node scripts/validate-pub-ghanor-so-aventuras-compliance.js",
     "validate:pub:encartes-mundos-deuses": "node scripts/validate-pub-encartes-mundos-deuses-compliance.js",
     "validate:fidelity": "node scripts/validate-threat-sheet-fidelity.js",
-    "validate:all": "npm run audit && npm run validate:fidelity && npm run validate:pub:encartes-mundos-deuses && npm run validate:pub:ghanor-so-aventuras && npm run validate:pub:colecao-arton-encartes && npm run validate:pub:faq-123 && npm run validate:pub:voz-mares && npm run validate:fullgor33 && npm run validate:fullgor33 && npm run validate:fullgor32 && npm run validate:fullgor31 && npm run validate:fullgor30 && npm run validate:fullgor29 && npm run validate:fullgor28 && npm run validate:fullgor27 && npm run validate:fullgor26 && npm run validate:db232 && npm run validate:db231 && npm run validate:conformance",
+    "validate:all": "npm run audit && npm run validate:fidelity && npm run validate:pub:encartes-mundos-deuses && npm run validate:pub:ghanor-so-aventuras && npm run validate:pub:colecao-arton-encartes && npm run validate:pub:faq-123 && npm run validate:pub:voz-mares && npm run validate:fullgor24 && npm run validate:fullgor23 && npm run validate:fullgor22 && npm run validate:fullgor21 && npm run validate:fullgor33 && npm run validate:fullgor33 && npm run validate:fullgor32 && npm run validate:fullgor31 && npm run validate:fullgor30 && npm run validate:fullgor29 && npm run validate:fullgor28 && npm run validate:fullgor27 && npm run validate:fullgor26 && npm run validate:db232 && npm run validate:db231 && npm run validate:conformance",
     "avrl": "node scripts/avrl-runner.js",
     "inject:fullgor33": "node scripts/inject-fullgor33.js",
     "ci:quality": "npm run avrl && npm run validate:all",
@@ -44,7 +44,15 @@
     "spells:index": "node scripts/spell-library.js --refresh",
     "audit:churn": "node scripts/audit-pack-churn.js",
     "diff:pack": "node scripts/diff-pack-content.js",
-    "biography:normalize": "node scripts/normalize-biographies-from-pdf.js"
+    "biography:normalize": "node scripts/normalize-biographies-from-pdf.js",
+    "inject:fullgor21": "node scripts/inject-fullgor21.js",
+    "validate:fullgor21": "node scripts/validate-fullgor21-compliance.js",
+    "inject:fullgor22": "node scripts/inject-fullgor22.js",
+    "validate:fullgor22": "node scripts/validate-fullgor22-compliance.js",
+    "inject:fullgor23": "node scripts/inject-fullgor23.js",
+    "validate:fullgor23": "node scripts/validate-fullgor23-compliance.js",
+    "inject:fullgor24": "node scripts/inject-fullgor24.js",
+    "validate:fullgor24": "node scripts/validate-fullgor24-compliance.js"
   },
   "repository": {
     "type": "git",
