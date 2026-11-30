@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.4.4 - em preparação
+
+- **Playwright passa a validar itens embutidos nas fichas (`scripts/validate-foundry-playwright.js`)**:
+  - O plano de amostragem abria **todos os atores** mas apenas **um item por subtipo de pack** — as 8 magias de `PUB-GHANOR-SO-AVENTURAS` (itens embutidos em *Elegast* e *Zort-Wert*, chaves `!actors.items!`) **nunca eram abertas** no Foundry. Foi por essa fenda que passaram o campo de CD errado e as citações inventadas da v2.4.2.
+  - `embeddedSamplesFromPacks()` lê os packs da publicação e acrescenta à amostra **todas as magias** e **um poder por ator**. Ghanor passou de **32 para 60 amostras** (27 atores + 8 magias + 21 poderes + 1 arma + 1 equipamento + 1 diário + 1 tabela).
+  - Reexecução: **APROVADO em 60 amostras**, 0 erros de console/página/network/UI, todas as 8 magias renderizadas sem imagem quebrada.
+
 ## v2.4.3 - 2026-11-30
 
 - **Resistência de magia canônica e citações ancoradas na fonte (`scripts/create-entry.js`, `scripts/inject-pub-ghanor-so-aventuras.js`, `scripts/normalize-biographies-from-pdf.js`, `scripts/validate-spec-conformance.js`)**:

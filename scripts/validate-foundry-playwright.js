@@ -89,7 +89,72 @@ async function launchChromium(pw, headless = true) {
   }
 }
 
-function buildSamplePlan(materialId, artefatos) {
+/**
+ * Itens EMBUTIDOS em atores (chaves `!actors.items!<actorId>.<itemId>`) dos packs da
+ * publicação. Eles não são artefatos de `catalogo/artefatos.json`, mas é neles que
+ * moram as magias e os poderes das fichas — a classe de defeito que passou batida no
+ * Playwright até a v2.4.3. Amostra os subtipos pedidos de cada ator amostrado.
+ */
+async function embeddedSamplesFromPacks(actorSamples, subtipos = ['magia', 'poder']) {
+  const { ClassicLevel } = require('classic-level');
+  const colecoes = new Map();
+  for (const ator of actorSamples) {
+    const parts = String(ator.uuid || '').split('.');
+    if (parts.length >= 3 && parts[0] === 'Compendium') colecoes.set(`${parts[1]}.${parts[2]}`, true);
+  }
+  if (!colecoes.size) return [];
+
+  const mod = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'module.json'), 'utf8'));
+  const atoresPorId = new Map(actorSamples.map((a) => [String(a._id || String(a.uuid).split('.').pop()), a]));
+  const extras = [];
+
+  for (const packDef of mod.packs) {
+    if (!colecoes.has(`compendios-para-t20.${packDef.name}`)) continue;
+    const packPath = path.join(ROOT_DIR, packDef.path);
+    if (!fs.existsSync(packPath)) continue;
+    const db = new ClassicLevel(packPath, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
+    await db.open();
+    const porAtor = [];
+    for await (const [key, value] of db.iterator()) {
+      if (!key.startsWith('!actors.items!')) continue;
+      let doc;
+      try {
+        doc = JSON.parse(value);
+      } catch {
+        continue;
+      }
+      if (!subtipos.includes(doc.type)) continue;
+      const actorId = key.split('!')[2].split('.')[0];
+      const ator = atoresPorId.get(actorId);
+      if (!ator) continue;
+      porAtor.push({
+        id: doc._id,
+        _id: doc._id,
+        nome: `${doc.name} (${ator.nome})`,
+        tipo: 'Item',
+        subtipo: doc.type,
+        material_id: ator.material_id,
+        uuid: `${ator.uuid}.Item.${doc._id}`,
+      });
+    }
+    await db.close();
+    // Magias: todas (é o subtipo que carrega os campos de CD/resistência).
+    // Demais subtipos: uma por ator basta para provar que a ficha abre e renderiza.
+    const vistos = new Set();
+    for (const item of porAtor) {
+      const atorId = item.uuid.split('.Actor.')[1].split('.')[0];
+      const chave = `${atorId}:${item.subtipo}`;
+      if (item.subtipo !== 'magia') {
+        if (vistos.has(chave)) continue;
+        vistos.add(chave);
+      }
+      extras.push(item);
+    }
+  }
+  return extras;
+}
+
+function buildSamplePlan(materialId, artefatos, extras = []) {
   const mats = artefatos.filter(a => a.material_id === materialId);
   const samples = [];
   const seenSubtypes = new Set();
@@ -106,6 +171,12 @@ function buildSamplePlan(materialId, artefatos) {
       seenSubtypes.add(key);
       samples.push(a);
     }
+  }
+  const jaIncluidos = new Set(samples.map((s) => s.uuid));
+  for (const extra of extras) {
+    if (jaIncluidos.has(extra.uuid)) continue;
+    jaIncluidos.add(extra.uuid);
+    samples.push(extra);
   }
   return samples;
 }
@@ -482,7 +553,10 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
     throw new Error(`Material "${materialId}" não encontrado em catalogo/catalogo.json.`);
   }
 
-  const samples = buildSamplePlan(materialId, artefatos);
+  const baseSamples = buildSamplePlan(materialId, artefatos);
+  // Inclui itens EMBUTIDOS (magias/poderes das fichas) — antes ficavam fora da amostra.
+  const extras = await embeddedSamplesFromPacks(baseSamples.filter((s) => s.tipo === 'Actor'));
+  const samples = buildSamplePlan(materialId, artefatos, extras);
   const evidenciasDir = path.join(CATALOGO_DIR, 'materiais', materialId, 'playwright-evidencias');
   fs.mkdirSync(evidenciasDir, { recursive: true });
   const reportPath = path.join(evidenciasDir, 'report.json');
@@ -680,7 +754,9 @@ async function runPlaywrightValidation(options = {}) {
 
     if (options.planOnly) {
       for (const id of targetIds) {
-        const samples = buildSamplePlan(id, artefatos);
+        const base = buildSamplePlan(id, artefatos);
+        const extras = await embeddedSamplesFromPacks(base.filter((s) => s.tipo === 'Actor'));
+        const samples = buildSamplePlan(id, artefatos, extras);
         const evidenciasDir = path.join(CATALOGO_DIR, 'materiais', id, 'playwright-evidencias');
         fs.mkdirSync(evidenciasDir, { recursive: true });
         const reportPath = path.join(evidenciasDir, 'report.json');
