@@ -1385,15 +1385,18 @@ function buildSpellItem({
   if (resistenciaPericia) resObj.pericia = resistenciaPericia;
   if (resistenciaAtributo) resObj.atributo = resistenciaAtributo;
   if (typeof resistencia === 'string' && resistencia.trim() !== '') {
+    // `resistencia.txt` é a AÇÃO DE RESISTÊNCIA em texto livre (ex.: "Fortitude
+    // reduz à metade"). O atributo NÃO pode ser inferido do nome da resistência:
+    // em Tormenta20 `resistencia.atributo` é o atributo de CONJURAÇÃO do lançador
+    // (define a CD), nunca o atributo da criatura que resiste. Ver
+    // openspec/specs/items-specification.
     resObj.txt = resistencia;
-    const low = resistencia.toLowerCase();
-    if (!resObj.pericia) {
-      if (low.includes('vontade') || low.includes('von')) { resObj.pericia = 'vont'; resObj.atributo = 'sab'; }
-      else if (low.includes('fortitude') || low.includes('fort')) { resObj.pericia = 'fort'; resObj.atributo = 'con'; }
-      else if (low.includes('reflexo') || low.includes('ref')) { resObj.pericia = 'refl'; resObj.atributo = 'des'; }
-    }
   } else if (resistencia && typeof resistencia === 'object') {
     resObj = { ...resObj, ...resistencia };
+  }
+  if (!resObj.atributo) {
+    if (finalTipo === 'arc') resObj.atributo = 'int';
+    else if (finalTipo === 'div') resObj.atributo = 'sab';
   }
 
   const rawRolls = [...(Array.isArray(rolls) ? rolls : [])];
@@ -1502,8 +1505,8 @@ function buildCanonicalBiography({
   citacao,
   citacaoAutor = '',
   observador,
-  observadorAutor = 'Grunk Ferroforja',
-  observadorCargo = 'Goblin Escriba',
+  observadorAutor = '',
+  observadorCargo = '',
   descricao = '',
   fonte = '',
   destaque = '#800000'
@@ -1513,6 +1516,12 @@ function buildCanonicalBiography({
   if (!observador) throw new Error(`buildCanonicalBiography: "observador" é obrigatório (${nome}).`);
 
   const autorCitacao = citacaoAutor || nome;
+  const autorObservador = [observadorAutor, observadorCargo].filter(Boolean).join(', ');
+  if (!autorObservador) {
+    throw new Error(
+      `buildCanonicalBiography: "observadorAutor" é obrigatório (${nome}) — atribua a citação a uma fonte/persona que exista no material de origem.`
+    );
+  }
   const bloco = (cor, texto, autor) => (
     '<blockquote style="background-color:#f0f0f0;border-left:5px solid ' + cor +
     ';padding:10px;margin-bottom:20px;font-style:italic">"' + texto +
@@ -1529,7 +1538,7 @@ function buildCanonicalBiography({
 
   return [
     bloco('#800000', citacao, autorCitacao),
-    bloco('#006400', observador, `${observadorAutor}, ${observadorCargo}`),
+    bloco('#006400', observador, autorObservador),
     paragrafo,
     rodape
   ].filter(Boolean).join('');

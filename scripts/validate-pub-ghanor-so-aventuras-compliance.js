@@ -57,11 +57,37 @@ async function run() {
           assert(['arc', 'div', 'uni'].includes(String(sub.system?.tipo)), `${doc.name} -> ${sub.name} tradição válida`);
           assert(['abj', 'adv', 'con', 'enc', 'evo', 'ilu', 'nec', 'tra'].includes(String(sub.system?.escola)), `${doc.name} -> ${sub.name} escola válida`);
           assert(Boolean(String(sub.system?.description?.value || '').trim()), `${doc.name} -> ${sub.name} descrição preenchida`);
+          // Convenção canônica de resistência: `atributo` é o atributo de conjuração
+          // (nunca o da criatura que resiste) e o texto não repete a CD do ator.
+          const res = sub.system?.resistencia || {};
+          assert(!res.pericia, `${doc.name} -> ${sub.name} resistencia.pericia vazia (recebido "${res.pericia}")`);
+          assert(['int', 'sab', 'car'].includes(String(res.atributo)), `${doc.name} -> ${sub.name} resistencia.atributo de conjuração (recebido "${res.atributo}")`);
+          assert(!/CD\s*\d/i.test(String(res.txt || '')), `${doc.name} -> ${sub.name} resistencia.txt sem CD`);
+          assert(!/CD\s*\d/i.test(String(sub.system?.description?.value || '')), `${doc.name} -> ${sub.name} descrição sem CD (a CD é do ator)`);
         }
       }
-      // Biografia canônica (dupla citação + rodapé Fonte)
+      // Biografia canônica (dupla citação + rodapé Fonte) com atribuição honesta:
+      // nenhuma persona que não exista no material pode assinar a citação.
       const bio = String(doc.system?.detalhes?.biography?.value || '');
       assert(bio.includes('#800000') && bio.includes('#006400') && bio.includes('Arial') && bio.includes('Fonte:'), `${doc.name} biografia canônica (dupla citação + Fonte)`);
+      const autoreBio = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
+        const partes = m[1].split(/<br\s*\/?>/i);
+        return String(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
+      });
+      for (const autor of autoreBio) {
+        const base = autor.replace(/,\s*pp?\.\s*[\d\s-]+$/i, '').trim();
+        assert(
+          /^A Lenda de Ghanor/.test(base) || /^Ficha canônica/.test(base) || /^Zort-Wert$/.test(base) || /^Elegast$/.test(base),
+          `${doc.name} atribuição de citação com lastro no material (recebido "${autor}")`
+        );
+      }
+      // CD de conjuração: o PDF declara CD para Elegast (19) e Zort-Wert (22) na linha
+      // "Magias ... (CD nn". As demais CDs cobrem habilidades do statblock e são
+      // auditadas por validate-threat-sheet-fidelity.
+      if (doc.name === 'Elegast' || doc.name === 'Zort-Wert') {
+        const cdEsperada = doc.name === 'Elegast' ? 19 : 22;
+        assert(Number(doc.system?.attributes?.cd ?? 0) >= cdEsperada, `${doc.name} attributes.cd >= ${cdEsperada} (PDF)`);
+      }
     } else if (doc.type === 'hazard') {
       hazardCount++;
       assert(Boolean(doc.system?.detalhes?.goal && doc.system?.detalhes?.actions), `${doc.name} goal/actions presentes`);

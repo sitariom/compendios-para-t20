@@ -30,6 +30,8 @@ const VALID_POWER_TYPES = new Set(['ability', 'classe', 'concedido', 'geral', 'o
 const VALID_SPELL_TIPO = new Set(['arc', 'div', 'uni']);
 const VALID_SPELL_ESCOLA = new Set(['abj', 'adv', 'con', 'enc', 'evo', 'ilu', 'nec', 'tra']);
 const VALID_EXECUCAO = new Set(['passive', 'action', 'move', 'full', 'reaction', 'free', 'minute', 'hour', 'day', 'special']);
+/** Atributos de conjuração aceitos em `magia.resistencia.atributo` (CD do lançador). */
+const VALID_CASTER_ATTRS = new Set(['int', 'sab', 'car']);
 
 let checks = 0;
 let errors = 0;
@@ -126,6 +128,39 @@ function checkItemClassification(material, packName, item) {
       const rolls = Array.isArray(sys.rolls) ? sys.rolls.filter((r) => r.type === 'dano' || r.type === 'ataque') : [];
       if (!rolls.length) fail(material, `${packName} → ${item.name}`, `magia cita "${dice[0]}" de dano na descrição mas não tem rolls[]`);
     }
+
+    // Gate A2 — convenção canônica de system.resistencia
+    // `atributo` é o atributo de CONJURAÇÃO (define a CD); a resistência do alvo
+    // mora em `txt`/`pericia` e nunca carrega o número da CD (que é do ator).
+    const res = sys.resistencia || {};
+    ok();
+    if (res.pericia) {
+      fail(material, `${packName} → ${item.name}`, `magia.resistencia.pericia deve ser vazio (é a resistência do alvo, não a perícia usada); recebido "${res.pericia}"`);
+    }
+    ok();
+    if (!VALID_CASTER_ATTRS.has(String(res.atributo || ''))) {
+      fail(material, `${packName} → ${item.name}`, `magia.resistencia.atributo deve ser o atributo de conjuração (${[...VALID_CASTER_ATTRS].join('|')}); recebido "${res.atributo}"`);
+    }
+    ok();
+    if (/CD\s*\d/i.test(String(res.txt || ''))) {
+      fail(material, `${packName} → ${item.name}`, `magia.resistencia.txt não pode citar a CD (${res.txt}) — a CD pertence ao ator (attributes.cd)`);
+    }
+    ok();
+    if (/CD\s*\d/i.test(desc)) {
+      fail(material, `${packName} → ${item.name}`, 'magia.system.description.value não pode citar a CD — o valor exibido na ficha é o atributo do ator');
+    }
+    const canonicaMagia = findSpell(item.name);
+    if (canonicaMagia) {
+      ok();
+      const canonico = String(canonicaMagia.resistencia?.txt || '');
+      if (String(res.txt || '') !== canonico) {
+        fail(
+          material,
+          `${packName} → ${item.name}`,
+          `magia.resistencia.txt divergente do sistema: esperado ${JSON.stringify(canonico)}, recebido ${JSON.stringify(res.txt || '')}`
+        );
+      }
+    }
   }
 }
 
@@ -140,7 +175,7 @@ const BIO_MARKERS = [
   { needle: 'Fonte:', label: 'rodapé Fonte:' }
 ];
 
-function checkBiography(material, actor) {
+function checkBiography(material, actor, extraction = null) {
   if (actor.type !== 'npc') return;
   const bio = String(actor.system?.detalhes?.biography?.value || '');
   for (const marker of BIO_MARKERS) {
@@ -148,6 +183,105 @@ function checkBiography(material, actor) {
     if (!bio.includes(marker.needle)) {
       fail(material, `ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
     }
+  }
+  if (!extraction) return;
+
+  // Gate B2 — citação VERBATIM da fonte e atribuição honesta.
+  // Cobre o caso real: biografias com citação inventada atribuída a uma persona
+  // que não existe no material de origem.
+  const pdf = pdfNormalizado(material);
+  const blocos = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
+    // Estrutura canônica: "texto"<br /><span>— Autor</span>
+    const partes = m[1].split(/<br\s*\/?>/i);
+    const corpo = (partes[0] || '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/^["“”\s]+|["“”\s]+$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const autor = String(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
+    return { corpo, autor };
+  });
+
+  for (const bloco of blocos) {
+    ok();
+    if (bloco.corpo && !pdf.includes(normDoc(bloco.corpo))) {
+      fail(material, `ator ${actor.name}`, `citação de biografia não é verbatim do PDF: "${bloco.corpo.slice(0, 70)}…"`);
+    }
+    ok();
+    if (!autorAutorizado(bloco.autor, pdf)) {
+      fail(
+        material,
+        `ator ${actor.name}`,
+        `atribuição de citação sem lastro no material: "${bloco.autor}" — use um personagem que exista na fonte, a própria publicação ou a ficha canônica`
+      );
+    }
+  }
+}
+
+/** Normalização tolerante a artefatos do PDF (hifenização de justificação). */
+function normDoc(value) {
+  return String(value ?? '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/([a-z])\s*-\s+([a-z])/g, '$1$2')
+    .replace(/[^a-z0-9 ]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const pdfCache = new Map();
+function pdfNormalizado(materialId) {
+  if (pdfCache.has(materialId)) return pdfCache.get(materialId);
+  const ext = loadExtraction(materialId);
+  const texto = ext && Array.isArray(ext.paginas) ? ext.paginas.map((p) => p.texto || '').join(' ') : '';
+  const normalizado = normDoc(texto);
+  pdfCache.set(materialId, normalizado);
+  return normalizado;
+}
+
+const AUTORES_DE_FONTE = [/^a lenda de ghanor\b/, /^ficha canonica\b/, /^a voz das mares\b/, /^colecao arton\b/];
+
+/** Atribuição aceitável: personagem/ser que aparece na fonte, ou a própria publicação. */
+function autorAutorizado(autor, pdf) {
+  const base = String(autor || '')
+    .replace(/,\s*pp?\.\s*[\d\s-]+$/i, '')
+    .replace(/,\s*\d{4}$/, '')
+    .trim();
+  if (!base) return false;
+  const baseNorm = normDoc(base);
+  if (AUTORES_DE_FONTE.some((re) => re.test(baseNorm))) return true;
+  return pdf.includes(baseNorm);
+}
+
+/**
+ * Gate C2 — CD de conjuração declarada no PDF.
+ * Só é verificável quando o livro traz a linha "Magias <nome> lança magias ... (CD nn":
+ * nesse caso `attributes.cd` deve ser >= a CD declarada para magias (a linha pode
+ * indicar uma CD maior para necromancia). Sem essa linha o gate não opina — a CD da
+ * ficha também cobre habilidades do statblock e não é derivável do texto.
+ */
+function checkCastingDc(material, actor) {
+  if (actor.type !== 'npc') return;
+  const atual = Number(actor.system?.attributes?.cd ?? 0);
+  const pdf = pdfNormalizado(material);
+  const nomeCompleto = normDoc(actor.name).replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  const candidatos = [nomeCompleto, nomeCompleto.split(' ')[0]].filter(Boolean);
+  let idx = -1;
+  for (const candidato of candidatos) {
+    const pos = pdf.indexOf(`${candidato} lanca magias`);
+    if (pos >= 0) {
+      idx = pos;
+      break;
+    }
+  }
+  if (idx < 0) return;
+  const trecho = pdf.slice(idx, idx + 160);
+  const achado = trecho.match(/cd (\d+)/);
+  const esperado = achado ? Number(achado[1]) : 0;
+  ok();
+  if (atual < esperado) {
+    fail(material, `ator ${actor.name}`, `attributes.cd ${atual} é menor que a CD de conjuração declarada no PDF (${esperado})`);
   }
 }
 
@@ -298,8 +432,11 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
       if (doc.type && ['poder', 'magia', 'arma', 'equipamento', 'consumivel', 'tesouro'].includes(doc.type)) items++;
       checkItemClassification(materialId, packName, doc);
       if (doc.type === 'npc') {
-        checkBiography(materialId, doc);
-        if (extraction) checkStatblockFidelity(materialId, doc, extraction);
+        checkBiography(materialId, doc, extraction);
+        if (extraction) {
+          checkStatblockFidelity(materialId, doc, extraction);
+          checkCastingDc(materialId, doc);
+        }
       }
     }
   }

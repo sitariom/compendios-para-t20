@@ -1,5 +1,19 @@
 # Pendências — A Lenda de Ghanor — Só Aventuras (PUB-GHANOR-SO-AVENTURAS)
 
+## Concluídas em 2026-11-30 (v2.4.3)
+
+- [x] Corrigir o campo de CD das magias (`resistencia.atributo` = atributo de conjuração; `pericia` vazia; `txt` canônico sem número).
+- [x] Remover a CD do texto das magias (pertence ao ator) e transcrever os 8 bullets verbatim do PDF.
+- [x] Substituir as citações inventadas por texto verbatim do PDF, com atribuição à publicação/ficha canônica (persona *Grunk Ferroforja* removida — não existe no livro).
+- [x] Gates A2/B2/C2 no `validate:conformance`; `validate:pub:ghanor-so-aventuras` com os mesmos invariantes (476 checagens).
+- [x] Remediador genérico `npm run biography:normalize` aplicado a *A Voz das Marés* e *Coleção Arton*.
+
+## Release e validação final
+
+- [x] Validação Playwright (v2.4.2) e release publicada.
+- [ ] Release `v2.4.3` com esta correção (depende de autorização).
+
+
 ## Concluídas em 2026-11-30 (v2.4.2)
 
 - [x] Reclassificar os 8 itens `poder` que eram magias canônicas do T20 para `magia` com `SpellData` completo.
