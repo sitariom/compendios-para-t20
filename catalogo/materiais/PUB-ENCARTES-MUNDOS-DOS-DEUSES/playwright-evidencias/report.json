@@ -1,0 +1,57 @@
+{
+  "material_id": "PUB-ENCARTES-MUNDOS-DOS-DEUSES",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.4.0",
+    "packsCount": 104,
+    "packFoldersCount": 31
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-11-29T04:01:10.073Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "checks": [
+    {
+      "id": "journalentry:pub-encartes-mundos-dos-deuses:pubEncDeusesJrn1",
+      "nome": "Mundos dos Deuses — O Panteão e os 20 Reinos Divinos",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-ENCARTES-MUNDOS-DOS-DEUSES\\playwright-evidencias\\JournalEntry_pubEncDeusesJrn1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "rolltable:pub-encartes-mundos-dos-deuses:pubEncDeusesTab1",
+      "nome": "Destino Planar — Os 20 Mundos Divinos do Panteão",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-ENCARTES-MUNDOS-DOS-DEUSES\\playwright-evidencias\\RollTable_pubEncDeusesTab1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    }
+  ]
+}

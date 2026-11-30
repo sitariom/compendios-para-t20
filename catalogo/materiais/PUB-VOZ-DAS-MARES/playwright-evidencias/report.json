@@ -1,0 +1,225 @@
+{
+  "material_id": "PUB-VOZ-DAS-MARES",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.4.0",
+    "packsCount": 104,
+    "packFoldersCount": 31
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-11-29T02:58:04.042Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "checks": [
+    {
+      "id": "actor:pub-voz-das-mares:2BmrArallXxZUgPR",
+      "nome": "Minotauro Agiota",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_2BmrArallXxZUgPR.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:4G73juhBKoLBCKaD",
+      "nome": "Lacedon Lacerado",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_4G73juhBKoLBCKaD.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:NwYa6TWEc2vbjkZs",
+      "nome": "Canceronte Filhote",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_NwYa6TWEc2vbjkZs.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:Og81NruQOj2Z0Huo",
+      "nome": "Seguidor de Nerites",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_Og81NruQOj2Z0Huo.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:ZLEu4zaPuBFhLFj7",
+      "nome": "Nerites",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ZLEu4zaPuBFhLFj7.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:ibK1Kdj9vZTj7q9N",
+      "nome": "Kobold Patrulheiro",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ibK1Kdj9vZTj7q9N.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:pubVozMangueND01",
+      "nome": "Sala de Mangue (Perigo Complexo ND 1)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_pubVozMangueND01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:vSx6ZihEZ6Aw8OT8",
+      "nome": "Gali-Gali",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_vSx6ZihEZ6Aw8OT8.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:pub-voz-das-mares:wcLwUURAQA1o8akm",
+      "nome": "Capanga de Deenar",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_wcLwUURAQA1o8akm.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozEspadaCert",
+      "nome": "Espada Longa Certeira",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozEspadaCert.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozBalsamo001",
+      "nome": "Bálsamo Restaurador",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozBalsamo001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "journalentry:pub-voz-das-mares:pubVozDiarioMain",
+      "nome": "A Voz das Marés — Aventura Completa (Kit Introdutório)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\JournalEntry_pubVozDiarioMain.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozColarOceno",
+      "nome": "Voz das Marés (Cordão de Pérolas de Oceano)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozColarOceno.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "macro:pub-voz-das-mares:pubVozMacroTrack",
+      "nome": "Rastreador: Teste Estendido, Sala de Mangue & Ar Molhado (A Voz das Marés)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Macro_pubVozMacroTrack.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "rolltable:pub-voz-das-mares:pubVozTab11Encon",
+      "nome": "Tabela 1-1: Encontros no Caminho (A Voz das Marés)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\RollTable_pubVozTab11Encon.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozBraceletO1",
+      "nome": "Braceletes de Ouro (Capangas de Deenar)",
+      "tipo": "Item",
+      "subtipo": "tesouro",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozBraceletO1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    }
+  ]
+}

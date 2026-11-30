@@ -1,0 +1,57 @@
+{
+  "material_id": "PUB-FAQ-123",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.4.0",
+    "packsCount": 104,
+    "packFoldersCount": 31
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-11-29T02:58:47.899Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "checks": [
+    {
+      "id": "journalentry:pub-faq-123:pubFaq123Diario1",
+      "nome": "Tormenta 20 FAQ 1.2 (v3) — Dúvidas Frequentes",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FAQ-123\\playwright-evidencias\\JournalEntry_pubFaq123Diario1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "macro:pub-faq-123:pubFaq123Macro01",
+      "nome": "Buscador Rápido: Dúvidas Frequentes (FAQ T20 1.2)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FAQ-123\\playwright-evidencias\\Macro_pubFaq123Macro01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    }
+  ]
+}
