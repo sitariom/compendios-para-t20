@@ -1,0 +1,88 @@
+{
+  "atores": {
+    "ghaAv02Elegas030": {
+      "nome": "Elegast",
+      "linhaMagias": "Magias Elegast lança magias como um mago de 5º nível (CD 19, limite de PM 5).",
+      "cd": 19,
+      "cdNecromancia": null,
+      "limitePM": 5,
+      "asterisco": false,
+      "notaRodape": null
+    },
+    "ghaAv02ZortWt050": {
+      "nome": "Zort-Wert",
+      "linhaMagias": "Magias Zort lança magias como um mago de 5º nível (CD 22, 24 para necromancia*, limite de PM 10).",
+      "cd": 22,
+      "cdNecromancia": 24,
+      "limitePM": 10,
+      "asterisco": true,
+      "notaRodape": null
+    }
+  },
+  "magias": [
+    {
+      "ator": "ghaAv02Elegas030",
+      "nome": "Armadura Arcana",
+      "custoPM": 2,
+      "execucao": "Reação",
+      "texto": "Elegast recebe +5 na Defesa contra o próximo ataque que sofrer.",
+      "pagina": 72
+    },
+    {
+      "ator": "ghaAv02Elegas030",
+      "nome": "Bola de Fogo",
+      "custoPM": 5,
+      "execucao": "Padrão",
+      "texto": "Elegast causa 8d6 pontos de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Ref reduz à metade).",
+      "pagina": 72
+    },
+    {
+      "ator": "ghaAv02Elegas030",
+      "nome": "Explosão de Chamas",
+      "custoPM": 3,
+      "execucao": "Padrão",
+      "texto": "Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição).",
+      "pagina": 72
+    },
+    {
+      "ator": "ghaAv02Elegas030",
+      "nome": "Primor Atlético",
+      "custoPM": 4,
+      "execucao": "Padrão",
+      "texto": "Até o fim da cena, o deslocamento de Elegast muda para 18m, ela recebe +10 em Atletismo e quando faz testes de perícias baseadas em Força, Destreza e Constituição (exceto testes de ataque e resistência) rola dois dados e usa o melhor.",
+      "pagina": 72
+    },
+    {
+      "ator": "ghaAv02ZortWt050",
+      "nome": "Amedrontar",
+      "custoPM": 7,
+      "execucao": "Padrão",
+      "texto": "Animais e humanoides à escolha de Zort em alcance curto ficam apavorados por 1d4+1 rodadas e depois abalados (Vontade reduz para abalado).",
+      "pagina": 73
+    },
+    {
+      "ator": "ghaAv02ZortWt050",
+      "nome": "Armadura Arcana",
+      "custoPM": 7,
+      "execucao": "Padrão",
+      "texto": "Zort recebe +7 na Defesa por 1 dia.",
+      "pagina": 73
+    },
+    {
+      "ator": "ghaAv02ZortWt050",
+      "nome": "Crânio Voador",
+      "custoPM": 6,
+      "execucao": "Padrão",
+      "texto": "Um crânio de energia negativa causa 6d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa todas as criaturas a 3m do alvo abaladas (Fortitude reduz à metade e evita a condição).",
+      "pagina": 73
+    },
+    {
+      "ator": "ghaAv02ZortWt050",
+      "nome": "Toque Vampírico",
+      "custoPM": 6,
+      "execucao": "Padrão",
+      "texto": "Zort toca em uma criatura e causa 10d6 pontos de dano de trevas (Fortitude reduz à metade) e recupera pontos de vida iguais à metade do dano causado.",
+      "pagina": 73
+    }
+  ]
+}

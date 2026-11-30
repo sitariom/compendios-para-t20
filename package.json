@@ -1,6 +1,6 @@
 {
   "name": "compendios-para-t20",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20 no Foundry VTT.",
   "scripts": {
     "stats": "node scripts/stats.js",
@@ -41,7 +41,8 @@
     "biography:footers": "node scripts/normalize-biography-footers.js",
     "spells:index": "node scripts/spell-library.js --refresh",
     "audit:churn": "node scripts/audit-pack-churn.js",
-    "diff:pack": "node scripts/diff-pack-content.js"
+    "diff:pack": "node scripts/diff-pack-content.js",
+    "biography:normalize": "node scripts/normalize-biographies-from-pdf.js"
   },
   "repository": {
     "type": "git",

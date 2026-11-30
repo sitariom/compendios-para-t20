@@ -60,6 +60,16 @@
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabMares` | Singrando a Serpentária — Eventos dos Quatro Mares | RollTable | doc | 0 | `VALIDADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabPesca` | Pescaria em Trondjen — Tamanho e Efeito (Só Aventuras) | RollTable | doc | 0 | `VALIDADO` |
 
+## Gate de Conformidade de Spec (v2.4.3 — 2026-11-30)
+
+Segunda rodada da auditoria (reportada no ator *Zort-Wert*): campo de CD da magia com valor errado e citação atribuída a personagem inexistente no material.
+
+| Gate | Escopo | Resultado |
+|---|---|---|
+| A2 — resistência canônica | 8 magias | `resistencia.pericia: ""`, `atributo: int` (conjuração arcana), `txt` canônico do índice do sistema; nenhuma CD no texto da magia |
+| B2 — citação verbatim + lastro | 22 NPCs | citações conferidas contra o texto do PDF (`verbatim`) e atribuídas à publicação ou à ficha canônica — persona *Grunk Ferroforja* removida (não existe no livro) |
+| C2 — CD de conjuração | 22 NPCs | a CD saiu do item; no ator o gate exige `attributes.cd >= CD` quando o PDF declara a linha `Magias ... (CD nn` (*Elegast* 19, *Zort-Wert* 22). Demais CDs cobrem habilidades do statblock e seguem auditadas por `validate:fidelity` |
+
 ## Gate de Conformidade de Spec (v2.4.2 — 2026-11-30)
 
 Remediação do lote `ghaAv` após auditoria: itens de magia criados como `poder` e biografias sem citação canônica.
