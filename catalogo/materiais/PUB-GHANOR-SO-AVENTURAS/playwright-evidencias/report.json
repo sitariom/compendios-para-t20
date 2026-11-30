@@ -2,17 +2,41 @@
   "material_id": "PUB-GHANOR-SO-AVENTURAS",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": null,
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.4.1",
+    "confirmedDialog": false,
+    "versionAfter": "2.4.2",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.4.0",
+    "moduleVersion": "2.4.2",
     "packsCount": 104,
     "packFoldersCount": 31
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-29T04:00:30.732Z",
+  "executado_em": "2026-11-30T08:55:45.735Z",
   "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
     {
       "type": "http",
       "status": 404,

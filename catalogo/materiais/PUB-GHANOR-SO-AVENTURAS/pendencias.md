@@ -8,10 +8,12 @@
 - [x] Adicionar o Gate A/B/C (`scripts/validate-spec-conformance.js`) ao `validate:all`.
 - [x] Hook D no AVRL: remediação automática `poder` → `magia` por nome canônico.
 
-## Abertas
+## Release e validação final
 
-- [ ] Executar validação Playwright em mundo real do Foundry VTT (`npm run validate:playwright -- --material PUB-GHANOR-SO-AVENTURAS`).
-- [ ] Publicar release `v2.4.2` (tag → workflow gera `module.json` + `module.zip`).
+Nada em aberto nesta publicação.
+
+- [x] Validação Playwright em mundo real do Foundry VTT (`teste-compendios-para-t20`): APROVADO, 32 amostras, 0 erros — evidências em `playwright-evidencias/`.
+- [x] Release `v2.4.2` publicada (tag `v2.4.2`, workflow Release Creation OK, PR #43 em squash merge).
 
 ## Observações de auditoria
 
