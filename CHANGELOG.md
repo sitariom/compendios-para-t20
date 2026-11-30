@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.4.1 - 2026-11-30
+
+- **Correção do teste de ataque (`_id` em `rolls[].parts[1][0]`) e hardening do motor de revalidação (`scripts/create-entry.js`, `scripts/legacy-revalidator.js`, `scripts/inject-pub-colecao-arton-encartes.js`)**:
+  - **Bug raiz (`PUB-COLECAO-ARTON-ENCARTES`)**: a arma *Escudo Pesado* de *Shatrur* gravava o **total numérico** (`21`) no slot reservado à **perícia** do teste de ataque. O Tormenta20 executa `actor.system.pericias[key].value` sem guarda em `ItemT20.getAttackToHit` (`_prepareLabels` → `prepareFinalAttributes` → `ActorT20.prepareData`), então `pericias['21']` era `undefined` e o `prepareData` do ator inteiro falhava com `Cannot read properties of undefined (reading 'value')` — o erro de console que reprovava a publicação no gate Playwright.
+  - **`normalizeSkillKey()` em `scripts/create-entry.js`**: nova salvaguarda central que garante perícia canônica (34 perícias de `ALL_SKILLS`) em `rolls[].parts[1][0]`, convertendo aliases legados (`pontaria`/`ponta` → `pont`) e totais numéricos para a perícia padrão (`luta` em corpo a corpo, `pont` em armas a distância). `normalizeRolls()` agora aceita `{ skill }` e só atua no slot 1 de rolagens de ataque.
+  - **`scripts/legacy-revalidator.js`**: a normalização de `sys.rolls` deixou de truncar `parts` para 2 elementos (perdia o bônus fixo `parts[2]`) e passa a delegar ao `normalizeRolls` com a perícia derivada do alcance da arma.
+  - **`scripts/inject-pub-colecao-arton-encartes.js`**: arma *Escudo Pesado* reescrita com `parts: [['1d20','',''],['luta','','']]` — o `+21` vem da perícia *Luta* de Shatrur, idêntico ao valor do PDF.
+  - **Revalidação**: `validate:pub:colecao-arton-encartes` (114 verificações, 0 erros), `validate:all` (0 erros), `ci:quality` (AVRL convergindo na iteração #1) e `validate:fidelity` (3.164 verificações, 0 erros). Pack `pub-col-arton-ameacas` regenerado (23 documentos).
+
 ## v2.4.0 - 2026-11-28
 
 - **Publicações `T20_valido` #2–#5 — Migração Legada, Revalidação e Compêndios Hierárquicos (`104` packs declarados em `module.json`)**:

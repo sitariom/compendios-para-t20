@@ -219,12 +219,12 @@ function normalizeEmbeddedItem(rawItem, isNpc = true) {
     sys.alcance = normalizeAlcance(sys.alcance);
   }
   if (Array.isArray(sys.rolls)) {
-    sys.rolls = normalizeRolls(sys.rolls).map(r => ({
-      ...r,
-      parts: Array.isArray(r.parts)
-        ? r.parts.map(p => [p[0], p[1] ? normalizeDamageType(p[1]) : ''])
-        : []
-    }));
+    // Armas a distância usam a perícia `pont` como padrão no teste de ataque;
+    // normalizeRolls já garante perícia canônica em parts[1][0] e tipo de dano válido.
+    const rangedWeapon = rawItem.type === 'arma'
+      && sys.alcance !== undefined
+      && !['', 'none', 'self', 'touch'].includes(String(sys.alcance).toLowerCase());
+    sys.rolls = normalizeRolls(sys.rolls, { skill: rangedWeapon ? 'pont' : 'luta' });
   }
 
   return {
