@@ -53,6 +53,71 @@ const ALL_SKILLS = [
   { key: 'enge', nome: 'Ofício (Engenharia)', atributo: 'int', st: true, pda: true, size: false }
 ];
 
+const SKILL_KEYS = new Set(ALL_SKILLS.map(s => s.key));
+const SKILL_NAME_ALIASES = {
+  pontaria: 'pont',
+  ponta: 'pont',
+  pont: 'pont',
+  disparo: 'pont',
+  tiro: 'pont',
+  luta: 'luta',
+  corpo: 'luta',
+  cac: 'luta',
+  'corpo-a-corpo': 'luta',
+  acrobacia: 'acro',
+  adestramento: 'ades',
+  atletismo: 'atle',
+  atuacao: 'atua',
+  'atuação': 'atua',
+  cavalgar: 'cava',
+  conhecimento: 'conh',
+  cura: 'cura',
+  diplomacia: 'dipl',
+  enganacao: 'enga',
+  'enganação': 'enga',
+  fortitude: 'fort',
+  furtividade: 'furt',
+  guerra: 'guer',
+  iniciativa: 'inic',
+  intimidacao: 'inti',
+  'intimidação': 'inti',
+  intuicao: 'intu',
+  'intuição': 'intu',
+  investigacao: 'inve',
+  'investigação': 'inve',
+  jogatina: 'joga',
+  ladinagem: 'ladi',
+  misticismo: 'mist',
+  nobreza: 'nobr',
+  oficio: 'alqu',
+  'ofício': 'alqu',
+  percepcao: 'perc',
+  'percepção': 'perc',
+  pilotagem: 'pilo',
+  reflexos: 'refl',
+  religiao: 'reli',
+  'religião': 'reli',
+  sobrevivencia: 'sobr',
+  'sobrevivência': 'sobr',
+  vontade: 'vont'
+};
+
+/**
+ * Garante que `rolls[].parts[1][0]` de uma rolagem de ataque seja uma perícia canônica.
+ * O Tormenta20 (`ItemT20.getAttackToHit`) executa `actor.system.pericias[key].value`
+ * sem guarda: totais numéricos de ficha (ex.: "21") ou chaves legadas ("pontaria",
+ * "ponta") derrubam o `prepareData` do ator inteiro ("Cannot read properties of
+ * undefined (reading 'value')"). Normalizar aqui protege todos os injetores.
+ */
+function normalizeSkillKey(value, fallback = 'luta') {
+  const raw = String(value ?? '').toLowerCase().trim();
+  if (!raw) return fallback;
+  if (SKILL_KEYS.has(raw)) return raw;
+  const alias = SKILL_NAME_ALIASES[raw];
+  if (alias) return alias;
+  return fallback;
+}
+
 function buildSkills(ndNum, atributos, trainedSkills = {}, situationalSkills = {}) {
   const meionivel = Math.floor(ndNum / 2);
   let treino = 2;
@@ -434,22 +499,25 @@ function normalizeDamageType(dt) {
   return map[low] || low;
 }
 
-function normalizeRolls(rolls) {
+function normalizeRolls(rolls, { skill = 'luta' } = {}) {
   if (!Array.isArray(rolls)) return [];
   return rolls.map((r, idx) => {
     const isCura = r.type === 'cura';
     const finalType = ['ataque', 'dano', 'formula'].includes(r.type) ? r.type : 'dano';
     const rawParts = Array.isArray(r.parts) ? r.parts : [];
-    const finalParts = rawParts.map(p => {
-      const p0 = String(p[0] ?? '');
-      let p1 = String(p[1] ?? '');
+    const finalParts = rawParts.map((p, pIdx) => {
+      let p0 = String(p[0] ?? '');
+      const p1 = String(p[1] ?? '');
       const p2 = String(p[2] ?? '');
       if (finalType === 'dano') {
-        if (isCura && (!p1 || p1 === 'cura')) {
-          p1 = 'curapv';
-        } else {
-          p1 = normalizeDamageType(p1);
-        }
+        const dmgType = isCura && (!p1 || p1 === 'cura') ? 'curapv' : normalizeDamageType(p1);
+        return [p0, dmgType, p2];
+      }
+      if (finalType === 'ataque' && pIdx === 1) {
+        // Em `rolls[].parts[1][0]` o Tormenta20 espera a perícia do teste de ataque
+        // (`ItemT20.getAttackToHit` faz `actor.system.pericias[key].value`), nunca o
+        // total numérico da ficha — um número derruba o prepareData do ator inteiro.
+        p0 = normalizeSkillKey(p0, skill);
       }
       return [p0, p1, p2];
     });
@@ -2171,6 +2239,7 @@ module.exports = {
   getTokenDimension,
   ALL_SKILLS,
   normalizeDamageType,
+  normalizeSkillKey,
   normalizeRolls,
   normalizeExecucao,
   normalizeDuracao,

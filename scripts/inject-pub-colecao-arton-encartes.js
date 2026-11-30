@@ -133,8 +133,10 @@ function getActorOverrides(existingById) {
       criticoX: 2,
       source: SOURCE_REF,
       rolls: [
-        { name: 'Ataque', key: 'ataque0', type: 'ataque', parts: [['1d20', '', ''], ['21', '', '']] },
-        { name: 'Dano', key: 'dano1', type: 'dano', parts: [['1d6+12', 'impacto', '']] }
+        // `parts[1][0]` é a perícia do teste de ataque (luta = +21 na ficha de Shatrur),
+        // nunca o total numérico — o Tormenta20 faz `pericias[key].value` em getAttackToHit.
+        { name: 'Ataque', key: 'ataque0', type: 'ataque', parts: [['1d20', '', ''], ['luta', '', ''], ['', '', '']] },
+        { name: 'Dano', key: 'dano1', type: 'dano', parts: [['1d6+12', 'impacto', ''], ['', '', ''], ['', '', '']] }
       ]
     }
   });
