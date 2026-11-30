@@ -11,7 +11,7 @@
 ## Release e validação final
 
 - [x] Validação Playwright (v2.4.2) e release publicada.
-- [ ] Release `v2.4.3` com esta correção (depende de autorização).
+- [x] Release `v2.4.3` publicada (PR #45, tag `v2.4.3`) e Playwright APROVADO com o módulo já em 2.4.3 — 32 amostras, 0 erros de console/página/network/UI.
 
 
 ## Concluídas em 2026-11-30 (v2.4.2)
