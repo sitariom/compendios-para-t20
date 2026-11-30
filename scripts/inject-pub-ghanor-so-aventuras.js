@@ -21,8 +21,11 @@ const {
   buildWeaponItem,
   buildArmorItem,
   buildNpcActor,
-  buildHazardActor
+  buildHazardActor,
+  buildSpellItem,
+  buildCanonicalBiography
 } = require('./create-entry');
+const { canonicalSpellFields } = require('./spell-library');
 const {
   commitHierarchicalAndPurgeLegacy,
   VALID_STATS_AUTHOR
@@ -103,14 +106,197 @@ function makePower(id, opts) {
   return pw;
 }
 
+/**
+ * Magia canônica do Tormenta20 com parâmetros do statblock do PDF.
+ * Círculo/escola/tradição/alcance/duração/resistência vêm de `spell-library`
+ * (export do sistema); custo em PM, dado de dano e texto vêm do PDF.
+ */
+function makeSpell(id, spellName, opts = {}) {
+  const { custoPM, formulaDano, tipoDano, description, alvo, area, alcance, execucao, duracao, resistencia, rolls } = opts;
+  const canonical = canonicalSpellFields(spellName);
+  if (!canonical) {
+    throw new Error(`Magia "${spellName}" não encontrada no índice canônico do Tormenta20.`);
+  }
+  const sp = buildSpellItem({
+    ...canonical,
+    id,
+    custoPM: custoPM ?? canonical.custoPM,
+    execucao: execucao || canonical.execucao,
+    alvo: alvo || canonical.alvo,
+    area: area || canonical.area,
+    alcance: alcance || canonical.alcance,
+    duracao: duracao || canonical.duracao,
+    resistencia: resistencia || canonical.resistencia,
+    description: description || canonical.description,
+    formulaDano: formulaDano || '',
+    tipoDano: tipoDano || '',
+    rolls: rolls || (formulaDano ? [] : canonical.rolls),
+    source: SOURCE_REF
+  });
+  sp._id = id;
+  sp._stats = statsHeader;
+  return sp;
+}
+
+/**
+ * Biografias canônicas (dupla citação + parágrafo Arial + fonte) exigidas por
+ * `openspec/specs/actors-specification`. Texto descritivo transcrito do PDF;
+ * citação da criatura e nota de campo de Grunk Ferroforja derivadas do material.
+ */
+const BIOGRAFIAS = {
+  ghaAv01AlceuND02: {
+    citacao: 'Este pasto é meu. Qualquer herói que pise aqui sai chifrado — se sair.',
+    observador: 'Um alce do tamanho de um cavalo, de mau humor permanente. A investida dele derruba muro de pedra; vi um caçador voar seis metros.',
+    descricao: 'governa os pastos com seus chifres afiados e mau humor eterno. Qualquer herói que pisa em seu território é recebido com investidas brutais, sem aviso ou perdão — uma fera selvagem, teimosa e territorial, o verdadeiro terror do vale nevado.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 47'
+  },
+  ghaAv01CuboGl020: {
+    citacao: 'Não pensa, não negocia, não para. Ele apenas chega — e o frio decide quem sobra.',
+    observador: 'Os teólogos juram que são demônios que não deveriam existir. Dentro do gelo vi carcaças, armas quebradas e rostos parados em agonia. Não toque na superfície.',
+    descricao: 'é um cubo translúcido que reflete o mundo ao redor enquanto guarda, em seu interior, carcaças congeladas, armas quebradas e rostos paralisados em agonia. Não vem do Inferno: condensa-se em regiões gélidas como um tumor na realidade e, quando se materializa, não age racionalmente — apenas absorve o calor de quem cruza seu caminho.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 47'
+  },
+  ghaAv01IsvedN020: {
+    citacao: 'Escaldada? Sim, e com razão. Agora me digam em qual problema vocês vão me ajudar primeiro.',
+    observador: 'A chefe de Hallegat é uma escalda da tradição artusiana: entra em combate já transformada em tigre. Dizem que aprendeu a delegar lendo um livro velho de filosofia de combate.',
+    descricao: 'é a chefe da Vila de Hallegat, uma escalda da tradição artusiana — título que virou também alcunha, pois está sempre “escaldada” com os problemas da vila. Impulsiva e pragmática, domina a fúria metamórfica e começa a compreender que uma boa líder precisa saber delegar tarefas; falta apenas encontrar quem aceite a tarefa.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 47'
+  },
+  ghaAv01Lagann030: {
+    citacao: 'Sempre faminto, sempre feroz: o gelo guarda a fome e a fúria em ciclo.',
+    observador: 'Troll das neves com garras que rasgam armadura como tecido. O pó de Turlin solta a língua do elfo que estudou o Carcaju Branco — cada dose revela mais uma fraqueza.',
+    descricao: 'é o temido Carcaju Branco, um troll das neves de garras e fome que vaga entre fomes e fúrias, espreitando nas sombras e no gelo até que a mente lhe desperte do desmantelo. Só o pó de Turlin — ou um cuidadoso teste de Cura — permite compreender o ciclo de vida e morte que o move.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 47'
+  },
+  ghaAv01Makron070: {
+    citacao: 'Eu sou a Cura e a Cólera, o Dizimeiro e o Décimo Terceiro, um princípio sem fim. O Fim se aproxima para os pecadores, ainda que se afaste.',
+    observador: 'Um anjo renegado que conhece cada personagem desde o nascimento — para avaliar seu potencial como substituto do Devorador de Mundos. Em volta dele o tempo recua e as feições mudam.',
+    descricao: 'é uma entidade celeste renegada, em descompasso com seus próprios criadores. Sua forma é humanoide, mas as feições mudam a cada olhar, como se existisse em múltiplos momentos; reside em um chalé dourado maior por dentro, onde o tempo avança e recua, e fala em sons duplamente invertidos. Apesar da aparência serena, sua presença gera inquietude e a sensação de que algo está fundamentalmente errado com toda a existência.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), pp. 24 e 48'
+  },
+  ghaAv01Massim020: {
+    citacao: 'Que Massimilliann vá para o inferno! O destino tinha outros planos… e vocês vão servir.',
+    observador: 'Cavaleiro de linhagem nobre e passado enigmático, tomou a armadura do senhor morto e jurou jamais recuar diante do sobrenatural. Ímpeto quase suicida, princípios rígidos, poucas palavras.',
+    descricao: 'é o cavaleiro de linhagem nobre e passado enigmático que forjou sua reputação enfrentando horrores que poucos ousariam encarar. Sua jornada começou como escudeiro em uma cruzada contra uma praga de mortos-vivos no norte; com a morte de seu senhor, tomou a armadura e jurou jamais recuar diante do sobrenatural, distinguindo-se pelo ímpeto quase suicida, pela rigidez de seus princípios e por preferir ações a palavras.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 49'
+  },
+  ghaAv01MorsaND20: {
+    citacao: 'A água é minha. O gelo é minha. O que você chama de ar, eu chamo de espera.',
+    observador: 'Presas que capturam a luz mágica da alvorada artusiana e cortam como lanças. A mordida não precisa ser fatal: a irradiação tóxica afoga a vítima em visões.',
+    descricao: 'é uma criatura das águas frias, onde quase nada sobrevive: corpo espesso protegido por gordura e pele grossa marcada por cicatrizes. Ao romper o gelo para caçar, suas presas imensas capturam a luz mágica da alvorada artusiana e tornam-se afiadas como lanças; a mordida, mesmo sem ser fatal, libera uma irradiação tóxica que embaralha mente e sentidos enquanto o corpo afunda nas profundezas gélidas.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 48'
+  },
+  ghaAv01Passaros1: {
+    citacao: 'Cantamos à noite, quando ninguém está acordado para ouvir. Depois, ninguém precisa acordar.',
+    observador: 'Parecem rouxinóis comuns, mas este bando está fora de época e é grande demais. O canto fragmentado forma um murmúrio constante — e adormece quem escuta.',
+    descricao: 'parecem rouxinóis comuns, aves de porte médio famosas pelo canto melodioso dos machos, considerado um dos mais belos dos reinos. Migratórios, costumam viajar em bandos — mas este grupo é maior que o normal, está fora de época e seu canto fragmentado forma um murmúrio constante, lembrando antigas histórias sobre aves que conduzem almas ao céu.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 48'
+  },
+  ghaAv01Paradox02: {
+    citacao: 'Sou a lâmina que pensa. Onde meu dono hesita, eu decido.',
+    observador: 'Uma adaga-montante envolta em chamas azuis, arma mágica de Makrônanos. Sob seu comando cria vida e ataca quem estiver no chalé dourado; vencida, fica inerte e vira arma comum.',
+    descricao: 'é uma “adaga-montante” envolta em chamas azuis, arma mágica pertencente ao anjo Makrônanos. Sob seu comando pode criar vida e atacar quem estiver no chalé dourado; pode ser obtida ao cumprir a missão do anjo — ou ser vencida e capturada, ficando inerte e tornando-se uma arma comum, embora poucas lâminas sejam tão estranhas quanto esta.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 49'
+  },
+  ghaAv02Gargul050: {
+    citacao: 'Pedra não sente frio. Pedra não sente medo. Pedra só espera o momento de acordar.',
+    observador: 'Uma gárgula de pedra criada por ritual maléfico. Enquanto está imóvel, confunde-se com estátua: é preciso Percepção CD 35 para notar que respira.',
+    descricao: 'é uma gárgula de pedra criada por um ritual maléfico, capaz de permanecer completamente imóvel até o instante do bote. Enquanto assim permanece, um personagem precisa passar em um teste de Percepção (CD 35) para perceber que é uma criatura e não uma estátua.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 72'
+  },
+  ghaAv02Elegas030: {
+    citacao: 'Sou pacifista. Mas proteger minha gente não é violência — é dever.',
+    observador: 'Meio-elfa pastora de cabras, conjuradora da tradição rústica. Lança magias como um mago de 5º nível (CD 19, limite de 5 PM). As almas dos conjuradores que venceu moram dentro dela.',
+    descricao: 'é a obstinada meio-elfa de nome Elegast que, apesar da aparência jovem, tem idade respeitável para padrões humanos. Embora leve a vida de simples pastora de cabras, pertence à tradição de magia rústica e preserva conhecimentos mágicos centenários transmitidos por camponeses através da tradição oral; como uma das poucas conjuradoras dos rebeldes, resolveu usar um antigo ritual para enfrentar magos inimigos em pé de igualdade, disposta a lutar até o fim pelos seus.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 72'
+  },
+  ghaAv02ZortWt050: {
+    citacao: 'Conclamei uma legião demoníaca a este mundo. Com a ajuda dela eu forjarei um príncipe para as hordas.',
+    observador: 'Hobgoblin mago que une princípios herméticos à disciplina militar. Lança magias como um mago de 5º nível (CD 22, 24 para necromancia, limite de 10 PM) — nunca o subestime no escuro.',
+    descricao: 'descende, segundo alguns, de uma antiga ordem de magos aprisionada pelo mais infame dos dragões; segundo outros, de uma seita de assassinos que serviu a um general abissal até traí-lo. Desde cedo demonstrou talento incomum para a magia sem abandonar a vida militar hobgoblin: alia os princípios herméticos dos magos ao espírito pragmático, tático e disciplinado dos soldados, e é inegavelmente o cérebro do bando que habita as antigas torres do dragão vermelho Zamir.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 73'
+  },
+  ghaAv03Besour020: {
+    citacao: 'A seda que os Prieno vendem é minha. Não é crueldade: é o preço de mexer na colmeia.',
+    observador: 'Pouco maior que um lobo, cospe fogo e tem glândulas luminosas. Os adultos defendem as larvas — e por isso os espadachins da família Prieno treinam contra eles.',
+    descricao: 'é uma criatura noturna pouco maior que um lobo que cospe fogo e possui glândulas luminosas. Agressivo, habita florestas de clima quente e subterrâneos, especialmente onde há ligação com o plano do fogo; seus ovos e larvas brilham e crescem lentamente, alimentando-se de folhas de pessegueiro até se encasularem. Na província, a família Prieno cria esses besouros para extrair seda de suas glândulas e pupas.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 109'
+  },
+  ghaAv03DomUmb060: {
+    citacao: 'Um bom acordo não termina com sangue. Termina com assinatura — e um florete apontado sob a mesa.',
+    observador: 'Mediador de família antiga que resolve conflitos entre casas nobres “sem derramar sangue” — sangue azul, claro. Domina esgrima e magias de controle mental.',
+    descricao: 'é um membro de uma antiga família de mediadores, conhecido por resolver conflitos entre casas nobres sem derramar sangue — “sangue azul”, é claro. Veste-se com roupas mortiças e discretas, pensadas para se camuflar nas ruas úmidas e nos palácios; inteligente e analítico, é um estrategista respeitado em conselhos de guerra e no campo de batalha, dominando tanto esgrima quanto magias de controle mental. O florete mágico de seu clã, Pactífice, está ligado ao kraken, permitindo que Medius invoque a fera contra inimigos em alto-mar.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 109'
+  },
+  ghaAv03Falang080: {
+    citacao: 'Nós não somos muitos. Nós somos um.',
+    observador: 'Espectros fantasmagóricos que lutam e acertam como falange. Ataques certeiros causam o dobro; erros ainda causam metade. Imune a magias de alvo único e sofrendo o dobro em área.',
+    descricao: 'é uma formação de espectros fantasmagóricos aterrorizantes: quando se aproximam, nota-se que não são soldados, mas mortos-vivos espectrais que lutam como uma falange. Seus ataques certeiros causam o dobro do dano e até os erros causam metade; forma coletiva deixa a falange imune a efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de área.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 110'
+  },
+  ghaAv03Harpia010: {
+    citacao: 'Desça da corda, marinheiro. O ninho está logo ali — e você já não precisa das mãos.',
+    observador: 'Quem ouve o Grito Paralisante no meio do cordame não tem chance: os dois ataques de garra abrem caminho para agarrar quem ficar imóvel.',
+    descricao: 'é uma predadora alada que ataca navios e viajantes nas costas de Ghanor. Seus dois ataques de garra, quando acertam o mesmo alvo, permitem a manobra agarrar (teste +12); seu Bote é uma investida aérea com as duas garras contra a mesma criatura.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 110'
+  },
+  ghaAv03LinhoC010: {
+    citacao: 'Não é veneno. É paciência: o ar faz o trabalho e a fibra só colhe.',
+    observador: 'Planta gigante com bocarras dentadas que se move como serpente. Em Zibrene, os Falsteri cultivam uma variedade cujo tecido dá o cendálio — mas é com esta que você lida agora.',
+    descricao: 'é uma planta gigante com estranhas florações de bocarras dentadas que se move como uma serpente, desferindo botes letais e precisos contra qualquer criatura próxima. Seu pólen venenoso se espalha pelo ar, atordoando possíveis presas; em Zibrene, nas fazendas da família Falsteri, cultiva-se uma variedade especial desse linho cujas fibras extremamente resistentes produzem o cendálio, tecido fino, flexível e durável.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 110'
+  },
+  ghaAv03Quimer080: {
+    citacao: 'Três cabeças, três vontades, uma fome. Escolha qual delas vai te devorar primeiro.',
+    observador: 'Três mordidas, cascos e cauda venenosa na mesma rodada. Duas cabeças extras significam ações extras: não fique entre a quimera e o céu.',
+    descricao: 'é uma monstruosidade de três cabeças que ataca com três mordidas, cascos e cauda venenosa, além de voar. Sua mente tripla concede ações adicionais por rodada, e a natureza obediente a torna um problema ainda maior quando serva de alguém.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 110'
+  },
+  ghaAv03Serpe0080: {
+    citacao: 'Duas cabeças pensam melhor do que uma. E o veneno não perdoa quem hesita.',
+    observador: 'Maior que as serpes comuns, com peçonha anciã que ignora imunidade. O Jato de Podridão atravessa 18 metros de linha — recarga no movimento.',
+    descricao: 'é a serpe anciã de duas cabeças, maior e mais perigosa que as serpes comuns, com veneno ainda mais letal; costuma caçar sozinha ou liderar bandos de serpes em investidas contra caravanas e embarcações. Suas duas mentes concedem uma ação padrão adicional por rodada e vantagem em testes de Vontade, e o Jato de Podridão dispara uma linha de 18 m de veneno que ignora imunidade.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 111'
+  },
+  ghaAv03Verme1800: {
+    citacao: 'A areia se moveu. Não corra: o chão é dele.',
+    observador: 'O maior terror do deserto — lampreia e anelídeo numa coisa só. Percebe qualquer vibração e engole caravanas inteiras; Defesa 57, RD 15 e 1.350 PV.',
+    descricao: 'é o maior terror do deserto: uma aberração que mistura lampreia e anelídeo. Com mandíbulas colossais e dentes que rasgam rochas, move-se sob a areia como uma enguia em lago raso, percebendo qualquer vibração à distância; caravanas descuidadas são engolidas sem aviso. Dizem as lendas que algumas criaturas devoradas por ele não envelhecem, mas sofrem por anos enquanto são lentamente digeridas.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), p. 111'
+  },
+  ghaAv03Turba0200: {
+    citacao: 'Somos muitos, e a coragem é barata quando se está em bando.',
+    observador: 'Grupo improvisado — aldeões bêbados com tochas e ancinhos. Fracos individualmente, perigosos pela vantagem numérica, pela coragem e pela imprevisibilidade.',
+    descricao: 'representa as turbas como grupos improvisados, como aldeões bêbados com tochas e ancinhos: fracos individualmente, mas perigosos pela vantagem numérica, coragem e imprevisibilidade, especialmente contra aventureiros iniciantes. A regra de bando agrupa inimigos semelhantes em unidades táticas para manter o ritmo de combate.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), pp. 112-113'
+  },
+  ghaAv03Pelot0300: {
+    citacao: 'Formação! Escudo à frente, lança em riste. Nenhum herói passa por aqui.',
+    observador: 'Formação militar organizada de servos ou mercenários. Desafio razoável para heróis iniciantes — e cada vez menos ameaçador conforme o grupo cresce.',
+    descricao: 'representa pelotões como formações militares organizadas, compostas por servos ou mercenários: um desafio razoável para heróis em começo de carreira, mas que se torna menos ameaçador à medida que o grupo progride. A regra de bando agrupa inimigos semelhantes em unidades táticas para manter o ritmo de combate.',
+    fonte: 'A Lenda de Ghanor — Só Aventuras (T20 JdA Compatível), pp. 112-113'
+  }
+};
+
 function toNpcEntry(id, tokenFile, cfg) {
   const tokenTexture = `modules/compendios-para-t20/assets/tokens/${tokenFile}`;
+  const bio = BIOGRAFIAS[id];
+  const biography = bio
+    ? buildCanonicalBiography({
+      nome: cfg.name,
+      citacao: bio.citacao,
+      observador: bio.observador,
+      descricao: bio.descricao,
+      fonte: bio.fonte
+    })
+    : cfg.biography;
   const built = buildNpcActor({
     id,
     folder: null,
     img: tokenTexture,
     tokenTexture,
-    ...cfg
+    ...cfg,
+    biography
   });
   built.actorDoc.folder = null;
   built.actorDoc._stats = statsHeader;
@@ -150,7 +336,6 @@ function buildActors() {
     atributos: { for: 5, des: 1, con: 3, int: -4, sab: 1, car: -2 },
     attributes: { pv: { value: 70, max: 70 }, pm: { value: 0, max: 0 }, defesa: { value: 19 } },
     pericias: { inic: 7, perc: 7, fort: 13, refl: 7, vont: 2, atle: 12, luta: 12 },
-    biography: '<p>Animal Grande (ND 2). Este alce governa os pastos com seus chifres afiados e mau humor eterno, recebendo invasores com investidas brutais no vale nevado de Hallegat.</p>',
     items: [
       makeAttack('ghaAv01AlceuAtk1', { name: 'Chifres', img: IC.chifres, dano: '2d8+10', tipoDano: 'perfuracao', periciaAtaque: 'luta' }),
       makePower('ghaAv01AlceuPod1', { name: 'Atropelar', img: IC.atropelar, execucao: 'full', description: 'Alceu percorre até o dobro do deslocamento passando por criaturas Grandes ou menores. Sofre 2d8+10 de impacto (Reflexos CD 16 reduz à metade).', formulaDano: '2d8+10', tipoDano: 'impacto', resPericia: 'refl', cd: 16 })
@@ -171,7 +356,6 @@ function buildActors() {
     resistencias: { imunidadesDano: ['frio'], vulnerabilidadesDano: ['fogo'] },
     resistenciasTexto: 'Imunidade a frio; vulnerabilidade a fogo',
     equipamento: 'Alabarda atroz, brunea banhada a ouro, flauta fantasma, manopla macabra',
-    biography: '<p>Monstro Grande (ND 2). Cubo translúcido condensado em regiões gélidas carregando os tesouros congelados de Sir Massimilliann de Sammelen.</p>',
     items: [
       makeAttack('ghaAv01CuboAtk01', { name: 'Pancada', img: IC.pancada, dano: '2d6+2', tipoDano: 'impacto', danoExtra: '2d6', tipoDanoExtra: 'frio', periciaAtaque: 'luta' }),
       makePower('ghaAv01CuboPod01', { name: 'Congelar', img: IC.frio, execucao: 'passive', description: 'Criaturas que sofrem dano do cubo de gelo ficam imóveis por 1d4+1 rodadas (Fortitude CD 10 +2/teste muda para lento).', resPericia: 'fort', cd: 10 }),
@@ -190,7 +374,6 @@ function buildActors() {
     atributos: { for: 2, des: 3, con: 3, int: 2, sab: 1, car: 3 },
     attributes: { pv: { value: 80, max: 80 }, pm: { value: 0, max: 0 }, defesa: { value: 20 } },
     pericias: { inic: 13, perc: 7, fort: 7, refl: 13, vont: 5, acro: 13, atle: 10, atua: 10, furt: 10, sobr: 7, luta: 12 },
-    biography: '<p>Chefe da Vila de Hallegat e barda escalda transformada em tigre-das-neves em combate. Furtividade +15 na neve.</p>',
     items: [
       makeAttack('ghaAv01IsvedAtk1', { name: 'Mordida', img: IC.mordida, dano: '1d8+5', tipoDano: 'perfuracao' }),
       makeAttack('ghaAv01IsvedAtk2', { name: 'Garras', img: IC.garra, dano: '1d6+5', tipoDano: 'corte', ataques: 2 }),
@@ -212,7 +395,6 @@ function buildActors() {
     pericias: { inic: 4, perc: 3, fort: 15, refl: 9, vont: 3, luta: 14 },
     resistencias: { vulnerabilidadesDano: ['fogo'] },
     resistenciasTexto: 'Cura acelerada 15/ácido ou fogo; vulnerabilidade a fogo (+50%)',
-    biography: '<p>Antigo enviado de Sammelen amaldiçoado em troll glacial nas montanhas de Hallegat.</p>',
     items: [
       makeAttack('ghaAv01LagannAt1', { name: 'Mordida', img: IC.mordida, dano: '1d8+6', tipoDano: 'perfuracao' }),
       makeAttack('ghaAv01LagannAt2', { name: 'Garras', img: IC.garra, dano: '1d6+6', tipoDano: 'corte', ataques: 2 }),
@@ -237,7 +419,6 @@ function buildActors() {
     resistencias: { rdGeral: 10 },
     rd: '10',
     resistenciasTexto: 'Redução de dano 10; resistência à magia +3',
-    biography: '<p>Entidade celeste renegada em descompasso temporal, residente no chalé dourado além da névoa dos Montes Gêmeos.</p>',
     items: [
       makeAttack('ghaAv01MakronA10', { name: 'Paradoxo', img: IC.espadaSortuda, dano: '2d8+20', tipoDano: 'corte', danoExtra: '4d6+10', tipoDanoExtra: 'fogo', criticoMargem: 19, description: 'Adaga-montante envolta em chamas azuis: causa +4d6+10 fogo (e em chamas) ou frio (e lento).' }),
       makePower('ghaAv01MakronP10', { name: 'Campo de Terror Absoluto', img: IC.auraMedo, execucao: 'passive', description: 'Não espíritos que atacam Makrônanos ficam apavorados até o fim da cena (Vontade CD 24 muda para abalados).', resPericia: 'vont', cd: 24 })
@@ -256,7 +437,6 @@ function buildActors() {
     atributos: { for: 4, des: 0, con: 2, int: -4, sab: 1, car: -4 },
     attributes: { pv: { value: 70, max: 70 }, pm: { value: 0, max: 0 }, defesa: { value: 20 }, cd: 20 },
     pericias: { inic: 2, perc: 7, fort: 13, refl: 2, vont: 7, atle: 12, luta: 12 },
-    biography: '<p>Predadora ártica cujas presas irradiam veneno alucinógeno capturado da aurora artusiana.</p>',
     items: [
       makeAttack('ghaAv01MorsaAt10', { name: 'Mordida Tóxica', img: IC.mordida, dano: '2d6+10', tipoDano: 'perfuracao' }),
       makePower('ghaAv01MorsaPo10', { name: 'Abocanhar', img: IC.engolir, execucao: 'free', description: 'Se começar o turno agarrando criatura Média ou menor e vencer agarrar, causa 2d6+10 de corte por turno.', formulaDano: '2d6+10', tipoDano: 'corte' }),
@@ -279,7 +459,6 @@ function buildActors() {
     pericias: { inic: 5, perc: 4, fort: 7, refl: 10, vont: 4 },
     resistencias: { vulnerabilidadesDano: ['area'] },
     resistenciasTexto: 'Enxame: metade de armas, +50% dano de área',
-    biography: '<p>Bando anômalo de rouxinóis cujo canto adormece viajantes enquanto bica implacavelmente seus alvos.</p>',
     items: [
       makePower('ghaAv01PassPo100', { name: 'Canção de Ninar', img: IC.comandar, execucao: 'full', description: 'Qualquer ser que ouça fica inconsciente por 1 dia ou até ser acordado (Vontade CD 15 evita e garante imunidade por 1 semana).', resPericia: 'vont', cd: 15 }),
       makePower('ghaAv01PassPo200', { name: 'Enxame', img: IC.mordida, execucao: 'passive', description: 'Causa 2d6 pontos de dano de perfuração automaticamente no fim do turno a quem estiver em seu espaço.', formulaDano: '2d6', tipoDano: 'perfuracao' }),
@@ -301,7 +480,6 @@ function buildActors() {
     resistencias: { rdGeral: 5 },
     rd: '5',
     resistenciasTexto: 'Redução de dano 5',
-    biography: '<p>Adaga-montante viva pertencente a Makrônanos que se anima no chalé dourado.</p>',
     items: [
       makeAttack('ghaAv01ParaAtk10', { name: 'Corte', img: IC.espadaSortuda, dano: '1d8+10', tipoDano: 'corte', danoExtra: '1d6', tipoDanoExtra: 'fogo', criticoMargem: 19 }),
       makePower('ghaAv01ParaPod10', { name: 'Ambipresente', img: IC.sortudo, execucao: 'passive', description: 'Paradoxo tem uma ação padrão e uma ação de movimento extras por rodada.' })
@@ -323,7 +501,6 @@ function buildActors() {
     pericias: { inic: 5, perc: 3, fort: 3, refl: 7, vont: 12, enga: 11, intu: 3, furt: 6, ladi: 6, luta: 14 },
     resistencias: { danos: { corte: 5, frio: 5, perfuracao: 5 } },
     resistenciasTexto: 'Redução de corte, frio e perfuração 5',
-    biography: '<p>Cavaleiro condenado ao inferno por sua doutrina impiedosa de otimização marcial, retornado dos mortos com correntes infernais.</p>',
     items: [
       makeAttack('ghaAv01MassAt100', { name: 'Corrente com Espinhos', img: IC.amarras, dano: '2d8+12', tipoDano: 'corte', criticoMargem: 19 }),
       makePower('ghaAv01MassP1000', { name: 'Correntes do Inferno', img: IC.amarras, execucao: 'move', description: 'Invoca correntes em alcance médio deixando alvo agarrado (Reflexos CD 16 evita; Acrobacia/Atletismo CD 16 para escapar).', resPericia: 'refl', cd: 16 }),
@@ -343,7 +520,6 @@ function buildActors() {
     atributos: { for: 6, des: 2, con: 4, int: -2, sab: 1, car: -2 },
     attributes: { pv: { value: 200, max: 200 }, pm: { value: 0, max: 0 }, defesa: { value: 24 } },
     pericias: { inic: 5, perc: 5, fort: 17, refl: 11, vont: 5, luta: 17 },
-    biography: '<p>Construto Médio (ND 5). Estátua possuída por mais de cem demônios invocados por Zort-Wert na Torre de Zamir.</p>',
     items: [
       makeAttack('ghaAv02GargAt100', { name: 'Garras', img: IC.garra, dano: '2d10+10', tipoDano: 'corte', ataques: 2 }),
       makePower('ghaAv02GargP1000', { name: 'Imobilidade', img: IC.baluarte, execucao: 'passive', description: 'Enquanto imóvel, exige teste de Percepção (CD 35) para distingui-la de uma estátua.' })
@@ -364,13 +540,12 @@ function buildActors() {
     atributos: { for: 1, des: 2, con: 3, int: 5, sab: 2, car: 1 },
     attributes: { pv: { value: 74, max: 74 }, pm: { value: 25, max: 25 }, defesa: { value: 19 }, cd: 19 },
     pericias: { inic: 9, perc: 12, fort: 3, refl: 9, vont: 15, ades: 9, mist: 12, reli: 9, sobr: 9, luta: 12 },
-    biography: '<p>Pastora meio-elfa de magia rústica (maga 5º nível, CD 19, limite 5 PM). Equipada com bandoleira de poções, bordão, essências de mana, farrapos de ermitão e símbolo sagrado.</p>',
     items: [
       makeAttack('ghaAv02ElegAt100', { name: 'Bordão', img: IC.pancada, dano: '1d8+5', tipoDano: 'impacto', ataques: 2 }),
-      makePower('ghaAv02ElegP1000', { name: 'Armadura Arcana', img: IC.escudoFe, execucao: 'reaction', custo: 2, description: 'Recebe +5 na Defesa contra o próximo ataque que sofrer.' }),
-      makePower('ghaAv02ElegP2000', { name: 'Bola de Fogo', img: IC.bolaFogo, execucao: 'action', custo: 5, description: '8d6 de dano de fogo em raio de 6m em alcance médio (Reflexos CD 19 reduz à metade).', formulaDano: '8d6', tipoDano: 'fogo', resPericia: 'refl', cd: 19 }),
-      makePower('ghaAv02ElegP3000', { name: 'Explosão de Chamas', img: IC.explosaoChamas, execucao: 'action', custo: 3, description: 'Cone de 6m causando 3d6 fogo e em chamas (Reflexos CD 19 metade e evita condição).', formulaDano: '3d6', tipoDano: 'fogo', resPericia: 'refl', cd: 19 }),
-      makePower('ghaAv02ElegP4000', { name: 'Primor Atlético', img: IC.atropelar, execucao: 'action', custo: 4, description: 'Deslocamento muda para 18m e recebe +10 em Atletismo até o fim da cena.' })
+      makeSpell('ghaAv02ElegP1000', 'Armadura Arcana', { custoPM: 2, execucao: 'reaction', description: '<p><strong>Reação, 2 PM.</strong> Elegast recebe +5 na Defesa contra o próximo ataque que sofrer (CD 19, limite de 5 PM).</p>' }),
+      makeSpell('ghaAv02ElegP2000', 'Bola de Fogo', { custoPM: 5, formulaDano: '8d6', tipoDano: 'fogo', resistencia: 'Reflexos CD 19 reduz à metade', description: '<p><strong>Padrão, 5 PM.</strong> Elegast causa 8d6 pontos de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Reflexos CD 19 reduz à metade).</p>' }),
+      makeSpell('ghaAv02ElegP3000', 'Explosão de Chamas', { custoPM: 3, formulaDano: '3d6', tipoDano: 'fogo', resistencia: 'Reflexos CD 19 reduz o dano à metade e evita a condição', description: '<p><strong>Padrão, 3 PM.</strong> Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Reflexos CD 19 reduz o dano à metade e evita a condição).</p>' }),
+      makeSpell('ghaAv02ElegP4000', 'Primor Atlético', { custoPM: 4, duracao: 'scene', description: '<p><strong>Padrão, 4 PM.</strong> Até o fim da cena, o deslocamento de Elegast muda para 18m, ela recebe +10 em Atletismo e, em testes de perícias baseadas em Força, Destreza e Constituição (exceto ataque e resistência), rola dois dados e usa o melhor.</p>' })
     ]
   }));
 
@@ -388,13 +563,12 @@ function buildActors() {
     atributos: { for: 0, des: 2, con: 1, int: 5, sab: 0, car: 0 },
     attributes: { pv: { value: 140, max: 140 }, pm: { value: 55, max: 55 }, defesa: { value: 22 }, cd: 22 },
     pericias: { inic: 9, perc: 9, fort: 5, refl: 11, vont: 17, conh: 12, mist: 14, luta: 15 },
-    biography: '<p>Feiticeiro hobgoblin estrategista na Torre de Zamir (CD 22; 24 para necromancia*, limite 10 PM).</p>',
     items: [
       makeAttack('ghaAv02ZortAt100', { name: 'Adaga Profana', img: IC.adaga, dano: '1d4', tipoDano: 'perfuracao', danoExtra: '1d8', tipoDanoExtra: 'trevas', criticoMargem: 19 }),
-      makePower('ghaAv02ZortP1000', { name: 'Amedrontar*', img: IC.auraMedo, execucao: 'action', custo: 7, description: 'Animais e humanoides em alcance curto ficam apavorados por 1d4+1 rodadas (Vontade CD 24 reduz para abalado).', resPericia: 'vont', cd: 24 }),
-      makePower('ghaAv02ZortP2000', { name: 'Armadura Arcana', img: IC.escudoFe, execucao: 'action', custo: 7, description: 'Recebe +7 na Defesa por 1 dia.' }),
-      makePower('ghaAv02ZortP3000', { name: 'Crânio Voador*', img: IC.ataqueTrevas, execucao: 'action', custo: 6, description: 'Causa 6d8+6 de trevas em alcance médio e deixa criaturas a 3m abaladas (Fortitude CD 24 metade e evita).', formulaDano: '6d8+6', tipoDano: 'trevas', resPericia: 'fort', cd: 24 }),
-      makePower('ghaAv02ZortP4000', { name: 'Toque Vampírico*', img: IC.ataqueTrevas, execucao: 'action', custo: 6, description: 'Causa 10d6 trevas (Fortitude CD 24 metade) e recupera metade em PV.', formulaDano: '10d6', tipoDano: 'trevas', resPericia: 'fort', cd: 24 })
+      makeSpell('ghaAv02ZortP1000', 'Amedrontar', { custoPM: 7, resistencia: 'Vontade CD 24 reduz para abalado', description: '<p><strong>Padrão, 7 PM.</strong> Animais e humanoides à escolha de Zort em alcance curto ficam apavorados por 1d4+1 rodadas e depois abalados (Vontade CD 24 reduz para abalado). Conjurada com o aprimoramento de necromancia (CD 24).</p>' }),
+      makeSpell('ghaAv02ZortP2000', 'Armadura Arcana', { custoPM: 7, duracao: 'day', description: '<p><strong>Padrão, 7 PM.</strong> Zort recebe +7 na Defesa por 1 dia.</p>' }),
+      makeSpell('ghaAv02ZortP3000', 'Crânio Voador', { custoPM: 6, formulaDano: '6d8+6', tipoDano: 'trevas', resistencia: 'Fortitude CD 24 reduz à metade e evita a condição', description: '<p><strong>Padrão, 6 PM.</strong> Um crânio de energia negativa causa 6d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa todas as criaturas a 3m do alvo abaladas (Fortitude CD 24 reduz à metade e evita a condição). Conjurada com o aprimoramento de necromancia (CD 24).</p>' }),
+      makeSpell('ghaAv02ZortP4000', 'Toque Vampírico', { custoPM: 6, formulaDano: '10d6', tipoDano: 'trevas', resistencia: 'Fortitude CD 24 reduz à metade', description: '<p><strong>Padrão, 6 PM.</strong> Zort toca em uma criatura e causa 10d6 pontos de dano de trevas (Fortitude CD 24 reduz à metade) e recupera pontos de vida iguais à metade do dano causado. Conjurada com o aprimoramento de necromancia (CD 24).</p>' })
     ]
   }));
 
@@ -414,7 +588,6 @@ function buildActors() {
     resistencias: { rdGeral: 5, danos: { fogo: 10 } },
     rd: '5',
     resistenciasTexto: 'Redução de dano 5; redução de fogo 10',
-    biography: '<p>Inseto criatura dos bosques de Zibrene criado pela família Prieno para extração de seda de fogo.</p>',
     items: [
       makeAttack('ghaAv03BesAt0100', { name: 'Chifres', img: IC.chifres, dano: '1d8+9', tipoDano: 'perfuracao', ataques: 2 }),
       makePower('ghaAv03BesPo0100', { name: 'Pinçar', img: IC.agarrar, execucao: 'passive', description: '+2 em testes para agarrar e derrubar.' }),
@@ -439,7 +612,6 @@ function buildActors() {
     resistencias: { rdGeral: 5 },
     rd: '5',
     resistenciasTexto: 'Redução de dano 5',
-    biography: '<p>Estrategista e duelista da casa Medius portando o florete Pactífice ligado ao kraken.</p>',
     items: [
       makeAttack('ghaAv03DomAt0100', { name: 'Pactífice', img: IC.floreteFugaz, dano: '2d8+23', tipoDano: 'perfuracao', criticoMargem: 17, ataques: 2 }),
       makeAttack('ghaAv03DomAt0200', { name: 'Florete', img: IC.florete, dano: '1d8+20', tipoDano: 'perfuracao', criticoMargem: 17, ataques: 2 }),
@@ -462,7 +634,6 @@ function buildActors() {
     pericias: { inic: 8, perc: 6, fort: 6, refl: 12, vont: 18, luta: 26 },
     resistencias: { vulnerabilidadesDano: ['area'] },
     resistenciasTexto: 'Incorpóreo; forma coletiva (bando, +50% dano de área)',
-    biography: '<p>Tropa de mortos-vivos incorpóreos de elite que drena energia vital em combate em bando.</p>',
     items: [
       makeAttack('ghaAv03FalAt0100', { name: '[Bando] Golpe Drenante', img: IC.ataqueTrevas, dano: '4d8+30', tipoDano: 'trevas' }),
       makePower('ghaAv03FalPo0100', { name: 'Ataque em Bando', img: IC.comandar, execucao: 'passive', description: 'Exceder Defesa por 10+ causa dano dobrado; errar ainda causa metade do dano.' }),
@@ -483,7 +654,6 @@ function buildActors() {
     atributos: { for: 4, des: 3, con: 2, int: -4, sab: 1, car: -2 },
     attributes: { pv: { value: 14, max: 14 }, pm: { value: 0, max: 0 }, defesa: { value: 15 }, cd: 15 },
     pericias: { inic: 5, perc: 4, fort: 7, refl: 9, vont: 3, luta: 9 },
-    biography: '<p>Monstro alado das tempestades marítimas da rota Serpentária.</p>',
     items: [
       makeAttack('ghaAv03HarpA0100', { name: 'Garras', img: IC.garra, dano: '1d6+4', tipoDano: 'corte', ataques: 2 }),
       makePower('ghaAv03HarpP0100', { name: 'Agarrar Aprimorado', img: IC.agarrar, execucao: 'passive', description: 'Se acertar duas garras no mesmo alvo, faz agarrar (+12).' }),
@@ -507,7 +677,6 @@ function buildActors() {
     resistencias: { rdGeral: 5, vulnerabilidadesDano: ['fogo'] },
     rd: '5',
     resistenciasTexto: 'Imunidade a sentidos; natureza vegetal; redução de dano 5; vulnerabilidade a fogo',
-    biography: '<p>Planta carnívora cultivada pela família Falsteri em Zibrene para a colheita do valioso tecido cendálio.</p>',
     items: [
       makeAttack('ghaAv03LinhoA100', { name: 'Mordida Vegetal', img: IC.mordida, dano: '1d12+6', tipoDano: 'perfuracao', ataques: 2 }),
       makePower('ghaAv03LinhoP100', { name: 'Natureza Vegetal', img: IC.baluarte, execucao: 'passive', description: 'Imune a atordoamento e metamorfose; afetado por efeitos contra plantas monstruosas (Fortitude evita magias sem resistência).' }),
@@ -527,7 +696,6 @@ function buildActors() {
     atributos: { for: 2, des: 0, con: 3, int: -2, sab: 7, car: 3 },
     attributes: { pv: { value: 333, max: 333 }, pm: { value: 0, max: 0 }, defesa: { value: 33 }, cd: 26 },
     pericias: { inic: 7, perc: 10, fort: 21, refl: 15, vont: 8, luta: 26 },
-    biography: '<p>Campeã da arena da Confederação dos Mercadores sob comando da Liga da Fênix, unindo cabeças de bode, cão e leão sobre corpo táurico.</p>',
     items: [
       makeAttack('ghaAv03QuimA0100', { name: 'Mordidas (Três Cabeças)', img: IC.mordida, dano: '3d8+7', tipoDano: 'perfuracao', ataques: 3 }),
       makeAttack('ghaAv03QuimA0200', { name: 'Cascos', img: IC.atropelar, dano: '2d6+10', tipoDano: 'impacto' }),
@@ -551,7 +719,6 @@ function buildActors() {
     atributos: { for: 7, des: 1, con: 6, int: -2, sab: 1, car: -1 },
     attributes: { pv: { value: 300, max: 300 }, pm: { value: 0, max: 0 }, defesa: { value: 30 }, cd: 26 },
     pericias: { inic: 8, perc: 7, fort: 14, refl: 20, vont: 7, luta: 24 },
-    biography: '<p>Serpe bicéfala de porte gigantesco que lidera bandos contra caravanas e embarcações.</p>',
     items: [
       makeAttack('ghaAv03SerpAt100', { name: 'Mordida', img: IC.mordida, dano: '3d6+15', tipoDano: 'perfuracao' }),
       makeAttack('ghaAv03SerpAt200', { name: 'Ferrão Peçonhento', img: IC.veneno, dano: '2d12+15', tipoDano: 'perfuracao' }),
@@ -576,7 +743,6 @@ function buildActors() {
     resistencias: { rdGeral: 15, ic: ['caido', 'encantamento'] },
     rd: '15',
     resistenciasTexto: 'Imunidade a caído e encantamento; redução de dano 15',
-    biography: '<p>Aberração colossal dos desertos capaz de engolir caravanas inteiras. Furtividade +33 na areia.</p>',
     items: [
       makeAttack('ghaAv03VermAt100', { name: 'Mordida Colossal', img: IC.mordida, dano: '17d12+100', tipoDano: 'perfuracao' }),
       makePower('ghaAv03VermP1000', { name: 'Agarrar Aprimorado & Engolir', img: IC.engolir, execucao: 'action', description: 'Agarra livre (+60); engolido sofre 10d6+70 de impacto/turno (escapa causando 200 dano, Def 25, RD 0).', formulaDano: '10d6+70', tipoDano: 'impacto' }),
@@ -597,7 +763,6 @@ function buildActors() {
     pericias: { inic: 10, perc: 12, fort: 7, refl: 14, vont: 3, atle: 10, luta: 13, pont: 13 },
     resistencias: { vulnerabilidadesDano: ['area'] },
     resistenciasTexto: 'Bando (vulnerável a dano de área)',
-    biography: '<p>Grupo improvisado de aldeões ou marinheiros sob regras simplificadas de Bando.</p>',
     items: [
       makeAttack('ghaAv03TurbAt100', { name: '[Bando] Arma Simples (CaC)', img: IC.pancada, dano: '1d4+4', tipoDano: 'impacto', periciaAtaque: 'luta', proposito: 'corpo-a-corpo' }),
       makeAttack('ghaAv03TurbAt200', { name: '[Bando] Arma Simples (Distância)', img: IC.adaga, dano: '1d4+4', tipoDano: 'perfuracao', periciaAtaque: 'pont', alcance: 'short', proposito: 'disparo' }),
@@ -618,7 +783,6 @@ function buildActors() {
     pericias: { inic: 12, perc: 14, fort: 9, refl: 14, vont: 4, atle: 14, luta: 16, pont: 16 },
     resistencias: { vulnerabilidadesDano: ['area'] },
     resistenciasTexto: 'Bando (vulnerável a dano de área)',
-    biography: '<p>Formação militar organizada (guardas ou mercenários) usando regras de Bando.</p>',
     items: [
       makeAttack('ghaAv03PeloAt100', { name: '[Bando] Arma Marcial (CaC)', img: IC.espadaLonga, dano: '2d6+10', tipoDano: 'corte', periciaAtaque: 'luta', proposito: 'corpo-a-corpo' }),
       makeAttack('ghaAv03PeloAt200', { name: '[Bando] Arma Marcial (Distância)', img: IC.espadaCurta, dano: '2d6+10', tipoDano: 'perfuracao', periciaAtaque: 'pont', alcance: 'short', proposito: 'disparo' }),

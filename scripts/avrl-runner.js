@@ -20,6 +20,7 @@ const path = require('path');
 const fs = require('fs');
 const { resolveToken, resolveIcon, isVerifiedIconPath, repairBrokenIconPath } = require('./icon-resolver');
 const { discoverPacksFromModuleJson } = require('./pack-discovery');
+const { isCanonicalSpell, canonicalSpellFields } = require('./spell-library');
 const {
   ALL_SKILLS,
   generateId,
@@ -921,6 +922,44 @@ function hookValidateAndRemediateItem(itemDoc, embeddedEffects = []) {
         modified = true;
       }
     }
+  }
+
+  // D. Classificação canônica magia × poder (openspec/changes/enforce-spec-conformance-gates)
+  //    Um `poder` cujo nome é magia canônica do Tormenta20 é reconvertido para `magia`
+  //    com o schema de SpellData preenchido a partir do índice do sistema.
+  if (itemDoc.type === 'poder' && isCanonicalSpell(itemDoc.name)) {
+    const canon = canonicalSpellFields(itemDoc.name);
+    const sys = itemDoc.system || (itemDoc.system = {});
+    itemDoc.type = 'magia';
+    if (!Number.isInteger(Number(sys.circulo)) || Number(sys.circulo) < 1) sys.circulo = canon.circulo;
+    if (!['arc', 'div', 'uni'].includes(String(sys.tipo))) sys.tipo = canon.tipo;
+    if (!['abj', 'adv', 'con', 'enc', 'evo', 'ilu', 'nec', 'tra'].includes(String(sys.escola))) sys.escola = canon.escola;
+    if (!sys.alcance) sys.alcance = canon.alcance;
+    if (!sys.alvo) sys.alvo = canon.alvo;
+    if (!sys.area) sys.area = canon.area;
+    if (!sys.duracao || typeof sys.duracao !== 'object') sys.duracao = canon.duracao;
+    if (!sys.resistencia || typeof sys.resistencia !== 'object') {
+      sys.resistencia = {
+        pericia: canon.resistenciaPericia || '',
+        atributo: canon.resistenciaAtributo || '',
+        bonus: 0,
+        txt: canon.resistencia || ''
+      };
+    }
+    if (!Array.isArray(sys.aprimoramentos)) sys.aprimoramentos = [];
+    if (sys.preparada === undefined) sys.preparada = true;
+    if ((!Array.isArray(sys.rolls) || sys.rolls.length === 0) && Array.isArray(canon.rolls)) {
+      sys.rolls = canon.rolls.filter((r) => r.type === 'dano').map((r, i) => ({
+        name: r.name || 'Dano',
+        key: `dano${i}`,
+        type: 'dano',
+        parts: r.parts,
+        versatil: '',
+        adaptavel: ''
+      }));
+    }
+    anomalies.push(`Classificação corrigida: "${itemDoc.name}" era poder e é magia canônica (${canon.circulo}º círculo/${canon.escola})`);
+    modified = true;
   }
 
   return { itemDoc, embeddedEffects, modified, anomalies };
