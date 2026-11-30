@@ -140,7 +140,8 @@ All powers, variant class features, hunter powers, regional origins, variant rac
 - **THEN** types, prices, and special properties match the published descriptions
 
 ### Requirement: Canonical Spell Item Schema & Classification
-All spells created in `packs/Itens_T20` or embedded in actors SHALL comply with the Tormenta20 `SpellData` specification.
+
+All spells created in `packs/Itens_T20` or embedded in actors SHALL comply with the Tormenta20 `SpellData` specification and SHALL be produced exclusively by `buildSpellItem()` in `scripts/create-entry.js`. The conformance gate SHALL verify every actor-embedded `magia` against that canonical schema: `system.resistencia.txt` drawn from the system spell index, `system.rolls[]` for any dice cited in the description, and no `CD <n>` inside the spell description.
 
 #### Scenario: Spell attributes schema compliance
 - **GIVEN** a spell item of type `magia`
@@ -151,6 +152,13 @@ All spells created in `packs/Itens_T20` or embedded in actors SHALL comply with 
 - **AND** `system.ativacao.execucao` is one of `action`, `reaction`, `move`, `full`, `free`, `passive`
 - **AND** `system.ativacao.custo` matches the circle or published PM cost
 - **AND** `system.description.value` contains the full formatted spell text
+
+#### Scenario: Spell description cites a CD
+
+- **GIVEN** a spell item whose description or resistance text cites `CD 24`
+- **WHEN** the conformance gate runs
+- **THEN** the spell is reported as non-compliant, because the CD belongs to the casting actor and not to the spell
+- **AND** the description must be transcribed verbatim from the publication
 
 ### Requirement: Dragão Brasil #232 Canonical Lycanthropy Items and Powers
 All lycanthropy powers, destiny powers, hybrid forms, and beast forms from Dragão Brasil #232 SHALL be stored in `packs/Itens_T20` inside appropriate canonical folders with strictly 16-character alphanumeric primary IDs (`/^[a-zA-Z0-9]{16}$/`), complete descriptions under `system.description.value`, and structured active effects.
@@ -166,3 +174,74 @@ All lycanthropy powers, destiny powers, hybrid forms, and beast forms from Drag�
 - **GIVEN** the beast forms (Lobo, Onça, Rato, Selako, Texugo) and hybrid form
 - **WHEN** the powers are validated in `packs/Itens_T20`
 - **THEN** each form exists as an individual power with distinct mechanical benefits and natural attacks
+
+### Requirement: Spell versus Power Classification Gate
+
+Every `poder` document in the repository SHALL be cross-checked against the canonical Tormenta20 spell index (`packs/_source/magias` of the reference system). A `poder` whose normalized name equals a canonical spell name is a **violation**; spells MUST be `type: "magia"` with the `SpellData` schema. Conversely, every `magia` SHALL declare `circulo` between 1 and 5, `tipo` in `{arc, div, uni}`, `escola` in `{abj, adv, con, enc, evo, ilu, nec, tra}`, a valid `ativacao.execucao` and a non-empty `description.value`.
+
+#### Scenario: Creature power whose name is a canonical spell
+
+- **GIVEN** an actor-embedded item `type: "poder"` named *Bola de Fogo* created from a statblock line `Magias — ... lança magias como um mago`
+- **WHEN** `npm run validate:conformance` runs
+- **THEN** the gate reports `Divergência de classificação` naming actor, item and the expected `magia` type
+- **AND** `npm run ci:quality` fails until the item is rebuilt as `magia`
+
+#### Scenario: Spell item with incomplete schema
+
+- **GIVEN** a `magia` item with `circulo` outside 1..5 or `escola` not in the canonical keys
+- **WHEN** the conformance gate runs
+- **THEN** the gate fails with the offending field and value
+
+### Requirement: Canonical Biography Enforcement for Every Publication
+
+Every `npc` actor of every publication SHALL carry the dual-blockquote biography contract defined in `actors-specification`: a creature quote with `border-left: 5px solid #800000`, a field-observer quote with `border-left: 5px solid #006400`, an Arial descriptive paragraph and the creature name highlighted with `color: #800000; font-weight: bold`.
+
+#### Scenario: Publication whose actors lack citation blockquotes
+
+- **GIVEN** a publication whose 27 actors store a single `<p>` biography without blockquotes
+- **WHEN** the conformance gate runs
+- **THEN** each non-compliant actor is reported
+- **AND** the publication validator fails until `buildCanonicalBiography()` output is stored
+
+#### Scenario: Complaint biography produced through the shared helper
+
+- **GIVEN** an injector calling `buildCanonicalBiography({ citacao, observador, descricao })`
+- **WHEN** the gate runs over the regenerated pack
+- **THEN** both blockquote colors, the Arial paragraph and the bold-red name are found
+- **AND** no manual HTML editing is required in the injector
+
+### Requirement: Canonical Spell Resistance Fields
+
+Every `magia` item SHALL store `system.resistencia` in the canonical Tormenta20 convention: `pericia` MUST be empty, `atributo` MUST be the caster's spellcasting attribute (`int`, `sab` or `car`) — never the saving-throw attribute of the target — `bonus` MUST be `0` unless an enhancement raises the DC, and `txt` MUST be the short canonical phrase from the system spell index (e.g. `Vontade parcial`, `Fortitude reduz à metade`). The numeric spell DC SHALL NOT appear in `resistencia.txt` nor in `system.description.value`; it belongs to `actor.system.attributes.cd`.
+
+#### Scenario: Spell built from a statblock resistance sentence
+
+- **GIVEN** an item built with `resistencia: "Fortitude CD 24 reduz à metade"` for an arcane caster
+- **WHEN** the item is written to a pack
+- **THEN** `resistencia.pericia` is `""`, `resistencia.atributo` is `"int"`, `resistencia.bonus` is `0`
+- **AND** `resistencia.txt` carries the canonical phrase without any `CD <n>`
+- **AND** `makeSpell` aborts with an explicit error if the description still cites a DC
+
+#### Scenario: Conformance gate rejects inferred resistance attribute
+
+- **GIVEN** a `magia` whose `resistencia.atributo` is `sab`, `con` or `des` (target saving-throw attribute)
+- **WHEN** `npm run validate:conformance` runs
+- **THEN** the gate fails naming actor, item and the received attribute
+- **AND** the failure message states that the attribute is the caster's DC attribute
+
+### Requirement: Spell DC Belongs to the Actor
+
+The numeric spell DC SHALL NOT be stored in the spell item. On the actor, `system.attributes.cd` SHALL be at least the CD declared in the statblock line `Magias <nome> lança magias ... (CD nn`. For NPCs without that line the gate SHALL NOT assert a value, because the sheet CD also covers statblock abilities (e.g. `Fortitude CD 13`) and is curated by `validate:fidelity`. No CD value SHALL be derived by arithmetic or copied from another creature.
+
+#### Scenario: Caster whose sheet CD is below the declared spell DC
+
+- **GIVEN** *Zort-Wert*, whose PDF declares `(CD 22, 24 para necromancia)`, with `attributes.cd = 18`
+- **WHEN** `npm run validate:conformance` runs
+- **THEN** the gate fails with `attributes.cd 18 é menor que a CD de conjuração declarada no PDF (22)`
+
+#### Scenario: Non-caster with an ability DC
+
+- **GIVEN** *Lacedon Lacerado*, whose statblock declares `Fortitude CD 13` inside a special ability and has no `Magias` line
+- **WHEN** the conformance gate runs
+- **THEN** no CD assertion is made on the actor
+- **AND** `validate:fidelity` keeps auditing its curated CD

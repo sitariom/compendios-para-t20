@@ -183,9 +183,8 @@ The compendium `packs/Diarios_T20` SHALL contain *Fúlgor dos Deuses — Ediçã
 - **WHEN** `npm run validate:fullgor28` executes
 - **THEN** the journal has 7 valid 16-char pages, all 3 tables have 6, 10, and 8 valid 16-char results respectively, and the macro is a valid `script` macro
 
-
 ### Requirement: Canonical Threat Actors and Hazards of Fúlgor dos Deuses Edition 29
-Threats and hazards from Edition 29 (*Dor Profunda*) SHALL reside in hierarchical pack `rt20-029-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-29/rt20-029-ameacas` with 16-char `fld29*` IDs, 34 skills, dynamic defense base (`base + des === value`), atomic abilities, and exclusive 2-Minute Tabletop transparent tokens (`3x3` Enorme, `4x4` Colossal).
+All canonical threats and hazards from Edition 29 (*Dor Profunda*) SHALL be stored directly inside hierarchical pack `rt20-029-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-29/rt20-029-ameacas` (`Revista Tormenta 20 -> Fúlgor dos Deuses -> Edição 29 — Dor Profunda`). Each NPC threat MUST possess strictly 16-character alphanumeric primary IDs (`fld29*`), 34 skills under `system.pericias` with `.value = fichaVal` and residual difference in `outros`, dynamic defense base (`base + des === value`), official statblock CD (`Guardião`: 24, `Namasqall`: 31), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, and exclusive 2-Minute Tabletop transparent tokens sized to grid (`3x3` for Enorme, `4x4` for Colossal).
 
 #### Scenario: Guardião do Lamento Abissal schema validation
 - **GIVEN** the NPC Guardião do Lamento Abissal published in RT20 #29 (ND 9)
@@ -211,7 +210,7 @@ Threats and hazards from Edition 29 (*Dor Profunda*) SHALL reside in hierarchica
 - **THEN** both use type `hazard`, ND `9`, valid 2-Minute Tabletop tokens, and verbatim rules for the 4 successes / aquatic encounters and the 3 trials eliminating `12d6` essence damage
 
 ### Requirement: Edition 29 Relics, Partners, and Spoils
-Edition 29 equipment and spoils SHALL reside in `rt20-029-equipamentos` (`Búzio da Maré Furiosa` and `Estilhas Cristalinas de Mynath`), and campaign partners SHALL reside in `rt20-029-poderes` as `poder` items with `system.subtipo: "parceiro"` and `ActiveEffects`.
+Edition 29 equipment and spoils SHALL be stored in `rt20-029-equipamentos` (`Búzio da Maré Furiosa` and `Estilhas Cristalinas de Mynath`), and campaign partners SHALL be stored in `rt20-029-poderes` as items of type `poder` with `system.subtipo: "parceiro"` and structured `ActiveEffects` (`Parceira: Liriavel Cintilara (Campanha Dor Profunda)` and `Parceiro: "Thalgrimm" Sangue de Ferro (Médico Veterano)`).
 
 #### Scenario: Liriavel Cintilara and Búzio da Maré Furiosa schema validation
 - **GIVEN** Liriavel Cintilara partner in `rt20-029-poderes` and Búzio da Maré Furiosa in `rt20-029-equipamentos`
@@ -220,7 +219,7 @@ Edition 29 equipment and spoils SHALL reside in `rt20-029-equipamentos` (`Búzio
 - **AND** Búzio da Maré Furiosa has `type: "equipamento"` with verbatim summoning rules (Atuação CD 15 or Fortitude CD 20, 12-hour tide cooldown)
 
 ### Requirement: Adventure Journal, Roll Tables, and Narrative Combat Macro for Edition 29
-Compendium `rt20-029-diarios` SHALL contain *Fúlgor dos Deuses — Edição 29: Dor Profunda* (7 pages under `!journal.pages!`, `ownership.default: -1`). `rt20-029-tabelas` SHALL contain 3 tables (10, 4, and 18 results under `!tables.results!`). `rt20-029-macros` SHALL contain the interactive v12–v14 macro *Rastreador: Combate contra Mynath & Regras Subaquáticas (Edição 29)*.
+The compendium `rt20-029-diarios` SHALL contain *Fúlgor dos Deuses — Edição 29: Dor Profunda* (7 pages under `!journal.pages!`, `ownership.default: -1`, zero broken `@UUID` references). `rt20-029-tabelas` SHALL contain 3 tables (`Guardião do Lamento Abissal — Frases de Combate`, `Templo do Oceano — Ações de Arena do Guardião`, and `Mynath, o Eco Dourado — Provocações por Estágio`) with 10, 4, and 18 valid 16-char results respectively under `!tables.results!`. `rt20-029-macros` SHALL contain the interactive macro *Rastreador: Combate contra Mynath & Regras Subaquáticas (Edição 29)* compatible with Foundry v12–v14 (`DialogV2` with `Dialog` fallback).
 
 #### Scenario: Validating Edition 29 journal, tables, macro, and compliance
 - **GIVEN** the Edition 29 documents across `rt20-029-*` hierarchical packs
@@ -228,7 +227,7 @@ Compendium `rt20-029-diarios` SHALL contain *Fúlgor dos Deuses — Edição 29:
 - **THEN** the journal has 7 valid 16-char pages with resolved `@UUID` links, all 3 tables have 10, 4, and 18 valid 16-char results, and the macro is a valid `script` macro
 
 ### Requirement: Canonical Threat Actors, NPCs, and Hazards of Fúlgor dos Deuses Edition 30
-All canonical NPCs, threats, and hazards from Edition 30 (*Guerra e Paz*) SHALL reside in hierarchical pack `rt20-030-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-30/rt20-030-ameacas` with 16-char `fld30*` IDs, 34 skills, dynamic defense base (`base + des === value`), atomic abilities, individual spell items for Dalíria, embedded physical equipment (`equipado: false`), and exclusive 2-Minute Tabletop transparent tokens (`1x1` Medium, `4x4` Colossal).
+All canonical NPCs, threats, and hazards from Edition 30 (*Guerra e Paz*) SHALL be stored directly inside hierarchical pack `rt20-030-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-30/rt20-030-ameacas` (`Revista Tormenta 20 -> Fúlgor dos Deuses -> Edição 30 — Guerra e Paz`). Each NPC actor MUST possess strictly 16-character alphanumeric primary IDs (`fld30*`), 34 skills under `system.pericias`, dynamic defense base (`base + des === value`), official statblock CD (`Elanor`: 28, `Dalíria`: 28, `Devoto`: 22, `Coral Branco`: 30), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, individual spell items for Dalíria, embedded physical equipment (`equipado: false`), and exclusive 2-Minute Tabletop transparent tokens (`1x1` Medium, `4x4` Colossal).
 
 #### Scenario: Elanor Lúmen-Velho and Dalíria de Marah schema validation
 - **GIVEN** the NPCs Elanor Lúmen-Velho and Dalíria de Marah published in RT20 #30 (both ND 8)
@@ -254,10 +253,10 @@ Edition 30 spoils SHALL reside in `rt20-030-equipamentos` (`Estilhas Cristalinas
 #### Scenario: Dalíria de Marah partner ActiveEffect schema validation
 - **GIVEN** `Parceira: Dalíria de Marah (Veterana Especial)` in `rt20-030-poderes`
 - **WHEN** the item document is validated
-- **THEN** type is `poder`, `system.subtipo` is `parceiro`, and a `BaseEffect` ActiveEffect grants `+3` to Defense and Saving Throws
+- **THEN** type is `poder`, `system.subtipo` is `parceiro`, and a `BaseEffect` ActiveEffect grants `+3` to Defense and Saving Throws (`system.attributes.defesa.bonus` and `system.modificadores.pericias.resistencia`)
 
 ### Requirement: Adventure Journal, Roll Tables, and Sanctuary Macro for Edition 30
-`rt20-030-diarios` SHALL contain *Fúlgor dos Deuses — Edição 30: Guerra e Paz* (7 pages under `!journal.pages!`, `ownership.default: -1`). `rt20-030-tabelas` SHALL contain 3 tables (10, 10, and 4 results under `!tables.results!`). `rt20-030-macros` SHALL contain the interactive v12–v14 macro *Rastreador: Prova das Mãos Vazias, Coral Branco & Sentença (Edição 30)*.
+`rt20-030-diarios` SHALL contain *Fúlgor dos Deuses — Edição 30: Guerra e Paz* (7 pages under `!journal.pages!`, `ownership.default: -1`, zero broken `@UUID` links). `rt20-030-tabelas` SHALL contain 3 tables (`Devotos Fullgori — Frases em Combate`, `Coral Branco — Frases em Combate`, and `A Presença — Eventos Espirituais de Thalgrimm`) with 10, 10, and 4 valid 16-char results under `!tables.results!`. `rt20-030-macros` SHALL contain the interactive v12–v14 macro *Rastreador: Prova das Mãos Vazias, Coral Branco & Sentença (Edição 30)*.
 
 #### Scenario: Validating Edition 30 journal, tables, macro, and compliance
 - **GIVEN** the Edition 30 documents across `rt20-030-*` hierarchical packs

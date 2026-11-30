@@ -1,6 +1,18 @@
 # Changelog
 
-## v2.4.4 - em preparação
+## v2.5.0 - 2026-11-30
+
+- **Revista Tormenta 20 #33 — Fúlgor dos Deuses: Visita à Memória (`RT20-033`, `scripts/inject-fullgor33.js`, `scripts/validate-fullgor33-compliance.js`)**:
+  - **4 packs hierárquicos novos** (`module.json`: 104 → **108**): `rt20-033-ameacas`, `rt20-033-diarios`, `rt20-033-tabelas` e `rt20-033-macros`. A edição **não** recebe packs de item porque o material não publica nenhuma ficha de equipamento, artefato, poder ou parceiro — os equipamentos citados (`Espada bastarda sagrada, loriga segmentada`; `Armadura completa de adamante defensora, machado de guerra aumentado energético magnífico`) existem como itens embutidos dos atores.
+  - **2 criaturas canônicas**: `Probo` (`fld33ProboPatrul`, ND 11, Defesa 40 = base 38 + Des 2, PV 550, PM 58, CD 31 de clérigo 11º, `Espada bastarda sagrada x3 +26 (1d10+23, 19, mais 2d6 frio)`, `cura acelerada 5, imunidade a frio, redução de dano 10, resistência a magia +5`, 4 magias divinas e os poderes *Analisar Suspeito*, *Ler seus Direitos*, *Negar Recurso*) e `Klunc, o Bárbaro` (`fld33KluncBarbar`, ND 13, Defesa 42 = base 41 + Des 1, PV 410, `Machado de guerra energético x3 +38 (3d6+35 essência, x3)`, RD 15 e as cinco habilidades de Klunc).
+  - **5 desafios com mecânica de contador** como atores `hazard`: *A Ruína que Lembra* (ND 13, 4×3, Von CD 28 por teste, Religião CD 30 vale 2 sucessos), *Selva de Pedra* (ND 13, 5×3), *O Cartório da Compreensão* (**sem ND no PDF**, três declarações obrigatórias), *Tomos Infinitos* (ND 13, 5×3) e *Batalhas Históricas* (ND 13, 4×3, cada falha gera encontro `ND 10+1d4`) — todas as tabelas de perícia transcritas **verbatim**.
+  - **Diário de 7 páginas** e **uma tabela de rolagem** (*Visões do Tomo da Memória*, `1d6`, 6 resultados verbatim, CD 28 nos resultados 1–5 e **CD 30** no resultado 6), mais a macro *Visita à Memória — Perigos & Visões (Edição 33)* com contadores, efeitos escalonados e a rolagem 1d6 das visões.
+  - **Selo de layout não vira dado**: o `ND 11` do Probo chega intercalado na habilidade *Negar Recurso* (`… até ND 11 o fim da cena`) e o `ND 13` do Klunc vem colado em `Tesouro Nenhum.ND 13`; ambos foram tratados como etiqueta da ficha, com o texto da habilidade transcrito sem o selo — e o validador garante isso.
+  - **CD do Klunc = 35, transcrita**: a ficha não traz linha *Magias*; a única CD declarada é a de *Amigo de Klunc* (`CD para resistir 35`). Nada de fórmula.
+- **Correção do extrator de PDF (`scripts/extract-db.py`)**: o JSON era emitido em cp1252 e lido como UTF-8, gerando mojibake (`Bárbaro` → `B?rbaro`). Isso derrubava a rastreabilidade PDF de `RT20-033` para **70% (7/10)** e cegava os gates de verbatim em trechos acentuados. Com `sys.stdout.reconfigure(encoding="utf-8")` a cobertura foi a **100% (10/10)**, e todo material futuro herda a correção.
+- **Validação executada**: `validate:fullgor33` **318 checagens / 0 erros** · `audit` **100% de integridade** · `validate:fidelity` **3188/0** · `validate:conformance` **613/0** · `avrl` **convergência na iteração #1** · `catalogo-runner --material RT20-033 --blind-audit` **10 validados, 0 bloqueados, 0 escalonados**.
+
+## v2.4.4 - não publicada (conteúdo incluído na v2.5.0)
 
 - **Playwright passa a validar itens embutidos nas fichas (`scripts/validate-foundry-playwright.js`)**:
   - O plano de amostragem abria **todos os atores** mas apenas **um item por subtipo de pack** — as 8 magias de `PUB-GHANOR-SO-AVENTURAS` (itens embutidos em *Elegast* e *Zort-Wert*, chaves `!actors.items!`) **nunca eram abertas** no Foundry. Foi por essa fenda que passaram o campo de CD errado e as citações inventadas da v2.4.2.

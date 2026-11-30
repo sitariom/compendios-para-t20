@@ -528,7 +528,8 @@ const STRICT_ACTOR_IDS = new Set([
   'fld28LiriavelQui', 'fld28RashidFullg', // Ed. 28
   'fld30ElanorLumVA', 'fld30DaliriaMara', 'fld30DevotoMarah', 'fld30CoralBranco', // Ed. 30
   'fld31IscoFullgor', 'fld31JardineiroD', 'fld31LisandraDet', // Ed. 31
-  'fld32TurbaEnfure', 'fld32VigiaDevolu', 'fld32LysenneEuch', 'fld32EucharionFu' // Ed. 32
+  'fld32TurbaEnfure', 'fld32VigiaDevolu', 'fld32LysenneEuch', 'fld32EucharionFu', // Ed. 32
+  'fld33ProboPatrul', 'fld33KluncBarbar' // Ed. 33
 ]);
 
 /**

@@ -6,16 +6,23 @@ The actors-specification capability defines the authoritative specification and 
 ## Requirements
 
 ### Requirement: Canonical Threat and NPC Data Schema
-Every Actor of type `npc` SHALL conform strictly to the Tormenta20 Foundry VTT system data model and canonical Threat Creator Macro v6 specifications. Each threat MUST include structured details (`nd`, `role`, `tipo`, `tamanho`), complete ability scores (`for`, `des`, `con`, `int`, `sab`, `car`) with `value`, `base`, `racial: 0`, and `bonus: 0`, core attributes (`pv`, `pm`, `defesa`, `cd`), full movement speeds object (`walk`, `burrow`, `climb`, `fly`, `swim`, `hover: false`, `unit: "m"`), and biography formatted strictly according to the canonical dual-blockquote standard: a primary atmospheric/creature quote (`border-left: 5px solid #800000`), an in-world field observer quote canonically featuring goblin chronicler Grunk Ferroforja (`border-left: 5px solid #006400`), and an Arial descriptive presentation paragraph introducing the creature with its name highlighted in bold red (`color: #800000; font-weight: bold;`).
+
+Every Actor of type `npc` SHALL conform strictly to the Tormenta20 Foundry VTT system data model and canonical Threat Creator Macro v6 specifications. Each threat MUST include structured details (`nd`, `role`, `tipo`, `tamanho`), complete ability scores (`for`, `des`, `con`, `int`, `sab`, `car`) with `value`, `base`, `racial: 0`, and `bonus: 0`, core attributes (`pv`, `pm`, `defesa`, `cd`), full movement speeds object (`walk`, `burrow`, `climb`, `fly`, `swim`, `hover: false`, `unit: "m"`), and a biography produced exclusively by `buildCanonicalBiography()` in `scripts/create-entry.js`, which emits the primary atmospheric/creature quote (`border-left: 5px solid #800000`), the in-world field observer quote canonically featuring goblin chronicler Grunk Ferroforja (`border-left: 5px solid #006400`), the descriptive presentation paragraph (`font-family:Arial, sans-serif`) with the creature name highlighted in bold red (`color: #800000; font-weight: bold`) and a `Fonte: <publicação>, p. N` footer.
 
 #### Scenario: Creating a canonical threat actor
+
 - **GIVEN** a threat defined in an official Tormenta20 publication or Dragão Brasil
 - **WHEN** the actor document is constructed
 - **THEN** details contain valid `nd`, `papel` (solo, lacaio, padrao), `tipo`, and `tamanho`
-- **AND** ability scores and attributes are strictly formatted with numeric `value` and `max` fields
-- **AND** biography contains dual blockquotes with distinct border colors (`#800000` and `#006400`)
+- **AND** biography contains both blockquotes with the canonical border colors
 - **AND** the second blockquote attributes field observations to Grunk Ferroforja
-- **AND** a descriptive presentation paragraph introduces the creature's physiology and Tormenta20 adaptation
+- **AND** the descriptive paragraph reproduces the publication's own text with a page citation
+
+#### Scenario: Biography without source citation
+
+- **GIVEN** an actor whose biography omits the `Fonte:` footer
+- **WHEN** the conformance gate runs
+- **THEN** the actor is reported as non-compliant and the source page must be supplied from `extracao.json`
 
 ### Requirement: Dynamic Defense Base Calculation
 Because the Tormenta20 system dynamically computes total Defense via `prepareDefense` as `defesa.base + @des + outros`, the actor's stored `system.attributes.defesa.base` SHALL be set strictly to `defesa_ficha - destreza` to prevent duplicate Dexterity addition.
@@ -263,3 +270,40 @@ Every Threat or NPC Actor whose published statblock includes an `Equipamento` li
 - **THEN** `system.detalhes.equipamento` equals the exact published `Equipamento` line
 - **AND** embedded items exist in `!actors.items!` for the armor (`equipamento`, `equipado: false`), shield (`equipamento`, `equipado: false`), and weapon (`arma`)
 - **AND** `npm run validate:fidelity` confirms every equipment entry is present as a real item on the actor without altering Defense or skill totals
+
+### Requirement: Canonical Biography Enforcement for Every Publication
+
+Every `npc` actor of every publication SHALL carry the dual-blockquote biography contract defined by `actors-specification`: a creature quote with `border-left: 5px solid #800000`, a field-observer quote with `border-left: 5px solid #006400`, an Arial descriptive paragraph and the creature name highlighted with `color: #800000; font-weight: bold`, followed by a `Fonte:` footer citing the publication and page. The dual-blockquote biography contract SHALL be grounded in the publication's own text: the body of each blockquote MUST appear verbatim in the extracted PDF of that publication (normalization tolerant to justification hyphenation, accents and punctuation), and the attribution MUST reference (a) a character or creature whose name occurs in the source text, (b) the publication itself (`<título>, p. N`) or (c) the canonical statblock (`Ficha canônica, p. N`). Invented personas — including the project's *Grunk Ferroforja* chronicler outside the Dragão Brasil publications where he actually appears — MUST NOT sign a citation.
+
+#### Scenario: Publication whose actors lack citation blockquotes
+
+- **GIVEN** a publication whose 27 actors store a single `<p>` biography without blockquotes
+- **WHEN** `npm run validate:conformance` runs
+- **THEN** each non-compliant actor is reported with the missing marker
+- **AND** the publication cannot be promoted to `PUBLICADO`
+
+#### Scenario: Biography produced through the shared helper
+
+- **GIVEN** an injector calling `buildCanonicalBiography({ citacao, observador, descricao, fonte })`
+- **WHEN** the regenerated pack is validated
+- **THEN** both blockquote colors, the Arial paragraph, the bold-red name and the `Fonte:` footer are found
+
+#### Scenario: Biography quote paraphrased instead of transcribed
+
+- **GIVEN** an NPC biography whose creature quote reads "Qualquer herói que pise aqui…" while the PDF says "…que pisa aqui…"
+- **WHEN** `npm run validate:conformance` runs
+- **THEN** the gate fails with `citação de biografia não é verbatim do PDF`
+- **AND** the offending excerpt is printed for correction
+
+#### Scenario: Citation signed by a persona absent from the material
+
+- **GIVEN** a biography whose observer quote is attributed to `Grunk Ferroforja, Goblin Escriba` in a publication whose PDF does not contain that name
+- **WHEN** the conformance gate runs
+- **THEN** the gate fails with `atribuição de citação sem lastro no material`
+- **AND** the message lists the accepted attributions (source character, publication, canonical statblock)
+
+#### Scenario: Biography helper refuses to invent an observer
+
+- **GIVEN** a call to `buildCanonicalBiography` without `observadorAutor`
+- **WHEN** the injector runs
+- **THEN** the helper throws, requiring an explicit attribution

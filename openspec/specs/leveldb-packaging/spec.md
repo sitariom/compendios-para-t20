@@ -6,17 +6,10 @@ The leveldb-packaging capability defines the authoritative specification and qua
 ## Requirements
 
 ### Requirement: ClassicLevel Key Hierarchy and Namespace Segregation
-All 6 compendium packs SHALL store documents within ClassicLevel key-value databases adhering strictly to Foundry VTT LevelDB namespaces:
-- `Ameacas_T20`: Root documents under `!actors!${_id}`
-- `Itens_T20`: Root documents under `!items!${_id}`
-- `Macros_T20`: Root documents under `!macros!${_id}`
-- `Tabelas_T20`: Root documents under `!tables!${_id}`
-- `Diarios_T20`: Root documents under `!journal!${_id}`
-- `Playlist_T20`: Root documents under `!playlists!${_id}`
-- Folders in all packs: Folders under `!folders!${folderId}`
+All compendium packs declared in `module.json` — both the 6 legacy root packs and hierarchical packs under `packFolders` — SHALL store documents in ClassicLevel databases adhering strictly to Foundry VTT LevelDB namespaces (`!actors!`, `!items!`, `!macros!`, `!tables!`, `!journal!`, `!playlists!`, `!folders!`).
 
 #### Scenario: Inspecting root document keys in LevelDB
-- **GIVEN** any compendium pack opened with ClassicLevel
+- **GIVEN** any compendium pack declared in `module.json` opened with ClassicLevel
 - **WHEN** keys are enumerated via iterator
 - **THEN** every root document key starts with the pack's designated namespace
 - **AND** contains exactly one unique 16-character alphanumeric identifier
@@ -38,16 +31,12 @@ Subdocuments belonging to actors, items, journals, and tables SHALL be stored un
 - **AND** deleting or updating the actor synchronizes all associated subdocuments
 
 ### Requirement: Zero-Tolerance Integrity Audit Gate
-Before any release or merge to `main`, all 6 compendiums SHALL pass the automated audit suite `npm run audit` (`scripts/audit.js`) with zero errors:
-- 0 JSON syntax or serialization errors
-- 0 documents missing an `_id`
-- 0 documents assigned to non-existent or orphan folders
-- 0 broken subdocument parent chains
+Before any release or merge to `main`, all compendium packs declared in `module.json` SHALL pass `npm run audit` (`scripts/audit.js`) with zero errors: 0 JSON errors, 0 missing `_id`, 0 orphan folders, 0 broken subdocuments, and 0 v13/v14 DataModel violations.
 
 #### Scenario: Running compendium audit before release
-- **GIVEN** modified LevelDB packs in the working directory
+- **GIVEN** modified LevelDB packs declared in `module.json`
 - **WHEN** `node scripts/audit.js` executes
-- **THEN** all 6 packs report 0 JSON errors, 0 missing IDs, and 0 orphan folders
+- **THEN** every pack reports 0 JSON errors, 0 missing IDs, 0 orphan folders, and 0 schema violations
 - **AND** the script exits with code 0
 
 ### Requirement: Safe Source Tree Unpacking and Packaging
@@ -68,3 +57,11 @@ Prior to compiling release packages or committing database changes, the complete
 - **THEN** all suites exit with code 0 and zero detected defects
 - **AND** only then is `npm run zip` or release distribution authorized
 
+### Requirement: Lean Release Packaging Excluding Catalog Metadata
+The `npm run zip` script and `.github/workflows/main.yml` release packaging SHALL exclude `catalogo/`, `openspec/`, `.pi/`, `src/`, `.codegraph/`, `.engram/`, and `referencias_criacao_itens_atores_t20/` from `module.zip` so Foundry VTT module downloads contain only runtime assets, packs, and `module.json`.
+
+#### Scenario: Building release zip archive
+- **GIVEN** the repository contains `catalogo/` tracking artifacts and `openspec/` documentation
+- **WHEN** the release zip command executes
+- **THEN** `module.zip` contains `module.json`, `packs/`, `assets/`, and runtime scripts/README
+- **AND** excludes `catalogo/`, `openspec/`, `.pi/`, and `src/`

@@ -84,7 +84,8 @@ const EDITION_METADATA = {
   'RT20-029': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 29, titulo: 'Fúlgor dos Deuses — Edição 29: Dor Profunda', pdfMatch: /RT20-29/i },
   'RT20-030': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 30, titulo: 'Fúlgor dos Deuses — Edição 30: Guerra e Paz', pdfMatch: /RT20-30/i },
   'RT20-031': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 31, titulo: 'Fúlgor dos Deuses — Edição 31: Pecados do Pai', pdfMatch: /RT20-31/i },
-  'RT20-032': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 32, titulo: 'Fúlgor dos Deuses — Edição 32: Como um Deus', pdfMatch: /RT20-32/i }
+  'RT20-032': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 32, titulo: 'Fúlgor dos Deuses — Edição 32: Como um Deus', pdfMatch: /RT20-32/i },
+  'RT20-033': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 33, titulo: 'Fúlgor dos Deuses — Edição 33: Visita à Memória', pdfMatch: /RT20-33/i }
 };
 
 const T20_VALIDO_CATALOG = [

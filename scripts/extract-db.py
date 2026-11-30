@@ -79,4 +79,11 @@ if __name__ == "__main__":
 
     target = sys.argv[1]
     data = extract_pdf(target)
+    # O PDF é lido como texto latino/cp1252 pelo extrator; gravar o JSON em UTF-8
+    # evita mojibake ("Bárbaro" -> "B�rbaro") e preserva a acentuação para os gates de
+    # verbatim (validate:conformance) e para a rastreabilidade PDF.
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
     print(json.dumps(data, ensure_ascii=False, indent=2))
