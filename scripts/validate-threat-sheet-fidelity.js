@@ -503,13 +503,13 @@ async function runFidelityAudit() {
       id: 'ghaAv02Elegas030',
       name: 'Elegast',
       expectedCd: 19,
-      expectedPowers: ['Armadura Arcana', 'Bola de Fogo', 'Explosão de Chamas', 'Primor Atlético']
+      expectedSpells: ['Armadura Arcana', 'Bola de Fogo', 'Explosão de Chamas', 'Primor Atlético']
     },
     {
       id: 'ghaAv02ZortWt050',
       name: 'Zort-Wert',
       expectedCd: 22,
-      expectedPowers: ['Amedrontar*', 'Armadura Arcana', 'Crânio Voador*', 'Toque Vampírico*']
+      expectedSpells: ['Amedrontar', 'Armadura Arcana', 'Crânio Voador', 'Toque Vampírico']
     },
     {
       id: 'ghaAv03DomUmb060',

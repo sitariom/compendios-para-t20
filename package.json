@@ -1,6 +1,6 @@
 {
   "name": "compendios-para-t20",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20 no Foundry VTT.",
   "scripts": {
     "stats": "node scripts/stats.js",
@@ -23,7 +23,7 @@
     "validate:pub:ghanor-so-aventuras": "node scripts/validate-pub-ghanor-so-aventuras-compliance.js",
     "validate:pub:encartes-mundos-deuses": "node scripts/validate-pub-encartes-mundos-deuses-compliance.js",
     "validate:fidelity": "node scripts/validate-threat-sheet-fidelity.js",
-    "validate:all": "npm run audit && npm run validate:fidelity && npm run validate:pub:encartes-mundos-deuses && npm run validate:pub:ghanor-so-aventuras && npm run validate:pub:colecao-arton-encartes && npm run validate:pub:faq-123 && npm run validate:pub:voz-mares && npm run validate:fullgor32 && npm run validate:fullgor31 && npm run validate:fullgor30 && npm run validate:fullgor29 && npm run validate:fullgor28 && npm run validate:fullgor27 && npm run validate:fullgor26 && npm run validate:db232 && npm run validate:db231",
+    "validate:all": "npm run audit && npm run validate:fidelity && npm run validate:pub:encartes-mundos-deuses && npm run validate:pub:ghanor-so-aventuras && npm run validate:pub:colecao-arton-encartes && npm run validate:pub:faq-123 && npm run validate:pub:voz-mares && npm run validate:fullgor32 && npm run validate:fullgor31 && npm run validate:fullgor30 && npm run validate:fullgor29 && npm run validate:fullgor28 && npm run validate:fullgor27 && npm run validate:fullgor26 && npm run validate:db232 && npm run validate:db231 && npm run validate:conformance",
     "avrl": "node scripts/avrl-runner.js",
     "ci:quality": "npm run avrl && npm run validate:all",
     "catalogo:init": "node scripts/catalogo-init.js",
@@ -36,7 +36,12 @@
     "validate:playwright:all": "node scripts/validate-foundry-playwright.js --all",
     "unpack": "node scripts/unpack.js",
     "pack": "node scripts/pack.js",
-    "zip": "zip -r module.zip . -x \".git/*\" \".github/*\" \".gitignore\" \".env\" \".env.*\" \".playwright-mcp/*\" \"LICENSE\" \"README.md\" \"node_modules/*\" \"src/*\" \"catalogo/*\" \"openspec/*\" \"referencias_criacao_itens_atores_t20/*\" \".codegraph/*\" \".pi/*\" \".engram/*\" \".ruff_cache/*\""
+    "zip": "zip -r module.zip . -x \".git/*\" \".github/*\" \".gitignore\" \".env\" \".env.*\" \".playwright-mcp/*\" \"LICENSE\" \"README.md\" \"node_modules/*\" \"src/*\" \"catalogo/*\" \"openspec/*\" \"referencias_criacao_itens_atores_t20/*\" \".codegraph/*\" \".pi/*\" \".engram/*\" \".ruff_cache/*\"",
+    "validate:conformance": "node scripts/validate-spec-conformance.js",
+    "biography:footers": "node scripts/normalize-biography-footers.js",
+    "spells:index": "node scripts/spell-library.js --refresh",
+    "audit:churn": "node scripts/audit-pack-churn.js",
+    "diff:pack": "node scripts/diff-pack-content.js"
   },
   "repository": {
     "type": "git",

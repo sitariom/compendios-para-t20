@@ -288,9 +288,16 @@ async function scanAllPacks() {
     await db.open();
     const folders = {};
     const rawDocs = [];
+    const embeddedByParent = new Map();
     for await (const [k, v] of db.iterator()) {
       if (k.startsWith('!folders!')) {
         folders[v._id] = v;
+      } else if (k.startsWith('!actors.items!')) {
+        const parent = k.split('!')[2].split('.')[0];
+        const stats = embeddedByParent.get(parent) || { total: 0, magias: 0 };
+        stats.total++;
+        if (v.type === 'magia') stats.magias++;
+        embeddedByParent.set(parent, stats);
       } else if (/^![a-z]+![^.!]+$/.test(k)) {
         rawDocs.push(v);
       }
@@ -316,7 +323,9 @@ async function scanAllPacks() {
         folderPath: chain.join(' / ') || '(raiz)',
         topFolder: chain[0] || '(raiz)',
         uuid: `Compendium.compendios-para-t20.${packDef.name}.${packDef.type}.${v._id}`,
-        sourceField: v.system?.detalhes?.source || v.system?.source || ''
+        sourceField: v.system?.detalhes?.source || v.system?.source || '',
+        itensEmbutidos: embeddedByParent.get(v._id)?.total || 0,
+        magiasEmbutidas: embeddedByParent.get(v._id)?.magias || 0
       });
     }
   }
@@ -620,7 +629,7 @@ async function main() {
 
   for (const [id, mat] of [...materiaisMap.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
     const arts = byMatArtifacts.get(id) || [];
-    const counts = { total: arts.length, atores: 0, itens: 0, magias: 0, diarios: 0, tabelas: 0, macros: 0, playlists: 0 };
+    const counts = { total: arts.length, atores: 0, itens: 0, magias: 0, magias_embutidas: 0, diarios: 0, tabelas: 0, macros: 0, playlists: 0 };
     for (const a of arts) {
       if (a.tipo === 'Actor') counts.atores++;
       else if (a.tipo === 'Item' && a.subtipo === 'magia') counts.magias++;
@@ -629,6 +638,7 @@ async function main() {
       else if (a.tipo === 'RollTable') counts.tabelas++;
       else if (a.tipo === 'Macro') counts.macros++;
       else if (a.tipo === 'Playlist') counts.playlists++;
+      if (a.magiasEmbutidas) counts.magias_embutidas += a.magiasEmbutidas;
     }
     mat.contagem = counts;
     materiaisObj[id] = mat;

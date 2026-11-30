@@ -59,3 +59,28 @@
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabAnas1` | Melhorias de Ferreiros Anões de Tyráslia (Só Aventuras) | RollTable | doc | 0 | `VALIDADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabMares` | Singrando a Serpentária — Eventos dos Quatro Mares | RollTable | doc | 0 | `VALIDADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabPesca` | Pescaria em Trondjen — Tamanho e Efeito (Só Aventuras) | RollTable | doc | 0 | `VALIDADO` |
+
+## Gate de Conformidade de Spec (v2.4.2 — 2026-11-30)
+
+Remediação do lote `ghaAv` após auditoria: itens de magia criados como `poder` e biografias sem citação canônica.
+
+| Gate | Escopo | Resultado |
+|---|---|---|
+| A — classificação magia × poder | 8 poderes que eram magias canônicas do T20 (Elegast 4, Zort-Wert 4) | `reclassificado` → 8 itens `magia` com `SpellData` completo (círculo, tipo, escola, ativação, alcance, duração, resistência, rolls) |
+| B — biografia canônica | 22 NPCs | `22/22` com dupla citação (`#800000` narrador + `#006400` observador), parágrafo em Arial e rodapé `Fonte:` |
+| C — fidelidade de statblock | 27 atores contra `extracao.json` | `0` divergências (Defesa, PV, PM, atributos, Iniciativa, Percepção, Fort, Ref, Von) |
+| D — AVRL (hook de remediação) | `hookValidateAndRemediateItem` | converte `poder` com nome de magia canônica em `magia` antes de gravar |
+
+### Itens embutidos em atores (não contados como artefatos de pack)
+
+- `magias_embutidas`: **8** (Elegast → Armadura Arcana, Bola de Fogo, Explosão de Chamas, Primor Atlético; Zort-Wert → Amedrontar\*, Armadura Arcana, Crânio Voador\*, Toque Vampírico\*\*)
+- `itens_embutidos`: **15** (ataques, poderes e magias das fichas)
+
+### Verificações executadas
+
+| Comando | Checagens | Erros |
+|---|---:|---:|
+| `npm run validate:pub:ghanor-so-aventuras` | 378 | 0 |
+| `node scripts/validate-spec-conformance.js` | 435 (5 publicações) | 0 |
+| `npm run validate:fidelity` | 3188 | 0 |
+| `npm run ci:quality` | 909 | 0 |

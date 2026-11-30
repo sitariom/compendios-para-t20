@@ -6,12 +6,14 @@
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
 const { isVerifiedIconPath } = require('./icon-resolver');
+const { isCanonicalSpell } = require('./spell-library');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUB_DIR = path.join(ROOT_DIR, 'packs', 'publicacoes', 'ghanor-so-aventuras');
 
 let checks = 0;
 let errors = 0;
+let spellCount = 0;
 
 function assert(cond, msg) {
   checks++;
@@ -45,13 +47,28 @@ async function run() {
         if (sub.type === 'equipamento') {
           assert(sub.system?.equipado === false, `${doc.name} -> ${sub.name} equipado=false`);
         }
+        // Classificação canônica: magia nunca pode estar armazenada como poder
+        if (sub.type === 'poder') {
+          assert(!isCanonicalSpell(sub.name), `${doc.name} -> "${sub.name}" é magia canônica e não pode ser type "poder"`);
+        }
+        if (sub.type === 'magia') {
+          spellCount++;
+          assert(Number(sub.system?.circulo) >= 1 && Number(sub.system?.circulo) <= 5, `${doc.name} -> ${sub.name} círculo 1..5`);
+          assert(['arc', 'div', 'uni'].includes(String(sub.system?.tipo)), `${doc.name} -> ${sub.name} tradição válida`);
+          assert(['abj', 'adv', 'con', 'enc', 'evo', 'ilu', 'nec', 'tra'].includes(String(sub.system?.escola)), `${doc.name} -> ${sub.name} escola válida`);
+          assert(Boolean(String(sub.system?.description?.value || '').trim()), `${doc.name} -> ${sub.name} descrição preenchida`);
+        }
       }
+      // Biografia canônica (dupla citação + rodapé Fonte)
+      const bio = String(doc.system?.detalhes?.biography?.value || '');
+      assert(bio.includes('#800000') && bio.includes('#006400') && bio.includes('Arial') && bio.includes('Fonte:'), `${doc.name} biografia canônica (dupla citação + Fonte)`);
     } else if (doc.type === 'hazard') {
       hazardCount++;
       assert(Boolean(doc.system?.detalhes?.goal && doc.system?.detalhes?.actions), `${doc.name} goal/actions presentes`);
     }
   }
   await actorsDb.close();
+  assert(spellCount === 8, `Esperado 8 magias canônicas (Elegast 4 + Zort-Wert 4), obtido ${spellCount}`);
   assert(npcCount === 22 && hazardCount === 5, `Esperado 22 NPCs e 5 Hazards (obtido ${npcCount} NPCs, ${hazardCount} Hazards)`);
   console.log(`  ✓ Pack pub-gha-av-ameacas validado (${npcCount} ameaças + ${hazardCount} perigos complexos).`);
 

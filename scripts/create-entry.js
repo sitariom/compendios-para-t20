@@ -1487,6 +1487,54 @@ function buildSpellItem({
 /**
  * Constrói um ator / ameaça (NPC) de Tormenta20 com padrão canônico rigoroso
  */
+/**
+ * Biografia canônica de Ameaça/NPC (contrato de `openspec/specs/actors-specification`):
+ * 1. blockquote da criatura (`border-left: 5px solid #800000`);
+ * 2. blockquote do observador de campo, canonicamente Grunk Ferroforja (`#006400`);
+ * 3. parágrafo descritivo Arial com o nome em negrito vermelho;
+ * 4. rodapé `Fonte: <publicação>, p. N`.
+ *
+ * Use SEMPRE este helper em injetores: `validate:conformance` (Gate B) falha
+ * qualquer ator cuja biografia não contenha os quatro marcadores.
+ */
+function buildCanonicalBiography({
+  nome,
+  citacao,
+  citacaoAutor = '',
+  observador,
+  observadorAutor = 'Grunk Ferroforja',
+  observadorCargo = 'Goblin Escriba',
+  descricao = '',
+  fonte = '',
+  destaque = '#800000'
+} = {}) {
+  if (!nome) throw new Error('buildCanonicalBiography: "nome" é obrigatório.');
+  if (!citacao) throw new Error(`buildCanonicalBiography: "citacao" é obrigatório (${nome}).`);
+  if (!observador) throw new Error(`buildCanonicalBiography: "observador" é obrigatório (${nome}).`);
+
+  const autorCitacao = citacaoAutor || nome;
+  const bloco = (cor, texto, autor) => (
+    '<blockquote style="background-color:#f0f0f0;border-left:5px solid ' + cor +
+    ';padding:10px;margin-bottom:20px;font-style:italic">"' + texto +
+    '"<br /><span style="font-weight:bold;color:' + cor + '">— ' + autor + '</span></blockquote>'
+  );
+
+  const paragrafo = descricao
+    ? `<p style="font-family:Arial, sans-serif;line-height:1.6"><span style="color:${destaque};font-weight:bold">${nome}</span> ${descricao}</p>`
+    : '';
+
+  const rodape = fonte
+    ? `<p style="font-family:Arial, sans-serif;font-size:0.85em;color:#555;margin-top:12px">Fonte: ${fonte}</p>`
+    : '';
+
+  return [
+    bloco('#800000', citacao, autorCitacao),
+    bloco('#006400', observador, `${observadorAutor}, ${observadorCargo}`),
+    paragrafo,
+    rodape
+  ].filter(Boolean).join('');
+}
+
 function buildNpcActor({
   id = null,
   name,
@@ -2259,6 +2307,7 @@ module.exports = {
   buildArmorItem,
   buildSpellItem,
   buildNpcActor,
+  buildCanonicalBiography,
   buildHazardActor,
   buildCharacterActor,
   buildMacro,
