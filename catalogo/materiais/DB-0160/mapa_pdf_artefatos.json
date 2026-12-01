@@ -1,0 +1,851 @@
+{
+  "material_id": "DB-0160",
+  "cobertura_extracao": "86% (51/59)",
+  "gerado_em": "2026-12-01T09:19:40.810Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:DB-0160:carnical",
+      "nome": "Carniçal",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        3,
+        8,
+        31,
+        39,
+        44,
+        47,
+        49,
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:montaria-arcana",
+      "nome": "Montaria Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        5,
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:transmutar-objetos",
+      "nome": "Transmutar Objetos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        6,
+        24,
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        6,
+        8,
+        9,
+        18,
+        20,
+        45,
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        7,
+        22,
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        10
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:tranquilidade",
+      "nome": "Tranquilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        19,
+        42
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:servo-morto-vivo",
+      "nome": "Servo Morto-Vivo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23,
+        34,
+        42
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23,
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23,
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        24,
+        39
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26,
+        41
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        31,
+        42
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        28,
+        39
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:intervencao-divina",
+      "nome": "Intervenção Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        40,
+        42
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        41
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:legiao",
+      "nome": "Legião",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:voz-divina",
+      "nome": "Voz Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        45
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        47
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:imobilizar",
+      "nome": "Imobilizar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        47,
+        48
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:caverna-do-saber",
+      "nome": "CAVERNA DO SABER",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        23
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:felipe-della-corte",
+      "nome": "FELIPE DELLA CORTE",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:tesouros-ancestrais",
+      "nome": "TESOUROS ANCESTRAIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:caverna-do-saber",
+      "nome": "CAVERNA DO SABER",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:chefe-de-fase",
+      "nome": "CHEFE DE FASE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:gloriosos-diarios",
+      "nome": "GLORIOSOS DIÁRIOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:estreia-dos-resumos-de-fim-dos-tempos",
+      "nome": "ESTREIA DOS RESUMOS DE FIM DOS TEMPOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:uma-base-para-o-seu-grupo",
+      "nome": "UMA BASE PARA O SEU GRUPO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:resenhas",
+      "nome": "RESENHAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:enola-holmes-•-13-sentinels-•-hades",
+      "nome": "ENOLA HOLMES • 13 SENTINELS • HADES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:e-hora-dos-minijogos",
+      "nome": "É HORA DOS MINIJOGOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:ano-16-•-edicao-160",
+      "nome": "ANO 16 • EDIÇÃO 160",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:minijogos",
+      "nome": "MINIJOGOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:vindo-de-outro-mundo",
+      "nome": "VINDO DE OUTRO MUNDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:karen-soarele",
+      "nome": "KAREN SOARELE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:estava-la",
+      "nome": "ESTAVA LÁ",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:editorial",
+      "nome": "EDITORIAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:novidades-da-jambo",
+      "nome": "NOVIDADES DA JAMBÔ",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:pergaminhos-dos-leitores",
+      "nome": "PERGAMINHOS DOS LEITORES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:paladina,-voce-ainda-nao-mandou",
+      "nome": "PALADINA, VOCÊ AINDA NÃO MANDOU",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:embora-esse-bicho?",
+      "nome": "EMBORA ESSE BICHO?",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:lendas-lendarias",
+      "nome": "LENDAS LENDÁRIAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:—-mas-o-bicho-e-seu!!",
+      "nome": "— MAS O BICHO É SEU!!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:enola-holmes",
+      "nome": "ENOLA HOLMES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:davide-di-benedetto",
+      "nome": "DAVIDE DI BENEDETTO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:13-sentinels:-aegis-rim",
+      "nome": "13 SENTINELS: AEGIS RIM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:bruno-schlatter",
+      "nome": "BRUNO SCHLATTER",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:felipe-della-corte",
+      "nome": "FELIPE DELLA CORTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:dicas-de-mestre",
+      "nome": "DICAS DE MESTRE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:parte-de-seus-tesouros-conquistados.",
+      "nome": "parte de seus tesouros conquistados.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        10
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:paladino",
+      "nome": "PALADINO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:minijogos!",
+      "nome": "MINIJOGOS!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        13
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:adaptacao",
+      "nome": "ADAPTAÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        13
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:aventura-ou-quiser-uma-imersao-maior-do-",
+      "nome": "aventura ou quiser uma imersão maior do grupo, seria",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:base-doce-base",
+      "nome": "BASE DOCE BASE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:leonel-caldela",
+      "nome": "LEONEL CALDELA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:a-torre-de-erebo-esta-caindo?",
+      "nome": "A TORRE DE ÉREBO ESTÁ CAINDO?",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:goblins-de-valkaria",
+      "nome": "GOBLINS DE VALKARIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:meu-amigo",
+      "nome": "MEU AMIGO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:morto-vivo",
+      "nome": "MORTO-VIVO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:filmes-de-assombrar",
+      "nome": "FILMES DE ASSOMBRAR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:rogerio-saladino",
+      "nome": "ROGERIO SALADINO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:isekai:-de-outro-mundo",
+      "nome": "ISEKAI: DE OUTRO MUNDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:parte-de-suas-capacidades-inutil-em-um-m",
+      "nome": "parte de suas capacidades inútil em um mundo de nível",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:encontro-aleatorio",
+      "nome": "ENCONTRO ALEATÓRIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        39
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:glauco-lessa",
+      "nome": "GLAUCO LESSA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:pequenas-aventuras",
+      "nome": "PEQUENAS AVENTURAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        41
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:guilherme-dei-svaldi",
+      "nome": "GUILHERME DEI SVALDI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        45
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:thiago-rosa",
+      "nome": "THIAGO ROSA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        48
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:j.m.-trevisan",
+      "nome": "J.M. TREVISAN",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:marlon-teske-“armageddon’",
+      "nome": "MARLON TESKE “ARMAGEDDON’",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0160:amigos-de-klunc",
+      "nome": "AMIGOS DE KLUNC",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

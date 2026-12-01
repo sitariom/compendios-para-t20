@@ -1,0 +1,5094 @@
+{
+  "material_id": "PUB-LIVRO-BASICO",
+  "cobertura_extracao": "94% (382/407)",
+  "gerado_em": "2026-12-01T09:20:48.078Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:depende-do-nivel-ou-nd-dela.",
+      "nome": "depende do nível ou ND dela.",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:de-5º-nivel-pode-enfrentar-um-bando-de-l",
+      "nome": "de 5º nível pode enfrentar um bando de lacaios de",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        289
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:glop",
+      "nome": "Glop",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        292
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aranha-gigante",
+      "nome": "Aranha Gigante",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        293
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:golem-de-ferro",
+      "nome": "Golem de Ferro",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        294
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:bandido",
+      "nome": "Bandido",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        295
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:lobo",
+      "nome": "Lobo",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        296
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:gnoll-filibusteiro",
+      "nome": "Gnoll Filibusteiro",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        297
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:equipamento-azagaias-x2,-lanca.-tesouro-",
+      "nome": "Equipamento Azagaias x2, lança. Tesouro Metade.",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        298
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:basilisco",
+      "nome": "Basilisco",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        299
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:recruta-purista",
+      "nome": "Recruta Purista",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        300
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ameacas",
+      "nome": "Ameaças",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:colosso-supremo",
+      "nome": "Colosso Supremo",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        302
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:zumbi",
+      "nome": "Zumbi",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        303
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:falange",
+      "nome": "Falange",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        304
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:vampiro",
+      "nome": "Vampiro",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        305
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:salteador",
+      "nome": "Salteador",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        306
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:arauto-de-thwor",
+      "nome": "Arauto de Thwor",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        307
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:de-medos",
+      "nome": "de Medos",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:cascavel",
+      "nome": "Cascavel",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        310
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:nagah-guardiao",
+      "nome": "Nagah Guardião",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        311
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-sete",
+      "nome": "Capítulo Sete",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:finntroll-cacador",
+      "nome": "Finntroll Caçador",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ganchador",
+      "nome": "Ganchador",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:das-cavernas",
+      "nome": "das Cavernas",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        315
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:enxame-kobold",
+      "nome": "Enxame Kobold",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        316
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:dragao-adulto",
+      "nome": "Dragão Adulto",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        317
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:dragao-rei",
+      "nome": "Dragão-Rei",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:veja-o-quadro-na-pagina-312).",
+      "nome": "veja o quadro na página 312).",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        319
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:maniaco-lefou",
+      "nome": "Maníaco Lefou",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        320
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:otyugh",
+      "nome": "Otyugh",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        321
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:de-aharadak",
+      "nome": "de Aharadak",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        322
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:agulha-envenenada-1-ponto-de-dano-de-per",
+      "nome": "Agulha Envenenada 1 ponto de dano de perfuração e",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        323
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:de-corte;-dois-testes-de-reflexos-cd-25-",
+      "nome": "de corte; dois testes de Reflexos CD 25 (cada teste evita",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        324
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        2,
+        6,
+        32,
+        66,
+        68,
+        92,
+        93,
+        98,
+        107,
+        110,
+        116,
+        182,
+        206,
+        230,
+        248,
+        249,
+        256,
+        258,
+        259,
+        262,
+        270,
+        276,
+        295,
+        316,
+        353,
+        366,
+        376,
+        380,
+        390,
+        395,
+        397,
+        403
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        11,
+        19,
+        114,
+        181,
+        213,
+        222,
+        358,
+        373
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        45,
+        53,
+        54,
+        57,
+        60,
+        61,
+        64,
+        79,
+        80,
+        89,
+        100,
+        102,
+        108,
+        112,
+        166,
+        167,
+        176,
+        177,
+        182,
+        184,
+        186,
+        191,
+        193,
+        194,
+        195,
+        197,
+        200,
+        202,
+        203,
+        208,
+        211,
+        215,
+        235,
+        267,
+        268,
+        272,
+        274,
+        283,
+        293,
+        294,
+        302,
+        304,
+        307,
+        309,
+        316,
+        317,
+        318,
+        321,
+        324,
+        341,
+        344,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:legiao",
+      "nome": "Legião",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        19,
+        134,
+        143,
+        181,
+        202,
+        388,
+        404
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        25,
+        96,
+        104,
+        152,
+        182,
+        188,
+        207,
+        221,
+        222,
+        276,
+        307,
+        322,
+        326,
+        344,
+        358,
+        362,
+        396,
+        403
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-plantas",
+      "nome": "Controlar Plantas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        139,
+        182,
+        194,
+        296
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        87,
+        92,
+        93,
+        96,
+        105,
+        108,
+        176,
+        181,
+        196,
+        201,
+        251,
+        353,
+        354,
+        389,
+        391,
+        393,
+        396,
+        397,
+        403
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        181,
+        183,
+        213,
+        217,
+        260,
+        284,
+        348,
+        390
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:bola-de-fogo",
+      "nome": "Bola de Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        33,
+        42,
+        76,
+        137,
+        176,
+        177,
+        179,
+        180,
+        188,
+        191,
+        197,
+        206,
+        209,
+        210,
+        232,
+        242,
+        303,
+        304,
+        307,
+        316,
+        319,
+        325,
+        341,
+        343,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:enfeiticar",
+      "nome": "Enfeitiçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        86,
+        140,
+        179,
+        180,
+        197,
+        313,
+        317,
+        318,
+        350
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:hipnotismo",
+      "nome": "Hipnotismo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        95,
+        180,
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        112,
+        163,
+        167,
+        168,
+        180,
+        184,
+        186,
+        192,
+        195,
+        206,
+        213,
+        249,
+        324,
+        325,
+        347,
+        405
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:criar-ilusao",
+      "nome": "Criar Ilusão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        76,
+        139,
+        180,
+        195
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:amedrontar",
+      "nome": "Amedrontar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        54,
+        140,
+        180,
+        185,
+        304,
+        307,
+        344
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        42,
+        75,
+        89,
+        180,
+        181,
+        182,
+        183,
+        190,
+        191,
+        209,
+        212,
+        293,
+        300,
+        309,
+        312,
+        313,
+        346,
+        349,
+        350,
+        351,
+        366,
+        376,
+        378,
+        388
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:despedacar",
+      "nome": "Despedaçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        182,
+        196,
+        216
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        37,
+        99,
+        110,
+        140,
+        142,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        186,
+        199,
+        203,
+        217,
+        234,
+        235,
+        244,
+        245,
+        297,
+        304,
+        312,
+        324,
+        346,
+        347,
+        358,
+        400
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:dissipar-magia",
+      "nome": "Dissipar Magia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        44,
+        179,
+        180,
+        182,
+        197,
+        301,
+        317,
+        318,
+        323
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:armadura-arcana",
+      "nome": "Armadura Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        76,
+        180,
+        187,
+        304,
+        307,
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:concentracao-de-combate",
+      "nome": "Concentração de Combate",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        180,
+        191,
+        301,
+        307,
+        319,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:imagem-espelhada",
+      "nome": "Imagem Espelhada",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        180,
+        201,
+        311
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:vitalidade-fantasma",
+      "nome": "Vitalidade Fantasma",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        180,
+        217,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:primor-atletico",
+      "nome": "Primor Atlético",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        180,
+        207,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:detectar-ameacas",
+      "nome": "Detectar Ameaças",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        182,
+        196
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:orientacao",
+      "nome": "Orientação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        89,
+        182,
+        193,
+        206,
+        387
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:visao-mistica",
+      "nome": "Visão Mística",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        180,
+        182,
+        217,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:heroismo",
+      "nome": "Heroísmo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        49,
+        58,
+        183,
+        200,
+        252
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        50,
+        81,
+        122,
+        180,
+        214,
+        272,
+        293,
+        295,
+        296,
+        298,
+        350,
+        404
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:lendas-e-historias",
+      "nome": "Lendas e Histórias",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        51,
+        181,
+        182,
+        202,
+        404
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        55,
+        78,
+        95,
+        182,
+        198,
+        212,
+        227,
+        309,
+        322,
+        368
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:caminhos-da-natureza",
+      "nome": "Caminhos da Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        57,
+        182,
+        189
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        62,
+        64,
+        73,
+        87,
+        88,
+        90,
+        103,
+        111,
+        133,
+        138,
+        182,
+        188,
+        207,
+        275,
+        301,
+        352,
+        361,
+        402
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        68,
+        76,
+        176,
+        182,
+        192,
+        195,
+        201,
+        211,
+        233,
+        275,
+        296,
+        301,
+        307,
+        312,
+        317,
+        318,
+        322,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tranquilidade",
+      "nome": "Tranquilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        69,
+        95,
+        182,
+        216,
+        405
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:conjurar-monstro",
+      "nome": "Conjurar Monstro",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        76,
+        180,
+        191
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:montaria-arcana",
+      "nome": "Montaria Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        76,
+        180,
+        205
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        76,
+        82,
+        180,
+        181,
+        182,
+        197,
+        209,
+        210,
+        236,
+        311,
+        313,
+        343,
+        403
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:transformacao-de-guerra",
+      "nome": "Transformação de Guerra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        77,
+        181,
+        216
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        80,
+        112,
+        125,
+        180,
+        181,
+        208,
+        213,
+        216,
+        275,
+        276,
+        301,
+        311,
+        317,
+        318,
+        319,
+        347,
+        348,
+        350,
+        405
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        89,
+        181,
+        183,
+        185,
+        202,
+        348,
+        364,
+        365,
+        387
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        94,
+        180,
+        184,
+        188,
+        197,
+        202,
+        203,
+        204,
+        284,
+        285,
+        388
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:explosao-de-chamas",
+      "nome": "Explosão de Chamas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        95,
+        180,
+        199,
+        325
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:queda-suave",
+      "nome": "Queda Suave",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        95,
+        180,
+        208,
+        217
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:arma-espiritual",
+      "nome": "Arma Espiritual",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        106,
+        107,
+        182,
+        186
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:acalmar-animal",
+      "nome": "Acalmar Animal",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        121,
+        140,
+        142,
+        182,
+        184,
+        402
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:toque-vampirico",
+      "nome": "Toque Vampírico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        180,
+        215,
+        304,
+        307
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:augurio",
+      "nome": "Augúrio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        182,
+        187
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:voz-divina",
+      "nome": "Voz Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        140,
+        142,
+        182,
+        217,
+        296,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:sussurros-insanos",
+      "nome": "Sussurros Insanos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        141,
+        180,
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:sopro-das-uivantes",
+      "nome": "Sopro das Uivantes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        141,
+        180,
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:compreensao",
+      "nome": "Compreensão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        142,
+        166,
+        180,
+        182,
+        190,
+        347,
+        349,
+        351
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:abencoar-alimentos",
+      "nome": "Abençoar Alimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        161,
+        182,
+        184,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        163,
+        167,
+        180,
+        182,
+        193,
+        195,
+        200,
+        206,
+        214,
+        273,
+        341,
+        347,
+        350,
+        377,
+        379
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        166,
+        180,
+        201,
+        203,
+        235,
+        347,
+        348,
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:metamorfose",
+      "nome": "Metamorfose",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        176,
+        180,
+        203,
+        204,
+        234,
+        299,
+        313,
+        317,
+        321,
+        347,
+        401
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:terremoto",
+      "nome": "Terremoto",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        177,
+        183,
+        201,
+        215,
+        384,
+        394
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:alarme",
+      "nome": "Alarme",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        184
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tranca-arcana",
+      "nome": "Tranca Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        209,
+        215,
+        216,
+        231,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:area-escorregadia",
+      "nome": "Área Escorregadia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        186,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:adaga-mental",
+      "nome": "Adaga Mental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        184,
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:seta-infalivel",
+      "nome": "Seta Infalível",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        212,
+        236
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:toque-chocante",
+      "nome": "Toque Chocante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        191,
+        215,
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:disfarce-ilusorio",
+      "nome": "Disfarce Ilusório",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        197,
+        205,
+        347,
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:leque-cromatico",
+      "nome": "Leque Cromático",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        202
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:raio-do-enfraquecimento",
+      "nome": "Raio do Enfraquecimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        208
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:transmutar-objetos",
+      "nome": "Transmutar Objetos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        196,
+        216
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:campo-de-forca",
+      "nome": "Campo de Força",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        183,
+        185,
+        189,
+        317,
+        318,
+        345,
+        348
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:refugio",
+      "nome": "Refúgio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        209,
+        322,
+        390
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ligacao-telepatica",
+      "nome": "Ligação Telepática",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:mapear",
+      "nome": "Mapear",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        204,
+        269
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:amarras-etereas",
+      "nome": "Amarras Etéreas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        185
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:salto-dimensional",
+      "nome": "Salto Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        206,
+        211,
+        350
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:servos-invisiveis",
+      "nome": "Servos Invisíveis",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        209,
+        212
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:desespero-esmagador",
+      "nome": "Desespero Esmagador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        196,
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:flecha-acida",
+      "nome": "Flecha Ácida",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aparencia-perfeita",
+      "nome": "Aparência Perfeita",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        186,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:camuflagem-ilusoria",
+      "nome": "Camuflagem Ilusória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        189,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:esculpir-sons",
+      "nome": "Esculpir Sons",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        198,
+        350
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:cranio-voador",
+      "nome": "Crânio Voador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        194,
+        304
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:alterar-tamanho",
+      "nome": "Alterar Tamanho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        185,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:resistencia-a-energia",
+      "nome": "Resistência à Energia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        182,
+        210,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        182,
+        184,
+        188,
+        377,
+        380,
+        386
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        182,
+        187,
+        301,
+        312,
+        321,
+        331,
+        341,
+        347,
+        348,
+        353,
+        354
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:runa-de-protecao",
+      "nome": "Runa de Proteção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        182,
+        210,
+        323
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:marca-da-obediencia",
+      "nome": "Marca da Obediência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        182,
+        204,
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:conjurar-mortos-vivos",
+      "nome": "Conjurar Mortos-Vivos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180,
+        182,
+        192
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:dificultar-deteccao",
+      "nome": "Dificultar Detecção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        196,
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:globo-de-invulnerabilidade",
+      "nome": "Globo de Invulnerabilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        200,
+        317,
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ancora-dimensional",
+      "nome": "Âncora Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        185,
+        327
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:contato-extraplanar",
+      "nome": "Contato Extraplanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        192
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:convocacao-instantanea",
+      "nome": "Convocação Instantânea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        194
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:enxame-rubro",
+      "nome": "Enxame Rubro",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        198
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:teletransporte",
+      "nome": "Teletransporte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        185,
+        186,
+        214,
+        285,
+        349,
+        350,
+        354,
+        368
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:erupcao-glacial",
+      "nome": "Erupção Glacial",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        198
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:lanca-ignea",
+      "nome": "Lança Ígnea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        202
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:muralha-elemental",
+      "nome": "Muralha Elemental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        206
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ilusao-lacerante",
+      "nome": "Ilusão Lacerante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        201
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:miragem",
+      "nome": "Miragem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        195,
+        205
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ferver-sangue",
+      "nome": "Ferver Sangue",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tentaculos-de-trevas",
+      "nome": "Tentáculos de Trevas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        215
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:telecinesia",
+      "nome": "Telecinésia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        214,
+        348,
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:campo-antimagia",
+      "nome": "Campo Antimagia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        189
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:conjurar-elemental",
+      "nome": "Conjurar Elemental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        191,
+        350
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:mao-poderosa",
+      "nome": "Mão Poderosa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:alterar-memoria",
+      "nome": "Alterar Memória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        185
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:marionete",
+      "nome": "Marionete",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        204
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:raio-polar",
+      "nome": "Raio Polar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        209
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:relampago-flamejante",
+      "nome": "Relâmpago Flamejante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        209
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:talho-invisivel",
+      "nome": "Talho Invisível",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:duplicata-ilusoria",
+      "nome": "Duplicata Ilusória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        197,
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:explosao-caleidoscopica",
+      "nome": "Explosão Caleidoscópica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:assassino-fantasmagorico",
+      "nome": "Assassino Fantasmagórico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        187
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:animar-objetos",
+      "nome": "Animar Objetos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        185
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-a-gravidade",
+      "nome": "Controlar a Gravidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        192,
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:desintegrar",
+      "nome": "Desintegrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        196
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:forma-eterea",
+      "nome": "Forma Etérea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        199,
+        208
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:alterar-destino",
+      "nome": "Alterar Destino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        185
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aprisionamento",
+      "nome": "Aprisionamento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        186,
+        202,
+        349,
+        350
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:chuva-de-meteoros",
+      "nome": "Chuva de Meteoros",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        189,
+        363
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:semiplano",
+      "nome": "Semiplano",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        186,
+        211,
+        360,
+        373
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:possessao",
+      "nome": "Possessão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        207,
+        210
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:barragem-elemental",
+      "nome": "Barragem Elemental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        188
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:deflagracao-de-mana",
+      "nome": "Deflagração de Mana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        195
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:mata-dragao",
+      "nome": "Mata-Dragão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        204
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:requiem",
+      "nome": "Réquiem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        210
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:sombra-assassina",
+      "nome": "Sombra Assassina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-o-tempo",
+      "nome": "Controlar o Tempo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        193,
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:engenho-de-mana",
+      "nome": "Engenho de Mana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        198
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:projetar-consciencia",
+      "nome": "Projetar Consciência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        208
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:roubar-a-alma",
+      "nome": "Roubar a Alma",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        210
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:imobilizar",
+      "nome": "Imobilizar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        201
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:selo-de-mana",
+      "nome": "Selo de Mana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        211
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:manto-de-sombras",
+      "nome": "Manto de Sombras",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        203,
+        345
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:servo-morto-vivo",
+      "nome": "Servo Morto-Vivo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        212
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:pele-de-pedra",
+      "nome": "Pele de Pedra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        207,
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:visao-da-verdade",
+      "nome": "Visão da Verdade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        217,
+        345,
+        346
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:viagem-planar",
+      "nome": "Viagem Planar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        186,
+        211,
+        217
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:muralha-de-ossos",
+      "nome": "Muralha de Ossos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        205
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:buraco-negro",
+      "nome": "Buraco Negro",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        188,
+        189
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:invulnerabilidade",
+      "nome": "Invulnerabilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        200,
+        201,
+        317,
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:palavra-primordial",
+      "nome": "Palavra Primordial",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        206
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:toque-da-morte",
+      "nome": "Toque da Morte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        181,
+        183,
+        215
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:escudo-da-fe",
+      "nome": "Escudo da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        198,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:protecao-divina",
+      "nome": "Proteção Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        208,
+        347,
+        365
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        211,
+        214,
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:suporte-ambiental",
+      "nome": "Suporte Ambiental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        213,
+        347,
+        351
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:criar-elementos",
+      "nome": "Criar Elementos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        194
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:consagrar",
+      "nome": "Consagrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        192,
+        208,
+        271
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:infligir-ferimentos",
+      "nome": "Infligir Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        195,
+        201
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:profanar",
+      "nome": "Profanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        192,
+        208,
+        271,
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:armamento-da-natureza",
+      "nome": "Armamento da Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        187,
+        296,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:circulo-da-justica",
+      "nome": "Círculo da Justiça",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        189
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:vestimenta-da-fe",
+      "nome": "Vestimenta da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        216,
+        275,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:globo-da-verdade",
+      "nome": "Globo da Verdade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:mente-divina",
+      "nome": "Mente Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        204,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:enxame-de-pestes",
+      "nome": "Enxame de Pestes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        198,
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aliado-animal",
+      "nome": "Aliado Animal",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        184
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-fogo",
+      "nome": "Controlar Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        193
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        205,
+        208,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:raio-solar",
+      "nome": "Raio Solar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        209
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tempestade-divina",
+      "nome": "Tempestade Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        214
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:miasma-mefitico",
+      "nome": "Miasma Mefítico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        205,
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:rogar-maldicao",
+      "nome": "Rogar Maldição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        210,
+        275,
+        285
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-madeira",
+      "nome": "Controlar Madeira",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        193
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:fisico-divino",
+      "nome": "Físico Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        199,
+        275,
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:banimento",
+      "nome": "Banimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        188
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:protecao-contra-magia",
+      "nome": "Proteção Contra Magia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        208
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:comunhao-com-a-natureza",
+      "nome": "Comunhão com a Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        182,
+        190
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:servo-divino",
+      "nome": "Servo Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        211
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:viagem-arborea",
+      "nome": "Viagem Arbórea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        216
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:despertar-consciencia",
+      "nome": "Despertar Consciência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        196
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:missao-divina",
+      "nome": "Missão Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        205
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:coluna-de-chamas",
+      "nome": "Coluna de Chamas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        190
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:dispersar-as-trevas",
+      "nome": "Dispersar as Trevas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        186,
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:sopro-da-salvacao",
+      "nome": "Sopro da Salvação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:anular-a-luz",
+      "nome": "Anular a Luz",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        186,
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:poeira-da-podridao",
+      "nome": "Poeira da Podridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        207
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-terra",
+      "nome": "Controlar Terra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        194
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-agua",
+      "nome": "Controlar Água",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        192
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:potencia-divina",
+      "nome": "Potência Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        207,
+        322
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:cupula-de-repulsao",
+      "nome": "Cúpula de Repulsão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        195
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:premonicao",
+      "nome": "Premonição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        207
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:guardiao-divino",
+      "nome": "Guardião Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:conceder-milagre",
+      "nome": "Conceder Milagre",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        190
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:circulo-da-restauracao",
+      "nome": "Círculo da Restauração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        190
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:manto-do-cruzado",
+      "nome": "Manto do Cruzado",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ligacao-sombria",
+      "nome": "Ligação Sombria",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        202
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:controlar-o-clima",
+      "nome": "Controlar o Clima",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        193,
+        351
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aura-divina",
+      "nome": "Aura Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        188
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:intervencao-divina",
+      "nome": "Intervenção Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        201
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:furia-do-panteao",
+      "nome": "Fúria do Panteão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        200,
+        351
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:segunda-chance",
+      "nome": "Segunda Chance",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        211,
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:reanimacao-impura",
+      "nome": "Reanimação Impura",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        183,
+        209
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-15)",
+      "nome": "Tabela (p. 15)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-um",
+      "nome": "Capítulo Um",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-45)",
+      "nome": "Tabela (p. 45)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        45
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-51)",
+      "nome": "Tabela (p. 51)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-4-para-as-regras-de-magia.",
+      "nome": "Capítulo 4 para as regras de magia.",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-67)",
+      "nome": "Tabela (p. 67)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        67
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-69)",
+      "nome": "Tabela (p. 69)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-75)",
+      "nome": "Tabela (p. 75)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        75
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-79)",
+      "nome": "Tabela (p. 79)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-83)",
+      "nome": "Tabela (p. 83)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-85)",
+      "nome": "Tabela (p. 85)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        85
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-89)",
+      "nome": "Tabela (p. 89)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-dois",
+      "nome": "Capítulo Dois",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        122
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-127)",
+      "nome": "Tabela (p. 127)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        127
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-141)",
+      "nome": "Tabela (p. 141)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        141
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-143)",
+      "nome": "Tabela (p. 143)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        143
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-149)",
+      "nome": "Tabela (p. 149)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        149
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-tres",
+      "nome": "Capítulo Três",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        150
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-151)",
+      "nome": "Tabela (p. 151)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        151
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-1.500",
+      "nome": "T$ 1.500",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        163
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-167)",
+      "nome": "Tabela (p. 167)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        167
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-quatro",
+      "nome": "Capítulo Quatro",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        184
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-185)",
+      "nome": "Tabela (p. 185)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        185
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-187)",
+      "nome": "Tabela (p. 187)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        187
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-193)",
+      "nome": "Tabela (p. 193)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        193
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-195)",
+      "nome": "Tabela (p. 195)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        195
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-197)",
+      "nome": "Tabela (p. 197)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-199)",
+      "nome": "Tabela (p. 199)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-201)",
+      "nome": "Tabela (p. 201)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        201
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-207)",
+      "nome": "Tabela (p. 207)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        207
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-209)",
+      "nome": "Tabela (p. 209)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        209
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-213)",
+      "nome": "Tabela (p. 213)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-215)",
+      "nome": "Tabela (p. 215)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        215
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-217)",
+      "nome": "Tabela (p. 217)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        217
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-cinco",
+      "nome": "Capítulo Cinco",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        226
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-267)",
+      "nome": "Tabela (p. 267)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-seis",
+      "nome": "Capítulo Seis",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-271)",
+      "nome": "Tabela (p. 271)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        271
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-273)",
+      "nome": "Tabela (p. 273)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        273
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-7:-ameacas-traz-regras-para",
+      "nome": "Capítulo 7: Ameaças traz regras para",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-277)",
+      "nome": "Tabela (p. 277)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        277
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-das-construcoes-possui-dois-ou-tre",
+      "nome": "parte das construções possui dois ou três pavimen-",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        281
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-285)",
+      "nome": "Tabela (p. 285)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        285
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-sete",
+      "nome": "Capítulo Sete",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        292
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-293)",
+      "nome": "Tabela (p. 293)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        293
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-295)",
+      "nome": "Tabela (p. 295)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        295
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-299)",
+      "nome": "Tabela (p. 299)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        299
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-301)",
+      "nome": "Tabela (p. 301)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:(cd-22).",
+      "nome": "(CD 22).",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        307
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-309)",
+      "nome": "Tabela (p. 309)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:(cd-24).",
+      "nome": "(CD 24).",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        311
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-313)",
+      "nome": "Tabela (p. 313)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-315)",
+      "nome": "Tabela (p. 315)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        315
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-321)",
+      "nome": "Tabela (p. 321)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        321
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:cd-20;-nd-1/2.",
+      "nome": "CD 20; ND 1/2.",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        323
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-325)",
+      "nome": "Tabela (p. 325)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        325
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-327)",
+      "nome": "Tabela (p. 327)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        327
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-329)",
+      "nome": "Tabela (p. 329)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        329
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-oito",
+      "nome": "Capítulo Oito",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-335)",
+      "nome": "Tabela (p. 335)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-341)",
+      "nome": "Tabela (p. 341)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        341
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:tabela-(p.-345)",
+      "nome": "Tabela (p. 345)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        345
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:apendice",
+      "nome": "Apêndice",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        400
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:vencedor",
+      "nome": "VENCEDOR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:premio-ludopedia",
+      "nome": "PRÊMIO LUDOPEDIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:cdu-794:681.31",
+      "nome": "CDU 794:681.31",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:isbn:-978658863429-5",
+      "nome": "ISBN: 978658863429-5",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-1:-construcao",
+      "nome": "Capítulo 1: construção",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-2:",
+      "nome": "Capítulo 2:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-3:",
+      "nome": "Capítulo 3:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-4:",
+      "nome": "Capítulo 4:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-5:",
+      "nome": "Capítulo 5:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-6:",
+      "nome": "Capítulo 6:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-7:",
+      "nome": "Capítulo 7:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-8:",
+      "nome": "Capítulo 8:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-9:",
+      "nome": "Capítulo 9:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-5:-jogando.",
+      "nome": "Capítulo 5: Jogando.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura.-uma-historia-completa,-com-ini",
+      "nome": "Aventura. Uma história completa, com início,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo",
+      "nome": "CAPÍTULO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-um",
+      "nome": "Capítulo Um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo.-nao-se-preocupe-com-regras,-ap",
+      "nome": "capítulo. Não se preocupe com regras, apenas leia a",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-humanas,-parte-fadas,-as-dahllan-s",
+      "nome": "Parte humanas, parte fadas, as dahllan são uma",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:subindo-de-nivel",
+      "nome": "SUBINDO DE NÍVEL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        41
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-4-para-as-regras-de-magia.",
+      "nome": "Capítulo 4 para as regras de magia.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:15),-t$-200-(cd-20),-t$-400-(cd-25),-t$-",
+      "nome": "15), T$ 200 (CD 20), T$ 400 (CD 25), T$ 800 (CD",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura.-de-acordo-com-o-mestre,-caso",
+      "nome": "aventura. De acordo com o mestre, caso",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-integral-de-arton.-e-dificil-imagi",
+      "nome": "parte integral de Arton. É difícil imaginar como",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-de-alguma-grande-caravana-comercia",
+      "nome": "parte de alguma grande caravana comercial, peregri-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        99
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-do-tempo-—-mas",
+      "nome": "parte do tempo — mas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        116
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:ou-morrem.”",
+      "nome": "OU MORREM.”",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        119
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-dois",
+      "nome": "Capítulo Dois",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        120
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura.-voce-ainda-pode-lancar-magias,",
+      "nome": "aventura. Você ainda pode lançar magias, receber",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        136
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-tres",
+      "nome": "Capítulo Três",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        146
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-3.000",
+      "nome": "T$ 3.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        159
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-1.000",
+      "nome": "T$ 1.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        162
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-1.500",
+      "nome": "T$ 1.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        162
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-10.000",
+      "nome": "T$ 10.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        163
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura,-a-resposta-padrao-sera-“nao,-o",
+      "nome": "aventura, a resposta padrão será “não, obrigado”.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        169
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-300",
+      "nome": "+ T$ 300",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        170
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-3.000",
+      "nome": "+ T$ 3.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        170
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-9.000",
+      "nome": "+ T$ 9.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        170
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-18.000",
+      "nome": "+ T$ 18.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        170
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-6.000",
+      "nome": "+ T$ 6.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        173
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-600",
+      "nome": "+ T$ 600",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        173
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-1.500",
+      "nome": "+ T$ 1.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        173
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-12.000",
+      "nome": "+ T$ 12.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        173
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-quatro",
+      "nome": "Capítulo Quatro",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        176
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-2).-requer-4º-circulo.",
+      "nome": "Capítulo 2). Requer 4º círculo.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        198
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-cinco",
+      "nome": "Capítulo Cinco",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        220
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-em-conjunto.-voce-nao-precisa-a",
+      "nome": "aventura em conjunto. Você não precisa anular a",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        220
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-de-interpretar-tambem-e-“falar-den",
+      "nome": "Parte de interpretar também é “falar dentro do",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        222
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-do-dano-que-sofre.-por-exemplo,-se",
+      "nome": "parte do dano que sofre. Por exemplo, se uma",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        235
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-seis",
+      "nome": "Capítulo Seis",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        248
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-2-para-regras-aprofundadas.",
+      "nome": "Capítulo 2 para regras aprofundadas.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        252
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura,-o-maior-confronto,-no-qual-her",
+      "nome": "aventura, o maior confronto, no qual heróis e vilões",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        257
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura,-isso-da-uma-media-de-60-sessoe",
+      "nome": "aventura, isso dá uma média de 60 sessões. Como um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-1:-introducao",
+      "nome": "Aventura 1: Introdução",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-2:-tudo-fica-maior",
+      "nome": "Aventura 2: Tudo Fica Maior",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-3:-primeiro-chefe",
+      "nome": "Aventura 3: Primeiro Chefe",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-4:",
+      "nome": "Aventura 4:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-5:",
+      "nome": "Aventura 5:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-6:",
+      "nome": "Aventura 6:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-7:-contexto",
+      "nome": "Aventura 7: Contexto",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-calma,-quase-so-cenas-de-interp",
+      "nome": "Aventura calma, quase só cenas de interpretação.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-8:",
+      "nome": "Aventura 8:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-9:-agora-e-pessoal",
+      "nome": "Aventura 9: Agora É Pessoal",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-10:-de-volta-ao-lar",
+      "nome": "Aventura 10: De Volta ao Lar",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-11:",
+      "nome": "Aventura 11:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-para-introduzir-uma-historia-pe",
+      "nome": "aventura para introduzir uma história pessoal dos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-12:",
+      "nome": "Aventura 12:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-13:-reino-exotico",
+      "nome": "Aventura 13: Reino Exótico",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-tem-a-ver-com-exploracao,-inter",
+      "nome": "aventura tem a ver com exploração, interação com",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-14:-tudo-fica-pior",
+      "nome": "Aventura 14: Tudo Fica Pior",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-15:-uniao-faz-a-forca",
+      "nome": "Aventura 15: União Faz a Força",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-16:",
+      "nome": "Aventura 16:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-17:-batalha-em-massa",
+      "nome": "Aventura 17: Batalha em Massa",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-18:-no-inferno",
+      "nome": "Aventura 18: No Inferno",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-19:-a-virada",
+      "nome": "Aventura 19: a Virada",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-20:",
+      "nome": "Aventura 20:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-7:-ameacas.-este-capitulo-traz-",
+      "nome": "Capítulo 7: Ameaças. Este capítulo traz algumas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        263
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-7:-ameacas-traz-regras-para",
+      "nome": "Capítulo 7: Ameaças traz regras para",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-neste-mesmo-capitulo.",
+      "nome": "aventura neste mesmo capítulo.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        276
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-das-construcoes-possui-dois-ou-tre",
+      "nome": "parte das construções possui dois ou três pavimen-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        281
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:aventura-normal-esta-no-nivel-de-detalha",
+      "nome": "aventura normal está no nível de detalhamento.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        282
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-secundaria,-por-isso-e-menos-detal",
+      "nome": "parte secundária, por isso é menos detalhado e re-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        282
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-dos-aventureiros-pode-pagar-por-is",
+      "nome": "parte dos aventureiros pode pagar por isso.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        283
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-sete",
+      "nome": "Capítulo Sete",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        288
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-8:-recompensas).-algumas-criatu",
+      "nome": "Capítulo 8: Recompensas). Algumas criaturas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        290
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:(cd-22).",
+      "nome": "(CD 22).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        307
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:(cd-24).",
+      "nome": "(CD 24).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        311
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:cd-20;-nd-1/2.",
+      "nome": "CD 20; ND 1/2.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        323
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:recompensas",
+      "nome": "RECOMPENSAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        330
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-oito",
+      "nome": "Capítulo Oito",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        332
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-anterior,-e-bom-que-o-grupo-rec",
+      "nome": "capítulo anterior, é bom que o grupo receba algo! As",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        332
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-8.000",
+      "nome": "T$ 8.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-9.000",
+      "nome": "T$ 9.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-13.000",
+      "nome": "T$ 13.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-17.000",
+      "nome": "T$ 17.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-22.000",
+      "nome": "T$ 22.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-2.000",
+      "nome": "T$ 2.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-40.000",
+      "nome": "T$ 40.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-50.000",
+      "nome": "T$ 50.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-60.000",
+      "nome": "T$ 60.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-6.000",
+      "nome": "T$ 6.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-72.000",
+      "nome": "T$ 72.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-36.000",
+      "nome": "+ T$ 36.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:+-t$-72.000",
+      "nome": "+ T$ 72.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-30.000",
+      "nome": "T$ 30.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-45.000",
+      "nome": "T$ 45.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-70.000",
+      "nome": "T$ 70.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-90.000",
+      "nome": "T$ 90.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-100.000",
+      "nome": "T$ 100.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-110.000",
+      "nome": "T$ 110.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-140.000",
+      "nome": "T$ 140.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-180.000",
+      "nome": "T$ 180.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-200.000",
+      "nome": "T$ 200.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        343
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-36.000",
+      "nome": "T$ 36.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        346
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-63.000",
+      "nome": "T$ 63.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        346
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-150.000",
+      "nome": "T$ 150.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        346
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-1.080",
+      "nome": "T$ 1.080",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-1.470",
+      "nome": "T$ 1.470",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        347
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-4.500",
+      "nome": "T$ 4.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        348
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-10.500",
+      "nome": "T$ 10.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-15.000",
+      "nome": "T$ 15.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-16.500",
+      "nome": "T$ 16.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-21.000",
+      "nome": "T$ 21.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-25.500",
+      "nome": "T$ 25.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-51.000",
+      "nome": "T$ 51.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-64.500",
+      "nome": "T$ 64.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-75.000",
+      "nome": "T$ 75.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:t$-97.500",
+      "nome": "T$ 97.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        349
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:capitulo-nove",
+      "nome": "Capítulo Nove",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        358
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:parte-da-cidade-era-um-unico-golem-gigan",
+      "nome": "parte da cidade era um único golem gigantesco. Trata-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        368
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:apendice",
+      "nome": "Apêndice",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        400
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:xp-.....................................",
+      "nome": "XP ............................................ 326",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        405
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:divindade",
+      "nome": "DIVINDADE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:jogador(a)",
+      "nome": "JOGADOR(A)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:equipamento",
+      "nome": "EQUIPAMENTO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:habilidades-&-magias",
+      "nome": "HABILIDADES & MAGIAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:pericias",
+      "nome": "PERÍCIAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:pontos-de-vida",
+      "nome": "PONTOS DE VIDA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:pontos-de-mana",
+      "nome": "PONTOS DE MANA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:proficiencias-&-outras-caracteristicas",
+      "nome": "PROFICIÊNCIAS & OUTRAS CARACTERÍSTICAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-LIVRO-BASICO:armadura-&-escudo",
+      "nome": "ARMADURA & ESCUDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        406
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

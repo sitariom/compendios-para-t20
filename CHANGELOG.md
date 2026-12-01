@@ -1,5 +1,17 @@
 # Changelog
 
+## Não lançado — intake em lote do catálogo
+
+- **Motor de intake documental** `scripts/catalogo-intake.js` (`npm run catalogo:intake`): cada material `REGISTRADO` passa a ter `catalogo/materiais/<ID>/` com `extracao.json.gz` (texto por página no schema canônico `paginas[{pagina, texto, texto_norm}]`), `digest.md` (cabeçalho, cobertura, seções detectadas) e `mapa_pdf_artefatos.json` com **candidatos** (`CANDIDATO_INTAKE`, `origem_rastreavel: HEURISTICA_INTAKE`) e as páginas onde cada nome aparece. Nada é escrito em `packs/`; promoção continua exclusiva do motor micro e dos gates.
+- **Extração resiliente a PDF criptografado**: `scripts/extract-db.py` passou a tentar PyMuPDF primeiro (abre PDFs com AES/owner-password com senha de usuário vazia), depois `pdftotext` e só então `pypdf` — antes o `DependencyError` de PyCryptodome abortava o livro básico e outros 20 livros protegidos.
+- **Extração comprimida**: `extracao.json.gz` (nível 9) reduz o Livro Básico de 407 páginas de 3,0 MB para 868 KB; leitores (`catalogo-intake`, `validate-spec-conformance`) aceitam as duas formas, preservando os 26 materiais legados em JSON plano.
+- **Auditoria do intake** `npm run catalogo:intake:audit`: verifica fonte, hash SHA-256, extração, digesto, mapa e cobertura mínima por material; sai com código 1 quando há falha. PDFs sem camada de texto caem em `EXTRACAO_INSUFICIENTE` no `pendencias.md`, sem texto inventado.
+- **Testes** `npm run test:intake` (`scripts/test-catalogo-intake.js`, 6 casos): detecção de seção, statblock, tabela de rolagem, itens com preço, dedupe de candidatos e round-trip da extração comprimida.
+- **Execução completa das 136 fontes**: 0 `REGISTRADO` restante — todas em `EM_DIGESTAO`, com `catalogo/materiais/<ID>/` (extração comprimida 28,2 MB no total, `digest.md` e mapa com **19.810 candidatos**: 11.904 seções/diários, 5.379 magias canônicas, 1.284 tabelas de rolagem, 1.239 atores, 4 macros). Cobertura média de extração acima de 85%; **1 material** (`DB-0186`, PDF sem camada de texto) fica `EXTRACAO_INSUFICIENTE` com OCR pendente declarado — nenhum texto inventado.
+- **`catalogo/init` deixou de regredir material processado**: o init preserva `EM_DIGESTAO`, `hash_fonte`, `cobertura_extracao` e `contagem_candidatos`, e `CATALOGO.md` ganhou a seção *Materiais com Intake Concluído* com cobertura e candidatos por material.
+- **Limites declarados da heurística** (no próprio `digest.md`): itens só aparecem quando nome e preço estão na mesma linha — as tabelas em coluna do Livro Básico saem do PDF com o preço em linha própria, então `itens = 0` no intake e a adaptação lê a página diretamente; atores exigem `ND` + `Defesa`/`PV` na página.
+- **Spec**: change `openspec/changes/2026-12-01-catalogo-intake-em-lote` (proposal, design, 20 tarefas e delta de `catalogo-adaptacoes`) validado com `openspec validate --strict`.
+
 ## Não lançado — contrato de duas vozes nas biografias
 
 - **Toda biografia de ator passa a ter duas vozes fixas**: a fala do **próprio personagem** (assinada com o nome literal do documento) e o **reporte de campo da *Gazeta do Reinado***, escrito por **Grunk Ferroforja, Goblin Escriba** (assinatura exata `— Grunk Ferroforja, Goblin Escriba`). A regra anterior (v2.4.3), que proibia a persona fora das publicações da Dragão Brasil, é substituída: Grunk deixa de assinar citação documental e passa a assinar a coluna de campo; o lastro documental fica na fala do personagem e no rodapé `Fonte:`.

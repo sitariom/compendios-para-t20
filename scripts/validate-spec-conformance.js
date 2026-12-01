@@ -325,9 +325,14 @@ function checkCastingDc(material, actor) {
  * ------------------------------------------------------------------ */
 
 function loadExtraction(materialId) {
-  const file = path.join(MATERIAIS_DIR, materialId, 'extracao.json');
-  if (!fs.existsSync(file)) return null;
+  const dir = path.join(MATERIAIS_DIR, materialId);
+  const gz = path.join(dir, 'extracao.json.gz');
+  const file = path.join(dir, 'extracao.json');
   try {
+    if (fs.existsSync(gz)) {
+      return JSON.parse(require('zlib').gunzipSync(fs.readFileSync(gz)).toString('utf8'));
+    }
+    if (!fs.existsSync(file)) return null;
     return JSON.parse(fs.readFileSync(file, 'utf8'));
   } catch {
     return null;

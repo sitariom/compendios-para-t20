@@ -1,0 +1,2088 @@
+{
+  "material_id": "PUB-ATLAS-DE-ARTON",
+  "cobertura_extracao": "91% (442/484)",
+  "gerado_em": "2026-12-01T09:20:24.760Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        1,
+        32,
+        35,
+        37,
+        51,
+        55,
+        57,
+        62,
+        63,
+        76,
+        79,
+        82,
+        97,
+        104,
+        107,
+        109,
+        118,
+        123,
+        126,
+        127,
+        138,
+        143,
+        144,
+        153,
+        160,
+        174,
+        181,
+        186,
+        189,
+        191,
+        198,
+        200,
+        203,
+        204,
+        209,
+        218,
+        226,
+        228,
+        238,
+        243,
+        245,
+        250,
+        253,
+        256,
+        257,
+        268,
+        269,
+        271,
+        282,
+        285,
+        290,
+        300,
+        315,
+        316,
+        322,
+        323,
+        331,
+        333,
+        340,
+        345,
+        347,
+        353,
+        358,
+        360,
+        361,
+        368,
+        372,
+        373,
+        376,
+        380,
+        390,
+        399,
+        400,
+        401,
+        410,
+        419,
+        429,
+        430,
+        445,
+        454,
+        461,
+        462,
+        463,
+        466
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        9,
+        11,
+        22,
+        41,
+        72,
+        107,
+        326,
+        327,
+        375,
+        376,
+        379,
+        380,
+        382,
+        383,
+        384,
+        385,
+        433,
+        464,
+        474
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:heroismo",
+      "nome": "Heroísmo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        13,
+        88,
+        91,
+        190,
+        329,
+        341,
+        433,
+        435,
+        437,
+        438,
+        439,
+        443,
+        450,
+        468,
+        470
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        14,
+        19,
+        21,
+        26,
+        49,
+        55,
+        72,
+        110,
+        155,
+        181,
+        192,
+        196,
+        199,
+        207,
+        210,
+        243,
+        327,
+        336,
+        362,
+        363,
+        368,
+        373,
+        378,
+        395,
+        428,
+        443,
+        458,
+        461
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        15,
+        21,
+        23,
+        36,
+        44,
+        55,
+        71,
+        86,
+        87,
+        144,
+        145,
+        150,
+        157,
+        158,
+        161,
+        162,
+        164,
+        171,
+        174,
+        232,
+        258,
+        278,
+        299,
+        316,
+        333,
+        366,
+        382,
+        454,
+        470
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:banimento",
+      "nome": "Banimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        16,
+        22,
+        26,
+        27,
+        40,
+        78,
+        79,
+        106,
+        144,
+        146,
+        187,
+        202,
+        203,
+        207,
+        222,
+        232,
+        242,
+        246,
+        249,
+        250,
+        251,
+        311,
+        320,
+        321,
+        350,
+        360,
+        363,
+        390,
+        391,
+        430,
+        454
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:orientacao",
+      "nome": "Orientação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22,
+        35,
+        84,
+        398,
+        480
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22,
+        30,
+        48,
+        84,
+        109,
+        124,
+        143,
+        146,
+        155,
+        164,
+        170,
+        178,
+        180,
+        184,
+        185,
+        193,
+        210,
+        223,
+        278,
+        294,
+        298,
+        307,
+        321,
+        323,
+        330,
+        348,
+        382,
+        399,
+        427,
+        429,
+        430,
+        433,
+        437,
+        444,
+        469
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:refugio",
+      "nome": "Refúgio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23,
+        39,
+        76,
+        105,
+        106,
+        107,
+        118,
+        125,
+        140,
+        215,
+        233,
+        258,
+        273,
+        296,
+        358,
+        379,
+        383,
+        388
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        58,
+        59,
+        64,
+        79,
+        84,
+        106,
+        140,
+        251,
+        321
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        28,
+        36,
+        117,
+        239,
+        271,
+        358,
+        435,
+        459,
+        461,
+        462,
+        463,
+        474
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        36,
+        67,
+        174,
+        212,
+        214,
+        261,
+        265,
+        266,
+        322,
+        327,
+        338,
+        350,
+        358,
+        372,
+        409,
+        440,
+        456
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:semiplano",
+      "nome": "Semiplano",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        40,
+        165,
+        166
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        40,
+        76,
+        123,
+        161,
+        164,
+        207,
+        233,
+        321,
+        323,
+        341,
+        343,
+        346,
+        348,
+        350,
+        359,
+        370,
+        371,
+        372,
+        377,
+        437,
+        440
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:chuva-de-meteoros",
+      "nome": "Chuva de Meteoros",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        44,
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        50,
+        66,
+        107,
+        117,
+        157,
+        257,
+        267,
+        334,
+        354,
+        413,
+        446,
+        452,
+        458,
+        459
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:tranquilidade",
+      "nome": "Tranquilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        53,
+        334,
+        356
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:premonicao",
+      "nome": "Premonição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        59,
+        454
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        62,
+        74,
+        158,
+        180,
+        250,
+        308,
+        309,
+        310,
+        358,
+        379,
+        382,
+        384,
+        385,
+        392,
+        414
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63,
+        249,
+        468
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aprisionamento",
+      "nome": "Aprisionamento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        64,
+        326
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        65,
+        240,
+        268,
+        273,
+        282,
+        293,
+        318,
+        352,
+        356,
+        452
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:mapear",
+      "nome": "Mapear",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        72,
+        78,
+        206,
+        321,
+        323,
+        409
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        82,
+        89,
+        280,
+        339,
+        417,
+        419,
+        436
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        84,
+        199,
+        265,
+        266,
+        273,
+        280,
+        283,
+        343,
+        359
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:teletransporte",
+      "nome": "Teletransporte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        90,
+        114,
+        117,
+        163,
+        215,
+        266,
+        270,
+        311,
+        320,
+        322,
+        422
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        93,
+        106,
+        114,
+        117,
+        118,
+        165,
+        227,
+        228,
+        254,
+        320,
+        322,
+        392,
+        421,
+        461
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:protecao-divina",
+      "nome": "Proteção Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        97
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        98,
+        158,
+        229,
+        260,
+        280,
+        310,
+        312,
+        316,
+        317,
+        357,
+        362
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:augurio",
+      "nome": "Augúrio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        100
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:armadura-arcana",
+      "nome": "Armadura Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:area-escorregadia",
+      "nome": "Área Escorregadia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:seta-infalivel",
+      "nome": "Seta Infalível",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:imagem-espelhada",
+      "nome": "Imagem Espelhada",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:campo-de-forca",
+      "nome": "Campo de Força",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:flecha-acida",
+      "nome": "Flecha Ácida",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117,
+        193,
+        287
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:camuflagem-ilusoria",
+      "nome": "Camuflagem Ilusória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:metamorfose",
+      "nome": "Metamorfose",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117,
+        202,
+        206
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:amedrontar",
+      "nome": "Amedrontar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        122
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:viagem-planar",
+      "nome": "Viagem Planar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        144,
+        164,
+        474
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:queda-suave",
+      "nome": "Queda Suave",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        163,
+        169
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:enfeiticar",
+      "nome": "Enfeitiçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        170
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:miragem",
+      "nome": "Miragem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        193
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:profanar",
+      "nome": "Profanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        198
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:marionete",
+      "nome": "Marionete",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        201
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:terremoto",
+      "nome": "Terremoto",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        222,
+        316,
+        322,
+        387,
+        388,
+        411,
+        416
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:legiao",
+      "nome": "Legião",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        287,
+        298,
+        299,
+        300,
+        323,
+        407,
+        478
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:requiem",
+      "nome": "Réquiem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:lendas-e-historias",
+      "nome": "Lendas e Histórias",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        322
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:compreensao",
+      "nome": "Compreensão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        331,
+        421,
+        477
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:intervencao-divina",
+      "nome": "Intervenção Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        345
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:segunda-chance",
+      "nome": "Segunda Chance",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        350
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:alarme",
+      "nome": "Alarme",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        377
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        430
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        473
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:visao-mistica",
+      "nome": "Visão Mística",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        475
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-um",
+      "nome": "Capítulo Um",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        116
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:cdu-794.021",
+      "nome": "CDU 794.021",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-1:",
+      "nome": "Capítulo 1:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-2:",
+      "nome": "Capítulo 2:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-3:",
+      "nome": "Capítulo 3:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-4:",
+      "nome": "Capítulo 4:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-5:",
+      "nome": "Capítulo 5:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:apendice:",
+      "nome": "Apêndice:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-dos-feitos-de-darsic-eram-merito-d",
+      "nome": "Parte dos feitos de Darsic eram mérito do artefato",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-entao-em-uma-busca,-trazendo-de-vo",
+      "nome": "Parte então em uma busca, trazendo de volta o dom da",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-em-peregrinacao-mistica.",
+      "nome": "parte em peregrinação mística.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-de-petrynia,-indo-mais-longe-do-qu",
+      "nome": "parte de Petrynia, indo mais longe do que qualquer",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aventura.",
+      "nome": "aventura.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo",
+      "nome": "CAPÍTULO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        46
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-um",
+      "nome": "Capítulo Um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        48
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-c-a-p-i-ta-l",
+      "nome": "O R EINO C A P I TA L",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        55
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-nivel-mais-baixo-da-nobreza)",
+      "nome": "parte do nível mais baixo da nobreza)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        59
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-tempo,-de-missoes-diplomaticas",
+      "nome": "parte do tempo, de missões diplomáticas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-corpo.-a-propria-lider-da-ordem",
+      "nome": "parte do corpo. A própria líder da ordem, Jasmira, é",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        67
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-de-antigos-conselhos-tribais-dos-p",
+      "nome": "parte de antigos conselhos tribais dos povos nativos,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-c-ida-de-s-ob-a-deus-a",
+      "nome": "A C IDA DE S OB A DEUS A",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-4:-organizacoes.",
+      "nome": "Capítulo 4: Organizações.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        74
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-cidade-que-recebe-maior-descaso",
+      "nome": "parte da cidade que recebe maior descaso, esta é uma",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        75
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-do-s-c-ava-l-eiro-s",
+      "nome": "O R EINO DO S C AVA L EIRO S",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-reino.-com-as-familias-nobres-e",
+      "nome": "parte do reino. Com as famílias nobres e ordens de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aventura.-o-reino-nao-passa-fome-devido-",
+      "nome": "aventura. O reino não passa fome devido a seu terreno",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        85
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-integral-da-vida-de-nobres-e-plebe",
+      "nome": "parte integral da vida de nobres e plebeus. Em Bielefeld,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        85
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-dela-ainda-repousa-sob-as-ondas.",
+      "nome": "Parte dela ainda repousa sob as ondas.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        90
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-indom-a-do",
+      "nome": "O R EINO INDOM A DO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        97
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-gracas-aos-esforcos-do-centauro-ra",
+      "nome": "parte graças aos esforços do centauro Rark Cascos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        98
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-da-m-agi-a",
+      "nome": "O R EINO DA M AGI A",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        109
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-da-in-t-r-iga",
+      "nome": "O R EINO DA IN T R IGA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        121
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-clandestinamente-para-o-resto-de",
+      "nome": "parte clandestinamente para o resto de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        126
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-da-s-a-r-m-a-s",
+      "nome": "O R EINO DA S A R M A S",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        137
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-da-s-fa-da-s",
+      "nome": "O R EINO DA S FA DA S",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        149
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-de-sua-funcao.-ha-seculos-os-nobre",
+      "nome": "parte de sua função. Há séculos os nobres deixaram de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        156
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-merc-a-do-n-a-s-nu-v-ens",
+      "nome": "O MERC A DO N A S NU V ENS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        167
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-acervo-de-estatuas.",
+      "nome": "parte do acervo de estátuas.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        171
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-castelo-—-prontamente-restaurad",
+      "nome": "parte do castelo — prontamente restaurado momentos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        171
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-dois",
+      "nome": "Capítulo Dois",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        174
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-se-acham-superiores-ao-resto-dos-p",
+      "nome": "parte se acham superiores ao resto dos povos. A",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        174
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-de-bielefeld-e-se-separado-do-rein",
+      "nome": "parte de Bielefeld e se separado do reino numa san-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        174
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-coalizao,-mas-muitos",
+      "nome": "parte da coalizão, mas muitos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        175
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-e-xerc-i-to-com-um-a-n-ac-ao",
+      "nome": "O E XÉRC I TO COM UM A N AÇ ÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        177
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-do-s-mor-t-o-s",
+      "nome": "O R EINO DO S MOR T O S",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        195
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-dos-que-detinham-a-informacao,-inc",
+      "nome": "Parte dos que detinham a informação, incluindo",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-t-er-r-a-do-ouro",
+      "nome": "A T ER R A DO OURO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        209
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-reino.-em-especial,-a-greenaria",
+      "nome": "parte do reino. Em especial, a Greenaria é uma mata",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        212
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-se-m-deuse-s",
+      "nome": "O R EINO SE M DEUSE S",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        221
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-r-en-a-s-cido",
+      "nome": "O R EINO R EN A S CIDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        232
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-t-er-r-a-do-s-mil-ba-roe-s",
+      "nome": "A T ER R A DO S MIL BA RÕE S",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        237
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-povo-tem-carinho-pela-antiga",
+      "nome": "parte do povo tem carinho pela antiga",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        240
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-colheita-para-si-e",
+      "nome": "parte da colheita para si e",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        241
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:um-bom-l-uga-r-pa-r-a-mor-r-er",
+      "nome": "UM BOM L UGA R PA R A MOR R ER",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        248
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-inevitavel-da-vida-—-nada-agradave",
+      "nome": "parte inevitável da vida — nada agradável, mas também",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        249
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-velha.-apesar-de-eventuais-desente",
+      "nome": "Parte Velha. Apesar de eventuais desentendimentos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        249
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-do-dr-agao",
+      "nome": "O R EINO DO DR AGÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        253
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-guarnicao-permanente-das-lancas",
+      "nome": "parte da guarnição permanente das Lanças. Esses con-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-t-er-r-a-de-ningue-m",
+      "nome": "A T ER R A DE NINGUÉ M",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        274
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-c-h-a-m-a-do-oe-s-t-e",
+      "nome": "A C H A M A DO OE S T E",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        285
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-terreno-e-formada-por-planicies",
+      "nome": "parte do terreno é formada por planícies com solo",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        290
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-sociedade-taurica.-aqueles-que",
+      "nome": "parte da sociedade táurica. Aqueles que",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        291
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aventura-por-si-so.-as-estradas,-antes-p",
+      "nome": "aventura por si só. As estradas, antes patrulhadas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aventura”.",
+      "nome": "Aventura”.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        303
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-cov-il-do-s-p-is-t-ol-eiro-s",
+      "nome": "O COV IL DO S P IS T OL EIRO S",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        308
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-honra-de-smokestone-envolve-con",
+      "nome": "Parte da honra de Smokestone envolve confiar",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        311
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-t-er-r-a-dep-ois-do-f-im",
+      "nome": "A T ER R A DEP OIS DO F IM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-espaco-de-masmorra-—-na-verdade",
+      "nome": "parte do espaço de masmorra — na verdade, pro-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        321
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-tres",
+      "nome": "Capítulo Três",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        326
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-vivencia-de-alguma-populacao.",
+      "nome": "parte da vivência de alguma população.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        326
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-con-t-inen-t-e-be-s-t-i-a-l",
+      "nome": "O CON T INEN T E BE S T I A L",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        329
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-mundo,-nao-provocou-a-destruica",
+      "nome": "parte do mundo, não provocou a destruição de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        332
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-territorio.-alguns-lideres-duys",
+      "nome": "parte do território. Alguns líderes duyshidakk já estão",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        333
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-continente-norte.-e-alguns-dess",
+      "nome": "parte do continente norte. E alguns desses exércitos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-f-or-ta-l-e-z-a-conquis-ta-da",
+      "nome": "A F OR TA L E Z A CONQUIS TA DA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-reino-de-gordimarr.-liderada-po",
+      "nome": "parte do reino de Gordimarr. Liderada por um conselho",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        341
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-r-eino-a-rquip-el-ago",
+      "nome": "O R EINO A RQUIP ÉL AGO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        345
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-inf-er-no-v-er-de",
+      "nome": "O INF ER NO V ER DE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        352
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-mundo.-arvores-ciclopicas-compe",
+      "nome": "parte do mundo. Árvores ciclópicas competem pela",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        353
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-gr-a-nde-s-ava-n-a",
+      "nome": "A GR A NDE S AVA N A",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        365
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-de-suas-cidades.",
+      "nome": "parte de suas cidades.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        366
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aventura-entre-os-ubaneri.",
+      "nome": "aventura entre os ubaneri.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        373
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-de-ser-t-o-da-p-er-dic-ao",
+      "nome": "O DE SER T O DA P ER DIÇ ÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        375
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-por-um-traco-marcante-de-sua-cultu",
+      "nome": "parte por um traço marcante de sua cultura: a prática",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        380
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:o-imp-er-io-de-ja-de",
+      "nome": "O IMP ÉR IO DE JA DE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        387
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:r-eino-s-do-p-ovo--f-er-a",
+      "nome": "R EINO S DO P OVO -F ER A",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        397
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aventura,-o-sexteto-teria-sido-apanhado-",
+      "nome": "aventura, o Sexteto teria sido apanhado por um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        399
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-dos-reinos,-desaguando-no-mar-a-oe",
+      "nome": "parte dos Reinos, desaguando no mar a oeste. Muitas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        400
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-das-residencias-—-e-o-famoso-merca",
+      "nome": "parte das residências — e o famoso Mercado de Pren-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        402
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-mon-ta-nh-a-de-f-er-ro",
+      "nome": "A MON TA NH A DE F ER RO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        409
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-fundamental-de-sua-identidade.-ano",
+      "nome": "parte fundamental de sua identidade. Anões banidos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        414
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-administrativa-de-doherimm,-alem-d",
+      "nome": "parte administrativa de Doherimm, além da diplomacia",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        417
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-quatro",
+      "nome": "Capítulo Quatro",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        426
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-intimidade-de-cada-devoto.-enqu",
+      "nome": "parte da intimidade de cada devoto. Enquadram-se",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        433
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-do-tempo-na-fortaleza-da-ordem-—-o",
+      "nome": "parte do tempo na fortaleza da ordem — o Ninho do",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        440
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:capitulo-cinco",
+      "nome": "Capítulo Cinco",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        450
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-populacao.-mais-do-que-isso:-al",
+      "nome": "parte da população. Mais do que isso: ali estavam",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        454
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:a-cunhagem-sagrada",
+      "nome": "A CUNHAGEM SAGRADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        454
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-da-identidade-dos-cidadaos-do-mund",
+      "nome": "parte da identidade dos cidadãos do mundo, sejam",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        464
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-das-buscas-vai-leva-los-para-o-mei",
+      "nome": "parte das buscas vai levá-los para o meio do nada. Ao",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        470
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:apendice",
+      "nome": "Apêndice",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        472
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:parte-de-si-para-sempre.",
+      "nome": "parte de si para sempre.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        476
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:t$-400).",
+      "nome": "T$ 400).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        478
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:aventura,-a-criterio-do-mestre,-voce-e",
+      "nome": "aventura, a critério do mestre, você e",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        479
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-ATLAS-DE-ARTON:t$-300).",
+      "nome": "T$ 300).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        480
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

@@ -499,6 +499,8 @@ async function main() {
       playwright_status: prev?.playwright_status || 'PENDENTE',
       cobertura_pdf: prev?.cobertura_pdf || 'PENDENTE_MAPA',
       iteracoes_loop: prev?.iteracoes_loop || 0,
+      ...(prev?.cobertura_extracao ? { cobertura_extracao: prev.cobertura_extracao } : {}),
+      ...(prev?.contagem_candidatos ? { contagem_candidatos: prev.contagem_candidatos } : {}),
       atualizado_em: now
     });
   }
@@ -601,6 +603,9 @@ async function main() {
       statInfo = { tamanho_bytes: st.size, modificado_em: st.mtime.toISOString() };
     } catch {}
     const hash = hashAll ? sha256File(pdf.arquivo) : null;
+    // Preserva o estado de intake (EM_DIGESTAO e derivados) já registrado pelo
+    // `scripts/catalogo-intake.js` — o init não pode regredir material processado.
+    const prevIntake = existingCatalogo.materiais?.[pdf.id];
     materiaisMap.set(pdf.id, {
       id: pdf.id,
       titulo: pdf.titulo,
@@ -614,12 +619,15 @@ async function main() {
         : [pdf.serie, pdf.edicao ? `Edição ${pdf.edicao}` : pdf.titulo],
       arquivo_fonte: pdf.arquivo,
       ...(statInfo || {}),
-      hash_fonte: hash,
-      status: 'REGISTRADO',
-      auditoria_cega: 'PENDENTE',
-      playwright_status: 'PENDENTE',
-      cobertura_pdf: '0%',
-      iteracoes_loop: 0,
+      hash_fonte: hash || prevIntake?.hash_fonte || null,
+      status:
+        prevIntake?.status && prevIntake.status !== 'REGISTRADO' ? prevIntake.status : 'REGISTRADO',
+      auditoria_cega: prevIntake?.auditoria_cega || 'PENDENTE',
+      playwright_status: prevIntake?.playwright_status || 'PENDENTE',
+      cobertura_pdf: prevIntake?.cobertura_pdf || '0%',
+      iteracoes_loop: prevIntake?.iteracoes_loop || 0,
+      ...(prevIntake?.cobertura_extracao ? { cobertura_extracao: prevIntake.cobertura_extracao } : {}),
+      ...(prevIntake?.contagem_candidatos ? { contagem_candidatos: prevIntake.contagem_candidatos } : {}),
       atualizado_em: now
     });
   }
@@ -645,6 +653,10 @@ async function main() {
       else if (a.tipo === 'Playlist') counts.playlists++;
       if (a.magiasEmbutidas) counts.magias_embutidas += a.magiasEmbutidas;
     }
+    if (mat.contagem_candidatos) {
+      const cc = mat.contagem_candidatos;
+      counts.candidatos = cc.total ?? ['atores', 'itens', 'magias', 'diarios', 'tabelas', 'macros'].reduce((s, k) => s + (cc[k] || 0), 0);
+    }
     mat.contagem = counts;
     materiaisObj[id] = mat;
 
@@ -661,7 +673,11 @@ async function main() {
     legado_manual: artefatosList.filter(a => a.origem_tipo === 'LEGADO_MANUAL').length,
     materiais_processados_pendentes_validacao: Object.values(materiaisObj).filter(m => m.status === 'PROCESSADO_VALIDACAO_PENDENTE').length,
     materiais_legado_manual: Object.values(materiaisObj).filter(m => m.origem_tipo === 'LEGADO_MANUAL').length,
-    materiais_registrados_a_processar: Object.values(materiaisObj).filter(m => m.status === 'REGISTRADO').length
+    materiais_registrados_a_processar: Object.values(materiaisObj).filter(m => m.status === 'REGISTRADO').length,
+    materiais_em_digestao: Object.values(materiaisObj).filter(m => m.status === 'EM_DIGESTAO').length,
+    materiais_extracao_insuficiente: Object.values(materiaisObj).filter(
+      m => m.status === 'EM_DIGESTAO' && /^\s*([0-5]?\d)%/.test(String(m.cobertura_extracao || ''))
+    ).length
   };
 
   fs.writeFileSync(
@@ -675,6 +691,13 @@ async function main() {
 
   const descobertasPubs = Object.values(materiaisObj).filter(m => m.origem_tipo === 'FONTE_DESCOBERTA' && m.id.startsWith('PUB-'));
   const descobertasRevistas = Object.values(materiaisObj).filter(m => m.origem_tipo === 'FONTE_DESCOBERTA' && !m.id.startsWith('PUB-'));
+  const emDigestao = Object.values(materiaisObj)
+    .filter(m => m.status === 'EM_DIGESTAO')
+    .sort((a, b) => a.id.localeCompare(b.id));
+  const linhaDigestao = (m) =>
+    `| \`${m.id}\` | ${m.titulo} | ${m.serie}${m.edicao ? ` #${m.edicao}` : ''} | ${m.cobertura_extracao || '—'} | ${m.contagem?.candidatos ?? (m.contagem_candidatos ? ['atores', 'itens', 'magias', 'diarios', 'tabelas', 'macros'].reduce((s, k) => s + (m.contagem_candidatos[k] || 0), 0) : 0)} | \`${m.auditoria_cega}\` |`;
+  const digestaoPubs = emDigestao.filter(m => m.id.startsWith('PUB-'));
+  const digestaoRevistas = emDigestao.filter(m => !m.id.startsWith('PUB-'));
 
   const md = [
     '# Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT',
@@ -685,7 +708,8 @@ async function main() {
     `- **Total de Artefatos nos Compêndios:** ${resumo.total_artefatos} (**${resumo.criados_agente}** processados pelo agente em compêndios hierárquicos; **${resumo.legado_manual}** no acervo legado manual)`,
     `- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** ${resumo.materiais_processados_pendentes_validacao}`,
     `- **Publicações / Coleções Legado Manual (catalogadas retroativamente):** ${resumo.materiais_legado_manual}`,
-    `- **Fontes Descobertas a Processar (\`REGISTRADO\`):** ${resumo.materiais_registrados_a_processar} (**${descobertasPubs.length}** em \`T20_valido\`; **${descobertasRevistas.length}** revistas)`,
+    `- **Fontes Descobertas a Processar (\`REGISTRADO\`):** ${resumo.materiais_registrados_a_processar}`,
+    `- **Materiais com Intake Concluído (\`EM_DIGESTAO\`):** ${resumo.materiais_em_digestao} (extração + digesto + mapa de candidatos; **${resumo.materiais_extracao_insuficiente}** com \`EXTRACAO_INSUFICIENTE\`)`,
     '',
     '## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)',
     '| ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |',
@@ -701,14 +725,23 @@ async function main() {
       .filter(m => m.origem_tipo === 'LEGADO_MANUAL')
       .map(m => `| \`${m.id}\` | ${m.titulo} | ${m.contagem.atores} | ${m.contagem.itens} | ${m.contagem.magias} | ${m.contagem.diarios} | ${m.contagem.tabelas} | ${m.contagem.macros} | ${m.contagem.playlists} | \`${m.status}\` |`),
     '',
-    '## 3. Fila de Materiais Descobertos a Processar (`REGISTRADO`)',
+    '## 3. Materiais com Intake Concluído (`EM_DIGESTAO`) — extração, digesto e candidatos',
     '',
-    '### 3.1 Publicações Individuais & Livros (`T20_valido`)',
+    '> Extração por página em `catalogo/materiais/<ID>/extracao.json.gz`, digesto em `digest.md` e candidatos em `mapa_pdf_artefatos.json` (`CANDIDATO_INTAKE`). Candidato **não** é artefato: a adaptação e a validação pertencem ao motor micro (`catalogo-runner`) e aos gates.',
+    '',
+    '| ID | Material | Série | Cobertura de extração | Candidatos | Auditoria Cega |',
+    '|---|---|---|---:|---:|---|',
+    ...digestaoPubs.map(linhaDigestao),
+    ...digestaoRevistas.map(linhaDigestao),
+    '',
+    '## 4. Fila de Materiais Descobertos a Processar (`REGISTRADO`)',
+    '',
+    '### 4.1 Publicações Individuais & Livros (`T20_valido`)',
     '| ID | Material | Hierarquia Prevista | Status |',
     '|---|---|---|---|',
     ...descobertasPubs.map(m => `| \`${m.id}\` | ${m.titulo} | ${m.hierarquia.join(' → ')} | \`${m.status}\` |`),
     '',
-    '### 3.2 Dragão Brasil & Revistas',
+    '### 4.2 Dragão Brasil & Revistas',
     '| ID | Material | Hierarquia Prevista | Status |',
     '|---|---|---|---|',
     ...descobertasRevistas
