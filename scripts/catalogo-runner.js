@@ -373,16 +373,21 @@ function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = fals
   // Verificação de rastreabilidade PDF (exigida para auditoria cega / certificação completa)
   if (blindAuditMode) {
     const matDir = path.join(MATERIAIS_DIR, materialMeta.id);
-    const extracaoPath = path.join(matDir, 'extracao.json');
-    if (fs.existsSync(extracaoPath)) {
-      try {
-        const ext = JSON.parse(fs.readFileSync(extracaoPath, 'utf8'));
-        if (!Array.isArray(ext.paginas) || ext.paginas.length === 0) {
-          divergences.push({ code: 'BLIND_AUDIT_NO_PDF_EXTRACT', msg: 'extracao.json ainda sem páginas extraídas do PDF para auditoria cega' });
-        }
-      } catch {
-        divergences.push({ code: 'BLIND_AUDIT_INVALID_EXTRACT', msg: 'extracao.json inválido' });
+    const extracaoPlana = path.join(matDir, 'extracao.json');
+    const extracaoGz = path.join(matDir, 'extracao.json.gz');
+    try {
+      // O intake grava `extracao.json.gz`; materiais antigos seguem em JSON plano.
+      let ext = null;
+      if (fs.existsSync(extracaoGz)) {
+        ext = JSON.parse(require('zlib').gunzipSync(fs.readFileSync(extracaoGz)).toString('utf8'));
+      } else if (fs.existsSync(extracaoPlana)) {
+        ext = JSON.parse(fs.readFileSync(extracaoPlana, 'utf8'));
       }
+      if (!ext || !Array.isArray(ext.paginas) || ext.paginas.length === 0) {
+        divergences.push({ code: 'BLIND_AUDIT_NO_PDF_EXTRACT', msg: 'extracao.json(.gz) ainda sem páginas extraídas do PDF para auditoria cega' });
+      }
+    } catch {
+      divergences.push({ code: 'BLIND_AUDIT_INVALID_EXTRACT', msg: 'extracao.json(.gz) inválido' });
     }
   }
 

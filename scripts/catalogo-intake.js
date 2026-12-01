@@ -25,6 +25,7 @@ const path = require('path');
 const crypto = require('crypto');
 const zlib = require('zlib');
 const { spawnSync } = require('child_process');
+const { classificarEra } = require('./era-classifier');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOGO_DIR = path.join(ROOT, 'catalogo');
@@ -50,7 +51,8 @@ function parseArgs(argv) {
     minCobertura: 60,
     status: 'REGISTRADO',
     gzip: true,
-    remap: false
+    remap: false,
+    ocr: false
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
@@ -63,6 +65,7 @@ function parseArgs(argv) {
     else if (a === '--status') opts.status = argv[++i];
     else if (a === '--no-gzip') opts.gzip = false;
     else if (a === '--remap') opts.remap = true;
+    else if (a === '--ocr') opts.ocr = true;
   }
   return opts;
 }
@@ -142,8 +145,10 @@ function appendAuditoria(evento) {
  * Extração
  * ------------------------------------------------------------------ */
 
-function extrairPdf(pdfPath) {
-  const res = spawnSync('python', [EXTRACTOR, pdfPath], {
+function extrairPdf(pdfPath, opts = {}) {
+  const args = [EXTRACTOR, pdfPath];
+  if (opts.ocr) args.push('--ocr');
+  const res = spawnSync('python', args, {
     encoding: 'utf8',
     maxBuffer: 1024 * 1024 * 512
   });
@@ -287,6 +292,13 @@ function carregarIndiceMagias() {
   }
 }
 
+/**
+ * Classifica a era/sistema do material por evidência textual (não por suposição):
+ * marcadores do Tormenta20 (`Defesa`, `fort/ref/von`, `Pontos de Vida`, `ND`) contra
+ * marcadores do Tormenta RPG/D20 3.5 (`CA`, `LB`, `For 10`). A decisão fica registrada
+ * no catálogo para que a adaptação só pegue material compatível.
+ */
+
 function dedupe(candidatos, ids = new Set()) {
   const vistos = new Set();
   const saida = [];
@@ -337,7 +349,7 @@ function intakeMaterial(catalogo, material, opts, spellIndex) {
     if (extracaoExistente && extracaoExistente.paginas) {
       extracao = { totalPaginas: extracaoExistente.total_paginas, paginas: extracaoExistente.paginas };
     } else {
-      extracao = extrairPdf(pdf);
+      extracao = extrairPdf(pdf, opts);
     }
   } catch (err) {
     material.status = 'FALHA_EXTRACAO';
@@ -361,11 +373,12 @@ function intakeMaterial(catalogo, material, opts, spellIndex) {
     hash_fonte: hash,
     total_paginas: extracao.totalPaginas,
     status_extracao: coberturaNum >= opts.minCobertura ? 'EXTRAIDO' : 'EXTRACAO_INSUFICIENTE',
-    extraido_em: new Date().toISOString(),
+    extraido_em: (extracaoExistente && extracaoExistente.extraido_em) || new Date().toISOString(),
     paginas: extracao.paginas
   };
   gravarExtracao(dir, extracaoJson, opts.gzip);
 
+  const era = classificarEra(extracao.paginas);
   const secoes = detectarSecoes(extracao.paginas);
   const candidatos = dedupe([
     ...detectarAtores(extracao.paginas),
@@ -414,6 +427,7 @@ function intakeMaterial(catalogo, material, opts, spellIndex) {
     `- **Hash**: \`${hash}\``,
     `- **Páginas**: ${extracao.totalPaginas} (${paginasComTexto} com texto útil)`,
     `- **Cobertura de extração**: ${cobertura}`,
+    `- **Era/sistema detectado**: ${era.era} (marcadores T20: ${era.evidencias.t20} · legado 3.5: ${era.evidencias.legado})`,
     `- **Intake em**: ${new Date().toISOString()}`,
     '',
     '## Candidatos detectados (heurística, não publicados)',
@@ -436,6 +450,10 @@ function intakeMaterial(catalogo, material, opts, spellIndex) {
   ].join('\n');
   fs.writeFileSync(digestPath, digest + '\n', 'utf8');
 
+  const pendenciasPath = path.join(dir, 'pendencias.md');
+  if (coberturaNum >= opts.minCobertura && fs.existsSync(pendenciasPath)) {
+    fs.unlinkSync(pendenciasPath); // pendência resolvida (ex.: OCR aplicado)
+  }
   if (coberturaNum < opts.minCobertura) {
     fs.writeFileSync(
       path.join(dir, 'pendencias.md'),
@@ -447,6 +465,7 @@ function intakeMaterial(catalogo, material, opts, spellIndex) {
   material.hash_fonte = hash;
   material.status = STATUS_INTAKE;
   material.cobertura_extracao = cobertura;
+  material.sistema_era = era.era;
   material.contagem_candidatos = contagem;
   material.contagem = { ...(material.contagem || {}), total: 0, candidatos: candidatos.length };
   material.iteracoes_loop = (material.iteracoes_loop || 0) + 1;
@@ -563,4 +582,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { listaMateriais, lerExtracao, gravarExtracao, extrairPdf, detectarSecoes, detectarAtores, detectarTabelas, detectarItens, detectarMagias, dedupe, auditar };
+module.exports = { listaMateriais, lerExtracao, gravarExtracao, extrairPdf, classificarEra, detectarSecoes, detectarAtores, detectarTabelas, detectarItens, detectarMagias, dedupe, auditar };

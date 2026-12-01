@@ -1,17 +1,18 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-01T09:24:03.221Z`
+> Atualizado em: `2026-12-01T17:02:51.652Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 6241 (**446** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 6244 (**449** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
-- **Materiais com Intake Concluído (`EM_DIGESTAO`):** 136 (extração + digesto + mapa de candidatos; **1** com `EXTRACAO_INSUFICIENTE`)
+- **Materiais com Intake Concluído (`EM_DIGESTAO`):** 135 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
 
 ## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)
 | ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|---|---|
+| `DB-0210` | Dragão Brasil #210 | Dragão Brasil → Edição 210 | 2 | 0 | 0 | 1 | 0 | 0 | `PENDENTE` | `PENDENTE` | `REPROVADO` |
 | `DB-0226` | Dragão Brasil #226 | Dragão Brasil → Edição 226 | 3 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0227` | Dragão Brasil #227 | Dragão Brasil → Edição 227 | 5 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0228` | Dragão Brasil #228 | Dragão Brasil → Edição 228 | 4 | 19 | 1 | 0 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -211,7 +212,7 @@
 | `DB-0183` | Dragão Brasil #183 | Dragão Brasil #183 | 77% (105/136) | 188 | `PENDENTE` |
 | `DB-0184` | Dragão Brasil #184 | Dragão Brasil #184 | 89% (48/54) | 137 | `PENDENTE` |
 | `DB-0185` | Dragão Brasil #185 | Dragão Brasil #185 | 60% (89/148) | 143 | `PENDENTE` |
-| `DB-0186` | Dragão Brasil #186 | Dragão Brasil #186 | 0% (0/65) | 0 | `PENDENTE` |
+| `DB-0186` | Dragão Brasil #186 | Dragão Brasil #186 | 86% (56/65) | 153 | `PENDENTE` |
 | `DB-0187` | Dragão Brasil #187 | Dragão Brasil #187 | 73% (98/134) | 194 | `PENDENTE` |
 | `DB-0188` | Dragão Brasil #188 | Dragão Brasil #188 | 77% (94/122) | 143 | `PENDENTE` |
 | `DB-0189` | Dragão Brasil #189 | Dragão Brasil #189 | 77% (95/124) | 190 | `PENDENTE` |
@@ -235,7 +236,6 @@
 | `DB-0207` | Dragão Brasil #207 | Dragão Brasil #207 | 78% (99/127) | 212 | `PENDENTE` |
 | `DB-0208` | Dragão Brasil #208 | Dragão Brasil #208 | 73% (106/145) | 236 | `PENDENTE` |
 | `DB-0209` | Dragão Brasil #209 | Dragão Brasil #209 | 75% (101/135) | 193 | `PENDENTE` |
-| `DB-0210` | Dragão Brasil #210 | Dragão Brasil #210 | 72% (101/141) | 150 | `PENDENTE` |
 | `DB-0211` | Dragão Brasil #211 | Dragão Brasil #211 | 80% (95/119) | 210 | `PENDENTE` |
 | `DB-0212` | Dragão Brasil #212 | Dragão Brasil #212 | 73% (100/137) | 206 | `PENDENTE` |
 | `DB-0213` | Dragão Brasil #213 | Dragão Brasil #213 | 81% (112/139) | 226 | `PENDENTE` |
@@ -344,4 +344,4 @@
 | `DB-0170` | Dragão Brasil #170 | Dragão Brasil → Edição 170 | `EM_DIGESTAO` |
 | `DB-0171` | Dragão Brasil #171 | Dragão Brasil → Edição 171 | `EM_DIGESTAO` |
 
-_... e mais 55 edições da Dragão Brasil em `catalogo/catalogo.json`._
+_... e mais 54 edições da Dragão Brasil em `catalogo/catalogo.json`._

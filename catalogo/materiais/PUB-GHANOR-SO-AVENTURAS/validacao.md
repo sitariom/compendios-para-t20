@@ -43,6 +43,7 @@
 | `item:pub-ghanor-so-aventuras:ghaAvWpMiseric01` | A Misericórdia de São Bernardo | Item | arma | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvWpPactifi01` | Pactífice | Item | arma | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvWpParadox01` | Paradoxo (Adaga-Montante) | Item | arma | 0 | `PUBLICADO` |
+| `journalentry:pub-ghanor-so-aventuras:pubGhaAvDiario01` | A Lenda de Ghanor — Só Aventuras (Guia & Aventuras Completas) | JournalEntry | doc | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvEqBruneaO01` | Brunea Banhada a Ouro (Sir Massimilliann) | Item | equipamento | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvEqFarsett01` | Farsetto Mediusano | Item | equipamento | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvEqGiornea01` | Giornea Prieno | Item | equipamento | 0 | `PUBLICADO` |
@@ -55,7 +56,6 @@
 | `item:pub-ghanor-so-aventuras:ghaAvPwTatCham01` | Tatuagem de Marujo: Santa das Chamas Cerúleas | Item | poder | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvPwTatEsqu01` | Tatuagem de Marujo: Tempestade de Esqualos | Item | poder | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvPwTatSerp01` | Tatuagem de Marujo: Serpe com Âncora | Item | poder | 0 | `PUBLICADO` |
-| `journalentry:pub-ghanor-so-aventuras:pubGhaAvDiario01` | A Lenda de Ghanor — Só Aventuras (Guia & Aventuras Completas) | JournalEntry | doc | 0 | `PUBLICADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabAnas1` | Melhorias de Ferreiros Anões de Tyráslia (Só Aventuras) | RollTable | doc | 0 | `PUBLICADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabMares` | Singrando a Serpentária — Eventos dos Quatro Mares | RollTable | doc | 0 | `PUBLICADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabPesca` | Pescaria em Trondjen — Tamanho e Efeito (Só Aventuras) | RollTable | doc | 0 | `PUBLICADO` |

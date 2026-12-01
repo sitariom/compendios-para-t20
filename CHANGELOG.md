@@ -1,5 +1,15 @@
 # Changelog
 
+## Não lançado — onda 1 de adaptação (edição T20) e OCR
+
+- **Classificador de era** `scripts/era-classifier.js`: decide `T20` / `TORMENTA_RPG_3.5` / `INDEFINIDO` por marcadores textuais (`Defesa` + `fort/ref/von`, `Pontos de Vida`, `PV` vs `CA n (…)`, `LB;`, `For n, Des n`), com contagens e páginas testemunhas. Resultado gravado em `catalogo.json` (`sistema_era`) e no `digest.md` dos 136 materiais: **67 T20, 4 Tormenta RPG 3.5, 65 indefinidos** — só material T20 entra na fila de adaptação, porque converter 3.5 exigiria inventar números.
+- **OCR aplicado a `DB-0186`** (único PDF sem camada de texto): `scripts/extract-db.py --ocr` renderiza a página com PyMuPDF e transcreve com o tesseract (`por`, 200 dpi), reaproveitando a camada de texto quando existe. Cobertura **0% → 86% (56/65)**, 153 candidatos; o `pendencias.md` de `EXTRACAO_INSUFICIENTE` foi removido automaticamente e `materiais_extracao_insuficiente` voltou a **0**.
+- **Piloto de adaptação `DB-0210`** (artigo *NPCs & Criaturas*, p. 68, Tormenta20): `scripts/inject-db210.js` cria `db-0210-ameacas` (`Capanga` ND ½ e `Lursh-Lyin Predador` ND 1, com Ímpeto Agressor e Frenesi Sangrento) e `db-0210-diarios` (diário com a p. 68 verbatim). Packs: **126 → 128** no `module.json`. A p. 92 da mesma edição é 3DeT Victory e ficou fora — o validador recusa contaminação de outro sistema.
+- **Validador da edição** `scripts/validate-db210-compliance.js` (`npm run validate:db210`): confere ids de 16 caracteres, ND, `Defesa base + Des = value`, PV, atributos, perícias, linhas de ataque e habilidades verbatim na extração, contrato de biografia de duas vozes com `Fonte: Dragão Brasil #210, p. 68`, diário verbatim e registro no `module.json` — **82 verificações, 0 erros**.
+- **Catálogo**: `DB-0210` registrado em `EDITION_METADATA`, artefatos novos entram na fila como `PROCESSADO_VALIDACAO_PENDENTE`, `catalogo-runner --material DB-0210` valida os 3 artefatos nos DataModels v13/v14 e a auditoria cega fecha: **`DB-0210` → `VALIDADO`** (Playwright pendente do release). `catalogo-runner` e `validate-spec-conformance` passaram a ler `extracao.json.gz`.
+- **Loop de auditoria**: `avrl` convergência na iteração #1 · `audit` 100% · `validate:fidelity` 3188/0 · `validate:conformance` 545/0 · `validate:db210` 82/0 · `test:intake` 6/6 · `test:biography` 8/8 · `audit:churn` **0 conteúdo alterado** (126 apenas churn).
+- **Spec**: change `openspec/changes/2026-12-01-adaptacao-onda-1-edicoes-t20` (proposal, design, 14 tarefas e delta de `catalogo-adaptacoes`) validado com `openspec validate --strict`.
+
 ## Não lançado — intake em lote do catálogo
 
 - **Motor de intake documental** `scripts/catalogo-intake.js` (`npm run catalogo:intake`): cada material `REGISTRADO` passa a ter `catalogo/materiais/<ID>/` com `extracao.json.gz` (texto por página no schema canônico `paginas[{pagina, texto, texto_norm}]`), `digest.md` (cabeçalho, cobertura, seções detectadas) e `mapa_pdf_artefatos.json` com **candidatos** (`CANDIDATO_INTAKE`, `origem_rastreavel: HEURISTICA_INTAKE`) e as páginas onde cada nome aparece. Nada é escrito em `packs/`; promoção continua exclusiva do motor micro e dos gates.

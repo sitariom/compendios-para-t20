@@ -26,6 +26,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "Diarios_T20",
+      "label": "Diários T20",
+      "path": "packs/Diarios_T20",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "Itens_T20",
       "label": "Itens T20",
       "path": "packs/Itens_T20",
@@ -40,6 +47,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "Playlist_T20",
+      "label": "Playlist T20",
+      "path": "packs/Playlist_T20",
+      "type": "Playlist",
+      "system": "tormenta20"
+    },
+    {
       "name": "Tabelas_T20",
       "label": "Tabelas T20",
       "path": "packs/Tabelas_T20",
@@ -47,17 +61,17 @@
       "system": "tormenta20"
     },
     {
-      "name": "Diarios_T20",
-      "label": "Diários T20",
-      "path": "packs/Diarios_T20",
-      "type": "JournalEntry",
+      "name": "db-0210-ameacas",
+      "label": "Ameaças (DB-0210)",
+      "path": "packs/revistas/dragao-brasil/edicao-210/db-0210-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
-      "name": "Playlist_T20",
-      "label": "Playlist T20",
-      "path": "packs/Playlist_T20",
-      "type": "Playlist",
+      "name": "db-0210-diarios",
+      "label": "Diários (DB-0210)",
+      "path": "packs/revistas/dragao-brasil/edicao-210/db-0210-diarios",
+      "type": "JournalEntry",
       "system": "tormenta20"
     },
     {
@@ -288,6 +302,286 @@
       "name": "db-0232-tabelas",
       "label": "Tabelas (DB-0232)",
       "path": "packs/revistas/dragao-brasil/edicao-232/db-0232-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-ameacas",
+      "label": "Ameaças (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-consumiveis",
+      "label": "Consumíveis — Empório Purpúrea (Coleção Arton)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-diarios",
+      "label": "Diários (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-tabelas",
+      "label": "Tabelas (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-enc-deuses-diarios",
+      "label": "Diários (Encartes Mundos dos Deuses)",
+      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-enc-deuses-tabelas",
+      "label": "Tabelas (Encartes Mundos dos Deuses)",
+      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-faq-123-diarios",
+      "label": "Diários (FAQ T20 1.2)",
+      "path": "packs/publicacoes/faq-123/pub-faq-123-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-faq-123-macros",
+      "label": "Macros (FAQ T20 1.2)",
+      "path": "packs/publicacoes/faq-123/pub-faq-123-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-ameacas",
+      "label": "Ameaças & Perigos (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-armas",
+      "label": "Armas (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-diarios",
+      "label": "Diários (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-equipamentos",
+      "label": "Equipamentos & Trajes (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-poderes",
+      "label": "Parceiros & Tatuagens (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-tabelas",
+      "label": "Tabelas (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-ameacas",
+      "label": "Ameaças & Perigos (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-armas",
+      "label": "Armas (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-consumiveis",
+      "label": "Consumíveis (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-diarios",
+      "label": "Diários (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-equipamentos",
+      "label": "Equipamentos & Relíquias (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-macros",
+      "label": "Macros (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-tabelas",
+      "label": "Tabelas (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-tesouros",
+      "label": "Tesouros (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tesouros",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-ameacas",
+      "label": "Ameaças & Perigos (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-diarios",
+      "label": "Diários (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-macros",
+      "label": "Macros (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-tabelas",
+      "label": "Tabelas (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-ameacas",
+      "label": "Ameaças & Perigos (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-diarios",
+      "label": "Diários (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-macros",
+      "label": "Macros (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-poderes",
+      "label": "Poderes & Parceiros (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-tabelas",
+      "label": "Tabelas (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-ameacas",
+      "label": "Ameaças & Perigos (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-diarios",
+      "label": "Diários (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-macros",
+      "label": "Macros (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-tabelas",
+      "label": "Tabelas (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-ameacas",
+      "label": "Ameaças & Perigos (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-diarios",
+      "label": "Diários (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-macros",
+      "label": "Macros (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-poderes",
+      "label": "Poderes & Parceiros (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-tabelas",
+      "label": "Tabelas (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-tabelas",
       "type": "RollTable",
       "system": "tormenta20"
     },
@@ -607,13 +901,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-033-tabelas",
-      "label": "Tabelas (RT20-033)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-033-macros",
       "label": "Macros (RT20-033)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-macros",
@@ -621,283 +908,10 @@
       "system": "tormenta20"
     },
     {
-      "name": "pub-voz-mares-ameacas",
-      "label": "Ameaças & Perigos (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-armas",
-      "label": "Armas (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-armas",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-consumiveis",
-      "label": "Consumíveis (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-consumiveis",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-diarios",
-      "label": "Diários (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-equipamentos",
-      "label": "Equipamentos & Relíquias (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-equipamentos",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-macros",
-      "label": "Macros (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-tabelas",
-      "label": "Tabelas (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tabelas",
+      "name": "rt20-033-tabelas",
+      "label": "Tabelas (RT20-033)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-tabelas",
       "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-tesouros",
-      "label": "Tesouros (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tesouros",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-faq-123-diarios",
-      "label": "Diários (FAQ T20 1.2)",
-      "path": "packs/publicacoes/faq-123/pub-faq-123-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-faq-123-macros",
-      "label": "Macros (FAQ T20 1.2)",
-      "path": "packs/publicacoes/faq-123/pub-faq-123-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-ameacas",
-      "label": "Ameaças (Coleção Arton — Encartes)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-consumiveis",
-      "label": "Consumíveis — Empório Purpúrea (Coleção Arton)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-consumiveis",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-diarios",
-      "label": "Diários (Coleção Arton — Encartes)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-tabelas",
-      "label": "Tabelas (Coleção Arton — Encartes)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-ameacas",
-      "label": "Ameaças & Perigos (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-armas",
-      "label": "Armas (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-armas",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-equipamentos",
-      "label": "Equipamentos & Trajes (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-equipamentos",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-poderes",
-      "label": "Parceiros & Tatuagens (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-poderes",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-diarios",
-      "label": "Diários (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-tabelas",
-      "label": "Tabelas (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-enc-deuses-diarios",
-      "label": "Diários (Encartes Mundos dos Deuses)",
-      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-enc-deuses-tabelas",
-      "label": "Tabelas (Encartes Mundos dos Deuses)",
-      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-021-ameacas",
-      "label": "Ameaças & Perigos (RT20-021)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-021-diarios",
-      "label": "Diários (RT20-021)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-021-tabelas",
-      "label": "Tabelas (RT20-021)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-021-macros",
-      "label": "Macros (RT20-021)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-022-ameacas",
-      "label": "Ameaças & Perigos (RT20-022)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-022-diarios",
-      "label": "Diários (RT20-022)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-022-tabelas",
-      "label": "Tabelas (RT20-022)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-022-macros",
-      "label": "Macros (RT20-022)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-022-poderes",
-      "label": "Poderes & Parceiros (RT20-022)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-poderes",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-023-ameacas",
-      "label": "Ameaças & Perigos (RT20-023)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-023-diarios",
-      "label": "Diários (RT20-023)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-023-tabelas",
-      "label": "Tabelas (RT20-023)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-023-macros",
-      "label": "Macros (RT20-023)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-024-ameacas",
-      "label": "Ameaças & Perigos (RT20-024)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-024-diarios",
-      "label": "Diários (RT20-024)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-024-tabelas",
-      "label": "Tabelas (RT20-024)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-024-macros",
-      "label": "Macros (RT20-024)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-024-poderes",
-      "label": "Poderes & Parceiros (RT20-024)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-poderes",
-      "type": "Item",
       "system": "tormenta20"
     }
   ],

@@ -7,7 +7,8 @@
 - **Hash**: `sha256:0541fd8046fafd073a767a2b36ae4a3ce2f19a1917f48ee5a5cb6a1b8585d618`
 - **Páginas**: 62 (57 com texto útil)
 - **Cobertura de extração**: 92% (57/62)
-- **Intake em**: 2026-12-01T09:19:30.749Z
+- **Era/sistema detectado**: TORMENTA_RPG_3.5 (marcadores T20: 8 · legado 3.5: 19)
+- **Intake em**: 2026-12-01T16:23:41.066Z
 
 ## Candidatos detectados (heurística, não publicados)
 

@@ -77,6 +77,7 @@ const EDITION_METADATA = {
   'DB-0230': { serie: 'Dragão Brasil', campanha: null, edicao: 230, titulo: 'Dragão Brasil #230', pdfMatch: /230/ },
   'DB-0231': { serie: 'Dragão Brasil', campanha: null, edicao: 231, titulo: 'Dragão Brasil #231', pdfMatch: /231/ },
   'DB-0232': { serie: 'Dragão Brasil', campanha: null, edicao: 232, titulo: 'Dragão Brasil #232', pdfMatch: /232/ },
+  'DB-0210': { serie: 'Dragão Brasil', campanha: null, edicao: 210, titulo: 'Dragão Brasil #210', pdfMatch: /210/ },
   'RT20-021': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 21, titulo: 'Fúlgor dos Deuses — Edição 21', pdfMatch: /RT20-21/i },
   'RT20-022': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 22, titulo: 'Fúlgor dos Deuses — Edição 22', pdfMatch: /RT20-22/i },
   'RT20-023': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 23, titulo: 'Fúlgor dos Deuses — Edição 23', pdfMatch: /RT20-23/i },
@@ -584,7 +585,9 @@ async function main() {
       pack_destino_hierarquico: targetPack,
       uuid: doc.uuid,
       uuid_destino_hierarquico: `Compendium.compendios-para-t20.${targetPack}.${doc.documentType}.${doc._id}`,
-      status: isAgentCreated ? mat.status : 'LEGADO_MANUAL',
+      status: isAgentCreated
+        ? (['PUBLICADO', 'VALIDADO'].includes(mat.status) ? mat.status : 'PROCESSADO_VALIDACAO_PENDENTE')
+        : 'LEGADO_MANUAL',
       iteracoes_loop: 0,
       divergencias_abertas: 0,
       auditoria_cega: mat.auditoria_cega,

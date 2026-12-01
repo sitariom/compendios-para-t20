@@ -7,7 +7,8 @@
 - **Hash**: `sha256:ce5ecb787f526b09fdec5c8d43c91b977c6ef19d93e3e90fa610b050d1bcf4e4`
 - **Páginas**: 63 (60 com texto útil)
 - **Cobertura de extração**: 95% (60/63)
-- **Intake em**: 2026-12-01T09:19:41.575Z
+- **Era/sistema detectado**: INDEFINIDO (marcadores T20: 13 · legado 3.5: 7)
+- **Intake em**: 2026-12-01T16:23:59.558Z
 
 ## Candidatos detectados (heurística, não publicados)
 
