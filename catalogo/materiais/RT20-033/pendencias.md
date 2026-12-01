@@ -25,3 +25,18 @@
 
 ## Correção de pipeline aplicada nesta integração
 - `scripts/extract-db.py` passou a gravar o JSON em **UTF-8** (`sys.stdout.reconfigure`). Antes, o texto era emitido em cp1252 e decodificado como UTF-8, gerando mojibake (`Bárbaro` → `B�rbaro`), o que derrubava a rastreabilidade PDF (70%, 7/10) e enfraquecia os gates de verbatim. Após a correção: **100% (10/10)**.
+
+## Pesquisa de arte 2-Minute Tabletop (2026-11-30)
+- **Fontes consultadas:** acervo local (`assets/tokens/`, 119 arquivos 2MTT), `2minutetabletop.com` (artigos de token grátis), `tools.2minutetabletop.com/token-editor` (por tag e por token, ex.: `/edit/bouldergolem`).
+- **Resultado da pesquisa:** os tokens em alta resolução do 2MTT são vendidos em bundles/patreon ("Token Collections", entrega por e-mail); as prévias abertas têm **241×240** (ex.: `Minotaur-Golem-Token.png`, 46 KB). O Token Editor serve **camadas PNG** (body/style/shadow) para composição no navegador, não um token final em alta resolução.
+- **Atribuição feita (acervo local 2MTT, sem placeholder):**
+  | Ficha | Token | Justificativa |
+  |---|---|---|
+  | Probo | `defensor-rochoso-desperto.png` | construct de pedra clara com runas geométricas — "corpo de pedra e metal polido, articulações geométricas" |
+  | Klunc, o Bárbaro | `gaardak.png` | brutamontes com peles e presas (substituiu `troggore.png`, que é um **dragão**) |
+  | A Ruína que Lembra | `desabamento-dos-tuneis.png` | ruína/colapso do templo |
+  | Selva de Pedra | `isved-tigre.png` | fera predadora dos distritos abandonados (substituiu `constritora-arenosa`, uma serpente de areia) |
+  | O Cartório da Compreensão | `reabilitador.png` | figura armada e institucional da Ordem Registrada |
+  | Tomos Infinitos | `mestre-do-pesadelo.png` | presença predatória entre as estantes (ícone `itens/gerais/tomo-hermetico`) |
+  | Batalhas Históricas | `falange-espectral.png` | formação militar materializada |
+- **Pendência remanescente:** obter do pacote pago do 2MTT a arte definitiva de *probo/inevitável* e de um *bárbaro gigante*; basta gravar os PNGs em `assets/tokens/` e trocar o `tokenTexture` no injetor.

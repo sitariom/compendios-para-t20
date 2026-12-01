@@ -1,6 +1,6 @@
 # Changelog
 
-## v2.6.0 - em preparação
+## v2.6.0 - 2026-11-30
 
 - **Edições 21 a 24 de Fúlgor dos Deuses migradas do legado manual para packs hierárquicos**: `RT20-021` (A Cripta de Keenn), `RT20-022`, `RT20-023` (Glória à Humanidade) e `RT20-024`. `module.json` passou de 108 para **126 packs** (18 novos: `rt20-02N-{ameacas,diarios,tabelas,macros}` em todas e `poderes` nas edições 22 e 24). Cada edição foi extraída do PDF (`100%` de rastreabilidade), digerida com página de origem, injetada por script próprio e validada por validador próprio:
   - `RT20-021`: 5 criaturas (Gorlogg do Rancor, Cicatriz de Keenn, Guardião das Cinzas, Protetor de Keenn, Protetor Fullgori) + 2 perigos complexos (Runas Protetoras ND 1, Renascer Dourado ND 9), diário de 7 páginas, 2 tabelas, 1 macro — **750 checagens / 0 erros**.
