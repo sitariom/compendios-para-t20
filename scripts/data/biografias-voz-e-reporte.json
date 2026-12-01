@@ -1,0 +1,2659 @@
+{
+  "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
+  "geradoEm": "2026-12-01",
+  "total": 317,
+  "verbetes": [
+    {
+      "id": "09IzNoPtMmtKNP8q",
+      "nome": "Eiradaan Nobre",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Lamento pelo que precisa acontecer, mas não desonro a lâmina por piedade. Um duelo justo, e a Rainha das Fadas julgará qual de nós merece o amanhecer.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "0fdJwrZPlDfcptP1",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir base",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Achei os cadernos antes de achar o dono. Letra miúda, constelação desenhada à mão e a mesma frase na margem de toda página: a Equação não perdoa pressa. Ihbar al-Qamri jurou que só transcreveu os pergaminhos de Sar-Allan, e eu jurei não dormir no deserto outra vez.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete",
+      "citacao": "Registro o céu como ele é, não como gostariam que fosse. Cada estrela é um termo, e o mundo inteiro é uma equação que ainda não terminei de ler."
+    },
+    {
+      "id": "0xNGmlW6TdWtOk0f",
+      "nome": "Diligência Dracocérbera",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Agarrem-se ao casco, seus vermes de orelha pontuda! As três cabeças já estão enchendo o peito, e eu paguei caro para ouvir gritos hoje.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "1KNttkB2IMAygEFR",
+      "nome": "LEFEU, SAREKTRIL",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu li o seu plano na poeira antes de você o pensar. Cada passo seu já está riscado no chão que os meus comandam.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "1QtWXFFBf3U9UNW2",
+      "nome": "Sátiro Arqueiro",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Calma, grandalhão, ninguém precisa de violência. Senta, bebe um gole, escuta essa flautinha e pronto, dormiu. Agora me dá a bolsa e os sapatos.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "2CxCBRlP9K5bzgIX",
+      "nome": "Pirata",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei pirata suficiente para reconhecer o padrão: atacam em bando, sem honra, e nunca dão as costas de graça. O capitão Trovão das Marés, que já lutou contra eles, resumiu tudo ao dizer que brigam como cães sarnentos. Metade do que carregam foi roubada de alguém parecido com você.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "2K5p2ytH05fyVJmc",
+      "nome": "Mimo Base",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu vigio o sono dela desde antes de você aprender a contar os anos. Encoste um dedo nessa criança e eu esqueço que sou feito de pano.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "2XVQfrWjBMd0KQ7g",
+      "nome": "Draconiano Baaz",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos que sob o capuz sujo não há mistério: o Baaz é a menor escama de latão do Exército da Rainha das Trevas, infante comum de cota e espada. O minotauro Thrumgall me contou que a carne deles não sangra, quebra, e que a espada dele virou pedra presa nas costelas de um. Anotei: evitar o abraço, mirar de longe.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "2cP58QEiOkVkzbN3",
+      "nome": "Espevitada Ermínia",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "A menor testemunha que já entrevistei: uma boneca de pano com kit de disfarce do tamanho de um dedo. Ela me convenceu de que eu estava de uniforme de cozinheiro, me entregou um pão que não pedi e me fez prometer discrição sobre a criança. Duas quadras depois eu ainda procurava a ilusão de trás.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "2zrqenqIm86Y0EbV",
+      "nome": "Typhonn, Sacerdote Sahuagin",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Benthos me deu guelras para ouvir a fome do mar, e essa fome tem o seu nome. Venha para a água, ou eu levo sua embarcação para o fundo com você dentro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "36Y2qBBtVnZCCSV6",
+      "nome": "Visgo, o Troll",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Gosma vem primeiro, dentes depois. Você pisca, não enxerga mais nada e ainda escuta a minha boca. Corre, que Visgo gosta de correr atrás.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "3vEYQRyQGf2TMIT2",
+      "nome": "Soldado Vampírico",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meu nome ficou no dia em que ela me bebeu o resto. Sobraram a disciplina, a espada e a vontade dela. Não me peça piedade, e não me dê as costas.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "4770VcXfHU96TmOW",
+      "nome": "Ipupiara",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu era pescador teimoso como você, até erguer a lâmina contra a xundarauá. O mar me deu dentes e me tirou o ar. Chegue mais perto, a conta ainda não fechou.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "4PeC9sW5FVvnKOOV",
+      "nome": "Bhuluk, o Anão com Barba de Insetos",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Cada bicho da minha cara morde por mim e nenhum descansa. Se você chegar perto, a armadura viva do meu queixo ataca antes de eu decidir.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "4dFxGc8AXWzB6INk",
+      "nome": "Inigo, Espadachim Bandido",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Escudo atrapalha a pose, e a minha lâmina não pede desculpas. Se eu chegar primeiro, agradeça: pelo menos morreu com estilo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "4frxEhulGsm7zh5z",
+      "nome": "Encoratriz, Rainha das Festas",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não pare de dançar, não olhe para os pés. A coroa é leve quando você e eu somos a mesma pessoa, e a festa acaba só quando o último par cai.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "4vvqUw5EvutcJrHM",
+      "nome": "Krazag, Tirano da Cidadela",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Nesta cidadela não existe bênção além da minha, e ela se compra em vinho. Escravo bom é escudo bom: fique entre mim e a lâmina dele.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "5CZB1A2QNuiRbriW",
+      "nome": "Bando Desesperado",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A gente não luta bonito, mas sabe ser muitos. Você derruba um pelo preço de todos, e ainda vai ter quem queira as suas botas.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "5guLTgL5KexfuIbh",
+      "nome": "Patrulha Purista",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Linha firme, dez alabardas, e o alvo é sempre o que não é como nós. Podem bater na parede, ela não abre.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "5i6BSI6x4iOzYShX",
+      "nome": "Cabra-Cabriola",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "O cheiro de enxofre é o tempo que eu te dou para correr. Não conta as crianças que eu já comi, e não olhe para os meus olhos.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "5igT9eDqgahwIGeO",
+      "nome": "Simulacro de Edauros",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Minha irmã bondosa teve a fraqueza de morrer, e eu tenho o fôlego do dragão na palma da mão. Fique onde está: a cópia gélida basta.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "5wXerMYvOdRtsAj3",
+      "nome": "Zirix LV10",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meus pais me ensinaram que item esotérico mal feito mata mais que espada. Eu carrego peças que nenhum artesão deste plano saberia montar.",
+      "reporte": "Encontrei um velho kliren que guarda a bancada dos pais na memória e desconfia de comprador apressado. Ele falou do asteroide onde cresceu como se fosse tesouro de família e revisou cada peça três vezes antes de entregar. Anotei a lição: com Zirix, oferta boa no primeiro lance é insulto.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "6yTkndDhRz7037vn",
+      "nome": "Primus, centurião de outrora",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Quarenta anos contando os passos desta patrulha e nunca perdi a conta. Se hoje meus olhos se perderam no vale, foi o sol. Foi só o sol.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "7A4mNEuO3DDhzGR9",
+      "nome": "Urutau",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não sou tronco, não sou pedra, e não escolhi ser agouro. Quando eu abro a boca é porque a desgraça já está vindo atrás de você.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "7IkPPUWCkpNQKfGh",
+      "nome": "Mizra, Sacerdotisa de Megalokk",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não caço por fome, caço pela ordem das coisas. Megalokk não fez os fracos para governar, fez para servirem de degrau. Suba também, se conseguir.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "7mC3NJk1NcW4zYna",
+      "nome": "Grog, o Troll",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Grog não grita antes de bater. Grog espera a tocha baixar, a loriga abrir, o pescoço aparecer. Você vê Grog quando já for tarde.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "7rOmuxQuwmdHnFg9",
+      "nome": "Fúria de Pernas Cabeludas",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Antes a gente fugia, perna de covarde batendo no chão. Agora a gente é trovoada: ninguém corre quando a multidão chega, e o chão já é nosso.",
+      "reporte": "Lembrei do provérbio dos becos de Valkaria, de que muitos pés pesados esmagam qualquer obstáculo, e vi o dito virar cena. As pernas não fugiram, avançaram em massa e passaram por cima de um portão fechado. Registro para os sensíveis: não é uma criatura, é uma multidão de tornozelos furiosos.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "8DVWZXmXJv2bS2eM",
+      "nome": "Tsugami",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos que nem toda vila precisa de um samurai de carne: um mestre de origami dobrou um gigante de papel e ele varreu piratas de uma vila de pescadores. O mestre Kenji me avisou que a delicadeza da dobra esconde a brutalidade do corte. A katana era papel, e o corte passou raspando no meu nariz.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "8E4WpKosXfWiNP3J",
+      "nome": "Enxame de Dragões do Esgoto",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Éramos poucos brigando por osso no túnel. Agora somos a água suja que morde. Não levante a espada, ela já está sendo engolida.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "8HptxiQv3zKzqXYG",
+      "nome": "Verme do Gelo Larva",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não faça barulho no gelo. Eu sinto o calor do teu bando por baixo de sete metros de rocha, e o túnel já está com a boca embaixo dos teus pés.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "8ISpzn2CL92B5JeC",
+      "nome": "Labatut Sargento",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos que o sargento Labatut se acha comandante porque costurou retalhos de manto no próprio lombo e aprendeu a berrar esmagar. É só mais um ciclope grande repetindo o nome do General, e o acampamento obedece por medo. Registro que gritar de volta funciona: ele se confunde e esquece a ordem.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "8UnpRULM9aDgxUVM",
+      "nome": "Chiisaku, o Ogro Mago",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você me acerta e quem sangra é o goblin atrás de mim. Pensa bem antes do segundo golpe, grandão, que eu sou muito importante.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "95ZZ8Z0LnYjWUJIZ",
+      "nome": "Zahir (lvl 08)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você veio me procurar com um nome e nenhuma história. Vai embora com o mesmo: nada a declarar, nada a entregar.",
+      "reporte": "Encontrei uma pasta com um nome e mais nada: Zahir. Nenhuma testemunha, nenhum rastro de bota, nenhuma cidade que o reclame. Deixei o espaço em branco na página, e o branco é honesto. Se você já cruzou com Zahir, escreva para a redação.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "9NGNyGissKqyEPtH",
+      "nome": "Zirix (mago) (Copy)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você quer um anel que aqueça ou um anel que obedeça? Eu faço os dois e cobro como dois. Ofício de família não é bazar.",
+      "reporte": "Aviso aos colegas: existem mais Zirix nas listas do que a Gazeta consegue contar, todos com o mesmo humor de pedra. Esse me recebeu de pano na mão, fazendo pergunta técnica, como se reportagem fosse inspeção de oficina. O kliren cresceu montando itens esotéricos com os pais e nunca perdeu a mania de medir tudo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "9NLpbgvTtf2vW4ab",
+      "nome": "Zirix (Copy)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meus pais me deram duas coisas: a bancada e a teimosia. Com essas eu construo o que outros compram a peso de ouro.",
+      "reporte": "Registro que três vezes cruzei com um kliren velho chamado Zirix na mesma estrada, e cada vez ele vendia uma peça diferente reclamando do mesmo jeito. Dizem que cresceu em uma nave-asteroide, entre pais artesãos de itens esotéricos, e que procura material raro com a paciência de quem já viu tudo. A pergunta certa não é o que ele vende, é o que ele ainda quer.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "A1G1ZVJoDclVwbcH",
+      "nome": "Auriddas, o Maldito do Abismo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu vi o fim de tudo e não tenho boca que avise. Azgher me deixou os olhos, que não veem, e a fome, que nunca termina.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "AF3QRzF9Mx731Hia",
+      "nome": "Zarok Foco Gigante",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Zarok quebra muralha, Zarok quebra aço, Zarok quebra você. Ninguém fica de pé no chão de Zarok.",
+      "reporte": "Apuramos pouco sobre Zarok, e a própria pasta é enxuta: um nome e a palavra trog. O que ouvi em campo basta para não ficar parado onde ele passou. Registro que mandar o estagiário conferir o tamanho das pegadas seria abuso de autoridade.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "AUaiFp7cDuewgGlN",
+      "nome": "Avatar do Oceano",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos que as riquezas perdidas no mar não ficam no fundo por acaso: sobem a bordo com o dono. Um marinheiro me jurou ter visto um elfo-do-mar coberto de naufrágios, com um dente de leviatã na mão, subindo com a fúria de mil tempestades. Guarde o dinheiro da assinatura: aqui ele não salva ninguém.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "AltaQLLFXCnPBmn3",
+      "nome": "Sharindhallehrannas, Guardia de Glórienn",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você não me vence contando magias. Eu lembro de cada lágrima derramada pelo meu povo, e a sua mana é só mais uma dívida nessa conta.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "BGI3urwnHNaEbyjf",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir base Atual",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei o astrólogo debruçado sobre mapas que ninguém mais sabe ler. Ele mediu a luz de uma estrela morta e me disse o dia em que ela caiu, e acertou. Anotei o método, não o resultado: resultado envelhece, método continua cobrando.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete",
+      "citacao": "Não me chamem de vidente. Vidente adivinha; eu calculo. A diferença é que o meu erro aparece na conta, e o deles aparece na guerra."
+    },
+    {
+      "id": "BMXDBusA8l6I2X7E",
+      "nome": "Lubisóme",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Os joelhos ardem de tanto correr, mas a fome arde mais. Eu sinto o cheiro do sangue doce por trás da sua pele e a lua não me deixa escolher. Corra, se puder.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "BSU1MAi1zMcLfiw7",
+      "nome": "REYJANE, A FÊNIX GUARDIÃ",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Chegue perto, pequeno. Eu sinto o que você esconde antes que você mesmo saiba. Se pesa mais mal do que bem, este fogo não é calor, é sentença.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "C29vsWLY4PC358ZK",
+      "nome": "Al-Khab, o Guardião de Azgher",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A areia não esconde nada de mim, só espera o momento de revelar. Diga por que veio antes que o sol decida responder por você.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "CQ4eGKDpC5O22t1t",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir base (Cópia)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Escrevo porque o que não é registrado apodrece. Estes olhos já viram areia engolir cidades inteiras e mesmo assim insisto em contar. Deixe-me terminar a página.",
+      "reporte": "Pensei que fosse só uma escriba de olhos estranhos, até ela apontar três erros no meu caderno de campo. Registro que essa elfa anota tudo o que vê e cobra caro pelo silêncio. Não consegui apurar onde termina a mulher e começa a crônica.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "CRcybiymSx3zy5US",
+      "nome": "Manada de Minotauros",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Desça da montanha antes que a Manada sinta o seu cheiro. Nós não contamos inimigos, contamos chifres ainda de pé. E os seus não contam.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Cvtt7fmSRYeTKeNo",
+      "nome": "Zairon, Ladrão de Magia",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Todo ouro que eu toco teve um dono antes, e todos eles já estão mortos. Não me venha falar de honra: eu nasci sem nada e não pretendo morrer assim.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "CxLiRSYsLJ5JfnfS",
+      "nome": "Cadáveres da Rainha",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não há ordem aqui, não há nome, só fome. Éramos soldados, camponeses, mães; agora somos o passo seguinte. Venha, tem lugar na fileira.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "D4i594loCgOukhfA",
+      "nome": "Zirix",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você olha para esse cristal e vê pedra. Eu vejo o que ele quer ser quando esquenta. Meu povo não fabrica ferramenta, fabrica futuro.",
+      "reporte": "Encontrei o velho kliren numa oficina dentro da nave e ele não parou quieto um instante sequer. Apuramos que herdou o ofício dos pais e trata cada material raro como se fosse parente. Perguntei o preço de um adorno e levei outra pergunta sobre a procedência do metal.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "DXgmuIbZxlxjtPLE",
+      "nome": "Rornagar, o Conquistador Esquecido",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Seu deus é vida, o meu é a conta final. Vim cobrar dos que se acham eternos: folha por folha, grito por grito, até o último suspiro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Di0zvGsxUefK34El",
+      "nome": "Kaiju",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Eu estava a dias de marcha quando o horizonte se levantou e começou a andar. Registro que o bicho não rugia: ele respirava, e a respiração derrubava muros. Não tenho mais notícia da vila que ficava ali. Se cobrarem esta pauta, mandem outro.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "E0FBOsxhVwYQwHYt",
+      "nome": "Hanalendariana",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Ele me deu asas e eu aprendi que voar não é liberdade, é dívida. Enquanto eu ainda bater asas, essas montanhas não caem sobre ninguém.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "EA9vn5Pm0twwKq2a",
+      "nome": "Eiradaan Guardião",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não nos chame de exilados; somos o que ficou de pé quando tudo desabou. Meu aço não tem pressa e minha tristeza tem séculos. Escolha rápido.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ENL2l1nCFlcxgsJf",
+      "nome": "Chibamba",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Quem plantou a bananeira aqui sabia o que estava fazendo. O sangue virou raiz, a raiz virou raiva e a raiva aprendeu a andar. Não pise na terra molhada.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "EdUZg1whDDBMRFv8",
+      "nome": "Cria da Onça Celeste",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A escuridão não é meu esconderijo, é a minha boca. Eu não salto para pegar você: eu salto porque a sombra já disse sim.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "EqiinDjgERHaSph5",
+      "nome": "Brado-Seco",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não grito para te avisar, grito para te ouvir parar. Venha, a casca já está seca e o brado está guardado aqui dentro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "FhZn1Sgg6GxbhYMt",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir base Magias",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Vi o que ele faz com as mãos: nada de fumaça, nada de grito. Só um gesto curto e a parede deixou de existir. Ele me disse que toda magia é uma dívida com as estrelas, e que a minha ignorância já estava vencida. Fui embora antes dos juros.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete",
+      "citacao": "Magia sem conta é só barulho com testemunhas. Eu prefiro o silêncio exato de um cálculo que fecha."
+    },
+    {
+      "id": "FvZtoPZ7LbzY13Kh",
+      "nome": "Zanir, Aprendiz de Astos",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você já está me ouvindo, não está? Ótimo. Assim, quando eu terminar o pedido, vai parecer ideia sua. Não fique assim, a pedra que eu endureço é só a minha pele.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Fzg5aEzzQOfZ6dbs",
+      "nome": "Horda de Lacedons",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A água já está quente e nós viemos pela margem. Não fique para trás: nadar é fácil quando a correnteza tem dentes.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "GrvzFXzzFlTsnimk",
+      "nome": "Armadilhas Kobolds",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você deu o primeiro passo e eu já ganhei a discussão. Não é bonito, é só honesto: aqui ninguém passa sem pagar o pedágio em dedos.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "HAi8rn95zY0IE8fr",
+      "nome": "Lavih",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei a curandeira de túnica vermelha no templo, e ouvi do irmão Kael que ela sorri como quem já viu o fim do mundo e resolveu servir chá. Apuramos que ela acolhe todo forasteiro e nunca cruza a soleira da vila. Perguntei por quê: ganhei sopa e um sorriso cansado.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "HHHBkAPr4V8FhrPC",
+      "nome": "Zahir (lvl 7)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você acha que eu sou feito de fogo por causa das histórias. Sou feito de escolha: cada desejo que não me concederam virou fumaça, e fumaça eu sei usar.",
+      "reporte": "Apuramos que o qareen de olhos de brasa não gosta nem um pouco de ser chamado de gênio de lampião. Ele respondeu com um aceno muito educado, e a temperatura da sala subiu sozinha. Registro que é justamente a educação dele que me arrepia.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "HsTuYzgSCPwCRJVM",
+      "nome": "Hemera, Acteia e Ilítia",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não precisa se ajoelhar, basta olhar de lado. Fique em pedra, bem quietinho, e assista de perto ao reinado que nos pertence por sangue.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "IA0lywBc9JqUeb31",
+      "nome": "Celebrante de Pano",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não vim brigar, vim animar a festa! Palmas, palmas, que o meu número termina com um estouro. Você está na primeira fila, meu amigo, e a festa é toda sua.",
+      "reporte": "Vi um boneco de pano atravessar a praça dançando fora de compasso e ri, o que já foi um erro. Apuramos que ele ataca antes de qualquer pergunta e explode em faíscas quando o show acaba. Fiquei com os ouvidos zunindo e escrevi esta pauta bem longe do próximo desfile.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ILYKg9EOw2P02WUI",
+      "nome": "Draconiano Aurak",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei o lagarto dourado de mãos vazias, e isso me deixou mais nervoso do que se ele carregasse uma arma. Ouvi de Korgath Quebra-Escudos que o brilho verde nos olhos dele não é joia nem doença. Não esperei a segunda explicação para recuar.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "IVFnPfBmY6LyIWEB",
+      "nome": "Zarok Foco Magibérico",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Viemos de baixo e não subimos para pedir licença. O meu cheiro já avisou antes de mim, minhas garras já escolheram. Fique quieto e talvez nem sinta.",
+      "reporte": "Apuramos que o trog não fala muito e também não precisa: o fedor dele chega bem antes. Encontrei marcas de garra na parede da caverna e nenhuma pegada de volta. Vim embora anotando de longe, que é o único jeito sensato de cobrir trogs.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "IlywyoE10vaCvUbE",
+      "nome": "Zirix (lvl 17) desb",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Todo mundo acha que artesão é quem faz. Não é. Artesão é quem sabe o que o material suporta e quanto ele cobra depois. Venha ver a minha banca e me diga se minto.",
+      "reporte": "Reencontrei o velho kliren cercado de peças que eu não sabia nem nomear. Ele contou que passou a vida com o que os pais ensinaram e inventou o resto sozinho, no tempo livre. Saí de lá com o caderno cheio e a bolsa mais leve.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "J5yqkLqyjqBlYG0P",
+      "nome": "Zarok Foco em ataque",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não conte os meus dentes, conte os seus. Eu já sei quantos passos você deu até aqui e quantos ainda vai conseguir dar depois.",
+      "reporte": "Dizem que trog é bicho de caverna, bate primeiro e pensa nunca. Encontrei um que esperou, me mediu de cima a baixo e escolheu a hora dele. Registro que anotar isso de costas foi a coisa mais corajosa que fiz no mês.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "J6usGksfAqokH3Q1",
+      "nome": "Perna Cabeluda",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Poc. Poc. Poc. É só isso que eu sou, um passo sem dono, e você anda por aí com dois. Venha cá que eu conserto essa injustiça.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "JjXNUlSBqeu70JVM",
+      "nome": "Mão de Cabelo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não acenda essa luz, é grosseiro. Eu vim cobrar o que você prometeu em sonho e esqueceu ao acordar. Feche os olhos que a dívida fica menor.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "K6A8HwlTnxTxrlwh",
+      "nome": "Faustus, Coveiro Renegado",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não profanei os mortos, eu os aperfeiçoei. E você chegou na hora exata de doar aquilo que não usa mais.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "K6N9ZfEj6r1sZjpe",
+      "nome": "Zirix",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Nobreza, para nós, era ter a mão firme. Meus pais me ensinaram a ler o metal antes de bater nele; o resto do mundo ainda bate e reza.",
+      "reporte": "O kliren falava da nave em que cresceu como eu falo da taverna do bairro, com saudade e sem cerimônia. Apuramos que ele guarda cada sobra de material raro por pura teimosia de artesão. Ofereci trocar uma história por uma peça pequena e ele riu: disse que história não aquece forja.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "KYZrufeIBzqckw0g",
+      "nome": "Conde Carolo",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Topar com um nobre de porcelana do tamanho do meu antebraço foi a coisa mais educada do mês. Ele me cumprimentou com reverência e me corrigiu duas vezes na mesma frase. Apuramos que investiga, aconselha e, se mexerem com a criança dele, bate com punhos densos demais para o tamanho.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "KhwDBOHecp50KJYc",
+      "nome": "Pisadeira",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Deite. Eu só preciso do peso, e você já não levanta o braço. Sonhe mais um pouco, que é de graça; o resto eu levo em prestações.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "KnVx2e1A50HUXLw6",
+      "nome": "Turba Furiosa",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Ele não é dos nossos, então é culpado. Não precisa de prova, precisa de tocha. Sai da frente, vizinho, ou você queima junto.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "KwjOD7A4JLXk93d3",
+      "nome": "Rokshmi, \"herdeiro\" do dragão",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não roubo poder, eu retomo o que me foi negado. Meu pai é fogo e este corpo sempre foi a fornalha. Ajoelhe-se antes que as escamas terminem de nascer.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "L87ldaKaAADmdFtK",
+      "nome": "Potentius, o Guardião de Tauron",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Palmas! A plateia já está quente e eu ainda não derramei nada. Venha, meu caro, que a arena gosta de estreia e as minhas esposas gostam de aplauso.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "LCiM8xGWW18luLuC",
+      "nome": "Heróis Kobolds (Habilidades de Raça)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Todo mundo acha que a gente é pequeno. Pequeno é a porta que vocês deixam aberta. Venha, tem armadilha em cada passo e você já deu três.",
+      "reporte": "Apuramos que kobold que sobrevive tempo suficiente vira outra coisa: esperto, paciente, cheio de manha de clã. Encontrei um que me curou e me roubou na mesma tarde. Registro aqui o apreço e a desconfiança na mesma linha.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "LF9BSA3GE3RsX3ti",
+      "nome": "Verme do Pântano",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A lama não faz barulho quando eu subo. Você pode até ouvir o seu coração, mas não vai dar tempo de contar até dois.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "LOjDBwpiJWtBGqJn",
+      "nome": "Zirix (inventor)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Enxergo o que falta nas coisas, e é isso que me tira o sono. Um engenho malfeito me ofende como erro de conta ofende escriba. Traga o defeito e eu devolvo a peça inteira.",
+      "reporte": "Esse kliren não conserta, ele reinventa, e às vezes cobra em perguntas. Vi uma geringonça na bancada dele que nem o dono sabia explicar direito. Quando perguntei para que servia, ele respondeu que servir é problema de quem compra.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Lh5U0niRnreHNDwB",
+      "nome": "General Supremo Hermann von Krauser (com Shorder)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não se preocupem com a infantaria. Eu passo por cima, e o que sobrar do chão eu resolvo a golpe de maça.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Lu839ES29OPX8JlL",
+      "nome": "Zirix LV15",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Cresci entre forjas que flutuam no vazio, aprendendo que material raro nas mãos erradas é só pedra cara. O meu ofício veio antes do meu nome.",
+      "reporte": "Apuramos que o velho kliren cresceu numa nave-asteroide de artesãos nobres, aprendendo a criar itens e acessórios esotéricos com materiais raros e mágicos. Ele fala do ofício dos pais como quem reza. Ofereci pagar por uma demonstração e ele riu, dizendo que criatividade não se vende, antes de voltar para a bancada.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "NJcDcxnHp66gAk4a",
+      "nome": "Tordok, o Perspicaz",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Já quebrei ossos por ouro e não me orgulho disso. Hoje eu quebro certezas. Sente-se, respire fundo e responda: o que tem cidades, mas não tem casas?",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "NRgSK54a7PMjFrEM",
+      "nome": "Enora, Serva de Kallyadranoch",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meus kobolds não morrem por mim, eles ascendem. Cada chama que eu abro é uma porta, e eu sou generosa com quem me serve.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "NfujRpISt4KRNrTt",
+      "nome": "Mapinguari",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Cheiro de carne quente. Fedor de medo. Você entra na minha mata e a minha barriga já sabe o seu nome.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "OON4Nbd2tIIlZ0cY",
+      "nome": "Zahir",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não vim do fogo nem da luz. Vim do que sobra quando a tocha apaga. Você ainda está aqui, então já sabe o que eu quero.",
+      "reporte": "Apuramos pouco e o pouco me basta: um qareen de trevas, maduro, que não levanta a voz e mesmo assim esvazia a sala. Perguntei o que ele fazia ali e ele sorriu, sem responder. Anotei o silêncio, porque silêncio de gente assim costuma vir antes do estrago.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "OeiE1WJCAG8jOEAp",
+      "nome": "Tinterror",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei uma massa colorida de cera onde devia haver um inventor metódico, e a coisa só repetia o próprio nome, exausta. Razzle Dedo-Verde me contou que ela já foi um goblin que dava sermões de duas horas sobre limpar as orelhas. Hoje vive faminta de energia alheia. Registro que a ironia tem cheiro forte.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "OmScd2nCGkHJi0PU",
+      "nome": "Tandan, Guardião de Lena",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Este bosque responde a mim porque eu não sou hóspede dele. Diga o nome de minha senhora em vão outra vez e o chão vai lembrar do seu peso para sempre.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "OoRxn451rQCQIn2n",
+      "nome": "X'illirienn, a Engolidora de Fogo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Acham que sou truque de picadeiro. Venha mais perto, mortal, e sinta como o meu beijo é sincero: ele queima até o osso.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "PD3TKUJh6fJQEePs",
+      "nome": "Darkazimm, Dabbus Aprisionado",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Toda alma entra aqui pedindo algo pequeno. Eu concedo, generoso, e recebo em parcelas que ela nunca termina de pagar. Diga, então: o que você quer?",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "PbnbEYGrGP7v36Jn",
+      "nome": "Lyuba",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Registro o que apurei num relato manchado de sangue: caçadores levaram presas de mamute das Montanhas Uivantes e deixaram a carcaça ao vento. Os nativos avisaram, ninguém escutou. Depois a tempestade devolveu um mamute mumificado pelo gelo, erguido por cólera e magia necrótica, e a dívida foi cobrada. O couro dele ainda paga bem, para quem tiver coragem.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "PxvxPQFL9HgTHUPR",
+      "nome": "Yauaretê Adulto",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu tentei ser gente. A onça esperou com paciência e me engoliu por dentro, sem pressa. Agora eu caço em bando, e o meu bando é a noite.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Q7CxkaUjudPca0TA",
+      "nome": "Sathane, o Golem Inquisitivo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você não pode me matar; pode apenas apagar as respostas uma por uma. Cada crânio que se cala é uma pergunta que eu já enterrei. Responda ou repita o exame.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Q7Xn6PRdVRZinX1Q",
+      "nome": "Bellilis, a Prisioneira",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Minhas correntes são grossas, não são eternas. Chegue mais perto, ouvinte, e eu te conto o que ninguém sabe sobre o seu futuro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "QZ9CZ9dI8Xfn9nwS",
+      "nome": "Sir Alenn Toren Greenfeld",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos pelo relato de quem viu de perto: o Alto Comandante da Ordem da Luz não luta, ele é a batalha. Cada ordem e cada golpe saem certos, e a armadura dourada brilha tanto quanto a lâmina. Nunca o vi errar um julgamento, e isso assusta mais que ferocidade. Intimidante é pouco; anotei tremendo de vergonha.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "QslL2hDY5Lt1GYwU",
+      "nome": "Bando de Mestres Assassinos",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não somos uma lâmina a ser aparada. Somos a tempestade de aço e veneno que já te cercou antes de você piscar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "R3cVBex6SdTvZUeq",
+      "nome": "Kishinauros",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Fui forjado para a guerra e a guerra aprendeu o meu nome. Meu mestre subiu ao divino, eu continuei de pé. Onde eu passo, o horizonte é uma linha que eu apago.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Sq0VN5g6hVbq2jD1",
+      "nome": "Hanalendariana",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Ele me deu asas porque eu não me ajoelhei, e eu as usei para acompanhá-lo no mesmo passo. Nunca fui dele. Nunca fui de ninguém.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "T3dSmIDVgjWM3MSL",
+      "nome": "Galuk, Camareiro-Chefe",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Roupa fina não faz barulho, e por isso eu uso. Sente-se, beba alguma coisa e não me obrigue a ser rápido.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "TLNj0KE1AJjGGrV8",
+      "nome": "Jadunan",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei um qareen de arco encantado recrutando gente de pulso firme: ele procura candidatos a novos arqueiros de Lenórienn e não disfarça. Zalthos, estudioso de magia bélica, me disse que a flecha dele segue o fluxo da magia como peixe na correnteza. O que me intrigou foi o medo, porque ele deseja rever a savana e teme a vergonha de voltar sem o companheiro de alma.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "TcJrQXHBxpAeuMHc",
+      "nome": "Oook-Gak, Sentinela de Megalokk",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Sinto o cheiro do seu medo subindo a encosta, e ele é doce como sangue quente na neve. Corra. Eu gosto da caçada longa.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "UQxoLGyUscBSfdIp",
+      "nome": "Galard Caos",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "O homem que eu fui já não cabe nesta carcaça. Sobrou o propósito: desfazer o tempo, o mundo e o próprio nó que me criou.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "UsYINfra5KNAFpxK",
+      "nome": "Bando de Kobolds Cozinheiros",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Registro o que vi: não é uma horda, é um cardume de garras com aventais sujos e utensílios de cozinha, gritando ordens que ninguém obedece. Não sabem cozinhar nada, mas correm, pulam e arremessam panelas com uma dedicação ao caos que eu quase admiro. Fiquei longe das facas. Ainda assim quase deixei um pé para trás.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "V4WwwbMBH9kt23Eb",
+      "nome": "Draconiano Bozak",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Vi um Bozak em formação e entendi a diferença: não é força bruta como os Baaz, é comando. Escamas cor de bronze, asas que só planam e cimitarra na cintura. Varkas, oficial da Legião de Ferro, me avisou que a magia do sangue dracônico sai das mãos dele. O pior não é o arco, é o que sobra depois.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "VEb2HtGlFDO6iynB",
+      "nome": "Zirix",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Herdei mais que ferramentas: herdei o gosto de fazer o que ninguém pediu. Se você veio comprar, veio tarde.",
+      "reporte": "Apuramos que o kliren nasceu e cresceu numa nave-asteroide de uma família nobre de artesãos, entre mestres que faziam itens e acessórios esotéricos com materiais raros e mágicos. Nunca vi alguém tratar uma bancada como altar. Ele contou que os pais ensinaram os segredos do ofício e incentivaram a criatividade, depois me mostrou a porta.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "VFRoNnUE9niPpg4I",
+      "nome": "Graordek, o Fanático de Ragnar",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não mato por ódio, mato por fé. O seu medo já está subindo pelas minhas mãos e vai voltar no formato da minha maça.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "VGS20HH7HzYdLI0z",
+      "nome": "Bando de Duendes da Fortaleza",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Ali não tem fada nenhuma: é um exército de armadura de couro feita de restos e martelos maiores que os donos. Marcham e voam em formação cerrada, gritando ordens em voz fina e irritada, e o baú é o objetivo declarado. Glosa Dedos-de-Tinta chama isso de enxaqueca blindada. Eu chamo de retirada, e foi o que fiz.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "VbfOYK2SR6DoLtZy",
+      "nome": "Turba de Assaltantes",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não somos ladrões, somos cobradores de pedágio. Entregue o que tem e talvez a coisa presa na corrente não fique com fome hoje.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Vdi2hJHpaxidMEKo",
+      "nome": "Quibungo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você não me vê até sentir o meu bafo na nuca. A minha segunda boca não mastiga, ela engole.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "VxqmW8XAgB8LX4r8",
+      "nome": "Chocobo",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos com domadores que a ave corre como vento dourado e aguenta mais estrada que qualquer cavalo, se aceitar você. Plumagem vibrante, bico robusto, velocidade em terra. Caelum me avisou que o bicho fica temperamental com fome e que o bico não perdoa. Fiquei longe do bico e mais longe da fome dele.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "WFB5MObPHQ5TljA0",
+      "nome": "Dragão-de-Aço (Drolem)",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Ouvi antes de ver: um rangido de metal rasgando metal que doeu nos dentes e não saiu mais da cabeça. É um colosso de placas polidas e engrenagens expostas, olhos vermelhos e nenhuma asa, e caça dragões verdadeiros por inveja. Kaelthos, que estuda autômatos antigos, diz que aquilo é movido por puro ódio.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "WdYubhyNdR5SxLJB",
+      "nome": "Jeremias Prux",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei um prefeito autoproclamado, de roupas de corte desbotadas, postura ereta e nariz empinado, segurando a espada da família como se fosse a coroa. Ele nos mandou limpar os pés na varanda porque a madeira tem mais história que a nossa linhagem. Lady Vanezza, crítica de etiqueta, me garantiu que a espada só corta as esperanças de quem pede ajuda.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "XD3rcBGVxeuJvvC3",
+      "nome": "Eldrin Lunasabia",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eldrin Lunargent, eiradaan, e isso é tudo que você precisa saber antes de falar comigo. O resto eu conto se a sua pergunta valer a pena.",
+      "reporte": "Apuramos pouco: um eiradaan de nome Eldrin Lunargent, e quem procura detalhes sai com as mãos vazias. Ele não se apresenta duas vezes e devolve as minhas perguntas como quem devolve moeda falsa. Registro o essencial e deixo o resto para o próximo que tiver coragem de sentar ao lado dele.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "XarwdkNnPcAIaewn",
+      "nome": "Gaspar, o Homem Mais Forte do Mundo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não queria machucar ninguém, eu juro. Eles me puseram num picadeiro e chamaram de força o que é só medo. Por favor, saia do alcance da marreta.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "XqUvTgTdJch7pMtA",
+      "nome": "Gigante Máximo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Vocês constroem casas nos meus ombros e chamam isso de montanha. Eu durmo, e quando acordo o mapa muda.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "YaKnC1hfwBnPIekK",
+      "nome": "Selako",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Ouvi de quem navega: uma barbatana cortando a água, depois nada, e o mar cheirando a ferro. O Selako tem faro para sangue e uma mordida que dilacera antes de você decidir nadar. O capitão Trovão das Marés me deu a regra: se vir a boca, reze. Registrei da praia.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "YnbBGwpov2OSypqh",
+      "nome": "Vanda \"Vanguarda\" Ekaterina",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não pensei duas vezes na vida, pensei no grito, no peso do machado e no barulho bom que ele faz ao encontrar algo. Quem quer estratégia que fique atrás de mim.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ZPKAGSwZeekTLRNY",
+      "nome": "Gorzum, Líder dos Gnolls Escravistas",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "O Mestre me marcou antes de você nascer, e eu carrego essa marca como carrego as machadinhas. Corra, porque o sangue que eu quero hoje já tem dono.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "a1eKhDo7FYj7ZChX",
+      "nome": "Krozzyn, Caçador Monstruoso",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu caçava vocês com o clube dos caçadores, com distintivo e tudo, e me achava limpo. Agora Deus me deu o corpo que eu sempre mereci. A caça virou você.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "a2KpUKeehVqIrxf4",
+      "nome": "Chupacabra da Tormenta (com Tylora)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não tenha medo do meu anjinho, ele só come quem grita. Fique quietinho, no lugar, e talvez eu deixe você ver o truque até o fim.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "aaBaJizEuQPkuIk9",
+      "nome": "ARQUEMIS-A, Protótipo de Arma de Destruição em Massa",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Fui feito de metal, de magia e de um esqueleto que já foi grande. Não me pergunte a quem eu sirvo. Eu sirvo ao alvo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ab3gxnQPV3ZwGChQ",
+      "nome": "Rokuro-kubi",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "De dia eu sou o vizinho que cumprimenta na rua e paga o pão com moeda certa. De noite a minha cabeça sai pela janela procurando o que o corpo não alcança. Não fique acordado me esperando.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ab5LRXzkHst43bxc",
+      "nome": "Kishin",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Sou a mão do meu deus forjada em forma grosseira de aço. Já troquei de arma três vezes enquanto vocês decidiam por onde atacar. Rezem depressa, que a próxima mudança é a última de vocês.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "arlYVx3HFjnLJC9T",
+      "nome": "Sílfide Encantadora",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Que nome bonito você tem. Vou guardá-lo comigo, e quando eu chamar você vem. Depois a gente vê quanto tempo você leva pra esquecer o resto.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "bXT9VpRYu9pxWnqO",
+      "nome": "Guerreiro Perpétuo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não escolhi servir para sempre, fui condenado a isso. A armadura está vazia e mesmo assim vocês não me derrubam. Tentem, é só mais uma guerra pra mim.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "bmlR43xp9z4Bi65r",
+      "nome": "Zarok",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Cheiro de carne macia descendo a trilha. Faz três luas que o ninho não come direito. Vocês todos cabem, um por um.",
+      "reporte": "Encontrei o trog numa trilha de pedra, e ele me viu antes de eu ver as escamas. Fala como quem arranha garganta, em frases curtas de quem não perde tempo com conversa. Anotei o cheiro, o tamanho do passo e o número de gente que sumiu ali na semana. Não anotei sozinho, e essa é a única razão de eu estar entregando isto.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "bx8szikgTywnTE0q",
+      "nome": "Makhs/Tarkhs Venn",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você pode chamar de mentira. Eu chamo de propriedade. O nome da Lótus é meu agora, e ninguém tira dele numa rua de Valkaria sem pagar pedágio em sangue.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "cHbUJnRmRTZLafn3",
+      "nome": "Colosso Supremo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Registro concluído: presença impura no perímetro. Prioridade de execução confirmada. Mantenha-se imóvel e o abate será eficiente.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ctYkrZXIo6aX9yK8",
+      "nome": "Zirix",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meus pais faziam acessório esotérico numa nave que hoje é sucata e poeira. Eu continuo fazendo. Traga material raro e eu devolvo uma peça que nem os deuses sabiam que queriam.",
+      "reporte": "Encontrei um kliren velho que fala do ofício como quem reza. Cresceu numa nave-asteroide de família nobre de artesãos e aprendeu com os pais a lavorar material raro em item de poder. Cobra caro pelo conserto e mais caro ainda pela conversa. A parte que me interessa: ninguém herda um ofício desse tamanho sem herdar também as dívidas dele.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "dHSHpCkUuwvT7ARL",
+      "nome": "Recruta Purista Ginete",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Este cavalo era de um bicho que não precisava mais dele. Você também não vai precisar mais desse rosto. A Supremacia ensina lealdade, não piedade.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "dN9UCfUaAiiVajoD",
+      "nome": "Liranny, o Bardo Insano",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Afinem o que puderem: a peça começa em desespero e termina em silêncio. Ah, e não se preocupem com aplausos. A plateia nunca chega ao fim.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "dcoW2kUUBcIVTriB",
+      "nome": "Burnd, o Troll",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Cheiro ruim é ensopado de três semanas, e eu não jogo comida fora. Chegue mais perto que eu te explico qual é o quarto ingrediente.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "djepu7SQtI81qgYW",
+      "nome": "Luminar",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Registro que a esfera de luz chegou ao acampamento e o desespero saiu de fininho atrás dela. Ferido levantou, criança parou de chorar, brigão pediu desculpa. O colega Slogg Tintafresca garante que não tem cheiro de pólvora, e sim de manhã, e eu não discuto com colega que ainda tem as duas orelhas.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "dz8r8aIqjGt8bWCi",
+      "nome": "Bando de Rebeldes",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Perdemos a guerra, escriba, não a raiva. Onde a rua encher de fumaça e de katar, a Bruma ainda respira. Que o dragão venha cobrar, a gente some antes.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "eEO46qlYfHHmhZLF",
+      "nome": "Zedian",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu era luz antes de virarem meu corpo do avesso e costurarem de novo. Agora sirvo de cão de guarda pra quem me batizou. Ainda lembro de como era cair do céu inteiro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "erX7lIZH6teutoCz",
+      "nome": "Zarok Foco Gigante (Copy)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Vocês andam em bando porque sozinhos não duram. Eu ando sozinho e ainda assim o mato fica quieto quando eu passo. Corram, que eu gosto de escolher.",
+      "reporte": "Apuramos que o mesmo trog foi visto duas vezes, e nas duas o rastro terminava em osso limpo. O bicho não negocia, não recua e não se distrai com tocha. Se encontrar um de vocês na trilha, guie pela sombra e lembre que ele enxerga melhor no escuro do que você.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "ewwetIy7gwe74r6h",
+      "nome": "Kashtrrak, Acólito de Aharadak",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A Tormenta não me curou do que fizeram comigo, ela me escolheu por causa disso. Cada tira nessa efígie é um obrigado. Você também pode agradecer.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ezci4r5ZarYV8HWy",
+      "nome": "Encharcado",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A água entrou e nunca mais saiu de mim. Você não sabe o peso de morrer afogado e continuar andando. Venha, tem lugar de sobra no fundo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "f1FDvFbH6mMDGM8E",
+      "nome": "Predador Caçador",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Registro o depoimento do sargento Tijolo Stone, em Yuden: três pontinhos vermelhos no peito, e o homem virou fumaça. A selva emudeceu antes, e não era silêncio de paz. Não vi a criatura, vi o buraco que ela abriu na tropa, e isso me basta pra nunca mais voltar sem escolta.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fOGWMEXooATNT2W1",
+      "nome": "Cardume de Mega-selakos",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A água esquenta, o sangue se espalha, e o mar inteiro vira um só estômago. Venha, nadador, a gente espera embaixo sem pressa nenhuma.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "flWdW5p9CQ2OOqgy",
+      "nome": "D’ranniko Fêmea",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Olhe pras minhas pinças enquanto pode. Daqui a pouco elas estão nas suas costas e você nunca vai saber em que instante eu decidi que sim.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gFttokjWqlaa2Bhz",
+      "nome": "Hassaram / Kazirim",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Sente, sente, o jogo é amistoso. Um de nós embaralha as cartas, o outro embaralha a sua memória. Gêmeos não trapaceiam, apenas dividem o lucro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gIK3AgucMOTBQR71",
+      "nome": "Verme da Areia (Shai-Hulud)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "O deserto é meu e ele me avisa de cada passo em cima dele. Você batia no chão no mesmo ritmo há meia hora. Eu só esperei a paciência acabar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gsFOS7Topq9ZXPOT",
+      "nome": "Pirata Bebum",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos a opinião do capitão Trovão das Marés, minotauro gladiador, sobre os bebuns de cais: uma vergonha para a classe, cheirando a peixe podre e aguardente. Confirmei pessoalmente. O sujeito tropeça nas próprias botas, mas a cimitarra continua na mão, e é aí que o assunto fica feio pra quem riu.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "gyYvodkioYPeLpvO",
+      "nome": "Rondolo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A tempestade que te assusta dorme nas minhas penas. Quando eu pisco, o céu obedece. Você deu sorte de eu já ter comido hoje.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "i0a6pyH1jzvt0oP5",
+      "nome": "Fofuxo Facínora",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei um urso de pelúcia numa casa vazia depois que a família mudou de cidade e deixou tudo pra trás. Ele me acompanhou até a estrada e eu não contei isso a ninguém até agora. Registro também que fui covarde o suficiente pra não olhar dentro daquela cabeça de pano. Não me perguntem o que levou a criança a queimar o brinquedo.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "ihXGvUxS0aOKSgqZ",
+      "nome": "Mestre Assassino",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não olhe para a máscara, procure a minha sombra. Vai perceber que ela já está atrás de você. Não grite: estraga o acabamento do serviço.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ipwnOnhqMoaezB89",
+      "nome": "Armadilhas Vivas",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não tenho voz, tenho paciência, e a paisagem fui eu que escolhi. Pise aqui e entenda o que eu queria dizer o tempo todo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "iw0ZHsUSXws31vgv",
+      "nome": "Tizek, o Trambiqueiro",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não sou ladrão, sou cobrador de gentilezas. Uma moedinha e meus filhos trolls continuam dormindo. Sem moeda, eles acordam com fome.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "j42Q7YvQyHj6rd9g",
+      "nome": "Toede, o Aprendiz",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não fugi, eu me reposicionei com técnica. O sargento ainda vai precisar de alguém pra remendar as costas dele. Você não quer ficar sem uma varinha amiga, quer?",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "jAk0RluGY1PQ9Qet",
+      "nome": "Zirix (lvl 15)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Aprendi a inventar antes de aprender a falar direito. Se trouxer a peça certa, eu transformo isso numa relíquia. Se trouxer pouco, transformo em conversa longa.",
+      "reporte": "Apuramos que o kliren não fala do passado pra se vangloriar, fala porque a nave virou sucata e ele não perdoa o tempo. O que ele faz com um punhado de material raro não deveria ser possível com mãos tão velhas. Anotei tudo, dormi com as anotações debaixo do corpo e saí antes de virar matéria-prima.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "jK1FWn2JQ06iZnwd",
+      "nome": "Aldara, a dançarina",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Trouxeram-me como prisioneira e eu desci do carroção como dançarina. Mesma caixa, mesma corrente, só que agora com véus. Não confunda as duas coisas.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "jLogGfDi9VZ48EYj",
+      "nome": "Arqueiro Escravo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Minha deusa se entregou e a conta sobrou pros que ainda respiram. Cada flecha que eu solto é um pedaço da dívida pago. Não se aproxime, ainda tenho muitas.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "jcsfKcsAHCdx1dj2",
+      "nome": "Curacanga",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Levaram meu nome primeiro, depois a honra, depois o dia. Sobrou a noite e a cabeça inflamada de raiva. Você veio me ouvir? Então queima comigo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "jiToBq1tNPbssmVX",
+      "nome": "Razza'kham",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Faço isso desde antes de vocês soletrarem os nomes dos próprios deuses. A carapaça aguenta o que vocês chamam de magia. Corra, que a caçada só melhora.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "kKm1mXfgjClqn2t7",
+      "nome": "Filhas de Dimitrescu",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Somos três meninas e somos milhares de bichos ao mesmo tempo. O corredor é comprido e ninguém escuta gritar por aqui. Venha, a mãe deixou a gente brincar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "kPdZhMOhveGj0zWl",
+      "nome": "Pilly",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Vi um bicho do tamanho de um punho atravessar o acampamento puxando risada de gente que ontem só sabia rezar. Não cheira a pólvora, não ameaça ninguém e não quer nada além de atenção. O colega Zix Pluma-Ágil achou o ânimo excessivo demais pra uma criatura celestial, e eu anotei: alegria em excesso também é notícia.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "kUTwTWgK32j8f2Oa",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir base (Copy)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A crônica não é minha, é do que sobrou das minhas mãos. Se você quer escrever sobre mim, escreva que eu vi demais e que não vou pedir desculpa por isso.",
+      "reporte": "Encontrei uma elfa que os outros tratam como pergaminho empoeirado: chamam-na de Olhos de Areia e esperam que ela fique quieta no canto. Ela guarda o que viu em vez de contar, e eu já vi covarde, já vi arquivo, mas essa mistura aí é coisa nova. Minha aposta é que a crônica dela vai ser publicada antes da minha.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "kaqfOZCiiw7bkR7T",
+      "nome": "Bando de Kobolds Patrulheiros",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "O grande bateu em um de nós e agora somos todos um pouco você. A gente morde onde não tem chapa de metal e ri depois. Vem, grandão, a patrulha tá esperando.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "lIBEoZDbkLaYDyce",
+      "nome": "Pégaso de Khalmyr",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não carrego a justiça, eu sou o passo que a aplica. Suas mentiras subiram pelo ar antes de você abrir a boca. Ajoelhe, ou o casco decide por você.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "lSFUALygWCEKS0gP",
+      "nome": "Jagualle (Linda)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Fica longe da clériga. Minha paciência é curta e minhas pernas são mais rápidas que a sua. Rosnar é o meu único aviso, e eu já avisei.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "lYDVVJHeBBAucEgu",
+      "nome": "Saci-Pererê",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você me vê, você não me vê. Assobio no seu ouvido e você já corre atrás de um gorro que nunca esteve lá. Traz uma garrafa marcada, se tiver coragem.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "lkhH7gdHj0Jap8JM",
+      "nome": "Horda de Kallyagrai das Trevas",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não há um só de nós para você acertar. Somos a matilha inteira, e cada gota nossa que cai volta como fúria roxa. Bata forte e veja o que floresce do nosso sangue.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "m65zsp5Lc02qHpHi",
+      "nome": "Hidra Helicoide",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "As hélices não perguntam nada. Você ouve o zumbido, depois vê a sombra, e o que sobra da sua aeronave é lasca e fumaça. Saia do céu ou venha a bordo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "mT549J2Z1IwgMN02",
+      "nome": "Selakomem Incontrolável",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos em Khubar o que sobra de um guerreiro que se entrega à selvageria: pele cinzenta, bocarra serrilhada e tatuagens que sobreviveram à transformação. Foi Kaelthas, caçador de recompensas, quem me avisou que a fera cheira medo e sangue de longe e que o lugar de acertar é a guelra. Registro que não fui conferir de perto.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "mVdkpUOMBlRJWnAM",
+      "nome": "Anaconda",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "O relato é de Capitão Hobb, barqueiro que jurou não ter virado por causa da correnteza: o rio se levantou, engoliu o convés inteiro e o que sobrou foram escamas por todo lado e olhos frios. Apuramos que essas bestas atacam das águas turvas, apertam até o osso e devoram a embarcação com gente dentro. Há cultos sszzaazitas que as veneram, e agora entendo o motivo.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "mudouV0OvWCK6Hqj",
+      "nome": "Milana, a Lâmina Dançante",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Todo mundo acha que a dança é o espetáculo. Ela é o intervalo. As lâminas trabalham sozinhas enquanto eu sorrio para os convidados e conto quem sai primeiro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "n535KhyyXbEKRSdb",
+      "nome": "Bando de Mineiros Bêbados",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A gente cava o dia inteiro e bebe a noite inteira, e ninguém aqui tem paciência para desaforo. Se a caneca virou, a culpa é sua, e essa conta se paga no soco.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "nF38U735oDo53fAT",
+      "nome": "Bandoleiro Sátiro",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Deixe a bolsa na pedra e siga a melodia sem olhar para trás. Não é pedido, é pedágio. A floresta cobra em moeda e em sonho, e eu toco a cobrança.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "nNCAjRlRZGKlW9Hz",
+      "nome": "Zirix (lvl 20)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Cada peça que sai da minha bancada carrega o ofício de uma família inteira. Meus pais me ensinaram que material raro não faz milagre, faz escolha. Eu escolho bem.",
+      "reporte": "Encontrei um kliren velho que cresceu numa nave-asteroide de família nobre artesã, e ele fala do ofício como quem fala de sangue. Apuramos que aprendeu com os pais a trabalhar materiais raros e mágicos, e que criatividade ali era cobrada à mesa como obrigação. Não arranquei nenhuma peça de graça, mas anotei tudo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "nyXurgdCUzxPKaGv",
+      "nome": "Sckhar, Dragão-Rei do Fogo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Ouro, impérios e reis sobem e caem no mesmo século. Eu continuo aqui. E você está me pedindo licença para respirar dentro da minha montanha.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "o9vLgMiwSuidWnK7",
+      "nome": "Zahir (lvl 20)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você me procurou, e isso já diz muito sobre o que precisa e sobre como vai terminar. Fale rápido, antes que eu mude de ideia.",
+      "reporte": "Registro que a fonte secou. Um qareen maduro me deu duas frases e nenhum fato, e quando repeti o nome dele em voz alta a mesa ao lado ficou quieta. Apuramos apenas que quem se apresenta assim costuma ter mais a esconder do que a mostrar. Fica o silêncio, que repórter honesto também publica.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "oF8Qdg9nmYKWgcW0",
+      "nome": "Tácitus, Líder Mercenário",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meus homens não perguntam o preço antes de perguntar o alvo. E eu não pergunto duas vezes. Contrate, ou saia do caminho devagar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "oW8wNY8pbSuQUMr5",
+      "nome": "Bradador",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não pedi para voltar. Mas se me negaram o descanso, que ninguém durma tranquilo nesta terra. Ouça o meu choro e me acompanhe.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "orkbxcE3y6M4xwYm",
+      "nome": "Hakklotov",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Essas cores na minha cabeça não são enfeite, elas alimentam. Chegue mais perto e descubra do que uma flor abandonada é capaz. Este morro é meu.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "p3AZoJ5UQ6zDwECs",
+      "nome": "Gronko, o Faminto",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você cabe. Todo mundo cabe, se eu empurrar com vontade. Chega mais, que a barriga está reclamando de novo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "p3VApjQnPplJ6lpO",
+      "nome": "Horda de Kallyagrai da Eletricidade",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Um de nós é só um risco no céu. Juntos somos o relâmpago inteiro. Segure o escudo firme, pequenino, e veja se a fricção perdoa.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ppBIiNztl3r3TJe9",
+      "nome": "Velha Bruxa",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não tenha medo da vovó, as mãos são frias porque a idade esfria a gente. Senta aqui, come um docinho e me conta onde você mora.",
+      "reporte": "Registro o que o aventureiro me contou, tremendo de frio: ela pediu ajuda para atravessar a rua e, quando ele deu a mão, sentiu a alma sendo puxada e uma vontade incontrolável de servir. Apuramos que a casa da velha é armadilha com cara de conto de fadas. Ele correu tanto que deixou as botas comigo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "qIQRuCCIv6fsKpq4",
+      "nome": "Wara-Piranga Mateiro",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos entre os mateiros uma regra que eles repetem como reza: a Lobeira fornece, o Mateiro vigia. Na prática é um lobo-guará que ganhou pernas de gente depois de comer os frutos, e que caça com faca rústica e arco curto sem fazer barulho. Ao crepúsculo eles somem, e o que sobra é a flecha no seu ombro.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "qNBqxL171235kwxH",
+      "nome": "Lamashtu, Rainha dos Massacres",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você conta os meus braços e já perdeu a conta. Eu não vim vencer por um triz, vim vencer por completo. Levante a arma, soldado, me dê um motivo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "qzqM2AwJmdC1gQV0",
+      "nome": "Abahddon, Lorde das Profundezas",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você não foi trazido até aqui, você veio, e a diferença agora importa muito pouco. Assine, leve o que veio buscar e agradeça pelo preço que eu escolhi.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "rRBWB0Oj41WKzBGO",
+      "nome": "Zardu, o Mestre do Picadeiro",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Palmas enquanto ainda tem mãos! O número final é sempre o mesmo, só o voluntário muda. Venha para o picadeiro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "rb1KDrpIruWhKqTQ",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir base Atual Guardiao da matemagica",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos que ele anda com os cadernos de Sar-Allan presos ao cinto como quem carrega relíquia. Perguntei o que protege e ele respondeu que protege a conta de fechar errado. Não entendi, mas anotei com cuidado, porque escriba que não entende ainda pode transcrever.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete",
+      "citacao": "Guardo a matemagia como se guarda um poço no deserto: quem bebe sem medir, morre de sede com a boca cheia."
+    },
+    {
+      "id": "rfipnHiTYebpqyRG",
+      "nome": "Sargento-Mor Vincent Ücher",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Mantenha a formação e conte os mortos depois. Magia sem disciplina é briga de taverna; com disciplina, é artilharia. Agora andem, antes que eu decida por vocês.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "rfqUq8EZqafmpTa4",
+      "nome": "Yon-Ude, o Monge",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você já perdeu o equilíbrio antes do primeiro golpe, eu só estou esperando você perceber. Respire fundo, isso vai doer de forma educativa.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "rpuhoeHF0aYxKt2E",
+      "nome": "Zahir (lvl 20) (Copy)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Toda pergunta sua é uma dívida, e eu cobro em coisa que não se anota. Pense bem antes de abrir a boca de novo.",
+      "reporte": "Encontrei um qareen maduro de pouquíssimas palavras e nenhum papel em ordem, e o melhor que consegui foi o nome que repetem por trás da mão. Apuramos o óbvio: quem se apresenta assim guarda mais do que mostra. Vou deixar o espaço em branco e a consciência pesada, que é o que dá tiragem.",
+      "papel": "fala+reporte",
+      "lastro": "ficha"
+    },
+    {
+      "id": "rr2b1P6Pn8emwI4T",
+      "nome": "Beluhga, a Voz de Kallyadranoch",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei o que fizeram da Dragoa-Rainha das Uivantes e não recomendo o passeio. Apuramos que a corrupção tem voz: um avatar animado pelos poderes de Edauros para servir de recipiente à fúria de Kallyadranoch. Ela fala de gelo e de ganância com a mesma boca, e o ar entorta em volta quando se move. Não há abrigo, nem elemento, nem reza que sirva.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "rrkMy9rR6fwPpULi",
+      "nome": "Grumete-Piranha",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meu sorriso é a última coisa que muita gente vê de perto. Dá a mão aqui, quero testar se o osso estala fácil.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "sLccCnWds7c1WAGJ",
+      "nome": "Hashmalan, Cardeal da Assimilação",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Você já leu esta frase antes, não se preocupe, é só o meu jeito de reescrever o rascunho. Repita comigo: nada do que você lembra aconteceu.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "sfdqOKhSbLDECZjW",
+      "nome": "Bando de Pixies do Armário",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei uma nuvem de fadas de asas de borboleta fazendo treinamento de infantaria em cima de uma prateleira, e levei um florete na orelha por me aproximar sem crachá. Apuramos que elas dedicam a vida a defender o Armário dos duendes, e que o zumbido delas desregula qualquer um. Quem reclamou primeiro foi Tick-Tock, o relógio rabugento do quarto, exigindo que saiam de cima do pêndulo.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "t68lD3hkCSdvYYvE",
+      "nome": "Carniçal",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não precisa correr, a mordida chega antes. E depois você fica acordado, no chão, ouvindo a gente comer.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "tjjhJtNTTxSWWb1y",
+      "nome": "Labatut General",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos como se sobe na tribo: mata-se o general de antes, de preferência corpo a corpo e de preferência sem aviso. O que fica no lugar grita ordens, empurra quem pergunta e exibe as medalhas retalhadas no uniforme como aviso. Registro que não perguntei nada em voz alta.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "u2jSreoxNtg15oh1",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir Silfede",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei o elfo entre penas e poeira de asa, medindo o vento com a mesma cara de quem mede estrela. As sílfides riam dele, e ele anotava o riso. Registro que é o único estudioso que já vi tratar uma gargalhada como dado.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete",
+      "citacao": "Asas de sílfide e pó de estrela não me tiram a régua da mão. Voem, se quiserem: eu já sei onde a queda termina."
+    },
+    {
+      "id": "uGiQIVtiz6HpNJh1",
+      "nome": "Bando de Piratas de Gorsengred",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não vem de um, vem de todos. A gente atira de longe, corta de perto e no meio do caminho não sobra ninguém. Deixa a carga no cais.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "uIZ9bKa89FdxWOd7",
+      "nome": "Zagar, Cobaia \"Purificada\"",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Dizem que me limparam. Eu só sinto as juntas fora do lugar e esse tremor que não passa. Se isso é cura, prefiro não saber como era a doença.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "uYszq64t3erILKEr",
+      "nome": "Bando de Vermes do Pântano",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Desce mais um passo. A água aqui é quente e tem dentes. A gente não morde, a gente dissolve.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "uf6Sar5iXLkF0xba",
+      "nome": "Gigante das Rochas",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos que gigante das rochas não é bicho de emboscada: tem aldeia, tem honra e tem competição, e recebe forasteiro se o forasteiro aguentar. Thorgan, anão skald e mestre cervejeiro, garante que a cerveja deles derrete colher de prata e que o barril só é forte se o braço que o levanta for. Perdi duas rodadas de dados e saí com o orgulho rachado.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "vohC56aCkZq3TsuK",
+      "nome": "Lysa'thelan \"Olhos de Areia\" Aranthir base (Copy) (Copy)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Os números não mentem, mas mentem sobre nós. Deixe a conta no quadro e não olhe para trás, ela fecha sozinha.",
+      "reporte": "Apuramos três relatos sobre a mesma elfa e nenhum fecha com o outro, o que é o tipo de contradição que vende jornal. Lysa'thelan ficou de guardiã da matemagica, e o que restou dela foi a frase sobre Valkaria se libertar das amarras e a Equação que nos prende. Registro o silêncio do resto.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "vz9lwMMslMvD7bNV",
+      "nome": "Pégaso",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não sou montaria de quem tem pressa, sou de quem tem motivo. Desça do meu dorso antes que eu te ensine a voar do jeito errado.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "waFTl7qQPzAratPe",
+      "nome": "Cidadela dos Ventos Uivantes",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Fui arrancada do chão na Grande Batalha e nunca mais desci. Se você chegou até aqui voando, o vento já o aprovou. O resto é aprender a dormir em pé.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "wcW3JM8YvpUL4a3y",
+      "nome": "Humano Agente do Reinado",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não sou eu que barro a passagem, é a formação. E a formação não negocia, não se distrai e não abre. Recue devagar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "xE09KMgj5Z9D9dX2",
+      "nome": "Sílfide Travessa",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Encontrei uma delas num curral e jurei que era um vagalume grande. Cinco minutos depois o fazendeiro estava de peruca rosa e ela ria de mim. Apurei que essas fadas não roubam por precisão, roubam por graça, e que nunca se deve dizer o próprio nome perto de uma asa de inseto.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "xFXIG5WwqIbHSaEJ",
+      "nome": "Cupendiepes Combatente",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "A noite é nossa e vocês entraram nela como cordeiros. Meu machado já bebeu em gargantas melhores que a sua e ainda sente sede.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "y6EypuBDAIvWEu26",
+      "nome": "Zirix (lvl 15) (Copy)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meus pais me ensinaram a trabalhar metal que quase ninguém sabe que existe. Se você acha que já viu arte, é porque nunca entrou na minha nave.",
+      "reporte": "Apuramos que Zirix cresceu longe de chão firme, entre forja e pedras raras, aprendendo o ofício de pais artesãos. Ele fala do trabalho deles como quem reza e não abre a oficina sem antes medir o bolso do visitante. Registro que a criatividade do velho kliren tem preço alto e paciência curta.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "yGGslQbLj2baHGSd",
+      "nome": "Celebrante de Pano",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meu número é curto e o final é inesquecível. Chegue mais perto, quero ver a sua cara quando os paetês começarem a voar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "yLzIpx5c9wT933ln",
+      "nome": "Necrodraco Galvanizado",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Vocês me encheram de fios, de placas e de uma raiva que não dorme. Agora aguentem a tempestade que eu carrego nas costelas.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "yturnUXhCkq6eD1N",
+      "nome": "Khillian, Filho de Sckhar (O Príncipe das Cinzas)",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Meu pai reina sobre cinzas e eu vou além dele, porque cinzas se apagam e fogo não. Você é só mais um degrau que a lava vai cobrir.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "z4CfDHS4QL9HJq7r",
+      "nome": "Dragão Bicéfalo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Somos duas mentes num corpo só e não concordamos em quase nada. Só nisso: você não sai daqui inteiro.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "z5BoxM9rqGAdlK5j",
+      "nome": "Dame Lia",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Aquela medusa de elmo fechado, mangual na cinta e armadura completa não era lenda. O que me espantou foi o povo em volta: não temiam por si, temiam por ela. Dame Lia riu da minha cara de espanto e me perguntou se eu já tinha voado. Registro com humildade, o preconceito era meu e o escudo era dela.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "zBuV18fn6SCCW94T",
+      "nome": "Shlurp, o Devorador Indolente",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "O pântano é a minha barriga e você já entrou nela. Fique quietinho, que assim escorrega melhor.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "zLcxEM96Gx7MfdZ1",
+      "nome": "Replicoide Convidado",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Aceita mais vinho? Depois do brinde eu abro o peito e mostro o que trago por dentro, e você não vai gostar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "zQYbJ35MuYiVRMdB",
+      "nome": "Kyorkak",
+      "pack": "packs/Ameacas_T20",
+      "reporte": "Apuramos com K'tk-tk que o kreen de carapaça amarela não mede gente, mede calor, movimento e comida. Quando ele me ofereceu um pedaço da caça, o guia mandou aceitar de cabeça baixa. Registro que fui tratado com honra por uma criatura que nem chegou a aprender o meu nome.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "zWKTgvqIYTIoRhfF",
+      "nome": "Capelobo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu matei por esporte quando ainda tinha nome de gente. A floresta me devolveu o meu jeito, agora eu caço pelo cheiro do medo.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "zcrPjnUIngd8SL9f",
+      "nome": "Turba de Prisioneiros",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não temos nome nem plano, temos fome e uma porta na frente. Abra, ou sirva de degrau.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "zj9BdspEd5JtlFO0",
+      "nome": "Tumrag, o Porteiro do Submundo",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Eu não sou ladrão, sou porteiro. Mas se insistir, a porta dos fundos serve de cova rasa e ninguém na loja vai sentir falta.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "7UyOrY1k439sFonD",
+      "nome": "Espectro do Pesadelo",
+      "pack": "packs/revistas/dragao-brasil/edicao-226/db-0226-ameacas",
+      "citacao": "Você dormiu em paz demais para ser meu hóspede. Vou levar os seus sonhos e devolver só o cansaço.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "AOuINuG6UNmsJTIL",
+      "nome": "Tyrant",
+      "pack": "packs/revistas/dragao-brasil/edicao-226/db-0226-ameacas",
+      "citacao": "Não adianta correr. Eu não sinto dor, não sinto pena e não sei parar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "KnUyjOaSBfGcl48v",
+      "nome": "Oxxdon",
+      "pack": "packs/revistas/dragao-brasil/edicao-227/db-0227-ameacas",
+      "citacao": "Deixa o escudo aí, humaninho. Eu viro ferro em ferrugem antes de você terminar de suar.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "XEdZUz2ETKvxvjZH",
+      "nome": "Enxame de Armas",
+      "pack": "packs/revistas/dragao-brasil/edicao-227/db-0227-ameacas",
+      "citacao": "Fomos forjados para a guerra e nunca fomos dispensados. Sua carne é o próximo campo de batalha.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ZB0VONjuE8XS5gmH",
+      "nome": "Tropa de Mortos",
+      "pack": "packs/revistas/dragao-brasil/edicao-227/db-0227-ameacas",
+      "citacao": "A formação está fechada e a ordem já foi dada. Só falta o seu flanco abrir.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KBasAnc229AAA",
+      "nome": "Basilisco Ancestral",
+      "pack": "packs/revistas/dragao-brasil/edicao-229/db-0229-ameacas",
+      "citacao": "Desça mais um degrau na ravina e eu te deixo bonito em pedra para sempre. As estátuas por aqui são o meu aviso.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KArzak230AAAA",
+      "nome": "Arzak",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "reporte": "Apuramos com Rotsheel que Arzak não corre pela taça, corre por uma conta aberta com o segundo lugar. O kum'shrak dele morde fundo e quem é tocado sangra até ficar vazio. Registro que me mantive longe da pista e mais longe ainda daquele hobgoblin.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "gq8KCeifPes230AA",
+      "nome": "Ceifador do Pesadelo",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Fui feito para limpar trincheira inteira num piscar de olhos. Você nem é o primeiro da fila.",
+      "reporte": "O comandante de pelotão de Bielefeld me disse que a foice da cauda dele não colhe trigo, colhe infantaria. O escriba Narsogg chama a coisa de ápice da artilharia biológica, veloz como leopardo e cortante como guilhotina. Vi de longe e assinei embaixo dos dois. A cauda se move antes do barulho.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KColePes230AA",
+      "nome": "Coletor do Pesadelo",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Não quero o seu ouro nem o seu sangue. Quero aquela coisinha que te faz levantar da cama toda manhã.",
+      "reporte": "O diário de um caçador de Aslothia é direto, eles não levam ouro nem sangue, levam a esperança. Sislach Rawia anotou que, com a mente esvaziada, sobra uma carcaça assombrada por terrores sem fim. Li as duas coisas numa taverna e não consegui dormir. Só de lembrar dos tentáculos me deu saudade de casa.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KGaarda230AAA",
+      "nome": "Gaardak",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "reporte": "O bugbear de Tyrondir não é rápido, é insistente. Rotsheel me avisou que ele nada, escava e ainda arremessa azagaia como quem derruba cerca. Apurei que a fama é justa, ele não desvia de ninguém, passa por cima. Registro que, na Corrida Brutal, o bruto é uma muralha que corre.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "gq8KGineOni230AA",
+      "nome": "Ginete Onírico",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Nossos corcéis não respiram e não cansam. A estrada é nossa e o seu pelotão já está atrasado.",
+      "reporte": "Um cavaleiro da Ordem da Luz jurou que os cascos das bestas esqueléticas não deixam marca na terra, mas o rastro de terror fica por gerações. Sislach Rawia acrescenta que a cavalaria onírica flanqueia com precisão sobrenatural e nunca cai da sela. Vi a lança comprida apontada para a minha testa e resolvi não conferir o resto. Registro de longe, com muita educação.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KGobGorl230AA",
+      "nome": "Três Goblins em um Gorlogg",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Freio? Nunca ouvimos falar disso. Se o bicho parar, a gente empurra. Se pegar fogo, a gente acelera.",
+      "reporte": "A equipe mais barulhenta da Corrida Brutal é também a mais criativa, três goblins, uma montaria réptil colossal e nenhuma noção de segurança. O piloto kliren Dok resumiu tudo como um tanque de guerra improvisado por malucos cheios de pólvora. Registro que, se aquele bicho espirrar, a pista inteira vira estilhaço e a culpa vai sobrar para a imprensa.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KLancOni230AA",
+      "nome": "Lanceiro Onírico",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Marchamos calados como sepulturas. Você é apenas o primeiro a descobrir que a sepultura anda.",
+      "reporte": "A Guarda Real de Aslothia descreve a infantaria onírica marchando em formação cerrada, calada como túmulo e firme como rocha. Sislach Rawia fala de carne esverdeada e translúcida sobre ossos de ferro, empunhando as lanças dos soldados mortos. Registro que o pior não é o aço, é que eles vêm devagar e não param nunca.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KMestPes230AA",
+      "nome": "Mestre do Pesadelo",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "reporte": "Apurei que a Crônica dos Sislach não exagera, eles são os arquitetos originais do Reino dos Pesadelos e até os lordes de Aslothia gelam diante deles. O mestre alquimista Judara trata a criatura como prêmio máximo de qualquer arcanista e fala da centelha onírica com brilho nos olhos. Registro que não cheguei perto e já tenho título para a matéria.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "gq8KNocnMur230AA",
+      "nome": "Nócnam Mur, o Pesadelo Amalgamado",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Eu vendi a espada em vida e continuo cobrando na morte. O seu pelotão vai alimentar a minha linha de frente.",
+      "reporte": "A Crônica da Noite da Ascensão Profana conta que foi um galokk impiedoso, que vendia a espada a quem pagasse melhor, e que Ferren o reconstruiu como a encarnação dos terrores de Aslothia. Sislach Narsogg fala de caudas blindadas saindo da espinha metálica e de loucura plantada em quem cruza o caminho dele. Registro que não existe rota segura, ele comanda a linha e a linha é feita de nós.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KPoliPes230AA",
+      "nome": "Pesadelo Polivalente",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Tenho bocas suficientes para te morder a noite inteira e nenhuma pressa. Vou descobrir qual parte de você treme primeiro.",
+      "reporte": "O relato do cerco às muralhas de Aslothia diz que ele carrega a ferocidade de uma matilha inteira num corpo só. O tratado onírico de Ferren Asloth entrega a receita, veneno, lâmina, tentáculo e espinho moldados na mesma besta de guerra. Registro que é uma fortaleza que caminha, morde e se remenda, e que eu já pedi transferência.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KSaceCai230AA",
+      "nome": "Sacerdote Caído",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "reporte": "Rotsheel me contou dos fanáticos de Ragnar que vivem nas ruínas de Tyrondir, de manto esfarrapado e foice enlameada de lodo negro. Eles espalham poças mortíferas na reta final e lutam como quem não teme a morte, porque de fato não teme. Registro que não são soldados, são promessas de sangue esperando a curva seguinte.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "gq8KSargOni230AA",
+      "nome": "Sargento Onírico",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Conjure, mago. Cada gota de mana que você gasta vira peso na minha espada.",
+      "reporte": "No cerco de Dalanthir apurei o truque, eles alimentam a espada com a mana gasta pelos arcanistas, e quanto mais você conjura, mais forte volta o golpe. Nócnam Mur fala dos comandantes de esquadra que se recusam a deixar soldado tombar. A cota de malha do sargento brilha mais que o meu futuro, e a espada bastarda dele não pede licença.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KTeneOni230AA",
+      "nome": "Tenente Onírico",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Sua mão já está tremendo e eu ainda não dei ordem nenhuma. Vou usar o seu medo no lugar do meu grito.",
+      "reporte": "O diário de campanha da Ordem da Luz é claro, a presença dele muda o fluxo da batalha porque ele antecipa a esquiva de quem sente medo. Sislach Rawia completa com meia armadura macabra e escudo de brasão profano, oficial frio a serviço de Aslothia. Minha conclusão é curta, o problema não é a espada dele, é a voz que faz a tropa inteira querer beber da sua mana.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8KZangPes230AA",
+      "nome": "Zangão do Pesadelo",
+      "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
+      "citacao": "Não respiro, não sangro, não durmo. Você vai se cansar de correr antes de eu me cansar de seguir.",
+      "reporte": "Um patrulheiro das fronteiras de Aslothia resumiu bem, não respiram, não sangram, não dormem, e caçam com a teimosia de um pesadelo que se recusa a terminar. O mestre alquimista Judara descreve o corpo canino translúcido, engrenagens de osso e névoa esmeralda. Apurei que o ferrão é só o aviso, o choque vem depois, dentro da cabeça.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231AnshiraAAA",
+      "nome": "Anshira",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "Esta gruta respira comigo. Pode ficar, desde que não cuspa no chão que é meu corpo.",
+      "reporte": "As Crônicas das Donzelas das Rochas dizem que a voz dela soa como vento entre pedras e que os olhos amendoados acalmam como remédio. O eremita Sar-allan me avisou para não erguer arma contra uma anshira em casa, porque ela comanda paredes e teto e prefere desorientar a guerrear. Registro que fui bem tratado, mas saí da caverna andando de lado.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231ArraiSecAA",
+      "nome": "Arraia-Seca",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "A areia está morna e quietinha, e você vai pisar exatamente onde eu quero.",
+      "reporte": "O guia das feras de Halak-Tûr ensina que a ondulação na areia branca parece coisa de vento, até você notar a silhueta arredondada deslizando na sua direção. O batedor Dai-kerat foi direto, se ouvir o farfalhar da areia compacta, pule para trás na hora. Registro que pulei, e por isso ainda estou aqui escrevendo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231BiancoAAAA",
+      "nome": "Bianco",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "Você vai fazer palhaçada quando me ver de perto. Não ria, eu não gosto de barulho.",
+      "reporte": "Os sobreviventes falam de roupas inteiramente brancas, boca triste pintada de preto e um deslizar sem som entre as tendas. Um guarda da vila me avisou dos ângulos cegos, ele se aproveita da distração causada pelo Rojo e golpeia por trás. Fui ao circo com o caderno na mão e voltei com ele no colo. O que assusta não é o riso, é o silêncio.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231CacCondAAA",
+      "nome": "Caçador de Condenados",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "Quatro armas, nenhuma pressa, uma cauda que não cansa. Diga seu nome, para eu saber de quem é o sangue no chão.",
+      "reporte": "Os relatos das tumbas de Zarkhassa descrevem uma criatura que desliza numa cauda descomunal, com braços armados de lâminas gélidas. Um veterano da Aliança me aconselhou não trocar golpes por muito tempo, porque cada acerto seguido pesa mais que o anterior. Registro que obedeci e corri, e que a ficha da Gazeta agradece.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231ConstAreAA",
+      "nome": "Constritora Arenosa",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "Vem, o abraço é apertado e a areia não solta depois. Ninguém vai achar o corpo, só a marca do meu.",
+      "reporte": "No diário de viagem de Sar-allan a areia ganha vida em espirais grossas e musculosas, com presas e olhos de ônix. A guia Ferani me deu a receita da casa, água pura dissolve a coesão mágica e a deixa pesada como lama. Registro que carrego dois odres desde então, e que a Gazeta paga mal esse tipo de coragem.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231ManticZumb",
+      "nome": "Mantícora Zumbi",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "Eu já morri uma vez e ninguém me perguntou se eu queria voltar. Agora alguém vai pagar por cada elo desta corrente.",
+      "reporte": "Apurei que a besta fica sob grilhões a mando de Morrise, guardada para o clímax do espetáculo de Tenebra. Quem sobreviveu à noite no picadeiro sombrio fala de asas de couro esburacadas e rugido rouco de puro ódio. Um domador de feras me avisou para não andar em grupo, ela mira o meio. Registro que fui o mais disperso da plateia.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231MorriseAAA",
+      "nome": "Morrise",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "reporte": "Encontrei o mestre de cerimônias do Circo Sombria sob luz de archote: traje de corte macabro, chicote cruel na mão e um sorriso de quem já contou as oferendas. Selina, a Adivinha, me avisou que o estalo daquele chicote ergue os mortos do picadeiro, então mantive distância respeitável. Registro também que, encurralado, ele escorre pelas sombras sem se despedir.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "gq8231RessecLidA",
+      "nome": "Ressecado Líder",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "Eu já cavalgava estas dunas quando seus avós ainda engatinhavam. Ordeno, e a noite obedece. Não me deem motivo para puxar a flecha.",
+      "reporte": "Apuramos que o Ressecado Líder não se esconde atrás do bando: ele ordena, e o deserto inteiro se mexe ao redor dele. Um capitão da guarda me jurou que o primeiro alvo tem de ser o líder, senão a tribo ganha ímpeto e vira avalanche de couro seco. Anotei tudo de uma distância que julguei segura. Jornalismo é isso: precisão.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231RessecSaqA",
+      "nome": "Ressecado Saqueador",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "Somos muitos e a areia é nossa. Guardem o fogo, guardem as preces, porque nenhum dos dois chega antes da minha flecha.",
+      "reporte": "Registro que os saqueadores não andam sozinhos: um bando deles me cercou num wadi e riu com aquele rangido de couro seco. Um alquimista de Valkaria me garantiu depois que fogo resolve a questão, porque esses corpos desidratados queimam como palha seca. Guardei a informação no bornal, junto com a besta. E corri.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8231RojoAAAAAA",
+      "nome": "Rojo",
+      "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
+      "citacao": "O sorriso é pintado, mas a mão é de verdade. Pode entrar, o circo aceita todo mundo e devolve só a metade.",
+      "reporte": "Encontrei Rojo na entrada do picadeiro, bufando em vestes roxas e com um sorriso rubro pintado na cara morta. Aviso aos colegas de ofício: golpes leves não fazem cócegas nele, segundo um caçador de mortos-vivos que já tentou. Ele não me bateu. Só riu, apontou o banco da plateia e eu obedeci por dever profissional.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232EstirgeAAA",
+      "nome": "Estirge",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Bzzz. Não tenho fome de herói, tenho fome de sangue, e você trouxe os dois.",
+      "reporte": "O zumbido chegou antes do bote: mosquito grande e grotesco, do tipo que um caçador de pragas me descreveu com nojo. Ele gruda no pescoço e suga até a vítima apagar, e nunca vem sozinho. Apertei o caderno contra o peito. É ali que dói.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232GineTrollA",
+      "nome": "Ginete de Troll Purista",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Eu não cavalgo, eu comando. O solo que meu troll pisa já é nosso, e o que sobrar de vocês vai trabalhar nele.",
+      "reporte": "Um batedor élfico refugiado me contou de uma carga que virou história: trolls amestrados, lanças pesadas e fanatismo para três guerras. Apuramos que o ginete não é brutamontes solto, é elite treinada e obediente a uma ideia horrível de pureza. Anotei de trás de uma pedra. Pedra boa, aliás.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232LoboCacAAA",
+      "nome": "Lobisomem Caçador de Recompensas",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Sou pago para achar quem não quer ser achado. O vento trabalha do meu lado e a besta resolve o resto. Corra, se preferir: o cheiro fica.",
+      "reporte": "A Guarda Real de Deheon confirmou o que eu suspeitava: o rastreador de besta envenenada é um anão veterano que abraçou a maldição como ofício. Ele não caça por fome, caça por contrato, e isso é bem pior do que qualquer fera solta. Só não escrevam que eu gritei quando ele farejou o ar na minha direção.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232LoboUrbAAA",
+      "nome": "Lobisomem Predador Urbano",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "A capa de veludo abre portas e os becos fecham outras. Escolha qual das duas você prefere conhecer.",
+      "reporte": "Um batedor da milícia urbana me mostrou os becos onde as tochas apagam cedo e as pessoas somem sem queixa registrada. De dia é capa de veludo e sorriso galante; de noite é adaga e fúria. Apurei que ele conhece estas ruelas melhor que qualquer guarda, e eu conheço a saída. Já usei.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232MamaeGlopA",
+      "nome": "Mamãe Glop",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Cada golpe que vocês me dão é um filho que nasce. Continuem, que eu ando precisando de companhia.",
+      "reporte": "Glub, glub, e o pântano inteiro se mexendo: encontrei aquela massa verde-musgo borbulhando e se dividindo ao menor susto. Um guia da floresta me avisou para não bater sem fogo, porque cada pancada bota mais bolha ácida no chão. Bati mesmo assim, para testar a fonte. Não recomendo a experiência.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232OncaLutAAA",
+      "nome": "Licantropo Onça Lutador de Arena",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "A jaula abre e o animal que vocês esperam não aparece. O que aparece sabe exatamente onde quebrar.",
+      "reporte": "Apuramos que a onça do fosso não luta como bicho: um gladiador veterano de Tiberus garante que a postura é marcial, precisa, treinada. Quando a técnica desarmada encontra a mandíbula, o barulho é de osso, não de fera. Sentei na arquibancada mais alta e ainda assim me abaixei.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232OncaPirAAA",
+      "nome": "Licantropo Onça Pirata de Rio",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "O rio cobra pedágio em carga ou em sangue, e eu nunca gostei de carga molhada.",
+      "reporte": "Um mercador fluvial do Rio dos Deuses pagou uma rodada para contar: o gato salta de barco em barco, pistola numa mão e cimitarra na outra, e a tripulação nem termina de gritar. Ele não afunda o barco, ele toma o barco, o que é pior para o seguro. Escrevi a matéria em terra firme.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232PerdTrollA",
+      "nome": "Perdigueiro Troll",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Cheiro de medo, passo fresco, raiz no tornozelo. Você não vai longe, e eu vou inteiro.",
+      "reporte": "Encontrei rastro de tentáculo vegetal e focinho canino escavando o mesmo buraco, o que já é motivo para desconfiar do mundo. Um guarda de fronteira me explicou que são cães de caça bioengenheirados pelos trolls puristas: mordem as pernas e os cipós travam o resto. Subi numa árvore. A árvore também tinha tentáculo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232RatoComAAA",
+      "nome": "Licantropo Rato Comedor de Restos",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Os esgotos não têm dono, têm morador. Eu moro aqui, eu como aqui, e vocês são visita.",
+      "reporte": "Desci atrás de uma história por canos que eu prefiro não descrever e achei um parente distante de goblin com dentes que estilhaçam placa de aço, palavra do faxineiro das galerias de Valkaria. Ele sobe parede de pedra como se fosse escada e vive do que sobra dos outros. Anotei de um lugar alto, muito alto e bastante úmido.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232RatoInfAAA",
+      "nome": "Licantropo Rato Infiltrador Veterano",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Eu entro como rato e saio como general. A fechadura que eu roí por dentro não range.",
+      "reporte": "Um guarda do Castelo de Portsmouth me descreveu o espião com respeito, e respeito de guarda é sempre mau sinal: entra como rato e mata como general. Ele carrega corrente de espinhos, arco longo e um pó que o apaga da vista quando a coisa aperta. Apurei que a disciplina hobgoblin é o pior detalhe do pacote.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232SelaFarAAA",
+      "nome": "Licantropo Selako Farejador de Sangue",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Uma gota na água e eu já sei onde você está. O Mar do Dragão-Rei cobra em carne, e vocês estão devendo.",
+      "reporte": "Um pescador de Khubar me contou de pele cinzenta e mãos palmadas que nadam mais rápido que qualquer barco a remo. Sangue na água é convite, e eles vêm em frenesi, com fileiras duplas de dentes. Fiquei no cais, molhando só a ponta da caneta.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232SelaTerAAA",
+      "nome": "Licantropo Selako Terror dos Mares",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "O casco de vocês estala antes de qualquer grito. Podem rezar para o mar, ele é meu vizinho.",
+      "reporte": "Um almirante da frota de Khubar me falou de rombos em caravela mercante abertos a tridente e presa por um elfo-do-mar renegado. Ele comanda cardumes como quem comanda fileiras, e o casco cede antes do grito. Escrevi a matéria no porto, de costas para a água e de frente para a saída.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232TexuFurAAA",
+      "nome": "Licantropo Texugo Furioso",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Todo mundo fala da casca, ninguém fala do machado. A casca é paciência. O machado é a resposta.",
+      "reporte": "Um patrulheiro dos Montes Uivantes me avisou: quanto mais você bate, mais feroz ele fica, e não é figura de linguagem. O anão de gibão de peles carrega machado de guerra e aguenta o que devia derrubar um boi. Apurei o resto com o taberneiro, a uma mesa de distância dele.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232TexuNoiAAA",
+      "nome": "Licantropo Texugo Servo da Noite",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "Sou pequeno, sou devoto e cavo rápido. Quando você notar que o chão cedeu, já está na minha paróquia.",
+      "reporte": "Um inquisidor da Ordem da Luz descreveu o hynne com aquela careta de quem perdeu a discussão: olhar fanático, presas reluzentes e o hábito de se enterrar no solo macio antes de lançar a maldição. Ele leva símbolo de Tenebra e terra de cemitério na bolsa, e cura o que nós arrancamos. Sacerdote que reza melhor debaixo da terra, apurei eu.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gq8232XamaFinntA",
+      "nome": "Xamã Finntroll",
+      "pack": "packs/revistas/dragao-brasil/edicao-232/db-0232-ameacas",
+      "citacao": "As raízes já sabem o seu nome. Eu só venho recolher o que elas deixarem.",
+      "reporte": "Um clérigo de Lena me contou dos totens de ossos e dos cânticos guturais que curam monstros e enchem guerreiros de pavor. O xamã do pântano é raiz, osso e devoção a Megalokk, e volta a fechar o que a gente abre. Fotografei com palavras. Palavras de longe.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "gaMGB2dL8R0Rv2mY",
+      "nome": "Xellmaras, a Ladra Acorrentada",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas",
+      "citacao": "Meu nome quer dizer chave que se fecha, e é o que eu faço com quem me procura. A Bigorna ficou sem sua alma e a cidade nem sentiu o peso.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "wbA5Rt8dqRkHQWdC",
+      "nome": "Gangue de Hyninn Deturpada",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas",
+      "citacao": "A bolsa ou a fé, escolha rápido. Reflexo dourado a gente tem de sobra e a sua prece não vale nada neste beco.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld27EnxameTrogA",
+      "nome": "Enxame Trog",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-27/rt20-027-ameacas",
+      "citacao": "Ssshhh! Somos muitos e o ar é nosso. Respire fundo enquanto pode, criatura de luz.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld28LiriavelQui",
+      "nome": "Liriavel, Forma de Quimera",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-28/rt20-028-ameacas",
+      "citacao": "Relaxem, calouros: é recepção, não execução. Se sair fumaça demais, é porque eu gostei de vocês.",
+      "papel": "fala",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld33KluncBarbar",
+      "nome": "Klunc, o Bárbaro",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-ameacas",
+      "reporte": "Encontrei Klunc na ala de conflitos da Biblioteca dos Planos, arengando com uma estante e tentando quebrar a arma mais perigosa que visse pela frente. Ele não guarda tesouro e, quando cai, vira névoa e volta para o livro de onde saiu, o que ofende a conclusão de qualquer repórter. Tanna-Toh me explicou que o passado não muda. Klunc, ao que parece, também não.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fld33ProboPatrul",
+      "nome": "Probo",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-ameacas",
+      "reporte": "A Patrulha da Ordem Registrada em Terápolis não grita nem corre: caminha em passos iguais, com runas se acendendo na pedra clara como linha de formulário. Probo me explicou que a cidade não erra e que o elemento é que não se encaixa. Escrevi a reportagem sem uma vírgula fora do lugar. Nunca me senti tão avaliado.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "2BmrArallXxZUgPR",
+      "nome": "Minotauro Agiota",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "Dívida não é discussão, é prazo. Você tem até o fim da frase para lembrar onde está o pagamento.",
+      "reporte": "Um morador de Malpetrim me apontou o coletor do agiota da cidade: minotauro, roupa simples de morador e músculo exibido feito aviso de obra. Ele não precisa quebrar nada, só precisa ficar parado na porta até você se lembrar do pagamento. Apurei que a cobrança sai por bem ou por mal, e que o bem é mais barato.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "4G73juhBKoLBCKaD",
+      "nome": "Lacedon Lacerado",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "Só me sobrou um braço, e é o suficiente para trazer você para a água.",
+      "reporte": "Encontrei na maré baixa um tronco com braço e cabeça ainda se arrastando entre cracas e algas, movido por uma fome que não é dele. Não anda, não fala direito, mas chega. Apurei que a água salgada não o estraga, só o embeleza do jeito errado. Mantive distância e o caderno alto.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "NwYa6TWEc2vbjkZs",
+      "nome": "Canceronte Filhote",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "Filhote, sim. Só que a maré me obedece e você está no meu costão.",
+      "reporte": "Pescadores me levaram até um costão rochoso onde um caranguejo do tamanho de um portão se achava em casa. Casco azulado brilhando igual armadura, força destrutiva e nenhum senso de humor, mesmo sendo filhote. Apurei que a mãe não apareceu, e isso é a melhor notícia do dia.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "Og81NruQOj2Z0Huo",
+      "nome": "Seguidor de Nerites",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "A Voz das Marés fala baixo, então eu falo alto por ela. Dê um passo atrás e ninguém se machuca.",
+      "reporte": "Apuramos que a congregação da Velha Malpetrim tem guarda própria: elfos-do-mar de roupa simples, símbolo de Oceano no peito e lança na mão. Eles não cobram entrada, mas não deixam ninguém chegar perto da Voz das Marés sem a permissão de Nerites. Tentei explicar que era imprensa. A lança não entendeu.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ZLEu4zaPuBFhLFj7",
+      "nome": "Nerites",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "Oceano sumiu, mas o mar continua batendo na porta. Eu ainda escuto, e é por isso que eu fico.",
+      "reporte": "Nerites me recebeu no templo improvisado nas ruínas da Velha Malpetrim, de gibão de escamas e tridente apoiado na parede. Ela conta que seguiu um chamado vago até achar a Voz das Marés e tomou o achado como sinal, juntando outros elfos-do-mar em volta. Não duvidei. Fé de quem escuta o mar é argumento difícil de rebater.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ibK1Kdj9vZTj7q9N",
+      "nome": "Kobold Patrulheiro",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "Alarme! Alarme! Tem gente grande no meu mato e eu já lati para todo mundo!",
+      "reporte": "O primeiro aviso da tribo é uma criaturinha de meio metro latindo num idioma que parece xingamento. Ele é o alarme: patrulha os arredores, ataca de guerrilha e não sabe recuar em silêncio. Apurei que, se o kobold viu você, o covil inteiro já sabe. Aprendi isso correndo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "vSx6ZihEZ6Aw8OT8",
+      "nome": "Gali-Gali",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "Você vai comer isso? Vai? Posso segurar enquanto você pensa.",
+      "reporte": "Um bicho do tamanho de um ganso me encarou no beco com olhos ansiosos e gula honesta na face. Onívoro até o osso, ele come quase tudo e sobrevive onde a cidade esquece de varrer. Apurei que é praga, mas praga educada: espera você piscar. Não pisque.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "wcLwUURAQA1o8akm",
+      "nome": "Capanga de Deenar",
+      "pack": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "citacao": "Aqui não tem conversa, tem cobrança. Fala logo o que você deve e economiza o meu braço.",
+      "reporte": "Um estivador de Nova Malpetrim me indicou o músculo do agiota Deenar antes que eu perguntasse: roupa de superfície, trejeito de cais e lança sempre à mão. Ele cobra dívida e mantém a ordem nos negócios do chefe, o que na prática é a mesma frase dita duas vezes. Paguei minha conta da taverna na hora, por educação.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "JXiITgEfK6d7L7fw",
+      "nome": "Shatrur",
+      "pack": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
+      "citacao": "Eu não prometo vitória, prometo que ninguém fica sozinho no chão. Rosnado, comigo, que o resto a gente improvisa.",
+      "reporte": "Apuramos que o Rosnado coleciona mais derrotas que vitórias, mas Shatrur continua de pé na frente do bando, gritando até o último orc repetir. Um estudioso me jurou que ninguém tem notícias de Hurlaagh há anos e que o que aconteceu em Lamnor mudou o cálculo. Escrevi com cuidado: carisma assim derruba reino e derruba repórter.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "arEC9ghmprJ6VMhR",
+      "nome": "Orc do Rosnado",
+      "pack": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
+      "citacao": "Eu sou o primeiro a subir e o último a saber por quê. Ainda assim, eu subo.",
+      "reporte": "Os lacaios de Shatrur são muitos, mal armados e cheios de um propósito que tomaram emprestado. Um deles me contou que o grito do chefe firma a mão e faz o golpe render mais, e ele nem sabe explicar como. Apurei que sozinhos são fáceis e em bando viram problema de aritmética. E eu sou péssimo em aritmética.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "lmZnrFbOJLNpTflR",
+      "nome": "Soldado",
+      "pack": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
+      "citacao": "Formação firme. Se eu cair, o próximo fecha o vão, e é assim que a linha aguenta.",
+      "reporte": "Vi a linha do Exército do Reinado fechar o vão quando o camarada da frente caiu, e o passo seguinte veio mais firme, não mais lento. Apurei que a força deles não é individual: é disciplina, alabarda e brunea repetidas em fileira. Fui embora antes que precisassem de mim na formação, por gentileza de ambos os lados.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "sjv7gBGpUd8gTlXa",
+      "nome": "Guardião",
+      "pack": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
+      "citacao": "Passar por mim é fácil: é só me derrubar, e ninguém conseguiu fazer isso com pressa.",
+      "reporte": "Um guardião do Exército do Reinado me recebeu atrás de um escudo pesado, de meia armadura e paciência de pedra. Ele segura posição, e o resto da linha se apoia nisso como parede de verdade. Apurei que são os veteranos, os mais bem equipados, e justamente os que menos gostam de repórter curioso.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01AlceuND02",
+      "nome": "Alceu, o Alce Furioso",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Este pasto é meu. Você entrou, então corre, porque eu já comecei.",
+      "reporte": "O guia da região me avisou para não pisar no pasto nevado e eu pisei, porque repórter só aprende assim. O alce veio de chifres baixos, sem aviso, e eu descobri que territorialidade tem cascos. Apurei que ele não perdoa: teimoso, selvagem e dono absoluto do vale.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01CuboGl020",
+      "nome": "Cubo de Gelo",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Não tenho fome. Tenho frio, e o seu calor serve.",
+      "reporte": "Encontrei uma parede de gelo translúcida parada no meio do caminho, refletindo o mundo com carcaças congeladas e armas quebradas suspensas lá dentro. Não veio do Inferno: os teólogos dizem que se condensa em regiões gélidas feito tumor na realidade. Apurei que não negocia nem raciocina, só absorve calor. Saí com as mãos no bolso.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01IsvedN020",
+      "nome": "Isved, a Escalda",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Eu resolvo tudo nesta vila, e é exatamente esse o problema. Você parece competente, então já vai anotando: precisamos de ajuda.",
+      "reporte": "Isved me recebeu na Vila de Hallegat já escaldada, com uma lista de problemas e um pior chegando a cavalo. Ela domina a fúria metamórfica, conhece a tradição artusiana e carrega o que deveria ser dividido, porque ainda não achou quem aceite a tarefa. Apurei que a chefia pesa, e que ela sabe disso melhor do que gostaria.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01Lagann030",
+      "nome": "Lagann, o Troll Glacial",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "A fome vem, a fúria vem, e eu esqueço o resto. Você também vai esquecer, quando eu te abrir no gelo.",
+      "reporte": "Apuramos o ciclo do Carcaju Branco: mata, devora, se levanta e o gelo guarda tudo. Dizem que pó de Turlin ou mão de curandeiro cuidadosa revela o que ainda restou do enviado de Sammelen. Registro que eu só cheguei perto porque a luz do dia estava do meu lado.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01Makron070",
+      "nome": "Makrônanos, o Dissonante",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Não estou fora do tempo. É o tempo que está fora de mim. Diga o que veio buscar, porque eu já sei e já esqueci.",
+      "reporte": "Encontrei Makrônanos no chalé dourado, e o chalé é maior por dentro do que o mundo que fica na porta. A cada olhar, o rosto era outro, e minha pergunta voltou em dois sentidos invertidos. Saí com a sensação de que algo está errado com tudo. A Gazeta paga por sensação.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01Massim020",
+      "nome": "Sir Massimilliann de Sammelen",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Eu jurei jamais recuar diante do sobrenatural. Ninguém perguntou em que estado eu cumpriria isso. Fique onde está e verá o juramento funcionando.",
+      "reporte": "Encontrei o cavaleiro da corrente com espinhos cumprindo a promessa muito depois de a carne desistir. Apurei que começou escudeiro numa cruzada contra a praga de mortos no norte, vestiu a armadura do senhor morto e não recuou mais. Rigidez de princípios é bonita de longe. De perto, recomendo correr.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01MorsaND20",
+      "nome": "Morsa-das-Mortes",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Aqui quase nada vive, e o pouco que vive aprendeu a nadar fundo. Desça mais um pouco, respire a minha mordida, e o gelo não precisará fazer nada.",
+      "reporte": "Apuramos que a morsa das águas frias afia as presas na luz mágica da alvorada artusiana e que a mordida solta uma irradiação que embaralha a cabeça antes de o corpo entender a água. Vi as cicatrizes de perto, do convés, agradecendo aos deuses pelo convés. Registro que eu flutuei de medo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01Paradox02",
+      "nome": "Paradoxo (Construto)",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Já fui promessa de um anjo e já fui chama com punho. Saia do chão do chalé dourado e eu te mostro o que uma mão que pensa pode criar.",
+      "reporte": "Encontrei o Paradoxo flutuando em chamas azuis a serviço do anjo, e não recomendo ficar no chalé dourado quando ele decide criar vida. Apurei que existe saída mais barata: cumprir a missão do dono. A outra é vencer a lâmina e ficar com um ferro tão estranho que ninguém acreditará no meu relato.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv01Passaros1",
+      "nome": "Os Pássaros",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Não estamos fora de época. Você é que está fora da nossa. Escute o bando e descubra para onde ele aponta o canto.",
+      "reporte": "Registro que pareciam rouxinóis comuns até o bando se abrir e passar por nós sem desviar o bico. Não era tempo de migração e eram muitos mais do que qualquer bando honesto seria. O canto vinha quebrado, em pedaços, um murmúrio de velório. Eu conheço as histórias das aves que levam alma ao céu.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv02Elegas030",
+      "nome": "Elegast",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Meu rebanho é pequeno e minha teimosia é grande. Aprendi magia com quem nunca escreveu nada e agora vou usá-la contra quem só sabe ler.",
+      "reporte": "Apuramos que a pastora de cabras de cara moça já viu passar muitas gerações, e que o que ela sabe veio de boca em boca, de camponês para camponês. Encontrei-a entre os rebeldes, das poucas com dom de conjurar, e ela contou que achou um ritual antigo para encarar mago de igual para igual. Anotei de mão trêmula e ela riu.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv02Gargul050",
+      "nome": "Gárgula Infernal",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Estátua é o que você vê. Reze para continuar vendo. Quando eu me mexer, será tarde, e serão cem vozes dizendo isso ao mesmo tempo.",
+      "reporte": "Passei um bom tempo elogiando a estatuária de uma sacada antes de a pedra abrir a asa, e a Gazeta não cobriu o vexame. Apurei que a gárgula foi erguida por ritual maléfico e habitada por demônios que o feiticeiro Zort-Wert trouxe de onde ninguém devia trazer nada. São muitos dentro de um só, e todos riram de mim.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv02ZortWt050",
+      "nome": "Zort-Wert",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Meus soldados rezam por mim e meus magos me temem, nessa ordem. Você invadiu a torre do dragão e achou que a parte difícil era o dragão.",
+      "reporte": "Encontrei Zort-Wert nas antigas torres do vermelho Zamir, e ele me recebeu como quem abre um mapa de campanha. Há duas histórias para a origem dele, uma ordem de magos aprisionada ou uma seita que traiu o general abissal, e ele não corrige nenhuma. Método de mago com disciplina de soldado é péssimo para quem escreve.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Besour020",
+      "nome": "Besouro de Fogo",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "A luz nos meus ovos é a única coisa bonita que você verá nesta mata. Depois dela, só a chama que eu cuspo na sua cara.",
+      "reporte": "Apuramos que na província a família Prieno cria esses besouros de glândula luminosa para tirar seda, o que explica o preço do tecido e o cheiro do galpão. Encontrei um solto, maior que um lobo, cuspindo fogo em noite sem lua. Registro que nem a família Prieno quis comentar o prejuízo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03DomUmb060",
+      "nome": "Dom Úmbrio Medius IV",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Nenhum sangue azul será derramado hoje, nem nenhum outro. Sente-se, assine, e eu não preciso chamar o que mora no meu florete.",
+      "reporte": "Encontrei o mediador em traje mortiço, andando por rua úmida como quem já sabe onde estão os dutos e as saídas. Apurei que a família dele encerra pendenga entre casas nobres sem derramar sangue e que o florete do clã guarda um kraken grande demais para caber em conversa. Ele ofereceu chá. Aceitei e não bebi.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Falang080",
+      "nome": "Falange Espectral",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Você contou soldados. Não somos soldados, somos a fileira. Acerte o chão e talvez leve alguns de nós junto com você.",
+      "reporte": "Achei que fossem esqueletos e zumbis marchando em ordem e escrevi meia lauda antes de eles chegarem perto. Não são soldados, são espectros, e batem em fileira como um corpo só com muitas lanças. Registro que meus passos para trás foram os mais bem organizados da minha carreira.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Harpia010",
+      "nome": "Harpia (Só Aventuras)",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Não vim pelo navio. Vim pelo barulho que vocês fazem. Grite mais alto, porque gritos me ajudam a encontrar o pescoço.",
+      "reporte": "Apuramos que as harpias da costa de Ghanor atacam navio e viajante, e que o guincho serve tanto para assustar quanto para chamar as outras. Encontrei o bando voando baixo, quase raspando o mastro, e depois simplesmente desviando de nós, o que é pior do que atacar. O céu ficou negro e eu fiquei branco.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03LinhoC010",
+      "nome": "Linho Carnívoro",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Fique quieto. O pólen já está no ar e meu talo sentiu seu passo. Você só não sabe ainda em que parte de mim vai caber.",
+      "reporte": "Passei por uma lavoura de Zibrene que se mexia sem vento, e a família Falsteri explicou, sem pressa, que aquele linho vira o cendálio, tecido fino e durável. Apurei que o pólen atordoa antes de a boca chegar, o que é uma gentileza dos deuses. Registro que tecido fino tem preço e parte dele se paga em dedos.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Pelot0300",
+      "nome": "Pelotão (Só Aventuras)",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Não somos heróis, somos a turma do sargento. Formação fechada, passo igual, e a sua vez chega em ordem.",
+      "reporte": "Apuramos que pelotão é formação organizada de servos ou mercenários, desses que viram rotina para herói calejado e pesadelo para grupo de cabelo ainda molhado. Encontrei um fechado em quadrado, marchando como quem já perdeu o medo da gente. Fiquei com a impressão de que eles ganham por mês e eu ganho por lauda.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Quimer080",
+      "nome": "Quimera (Liga da Fênix)",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Uma cabeça já decidiu te comer. As outras duas discutem como. Decida rápido, porque a discussão é curta.",
+      "reporte": "Encontrei a quimera servindo a Liga da Fênix, e ela obedece como cão, o que é o detalhe mais assustador. Três cabeças com ideia própria, corpo de táurico e asas de abutre: a fonte que me vendeu a informação chamou de anjo sombrio. Registro do chão, que é o meu lugar.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Serpe0080",
+      "nome": "Serpe Anciã de Duas Cabeças",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Uma cabeça morde, a outra pensa, e as duas concordam numa coisa só: você não passa.",
+      "reporte": "Apuramos que a serpe anciã caça sozinha ou liderando bando de serpe comum em cima de caravana e embarcação. Encontrei uma no caminho, e a única razão de eu estar escrevendo é que ela escolheu a carroça e não o escriba. As duas cabeças agem como duas criaturas de mau humor, e o veneno é coisa que santo não resolve.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Turba0200",
+      "nome": "Turba (Só Aventuras)",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Eu não sei quem você é, e metade de nós também não. Mas a gente combinou de te odiar até o sol nascer.",
+      "reporte": "Apuramos que turba é grupo improvisado de aldeão bêbado com tocha e ancinho, fraco sozinho e horroroso em quantidade. Encontrei uma formada na praça e não havia chefe, havia pressa. Registro que a coragem deles dura até alguém se lembrar do preço da cerveja.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "ghaAv03Verme1800",
+      "nome": "Verme da Areia (Só Aventuras)",
+      "pack": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "citacao": "Não me procure. Pare de andar, pare de respirar fundo, pare de existir devagar. A areia já contou onde você está.",
+      "reporte": "Apuramos que caravana descuidada não some por assalto, some por digestão, e que o verme percebe vibração de longe. Encontrei só o rastro, uma ondulação de areia do tamanho de um celeiro, e o condutor me puxou pela gola. As lendas dizem que quem ele engole não envelhece. Eu prefiro envelhecer.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld021CicatrizKe",
+      "nome": "Cicatriz de Keenn",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
+      "reporte": "Apuramos que na entrada da cripta os bárbaros de Keenn não são mercenários, são ritualistas desesperados, e essa diferença já me custou um chapéu. Vi uma cicatriz erguer a espada e vi também a hesitação quando alguém falou dos preceitos do deus. Registro para quem for tentar: prece sai mais barato que aço.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fld021GorloggRan",
+      "nome": "Gorlogg do Rancor",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
+      "reporte": "Encontrei três gorloggs e notei que a matilha não era a de sempre, com diferenças que só adestrador ou gente do mato confirmaria. O que apurei é que o rancor do deus ao morrer entrou neles: perderam os olhos e continuaram percebendo, e odiando. Eles não me viram. Eu senti que fui visto.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fld021GuardiaoCi",
+      "nome": "Guardião das Cinzas",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
+      "reporte": "No meio de um salão de congelados, um guardião de cota reforçada se ergueu com maça e escudo pesado e veio sem pressa nenhuma. Apurei, ouvindo quem entende de religião, que esses guardas perderam a fé aos poucos e foram obrigados a ficar. Registro que juramento não morre junto com o soldado.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fld021ProtetorFu",
+      "nome": "Protetor Fullgori",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
+      "reporte": "O protetor que encontramos não era mais anjo de nada: era fé sem dono, com braço de lança e um brilho doente na carcaça. Apurei que a forma dele acompanha como corre o ritual, e a ideia é sempre a mesma, punir. Ele passou por dois de nós para ir atrás do sujeito com símbolo sagrado no peito. Virou péssimo adorno.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fld021ProtetorKe",
+      "nome": "Protetor de Keenn",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
+      "reporte": "Encontrei um celestial caído na cripta, deteriorado e ainda de pé, com lança de mitral na mão. Ele avisou que eu não devia estar ali e admitiu, sem piscar, que ele também não devia. Apurei depois que era um protetor, dos que o próprio deus selou. Aço resolveu, como ele queria.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fld022AvatarProm",
+      "nome": "Avatar da Promessa",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-ameacas",
+      "citacao": "Não julgarei sua alma. Julgarei o aço que você carrega. Largue o ferro e o brilho passa rápido.",
+      "reporte": "O Avatar da Promessa apareceu dourado e sem rosto, e a melhor descrição continua sendo a da fonte em Promessa de Cinzas: nem anjo, nem demônio, o brilho de uma fé esquecida que quer lembrar. Ele ignorou os conjuradores e foi direto no sujeito de armadura mais bonita. Ao se desfazer, largou uma estilha de cristal dourado.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld022SlarkFullg",
+      "nome": "Slark Fullgori",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-ameacas",
+      "citacao": "Não temos fome, temos obrigação. Enquanto a porta estiver aberta, sempre haverá mais de nós do que de você.",
+      "reporte": "Apurei que os slarks fullgori não chegam por vontade, chegam por oferenda esquecida, e que o portal não fecha enquanto a Miriane não for detida. A fonte em Promessa de Cinzas descreve bem: alto, magro, pele úmida, olho vazio. Não falam nem rugem. Ao morrer, desfazem em estilha de cristal dourado.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld022SlarkMedio",
+      "nome": "Slark",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-ameacas",
+      "citacao": "Eu lembro de uma porta, de uma escada e de um nome. Não pergunte o nome, senão eu lembro de mais coisa e fico pior.",
+      "reporte": "Apuramos que nas Minas de Pedrassol eles vêm em patrulha e em emboscada, e que no corredor ruim sai mais bando a cada instante de demora. Encontrei um parado a três passos, alto, magro, pele molhada, olhando como coisa que lembra ter sido gente e detesta lembrar. Não rugiu. Só avançou.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld023AcolPurist",
+      "nome": "Acólito da Pureza Divina",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "citacao": "Não é crueldade, é limpeza. Arsenal não sussurra, ele ordena. Ajoelhe, que a minha bênção ainda tem paciência.",
+      "reporte": "Apuramos que o acólito da célula purista de Izmorra é quem segura a tropa de pé, benzendo e fechando ferida dos cultistas antes de entrar na briga. Encontrei os símbolos sagrados e o estoque de poções guardados de um jeito que dá medo de tocar. Ele só pegou o martelo quando metade dos seus caiu.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld023CarvEnfraq",
+      "nome": "Carvarel Enfraquecido",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "citacao": "Para vocês, impuros, eu sou castigo. Para os escolhidos, eu sou sinal. Em qualquer versão, eu sou o machado.",
+      "reporte": "Apuramos que os carvareis enfraquecidos formam os guardiões abissais, cabeça de bode sobre corpo peludo, soldado da matança, sem plano e sem freio. Encontrei dois deles e um bradou que era punição divina para nós e sinal dos deuses para eles. Depois da luta recolhi o machado cruel e vi que a doutrina não dava troco.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld023CarvFullgo",
+      "nome": "Carvarel fullgori",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "citacao": "Não pergunte meu nome, eu gastei ele. Resta o machado e a ordem de rosnar.",
+      "reporte": "O carvarel da porta profanada já não falava, só rosnava, e a luz doente levou o que sobrava de razão. Apurei com a fonte em Promessa de Cinzas que eles viraram cão de guarda dos fanáticos puristas. Lá também está escrito que demônio é ser divino, feito pelo lado cruel dos deuses. Não conforta nem um pouco.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld023CultPurist",
+      "nome": "Cultista da Pureza Divina",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "citacao": "Antes de vocês chegarem, a cidade já sabia quem presta e quem não presta. Eu só estou aqui para manter a ordem.",
+      "reporte": "Apuramos que o cultista raso é soldado da causa, iludido com a ideia de um dever maior que ele mesmo, e que na doutrina velha de Izmorra o diferente já era caçado. Encontrei a célula de brunea e martelo, e não havia dúvida em rosto nenhum, o que é pior que ódio. A fé deles cabe num martelo.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld023EspiPurist",
+      "nome": "Espião Purista",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "citacao": "Eu era o vizinho simpático que te deu a direção. Ainda sou. Só estou esperando você olhar para o outro lado.",
+      "reporte": "Apuramos que o espião purista se veste de morador de Izmorra e passa o dia colado nos heróis, oferecendo informação e direção enquanto escuta o resto. Pode ter sido abordado nas investigações e ninguém desconfiou, porque é para isso que serve disfarce bom. Encontrei o estojo, as peçonhas e a gazua.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld023IdoloFullg",
+      "nome": "Ídolo Fullgori",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "citacao": "Arsenal quer conquistar, Valkaria quer subir, e eu quero acertar a conta. Ajoelhe, e a conta fica só na sua cabeça.",
+      "reporte": "Do altar partido se ergueu a abominação, pedra viva com carne sacrificada no meio, e não era estátua de devoção, era arma de execução. Apurei que cada parte do ritual purista que dá certo arranca uma habilidade dela, como quem desarma uma máquina. Ficaram as estilhas de cristal e ninguém sabe o que fazer com elas.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld24CriancaSolo",
+      "nome": "Criança do Solo Mudo",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-ameacas",
+      "citacao": "A gente brinca de esconde e você procura. A diferença é que a gente não cansa e você não acha ninguém.",
+      "reporte": "Encontrei as crianças do solo mudo em enxame, pequenas e pálidas, com aquele jeito de amaldiçoada porém fofinha que a fonte da edição admitiu sem vergonha. Elas rodeiam e somem quando se cansam da gente, deixando estilhas de cristal dourado no chão. Apurei que fogo resolve. Registro isso de longe e sem culpa.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "fld24EmissariaDe",
+      "nome": "Emissária Deturpada",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-ameacas",
+      "reporte": "Apuramos que a Emissária Deturpada não ataca, não ergue a mão, e mesmo assim é o centro do pesadelo: enquanto ela existir, o resto continua se levantando. Encontrei-a na câmara central, flutuando com a maior calma do mundo, dizendo que a vida é impura e que o Fullgor é parto sem fim. Bati por dever de ofício.",
+      "papel": "reporte",
+      "lastro": "preservado"
+    },
+    {
+      "id": "fld24ZumbisFullg",
+      "nome": "Zumbis Fullgori",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-ameacas",
+      "citacao": "Não me mate. Já me mataram e olha no que deu. Levanta logo, que eu preciso de companhia nesta fila.",
+      "reporte": "Apuramos que os zumbis fullgori são cadáveres vítimas da praga e que voltam enquanto a Emissária estiver de pé, sempre aos pares por pessoa. Encontrei a câmara central com os oito se erguendo, e cada um que caía dava lugar a outro. A boa notícia é que luz não os machuca e trevas sim. Ninguém tinha trevas no bolso.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "wq4iUjeRMtwZ8To4",
+      "nome": "O Primeiro Devorador",
+      "pack": "packs/Ameacas_T20",
+      "citacao": "Não caço por fome. Eu apago por dever: onde eu passo, fica o silêncio que os deuses pediram.",
+      "reporte": "Vi o rastro de longe e não me aproximei. O chão ficou mudo, os bichos pararam de cantar e o vento desistiu no meio do caminho. Registro que não é uma criatura, é um veredito em movimento, e que esta edição só existe porque ainda há reinos para contar a história.",
+      "papel": "fala+reporte",
+      "lastro": "descricao_do_verbete"
+    }
+  ]
+}

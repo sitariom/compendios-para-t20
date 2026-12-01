@@ -169,28 +169,32 @@ function checkItemClassification(material, packName, item) {
  * ------------------------------------------------------------------ */
 
 const BIO_MARKERS = [
-  { needle: 'border-left:5px solid #800000', label: 'blockquote da criatura (#800000)' },
-  { needle: 'border-left:5px solid #006400', label: 'blockquote do observador (#006400)' },
+  { needle: 'border-left:5px solid #800000', label: 'blockquote da fala do personagem (#800000)' },
+  { needle: 'border-left:5px solid #006400', label: 'blockquote do reporte de campo (#006400)' },
   { needle: 'font-family:Arial', label: 'parágrafo descritivo Arial' },
   { needle: 'Fonte:', label: 'rodapé Fonte:' }
 ];
 
-function checkBiography(material, actor, extraction = null) {
-  if (actor.type !== 'npc') return;
-  const bio = String(actor.system?.detalhes?.biography?.value || '');
-  for (const marker of BIO_MARKERS) {
-    ok();
-    if (!bio.includes(marker.needle)) {
-      fail(material, `ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
-    }
-  }
-  if (!extraction) return;
+/** Assinatura canônica do observador (change `2026-12-01-canonical-biography-grunk-field-report`). */
+const SIGN_OBSERVADOR = 'Grunk Ferroforja, Goblin Escriba';
+const VOZES_DATA_FILE = path.join(ROOT_DIR, 'scripts', 'data', 'biografias-voz-e-reporte.json');
 
-  // Gate B2 — citação VERBATIM da fonte e atribuição honesta.
-  // Cobre o caso real: biografias com citação inventada atribuída a uma persona
-  // que não existe no material de origem.
-  const pdf = pdfNormalizado(material);
-  const blocos = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
+/** `_id` → verbete autoral registrado (fala do personagem sem lastro verbatim no PDF). */
+const vozesAutorais = (() => {
+  const map = new Map();
+  try {
+    const raw = JSON.parse(fs.readFileSync(VOZES_DATA_FILE, 'utf8'));
+    for (const v of raw.verbetes || []) {
+      if (v && v.id) map.set(v.id, v);
+    }
+  } catch {
+    /* arquivo ausente: o gate segue exigindo verbatim */
+  }
+  return map;
+})();
+
+function blocosDeBiografia(bio) {
+  return [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
     // Estrutura canônica: "texto"<br /><span>— Autor</span>
     const partes = m[1].split(/<br\s*\/?>/i);
     const corpo = (partes[0] || '')
@@ -201,20 +205,65 @@ function checkBiography(material, actor, extraction = null) {
     const autor = String(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
     return { corpo, autor };
   });
+}
 
-  for (const bloco of blocos) {
+/**
+ * Regras puras do contrato de duas vozes (testáveis por `scripts/test-biography-contract.js`).
+ * @returns {string[]} lista de erros; vazia quando a biografia está conforme.
+ */
+function errosDeVozes(bio, nomeAtor) {
+  const erros = [];
+  const [fala, reporte] = blocosDeBiografia(String(bio || ''));
+
+  if (!fala) erros.push('biografia sem a blockquote da fala do personagem (#800000)');
+  else if (norm(fala.autor) !== norm(nomeAtor)) {
+    erros.push(`fala do personagem assinada por "${fala.autor}" — a assinatura deve ser o próprio nome do ator: "${nomeAtor}"`);
+  }
+
+  if (!reporte) {
+    erros.push('biografia sem a blockquote do reporte de campo de Grunk (#006400)');
+    return erros;
+  }
+  if (norm(reporte.autor) !== norm(SIGN_OBSERVADOR)) {
+    erros.push(`reporte de campo assinado por "${reporte.autor}" — a assinatura canônica é "${SIGN_OBSERVADOR}"`);
+  }
+  if (!reporte.corpo || reporte.corpo.length < 80) {
+    erros.push('reporte de campo de Grunk ausente ou insuficiente (mínimo 80 caracteres)');
+  }
+  if (/[—–]/.test(reporte.corpo)) {
+    erros.push('reporte de campo não pode conter travessão — a assinatura é uma só, no fim do bloco');
+  }
+  return erros;
+}
+
+function checkBiography(material, actor, extraction = null) {
+  if (actor.type !== 'npc') return;
+  const bio = String(actor.system?.detalhes?.biography?.value || '');
+  for (const marker of BIO_MARKERS) {
     ok();
-    if (bloco.corpo && !pdf.includes(normDoc(bloco.corpo))) {
-      fail(material, `ator ${actor.name}`, `citação de biografia não é verbatim do PDF: "${bloco.corpo.slice(0, 70)}…"`);
+    if (!bio.includes(marker.needle)) {
+      fail(material, `ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
     }
-    ok();
-    if (!autorAutorizado(bloco.autor, pdf)) {
-      fail(
-        material,
-        `ator ${actor.name}`,
-        `atribuição de citação sem lastro no material: "${bloco.autor}" — use um personagem que exista na fonte, a própria publicação ou a ficha canônica`
-      );
-    }
+  }
+
+  // Gate B1 — contrato de duas vozes: fala do personagem + reporte de campo de Grunk.
+  const errosVozes = errosDeVozes(bio, actor.name);
+  ok();
+  for (const erro of errosVozes) fail(material, `ator ${actor.name}`, erro);
+
+  const fala = blocosDeBiografia(bio)[0];
+  if (!extraction || !fala) return;
+
+  // Gate B2 — a fala do personagem é a citação: verbatim do PDF, ou autoral registrada.
+  const pdf = pdfNormalizado(material);
+  const autoral = vozesAutorais.get(actor._id);
+  ok();
+  if (!autoral?.citacao && fala.corpo && !pdf.includes(normDoc(fala.corpo))) {
+    fail(
+      material,
+      `ator ${actor.name}`,
+      `citação de biografia não é verbatim do PDF e não está registrada em scripts/data/biografias-voz-e-reporte.json: "${fala.corpo.slice(0, 70)}…"`
+    );
   }
 }
 
@@ -238,20 +287,6 @@ function pdfNormalizado(materialId) {
   const normalizado = normDoc(texto);
   pdfCache.set(materialId, normalizado);
   return normalizado;
-}
-
-const AUTORES_DE_FONTE = [/^a lenda de ghanor\b/, /^ficha canonica\b/, /^a voz das mares\b/, /^colecao arton\b/];
-
-/** Atribuição aceitável: personagem/ser que aparece na fonte, ou a própria publicação. */
-function autorAutorizado(autor, pdf) {
-  const base = String(autor || '')
-    .replace(/,\s*pp?\.\s*[\d\s-]+$/i, '')
-    .replace(/,\s*\d{4}$/, '')
-    .trim();
-  if (!base) return false;
-  const baseNorm = normDoc(base);
-  if (AUTORES_DE_FONTE.some((re) => re.test(baseNorm))) return true;
-  return pdf.includes(baseNorm);
 }
 
 /**
@@ -510,4 +545,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { validateMaterial, parseStatblock, findStatblock };
+module.exports = { validateMaterial, parseStatblock, findStatblock, blocosDeBiografia, errosDeVozes, SIGN_OBSERVADOR };

@@ -20,6 +20,7 @@
 const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
 const path = require('path');
+const { errosDeVozes } = require('./validate-spec-conformance');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const ED021_PACKS_DIR = path.join(
@@ -310,13 +311,11 @@ async function validateThreats() {
     assert(!String(tokenSrc || '').includes('mystery-man'), `Token de ${exp.name} não é placeholder`);
     assert(a.prototypeToken?.width === exp.tokenDim && a.prototypeToken?.height === exp.tokenDim, `Token de ${exp.name} é ${exp.tokenDim}x${exp.tokenDim}`);
 
-    // Biografia canônica: citação do PDF + observador com lastro
+    // Biografia canônica: voz do próprio personagem + reporte de campo de Grunk
     const bio = String(sys.detalhes?.biography?.value || '');
-    assert(bio.includes('<blockquote'), `Biografia de ${exp.name} usa blockquote canônico`);
-    assert(/— Revista Tormenta 20 #21 \(RT20-021\), p\. \d+/.test(bio) || /— (Protetor de Keenn|Thalgrimm|Arsenal)/.test(bio),
-      `Biografia de ${exp.name} atribui o observador a personagem do material ou "RT20-021, p. N"`);
+    const errosVozes = errosDeVozes(bio, String(a.name));
+    assert(errosVozes.length === 0, `Biografia de ${exp.name}: ${errosVozes.join(' | ')}`);
     assert(/Fonte: Fúlgor dos Deuses — Edição 21 \(RT20-021\), p\. \d+/.test(bio), `Biografia de ${exp.name} traz rodapé de fonte com página`);
-    assert(!/Grunk/i.test(bio), `Biografia de ${exp.name} não usa persona inventada (Grunk Ferroforja)`);
 
     // Nenhum selo de layout "ND N" dentro do texto de habilidade
     for (const it of items) {

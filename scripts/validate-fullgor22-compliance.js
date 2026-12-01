@@ -20,6 +20,7 @@
 const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
 const path = require('path');
+const { errosDeVozes } = require('./validate-spec-conformance');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const ED22_PACKS_DIR = path.join(
@@ -348,7 +349,8 @@ async function validateThreats() {
     assert(bio.includes('font-family:Arial'), `Biografia de "${doc.name}" tem o parágrafo descritivo Arial`);
     assert(bio.includes('Fonte:'), `Biografia de "${doc.name}" tem o rodapé "Fonte:" com página`);
     assert(/p\.\s?\d/.test(bio), `Biografia de "${doc.name}" cita a página de origem`);
-    assert(!bio.includes('Grunk Ferroforja'), `Biografia de "${doc.name}" não usa persona inventada`);
+    const errosVozes = errosDeVozes(bio, String(doc.name));
+    assert(errosVozes.length === 0, `Biografia de "${doc.name}": ${errosVozes.join(' | ')}`);
   }
 
   // --- Perigos complexos ---

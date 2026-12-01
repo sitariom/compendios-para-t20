@@ -45,6 +45,8 @@
     "audit:churn": "node scripts/audit-pack-churn.js",
     "diff:pack": "node scripts/diff-pack-content.js",
     "biography:normalize": "node scripts/normalize-biographies-from-pdf.js",
+    "biography:grunk": "node scripts/normalize-biography-grunk.js",
+    "test:biography": "node --test scripts/test-biography-contract.js",
     "inject:fullgor21": "node scripts/inject-fullgor21.js",
     "validate:fullgor21": "node scripts/validate-fullgor21-compliance.js",
     "inject:fullgor22": "node scripts/inject-fullgor22.js",

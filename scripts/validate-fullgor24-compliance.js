@@ -23,6 +23,7 @@
 const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
 const path = require('path');
+const { errosDeVozes } = require('./validate-spec-conformance');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const ED24_PACKS_DIR = path.join(
@@ -509,17 +510,13 @@ async function validateThreats() {
     ]) {
       assert(bio.includes(marker.needle), `Biografia de "${entry.doc.name}": falta ${marker.label}`);
     }
-    const quotes = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map(m => {
-      const parts = m[1].split(/<br\s*\/?>/i);
-      return plain(parts[0]).replace(/^["“”\s]+|["“”\s]+$/g, '');
-    });
+    const quotes = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)];
     assert(quotes.length === 2, `Biografia de "${entry.doc.name}" tem exatamente 2 citações (obtido: ${quotes.length})`);
-    for (const quote of quotes) {
-      assert(quote.length > 0, `Biografia de "${entry.doc.name}": citação não vazia`);
-      assert(digestHas(quote), `Citação verbatim do digesto em "${entry.doc.name}": "${quote.slice(0, 70)}..."`);
-    }
-    // Nenhuma persona inventada: a atribuição precisa citar a publicação da edição.
-    assert(/RT20-024/.test(bio), `Biografia de "${entry.doc.name}" atribui a RT20-024 com lastro`);
+    // Contrato de duas vozes: fala do personagem (verbatim ou autoral registrada) + reporte de Grunk.
+    const errosVozes = errosDeVozes(bio, String(entry.doc.name));
+    assert(errosVozes.length === 0, `Biografia de "${entry.doc.name}": ${errosVozes.join(' | ')}`);
+    // A fonte documental continua no rodapé da edição.
+    assert(/Fonte: .*RT20-024/.test(bio), `Biografia de "${entry.doc.name}" cita a fonte RT20-024 no rodapé`);
   }
 
   assert(tokenFileCount() >= 100, `Acervo 2-Minute Tabletop presente em assets/tokens/ (obtido: ${tokenFileCount()} arquivos)`);

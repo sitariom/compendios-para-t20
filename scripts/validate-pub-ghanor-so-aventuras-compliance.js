@@ -4,6 +4,7 @@
  */
 
 const path = require('path');
+const { errosDeVozes } = require('./validate-spec-conformance');
 const { ClassicLevel } = require('classic-level');
 const { isVerifiedIconPath } = require('./icon-resolver');
 const { isCanonicalSpell } = require('./spell-library');
@@ -66,21 +67,12 @@ async function run() {
           assert(!/CD\s*\d/i.test(String(sub.system?.description?.value || '')), `${doc.name} -> ${sub.name} descrição sem CD (a CD é do ator)`);
         }
       }
-      // Biografia canônica (dupla citação + rodapé Fonte) com atribuição honesta:
-      // nenhuma persona que não exista no material pode assinar a citação.
+      // Biografia canônica: voz do próprio personagem + reporte de campo de Grunk
+      // (change `2026-12-01-canonical-biography-grunk-field-report`).
       const bio = String(doc.system?.detalhes?.biography?.value || '');
       assert(bio.includes('#800000') && bio.includes('#006400') && bio.includes('Arial') && bio.includes('Fonte:'), `${doc.name} biografia canônica (dupla citação + Fonte)`);
-      const autoreBio = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
-        const partes = m[1].split(/<br\s*\/?>/i);
-        return String(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
-      });
-      for (const autor of autoreBio) {
-        const base = autor.replace(/,\s*pp?\.\s*[\d\s-]+$/i, '').trim();
-        assert(
-          /^A Lenda de Ghanor/.test(base) || /^Ficha canônica/.test(base) || /^Zort-Wert$/.test(base) || /^Elegast$/.test(base),
-          `${doc.name} atribuição de citação com lastro no material (recebido "${autor}")`
-        );
-      }
+      const errosVozes = errosDeVozes(bio, String(doc.name));
+      assert(errosVozes.length === 0, `${doc.name}: ${errosVozes.join(' | ')}`);
       // CD de conjuração: o PDF declara CD para Elegast (19) e Zort-Wert (22) na linha
       // "Magias ... (CD nn". As demais CDs cobrem habilidades do statblock e são
       // auditadas por validate-threat-sheet-fidelity.
