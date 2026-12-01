@@ -1,0 +1,239 @@
+{
+  "material_id": "RT20-024",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.6.0",
+    "confirmedDialog": false,
+    "versionAfter": "2.6.0",
+    "notifications": [
+      {
+        "msg": "PACKAGE.AlreadyUpdated",
+        "type": "info"
+      }
+    ],
+    "notifText": "Compêndios para T20 is already up to date.\n\nAdmin authentication successful"
+  },
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.6.0",
+    "packsCount": 126,
+    "packFoldersCount": 36
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-01T03:50:42.823Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "checks": [
+    {
+      "id": "actor:rt20-024:fld24AntesQuedaA",
+      "nome": "Antes da Queda (Teste Estendido)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24AntesQuedaA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24ConcilioMae",
+      "nome": "Concílio das Mães (Desafio Social)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24ConcilioMae.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24CriancaSolo",
+      "nome": "Criança do Solo Mudo",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24CriancaSolo.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24EmissariaDe",
+      "nome": "Emissária Deturpada",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24EmissariaDe.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24InfanciaPro",
+      "nome": "Infância Profanada (Combate em Massa)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24InfanciaPro.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24PerfumePeri",
+      "nome": "Perfume e Perigo (Teste Estendido da Jornada)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24PerfumePeri.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24TresVirtude",
+      "nome": "As Três Virtudes de Lena (Provação do Portão)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24TresVirtude.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24TuneisVidaA",
+      "nome": "Túneis da Vida Ardente (Perigo Complexo)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24TuneisVidaA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "actor:rt20-024:fld24ZumbisFullg",
+      "nome": "Zumbis Fullgori",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24ZumbisFullg.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "journalentry:rt20-024:fld24DiarioJardi",
+      "nome": "Fúlgor dos Deuses — Edição 24: O Jardim e o Tumor",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\JournalEntry_fld24DiarioJardi.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "rolltable:rt20-024:fld24TabCuraAgrA",
+      "nome": "Cura Agressiva (1d4) — Edição 24",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\RollTable_fld24TabCuraAgrA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "macro:rt20-024:fld24MacroJardim",
+      "nome": "O Jardim e o Tumor — Contadores & Tabelas (Edição 24)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Macro_fld24MacroJardim.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "item:rt20-024:fld24GracaFlorLu",
+      "nome": "Graça da Flor-Luz",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Item_fld24GracaFlorLu.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "XNTKAO8E22p8Rcvg",
+      "nome": "Prantos Desesperantes (Criança do Solo Mudo)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Item_XNTKAO8E22p8Rcvg.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "60gLSYP0B2WSTfjU",
+      "nome": "Chuva de Lágrimas (Emissária Deturpada)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Item_60gLSYP0B2WSTfjU.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    },
+    {
+      "id": "9829lOdvLa4phy5V",
+      "nome": "Detonação Regenerativa (Zumbis Fullgori)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Item_9829lOdvLa4phy5V.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true
+    }
+  ]
+}

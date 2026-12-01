@@ -1,6 +1,6 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-11-30T20:33:40.806Z`
+> Atualizado em: `2026-12-01T04:07:07.682Z`
 
 ## Resumo Executivo
 - **Total de Artefatos nos Compêndios:** 6241 (**446** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
@@ -23,10 +23,10 @@
 | `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
 | `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | 27 | 16 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 15 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `RT20-021` | Fúlgor dos Deuses — Edição 21 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 21 | 7 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `RT20-022` | Fúlgor dos Deuses — Edição 22 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 22 | 5 | 1 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `RT20-023` | Fúlgor dos Deuses — Edição 23 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 23 | 8 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `RT20-024` | Fúlgor dos Deuses — Edição 24 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 24 | 9 | 6 | 0 | 1 | 4 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `RT20-021` | Fúlgor dos Deuses — Edição 21 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 21 | 7 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-022` | Fúlgor dos Deuses — Edição 22 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 22 | 5 | 1 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-023` | Fúlgor dos Deuses — Edição 23 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 23 | 8 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-024` | Fúlgor dos Deuses — Edição 24 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 24 | 9 | 6 | 0 | 1 | 4 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 7 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-026` | Fúlgor dos Deuses — Edição 26: Forja da Vingança | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 26 | 6 | 17 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-027` | Fúlgor dos Deuses — Edição 27: Dia e Noite | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 27 | 6 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
