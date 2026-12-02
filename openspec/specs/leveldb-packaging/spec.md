@@ -14,14 +14,8 @@ All compendium packs declared in `module.json` — both the 6 legacy root packs 
 - **THEN** every root document key starts with the pack's designated namespace
 - **AND** contains exactly one unique 16-character alphanumeric identifier
 
-### Requirement: Embedded Subdocument Storage Hierarchy
-Subdocuments belonging to actors, items, journals, and tables SHALL be stored under dedicated composite keys reflecting their document parentage:
-- Items in Actors: `!actors.items!${actorId}.${itemId}`
-- Effects in Embedded Items: `!actors.items.effects!${actorId}.${itemId}.${effectId}`
-- Effects on Actors: `!actors.effects!${actorId}.${effectId}`
-- Effects on Items: `!items.effects!${itemId}.${effectId}`
-- Pages in Journals: `!journal.pages!${journalId}.${pageId}`
-- Results in Tables: `!tables.results!${tableId}.${resultId}`
+### Requirement: Embedded Subdocument Keys for Actors and Items
+Subdocuments of actors and items SHALL be stored under dedicated composite keys reflecting their document parentage: `!actors.items!${actorId}.${itemId}`, `!actors.items.effects!${actorId}.${itemId}.${effectId}`, `!actors.effects!${actorId}.${effectId}`, and `!items.effects!${itemId}.${effectId}`.
 
 #### Scenario: Loading embedded weapon and active effect from threat
 - **GIVEN** a threat actor with a natural weapon and aura effect
@@ -29,6 +23,15 @@ Subdocuments belonging to actors, items, journals, and tables SHALL be stored un
 - **THEN** the weapon is addressable at `!actors.items!${actorId}.${itemId}`
 - **AND** the effect is addressable at `!actors.items.effects!${actorId}.${itemId}.${effectId}`
 - **AND** deleting or updating the actor synchronizes all associated subdocuments
+
+### Requirement: Embedded Subdocument Keys for Journals and Tables
+Journal pages and roll table results SHALL be stored under dedicated composite keys reflecting their document parentage: `!journal.pages!${journalId}.${pageId}` for pages and `!tables.results!${tableId}.${resultId}` for results.
+
+#### Scenario: Addressing a journal page and a table result by parent key
+- **GIVEN** a journal with three pages and a roll table with ten results
+- **WHEN** their keys are enumerated in the ClassicLevel database
+- **THEN** each page key is `!journal.pages!${journalId}.${pageId}` and each result key is `!tables.results!${tableId}.${resultId}`
+- **AND** no page or result is stored inline in its parent document
 
 ### Requirement: Zero-Tolerance Integrity Audit Gate
 Before any release or merge to `main`, all compendium packs declared in `module.json` SHALL pass `npm run audit` (`scripts/audit.js`) with zero errors: 0 JSON errors, 0 missing `_id`, 0 orphan folders, 0 broken subdocuments, and 0 v13/v14 DataModel violations.
@@ -48,14 +51,23 @@ Developers and agents SHALL use `scripts/unpack.js` to deconstruct LevelDB packs
 - **THEN** all documents, folders, and embedded subdocuments are preserved without data loss
 - **AND** the resulting LevelDB database passes `scripts/audit.js`
 
-### Requirement: Continuous Multi-Tier Validation and Remediation Loop
-Prior to compiling release packages or committing database changes, the complete multi-tier Audit, Validation, and Remediation Loop (AVRL) defined in `audit-validation-remediation-loop` SHALL be executed. Releases SHALL require 100% success across structural audit (`npm run audit`), menace sheet DataModel fidelity (`npm run validate:fidelity`), and all applicable edition compliance suites (`npm run validate:db*`). Any discovered defects MUST be corrected through canonical remediation tooling followed by mandatory re-validation.
+### Requirement: Mandatory Validation Loop Before Release Packaging
+Before compiling release packages or committing database changes, the complete multi-tier Audit, Validation, and Remediation Loop (AVRL) defined in `audit-validation-remediation-loop` SHALL be executed. A release MUST require 100% success across structural audit (`npm run audit`), menace sheet DataModel fidelity (`npm run validate:fidelity`), and all applicable edition compliance suites (`npm run validate:db*`).
 
 #### Scenario: Full multi-tier release validation gate
 - **GIVEN** compendiums prepared for release packaging
 - **WHEN** the validation pipeline runs `npm run audit`, `npm run validate:fidelity`, and edition validators
 - **THEN** all suites exit with code 0 and zero detected defects
 - **AND** only then is `npm run zip` or release distribution authorized
+
+### Requirement: Canonical Remediation Before Re-Validation
+Any defect surfaced by the AVRL MUST be corrected through the canonical remediation tooling and re-validated, so no release artefact is published while a known defect remains open.
+
+#### Scenario: Defect blocks packaging until re-validated
+- **GIVEN** a defect detected by an AVRL layer during release preparation
+- **WHEN** the remediation tooling applies the canonical fix
+- **THEN** the affected validation layer is re-executed and reports zero defects
+- **AND** packaging proceeds only after that re-validation passes
 
 ### Requirement: Lean Release Packaging Excluding Catalog Metadata
 The `npm run zip` script and `.github/workflows/main.yml` release packaging SHALL exclude `catalogo/`, `openspec/`, `.pi/`, `src/`, `.codegraph/`, `.engram/`, and `referencias_criacao_itens_atores_t20/` from `module.zip` so Foundry VTT module downloads contain only runtime assets, packs, and `module.json`.

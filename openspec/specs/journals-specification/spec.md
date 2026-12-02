@@ -44,8 +44,17 @@ All journals from Dragão Brasil #230 (*O Reino dos Pesadelos*, *Aventura: A Cor
 - **THEN** `pages` contains string IDs only
 - **AND** all corresponding page keys exist in LevelDB with formatted HTML content
 
-### Requirement: Dragão Brasil #231 Canonical Journal Integration
-All journals from Dragão Brasil #231 (*A Vastidão Dourada de Halak-Tûr*, *Aventura: Circo Sombrio*, *Gazeta do Reinado — Edição 163*) SHALL be stored in `packs/Diarios_T20` inside the canonical folder *Dragão Brasil* (`Wk4e0z6eXGf3uY6c`) with strictly 16-character alphanumeric primary IDs (`/^[a-zA-Z0-9]{16}$/`). Each journal's `pages` field MUST be an array of string IDs, with each page stored under `!journal.pages!journalId.pageId`, having `type: "text"`, `ownership: { default: -1 }`, and rich semantic HTML formatting.
+### Requirement: Dragão Brasil #231 Canonical Journal Storage
+All journals from Dragão Brasil #231 (*A Vastidão Dourada de Halak-Tûr*, *Aventura: Circo Sombrio*, *Gazeta do Reinado — Edição 163*) SHALL be stored in `packs/Diarios_T20` inside the canonical folder *Dragão Brasil* (`Wk4e0z6eXGf3uY6c`) with strictly 16-character alphanumeric primary IDs (`/^[a-zA-Z0-9]{16}$/`). Each journal's `pages` field MUST be an array of string IDs (`[pageId1, pageId2, ...]`).
+
+#### Scenario: Journal folder placement and identifier shape
+- **GIVEN** the three journals of Dragão Brasil #231
+- **WHEN** the pack `Diarios_T20` is audited
+- **THEN** each journal sits in the folder `Wk4e0z6eXGf3uY6c` and its `_id` matches `/^[a-zA-Z0-9]{16}$/`
+- **AND** each journal's `pages` array contains only 16-character string IDs, never page objects
+
+### Requirement: Dragão Brasil #231 Journal Page Subdocuments
+Every page of a Dragão Brasil #231 journal SHALL be stored as a standalone subdocument under `!journal.pages!journalId.pageId`, and that page MUST declare `type: "text"`, `ownership: { default: -1 }`, and rich semantic HTML formatting.
 
 #### Scenario: Halak-Tûr comprehensive setting journal
 - **GIVEN** the lore and geography of Halak-Tûr

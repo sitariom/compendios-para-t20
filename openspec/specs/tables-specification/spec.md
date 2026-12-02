@@ -41,22 +41,36 @@ All roll tables from Dragão Brasil #230 (*Natureza do Pesadelo*, *Ganchos do Pe
 - **THEN** `results` contains string IDs only
 - **AND** all corresponding result keys exist in LevelDB with formatted outcome text
 
-### Requirement: Dragão Brasil #231 Canonical Roll Tables Integration
-All roll tables associated with Dragão Brasil #231 (*Previsões de Selina*, *Encontros Diurnos em Halak-Tûr*, *Encontros Noturnos em Halak-Tûr*, *Ganchos de Aventura em Halak-Tûr*) SHALL be stored in `packs/Tabelas_T20` inside the canonical folder *Dragão Brasil* (`W9gqZ84k7Uv50KOP`) with strictly 16-character alphanumeric primary IDs (`/^[a-zA-Z0-9]{16}$/`). Each table's `results` field MUST be an array of string IDs, with each result subdocument stored under `!tables.results!tableId.resultId`, containing `type: "text"`, non-empty `text`, non-empty `description`, and a valid `name` string field.
+### Requirement: Dragão Brasil #231 Canonical Roll Table Storage
+All roll tables associated with Dragão Brasil #231 (*Previsões de Selina*, *Encontros Diurnos em Halak-Tûr*, *Encontros Noturnos em Halak-Tûr*, *Ganchos de Aventura em Halak-Tûr*) SHALL be stored in `packs/Tabelas_T20` inside the canonical folder *Dragão Brasil* (`W9gqZ84k7Uv50KOP`) with strictly 16-character alphanumeric primary IDs (`/^[a-zA-Z0-9]{16}$/`). Each table's `results` field MUST be an array of string IDs.
+
+#### Scenario: Halak-Tûr encounter and hook tables
+- **GIVEN** tables for Halak-Tûr encounters (day/night) and adventure hooks
+- **WHEN** the pack `Tabelas_T20` is audited
+- **THEN** each table sits in the folder `W9gqZ84k7Uv50KOP` with a 16-character `_id`
+- **AND** its `results` array contains only result IDs
+
+### Requirement: Dragão Brasil #231 Roll Table Result Subdocuments
+Each result of a Dragão Brasil #231 roll table MUST be stored as a subdocument under `!tables.results!tableId.resultId` containing `type: "text"`, a non-empty `text`, a non-empty `description`, and a valid `name` string field.
 
 #### Scenario: Previsões de Selina roll table
 - **GIVEN** Selina's fortune reading from Circo Sombrio
 - **WHEN** the table is evaluated
 - **THEN** formula is `1d6`
 - **AND** results cover 1 (Nada), 2-4 (Miséria), and 5-6 (Felicidade) with mechanical consequences
+- **AND** every result subdocument carries non-empty `text` and `description` linked to the published setting
 
-#### Scenario: Halak-Tûr encounter and hook tables
-- **GIVEN** tables for Halak-Tûr encounters (day/night) and adventure hooks
-- **WHEN** the tables are evaluated
-- **THEN** all results have populated ranges, text, and descriptions linked to the published setting
+### Requirement: Dragão Brasil #232 Canonical Roll Table Storage
+All roll tables associated with Dragão Brasil #232 (*Linhagens e Formas de Licantropia*, *Encontros com Licantropos em Arton*, *Encontros na Floresta em Monstros e Homens*, *Ganchos de Aventura com Licantropos*) SHALL be stored in `packs/Tabelas_T20` inside the canonical folder *Dragão Brasil* (`W9gqZ84k7Uv50KOP`) with strictly 16-character alphanumeric primary IDs (`/^[a-zA-Z0-9]{16}$/`). Each table's `results` field MUST be an array of string IDs.
 
-### Requirement: Dragão Brasil #232 Canonical Roll Tables Integration
-All roll tables associated with Dragão Brasil #232 (*Linhagens e Formas de Licantropia*, *Encontros com Licantropos em Arton*, *Encontros na Floresta em Monstros e Homens*, *Ganchos de Aventura com Licantropos*) SHALL be stored in `packs/Tabelas_T20` inside the canonical folder *Dragão Brasil* (`W9gqZ84k7Uv50KOP`) with strictly 16-character alphanumeric primary IDs (`/^[a-zA-Z0-9]{16}$/`). Each table's `results` field MUST be an array of string IDs, with each result subdocument stored under `!tables.results!tableId.resultId`, containing `type: "text"`, non-empty `text`, non-empty `description`, and a valid `name` string field.
+#### Scenario: Lycanthrope tables registered in the canonical folder
+- **GIVEN** the four roll tables of Dragão Brasil #232
+- **WHEN** the pack `Tabelas_T20` is audited
+- **THEN** each table sits in the folder `W9gqZ84k7Uv50KOP` with a 16-character `_id`
+- **AND** its `results` array contains only result IDs
+
+### Requirement: Dragão Brasil #232 Roll Table Result Subdocuments
+Each result of a Dragão Brasil #232 roll table MUST be stored as a subdocument under `!tables.results!tableId.resultId` containing `type: "text"`, a non-empty `text`, a non-empty `description`, and a valid `name` string field.
 
 #### Scenario: Linhagens e Formas de Licantropia roll table
 - **GIVEN** the five lycanthrope lineages from DB #232

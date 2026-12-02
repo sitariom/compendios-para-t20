@@ -6,7 +6,16 @@ The fulgor-dos-deuses-campaign capability defines the authoritative specificatio
 ## Requirements
 
 ### Requirement: Canonical Threat Actors of Fúlgor dos Deuses Edition 26
-All 6 threats from Edition 26 (Forja da Vingança) SHALL be stored in `packs/Ameacas_T20` inside the folder `Fullgor dos Deuses` (`n591wfGB7keSNe7I`). Each threat MUST possess strictly 16-character alphanumeric primary IDs, 34 skills under `system.pericias` with `.value = fichaVal` and difference in `outros`, dynamic defense base (`base + des === value`), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, individual spell items for spellcasters, and exclusive 2-Minute Tabletop transparent tokens.
+All 6 threats from Edition 26 (Forja da Vingança) SHALL be stored in `packs/Ameacas_T20` inside the folder `Fullgor dos Deuses` (`n591wfGB7keSNe7I`) with strictly 16-character alphanumeric primary IDs.
+
+#### Scenario: Storage of the six Edition 26 threats
+- **GIVEN** the six Edition 26 threats (Forja da Vingança)
+- **WHEN** the pack `Ameacas_T20` is audited
+- **THEN** all six actors sit in the folder `n591wfGB7keSNe7I`
+- **AND** every primary ID is 16 alphanumeric characters
+
+### Requirement: Threat Schema Conformance for Edition 26
+Each Edition 26 threat MUST possess 34 skills under `system.pericias` with `.value = fichaVal` and difference in `outros`, dynamic defense base (`base + des === value`), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, individual spell items for spellcasters, and exclusive 2-Minute Tabletop transparent tokens.
 
 #### Scenario: Asmithar Martelo-Mudo schema validation
 - **GIVEN** the NPC Asmithar Martelo-Mudo published in RT20 #26 (ND 9)
@@ -144,7 +153,16 @@ The compendium `packs/Macros_T20` SHALL include the macro *Canalizar Orbe de Azg
 - **AND** confirms the selection by sending a styled summary card to the chat
 
 ### Requirement: Canonical Threat Actors of Fúlgor dos Deuses Edition 28
-All threats from Edition 28 (Aço e Arcano) SHALL be stored in `packs/Ameacas_T20` inside folder `Fullgor dos Deuses` (`n591wfGB7keSNe7I`). Each threat MUST possess strictly 16-character alphanumeric primary IDs, 34 skills under `system.pericias` with `.value = fichaVal` and difference in `outros`, dynamic defense base (`base + des === value`), official statblock CD (`Liriavel`: 26, `Rashid`: 30), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, 4 individual spell items for Rashid with valid `rolls[]`, and exclusive 2-Minute Tabletop transparent tokens sized to grid (`2x2` for Large creatures).
+All threats from Edition 28 (Aço e Arcano) SHALL be stored in `packs/Ameacas_T20` inside folder `Fullgor dos Deuses` (`n591wfGB7keSNe7I`) with strictly 16-character alphanumeric primary IDs.
+
+#### Scenario: Storage of the Edition 28 threats
+- **GIVEN** the Edition 28 threats (Aço e Arcano)
+- **WHEN** the pack `Ameacas_T20` is audited
+- **THEN** every actor sits in the folder `n591wfGB7keSNe7I`
+- **AND** every primary ID is 16 alphanumeric characters
+
+### Requirement: Threat Schema Conformance for Edition 28
+Each Edition 28 threat MUST possess 34 skills under `system.pericias` with `.value = fichaVal` and difference in `outros`, dynamic defense base (`base + des === value`), official statblock CD (`Liriavel`: 26, `Rashid`: 30), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, 4 individual spell items for Rashid with valid `rolls[]`, and exclusive 2-Minute Tabletop transparent tokens sized to grid (`2x2` for Large creatures).
 
 #### Scenario: Liriavel, Forma de Quimera schema validation
 - **GIVEN** the NPC Liriavel, Forma de Quimera published in RT20 #28 (ND 8)
@@ -166,14 +184,23 @@ All threats from Edition 28 (Aço e Arcano) SHALL be stored in `packs/Ameacas_T2
 - **AND** Rashid possesses 4 individual spell items of type `magia` (*Amarras Etéreas*, *Controlar Terra*, *Dissipar Magia*, *Jato Corrosivo*) with canonical enums and `rolls[]`
 - **AND** token references `modules/compendios-para-t20/assets/tokens/rashid-fullgori.png`
 
-### Requirement: Edition 28 Partners, Artifacts, and Quest Items
-The compendium `packs/Itens_T20` SHALL contain all companions, quest items, and divine rewards introduced in Edition 28 inside folder `Fullgor dos Deuses` (`fldItensFolder26`): `Parceiro: Liriavel Cintilara` (Ajudante Mestre with `BaseEffect` granting +4 to Conhecimento, Diplomacia, and Misticismo), `Parceiro: Suporte Arcano da Academia (Vladislav Tpish)`, `Chave Antiga do Portal da Academia Arcana`, `Matrícula Forjada da Academia Arcana`, `Gema do Renascimento de Rashid (Bênção de Wynna)`, and `Desejo de Wynna`.
+### Requirement: Edition 28 Partners
+The compendium `packs/Itens_T20` SHALL contain the Edition 28 companions inside folder `Fullgor dos Deuses` (`fldItensFolder26`): `Parceiro: Liriavel Cintilara`, an Ajudante Mestre whose `BaseEffect` grants +4 to Conhecimento, Diplomacia, and Misticismo, and `Parceiro: Suporte Arcano da Academia (Vladislav Tpish)`.
 
 #### Scenario: Liriavel Cintilara partner schema validation
 - **GIVEN** the special partner Liriavel Cintilara in `Itens_T20`
 - **WHEN** the item document is validated
 - **THEN** type is `poder`, `system.tipo` is `geral`, and `system.subtipo` is `parceiro`
 - **AND** an ActiveEffect following `BaseEffect` grants +4 to `conh`, `dipl`, and `mist`
+
+### Requirement: Edition 28 Quest Items and Divine Rewards
+The compendium `packs/Itens_T20` SHALL contain the Edition 28 quest items and divine rewards inside folder `Fullgor dos Deuses` (`fldItensFolder26`): `Chave Antiga do Portal da Academia Arcana`, `Matrícula Forjada da Academia Arcana`, `Gema do Renascimento de Rashid (Bênção de Wynna)`, and `Desejo de Wynna`.
+
+#### Scenario: Quest items and rewards placed in the canonical folder
+- **GIVEN** the Edition 28 quest items and divine rewards
+- **WHEN** `packs/Itens_T20` is audited
+- **THEN** all four items exist in the folder `fldItensFolder26`
+- **AND** each description reproduces the published rules text
 
 ### Requirement: Adventure Journal, Roll Tables, and Urgency Macro for Edition 28
 The compendium `packs/Diarios_T20` SHALL contain *Fúlgor dos Deuses — Edição 28: Aço e Arcano* (7 pages under `!journal.pages!`, `ownership.default: -1`). `packs/Tabelas_T20` SHALL contain 3 tables (*Ruas que Respiram — Eventos Aleatórios*, *Frases de Combate de Rashid Fullgori*, *Frases de Combate no Templo do Saber*) with 16-char result IDs under `!tables.results!`. `packs/Macros_T20` SHALL contain *Rastreador de Urgência & Eventos do Campus (Edição 28)*.
@@ -184,7 +211,16 @@ The compendium `packs/Diarios_T20` SHALL contain *Fúlgor dos Deuses — Ediçã
 - **THEN** the journal has 7 valid 16-char pages, all 3 tables have 6, 10, and 8 valid 16-char results respectively, and the macro is a valid `script` macro
 
 ### Requirement: Canonical Threat Actors and Hazards of Fúlgor dos Deuses Edition 29
-All canonical threats and hazards from Edition 29 (*Dor Profunda*) SHALL be stored directly inside hierarchical pack `rt20-029-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-29/rt20-029-ameacas` (`Revista Tormenta 20 -> Fúlgor dos Deuses -> Edição 29 — Dor Profunda`). Each NPC threat MUST possess strictly 16-character alphanumeric primary IDs (`fld29*`), 34 skills under `system.pericias` with `.value = fichaVal` and residual difference in `outros`, dynamic defense base (`base + des === value`), official statblock CD (`Guardião`: 24, `Namasqall`: 31), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, and exclusive 2-Minute Tabletop transparent tokens sized to grid (`3x3` for Enorme, `4x4` for Colossal).
+All canonical threats and hazards from Edition 29 (*Dor Profunda*) SHALL be stored directly inside hierarchical pack `rt20-029-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-29/rt20-029-ameacas` (`Revista Tormenta 20 -> Fúlgor dos Deuses -> Edição 29 — Dor Profunda`), each NPC threat carrying strictly 16-character alphanumeric primary IDs (`fld29*`).
+
+#### Scenario: Storage of the Edition 29 actors
+- **GIVEN** the Edition 29 threats and hazards (Dor Profunda)
+- **WHEN** `rt20-029-ameacas` is audited
+- **THEN** every actor exists in that hierarchical pack only
+- **AND** every NPC primary ID starts with `fld29` and has 16 alphanumeric characters
+
+### Requirement: Threat Schema Conformance for Edition 29
+Each Edition 29 NPC threat MUST possess 34 skills under `system.pericias` with `.value = fichaVal` and residual difference in `outros`, dynamic defense base (`base + des === value`), official statblock CD (`Guardião`: 24, `Namasqall`: 31), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, and exclusive 2-Minute Tabletop transparent tokens sized to grid (`3x3` for Enorme, `4x4` for Colossal).
 
 #### Scenario: Guardião do Lamento Abissal schema validation
 - **GIVEN** the NPC Guardião do Lamento Abissal published in RT20 #29 (ND 9)
@@ -218,16 +254,34 @@ Edition 29 equipment and spoils SHALL be stored in `rt20-029-equipamentos` (`Bú
 - **THEN** Liriavel has `type: "poder"`, `system.subtipo: "parceiro"`, and an ActiveEffect granting +2 to `conh`, `dipl`, and `mist`
 - **AND** Búzio da Maré Furiosa has `type: "equipamento"` with verbatim summoning rules (Atuação CD 15 or Fortitude CD 20, 12-hour tide cooldown)
 
-### Requirement: Adventure Journal, Roll Tables, and Narrative Combat Macro for Edition 29
-The compendium `rt20-029-diarios` SHALL contain *Fúlgor dos Deuses — Edição 29: Dor Profunda* (7 pages under `!journal.pages!`, `ownership.default: -1`, zero broken `@UUID` references). `rt20-029-tabelas` SHALL contain 3 tables (`Guardião do Lamento Abissal — Frases de Combate`, `Templo do Oceano — Ações de Arena do Guardião`, and `Mynath, o Eco Dourado — Provocações por Estágio`) with 10, 4, and 18 valid 16-char results respectively under `!tables.results!`. `rt20-029-macros` SHALL contain the interactive macro *Rastreador: Combate contra Mynath & Regras Subaquáticas (Edição 29)* compatible with Foundry v12–v14 (`DialogV2` with `Dialog` fallback).
+### Requirement: Adventure Journal for Edition 29
+The compendium `rt20-029-diarios` SHALL contain *Fúlgor dos Deuses — Edição 29: Dor Profunda* with 7 pages under `!journal.pages!`, `ownership.default: -1` and zero broken `@UUID` references.
 
-#### Scenario: Validating Edition 29 journal, tables, macro, and compliance
-- **GIVEN** the Edition 29 documents across `rt20-029-*` hierarchical packs
+#### Scenario: Validating the Edition 29 journal
+- **GIVEN** the Edition 29 journal in `rt20-029-diarios`
 - **WHEN** `npm run validate:fullgor29` executes
-- **THEN** the journal has 7 valid 16-char pages with resolved `@UUID` links, all 3 tables have 10, 4, and 18 valid 16-char results, and the macro is a valid `script` macro
+- **THEN** the journal has 7 valid 16-char pages with resolved `@UUID` links
+
+### Requirement: Roll Tables and Narrative Combat Macro for Edition 29
+`rt20-029-tabelas` SHALL contain 3 tables (`Guardião do Lamento Abissal — Frases de Combate`, `Templo do Oceano — Ações de Arena do Guardião`, and `Mynath, o Eco Dourado — Provocações por Estágio`) with 10, 4, and 18 valid 16-char results respectively under `!tables.results!`. `rt20-029-macros` SHALL contain the interactive macro *Rastreador: Combate contra Mynath & Regras Subaquáticas (Edição 29)* compatible with Foundry v12–v14 (`DialogV2` with `Dialog` fallback).
+
+#### Scenario: Validating Edition 29 tables and macro
+- **GIVEN** the Edition 29 documents in `rt20-029-tabelas` and `rt20-029-macros`
+- **WHEN** `npm run validate:fullgor29` executes
+- **THEN** the 3 tables have 10, 4 and 18 valid 16-char results
+- **AND** the macro is a valid `script` macro
 
 ### Requirement: Canonical Threat Actors, NPCs, and Hazards of Fúlgor dos Deuses Edition 30
-All canonical NPCs, threats, and hazards from Edition 30 (*Guerra e Paz*) SHALL be stored directly inside hierarchical pack `rt20-030-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-30/rt20-030-ameacas` (`Revista Tormenta 20 -> Fúlgor dos Deuses -> Edição 30 — Guerra e Paz`). Each NPC actor MUST possess strictly 16-character alphanumeric primary IDs (`fld30*`), 34 skills under `system.pericias`, dynamic defense base (`base + des === value`), official statblock CD (`Elanor`: 28, `Dalíria`: 28, `Devoto`: 22, `Coral Branco`: 30), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, individual spell items for Dalíria, embedded physical equipment (`equipado: false`), and exclusive 2-Minute Tabletop transparent tokens (`1x1` Medium, `4x4` Colossal).
+All canonical NPCs, threats, and hazards from Edition 30 (*Guerra e Paz*) SHALL be stored directly inside hierarchical pack `rt20-030-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-30/rt20-030-ameacas` (`Revista Tormenta 20 -> Fúlgor dos Deuses -> Edição 30 — Guerra e Paz`), each NPC actor carrying strictly 16-character alphanumeric primary IDs (`fld30*`).
+
+#### Scenario: Storage of the Edition 30 actors
+- **GIVEN** the Edition 30 NPCs, threats and hazards (Guerra e Paz)
+- **WHEN** `rt20-030-ameacas` is audited
+- **THEN** every actor exists in that hierarchical pack only
+- **AND** every NPC primary ID starts with `fld30` and has 16 alphanumeric characters
+
+### Requirement: Threat Schema Conformance for Edition 30
+Each Edition 30 NPC actor MUST possess 34 skills under `system.pericias`, dynamic defense base (`base + des === value`), official statblock CD (`Elanor`: 28, `Dalíria`: 28, `Devoto`: 22, `Coral Branco`: 30), verbatim resistance text in `system.detalhes.resistencias`, atomic abilities, individual spell items for Dalíria, embedded physical equipment (`equipado: false`), and exclusive 2-Minute Tabletop transparent tokens (`1x1` Medium, `4x4` Colossal).
 
 #### Scenario: Elanor Lúmen-Velho and Dalíria de Marah schema validation
 - **GIVEN** the NPCs Elanor Lúmen-Velho and Dalíria de Marah published in RT20 #30 (both ND 8)
@@ -255,8 +309,17 @@ Edition 30 spoils SHALL reside in `rt20-030-equipamentos` (`Estilhas Cristalinas
 - **WHEN** the item document is validated
 - **THEN** type is `poder`, `system.subtipo` is `parceiro`, and a `BaseEffect` ActiveEffect grants `+3` to Defense and Saving Throws (`system.attributes.defesa.bonus` and `system.modificadores.pericias.resistencia`)
 
-### Requirement: Adventure Journal, Roll Tables, and Sanctuary Macro for Edition 30
-`rt20-030-diarios` SHALL contain *Fúlgor dos Deuses — Edição 30: Guerra e Paz* (7 pages under `!journal.pages!`, `ownership.default: -1`, zero broken `@UUID` links). `rt20-030-tabelas` SHALL contain 3 tables (`Devotos Fullgori — Frases em Combate`, `Coral Branco — Frases em Combate`, and `A Presença — Eventos Espirituais de Thalgrimm`) with 10, 10, and 4 valid 16-char results under `!tables.results!`. `rt20-030-macros` SHALL contain the interactive v12–v14 macro *Rastreador: Prova das Mãos Vazias, Coral Branco & Sentença (Edição 30)*.
+### Requirement: Adventure Journal for Edition 30
+`rt20-030-diarios` SHALL contain *Fúlgor dos Deuses — Edição 30: Guerra e Paz* with 7 pages under `!journal.pages!`, `ownership.default: -1` and zero broken `@UUID` links.
+
+#### Scenario: Edition 30 journal page set
+- **GIVEN** the Edition 30 journal in `rt20-030-diarios`
+- **WHEN** the subdocument pages are retrieved
+- **THEN** 7 pages exist under `!journal.pages!` with `ownership.default: -1`
+- **AND** no `@UUID` link is broken
+
+### Requirement: Roll Tables and Sanctuary Macro for Edition 30
+`rt20-030-tabelas` SHALL contain 3 tables (`Devotos Fullgori — Frases em Combate`, `Coral Branco — Frases em Combate`, and `A Presença — Eventos Espirituais de Thalgrimm`) with 10, 10, and 4 valid 16-char results under `!tables.results!`. `rt20-030-macros` SHALL contain the interactive v12–v14 macro *Rastreador: Prova das Mãos Vazias, Coral Branco & Sentença (Edição 30)*.
 
 #### Scenario: Validating Edition 30 journal, tables, macro, and compliance
 - **GIVEN** the Edition 30 documents across `rt20-030-*` hierarchical packs
@@ -300,9 +363,31 @@ All canonical threats and complex hazards from Edition 32 (*Como um Deus*) SHALL
 - **WHEN** `npm run validate:fullgor32` executes
 - **THEN** all actors, hazards, items, 7-page journal, 3 tables, and macro pass with 0 errors
 
-### Requirement: Edition 33 Threat Actors and Hazards
+### Requirement: Edition 33 Threat Pack Placement
 
-All canonical creatures and challenges of Edition 33 (*Visita à Memória*, `Revista Tormenta 20` #33) SHALL reside in hierarchical pack `rt20-033-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-ameacas` (`Revista Tormenta 20 → Fúlgor dos Deuses → Edição 33 — Visita à Memória`). The edition publishes exactly two creature statblocks — `Probo` (ND 11, `Construto (inevitável) Médio`, defense 40 with base 38 and Des 2, PV 550, PM 58, CD 31 as an 11th-level cleric, `Espada bastarda sagrada x3 +26 (1d10+23, 19, mais 2d6 frio)`, `cura acelerada 5, imunidade a frio, redução de dano 10, resistência a magia +5`) and `Klunc, o Bárbaro` (ND 13, `Humanoide (humano) Grande`, defense 42 with base 41 and Des 1, PV 410, `Machado de guerra energético x3 +38 (3d6+35 essência, x3)`, `redução de dano 15`, no mana line in the source) — plus five challenges modelled as `hazard` actors: *A Ruína que Lembra* (ND 13, 4 successes × 3 failures), *Selva de Pedra* (ND 13, 5 × 3), *O Cartório da Compreensão* (no ND declared by the source, three declarations), *Tomos Infinitos* (ND 13, 5 × 3) and *Batalhas Históricas* (ND 13, 4 × 3). Every actor MUST carry strictly 16-character alphanumeric primary IDs prefixed `fld33`, exclusive 2-Minute Tabletop token textures, the 34 skills under `system.pericias`, and the dynamic defense base `base + des === value`. Challenge goal, effects and skill tables MUST be transcribed verbatim from the pages listed in `catalogo/materiais/RT20-033/digest.md`.
+All canonical creatures and challenges of Edition 33 (*Visita à Memória*, `Revista Tormenta 20` #33) SHALL reside in hierarchical pack `rt20-033-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-ameacas`.
+
+#### Scenario: Pack placement of the Edition 33 actors
+
+- **GIVEN** the Edition 33 creatures and challenges
+- **WHEN** `module.json` and the pack tree are audited
+- **THEN** every Edition 33 actor lives in `rt20-033-ameacas`
+- **AND** no Edition 33 actor is stored in a legacy root pack
+
+### Requirement: Edition 33 Actor Inventory
+
+The edition SHALL provide exactly two creature statblocks — `Probo` (ND 11) and `Klunc, o Bárbaro` (ND 13) — plus five challenges modelled as `hazard` actors: *A Ruína que Lembra* (ND 13, 4 successes × 3 failures), *Selva de Pedra* (ND 13, 5 × 3), *O Cartório da Compreensão* (no ND declared by the source, three declarations), *Tomos Infinitos* (ND 13, 5 × 3) and *Batalhas Históricas* (ND 13, 4 × 3).
+
+#### Scenario: Inventory of the two statblocks and five challenges
+
+- **GIVEN** the Edition 33 source pages
+- **WHEN** the `rt20-033-ameacas` pack is enumerated
+- **THEN** exactly two `npc` actors exist and five `hazard` actors exist
+- **AND** no extra creature is invented
+
+### Requirement: Edition 33 Actor Schema
+
+Every Edition 33 actor MUST carry strictly 16-character alphanumeric primary IDs prefixed `fld33`, exclusive 2-Minute Tabletop token textures, the 34 skills under `system.pericias`, and the dynamic defense base `base + des === value`.
 
 #### Scenario: Probo statblock fidelity
 
@@ -319,6 +404,10 @@ All canonical creatures and challenges of Edition 33 (*Visita à Memória*, `Rev
 - **THEN** `defesa.base` is 41 and `des` is 1, `pv.value` is 410 and `pm.value` is 0
 - **AND** the attack roll carries `3d6+35` with damage type `essencia` and critical multiplier `x3`
 
+### Requirement: Edition 33 Challenge Verbatim Transcription
+
+Challenge goal, effects and skill tables MUST be transcribed verbatim from the pages listed in `catalogo/materiais/RT20-033/digest.md`.
+
 #### Scenario: Challenge without a declared ND
 
 - **GIVEN** *O Cartório da Compreensão*, whose pages declare no ND and no numeric CD
@@ -326,9 +415,28 @@ All canonical creatures and challenges of Edition 33 (*Visita à Memória*, `Rev
 - **THEN** the three mandatory declarations (Propósito, Responsabilidade, Finalidade) are transcribed verbatim
 - **AND** no invented ND or CD is added
 
-### Requirement: Edition 33 Journal, Vision Table and Complex Challenge Macro
+### Requirement: Edition 33 Adventure Journal
 
-`rt20-033-diarios` SHALL contain *Fúlgor dos Deuses — Edição 33: Visita à Memória* with 7 pages under `!journal.pages!`, `ownership.default: -1` and zero broken `@UUID` references, covering Introduction (p. 3–4), O Portal Guardado (p. 5–9), Cidade sem Fim (p. 10–12), A Biblioteca dos Planos (p. 13–15), História Viva (p. 16–18), O Tomo da Memória and Conclusion (p. 19–20), and NPCs e Criaturas (p. 21–22). `rt20-033-tabelas` SHALL contain the single roll table published by the edition, *Visões do Tomo da Memória* (`1d6`, 6 results verbatim, CD 28 for results 1–5 and CD 30 for result 6). `rt20-033-macros` SHALL contain the interactive v12–v14 macro *Rastreador: Perigos Complexos & Visões do Tomo (Edição 33)* tracking the 4×3 and 5×3 counters, the graded failure and success effects, the “two successes” case of Religião CD 30 and the 1d6 vision roll. The edition publishes no item sheets, so no `rt20-033-equipamentos` or `rt20-033-poderes` pack SHALL be declared; equipment cited only inside statblocks is instantiated as embedded actor items.
+`rt20-033-diarios` SHALL contain *Fúlgor dos Deuses — Edição 33: Visita à Memória* with 7 pages under `!journal.pages!`, `ownership.default: -1` and zero broken `@UUID` references.
+
+#### Scenario: Edition 33 journal chapters
+- **GIVEN** the Edition 33 journal in `rt20-033-diarios`
+- **WHEN** the subdocument pages are retrieved
+- **THEN** the 7 pages cover Introduction (p. 3–4), O Portal Guardado (p. 5–9), Cidade sem Fim (p. 10–12), A Biblioteca dos Planos (p. 13–15), História Viva (p. 16–18), O Tomo da Memória and Conclusion (p. 19–20), and NPCs e Criaturas (p. 21–22)
+- **AND** every `@UUID` link resolves
+
+### Requirement: Edition 33 Vision Table
+
+`rt20-033-tabelas` SHALL contain the single roll table published by the edition, *Visões do Tomo da Memória* (`1d6`, 6 results verbatim, CD 28 for results 1–5 and CD 30 for result 6).
+
+#### Scenario: Edition 33 vision table
+- **GIVEN** the table `Visões do Tomo da Memória` in `rt20-033-tabelas`
+- **WHEN** `npm run validate:fullgor33` executes
+- **THEN** the table has 6 valid 16-character results with the published CD per result
+
+### Requirement: Edition 33 Complex Challenge Macro
+
+`rt20-033-macros` SHALL contain the interactive v12–v14 macro *Rastreador: Perigos Complexos & Visões do Tomo (Edição 33)* tracking the 4×3 and 5×3 counters, the graded failure and success effects, the “two successes” case of Religião CD 30 and the 1d6 vision roll.
 
 #### Scenario: Edition 33 journal, table and macro validation
 
@@ -339,9 +447,29 @@ All canonical creatures and challenges of Edition 33 (*Visita à Memória*, `Rev
 - **AND** the macro is a valid `script` macro
 - **AND** `module.json` declares exactly four `rt20-033-*` packs
 
+### Requirement: No Unpublished Item Packs for Edition 33
+
+The edition publishes no item sheets, so no `rt20-033-equipamentos` or `rt20-033-poderes` pack SHALL be declared; equipment cited only inside statblocks is instantiated as embedded actor items.
+
+#### Scenario: Item packs are omitted for the Edition 33 release
+- **GIVEN** the Edition 33 release
+- **WHEN** `module.json` is inspected
+- **THEN** no `rt20-033-equipamentos` and no `rt20-033-poderes` pack is declared
+- **AND** statblock equipment exists only as embedded actor items
+
 ### Requirement: Legacy Editions 21–24 Migration to Canonical Packs
 
-Editions 21 to 24 of *Fúlgor dos Deuses* (`Revista Tormenta 20`) SHALL be migrated from the manual legacy folder `Fullgor dos Deuses` of pack `Ameacas_T20` into hierarchical packs under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-NN/` with pack names `rt20-0NN-*`. Each migrated edition MUST be built from its own extracted PDF (`catalogo/materiais/RT20-0NN/extracao.json`), carry a digest with page-level traceability, use `create-entry.js` helpers instead of hand-written documents, and register its actors under strictly 16-character alphanumeric IDs prefixed `fldNN`. Editions that publish journals, roll tables or macros MUST receive the corresponding `rt20-0NN-diarios`, `rt20-0NN-tabelas` and `rt20-0NN-macros` packs; no empty pack SHALL be declared. After migration the material `LEGADO-RT20-FULLGOR-PRE25` MUST no longer exist in `catalogo/catalogo.json`, and each of the 16 legacy actors MUST either live in its canonical edition pack or be recorded in `pendencias.md` as text-only content that became a journal entry.
+Editions 21 to 24 of *Fúlgor dos Deuses* (`Revista Tormenta 20`) SHALL be migrated from the manual legacy folder `Fullgor dos Deuses` of pack `Ameacas_T20` into hierarchical packs under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-NN/` with pack names `rt20-0NN-*`.
+
+#### Scenario: Legacy folder emptied into hierarchical packs
+- **GIVEN** the manual legacy folder `Fullgor dos Deuses` of `Ameacas_T20`
+- **WHEN** Editions 21 to 24 are migrated
+- **THEN** each edition lives under `edicao-NN/` with `rt20-0NN-*` pack names
+- **AND** the legacy folder no longer holds migrated actors
+
+### Requirement: Migration Built From Source Extraction
+
+Each migrated edition MUST be built from its own extracted PDF (`catalogo/materiais/RT20-0NN/extracao.json`), carry a digest with page-level traceability, use `create-entry.js` helpers instead of hand-written documents, and register its actors under strictly 16-character alphanumeric IDs prefixed `fldNN`.
 
 #### Scenario: Legacy actor migrated to its canonical edition
 
@@ -349,6 +477,10 @@ Editions 21 to 24 of *Fúlgor dos Deuses* (`Revista Tormenta 20`) SHALL be migra
 - **WHEN** the edition that publishes its statblock is migrated
 - **THEN** the creature is rebuilt by `create-entry.js` in `rt20-0NN-ameacas` with an `fldNN` identifier, 34 skills, `base + des = defesa` and the official statblock CD
 - **AND** the legacy document is removed from `Ameacas_T20` after `npm run diff:pack` proves that only the migrated documents left the pack
+
+### Requirement: Pack Declarations and Legacy Material Retirement
+
+Editions that publish journals, roll tables or macros MUST receive the corresponding `rt20-0NN-diarios`, `rt20-0NN-tabelas` and `rt20-0NN-macros` packs; no empty pack SHALL be declared. After migration the material `LEGADO-RT20-FULLGOR-PRE25` MUST no longer exist in `catalogo/catalogo.json`, and each of the 16 legacy actors MUST either live in its canonical edition pack or be recorded in `pendencias.md` as text-only content that became a journal entry.
 
 #### Scenario: Edition without published tables
 

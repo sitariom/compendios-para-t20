@@ -49,3 +49,85 @@ Nenhum script ativo, especificação ou artefato do catálogo SHALL conter refer
 - **GIVEN** active automation and extraction scripts in `scripts/`
 - **WHEN** the repository is scanned for `/home/orange/`
 - **THEN** zero occurrences are found in active execution paths
+
+### Requirement: Intake Artifacts for Registered Publications
+
+Todo material com status `REGISTRADO` SHALL passar pelo intake documental antes de qualquer adaptação, e `scripts/catalogo-intake.js` MUST gravar em `catalogo/materiais/<ID>/` a extração por página (`extracao.json`, schema `paginas[{pagina, texto, texto_norm}]`), o `digest.md` e o `mapa_pdf_artefatos.json`.
+
+#### Scenario: Registered publication receives its extraction artifacts
+
+- **GIVEN** um material `REGISTRADO` cuja `arquivo_fonte` existe
+- **WHEN** `npm run catalogo:intake -- --material <ID>` executa
+- **THEN** `catalogo/materiais/<ID>/extracao.json` contém todas as páginas do PDF com `texto` e `texto_norm`
+- **AND** `digest.md` e `mapa_pdf_artefatos.json` existem e o material passa a `EM_DIGESTAO` com `hash_fonte` preenchido
+
+### Requirement: Intake Catalog Bookkeeping
+
+O intake SHALL registrar em `catalogo.json` o `hash_fonte` (SHA-256 do PDF) e a `cobertura_pdf` de cada material processado, MUST marcar todo item do mapa como `CANDIDATO_INTAKE` com `origem_rastreavel: HEURISTICA_INTAKE` e MUST NOT promover material a `VALIDADO`/`PUBLICADO`, deixando a adaptação e a validação para o motor micro e os gates existentes.
+
+#### Scenario: Intake leaves promotion to the existing gates
+
+- **GIVEN** um material `REGISTRADO` recém-ingerido
+- **WHEN** o intake termina
+- **THEN** `catalogo.json` traz `hash_fonte` e `cobertura_pdf` preenchidos e o status máximo alcançado é `EM_DIGESTAO`
+- **AND** todo item do `mapa_pdf_artefatos.json` é `CANDIDATO_INTAKE` com `origem_rastreavel: HEURISTICA_INTAKE`
+
+#### Scenario: Idempotent reexecution
+
+- **GIVEN** um material já em `EM_DIGESTAO` com `hash_fonte` igual ao do PDF atual
+- **WHEN** `npm run catalogo:intake` executa sem `--force`
+- **THEN** o material não é reescrito e o relatório informa `ignorado (hash igual)`
+
+### Requirement: Intake Isolation from Compendium Packs
+
+O intake MUST NOT escrever em `packs/`, para que a ingestão documental nunca altere artefatos publicados.
+
+#### Scenario: Intake run leaves every pack untouched
+
+- **GIVEN** um lote de materiais `REGISTRADO` a ingerir
+- **WHEN** o intake executa sobre o lote completo
+- **THEN** nenhum pack em `packs/` é modificado
+- **AND** o `git status` fica restrito a `catalogo/` e `scripts/`
+
+### Requirement: Intake Coverage and Audit Failures
+
+O intake SHALL registrar `EXTRACAO_INSUFICIENTE` em `pendencias.md` quando a cobertura textual ficar abaixo de `--min-cobertura`, e a auditoria de intake MUST falhar com código de saída 1 diante de material inconsistente.
+
+#### Scenario: Scanned PDF without text layer
+
+- **GIVEN** um PDF cuja extração fica abaixo de `--min-cobertura`
+- **WHEN** o intake executa
+- **THEN** `pendencias.md` do material registra `EXTRACAO_INSUFICIENTE` com a cobertura medida
+- **AND** nenhum texto é inventado e nenhum candidato é gerado a partir de página vazia
+
+#### Scenario: Intake audit fails loudly
+
+- **GIVEN** um material `EM_DIGESTAO` sem `extracao.json` ou com `hash_fonte` divergente do arquivo atual
+- **WHEN** `npm run catalogo:intake:audit` executa
+- **THEN** o material é listado como falha com o motivo
+- **AND** o processo termina com código de saída 1
+
+### Requirement: Era-Gated Adaptation Queue
+
+Todo material adaptado SHALL ter `sistema_era = "T20"` registrado no catálogo, decidido por evidência textual (`Defesa` + `fort/ref/von`, `Pontos de Vida`, `PV`) e nunca por data, edição ou título. Materiais classificados `TORMENTA_RPG_3.5` ou `INDEFINIDO` MUST NOT entrar na fila de adaptação sem um registro explícito de conversão, porque converter fichas de outro sistema exigiria inventar números.
+
+#### Scenario: Tormenta20 edition enters the queue
+
+- **GIVEN** um material cujo texto tem `Defesa 13` com `fort/ref/von` e `Pontos de Vida`
+- **WHEN** o classificador de era roda
+- **THEN** o catálogo registra `sistema_era: "T20"` com as contagens e as páginas testemunhas
+- **AND** o material fica elegível para adaptação
+
+#### Scenario: Legacy 3.5 edition stays out
+
+- **GIVEN** um material cujo texto tem `CA 24 (+…)` e `For 10, Des 14`
+- **WHEN** o classificador roda
+- **THEN** o catálogo registra `sistema_era: "TORMENTA_RPG_3.5"`
+- **AND** o material não entra na fila de adaptação
+
+#### Scenario: Mixed-system edition is adapted per article
+
+- **GIVEN** uma edição com um artigo em Tormenta20 (p. 68) e outro em 3DeT Victory (p. 92)
+- **WHEN** a adaptação da edição roda
+- **THEN** apenas o artigo compatível gera artefatos
+- **AND** o validador da edição falha se um artefato citar texto do artigo de outro sistema
