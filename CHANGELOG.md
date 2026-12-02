@@ -1,5 +1,64 @@
 # Changelog
 
+## v2.7.0 — 2026-12-02
+
+Publica as frentes que estavam em "Não lançado" (intake em lote, onda 1 de adaptação e contrato de
+duas vozes nas biografias) e entrega a **Dragão Brasil #233**. Packs: **128 → 136**.
+
+### Dragão Brasil #233 — Ancestral/Ubani + Coração de Aço (novo)
+
+- **Era-gate por artigo**: a edição tem 97 páginas e 88% de cobertura, mas só os artigos Tormenta20
+  entram. Ficam de fora as pp. 62–74 (Terras Convergidas, que usa *Resistência* em vez de
+  Defesa/PV), 76–85 (Destinos Heroicos, Daggerheart SRD) e 86–97 (Fabula Ultima/Fire Emblem).
+- **4 atores** (pp. 57–58): `Glop de Óleo` (ND ½, imune a fogo, Corpo Combustível), `Braço Mecânico`
+  (ND 1, RD 5, Agarrar Aprimorado e Constrição), `Axel` (ND 4, 140 PV, Combatente Misericordioso,
+  Fonte Elemental do Fogo, Pancada Atordoante Fort CD 18) e `Kharad Mecanizado` (ND 4, RD 5,
+  Liberar Vapor, Marcha do Progresso, Pulso Elétrico, Sensores e Tremor).
+- **Itens**: `Zipana` (arma marcial leve, T$ 500, 1d4, crítico 19, com a regra de *borir*),
+  `Qareen Ubaneri` (Item tipo `race`, Sabedoria +1 e linhagem kipane com os seis elementos) e as
+  **4 origens regionais** (Ajudante Nato, Bori Enredado, Celebrante da Vida, Verdugo da Morte).
+- **Diários e tabela**: 3 diários verbatim (aventura *Coração de Aço* pp. 50–56, *NPCs & Criaturas*
+  pp. 57–58, *Notícias do Mundo de Arton* pp. 60–61) e a tabela `Nomes Ubaneri (1d100)` com 34
+  resultados cobrindo 1..100 sem lacuna.
+- **6 packs hierárquicos** em `packs/revistas/dragao-brasil/edicao-233/` (`ameacas`, `equipamentos`,
+  `racas`, `poderes`, `diarios`, `tabelas`) e regularização dos `packFolders` das edições 210 e 211,
+  que estavam registrados em `packs` mas fora da árvore de pastas do compêndio.
+- **Verificação**: `validate:db233` 242/0 · `test:db233` 8/8 · `catalogo-runner --blind-audit`
+  14/14 nos DataModels v13 (1.5.015) e v14 (1.6.7) · auditoria cega de 2ª passagem refeita com
+  `pdftotext` independente da extração `.gz`. `DB-0233` → `VALIDADO`; gate Playwright em mundo
+  Foundry real **pendente** (não havia mundo ativo).
+- **Defeito corrigido no caminho**: os packs nasceram como `db-233-*`, fora da convenção
+  `db-0NNN-*` que o catálogo usa para atribuir material, o que jogava os 14 artefatos em
+  `LEGADO-RAIZ`. Renomeados para `db-0233-*`.
+- **Pendência herdada e regularizada**: `DB-0211` foi commitada como WIP (packs, injetor e
+  validador; `validate:db211` 289/0) — segue `EM_AUDITORIA_CEGA`, com auditoria cega e Playwright
+  em aberto.
+
+### Catálogo
+
+- **`sistema_era` passou a existir de verdade no `catalogo.json`**: `catalogo-intake --remap`
+  recomputa a era por material com o `era-classifier` e grava o campo de forma idempotente —
+  **161 materiais** com era (`T20=77`, `TORMENTA_RPG_3.5=4`, `INDEFINIDO=80`); os 68 legados sem
+  extração em disco ficam sem era por decisão explícita, sem suposição.
+- **Regressão corrigida no `catalogo-init`**: o init reconstruía a entrada do material e apagava
+  campos que não conhecia. Passa a preservar a entrada anterior (merge), e reporta
+  `sistema_era — antes: 161 | depois: 161 | apagados pelo init: 0`.
+- **Churn de LevelDB separado do conteúdo**: 640 arquivos de compactação (`MANIFEST` renumerado,
+  `LOG`/`LOG.old`) foram commitados em lote próprio, comprovados por `audit:churn`
+  (128 packs `APENAS_CHURN`, 0 com conteúdo alterado), para que o `git status` volte a ser sinal.
+
+### SDD
+
+- **Changes arquivadas**: `2026-12-01-catalogo-intake-em-lote` e
+  `2026-12-01-adaptacao-onda-1-edicoes-t20`, com os deltas mesclados em
+  `openspec/specs/catalogo-adaptacoes`.
+- **Requirements longos divididos**: 41 requirements com mais de 500 caracteres viraram 63
+  requisitos atômicos, com exemplos e casos de borda movidos para scenarios Given-When-Then
+  (113 → 175 requirements, nenhum removido). `openspec validate --specs --strict` passou de
+  **4 passed / 8 failed** para **12 passed / 0 failed**, sem warnings.
+- **QMD (L4b) deixou de ser cego para o SDD**: coleções `compendios-t20-openspec` (138 documentos)
+  e `compendios-t20-openspec-config`, com vetores gerados e busca verificada.
+
 ## Não lançado — onda 1 de adaptação (edição T20) e OCR
 
 - **Classificador de era** `scripts/era-classifier.js`: decide `T20` / `TORMENTA_RPG_3.5` / `INDEFINIDO` por marcadores textuais (`Defesa` + `fort/ref/von`, `Pontos de Vida`, `PV` vs `CA n (…)`, `LB;`, `For n, Des n`), com contagens e páginas testemunhas. Resultado gravado em `catalogo.json` (`sistema_era`) e no `digest.md` dos 136 materiais: **67 T20, 4 Tormenta RPG 3.5, 65 indefinidos** — só material T20 entra na fila de adaptação, porque converter 3.5 exigiria inventar números.
