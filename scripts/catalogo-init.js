@@ -70,6 +70,7 @@ const SUBTYPE_LABELS = {
 };
 
 const EDITION_METADATA = {
+  'DB-0233': { serie: 'Dragão Brasil', campanha: null, edicao: 233, titulo: 'Dragão Brasil #233', pdfMatch: /233/ },
   'DB-0226': { serie: 'Dragão Brasil', campanha: null, edicao: 226, titulo: 'Dragão Brasil #226', pdfMatch: /226/ },
   'DB-0227': { serie: 'Dragão Brasil', campanha: null, edicao: 227, titulo: 'Dragão Brasil #227', pdfMatch: /227/ },
   'DB-0228': { serie: 'Dragão Brasil', campanha: null, edicao: 228, titulo: 'Dragão Brasil #228', pdfMatch: /228/ },
@@ -78,6 +79,7 @@ const EDITION_METADATA = {
   'DB-0231': { serie: 'Dragão Brasil', campanha: null, edicao: 231, titulo: 'Dragão Brasil #231', pdfMatch: /231/ },
   'DB-0232': { serie: 'Dragão Brasil', campanha: null, edicao: 232, titulo: 'Dragão Brasil #232', pdfMatch: /232/ },
   'DB-0210': { serie: 'Dragão Brasil', campanha: null, edicao: 210, titulo: 'Dragão Brasil #210', pdfMatch: /210/ },
+  'DB-0211': { serie: 'Dragão Brasil', campanha: null, edicao: 211, titulo: 'Dragão Brasil #211', pdfMatch: /211/ },
   'RT20-021': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 21, titulo: 'Fúlgor dos Deuses — Edição 21', pdfMatch: /RT20-21/i },
   'RT20-022': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 22, titulo: 'Fúlgor dos Deuses — Edição 22', pdfMatch: /RT20-22/i },
   'RT20-023': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 23, titulo: 'Fúlgor dos Deuses — Edição 23', pdfMatch: /RT20-23/i },
@@ -160,6 +162,36 @@ function sha256File(filePath) {
     fs.closeSync(fd);
   }
   return `sha256:${hash.digest('hex')}`;
+}
+
+// `--dry-run`: reconcilia tudo em memória e NÃO escreve nada (nem em `catalogo/`,
+// nem em `catalogo/materiais/<ID>/`) — usado para provar que o init não regride campos.
+const DRY_RUN = process.argv.includes('--dry-run');
+const arquivosNaoEscritos = [];
+
+function escrever(destino, dados) {
+  if (DRY_RUN) {
+    arquivosNaoEscritos.push(destino);
+    return;
+  }
+  fs.writeFileSync(destino, dados);
+}
+
+/**
+ * Merge de reconciliação: o material anterior (`prev`) é a base e apenas os
+ * campos efetivamente recalculados por esta execução sobrescrevem.
+ *
+ * Sem isso, o init reescrevia a entrada a partir de uma whitelist e apagava
+ * qualquer campo gravado por outro passo — foi assim que `sistema_era`
+ * (gravado pelo `catalogo-intake`) desaparecia do `catalogo.json` no init seguinte.
+ */
+function preservarCamposDesconhecidos(prev, novo) {
+  if (!prev) return novo;
+  const saida = { ...novo };
+  for (const [campo, valor] of Object.entries(prev)) {
+    if (!(campo in saida)) saida[campo] = valor;
+  }
+  return saida;
 }
 
 function collectScriptIdMap() {
@@ -339,6 +371,7 @@ async function scanAllPacks() {
 }
 
 function ensureMaterialSkeleton(material, artifacts) {
+  if (DRY_RUN) return; // dry-run não cria/atualiza `catalogo/materiais/<ID>/`
   const dir = path.join(MATERIAIS_DIR, material.id);
   fs.mkdirSync(dir, { recursive: true });
 
@@ -433,12 +466,14 @@ function ensureMaterialSkeleton(material, artifacts) {
 }
 
 async function main() {
-  fs.mkdirSync(MATERIAIS_DIR, { recursive: true });
+  if (!DRY_RUN) fs.mkdirSync(MATERIAIS_DIR, { recursive: true });
 
   const idToEdition = collectScriptIdMap();
   const pdfFiles = discoverPdfFiles();
   const pdfById = new Map(pdfFiles.map(p => [p.id, p]));
-  const allDocs = await scanAllPacks();
+  // `--dry-run` não abre LevelDB: abrir um pack grava LOG/MANIFEST dentro de `packs/`
+  // (comprovado) e o init não pode tocar em `packs/`. O legado é herdado do catálogo anterior.
+  const allDocs = DRY_RUN ? [] : await scanAllPacks();
 
   const existingCatalogoPath = path.join(CATALOGO_DIR, 'catalogo.json');
   let existingCatalogo = { materiais: {} };
@@ -453,6 +488,14 @@ async function main() {
   const materiaisMap = new Map();
   const artefatosList = [];
   const now = new Date().toISOString();
+
+  if (DRY_RUN) {
+    // Sem varredura de packs, o acervo legado (que só existe por causa dos docs dos packs)
+    // é herdado do catálogo anterior para que o resumo continue comparável.
+    for (const [id, prevMat] of Object.entries(existingCatalogo.materiais || {})) {
+      if (prevMat && prevMat.origem_tipo === 'LEGADO_MANUAL') materiaisMap.set(id, { ...prevMat });
+    }
+  }
 
   // 1. Registrar todas as edições e publicações criadas/processadas pelo agente
   const activePublications = new Map(Object.entries(EDITION_METADATA));
@@ -482,7 +525,7 @@ async function main() {
     if (hashChanged) initialStatus = 'DESATUALIZADO';
     else if (prev?.status && prev.status !== 'REGISTRADO') initialStatus = prev.status;
 
-    materiaisMap.set(matId, {
+    materiaisMap.set(matId, preservarCamposDesconhecidos(prev, {
       id: matId,
       titulo: meta.titulo,
       serie: meta.serie,
@@ -503,7 +546,7 @@ async function main() {
       ...(prev?.cobertura_extracao ? { cobertura_extracao: prev.cobertura_extracao } : {}),
       ...(prev?.contagem_candidatos ? { contagem_candidatos: prev.contagem_candidatos } : {}),
       atualizado_em: now
-    });
+    }));
   }
 
   // Mapa rápido pack hierárquico -> material_id (prioritário para evitar falso vínculo por citação em scripts)
@@ -542,7 +585,7 @@ async function main() {
 
     if (!materiaisMap.has(matId)) {
       const isFulgorLegacy = matId === 'LEGADO-RT20-FULLGOR-PRE25';
-      materiaisMap.set(matId, {
+      materiaisMap.set(matId, preservarCamposDesconhecidos(existingCatalogo.materiais?.[matId], {
         id: matId,
         titulo: isFulgorLegacy
           ? 'Revista Tormenta 20 — Fúlgor dos Deuses (#21–#24 Legado Manual)'
@@ -563,7 +606,7 @@ async function main() {
         cobertura_pdf: 'N/A (Legado Manual)',
         iteracoes_loop: 0,
         atualizado_em: now
-      });
+      }));
     }
 
     const mat = materiaisMap.get(matId);
@@ -609,7 +652,7 @@ async function main() {
     // Preserva o estado de intake (EM_DIGESTAO e derivados) já registrado pelo
     // `scripts/catalogo-intake.js` — o init não pode regredir material processado.
     const prevIntake = existingCatalogo.materiais?.[pdf.id];
-    materiaisMap.set(pdf.id, {
+    materiaisMap.set(pdf.id, preservarCamposDesconhecidos(prevIntake, {
       id: pdf.id,
       titulo: pdf.titulo,
       serie: pdf.serie,
@@ -632,7 +675,7 @@ async function main() {
       ...(prevIntake?.cobertura_extracao ? { cobertura_extracao: prevIntake.cobertura_extracao } : {}),
       ...(prevIntake?.contagem_candidatos ? { contagem_candidatos: prevIntake.contagem_candidatos } : {}),
       atualizado_em: now
-    });
+    }));
   }
 
   // Contagens por material
@@ -683,11 +726,11 @@ async function main() {
     ).length
   };
 
-  fs.writeFileSync(
+  escrever(
     path.join(CATALOGO_DIR, 'catalogo.json'),
     JSON.stringify({ versao: '2.0.0', resumo, fontes: SOURCE_PATHS, materiais: materiaisObj }, null, 2)
   );
-  fs.writeFileSync(
+  escrever(
     path.join(CATALOGO_DIR, 'artefatos.json'),
     JSON.stringify({ versao: '2.0.0', gerado_em: now, total: artefatosList.length, artefatos: artefatosList }, null, 2)
   );
@@ -755,11 +798,11 @@ async function main() {
       : []),
     ''
   ];
-  fs.writeFileSync(path.join(CATALOGO_DIR, 'CATALOGO.md'), md.join('\n'));
+  escrever(path.join(CATALOGO_DIR, 'CATALOGO.md'), md.join('\n'));
 
   const auditLogPath = path.join(CATALOGO_DIR, 'auditoria.jsonl');
   if (!fs.existsSync(auditLogPath)) {
-    fs.writeFileSync(
+    escrever(
       auditLogPath,
       JSON.stringify({
         timestamp: now,
@@ -773,8 +816,25 @@ async function main() {
     );
   }
 
-  console.log('✅ Catálogo inicializado/reconciliado com sucesso:');
+  const prevComEra = Object.values(existingCatalogo.materiais || {}).filter(m => m && m.sistema_era).length;
+  const novoComEra = Object.values(materiaisObj).filter(m => m.sistema_era).length;
+  const erasPerdidas = Object.values(materiaisObj)
+    .filter(m => existingCatalogo.materiais?.[m.id]?.sistema_era && !m.sistema_era)
+    .map(m => m.id);
+
+  if (DRY_RUN) {
+    console.log('🔎 [--dry-run] nada foi escrito — catálogo reconciliado só em memória:');
+    console.log(`   arquivos que seriam gravados: ${[...new Set(arquivosNaoEscritos.map(p => path.relative(ROOT_DIR, p)))].join(', ') || '(nenhum)'}`);
+    console.log('   packs/ não foi aberto (abrir LevelDB grava LOG/MANIFEST dentro de packs/); legado herdado do catálogo anterior.');
+  } else {
+    console.log('✅ Catálogo inicializado/reconciliado com sucesso:');
+  }
   console.log(JSON.stringify(resumo, null, 2));
+  console.log(
+    `sistema_era — antes: ${prevComEra} | depois: ${novoComEra} | apagados pelo init: ${erasPerdidas.length}${
+      erasPerdidas.length ? ` (${erasPerdidas.slice(0, 10).join(', ')}${erasPerdidas.length > 10 ? ', …' : ''})` : ''
+    }`
+  );
 }
 
 if (require.main === module) {
@@ -784,4 +844,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { main, resolveTargetPack, EDITION_METADATA, SUBTYPE_LABELS };
+module.exports = { main, resolveTargetPack, EDITION_METADATA, SUBTYPE_LABELS, preservarCamposDesconhecidos };

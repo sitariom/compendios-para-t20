@@ -17,8 +17,10 @@ const {
   detectarItens,
   dedupe,
   lerExtracao,
-  gravarExtracao
+  gravarExtracao,
+  remapearEra
 } = require('./catalogo-intake');
+const { preservarCamposDesconhecidos } = require('./catalogo-init');
 
 const paginas = [
   {

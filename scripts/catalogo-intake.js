@@ -17,6 +17,7 @@
  *   node scripts/catalogo-intake.js --material DB-0112
  *   node scripts/catalogo-intake.js --serie "Dragão Brasil" --limit 5
  *   node scripts/catalogo-intake.js --force --min-cobertura 40
+ *   node scripts/catalogo-intake.js --remap             # regrava `sistema_era` de todo o catálogo
  *   node scripts/catalogo-intake.js --audit
  */
 
@@ -485,6 +486,64 @@ function intakeMaterial(catalogo, material, opts, spellIndex) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Remap de era (--remap)
+ * ------------------------------------------------------------------ */
+
+/** Filtro comum de escopo: `--material` isola um ID; senão vale `--status` (ou todos, se null). */
+function filtrarAlvo(materiais, opts) {
+  let alvo = opts.material
+    ? materiais.filter((m) => m.id === opts.material)
+    : opts.status
+      ? materiais.filter((m) => m.status === opts.status)
+      : materiais.slice();
+  if (opts.serie) alvo = alvo.filter((m) => String(m.serie || '').includes(opts.serie));
+  if (opts.limit) alvo = alvo.slice(0, opts.limit);
+  return alvo;
+}
+
+/**
+ * Recomputa `sistema_era` a partir da extração já em disco (sem reabrir o PDF)
+ * e grava o valor no catálogo: `T20` | `TORMENTA_RPG_3.5` | `INDEFINIDO`.
+ *
+ * Idempotente: só toca o material quando o valor muda. Material sem extração
+ * fica SEM era e é reportado como `sem_evidencia` — a era nunca é suposta por
+ * título, edição ou data (regra do `openspec/changes/2026-12-01-adaptacao-onda-1-edicoes-t20`).
+ *
+ * @param {Array<object>} materiais entradas do catálogo (mutadas in-place)
+ * @param {{materiaisDir?: string}} [opts]
+ */
+function remapearEra(materiais, opts = {}) {
+  const dirRaiz = opts.materiaisDir || MATERIAIS_DIR;
+  const resumo = {
+    avaliados: 0,
+    alterados: 0,
+    inalterados: 0,
+    sem_evidencia: 0,
+    eras: { T20: 0, 'TORMENTA_RPG_3.5': 0, INDEFINIDO: 0 },
+    sem_evidencia_ids: []
+  };
+  for (const material of materiais) {
+    resumo.avaliados++;
+    const extracao = lerExtracao(path.join(dirRaiz, material.id));
+    if (!extracao || !Array.isArray(extracao.paginas) || !extracao.paginas.length) {
+      resumo.sem_evidencia++;
+      resumo.sem_evidencia_ids.push(material.id);
+      continue;
+    }
+    const { era } = classificarEra(extracao.paginas);
+    resumo.eras[era]++;
+    if (material.sistema_era === era) {
+      resumo.inalterados++;
+      continue;
+    }
+    material.sistema_era = era;
+    material.atualizado_em = new Date().toISOString();
+    resumo.alterados++;
+  }
+  return resumo;
+}
+
+/* ------------------------------------------------------------------ *
  * Auditoria
  * ------------------------------------------------------------------ */
 
@@ -543,10 +602,29 @@ function main() {
     process.exit(ok ? 0 : 1);
   }
 
+  if (opts.remap) {
+    // `--remap` não roda intake: recomputa só a era, de todo o catálogo (sem filtro de status).
+    const alvoRemap = filtrarAlvo(materiais, { ...opts, status: null });
+    const r = remapearEra(alvoRemap, opts);
+    saveCatalogo(catalogo);
+    console.log('\n=== REMAP DE ERA (sistema_era) ===');
+    console.log(
+      `materiais avaliados: ${r.avaliados} | alterados: ${r.alterados} | inalterados: ${r.inalterados} | sem extração (sem era): ${r.sem_evidencia}`
+    );
+    console.log(
+      `eras: T20=${r.eras.T20} · TORMENTA_RPG_3.5=${r.eras['TORMENTA_RPG_3.5']} · INDEFINIDO=${r.eras.INDEFINIDO}`
+    );
+    if (r.sem_evidencia_ids.length) {
+      const amostra = r.sem_evidencia_ids.slice(0, 10).join(', ');
+      console.log(
+        `  ⚠ ${r.sem_evidencia_ids.length} material(is) sem extração em disco — era NÃO gravada (nenhuma suposição): ${amostra}${r.sem_evidencia_ids.length > 10 ? ', …' : ''}`
+      );
+    }
+    process.exit(0);
+  }
+
   const spellIndex = carregarIndiceMagias();
-  let alvo = materiais.filter((m) => (opts.material ? m.id === opts.material : m.status === opts.status));
-  if (opts.serie) alvo = alvo.filter((m) => String(m.serie || '').includes(opts.serie));
-  if (opts.limit) alvo = alvo.slice(0, opts.limit);
+  let alvo = filtrarAlvo(materiais, opts);
 
   if (!alvo.length) {
     console.log('Nenhum material no escopo informado.');
@@ -582,4 +660,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { listaMateriais, lerExtracao, gravarExtracao, extrairPdf, classificarEra, detectarSecoes, detectarAtores, detectarTabelas, detectarItens, detectarMagias, dedupe, auditar };
+module.exports = { listaMateriais, lerExtracao, gravarExtracao, extrairPdf, classificarEra, detectarSecoes, detectarAtores, detectarTabelas, detectarItens, detectarMagias, dedupe, auditar, filtrarAlvo, remapearEra };
