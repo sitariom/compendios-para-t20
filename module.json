@@ -75,6 +75,20 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0211-ameacas",
+      "label": "Ameaças (DB-0211)",
+      "path": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0211-diarios",
+      "label": "Diários (DB-0211)",
+      "path": "packs/revistas/dragao-brasil/edicao-211/db-0211-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0226-ameacas",
       "label": "Ameaças (DB-0226)",
       "path": "packs/revistas/dragao-brasil/edicao-226/db-0226-ameacas",
@@ -302,6 +316,48 @@
       "name": "db-0232-tabelas",
       "label": "Tabelas (DB-0232)",
       "path": "packs/revistas/dragao-brasil/edicao-232/db-0232-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-ameacas",
+      "label": "Ameaças (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-diarios",
+      "label": "Diários (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-equipamentos",
+      "label": "Equipamentos (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-poderes",
+      "label": "Poderes & Origens (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-racas",
+      "label": "Raças (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-tabelas",
+      "label": "Tabelas (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-tabelas",
       "type": "RollTable",
       "system": "tormenta20"
     },
@@ -1100,10 +1156,19 @@
       "packs": [],
       "folders": [
         {
-          "name": "Edição 227",
+          "name": "Edição 210",
           "sorting": "m",
           "packs": [
-            "db-0227-ameacas"
+            "db-0210-ameacas",
+            "db-0210-diarios"
+          ]
+        },
+        {
+          "name": "Edição 211",
+          "sorting": "m",
+          "packs": [
+            "db-0211-ameacas",
+            "db-0211-diarios"
           ]
         },
         {
@@ -1112,6 +1177,13 @@
           "packs": [
             "db-0226-ameacas",
             "db-0226-diarios"
+          ]
+        },
+        {
+          "name": "Edição 227",
+          "sorting": "m",
+          "packs": [
+            "db-0227-ameacas"
           ]
         },
         {
@@ -1125,6 +1197,32 @@
             "db-0228-magias",
             "db-0228-poderes",
             "db-0228-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 229",
+          "sorting": "m",
+          "packs": [
+            "db-0229-ameacas",
+            "db-0229-armas",
+            "db-0229-consumiveis",
+            "db-0229-diarios",
+            "db-0229-equipamentos",
+            "db-0229-poderes",
+            "db-0229-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 230",
+          "sorting": "m",
+          "packs": [
+            "db-0230-ameacas",
+            "db-0230-armas",
+            "db-0230-consumiveis",
+            "db-0230-diarios",
+            "db-0230-equipamentos",
+            "db-0230-poderes",
+            "db-0230-tabelas"
           ]
         },
         {
@@ -1149,29 +1247,15 @@
           ]
         },
         {
-          "name": "Edição 230",
+          "name": "Edição 233",
           "sorting": "m",
           "packs": [
-            "db-0230-ameacas",
-            "db-0230-armas",
-            "db-0230-consumiveis",
-            "db-0230-diarios",
-            "db-0230-equipamentos",
-            "db-0230-poderes",
-            "db-0230-tabelas"
-          ]
-        },
-        {
-          "name": "Edição 229",
-          "sorting": "m",
-          "packs": [
-            "db-0229-ameacas",
-            "db-0229-armas",
-            "db-0229-consumiveis",
-            "db-0229-diarios",
-            "db-0229-equipamentos",
-            "db-0229-poderes",
-            "db-0229-tabelas"
+            "db-0233-ameacas",
+            "db-0233-diarios",
+            "db-0233-equipamentos",
+            "db-0233-poderes",
+            "db-0233-racas",
+            "db-0233-tabelas"
           ]
         }
       ]

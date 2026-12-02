@@ -1,18 +1,19 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-01T17:02:51.652Z`
+> Atualizado em: `2026-12-02T04:49:49.221Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 6244 (**449** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 6267 (**472** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
-- **Materiais com Intake Concluído (`EM_DIGESTAO`):** 135 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
+- **Materiais com Intake Concluído (`EM_DIGESTAO`):** 134 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
 
 ## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)
 | ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|---|---|
-| `DB-0210` | Dragão Brasil #210 | Dragão Brasil → Edição 210 | 2 | 0 | 0 | 1 | 0 | 0 | `PENDENTE` | `PENDENTE` | `REPROVADO` |
+| `DB-0210` | Dragão Brasil #210 | Dragão Brasil → Edição 210 | 2 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0211` | Dragão Brasil #211 | Dragão Brasil → Edição 211 | 8 | 0 | 0 | 1 | 0 | 0 | `PENDENTE` | `PENDENTE` | `EM_DIGESTAO` |
 | `DB-0226` | Dragão Brasil #226 | Dragão Brasil → Edição 226 | 3 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0227` | Dragão Brasil #227 | Dragão Brasil → Edição 227 | 5 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0228` | Dragão Brasil #228 | Dragão Brasil → Edição 228 | 4 | 19 | 1 | 0 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -20,6 +21,7 @@
 | `DB-0230` | Dragão Brasil #230 | Dragão Brasil → Edição 230 | 14 | 9 | 0 | 2 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0231` | Dragão Brasil #231 | Dragão Brasil → Edição 231 | 10 | 18 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0232` | Dragão Brasil #232 | Dragão Brasil → Edição 232 | 15 | 13 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0233` | Dragão Brasil #233 | Dragão Brasil → Edição 233 | 4 | 6 | 0 | 3 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
 | `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | 4 | 11 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
 | `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
@@ -251,7 +253,6 @@
 | `DB-0223` | Dragão Brasil #223 | Dragão Brasil #223 | 88% (113/129) | 202 | `PENDENTE` |
 | `DB-0224` | Dragão Brasil #224 | Dragão Brasil #224 | 88% (114/129) | 173 | `PENDENTE` |
 | `DB-0225` | Dragão Brasil #225 | Dragão Brasil #225 | 85% (106/125) | 185 | `PENDENTE` |
-| `DB-0233` | Dragão Brasil #233 | Dragão Brasil #233 | 88% (85/97) | 272 | `PENDENTE` |
 
 ## 4. Fila de Materiais Descobertos a Processar (`REGISTRADO`)
 
@@ -344,4 +345,4 @@
 | `DB-0170` | Dragão Brasil #170 | Dragão Brasil → Edição 170 | `EM_DIGESTAO` |
 | `DB-0171` | Dragão Brasil #171 | Dragão Brasil → Edição 171 | `EM_DIGESTAO` |
 
-_... e mais 54 edições da Dragão Brasil em `catalogo/catalogo.json`._
+_... e mais 52 edições da Dragão Brasil em `catalogo/catalogo.json`._
