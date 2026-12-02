@@ -38,5 +38,5 @@
 
 - [x] 5.1 Specs sincronizados (`openspec/specs/actors-specification`, `audit-validation-remediation-loop`).
 - [x] 5.2 `CHANGELOG.md` + nota de decisão em `docs/memory/`.
-- [ ] 5.3 Persistir decisão em Engram (L1) e foco em Mnemosyne (L3).
-- [ ] 5.4 Release (bump + tag + push) **somente com autorização explícita do usuário**.
+- [x] 5.3 Persistir decisão em Engram (L1) e foco em Mnemosyne (L3). Feito: Engram #533 (decisão das duas vozes) e #544; foco em Mnemosyne L3 na chave `projeto/compendios-t20/foco`.
+- [x] 5.4 Release (bump + tag + push) **somente com autorização explícita do usuário**. Feito na v2.7.0 (commit 437fa28, tag publicada, workflow Release Creation success, assets module.json + module.zip).
