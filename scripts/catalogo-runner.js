@@ -16,6 +16,7 @@ const path = require('path');
 const crypto = require('crypto');
 const { ClassicLevel } = require('classic-level');
 const { discoverPacksFromModuleJson } = require('./pack-discovery');
+const { camposAusentes, carregarCanonicos } = require('./lib/screen-audit');
 const {
   MONITORED_CDS,
   MONITORED_EQUIPAMENTOS,
@@ -267,6 +268,12 @@ function validateItemDataModel(item, divergences, prefix = '') {
 /**
  * Executa validação estrutural + DataModel + PDF/Auditoria Cega para 1 artefato.
  */
+let _canonicos = null;
+function canonicos() {
+  if (!_canonicos) _canonicos = carregarCanonicos();
+  return _canonicos;
+}
+
 function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = false) {
   const divergences = [];
   const { doc, subDocs, subEffects } = record;
@@ -389,6 +396,18 @@ function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = fals
     } catch {
       divergences.push({ code: 'BLIND_AUDIT_INVALID_EXTRACT', msg: 'extracao.json(.gz) inválido' });
     }
+  }
+
+  // Campos canônicos do tipo (fonte: scripts/data/campos-canonicos.json).
+  // O DataModel aceita campo ausente; o contrato de completude, não.
+  const faltando = camposAusentes(doc, art.tipo, canonicos());
+  if (faltando.length) {
+    art.campos_faltando = faltando;
+    for (const campo of faltando) {
+      divergences.push({ code: 'MISSING_CANONICAL_FIELD', msg: `Campo canônico ausente: ${campo}` });
+    }
+  } else {
+    delete art.campos_faltando;
   }
 
   return divergences;

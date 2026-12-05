@@ -1,0 +1,140 @@
+{
+  "_doc": "Conjuntos canônicos de campos por tipo, gerados de scripts/create-entry.js por scripts/gen-campos-canonicos.js. Consumido por scripts/lib/screen-audit.js (gate de tela) e por scripts/catalogo-runner.js (loop de auditoria). Não editar à mão.",
+  "geradoEm": "2026-12-05",
+  "Actor": {
+    "sistema": [
+      "atributos",
+      "attributes",
+      "detalhes",
+      "dinheiro",
+      "modificadores",
+      "pericias",
+      "resources",
+      "tracos"
+    ],
+    "documento": [
+      "_id",
+      "_stats",
+      "effects",
+      "flags",
+      "folder",
+      "img",
+      "items",
+      "name",
+      "ownership",
+      "prototypeToken",
+      "sort",
+      "system",
+      "type"
+    ]
+  },
+  "Item": {
+    "sistema": [
+      "alcance",
+      "alvo",
+      "area",
+      "ativacao",
+      "automationtags",
+      "carregado",
+      "chatFlavor",
+      "chatGif",
+      "consume",
+      "description",
+      "duracao",
+      "efeito",
+      "encantos",
+      "equipado",
+      "equipado2",
+      "espacos",
+      "melhorias",
+      "origin",
+      "peso",
+      "preco",
+      "pv",
+      "qtd",
+      "range",
+      "rd",
+      "resistencia",
+      "rolls",
+      "rolltags",
+      "source",
+      "tags",
+      "target",
+      "tipo",
+      "upgrades"
+    ],
+    "documento": [
+      "_id",
+      "_stats",
+      "effects",
+      "flags",
+      "folder",
+      "img",
+      "name",
+      "ownership",
+      "sort",
+      "system",
+      "type"
+    ]
+  },
+  "JournalEntry": {
+    "documento": [
+      "_id",
+      "_stats",
+      "flags",
+      "folder",
+      "name",
+      "ownership",
+      "pages",
+      "sort"
+    ]
+  },
+  "RollTable": {
+    "documento": [
+      "_id",
+      "_stats",
+      "description",
+      "displayRoll",
+      "flags",
+      "folder",
+      "formula",
+      "img",
+      "name",
+      "ownership",
+      "replacement",
+      "results",
+      "sort"
+    ]
+  },
+  "Macro": {
+    "documento": [
+      "_id",
+      "_stats",
+      "author",
+      "command",
+      "flags",
+      "folder",
+      "img",
+      "name",
+      "ownership",
+      "scope",
+      "sort",
+      "type"
+    ]
+  },
+  "Playlist": {
+    "documento": [
+      "_id",
+      "_stats",
+      "fade",
+      "flags",
+      "folder",
+      "mode",
+      "name",
+      "ownership",
+      "playing",
+      "sort",
+      "sounds"
+    ]
+  }
+}

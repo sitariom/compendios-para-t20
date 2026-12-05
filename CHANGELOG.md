@@ -1,5 +1,40 @@
 # Changelog
 
+## v2.7.4 — 2026-12-05
+
+Gate de tela **profundo**: passa a conferir valor por valor, rolar tudo o que rola, executar macro e
+percorrer todas as páginas — e a amostragem cobre **todos** os tipos de criação.
+
+### Auditoria profunda (novo `scripts/lib/screen-audit.js`)
+
+- **Campos**: contrato lido do **DataModel vivo** do sistema (`CONFIG.Item/Actor.dataModels[tipo]`),
+  com `scripts/data/campos-canonicos.json` como fallback. Campo ausente reprova; campo vazio é
+  reportado.
+- **Valores na tela × no documento**: percorre **todas as abas**, coleta `[name^="system."]` e
+  compara campo a campo. Divergência reprova e o relatório guarda o valor do documento, o valor
+  renderizado e as opções do `select`.
+- **Rolagens**: Iniciativa + **cada arma** + **cada poder com `rolls`** + **cada magia** de um ator;
+  `roll()` de item rolável; `draw()` até cobrir **todos** os resultados da tabela. Cartão de chat
+  obrigatório, e os cartões do teste são apagados ao final.
+- **Efeitos**: alterna **todos** os `ActiveEffect` (ida e volta).
+- **Diário**: percorre **todas** as páginas.
+- **Macro**: **executa**, captura o diálogo e exige zero exceção.
+- **Playlist**: passa a ser amostrada e conferida (`sounds` presentes e renderizados).
+- **Cobertura**: 1 documento de cada `tipo:subtipo` do material, até 3 por tipo
+  (`--por-tipo`); tipo presente no catálogo e ausente da amostra **reprova**.
+
+### Defeito real encontrado e corrigido
+
+`BUILD`: `papel` era gravado cru em `system.detalhes.role`, mas o seletor do sistema só conhece
+`solo | lackey | special`. `padrao`/`lacaio` caíam no primeiro item da lista — a ficha mostrava
+`solo` para um monstro padrão. Agora há mapa explícito (`padrao` → sem papel, `lacaio` → `lackey`,
+`especial` → `special`), e o gate reprova valor fora do domínio.
+
+### Compatibilidade
+
+`--no-deep` mantém o caminho raso para depuração e o relatório grava `modo: "legacy"`; promoção a
+`PUBLICADO` só acontece em modo profundo.
+
 ## v2.7.3 — 2026-12-05
 
 Corrige a tabela de *Torre dos Pesadelos*, encontrada pela auditoria cega

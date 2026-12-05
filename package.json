@@ -1,6 +1,6 @@
 {
   "name": "compendios-para-t20",
-  "version": "2.7.3",
+  "version": "2.7.4",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20 no Foundry VTT.",
   "scripts": {
     "stats": "node scripts/stats.js",
@@ -66,7 +66,8 @@
     "validate:db233": "node scripts/validate-db233-compliance.js",
     "test:db233": "node --test scripts/test-db233-adaptacao.js",
     "test:playwright-biography": "node --test scripts/test-playwright-biography.js",
-    "validate:pub:torre-pesadelos": "node scripts/validate-pub-torre-pesadelos.js"
+    "validate:pub:torre-pesadelos": "node scripts/validate-pub-torre-pesadelos.js",
+    "test:screen-audit": "node --test scripts/test-screen-audit.js"
   },
   "repository": {
     "type": "git",

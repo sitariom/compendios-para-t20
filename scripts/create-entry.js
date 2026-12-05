@@ -1544,6 +1544,25 @@ function buildCanonicalBiography({
   ].filter(Boolean).join('');
 }
 
+/**
+ * O seletor "Papel" do sistema Tormenta20 só conhece `solo`, `lackey` e `special`.
+ * Gravar `padrao`/`lacaio` produzia valor fora do domínio: a ficha caía no primeiro item
+ * (`solo`) e o valor real nunca aparecia. Monstro padrão não tem papel → string vazia.
+ */
+const ROLE_MAP = {
+  solo: 'solo',
+  lacaio: 'lackey',
+  lackey: 'lackey',
+  padrao: '',
+  'padrão': '',
+  especial: 'special',
+  special: 'special'
+};
+function ROLE_SISTEMA(papel) {
+  const chave = String(papel ?? '').toLowerCase().trim();
+  return Object.prototype.hasOwnProperty.call(ROLE_MAP, chave) ? ROLE_MAP[chave] : '';
+}
+
 function buildNpcActor({
   id = null,
   name,
@@ -1836,7 +1855,7 @@ function buildNpcActor({
         resistencias: resistenciasTexto || rd || (typeof resistencias === 'string' ? resistencias : (resistencias.txt || resistencias.texto || '')),
         idiomas: idiomasStr,
         tesouro: tesouro || 'Nenhum',
-        role: papel,
+        role: ROLE_SISTEMA(papel),
         ataquescac: ataquescac || '',
         movimento: movStr,
         ataquesad: ataquesad || ''

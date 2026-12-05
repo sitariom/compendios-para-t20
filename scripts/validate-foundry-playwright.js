@@ -11,6 +11,14 @@
 
 const fs = require('fs');
 const path = require('path');
+const {
+  carregarCanonicos,
+  planejarAmostragem,
+  tiposDescobertos,
+  vereditoAmostra,
+  resumirCobertura,
+  auditarDocumentoNaPagina
+} = require('./lib/screen-audit');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const ENV_PATH = path.join(ROOT_DIR, '.env');
@@ -855,16 +863,18 @@ async function restoreSheetTab(page, uuid, tab) {
   }, { uuid, tab }).catch(() => {});
 }
 
-async function validateMaterialInPage(page, { materialId, catalogo, artefatos, world, url, updateResult, runtime, pregameErrors, consoleErrors, pageErrors, networkErrors }) {
+async function validateMaterialInPage(page, { materialId, catalogo, artefatos, world, url, updateResult, runtime, pregameErrors, consoleErrors, pageErrors, networkErrors, deep = true, porTipo = 3 }) {
   const mat = catalogo.materiais?.[materialId];
   if (!mat) {
     throw new Error(`Material "${materialId}" não encontrado em catalogo/catalogo.json.`);
   }
 
-  const baseSamples = buildSamplePlan(materialId, artefatos);
+  const baseSamples = planejarAmostragem(artefatos, { materialId, porTipo });
   // Inclui itens EMBUTIDOS (magias/poderes das fichas) — antes ficavam fora da amostra.
   const extras = await embeddedSamplesFromPacks(baseSamples.filter((s) => s.tipo === 'Actor'));
-  const samples = buildSamplePlan(materialId, artefatos, extras);
+  const samples = planejarAmostragem(artefatos, { materialId, porTipo, extras });
+  const tiposSemAmostra = tiposDescobertos(artefatos, samples, materialId);
+  const canonicos = carregarCanonicos();
   const evidenciasDir = path.join(CATALOGO_DIR, 'materiais', materialId, 'playwright-evidencias');
   fs.mkdirSync(evidenciasDir, { recursive: true });
   const reportPath = path.join(evidenciasDir, 'report.json');
@@ -962,6 +972,16 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
       };
     }, { uuid: s.uuid, tipo: s.tipo });
 
+    let deepRes = null;
+    if (deep) {
+      try {
+        deepRes = await page.evaluate(auditarDocumentoNaPagina, { uuid: s.uuid, canonicos });
+      } catch (err) {
+        deepRes = { erro: String(err?.message || err) };
+      }
+      if (deepRes?.erro) console.error(`  x auditoria profunda de ${s.nome}: ${deepRes.erro}`);
+    }
+
     let biography = null;
     let biographyShotPath = null;
     // O contrato de duas vozes vale para `npc`. Hazards (`Perigo Complexo`) não têm biografia
@@ -1017,9 +1037,19 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
       subtipo: s.subtipo,
       screenshot: shotPath,
       ...prep,
-      ok: Boolean(prep.ok) && (biography ? biography.ok : true),
+      modo: deep ? 'deep' : 'legacy',
+      ok: Boolean(prep.ok) && (biography ? biography.ok : true) && (deep ? vereditoAmostra(deepRes) : true),
       biography,
-      biography_screenshot: biographyShotPath
+      biography_screenshot: biographyShotPath,
+      campos: deepRes?.campos || null,
+      abas: deepRes?.abas || null,
+      rolagens: deepRes?.rolagens || null,
+      efeitos: deepRes?.efeitos || null,
+      paginas: deepRes?.paginas || null,
+      tabela: deepRes?.tabela || null,
+      macro: deepRes?.macro || null,
+      playlist: deepRes?.playlist || null,
+      deep_erro: deepRes?.erro || null
     });
   }
 
@@ -1028,7 +1058,14 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
   const matPageErrors = pageErrors.slice(errStart.page);
   const matNetworkErrors = networkErrors.slice(errStart.network);
 
-  const allOk = matConsoleErrors.length === 0 && matPageErrors.length === 0 && matNetworkErrors.length === 0 && uiErrors.length === 0 && checks.every(c => c.ok);
+  const cobertura = resumirCobertura(samples, checks);
+  const allOk =
+    matConsoleErrors.length === 0 &&
+    matPageErrors.length === 0 &&
+    matNetworkErrors.length === 0 &&
+    uiErrors.length === 0 &&
+    checks.every((c) => c.ok) &&
+    tiposSemAmostra.length === 0;
 
   const atores = checks.filter((c) => c.biography);
   const biographySummary = {
@@ -1058,12 +1095,14 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
     network_errors: matNetworkErrors,
     ui_errors: uiErrors,
     biography_summary: biographySummary,
+    modo: deep ? 'deep' : 'legacy',
+    cobertura: { ...cobertura, tipos_descobertos: tiposSemAmostra },
     checks
   };
   fs.writeFileSync(reportPath, JSON.stringify(report, null, 2), 'utf8');
 
   mat.playwright_status = report.status;
-  if (allOk && mat.status === 'VALIDADO') mat.status = 'PUBLICADO';
+  if (allOk && deep && mat.status === 'VALIDADO') mat.status = 'PUBLICADO';
   fs.writeFileSync(CATALOGO_PATH, JSON.stringify(catalogo, null, 2), 'utf8');
 
   console.log(`${allOk ? '✅' : '❌'} Validação Playwright (${materialId}): ${report.status} (${checks.length} amostras).`);
@@ -1249,7 +1288,9 @@ async function runPlaywrightValidation(options = {}) {
         pregameErrors,
         consoleErrors,
         pageErrors,
-        networkErrors
+        networkErrors,
+        deep: options.deep !== false,
+        porTipo: options.porTipo || 3
       });
       if (!ok) allPassed = false;
     }
@@ -1280,6 +1321,8 @@ function parseCliArgs(argv) {
     else if (a === '--headed') opts.headless = false;
     else if (a === '--allow-world-mismatch') opts.allowWorldMismatch = true;
     else if (a === '--keep-running') opts.returnToSetup = false;
+    else if (a === '--no-deep') opts.deep = false;
+    else if (a === '--por-tipo' && argv[i + 1]) opts.porTipo = Number(argv[++i]);
   }
   return opts;
 }
