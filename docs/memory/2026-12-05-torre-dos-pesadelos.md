@@ -70,11 +70,42 @@ depois implementar, com autonomia total e sem gate de aprovação intermediário
 6. **Churn de LevelDB é inevitável em leitura.** Abrir `Ameacas_T20` + `Itens_T20` para o relatório
    mexeu em 141 bancos; `git restore packs/` + remoção de untracked resolveu e a verificação
    `CURRENT`→`MANIFEST` confirmou 141/141 íntegros.
+7. **Três versões para publicar um material.** A v2.7.1 saiu com ids aleatórios nos embutidos e sem
+   entradas em `catalogo/artefatos.json` — o gate "aprovou" com 0 amostras. A v2.7.2 corrigiu os dois
+   e revelou a tabela sem resultados embutidos; a v2.7.3 fechou o DataModel. Publicar sem rodar os
+   gates **contra o módulo publicado** teria entregue tabela vazia e fichas sem habilidades.
+8. **`npm run zip` não roda no Windows** (depende do binário `zip`): o primeiro release sairia com o
+   `module.zip` de novembro. `scripts/build-module-zip.ps1` empacota com `.NET ZipArchive`.
+9. **Status do artefato importa.** Com `EM_DIGESTAO`, o `catalogo-runner` reporta "fila: 0" e o
+   material parece aprovado. O status inicial do contrato é `PROCESSADO_VALIDACAO_PENDENTE`.
+
+## Deploy e validação de tela (autorizado pelo dono)
+
+Release publicado e mundo de teste atualizado. O caminho exigiu **três versões**, porque cada gate
+achou um defeito diferente:
+
+| Versão | O que entrou | Como foi descoberto |
+|---|---|---|
+| v2.7.1 | 5 packs, 141 no total | pedido de publicação |
+| v2.7.2 | ids determinísticos dos 7 embutidos + artefatos em `catalogo/artefatos.json` | gate de tela: `UUID não encontrado` e primeira passagem com **0 amostras** |
+| v2.7.3 | resultados da tabela como embutidos e com `name` | auditoria cega: `TABLE_NO_RESULTS` e `TABLE_EMPTY_RESULT_NAME` |
+
+Resultado final — módulo **2.7.3**, 141 packs, no mundo `teste-compendios-para-t20`:
+
+- gate de tela **APROVADO com 8 amostras**: 2 atores, 2 itens, diário, tabela, macro e 2 poderes
+  embutidos, **0 imagens quebradas**, rolagens ok;
+- **biografias 2/2 aprovadas** no DOM renderizado (duas vozes, bordas `#800000`/`#006400`, `Fonte:`);
+- auditoria cega: **7/7 validados, 0 bloqueados** nos DataModels v13 + v14;
+- material promovido a **PUBLICADO** com `auditoria_cega: CONCLUIDA` — 29 publicados no catálogo;
+- 141/141 bancos íntegros depois da limpeza de churn.
+
+Ressalva honesta: o servidor tem um asset 404 próprio do mundo (`designer-(56).webp`), alheio ao
+módulo; o gate o registra como erro de pré-jogo e ainda assim aprova o material.
 
 ## Aberto
 
-- **Gate de tela não executado.** O servidor (`lipesrpg.com.br`) serve o módulo 2.7.0 com 136
-  packs; os 5 packs novos existem só na árvore local. Exige atualização do módulo no servidor —
-  ação de deploy, pendente de autorização explícita.
 - 182 violações de biografia pré-existentes nas revistas (88 sem `Fonte:`, 54 sem parágrafo
   Arial, 40 verbetes autorais não registrados) e 2.114 de dívida no acervo legado.
+- O Gate C compartilhado continua sem verificar statblock de JdA; cada publicação de JdA precisa do
+  seu validador dedicado (como `validate-pub-torre-pesadelos.js`) até o `findStatblock` ser
+  corrigido para aceitar `ND` no fim do bloco.

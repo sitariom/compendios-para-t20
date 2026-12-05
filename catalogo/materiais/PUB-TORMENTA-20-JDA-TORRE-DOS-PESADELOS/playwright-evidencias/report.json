@@ -2,41 +2,17 @@
   "material_id": "PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.1",
-    "confirmedDialog": false,
-    "versionAfter": "2.7.2",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.2",
+    "moduleVersion": "2.7.3",
     "packsCount": 141,
     "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-05T20:08:19.976Z",
+  "executado_em": "2026-12-05T20:19:17.521Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,

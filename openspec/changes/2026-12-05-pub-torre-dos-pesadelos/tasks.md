@@ -48,7 +48,16 @@
 - [x] 4.1 `npm run test:biography` **8/8** e `npm run test:playwright-biography` **16/16**.
 - [x] 4.2 `npm run validate:conformance`: material novo com **25 checagens e 0 erros**; total de erros permanece **182** (todas pré-existentes, nenhuma imputável a este material).
 - [x] 4.3 `npx openspec validate --all --strict`: **15 passed, 0 failed** (14 specs + esta change).
-- [ ] 4.4 Gate de tela Playwright no mundo `teste-compendios-para-t20`, com os 2 atores amostrados e biografia aprovada. **Bloqueado**: o servidor serve o módulo 2.7.0 com 136 packs; os 5 packs novos só existem na árvore local. Exige atualizar o módulo no servidor.
+- [x] 4.4 Gate de tela Playwright no mundo `teste-compendios-para-t20`: **APROVADO com 8 amostras** (2 atores + 2 itens + diário + tabela + macro + 2 poderes embutidos), **biografias 2/2 aprovadas**, módulo 2.7.3, 141 packs. Material promovido a **PUBLICADO** (29 no catálogo, auditoria cega `CONCLUIDA`).
+
+**Defeitos que só a tela revelou (todos corrigidos):**
+- 4.5 **Amostragem vazia.** `buildSamplePlan` lê `catalogo/artefatos.json`; sem entradas do material, o gate "aprovou" com **0 amostras** sem abrir nada. O injetor passou a registrar os 7 artefatos com UUID de compêndio.
+- 4.6 **Ids instáveis.** `buildSpecialPower` gera `_id` aleatório por execução; o id local não casava com o publicado no zip e o gate reprovava com `UUID não encontrado` em *Tentáculos* e *Regeneração Biomecânica*. Os 7 embutidos agora têm id fixo e `actor.items` aponta para eles.
+- 4.7 **`TABLE_NO_RESULTS`** (auditoria cega): resultados gravados só no documento da tabela. Foundry guarda resultados como embutidos — agora existem as chaves `!tables.results!<tabela>.<resultado>`.
+- 4.8 **`TABLE_EMPTY_RESULT_NAME`** (auditoria cega): DataModel exige `name` por resultado; os três receberam nome.
+- 4.9 **`npm run zip` não roda no Windows** (sem binário `zip`): o release sairia com zip de novembro. Criado `scripts/build-module-zip.ps1` (`.NET ZipArchive`), que empacota só `module.json`, `CHANGELOG.md`, `assets/` e `packs/`.
+- 4.10 **Chave de embutido**: `buildNpcActor` devolve `{ actorDoc, embeddedDocs }` com `e.key` pronta; usar `d._id` grava `!actors.items!<id>.undefined` e a ficha abre sem habilidades.
+- 4.11 **Status do artefato**: `EM_DIGESTAO` não entra na fila do `catalogo-runner`; o status inicial do contrato é `PROCESSADO_VALIDACAO_PENDENTE`. Com `EM_DIGESTAO`, a auditoria cega reportava "fila: 0" e parecia aprovada.
 
 ## Fase 5 — Política de colisão (decisão do dono)
 
@@ -62,6 +71,6 @@
 
 ## Fase 6 — Fechamento
 
-- [ ] 6.1 Limpar churn de LevelDB (`git restore packs/` + untracked) e conferir `CURRENT`→`MANIFEST` em 141 bancos.
-- [ ] 6.2 `docs/memory/2026-12-05-torre-dos-pesadelos.md` + entrada no `log.md`.
-- [ ] 6.3 Persistir decisão em Engram (L1) e foco em Mnemosyne (L3).
+- [x] 6.1 Limpar churn de LevelDB (`git restore packs/` + untracked) e conferir `CURRENT`→`MANIFEST` em 141 bancos.
+- [x] 6.2 `docs/memory/2026-12-05-torre-dos-pesadelos.md` + entrada no `log.md`.
+- [x] 6.3 Persistir decisão em Engram (L1) e foco em Mnemosyne (L3).
