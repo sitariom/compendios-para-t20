@@ -1,5 +1,47 @@
 # Changelog
 
+## v2.7.1 — 2026-12-05
+
+Publica a primeira adaptação de livro de `T20_valido` sob a política nova de colisão com o acervo
+legado. Packs: **136 → 141**.
+
+### Torre dos Pesadelos — JdA (novo)
+
+- **5 compêndios** em `packs/publicacoes/torre-dos-pesadelos/`: `pub-torre-pesadelos-ameacas`,
+  `-itens`, `-diarios`, `-tabelas`, `-macros`, sob *Tormenta 20 — Livros & Aventuras* →
+  *Torre dos Pesadelos*.
+- **2 atores fiéis ao PDF**: `Cativo` (Construto Médio, ND 5, Def 23, 40 PV, RD 5/mágico, dois
+  tentáculos +20 que agarram sem causar dano — cada tentáculo se rompe com 5 de corte e volta em
+  3d4 horas) e `Centro Nervoso de Arquean` (ND 10, Def 36, 500 PV, RD 20/mágico, com *Manifestar
+  Pesadelo*, *Mente Alienígena* 9d6, *Natureza Onírica* 25%, *Partilhar Pesadelo* aura 30 m e
+  *Regeneração Biomecânica* — 40 PV por estrutura ativa, funcionando mesmo a 0 PV).
+- **2 itens**: `Tomo do Pesadelo` (artefato, 1 espaço, teste estendido de Vontade CD 30 / 5
+  sucessos, com falha total letal) e `Centelha Onírica Menor` (extração CD 25).
+- **Diário de 9 páginas** (uma por cena, cada título citando a página do PDF) e **tabela `1d4`**
+  de eventos do pesadelo.
+- **Macro `Painel do Mestre`**: rastreador das 5 estruturas e cálculo da regeneração publicada
+  (40 PV × estruturas ativas no centro nervoso, 20 PV × ativas no ovário).
+- **Magias citadas não são recriadas** — *Sonho*, *Adaga Mental*, *Desejo* e *Área Escorregadia*
+  continuam sendo referência ao sistema, evitando duplicar `Magias_T20`.
+- **`legacyPurges` vazio**: nenhum documento do acervo legado foi criado, movido ou removido.
+
+### Validação
+
+- `npm run validate:pub:torre-pesadelos` (novo): **61 checagens, 0 erros** — contagem por pack,
+  rodapé `Fonte:` em todo documento, ausência de tipo `magia`, fidelidade numérica de statblock e
+  preservação das regras sem campo no DataModel.
+- O Gate C compartilhado **não** confere statblocks de JdA (`findStatblock` exige `nd` no início do
+  bloco e os livros de JdA publicam o `ND` no fim); o validador dedicado fecha esse furo.
+- Gate compartilhado no material: 25 checagens, 0 erros. Total do repositório segue com as 182
+  violações de biografia pré-existentes, nenhuma imputável a esta publicação.
+
+### Catálogo
+
+- `catalogo/relatorios/colisao-legado.md` (novo): 27 materiais de `T20_valido` comparados com 2.082
+  atores e 2.672 itens do acervo legado — 136 candidatos plausíveis, 82 já cobertos, 54 lacunas.
+- Regra normativa em `catalogo-adaptacoes`: legado avaliado **caso a caso, com relatório**; material
+  inteiramente coberto não é adaptado.
+
 ## v2.7.0 — 2026-12-02
 
 Publica as frentes que estavam em "Não lançado" (intake em lote, onda 1 de adaptação e contrato de

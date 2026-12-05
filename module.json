@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.0",
+  "version": "2.7.1",
   "authors": [
     {
       "name": "sitariom",
@@ -456,6 +456,41 @@
       "name": "pub-gha-av-tabelas",
       "label": "Tabelas (Ghanor — Só Aventuras)",
       "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-ameacas",
+      "label": "Ameaças & Perigos (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-diarios",
+      "label": "Diários (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-itens",
+      "label": "Itens & Artefatos (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-macros",
+      "label": "Macros (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-tabelas",
+      "label": "Tabelas (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-tabelas",
       "type": "RollTable",
       "system": "tormenta20"
     },
@@ -1281,14 +1316,6 @@
           ]
         },
         {
-          "name": "Tormenta 20 FAQ 1.2 (v3)",
-          "sorting": "m",
-          "packs": [
-            "pub-faq-123-diarios",
-            "pub-faq-123-macros"
-          ]
-        },
-        {
           "name": "Coleção Arton — Encartes",
           "sorting": "m",
           "packs": [
@@ -1304,6 +1331,25 @@
           "packs": [
             "pub-enc-deuses-diarios",
             "pub-enc-deuses-tabelas"
+          ]
+        },
+        {
+          "name": "Tormenta 20 FAQ 1.2 (v3)",
+          "sorting": "m",
+          "packs": [
+            "pub-faq-123-diarios",
+            "pub-faq-123-macros"
+          ]
+        },
+        {
+          "name": "Torre dos Pesadelos",
+          "sorting": "m",
+          "packs": [
+            "pub-torre-pesadelos-ameacas",
+            "pub-torre-pesadelos-diarios",
+            "pub-torre-pesadelos-itens",
+            "pub-torre-pesadelos-macros",
+            "pub-torre-pesadelos-tabelas"
           ]
         }
       ]
