@@ -12,5 +12,5 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-encartes-mundos-dos-deuses:pubEncDeusesJrn1` | Mundos dos Deuses — O Panteão e os 20 Reinos Divinos | JournalEntry | doc | 0 | `VALIDADO` |
-| `rolltable:pub-encartes-mundos-dos-deuses:pubEncDeusesTab1` | Destino Planar — Os 20 Mundos Divinos do Panteão | RollTable | doc | 0 | `VALIDADO` |
+| `journalentry:pub-encartes-mundos-dos-deuses:pubEncDeusesJrn1` | Mundos dos Deuses — O Panteão e os 20 Reinos Divinos | JournalEntry | doc | 0 | `PUBLICADO` |
+| `rolltable:pub-encartes-mundos-dos-deuses:pubEncDeusesTab1` | Destino Planar — Os 20 Mundos Divinos do Panteão | RollTable | doc | 0 | `PUBLICADO` |

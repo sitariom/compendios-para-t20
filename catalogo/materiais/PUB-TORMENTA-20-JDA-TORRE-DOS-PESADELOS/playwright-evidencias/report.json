@@ -2,17 +2,41 @@
   "material_id": "PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": null,
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.7.1",
+    "confirmedDialog": false,
+    "versionAfter": "2.7.2",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.1",
+    "moduleVersion": "2.7.2",
     "packsCount": 141,
     "packFoldersCount": 40
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-05T20:00:40.683Z",
+  "status": "APROVADO",
+  "executado_em": "2026-12-05T20:08:19.976Z",
   "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
     {
       "type": "http",
       "status": 404,
@@ -166,24 +190,32 @@
       "biography_screenshot": null
     },
     {
-      "id": "MtHMoEiMq8d1eUvV",
-      "nome": "Tentáculos (Cativo)",
+      "id": "pubTorreCavFonte",
+      "nome": "Fonte de Alimento de Arquean (Cativo)",
       "tipo": "Item",
       "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Item_MtHMoEiMq8d1eUvV.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.pub-torre-pesadelos-ameacas.Actor.pubTorreCativo01.Item.MtHMoEiMq8d1eUvV",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Item_pubTorreCavFonte.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "biography": null,
       "biography_screenshot": null
     },
     {
-      "id": "F1HFZ7clC7k7pdRV",
-      "nome": "Regeneração Biomecânica (Centro Nervoso de Arquean)",
+      "id": "pubTorreCenManif",
+      "nome": "Manifestar Pesadelo (Centro Nervoso de Arquean)",
       "tipo": "Item",
       "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Item_F1HFZ7clC7k7pdRV.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.pub-torre-pesadelos-ameacas.Actor.pubTorreCentro01.Item.F1HFZ7clC7k7pdRV",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Item_pubTorreCenManif.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "biography": null,
       "biography_screenshot": null
     }

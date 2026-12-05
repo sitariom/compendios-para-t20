@@ -12,17 +12,17 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:db-0233:db233Axel0000001` | Axel | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0233:db233BracoMec001` | Braço Mecânico | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0233:db233GlopOleo001` | Glop de Óleo | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0233:db233KharadMec01` | Kharad Mecanizado | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:db-0233:db233CoracaoAco1` | Coração de Aço (aventura) | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0233:db233Noticias001` | Notícias do Mundo de Arton (p. 60–61) | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0233:db233NpcsCriat01` | NPCs & Criaturas (p. 57–58) | JournalEntry | doc | 0 | `VALIDADO` |
-| `item:db-0233:db233Zipana00001` | Zipana | Item | arma | 0 | `VALIDADO` |
-| `item:db-0233:db233AjudanteN01` | Ajudante Nato | Item | poder | 0 | `VALIDADO` |
-| `item:db-0233:db233BoriEnred01` | Bori Enredado | Item | poder | 0 | `VALIDADO` |
-| `item:db-0233:db233Celebrant01` | Celebrante da Vida | Item | poder | 0 | `VALIDADO` |
-| `item:db-0233:db233VerdugoMo01` | Verdugo da Morte | Item | poder | 0 | `VALIDADO` |
-| `item:db-0233:db233QareenUban1` | Qareen Ubaneri | Item | race | 0 | `VALIDADO` |
-| `rolltable:db-0233:db233NomesUban01` | Nomes Ubaneri (1d100) | RollTable | doc | 0 | `VALIDADO` |
+| `actor:db-0233:db233Axel0000001` | Axel | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0233:db233BracoMec001` | Braço Mecânico | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0233:db233GlopOleo001` | Glop de Óleo | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0233:db233KharadMec01` | Kharad Mecanizado | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:db-0233:db233CoracaoAco1` | Coração de Aço (aventura) | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0233:db233Noticias001` | Notícias do Mundo de Arton (p. 60–61) | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0233:db233NpcsCriat01` | NPCs & Criaturas (p. 57–58) | JournalEntry | doc | 0 | `PUBLICADO` |
+| `item:db-0233:db233Zipana00001` | Zipana | Item | arma | 0 | `PUBLICADO` |
+| `item:db-0233:db233AjudanteN01` | Ajudante Nato | Item | poder | 0 | `PUBLICADO` |
+| `item:db-0233:db233BoriEnred01` | Bori Enredado | Item | poder | 0 | `PUBLICADO` |
+| `item:db-0233:db233Celebrant01` | Celebrante da Vida | Item | poder | 0 | `PUBLICADO` |
+| `item:db-0233:db233VerdugoMo01` | Verdugo da Morte | Item | poder | 0 | `PUBLICADO` |
+| `item:db-0233:db233QareenUban1` | Qareen Ubaneri | Item | race | 0 | `PUBLICADO` |
+| `rolltable:db-0233:db233NomesUban01` | Nomes Ubaneri (1d100) | RollTable | doc | 0 | `PUBLICADO` |

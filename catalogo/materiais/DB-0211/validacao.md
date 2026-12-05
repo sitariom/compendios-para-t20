@@ -12,12 +12,12 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:db-0211:fld211Claudius01` | Claudius | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0211:fld211Dortharamm` | Dortharamm | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0211:fld211Felken0001` | Felken | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0211:fld211Frenesi001` | Frenesi Rubro | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0211:fld211Jirp000001` | Jirp | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0211:fld211Reinner001` | Reinner | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0211:fld211Symelle001` | Symelle | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0211:fld211Trorokya01` | Trorokya | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:db-0211:db211Ameacas0001` | Dragão Brasil #211 — NPCs e Criaturas | JournalEntry | doc | 0 | `VALIDADO` |
+| `actor:db-0211:fld211Claudius01` | Claudius | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0211:fld211Dortharamm` | Dortharamm | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0211:fld211Felken0001` | Felken | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0211:fld211Frenesi001` | Frenesi Rubro | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0211:fld211Jirp000001` | Jirp | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0211:fld211Reinner001` | Reinner | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0211:fld211Symelle001` | Symelle | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0211:fld211Trorokya01` | Trorokya | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:db-0211:db211Ameacas0001` | Dragão Brasil #211 — NPCs e Criaturas | JournalEntry | doc | 0 | `PUBLICADO` |

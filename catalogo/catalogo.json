@@ -8793,10 +8793,10 @@
       "hash_fonte": "sha256:d3e3104bf3434741184789545677ab73d934e2666804941623c7bc7e31ce8a01",
       "status": "EM_DIGESTAO",
       "auditoria_cega": "PENDENTE",
-      "playwright_status": "REPROVADO",
+      "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
-      "iteracoes_loop": 4,
-      "atualizado_em": "2026-12-05T20:05:37.787Z",
+      "iteracoes_loop": 7,
+      "atualizado_em": "2026-12-05T20:12:24.737Z",
       "contagem": {
         "total": 7,
         "atores": 2,
@@ -9357,5 +9357,10 @@
       "sistema_era": "INDEFINIDO"
     }
   },
-  "atualizado_em": "2026-12-05T20:05:37.787Z"
+  "atualizado_em": "2026-12-05T20:12:24.737Z",
+  "baseline_fingerprint": "sha256:3613ab66f959fd160c65437189343a73ca9c3784ce004f3aab6dc46b09fa49f7",
+  "tormenta20_versions": {
+    "v14": "1.6.7",
+    "v13": "1.5.015"
+  }
 }

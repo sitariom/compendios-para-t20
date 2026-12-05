@@ -780,6 +780,9 @@ function buildTabela() {
     ]
   });
   table._id = IDS.tabela;
+  // O DataModel exige `name` em cada resultado (gate: TABLE_EMPTY_RESULT_NAME).
+  const nomes = ['Incubação', 'Nada', 'Fantasma de Judara'];
+  table.results = table.results.map((r, i) => ({ ...r, name: nomes[i] || `Resultado ${i + 1}` }));
   return table;
 }
 
@@ -991,7 +994,7 @@ function registrarNoCatalogo(artefatos) {
       pack_destino_hierarquico: pack,
       uuid: `Compendium.compendios-para-t20.${pack}.${a.tipo}.${a.artefato_id.split(':').pop()}`,
       uuid_destino_hierarquico: `Compendium.compendios-para-t20.${pack}.${a.tipo}.${a.artefato_id.split(':').pop()}`,
-      status: 'EM_DIGESTAO',
+      status: 'PROCESSADO_VALIDACAO_PENDENTE',
       iteracoes_loop: 1,
       divergencias_abertas: 0,
       auditoria_cega: 'PENDENTE',
@@ -1071,7 +1074,17 @@ async function main() {
       {
         absPath: path.join(PUB_DIR, PACKS.tabelas),
         type: 'RollTable',
-        entries: [{ root: tabela, subEntries: [] }]
+        entries: [
+          {
+            root: tabela,
+            // Foundry guarda os resultados como documentos embutidos: sem as chaves
+            // `!tables.results!<tabela>.<resultado>` a tabela abre vazia (gate: TABLE_NO_RESULTS).
+            subEntries: (tabela.results || []).map((r) => ({
+              key: `!tables.results!${tabela._id}.${r._id}`,
+              val: r
+            }))
+          }
+        ]
       },
       {
         absPath: path.join(PUB_DIR, PACKS.macros),

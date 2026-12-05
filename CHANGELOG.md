@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.3 — 2026-12-05
+
+Corrige a tabela de *Torre dos Pesadelos*, encontrada pela auditoria cega
+(`catalogo-runner --blind-audit`):
+
+- `TABLE_NO_RESULTS`: os resultados eram gravados apenas dentro do documento da tabela. O Foundry
+  guarda resultados como documentos embutidos — agora existem as chaves
+  `!tables.results!<tabela>.<resultado>`.
+- `TABLE_EMPTY_RESULT_NAME`: o DataModel exige `name` em cada resultado; os três resultados passam a
+  ter nome (`Incubação`, `Nada`, `Fantasma de Judara`).
+
+Loop micro: **7/7 validados, 0 bloqueados** nos DataModels v13 + v14.
+
 ## v2.7.2 — 2026-12-05
 
 Corrige a v2.7.1: os documentos embutidos dos atores de *Torre dos Pesadelos* recebiam `_id`
