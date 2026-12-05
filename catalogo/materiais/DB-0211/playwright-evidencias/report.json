@@ -1,0 +1,423 @@
+{
+  "material_id": "DB-0211",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.0",
+    "packsCount": 136,
+    "packFoldersCount": 39
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-05T05:50:29.925Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 8,
+    "atores_aprovados": 8,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "checks": [
+    {
+      "id": "actor:db-0211:fld211Claudius01",
+      "nome": "Claudius",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Claudius01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Eu venho da arena, escriba. Lá a gente não pedia licença para lutar.\"— Claudius",
+          "corpo": "\"Eu venho da arena, escriba. Lá a gente não pedia licença para lutar.\"",
+          "autor": "— Claudius"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Achei o minotauro na taverna da guilda, contando cicatrizes em vez de moedas. Contratado por pouco, luta como quem quer provar o dobro. Registro o cheiro de arena e a pressa de brigar na frente dos outros. Teste de aventureiro é o que ele chama de diversão.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Achei o minotauro na taverna da guilda, contando cicatrizes em vez de moedas. Contratado por pouco, luta como quem quer provar o dobro. Registro o cheiro de arena e a pressa de brigar na frente dos outros. Teste de aventureiro é o que ele chama de diversão.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Claudius01_biografia.png"
+    },
+    {
+      "id": "actor:db-0211:fld211Dortharamm",
+      "nome": "Dortharamm",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Dortharamm.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Khalmyr me deu a mão que cura e a que abençoa. Não me peça para escolher.\"— Dortharamm",
+          "corpo": "\"Khalmyr me deu a mão que cura e a que abençoa. Não me peça para escolher.\"",
+          "autor": "— Dortharamm"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Encontrei o anão atrás de uma barricada, remendando o colega de grupo enquanto discutia teologia com quem não perguntou nada. Fica atrás, cura e abençoa, e só pega a maça se alguém chegar perto. Reporto que as preces dele funcionam, e que ele prefere curar o próximo a se defender.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Encontrei o anão atrás de uma barricada, remendando o colega de grupo enquanto discutia teologia com quem não perguntou nada. Fica atrás, cura e abençoa, e só pega a maça se alguém chegar perto. Reporto que as preces dele funcionam, e que ele prefere curar o próximo a se defender.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Dortharamm_biografia.png"
+    },
+    {
+      "id": "actor:db-0211:fld211Felken0001",
+      "nome": "Felken",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Felken0001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Nasci antes da Guerra Artoniana e aprendi a matar antes das primeiras palavras.\"— Felken",
+          "corpo": "\"Nasci antes da Guerra Artoniana e aprendi a matar antes das primeiras palavras.\"",
+          "autor": "— Felken"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O humano de cabelos raspados fala com a convicção de quem foi criado no ódio e nunca duvidou. Grita ordens e o grupo obedece; a lâmina só vem depois. Anoto duas coisas: ele ganha valentia na frente do superior purista e perde a cabeça por completo contra quem ele chama de impuro.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O humano de cabelos raspados fala com a convicção de quem foi criado no ódio e nunca duvidou. Grita ordens e o grupo obedece; a lâmina só vem depois. Anoto duas coisas: ele ganha valentia na frente do superior purista e perde a cabeça por completo contra quem ele chama de impuro.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Felken0001_biografia.png"
+    },
+    {
+      "id": "actor:db-0211:fld211Frenesi001",
+      "nome": "Frenesi Rubro",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Frenesi001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O lefou não fala. O lefou morde.\"— Frenesi Rubro",
+          "corpo": "\"O lefou não fala. O lefou morde.\"",
+          "autor": "— Frenesi Rubro"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Encontrei o lefou onde a finntroll o deixou: como animal de caça. Foi enviado antes do grupo, para causar problema mesmo se morresse. Aviso de escriba: cada golpe que ele dá ou leva o deixa mais forte, e ele não tem qualquer interesse em recuar.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Encontrei o lefou onde a finntroll o deixou: como animal de caça. Foi enviado antes do grupo, para causar problema mesmo se morresse. Aviso de escriba: cada golpe que ele dá ou leva o deixa mais forte, e ele não tem qualquer interesse em recuar.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Frenesi001_biografia.png"
+    },
+    {
+      "id": "actor:db-0211:fld211Jirp000001",
+      "nome": "Jirp",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Jirp000001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Frasco na mão esquerda, besta na direita. Se eu errar os dois, ainda corro bem.\"— Jirp",
+          "corpo": "\"Frasco na mão esquerda, besta na direita. Se eu errar os dois, ainda corro bem.\"",
+          "autor": "— Jirp"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O goblin não para quieto: saca vidro, guarda vidro, recarrega a besta no meio da frase. Guarda cinco frascos de ácido e cinco de fogo alquímico na armadura de couro, e diz que o Ofício paga melhor que aventura. Aviso: o material dele é instável, e ele sabe disso.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O goblin não para quieto: saca vidro, guarda vidro, recarrega a besta no meio da frase. Guarda cinco frascos de ácido e cinco de fogo alquímico na armadura de couro, e diz que o Ofício paga melhor que aventura. Aviso: o material dele é instável, e ele sabe disso.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Jirp000001_biografia.png"
+    },
+    {
+      "id": "actor:db-0211:fld211Reinner001",
+      "nome": "Reinner",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Reinner001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Massacrei os noviços para ser sagrado. Arsenal aceitou — pergunte a ele.\"— Reinner",
+          "corpo": "\"Massacrei os noviços para ser sagrado. Arsenal aceitou — pergunte a ele.\"",
+          "autor": "— Reinner"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O sacerdote é o mais quieto dos três, e o mais assustador. Não sente medo, abençoa a arma antes do combate e reza enquanto luta. Guardei a lembrança do que ele contou sobre os noviços: o escriba registra, mas não recomenda investigar a capela.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O sacerdote é o mais quieto dos três, e o mais assustador. Não sente medo, abençoa a arma antes do combate e reza enquanto luta. Guardei a lembrança do que ele contou sobre os noviços: o escriba registra, mas não recomenda investigar a capela.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Reinner001_biografia.png"
+    },
+    {
+      "id": "actor:db-0211:fld211Symelle001",
+      "nome": "Symelle",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Symelle001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Eu estudo magia, mas ninguém reclama quando a flecha acerta antes do feitiço.\"— Symelle",
+          "corpo": "\"Eu estudo magia, mas ninguém reclama quando a flecha acerta antes do feitiço.\"",
+          "autor": "— Symelle"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"A elfa se esconde atrás da barricada e alterna: uma rodada de magia, uma de flecha. Grimório no colo, arco apoiado na madeira, e uma calma que não combina com o tamanho do grupo. Reporto que ela é a cabeça fria da equipe rival.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"A elfa se esconde atrás da barricada e alterna: uma rodada de magia, uma de flecha. Grimório no colo, arco apoiado na madeira, e uma calma que não combina com o tamanho do grupo. Reporto que ela é a cabeça fria da equipe rival.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Symelle001_biografia.png"
+    },
+    {
+      "id": "actor:db-0211:fld211Trorokya01",
+      "nome": "Trorokya",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Trorokya01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Humano, finntroll, lefou — todos servem. A diferença é quanto tempo duram no escuro.\"— Trorokya",
+          "corpo": "\"Humano, finntroll, lefou — todos servem. A diferença é quanto tempo duram no escuro.\"",
+          "autor": "— Trorokya"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"A finntroll não se importa com os humanos do grupo, e disse isso na frente deles. Ajuda pelos escravos que talvez ganhe. Guarda uma varinha e trabalha no escuro, onde ninguém a vê ofuscada pela luz do sol. Registro também o que o escriba aprendeu em campo: ela recupera ferimentos sozinha, mas ácido e fogo doem nela como em planta.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"A finntroll não se importa com os humanos do grupo, e disse isso na frente deles. Ajuda pelos escravos que talvez ganhe. Guarda uma varinha e trabalha no escuro, onde ninguém a vê ofuscada pela luz do sol. Registro também o que o escriba aprendeu em campo: ela recupera ferimentos sozinha, mas ácido e fogo doem nela como em planta.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Trorokya01_biografia.png"
+    },
+    {
+      "id": "journalentry:db-0211:db211Ameacas0001",
+      "nome": "Dragão Brasil #211 — NPCs e Criaturas",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\JournalEntry_db211Ameacas0001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "CyKBTnUsJbcmdM8H",
+      "nome": "Magias de clérigo (Khalmyr) (Dortharamm)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Item_CyKBTnUsJbcmdM8H.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "Ag9xz2UAp86NTmp2",
+      "nome": "Ódio Puro (Felken)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Item_Ag9xz2UAp86NTmp2.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "gYDOyLgPTANMy5QS",
+      "nome": "Frenesi Insano (Frenesi Rubro)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Item_gYDOyLgPTANMy5QS.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "TMJ8clagkyNYrSNs",
+      "nome": "Saque Rápido (Jirp)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Item_TMJ8clagkyNYrSNs.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "RAMwxy7KlKplRI9g",
+      "nome": "Magias de clérigo (Arsenal) (Reinner)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Item_RAMwxy7KlKplRI9g.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "zYOxlhBC9YaNEYu3",
+      "nome": "Magias de maga (Symelle)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Item_zYOxlhBC9YaNEYu3.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "AXZmJgAkfvFPKXUq",
+      "nome": "Magias de bruxa (Trorokya)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Item_AXZmJgAkfvFPKXUq.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    }
+  ]
+}

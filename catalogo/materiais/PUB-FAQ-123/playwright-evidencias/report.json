@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.4.0",
-    "packsCount": 104,
-    "packFoldersCount": 31
+    "moduleVersion": "2.7.0",
+    "packsCount": 136,
+    "packFoldersCount": 39
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-29T02:58:47.899Z",
+  "executado_em": "2026-12-05T06:00:28.348Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -28,6 +28,12 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
   "checks": [
     {
       "id": "journalentry:pub-faq-123:pubFaq123Diario1",
@@ -39,7 +45,9 @@
       "brokenImgs": [],
       "rollOk": true,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "macro:pub-faq-123:pubFaq123Macro01",
@@ -51,7 +59,9 @@
       "brokenImgs": [],
       "rollOk": true,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     }
   ]
 }

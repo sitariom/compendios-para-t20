@@ -35,7 +35,9 @@ const VALID_CASTER_ATTRS = new Set(['int', 'sab', 'car']);
 
 let checks = 0;
 let errors = 0;
+let debtCount = 0;
 const failures = [];
+const debts = [];
 
 function fail(material, where, message) {
   errors++;
@@ -63,6 +65,59 @@ function listPublicationDirs() {
     .filter((e) => e.isDirectory())
     .map((e) => ({ slug: e.name, dir: path.join(PUBS_DIR, e.name) }))
     .filter(({ dir }) => fs.readdirSync(dir, { withFileTypes: true }).some((e) => e.isDirectory() && fs.existsSync(path.join(dir, e.name, 'CURRENT'))));
+}
+
+/**
+ * Deriva o material_id a partir do nome do pack hierárquico.
+ * `db-0210-ameacas` → DB-0210 · `rt20-021-ameacas` → RT20-021 · demais → null (legado).
+ */
+function materialIdFromPackName(packPath) {
+  const base = path.basename(packPath);
+  const db = base.match(/^db-(\d{2,4})-/i);
+  if (db) return `DB-${db[1].padStart(4, '0')}`;
+  const rt = base.match(/^rt20-(\d{2,3})-/i);
+  if (rt) return `RT20-${rt[1].padStart(3, '0')}`;
+  return null;
+}
+
+/**
+ * Varre TODO pack `Actor` declarado em `module.json` que não esteja em `packs/publicacoes`
+ * (já coberto pelo laço principal). Sem isto, o Gate B1/B2 cobria 3 packs e 40 atores de um
+ * universo de 27 packs e 2.152 biografias.
+ */
+async function listActorPacksOutsidePublications() {
+  const modPath = path.join(ROOT_DIR, 'module.json');
+  if (!fs.existsSync(modPath)) return [];
+  let mod;
+  try {
+    mod = JSON.parse(fs.readFileSync(modPath, 'utf8'));
+  } catch {
+    return [];
+  }
+  return (mod.packs || [])
+    .filter((p) => p && p.type === 'Actor' && typeof p.path === 'string' && !p.path.startsWith('packs/publicacoes/'))
+    .map((p) => {
+      const dir = path.join(ROOT_DIR, p.path);
+      return {
+        relPath: p.path,
+        dir,
+        materialId: materialIdFromPackName(p.path) || `LEGADO-${path.basename(dir)}`
+      };
+    })
+    .filter((p) => fs.existsSync(path.join(p.dir, 'CURRENT')));
+}
+
+async function validateActorPack(pack, extraction) {
+  const docs = await readPack(pack.dir);
+  const legado = pack.materialId.startsWith('LEGADO-');
+  const mode = legado ? 'debt' : 'gate';
+  let atores = 0;
+  for (const { doc } of docs) {
+    if (doc.type !== 'npc') continue;
+    atores++;
+    checkBiography(pack.materialId, doc, extraction, { mode });
+  }
+  return { atores, sinal: legado ? 'divida' : 'gate' };
 }
 
 async function readPack(packDir) {
@@ -236,20 +291,33 @@ function errosDeVozes(bio, nomeAtor) {
   return erros;
 }
 
-function checkBiography(material, actor, extraction = null) {
+function checkBiography(material, actor, extraction = null, options = {}) {
   if (actor.type !== 'npc') return;
+  // `debt`: acervo legado sem PDF de origem. O contrato exige `Fonte:` com publicação e página,
+  // e o próprio design proíbe inventá-la — então a ausência é registrada como dívida rastreável,
+  // não como violação imputável ao material.
+  const modo = options.mode === 'debt' ? 'debt' : 'gate';
+  const registrar = (where, message) => {
+    if (modo === 'debt') {
+      debtCount++;
+      debts.push({ material, where, message });
+      return;
+    }
+    fail(material, where, message);
+  };
+
   const bio = String(actor.system?.detalhes?.biography?.value || '');
   for (const marker of BIO_MARKERS) {
     ok();
     if (!bio.includes(marker.needle)) {
-      fail(material, `ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
+      registrar(`ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
     }
   }
 
   // Gate B1 — contrato de duas vozes: fala do personagem + reporte de campo de Grunk.
   const errosVozes = errosDeVozes(bio, actor.name);
   ok();
-  for (const erro of errosVozes) fail(material, `ator ${actor.name}`, erro);
+  for (const erro of errosVozes) registrar(`ator ${actor.name}`, erro);
 
   const fala = blocosDeBiografia(bio)[0];
   if (!extraction || !fala) return;
@@ -259,8 +327,7 @@ function checkBiography(material, actor, extraction = null) {
   const autoral = vozesAutorais.get(actor._id);
   ok();
   if (!autoral?.citacao && fala.corpo && !pdf.includes(normDoc(fala.corpo))) {
-    fail(
-      material,
+    registrar(
       `ator ${actor.name}`,
       `citação de biografia não é verbatim do PDF e não está registrada em scripts/data/biografias-voz-e-reporte.json: "${fala.corpo.slice(0, 70)}…"`
     );
@@ -512,8 +579,8 @@ async function main() {
     ? targets.filter((t) => t.materialId === wantedMaterial || norm(t.slug).includes(norm(wantedMaterial.replace(/^PUB-/, '').replace(/-/g, ' '))))
     : targets;
 
-  if (!selected.length) {
-    console.error(`❌ Nenhuma publicação encontrada para ${wantedMaterial || '(todas)'}`);
+  if (!selected.length && !wantedMaterial) {
+    console.error('❌ Nenhuma publicação encontrada em packs/publicacoes.');
     process.exit(1);
   }
 
@@ -530,14 +597,62 @@ async function main() {
     console.log(`${flag} ${t.materialId} (${t.slug}): ${res.packs} packs, ${res.actors} atores, ${res.items} itens — ${deltaChecks} checagens, ${deltaErrors} erros`);
   }
 
+  // Gate B1/B2 sobre TODOS os packs `Actor` fora de `packs/publicacoes` (revistas + acervo legado).
+  const actorPacks = await listActorPacksOutsidePublications();
+  const packsSelecionados = wantedMaterial
+    ? actorPacks.filter((p) => p.materialId === wantedMaterial)
+    : actorPacks;
+
+  if (packsSelecionados.length) {
+    console.log('-'.repeat(80));
+    console.log('📚 GATE DE BIOGRAFIA EM TODOS OS PACKS DE ATOR (revistas + acervo legado)');
+    const extracoesDisponiveis = new Map();
+    let packsVarridos = 0;
+    let atoresVarridos = 0;
+    const semExtracao = new Set();
+
+    for (const pack of packsSelecionados) {
+      if (!extracoesDisponiveis.has(pack.materialId)) {
+        extracoesDisponiveis.set(pack.materialId, loadExtraction(pack.materialId));
+      }
+      const extraction = extracoesDisponiveis.get(pack.materialId);
+      if (!extraction) semExtracao.add(pack.materialId);
+
+      const before = { checks, errors, debtCount };
+      const resultado = await validateActorPack(pack, extraction);
+      packsVarridos++;
+      atoresVarridos += resultado.atores;
+      const deltaChecks = checks - before.checks;
+      const deltaErrors = errors - before.errors;
+      const deltaDebt = debtCount - before.debtCount;
+      const flag = resultado.sinal === 'divida' ? '⚠' : (deltaErrors === 0 ? '✓' : '❌');
+      const marca = extraction ? '' : ' [sem extração: verbatim não verificado]';
+      const divida = deltaDebt ? ` · dívida registrada: ${deltaDebt}` : '';
+      console.log(`${flag} ${pack.materialId} (${path.basename(pack.relPath)}): ${resultado.atores} atores — ${deltaChecks} checagens, ${deltaErrors} erros${divida}${marca}`);
+    }
+
+    console.log(
+      `   Escopo varrido: ${packsVarridos} pack(s) de Ator fora de packs/publicacoes, ${atoresVarridos} ator(es).`
+    );
+    if (semExtracao.size) {
+      console.log(
+        `   Sem extração (verbatim não verificado, contabilizado como pendência): ${[...semExtracao].sort().join(', ')}`
+      );
+    }
+  }
+
   console.log('-'.repeat(80));
   console.log(`Total de checagens: ${checks} | Erros: ${errors}`);
-  if (errors > 0) {
-    console.log('\nFalhas:');
-    for (const f of failures.slice(0, 60)) {
+  if (debtCount > 0) {
+    console.log(
+      `Dívida registrada (acervo legado sem PDF de origem, não contabilizada como erro): ${debtCount}`
+    );
+  }
+  if (errors > 0) {    console.log('\nFalhas:');
+    for (const f of failures.slice(0, 400)) {
       console.log(`  ❌ [${f.material}] ${f.where}: ${f.message}`);
     }
-    if (failures.length > 60) console.log(`  … e mais ${failures.length - 60} falhas.`);
+    if (failures.length > 60) console.log(`  … e mais ${failures.length - 400} falhas.`);
     process.exit(1);
   }
   console.log('🎉 100% APROVADO — todas as publicações em conformidade com os specs.');

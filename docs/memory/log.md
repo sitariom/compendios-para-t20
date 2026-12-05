@@ -1,0 +1,240 @@
+# Log de decisões — compendios-para-t20
+
+Registro append-only das decisões que precisam sobreviver à sessão que as tomou.
+Mais recente no topo. Cada entrada: **What / Why / Where / Learned**.
+
+---
+
+## 2026-12-05 — Torre dos Pesadelos publicada; colisão de legado medida
+
+**What.** Publicada `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` em 5 compêndios hierárquicos
+(136 → 141 packs, 7 documentos: 2 atores, 2 itens, diário de 9 páginas, tabela `1d4`, macro painel),
+com `legacyPurges` vazio. Change SDD própria, injetor `inject-pub-torre-pesadelos.js`, validador
+`validate-pub-torre-pesadelos.js` (61 checagens, 0 erros). Gerado `catalogo/relatorios/colisao-legado.md`
+comparando 27 materiais de `T20_valido` com 2.082 atores e 2.672 itens legados.
+
+**Why.** Decisão do dono: legado avaliado caso a caso com relatório (nem fonte de verdade absoluta,
+nem dívida a substituir em bloco); change antes do código, com autonomia.
+
+**Where.** `openspec/changes/2026-12-05-pub-torre-dos-pesadelos/`,
+`scripts/inject-pub-torre-pesadelos.js`, `scripts/validate-pub-torre-pesadelos.js`,
+`scripts/relatorio-colisao-legado.js`, `packs/publicacoes/torre-dos-pesadelos/`,
+`catalogo/relatorios/colisao-legado.md`, `docs/memory/2026-12-05-torre-dos-pesadelos.md`.
+
+**Learned.** (1) O Gate C não verifica statblock de livros de JdA: `findStatblock` exige `nd` no
+início do bloco e JdA publica o ND no fim — zero comparações numéricas, reportadas como "0 erros".
+(2) O PDF usa en dash como sinal negativo; sem normalizar, a comparação falha em silêncio.
+(3) `buildNpcActor` devolve `{actorDoc, embeddedDocs}` com `key` pronta; usar `_id` grava
+`!actors.items!<id>.undefined`. (4) A heurística de intake é ruído na maioria dos livros
+(Ameaças: 215 de 223 candidatos são frases; Coração de Rubi e Valkária: zero plausíveis) — fila por
+contagem produz plano fictício. (5) Colisão medida: 136 candidatos plausíveis, 82 já cobertos,
+54 lacunas reais.
+
+---
+
+## 2026-12-05 — Catálogo completo (revistas + T20_valido) e fila organizada
+
+**What.** Catalogadas e organizadas as duas fontes pedidas. `catalogo:init` levou 229 → **230
+materiais** com **0 regressões** (28 `PUBLICADO` intactos) e `sistema_era` preservado (161 → 161,
+0 apagados). Registrado e extraído o único PDF ausente de `T20_valido`
+(`PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS`, 92% de cobertura, 23 candidatos). `--remap`
+reclassificou era em 230 materiais sem alterar nenhum. `--audit`: 133 materiais, 133 ok, 0 falhas.
+Gerado `catalogo/fila-processamento.md` com 134 pendentes e prontidão por material.
+
+**Why.** Pedido do dono: processar e organizar as edições das revistas e, na sequência, todas as
+publicações de `T20_valido`.
+
+**Where.** `catalogo/catalogo.json`, `catalogo/CATALOGO.md`, `catalogo/fila-processamento.md`,
+`catalogo/materiais/PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS/`.
+
+**Learned.**
+
+1. **O catálogo está completo, e isso é verificável.** A pasta de origem tem exatamente **122**
+   PDFs de Dragão Brasil e o catálogo tem **122** edições (112–233, sem lacuna); as 1–111 não
+   existem no acervo. `T20_valido` tem **27 PDFs** e agora **27/27** estão no catálogo.
+2. **Nada ficou de fora por descuido** — o que falta é *adaptação em packs*, não registro.
+3. **A colisão com o legado é o bloqueio real, e é numérica:** 10 dos 13 livros T20 já existem
+   como `LEGADO_MANUAL` com **mais fichas** que os candidatos do PDF (Ameaças de Arton: 231
+   candidatos × **485** no legado; Duelo de Dragões 120 × 191; Guia de NPCs 57 × 99; Deuses de
+   Arton 50 × 79…). Adaptar sem decisão duplica ~1.300 fichas dentro de `Ameacas_T20`, que já tem
+   1.978 npcs.
+4. **Só quatro livros não colidem:** Torre dos Pesadelos (2 atores), Heróis de Arton (1), Livro
+   Básico (34) e o compilado Fúlgor (13 — mas este duplicaria as edições 21–33 já publicadas).
+5. **134 materiais não são um comando.** O pipeline não é reprodutível do PDF: 32 dos 41 injetores
+   têm conteúdo hardcoded. Cada edição é conteúdo autorado com fidelidade canônica + validadores
+   + gate de tela. A DB #233 consumiu uma sessão para 4 atores e 6 packs.
+
+**Pendente de decisão do dono:** o acervo legado é **fonte de verdade** (e só os livros sem
+equivalente são adaptados) ou **dívida a substituir** (e as ondas migram com deprecação explícita
+dos packs legados, exigindo mudança de spec para remover documentos publicados)?
+
+---
+
+## 2026-12-04 (continuação) — Harness Playwright corrigido; validação ao vivo bloqueada
+
+**What.** Aberto o change `2026-12-04-playwright-biography-ui-gate` e implementadas duas correções
+no harness de validação visual: (1) **gate de biografia por DOM renderizado** — abre a aba,
+confere `border-left` computado, ordem, as duas assinaturas e `Fonte:`, com screenshot dedicado e
+falha propagada para o status; (2) **guarda de pré-voo do mundo alvo** — consulta
+`<origin>/api/status` antes de abrir navegador e recusa quando o mundo ativo difere de
+`FOUNDRY_WORLD`. `npm run ci:quality` completo rodou com **exit 0** (`avrl` convergiu na iteração
+1 com 0 erros; `validate:all` 0 erro em 26 passos). `npm run test:playwright-biography` 14/14.
+
+**Why.** O harness promovia material a `PUBLICADO` sem nunca olhar a biografia
+(`grep -c "biograph|blockquote|800000|006400"` = 0) — a task 4.5 do change de biografias pedia uma
+evidência que o script não produzia. E, ao sondar o alvo configurado, apareceu algo pior.
+
+**Where.** `scripts/validate-foundry-playwright.js`, `scripts/test-playwright-biography.js`,
+`package.json`, `openspec/changes/2026-12-04-playwright-biography-ui-gate/`.
+
+**Learned — o achado que mudou o rumo:**
+
+1. **`FOUNDRY_URL` aponta para um mundo de campanha ao vivo, não para o mundo de teste.**
+   `GET https://lipesrpg.com.br/api/status` →
+   `{"active":true,"world":"aventuras-casuais","system":"tormenta20","version":"13.351"}`,
+   enquanto `FOUNDRY_WORLD=teste-compendios-para-t20`. A tela `/join` oferece
+   `Felipe, Gabriel, Gley, Higor, Lise, Luca, Rafael` — **não existe `Gamemaster`**.
+   Com `--update-module` ligado por padrão, uma execução desatenta atualizaria o módulo num mundo
+   em uso. **Nada foi executado**: a validação ao vivo está bloqueada até haver mundo de teste.
+2. **Guardar o alvo é parte do gate, não higiene opcional.** Uma validação que roda no mundo
+   errado produz evidência com o lastro trocado — o mesmo defeito que o projeto combate desde a
+   v2.4.2. A guarda falha **fechada**: status ilegível ⇒ recusa.
+3. **`fetch`/undici aborta o processo no Windows.** A primeira versão da guarda fazia o Node sair
+   com **127** e `Assertion failed: !(handle->flags & UV_HANDLE_CLOSING)` em `src\win\async.c:94`.
+   127 não é "validação falhou", é o processo morrendo — inútil para CI. Trocado por
+   `https`/`http` nativos: exit **1** limpo.
+4. **Teste pegou bug real:** `normalizarCor('rgb(128,0,0)')` não canonicalizava o espaçamento.
+   Corrigida a implementação, não o teste.
+5. **`avrl` convergiu na iteração 1 com 0 correções** — o churn observado em `packs/**` vem de
+   **abrir** os LevelDB, não de alteração de conteúdo.
+
+**Pendente de autorização/decisão:** disponibilizar um mundo de teste ativo com o módulo
+2.7.0/136 packs para concluir as fases de tela (`--smoke` + 6 materiais) e fechar a task 4.5.
+
+---
+
+## 2026-12-04 (continuação) — Delta destravado: o change voltou a ser arquivável
+
+**What.** Reescrito o delta de `2026-12-01-canonical-biography-grunk-field-report` para torná-lo
+arquivável, e criado o delta de `audit-validation-remediation-loop` que o `proposal.md:28`
+prometia e não existia. `openspec validate --all --strict`: **13 passed / 0 failed**, sem o INFO
+`Archive would refuse` e sem warnings de tamanho. Prova estrutural independente: **13
+requirements verificados, 0 falhas** (todo `MODIFIED` com base única, todo `ADDED` inédito).
+
+**Why.** O `openspec validate` do change saía com **exit 0** e ao mesmo tempo avisava
+`Archive would refuse this delta: MODIFIED failed for header "Canonical Signature of Each
+Biography Block" - not found`. O commit `1bdb9db` criou esse órfão ao dividir requirements longos
+para passar no `--strict`.
+
+**Where.** `openspec/changes/2026-12-01-canonical-biography-grunk-field-report/specs/`
+(`actors-specification/spec.md` e o novo `audit-validation-remediation-loop/spec.md`), `tasks.md`
+5.1 e 5.2.
+
+**O que mudou, e por quê:**
+
+| Ação | Motivo |
+|---|---|
+| `Canonical Signature of Each Biography Block`: `MODIFIED` → `ADDED` | base inexistente na spec principal (occ = 0); era a causa da recusa |
+| `Canonical Biography Enforcement`: corpo normativo restaurado | o texto havia virado tautologia ("…contract defined by `actors-specification`"); como MODIFIED substitui o requisito, o arquivamento apagaria a única definição de cores, ordem, Arial e `Fonte:` |
+| `Accepted Citation Attributions`: proibição de Grunk removida, demais personas inventadas seguem proibidas | resolve a contradição com o contrato de duas vozes já publicado |
+| `Biography Verbatim Transcription`: verbatim só da fala do personagem | eliminava contradição interna com *Authored Creature Lines* |
+| Novo delta AVRL (2 `MODIFIED` + 2 `ADDED`) | `Content Fidelity Gates` exigia verbatim de toda citação; `Publication Biography Remediator` mandava assinar `Ficha canônica, p. N` — o oposto do contrato |
+| Split em `MODIFIED` + `ADDED` (não dois `MODIFIED`) | repetir o erro do `1bdb9db` criaria outro órfão; a divisão precisa declarar o desdobramento como `ADDED` |
+
+**Learned — três regras que evitam repetir o defeito:**
+
+1. **`openspec validate` não é gate de arquivabilidade.** Ele retorna `exit 0` mesmo quando o
+   `archive` vai recusar. O sinal está no INFO `Archive would refuse this delta` — e um INFO não
+   quebra CI. Se isso importar, o check precisa ser explícito (`grep -q` + `exit 1`).
+2. **Dividir um requirement longo: o header original fica `MODIFIED`, o desdobramento vira
+   `ADDED`.** Dois `MODIFIED` para um requisito que existe uma vez cria header sem base.
+3. **Um `MODIFIED` substitui o requisito inteiro.** Se o corpo novo referencia o próprio
+   requisito ("as defined by `actors-specification`"), o arquivamento apaga o texto normativo e
+   deixa uma referência circular.
+
+**Decisão de escopo que evitou dano:** reconciliar o delta no *change* e **não** tocar
+`openspec/specs/**`. O `catalogo-runner` usa o hash das specs principais como fingerprint de
+reentrada — mexer nelas rebaixaria os 27 materiais a `DESATUALIZADO` sem necessidade. A mescla
+acontece no `openspec archive`, que segue pendente de autorização.
+
+---
+
+## 2026-12-04 — Restauração de contexto e diagnóstico de retomada
+
+**What.** Sessão de restauração de contexto sem alteração de conteúdo. Consolidados memória L1
+(Engram, 30 observações) e L2 (Hindsight), CodeGraph e leitura direta do repositório, com os
+pipelines `analyst ‖ planner ‖ reviewer` do orquestrador e reverificação independente de todo
+achado decisivo. Baseline reexecutado: `audit` 100% (136 packs), `validate:conformance` 545/0,
+`test:biography` 8/8, `openspec validate --specs --strict` 12/12. Criado `docs/memory/` — que
+não existia apesar de ser exigido pelo `tasks.md` 5.2 e pelo `design.md`.
+
+**Why.** O projeto estava sem registro de contexto durável: `docs/` nunca existiu, e o único
+change ativo (`2026-12-01-canonical-biography-grunk-field-report`) tinha 22/23 tarefas fechadas
+sem que o SDD estivesse de fato consistente.
+
+**Where.** `docs/memory/2026-12-04-restauracao-contexto-e-diagnostico.md`.
+
+**Learned — 5 conclusões que mudam a ordem de trabalho:**
+
+1. **A tarefa aberta (4.5) não é o bloqueio real.** `scripts/validate-foundry-playwright.js` tem
+   **0** referências a `biograph|blockquote|800000|006400` — nunca abre a aba de biografia. A
+   evidência que a 4.5 pede **não é produzida pelo harness**. Ou se aceita evidência manual
+   (Rota A), ou o harness vira código novo e exige change própria (Rota B).
+2. **O change é inarquivável como está.** `openspec validate <change> --strict` responde
+   `is valid` **com exit 0**, mas emite
+   `ℹ [INFO] Archive would refuse this delta: … MODIFIED failed for header
+   "### Requirement: Canonical Signature of Each Biography Block" - not found`.
+   Medido: dos 4 `MODIFIED` do delta, **3 têm base e 1 não**. O commit `1bdb9db` ("blinda o
+   delta") criou esse órfão ao dividir requirements longos para passar no `--strict`.
+   **Lição: `openspec validate` não é gate de arquivabilidade — o exit 0 é falso-verde.**
+3. **A spec viva contradiz o contrato publicado.** `openspec/specs/actors-specification/spec.md:396`
+   ainda proíbe Grunk fora da Dragão Brasil, e o cenário `:399-403` descreve como falha o que hoje
+   está verde no gate. Enquanto o delta não for mesclado, spec e implementação apontam para lados
+   opostos.
+4. **O Gate B2 protege 1,8% do que o change normalizou.** `PUBS_DIR` fixa `packs/publicacoes`
+   (`validate-spec-conformance.js:26`): **3 packs / 40 atores** cobertos contra **27 packs /
+   2.152 biografias** normalizadas. Os 24 packs de `packs/revistas/**` + `Ameacas_T20` ficam fora.
+5. **Há um script armado que desfaz o contrato.** `normalize-biographies-from-pdf.js:214` grava
+   `observadorAutor: 'Ficha canônica, p. N'`, assinatura que o Gate B1 passou a exigir diferente.
+   `npm run biography:normalize` continua exposto. Somado a isso, 4 injetores ainda emitem a
+   variante proibida `Grunk Ferroforja, Goblin Escriba da Gazeta`
+   (`inject-db228-threats`, `inject-db229-threats`, `rebuild-db226-threats`, `rebuild-db227-threats`).
+
+**Efeito colateral registrado.** Executar os gates read-only abriu os 136 LevelDB e gerou **953
+entradas** de churn em `packs/**` (408 M, 272 D, 273 ??). `npm run audit:churn` provou
+`apenas_churn: 136 · conteudo_alterado: 0 · ausente_em_head: 0` — nenhum documento mudou.
+Pendente de decisão: restaurar ou commitar o churn (precedente: `d946cfb`).
+
+**Pendente de autorização do dono:** push de `1bdb9db`; restaurar/commitar o churn; reescrever
+`openspec/specs/actors-specification`; `openspec archive`; rodar o Playwright sem `--no-update`
+(o `--update-module` vem ligado por padrão = deploy no servidor); release; e a decisão editorial
+da onda 2 (13 dos 17 livros T20 colidem com coleções `LEGADO_MANUAL` maiores).
+
+---
+
+## 2026-12-02 — v2.7.0 publicada (DB-0233 + catálogo + SDD)
+
+Release `v2.7.0` (`437fa28`): Dragão Brasil #233 (4 atores, 6 packs hierárquicos, 3 diários,
+tabela de nomes Ubaneri), `sistema_era` passou a existir de fato no `catalogo.json` (161
+materiais com era), regressão do `catalogo-init` corrigida (merge em vez de sobrescrever),
+churn de LevelDB isolado em commit próprio, duas changes arquivadas, 41 requirements longos
+divididos em 63 atômicos (`openspec validate --specs --strict`: 4/8 → **12/0**), e QMD (L4b)
+indexando o SDD. Packs 128 → 136.
+
+**Learned:** o `validate --strict` melhorou de 4/8 para 12/0 dividindo requirements — mas foi
+essa mesma divisão, um dia depois, que criou o `MODIFIED` órfão registrado acima.
+
+---
+
+## 2026-12-01 — Contrato de duas vozes nas biografias
+
+Decisão de produto do dono: **substituir** a regra da v2.4.3 (que proibia a persona Grunk fora
+das publicações da Dragão Brasil) por duas vozes fixas — fala do personagem (`#800000`, assinada
+com o nome literal do ator) + reporte de campo de *Grunk Ferroforja, Goblin Escriba*
+(`#006400`). O lastro documental migra da persona para o rodapé `Fonte:` e para a fala do
+personagem; falas autorais ficam registradas em `scripts/data/biografias-voz-e-reporte.json`
+(317 verbetes). Razão: a proibição da v2.4.3 tratava o sintoma (persona assinando transcrição),
+não a causa (apresentar prosa editorial como citação).
+
+**Learned:** separar **papéis** (voz do personagem × coluna do observador) resolve o que banir a
+persona não resolvia — mas exige que o gate passe a cobrar verbatim só de quem é fonte.

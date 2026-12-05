@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.4.0",
-    "packsCount": 104,
-    "packFoldersCount": 31
+    "moduleVersion": "2.7.0",
+    "packsCount": 136,
+    "packFoldersCount": 39
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-29T04:01:10.073Z",
+  "executado_em": "2026-12-05T06:22:13.609Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -28,6 +28,12 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
   "checks": [
     {
       "id": "journalentry:pub-encartes-mundos-dos-deuses:pubEncDeusesJrn1",
@@ -38,8 +44,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "rolltable:pub-encartes-mundos-dos-deuses:pubEncDeusesTab1",
@@ -50,8 +59,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     }
   ]
 }

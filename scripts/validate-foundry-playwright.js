@@ -79,6 +79,119 @@ function findCachedChromiumExecutable() {
   return candidates.find(p => p && fs.existsSync(p)) || null;
 }
 
+/* ------------------------------------------------------------------------------------------------
+ * Guarda de pré-voo do mundo alvo (change `2026-12-04-playwright-biography-ui-gate`).
+ *
+ * Sem isto o harness entrava em qualquer mundo que o servidor estivesse servindo. Medido em
+ * 2026-12-04: `FOUNDRY_URL` respondia `{"active":true,"world":"aventuras-casuais"}` enquanto
+ * `FOUNDRY_WORLD=teste-compendios-para-t20` — ou seja, uma execução validaria (e, com
+ * `--update-module`, atualizaria o módulo) num mundo de campanha ao vivo.
+ * ---------------------------------------------------------------------------------------------- */
+
+function fetchServerStatus(url, timeoutMs = 8000) {
+  const origin = new URL(url).origin;
+  const alvo = `${origin}/api/status`;
+  const normalizar = (dados) => ({
+    ok: true,
+    active: Boolean(dados.active),
+    world: dados.world || null,
+    version: dados.version || null,
+    sistema: dados.system || null,
+    sistemaVersao: dados.systemVersion || null
+  });
+
+  // `http`/`https` nativos em vez de `fetch`: no Windows o undici deixa handle pendente no
+  // shutdown e o processo aborta com assertiva do libuv em vez de sair com código 1.
+  const lib = origin.startsWith('https') ? require('https') : require('http');
+  return new Promise((resolve) => {
+    let concluido = false;
+    const finalizar = (valor) => {
+      if (concluido) return;
+      concluido = true;
+      resolve(valor);
+    };
+    const req = lib.get(alvo, { timeout: timeoutMs, headers: { accept: 'application/json' } }, (res) => {
+      if (res.statusCode !== 200) {
+        res.resume();
+        finalizar({ ok: false, motivo: `GET ${alvo} respondeu HTTP ${res.statusCode}` });
+        return;
+      }
+      let corpo = '';
+      res.setEncoding('utf8');
+      res.on('data', (c) => { corpo += c; });
+      res.on('end', () => {
+        try {
+          finalizar(normalizar(JSON.parse(corpo)));
+        } catch (err) {
+          finalizar({ ok: false, motivo: `resposta não-JSON de ${alvo}: ${err.message}` });
+        }
+      });
+      res.on('error', (err) => finalizar({ ok: false, motivo: `leitura de ${alvo} falhou: ${err.message}` }));
+    });
+    req.on('timeout', () => req.destroy(new Error('timeout')));
+    req.on('error', (err) => finalizar({ ok: false, motivo: `GET ${alvo} falhou: ${err.message}` }));
+  });
+}
+
+/**
+ * Decide se a execução pode prosseguir, a partir do status já lido do servidor.
+ * @param {{willSwitch?: boolean}} [opcoes] `willSwitch` = o fluxo vai voltar ao /setup e iniciar
+ *   o mundo configurado, então um mundo diferente no momento da sondagem não é impedimento —
+ *   a verificação decisiva acontece depois do join (`assertJoinedWorld`).
+ * @returns {{ok: boolean, motivo: string, mundoAtivo: string|null}}
+ */
+function evaluateWorldGuard(status, { expectedWorld = '', allowMismatch = false, willSwitch = false } = {}) {
+  if (allowMismatch) {
+    return { ok: true, motivo: 'override explícito do operador (--allow-world-mismatch)', mundoAtivo: status?.world || null };
+  }
+  if (!status?.ok) {
+    return { ok: false, motivo: `não foi possível confirmar o mundo alvo: ${status?.motivo || 'status ilegível'}`, mundoAtivo: null };
+  }
+  if (!status.active) {
+    return { ok: true, motivo: `servidor sem mundo ativo; o fluxo iniciará "${expectedWorld}" a partir de /setup`, mundoAtivo: null };
+  }
+  if (expectedWorld && status.world !== expectedWorld) {
+    if (willSwitch) {
+      return {
+        ok: true,
+        motivo: `servidor serve "${status.world}"; o fluxo voltará ao /setup e iniciará "${expectedWorld}"`,
+        mundoAtivo: status.world
+      };
+    }
+    return {
+      ok: false,
+      motivo: `o servidor está servindo o mundo "${status.world}", mas FOUNDRY_WORLD pede "${expectedWorld}"`,
+      mundoAtivo: status.world
+    };
+  }
+  return { ok: true, motivo: `mundo alvo confirmado: "${status.world}"`, mundoAtivo: status.world };
+}
+
+async function assertTargetWorld({ url, expectedWorld = '', allowMismatch = false, willSwitch = false, timeoutMs = 8000 }) {
+  const status = await fetchServerStatus(url, timeoutMs);
+  return { ...evaluateWorldGuard(status, { expectedWorld, allowMismatch, willSwitch }), status };
+}
+
+/**
+ * Verificação decisiva: confirma, DENTRO do cliente já logado, que o mundo é o esperado.
+ * Um `report.json` gravado no mundo errado teria lastro trocado — o defeito que este gate existe
+ * para impedir. Roda depois de `game.ready`, antes de qualquer evidência.
+ */
+async function assertJoinedWorld(page, expectedWorld) {
+  const info = await page.evaluate(() => ({
+    id: globalThis.game?.world?.id || null,
+    title: globalThis.game?.world?.title || null
+  }));
+  if (!expectedWorld) return { ok: true, ...info };
+  if (info.id !== expectedWorld) {
+    throw new Error(
+      `[mundo errado] o cliente entrou em "${info.id || '(desconhecido)'}" mas FOUNDRY_WORLD pede "${expectedWorld}". ` +
+        'Nenhuma evidência foi gravada e nenhum material foi promovido.'
+    );
+  }
+  return { ok: true, ...info };
+}
+
 async function launchChromium(pw, headless = true) {
   try {
     return await pw.chromium.launch({ headless });
@@ -305,7 +418,8 @@ async function ensureFoundryGameReady(page, { url, adminPassword, world, user, p
         await maybeReturnToSetup(page, true);
         continue;
       }
-      console.log('[playwright] Foundry game.ready!');
+      const mundoJaAberto = await assertJoinedWorld(page, world);
+      console.log(`[playwright] Foundry game.ready no mundo "${mundoJaAberto.id}" (${mundoJaAberto.title || 'sem título'}).`);
       return updateResult;
     }
 
@@ -400,15 +514,16 @@ async function ensureFoundryGameReady(page, { url, adminPassword, world, user, p
       const joinBtn = page.locator('button[name="join"], button:has-text("Join Game Session"), button[type="submit"]').first();
       await joinBtn.click();
       console.log('[playwright] Aguardando game.ready no cliente Foundry (até 90s)...');
-      await page.waitForFunction(() => Boolean(window.game && window.game.ready), { timeout: 90000 });
-      console.log('[playwright] Foundry game.ready!');
+      await page.waitForFunction(() => Boolean(window.game && window.game.ready), null, { timeout: 180000 });
+      const mundo = await assertJoinedWorld(page, world);
+      console.log(`[playwright] Foundry game.ready no mundo "${mundo.id}" (${mundo.title || 'sem título'}).`);
       return updateResult;
     }
 
     await page.waitForTimeout(500);
   }
 
-  await page.waitForFunction(() => Boolean(window.game && window.game.ready), { timeout: 90000 });
+  await page.waitForFunction(() => Boolean(window.game && window.game.ready), null, { timeout: 180000 });
   return updateResult;
 }
 
@@ -547,6 +662,199 @@ async function runSmokeValidation(page, contextInfo) {
   return report.status === 'APROVADO';
 }
 
+/* ------------------------------------------------------------------------------------------------
+ * Gate de biografia POR TELA (change `2026-12-04-playwright-biography-ui-gate`)
+ *
+ * O gate Node (`validate-spec-conformance.js`) confere a string armazenada. Aqui conferimos o que
+ * o sistema Tormenta20 efetivamente renderiza: cor do `border-left`, ordem dos blocos, as duas
+ * assinaturas e o rodapé `Fonte:`. As regras são puras para poderem ser testadas sem servidor.
+ * ---------------------------------------------------------------------------------------------- */
+
+const CORES_BIOGRAFIA = { fala: 'rgb(128, 0, 0)', reporte: 'rgb(0, 100, 0)' };
+const ASSINATURA_REPORTE = 'Grunk Ferroforja, Goblin Escriba';
+const MIN_REPORTE_TELA = 80;
+
+function normalizarCor(valor) {
+  const bruto = String(valor || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  if (!bruto) return '';
+
+  const hex = bruto.match(/^#([0-9a-f]{6})$/);
+  if (hex) {
+    const n = hex[1];
+    return `rgb(${parseInt(n.slice(0, 2), 16)}, ${parseInt(n.slice(2, 4), 16)}, ${parseInt(n.slice(4, 6), 16)})`;
+  }
+
+  // Aceita rgb(128,0,0), rgb(128, 0, 0) e rgba(128, 0, 0, 1) — o motor varia no espaçamento.
+  const rgb = bruto.match(/^rgba?\(\s*(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})\s*(?:,\s*[\d.]+\s*)?\)$/);
+  if (rgb) return `rgb(${Number(rgb[1])}, ${Number(rgb[2])}, ${Number(rgb[3])})`;
+
+  return bruto;
+}
+
+function normalizarAssinatura(valor) {
+  return String(valor || '')
+    .replace(/\s+/g, ' ')
+    .replace(/^[\u2014\u2013-]\s*/, '')
+    .trim();
+}
+
+/**
+ * Avalia o contrato de duas vozes sobre os blocos JÁ COLHIDOS do DOM.
+ * @param {{actorName?: string, blocks?: Array<{cor?: string, texto?: string, autor?: string}>}} entrada
+ * @returns {{ok: boolean, falhas: string[], fala: object|null, reporte: object|null}}
+ */
+function evaluateBiographyContract({ actorName = '', blocks = [] } = {}) {
+  const falhas = [];
+  const lista = Array.isArray(blocks) ? blocks : [];
+
+  if (lista.length === 0) {
+    falhas.push('aba de biografia inacessível: nenhum blockquote renderizado');
+    return { ok: false, falhas, fala: null, reporte: null };
+  }
+  if (lista.length !== 2) {
+    falhas.push(`esperados 2 blockquotes na aba de biografia, encontrados ${lista.length}`);
+  }
+
+  const [fala, reporte] = lista;
+
+  if (fala) {
+    const cor = normalizarCor(fala.cor);
+    if (cor !== CORES_BIOGRAFIA.fala) {
+      falhas.push(`fala do personagem com border-left ${cor || '(vazio)'}, esperado ${CORES_BIOGRAFIA.fala}`);
+    }
+    const autor = normalizarAssinatura(fala.autor);
+    const esperado = normalizarAssinatura(actorName);
+    if (!autor) falhas.push('fala do personagem sem assinatura na tela');
+    else if (esperado && autor !== esperado) {
+      falhas.push(`fala assinada "${autor}", esperado o nome do ator "${esperado}"`);
+    }
+  }
+
+  if (reporte) {
+    const cor = normalizarCor(reporte.cor);
+    if (cor !== CORES_BIOGRAFIA.reporte) {
+      falhas.push(`reporte de Grunk com border-left ${cor || '(vazio)'}, esperado ${CORES_BIOGRAFIA.reporte}`);
+    }
+    const autor = normalizarAssinatura(reporte.autor);
+    if (autor !== ASSINATURA_REPORTE) {
+      falhas.push(`reporte assinado "${autor || '(sem assinatura)'}", esperado "${ASSINATURA_REPORTE}"`);
+    }
+    if (String(reporte.texto || '').replace(/\s+/g, ' ').trim().length < MIN_REPORTE_TELA) {
+      falhas.push(`reporte de campo com menos de ${MIN_REPORTE_TELA} caracteres na tela`);
+    }
+  }
+
+  return { ok: falhas.length === 0, falhas, fala: fala || null, reporte: reporte || null };
+}
+
+/**
+ * Abre a aba de biografia da ficha e colhe os blockquotes do DOM renderizado.
+ * Deixa a aba de biografia ativa quando ela foi acionada, para o screenshot de evidência.
+ */
+async function inspectBiographyTab(page, uuid) {
+  return page.evaluate(async ({ uuid }) => {
+    const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
+    let doc = null;
+    try {
+      doc = await fromUuid(uuid);
+    } catch (err) {
+      return { ok: false, erro: `UUID não resolvido: ${err.message}`, blocks: [], actorType: null, actorName: null };
+    }
+    if (!doc?.sheet) return { ok: false, erro: 'documento sem ficha', blocks: [], actorType: doc?.type || null, actorName: doc?.name || null };
+
+    try {
+      await doc.sheet.render(true);
+    } catch (err) {
+      return { ok: false, erro: `ficha não renderizou: ${err.message}`, blocks: [], actorType: doc?.type || null, actorName: doc?.name || null };
+    }
+    await esperar(450);
+
+    const root = doc.sheet.element?.jquery ? doc.sheet.element[0] : (doc.sheet.element || null);
+    if (!root) return { ok: false, erro: 'elemento da ficha indisponível', blocks: [], actorType: doc?.type || null, actorName: doc?.name || null };
+
+    // Foundry mantém TODAS as abas no DOM e alterna visibilidade. `querySelectorAll` encontra
+    // blockquotes de abas ocultas, então a coleta passa a exigir que o elemento esteja
+    // realmente renderizado na tela (getBoundingClientRect com área).
+    const visivelNaTela = (el) => {
+      const r = el.getBoundingClientRect();
+      return r.width > 0 && r.height > 0;
+    };
+
+    const colher = () => {
+      const blocos = [...root.querySelectorAll('blockquote')].filter(visivelNaTela);
+      return blocos.map((bq) => {
+        const spans = [...bq.querySelectorAll('span')];
+        const ultimoSpan = spans.length ? spans[spans.length - 1].textContent : '';
+        const linhas = String(bq.textContent || '').split('\n').map((t) => t.trim()).filter(Boolean);
+        const autor = String(ultimoSpan || linhas[linhas.length - 1] || '').trim();
+        const texto = String(bq.textContent || '').replace(/\s+/g, ' ').trim();
+        const corte = autor ? texto.lastIndexOf(autor) : -1;
+        const corpo = corte > 0 ? texto.slice(0, corte).trim() : texto;
+        return { cor: getComputedStyle(bq).borderLeftColor, texto, corpo, autor };
+      });
+    };
+
+    const abaAtiva = () => {
+      const el = root.querySelector('[data-tab].active') || root.querySelector('[data-tab][aria-selected="true"]');
+      return el ? el.getAttribute('data-tab') : null;
+    };
+
+    const abaOriginal = abaAtiva();
+    let blocks = colher();
+    let abaAtivada = null;
+
+    // Nada de adivinhar o nome da aba (`biografia` não existe neste sistema: as abas são
+    // estatísticas, ficha, diário e efeitos). Percorre as abas reais até achar uma que
+    // MOSTRE os blockquotes — assim a evidência visual é sempre do painel certo.
+    if (blocks.length === 0) {
+      const idsAbas = [...new Set(
+        [...root.querySelectorAll('[data-tab]')]
+          .map((el) => el.getAttribute('data-tab'))
+          .filter(Boolean)
+      )];
+      for (const id of idsAbas) {
+        if (id === abaOriginal) continue;
+        const botao = root.querySelector(`[data-tab="${id}"]`);
+        if (!botao) continue;
+        botao.click();
+        await esperar(400);
+        const achados = colher();
+        if (achados.length) {
+          blocks = achados;
+          abaAtivada = id;
+          break;
+        }
+      }
+    }
+
+    const abaVisivel = abaAtiva();
+
+    const textoFicha = root.textContent || '';
+
+    return {
+      ok: true,
+      actorName: doc.name,
+      actorType: doc.type,
+      blocks,
+      abaAtivada,
+      abaOriginal,
+      abaVisivel,
+      fonteNaTela: /Fonte:/.test(textoFicha),
+      textoAba: textoFicha.replace(/\s+/g, ' ').slice(0, 400)
+    };
+  }, { uuid });
+}
+
+async function restoreSheetTab(page, uuid, tab) {
+  if (!tab) return;
+  await page.evaluate(async ({ uuid, tab }) => {
+    const doc = await fromUuid(uuid);
+    const root = doc?.sheet?.element?.jquery ? doc.sheet.element[0] : doc?.sheet?.element;
+    const alvo = root?.querySelector(`[data-tab="${tab}"]`);
+    if (alvo) alvo.click();
+  }, { uuid, tab }).catch(() => {});
+}
+
 async function validateMaterialInPage(page, { materialId, catalogo, artefatos, world, url, updateResult, runtime, pregameErrors, consoleErrors, pageErrors, networkErrors }) {
   const mat = catalogo.materiais?.[materialId];
   if (!mat) {
@@ -618,6 +926,7 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
 
       let rollOk = true;
       let effectToggleOk = true;
+      let rollErro = null;
       const packObj = doc.pack ? game.packs.get(doc.pack) : null;
       const isLocked = Boolean(packObj?.locked);
 
@@ -625,10 +934,11 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
         try {
           await withTimeout(
             doc.rollPericia('inic', { chatMessage: false, skipDialog: true, event: { shiftKey: true } }),
-            4000
+            8000
           );
-        } catch {
+        } catch (err) {
           rollOk = false;
+          rollErro = String(err?.message || err);
         }
         // Fecha eventual diálogo de rolagem caso o sistema tenha aberto
         document.querySelectorAll('.application.dialog button[data-action="close"], dialog button[data-action="close"], .dialog .close').forEach(b => b.click());
@@ -646,10 +956,50 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
         ok: brokenImgs.length === 0 && rollOk && effectToggleOk,
         brokenImgs,
         rollOk,
+        rollErro,
         effectToggleOk: isLocked && doc.effects?.size > 0 ? 'locked-pack-skipped' : effectToggleOk,
         rendered: Boolean(sheet)
       };
     }, { uuid: s.uuid, tipo: s.tipo });
+
+    let biography = null;
+    let biographyShotPath = null;
+    // O contrato de duas vozes vale para `npc`. Hazards (`Perigo Complexo`) não têm biografia
+    // no sentido do Gate B1 — o gate Node também os ignora (`checkBiography`: type !== 'npc').
+    if (s.tipo === 'Actor' && prep.rendered) {
+      const coleta = await inspectBiographyTab(page, s.uuid);
+      // O tipo é conhecido mesmo quando a ficha não expõe elemento: hazard não tem biografia de
+      // npc, então "não consegui ler" não é falha — é não aplicável.
+      if (coleta.actorType && coleta.actorType !== 'npc') {
+        biography = { ok: true, nao_aplicavel: `tipo "${coleta.actorType}" não tem biografia de npc`, falhas: [] };
+      } else if (coleta.ok) {
+        biography = evaluateBiographyContract({ actorName: coleta.actorName, blocks: coleta.blocks });
+        biography.aba = {
+          ativada: coleta.abaAtivada,
+          visivel: coleta.abaVisivel,
+          original: coleta.abaOriginal
+        };
+        if (!coleta.fonteNaTela) {
+          biography.falhas.push('rodapé "Fonte:" ausente na aba de biografia');
+          biography.ok = false;
+        }
+      } else {
+        biography = {
+          ok: false,
+          falhas: [`aba de biografia inacessível: ${coleta.erro || 'motivo desconhecido'}`],
+          fala: null,
+          reporte: null
+        };
+      }
+      if (coleta.abaAtivada) {
+        biographyShotPath = path.join(evidenciasDir, `${safeName}_biografia.png`);
+        await page.screenshot({ path: biographyShotPath });
+        await restoreSheetTab(page, s.uuid, coleta.abaOriginal);
+      }
+      if (!biography.ok) {
+        console.error(`  ✗ biografia de ${s.nome}: ${biography.falhas.join(' | ')}`);
+      }
+    }
 
     await page.screenshot({ path: shotPath });
 
@@ -660,7 +1010,17 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
       }, s.uuid).catch(() => {});
     }
 
-    checks.push({ id: s.id, nome: s.nome, tipo: s.tipo, subtipo: s.subtipo, screenshot: shotPath, ...prep });
+    checks.push({
+      id: s.id,
+      nome: s.nome,
+      tipo: s.tipo,
+      subtipo: s.subtipo,
+      screenshot: shotPath,
+      ...prep,
+      ok: Boolean(prep.ok) && (biography ? biography.ok : true),
+      biography,
+      biography_screenshot: biographyShotPath
+    });
   }
 
   const uiErrors = await page.evaluate(() => window.__pwUiErrors || []);
@@ -669,6 +1029,15 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
   const matNetworkErrors = networkErrors.slice(errStart.network);
 
   const allOk = matConsoleErrors.length === 0 && matPageErrors.length === 0 && matNetworkErrors.length === 0 && uiErrors.length === 0 && checks.every(c => c.ok);
+
+  const atores = checks.filter((c) => c.biography);
+  const biographySummary = {
+    atores_verificados: atores.length,
+    atores_aprovados: atores.filter((c) => c.biography.ok).length,
+    atores_reprovados: atores.filter((c) => !c.biography.ok).length,
+    falhas: atores.filter((c) => !c.biography.ok).map((c) => ({ nome: c.nome, falhas: c.biography.falhas }))
+  };
+
   const report = {
     material_id: materialId,
     world: world || null,
@@ -688,6 +1057,7 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
     page_errors: matPageErrors,
     network_errors: matNetworkErrors,
     ui_errors: uiErrors,
+    biography_summary: biographySummary,
     checks
   };
   fs.writeFileSync(reportPath, JSON.stringify(report, null, 2), 'utf8');
@@ -796,6 +1166,21 @@ async function runPlaywrightValidation(options = {}) {
     return false;
   }
 
+  const guard = await assertTargetWorld({
+    url,
+    expectedWorld: world,
+    allowMismatch: Boolean(options.allowWorldMismatch),
+    willSwitch: Boolean(updateModule || updateAll)
+  });
+  if (!guard.ok) {
+    throw new Error(
+      `[guarda de mundo] ${guard.motivo}. Nada foi executado: nenhum navegador aberto, nenhuma ` +
+      'evidência gravada, nenhum material promovido. Aponte FOUNDRY_URL para o mundo de teste ou ' +
+      'use --allow-world-mismatch conscientemente.'
+    );
+  }
+  console.log(`[playwright] Guarda de mundo: ${guard.motivo}`);
+
   const browser = await launchChromium(pw, options.headless !== false);
   const pregameErrors = [];
   const consoleErrors = [];
@@ -893,6 +1278,7 @@ function parseCliArgs(argv) {
     else if (a === '--no-update') { opts.updateModule = false; opts.updateAll = false; }
     else if (a === '--update-all') opts.updateAll = true;
     else if (a === '--headed') opts.headless = false;
+    else if (a === '--allow-world-mismatch') opts.allowWorldMismatch = true;
     else if (a === '--keep-running') opts.returnToSetup = false;
   }
   return opts;
@@ -914,5 +1300,14 @@ module.exports = {
   parseCliArgs,
   ensureFoundryGameReady,
   launchChromium,
-  maybeReturnToSetup
+  maybeReturnToSetup,
+  evaluateBiographyContract,
+  normalizarCor,
+  normalizarAssinatura,
+  CORES_BIOGRAFIA,
+  ASSINATURA_REPORTE,
+  fetchServerStatus,
+  evaluateWorldGuard,
+  assertTargetWorld,
+  assertJoinedWorld
 };

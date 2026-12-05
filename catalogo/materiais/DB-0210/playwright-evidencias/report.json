@@ -1,0 +1,149 @@
+{
+  "material_id": "DB-0210",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.0",
+    "packsCount": 136,
+    "packFoldersCount": 39
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-05T05:43:18.150Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 2,
+    "atores_aprovados": 2,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "checks": [
+    {
+      "id": "actor:db-0210:fld210Capanga001",
+      "nome": "Capanga",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\Actor_fld210Capanga001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O tacape é só para começar a conversa. Se o patrão mandou cobrar, eu cobro.\"— Capanga",
+          "corpo": "\"O tacape é só para começar a conversa. Se o patrão mandou cobrar, eu cobro.\"",
+          "autor": "— Capanga"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Achei o sujeito encostado no beco, girando o tacape como quem conta moeda. Contratado por metade do que prometem, e cobrando o dobro de quem foge. Registro que o primeiro golpe dele é sempre o mais pesado, e que ele não sabe recuar sem antes tentar acertar.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Achei o sujeito encostado no beco, girando o tacape como quem conta moeda. Contratado por metade do que prometem, e cobrando o dobro de quem foge. Registro que o primeiro golpe dele é sempre o mais pesado, e que ele não sabe recuar sem antes tentar acertar.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\Actor_fld210Capanga001_biografia.png"
+    },
+    {
+      "id": "actor:db-0210:fld210LurshLyin1",
+      "nome": "Lursh-Lyin Predador",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\Actor_fld210LurshLyin1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"A água é minha. Você só está de passagem pela minha fome.\"— Lursh-Lyin Predador",
+          "corpo": "\"A água é minha. Você só está de passagem pela minha fome.\"",
+          "autor": "— Lursh-Lyin Predador"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Vi a água mexer onde não havia correnteza e o resto foi reflexo. Cinco dentes depois, o bicho já estava mais forte, e cada mordida que acerta deixa ele mais certeiro. Aviso de escriba: dentro d’água ele some de vista, e aí a reportagem acaba.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Vi a água mexer onde não havia correnteza e o resto foi reflexo. Cinco dentes depois, o bicho já estava mais forte, e cada mordida que acerta deixa ele mais certeiro. Aviso de escriba: dentro d’água ele some de vista, e aí a reportagem acaba.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\Actor_fld210LurshLyin1_biografia.png"
+    },
+    {
+      "id": "journalentry:db-0210:db210Ameacas0001",
+      "nome": "Dragão Brasil #210 — NPCs & Criaturas",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\JournalEntry_db210Ameacas0001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "W4pkmwsv6A8IV9eN",
+      "nome": "Ímpeto Agressor (Capanga)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\Item_W4pkmwsv6A8IV9eN.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "KLU2ZDdxP8eF1oI9",
+      "nome": "Frenesi Sangrento (Lursh-Lyin Predador)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\Item_KLU2ZDdxP8eF1oI9.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    }
+  ]
+}

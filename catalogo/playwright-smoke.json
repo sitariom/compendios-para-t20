@@ -1,21 +1,21 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-11-28T16:11:50.561Z",
+  "executado_em": "2026-12-05T05:16:45.124Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.1.0",
+    "versionBefore": "2.7.0",
     "confirmedDialog": false,
-    "versionAfter": "2.2.0",
+    "versionAfter": "2.7.0",
     "notifications": [
       {
-        "msg": "SETUP.InstallSuccess",
+        "msg": "PACKAGE.AlreadyUpdated",
         "type": "info"
       }
     ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
+    "notifText": "Compêndios para T20 is already up to date."
   },
   "runtime": {
     "foundryVersion": "13.351",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.2.0",
+      "version": "2.7.0",
       "active": true
     },
-    "packsCount": 82,
+    "packsCount": 136,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -42,31 +42,7 @@
         "label": "Ameaças T20",
         "type": "Actor",
         "locked": true,
-        "indexSize": 2110
-      },
-      {
-        "collection": "compendios-para-t20.Itens_T20",
-        "name": "Itens_T20",
-        "label": "Itens T20",
-        "type": "Item",
-        "locked": true,
-        "indexSize": 2684
-      },
-      {
-        "collection": "compendios-para-t20.Macros_T20",
-        "name": "Macros_T20",
-        "label": "Macros T20",
-        "type": "Macro",
-        "locked": true,
-        "indexSize": 27
-      },
-      {
-        "collection": "compendios-para-t20.Tabelas_T20",
-        "name": "Tabelas_T20",
-        "label": "Tabelas T20",
-        "type": "RollTable",
-        "locked": true,
-        "indexSize": 91
+        "indexSize": 2082
       },
       {
         "collection": "compendios-para-t20.Diarios_T20",
@@ -77,12 +53,68 @@
         "indexSize": 10
       },
       {
+        "collection": "compendios-para-t20.Itens_T20",
+        "name": "Itens_T20",
+        "label": "Itens T20",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2672
+      },
+      {
+        "collection": "compendios-para-t20.Macros_T20",
+        "name": "Macros_T20",
+        "label": "Macros T20",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 27
+      },
+      {
         "collection": "compendios-para-t20.Playlist_T20",
         "name": "Playlist_T20",
         "label": "Playlist T20",
         "type": "Playlist",
         "locked": true,
         "indexSize": 913
+      },
+      {
+        "collection": "compendios-para-t20.Tabelas_T20",
+        "name": "Tabelas_T20",
+        "label": "Tabelas T20",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 91
+      },
+      {
+        "collection": "compendios-para-t20.db-0210-ameacas",
+        "name": "db-0210-ameacas",
+        "label": "Ameaças (DB-0210)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0210-diarios",
+        "name": "db-0210-diarios",
+        "label": "Diários (DB-0210)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0211-ameacas",
+        "name": "db-0211-ameacas",
+        "label": "Ameaças (DB-0211)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.db-0211-diarios",
+        "name": "db-0211-diarios",
+        "label": "Diários (DB-0211)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0226-ameacas",
@@ -344,6 +376,374 @@
         "collection": "compendios-para-t20.db-0232-tabelas",
         "name": "db-0232-tabelas",
         "label": "Tabelas (DB-0232)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0233-ameacas",
+        "name": "db-0233-ameacas",
+        "label": "Ameaças (DB-0233)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0233-diarios",
+        "name": "db-0233-diarios",
+        "label": "Diários (DB-0233)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0233-equipamentos",
+        "name": "db-0233-equipamentos",
+        "label": "Equipamentos (DB-0233)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0233-poderes",
+        "name": "db-0233-poderes",
+        "label": "Poderes & Origens (DB-0233)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0233-racas",
+        "name": "db-0233-racas",
+        "label": "Raças (DB-0233)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0233-tabelas",
+        "name": "db-0233-tabelas",
+        "label": "Tabelas (DB-0233)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-col-arton-ameacas",
+        "name": "pub-col-arton-ameacas",
+        "label": "Ameaças (Coleção Arton — Encartes)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.pub-col-arton-consumiveis",
+        "name": "pub-col-arton-consumiveis",
+        "label": "Consumíveis — Empório Purpúrea (Coleção Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 11
+      },
+      {
+        "collection": "compendios-para-t20.pub-col-arton-diarios",
+        "name": "pub-col-arton-diarios",
+        "label": "Diários (Coleção Arton — Encartes)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-col-arton-tabelas",
+        "name": "pub-col-arton-tabelas",
+        "label": "Tabelas (Coleção Arton — Encartes)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.pub-enc-deuses-diarios",
+        "name": "pub-enc-deuses-diarios",
+        "label": "Diários (Encartes Mundos dos Deuses)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-enc-deuses-tabelas",
+        "name": "pub-enc-deuses-tabelas",
+        "label": "Tabelas (Encartes Mundos dos Deuses)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-faq-123-diarios",
+        "name": "pub-faq-123-diarios",
+        "label": "Diários (FAQ T20 1.2)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-faq-123-macros",
+        "name": "pub-faq-123-macros",
+        "label": "Macros (FAQ T20 1.2)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-gha-av-ameacas",
+        "name": "pub-gha-av-ameacas",
+        "label": "Ameaças & Perigos (Ghanor — Só Aventuras)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 27
+      },
+      {
+        "collection": "compendios-para-t20.pub-gha-av-armas",
+        "name": "pub-gha-av-armas",
+        "label": "Armas (Ghanor — Só Aventuras)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.pub-gha-av-diarios",
+        "name": "pub-gha-av-diarios",
+        "label": "Diários (Ghanor — Só Aventuras)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-gha-av-equipamentos",
+        "name": "pub-gha-av-equipamentos",
+        "label": "Equipamentos & Trajes (Ghanor — Só Aventuras)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-gha-av-poderes",
+        "name": "pub-gha-av-poderes",
+        "label": "Parceiros & Tatuagens (Ghanor — Só Aventuras)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-gha-av-tabelas",
+        "name": "pub-gha-av-tabelas",
+        "label": "Tabelas (Ghanor — Só Aventuras)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-ameacas",
+        "name": "pub-voz-mares-ameacas",
+        "label": "Ameaças & Perigos (A Voz das Marés)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-armas",
+        "name": "pub-voz-mares-armas",
+        "label": "Armas (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-consumiveis",
+        "name": "pub-voz-mares-consumiveis",
+        "label": "Consumíveis (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-diarios",
+        "name": "pub-voz-mares-diarios",
+        "label": "Diários (A Voz das Marés)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-equipamentos",
+        "name": "pub-voz-mares-equipamentos",
+        "label": "Equipamentos & Relíquias (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-macros",
+        "name": "pub-voz-mares-macros",
+        "label": "Macros (A Voz das Marés)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-tabelas",
+        "name": "pub-voz-mares-tabelas",
+        "label": "Tabelas (A Voz das Marés)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-tesouros",
+        "name": "pub-voz-mares-tesouros",
+        "label": "Tesouros (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.rt20-021-ameacas",
+        "name": "rt20-021-ameacas",
+        "label": "Ameaças & Perigos (RT20-021)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.rt20-021-diarios",
+        "name": "rt20-021-diarios",
+        "label": "Diários (RT20-021)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-021-macros",
+        "name": "rt20-021-macros",
+        "label": "Macros (RT20-021)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-021-tabelas",
+        "name": "rt20-021-tabelas",
+        "label": "Tabelas (RT20-021)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.rt20-022-ameacas",
+        "name": "rt20-022-ameacas",
+        "label": "Ameaças & Perigos (RT20-022)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.rt20-022-diarios",
+        "name": "rt20-022-diarios",
+        "label": "Diários (RT20-022)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-022-macros",
+        "name": "rt20-022-macros",
+        "label": "Macros (RT20-022)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-022-poderes",
+        "name": "rt20-022-poderes",
+        "label": "Poderes & Parceiros (RT20-022)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-022-tabelas",
+        "name": "rt20-022-tabelas",
+        "label": "Tabelas (RT20-022)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.rt20-023-ameacas",
+        "name": "rt20-023-ameacas",
+        "label": "Ameaças & Perigos (RT20-023)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.rt20-023-diarios",
+        "name": "rt20-023-diarios",
+        "label": "Diários (RT20-023)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-023-macros",
+        "name": "rt20-023-macros",
+        "label": "Macros (RT20-023)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-023-tabelas",
+        "name": "rt20-023-tabelas",
+        "label": "Tabelas (RT20-023)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.rt20-024-ameacas",
+        "name": "rt20-024-ameacas",
+        "label": "Ameaças & Perigos (RT20-024)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.rt20-024-diarios",
+        "name": "rt20-024-diarios",
+        "label": "Diários (RT20-024)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-024-macros",
+        "name": "rt20-024-macros",
+        "label": "Macros (RT20-024)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-024-poderes",
+        "name": "rt20-024-poderes",
+        "label": "Poderes & Parceiros (RT20-024)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.rt20-024-tabelas",
+        "name": "rt20-024-tabelas",
+        "label": "Tabelas (RT20-024)",
         "type": "RollTable",
         "locked": true,
         "indexSize": 4
@@ -691,13 +1091,45 @@
         "type": "RollTable",
         "locked": true,
         "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.rt20-033-ameacas",
+        "name": "rt20-033-ameacas",
+        "label": "Ameaças & Perigos (RT20-033)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.rt20-033-diarios",
+        "name": "rt20-033-diarios",
+        "label": "Diários (RT20-033)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-033-macros",
+        "name": "rt20-033-macros",
+        "label": "Macros (RT20-033)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-033-tabelas",
+        "name": "rt20-033-tabelas",
+        "label": "Tabelas (RT20-033)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
       }
     ],
-    "packFoldersCount": 24
+    "packFoldersCount": 39
   },
   "local_manifest": {
-    "version": "2.2.0",
-    "packsCount": 82
+    "version": "2.7.0",
+    "packsCount": 136
   },
   "pack_sync_match": true,
   "sample_doc_check": {
@@ -710,16 +1142,6 @@
     "brokenImgs": []
   },
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,

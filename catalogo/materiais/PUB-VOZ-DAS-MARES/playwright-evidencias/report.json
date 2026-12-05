@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.4.0",
-    "packsCount": 104,
-    "packFoldersCount": 31
+    "moduleVersion": "2.7.0",
+    "packsCount": 136,
+    "packFoldersCount": 39
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-29T02:58:04.042Z",
+  "executado_em": "2026-12-05T06:39:08.392Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -28,6 +28,12 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 9,
+    "atores_aprovados": 9,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
   "checks": [
     {
       "id": "actor:pub-voz-das-mares:2BmrArallXxZUgPR",
@@ -38,8 +44,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Dívida não é discussão, é prazo. Você tem até o fim da frase para lembrar onde está o pagamento.\"— Minotauro Agiota",
+          "corpo": "\"Dívida não é discussão, é prazo. Você tem até o fim da frase para lembrar onde está o pagamento.\"",
+          "autor": "— Minotauro Agiota"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Um morador de Malpetrim me apontou o coletor do agiota da cidade: minotauro, roupa simples de morador e músculo exibido feito aviso de obra. Ele não precisa quebrar nada, só precisa ficar parado na porta até você se lembrar do pagamento. Apurei que a cobrança sai por bem ou por mal, e que o bem é mais barato.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Um morador de Malpetrim me apontou o coletor do agiota da cidade: minotauro, roupa simples de morador e músculo exibido feito aviso de obra. Ele não precisa quebrar nada, só precisa ficar parado na porta até você se lembrar do pagamento. Apurei que a cobrança sai por bem ou por mal, e que o bem é mais barato.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_2BmrArallXxZUgPR_biografia.png"
     },
     {
       "id": "actor:pub-voz-das-mares:4G73juhBKoLBCKaD",
@@ -50,8 +79,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Só me sobrou um braço, e é o suficiente para trazer você para a água.\"— Lacedon Lacerado",
+          "corpo": "\"Só me sobrou um braço, e é o suficiente para trazer você para a água.\"",
+          "autor": "— Lacedon Lacerado"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Encontrei na maré baixa um tronco com braço e cabeça ainda se arrastando entre cracas e algas, movido por uma fome que não é dele. Não anda, não fala direito, mas chega. Apurei que a água salgada não o estraga, só o embeleza do jeito errado. Mantive distância e o caderno alto.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Encontrei na maré baixa um tronco com braço e cabeça ainda se arrastando entre cracas e algas, movido por uma fome que não é dele. Não anda, não fala direito, mas chega. Apurei que a água salgada não o estraga, só o embeleza do jeito errado. Mantive distância e o caderno alto.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_4G73juhBKoLBCKaD_biografia.png"
     },
     {
       "id": "actor:pub-voz-das-mares:NwYa6TWEc2vbjkZs",
@@ -62,8 +114,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Filhote, sim. Só que a maré me obedece e você está no meu costão.\"— Canceronte Filhote",
+          "corpo": "\"Filhote, sim. Só que a maré me obedece e você está no meu costão.\"",
+          "autor": "— Canceronte Filhote"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Pescadores me levaram até um costão rochoso onde um caranguejo do tamanho de um portão se achava em casa. Casco azulado brilhando igual armadura, força destrutiva e nenhum senso de humor, mesmo sendo filhote. Apurei que a mãe não apareceu, e isso é a melhor notícia do dia.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Pescadores me levaram até um costão rochoso onde um caranguejo do tamanho de um portão se achava em casa. Casco azulado brilhando igual armadura, força destrutiva e nenhum senso de humor, mesmo sendo filhote. Apurei que a mãe não apareceu, e isso é a melhor notícia do dia.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_NwYa6TWEc2vbjkZs_biografia.png"
     },
     {
       "id": "actor:pub-voz-das-mares:Og81NruQOj2Z0Huo",
@@ -74,8 +149,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"A Voz das Marés fala baixo, então eu falo alto por ela. Dê um passo atrás e ninguém se machuca.\"— Seguidor de Nerites",
+          "corpo": "\"A Voz das Marés fala baixo, então eu falo alto por ela. Dê um passo atrás e ninguém se machuca.\"",
+          "autor": "— Seguidor de Nerites"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Apuramos que a congregação da Velha Malpetrim tem guarda própria: elfos-do-mar de roupa simples, símbolo de Oceano no peito e lança na mão. Eles não cobram entrada, mas não deixam ninguém chegar perto da Voz das Marés sem a permissão de Nerites. Tentei explicar que era imprensa. A lança não entendeu.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Apuramos que a congregação da Velha Malpetrim tem guarda própria: elfos-do-mar de roupa simples, símbolo de Oceano no peito e lança na mão. Eles não cobram entrada, mas não deixam ninguém chegar perto da Voz das Marés sem a permissão de Nerites. Tentei explicar que era imprensa. A lança não entendeu.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_Og81NruQOj2Z0Huo_biografia.png"
     },
     {
       "id": "actor:pub-voz-das-mares:ZLEu4zaPuBFhLFj7",
@@ -86,8 +184,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Oceano sumiu, mas o mar continua batendo na porta. Eu ainda escuto, e é por isso que eu fico.\"— Nerites",
+          "corpo": "\"Oceano sumiu, mas o mar continua batendo na porta. Eu ainda escuto, e é por isso que eu fico.\"",
+          "autor": "— Nerites"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Nerites me recebeu no templo improvisado nas ruínas da Velha Malpetrim, de gibão de escamas e tridente apoiado na parede. Ela conta que seguiu um chamado vago até achar a Voz das Marés e tomou o achado como sinal, juntando outros elfos-do-mar em volta. Não duvidei. Fé de quem escuta o mar é argumento difícil de rebater.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Nerites me recebeu no templo improvisado nas ruínas da Velha Malpetrim, de gibão de escamas e tridente apoiado na parede. Ela conta que seguiu um chamado vago até achar a Voz das Marés e tomou o achado como sinal, juntando outros elfos-do-mar em volta. Não duvidei. Fé de quem escuta o mar é argumento difícil de rebater.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ZLEu4zaPuBFhLFj7_biografia.png"
     },
     {
       "id": "actor:pub-voz-das-mares:ibK1Kdj9vZTj7q9N",
@@ -98,8 +219,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Alarme! Alarme! Tem gente grande no meu mato e eu já lati para todo mundo!\"— Kobold Patrulheiro",
+          "corpo": "\"Alarme! Alarme! Tem gente grande no meu mato e eu já lati para todo mundo!\"",
+          "autor": "— Kobold Patrulheiro"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O primeiro aviso da tribo é uma criaturinha de meio metro latindo num idioma que parece xingamento. Ele é o alarme: patrulha os arredores, ataca de guerrilha e não sabe recuar em silêncio. Apurei que, se o kobold viu você, o covil inteiro já sabe. Aprendi isso correndo.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O primeiro aviso da tribo é uma criaturinha de meio metro latindo num idioma que parece xingamento. Ele é o alarme: patrulha os arredores, ataca de guerrilha e não sabe recuar em silêncio. Apurei que, se o kobold viu você, o covil inteiro já sabe. Aprendi isso correndo.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ibK1Kdj9vZTj7q9N_biografia.png"
     },
     {
       "id": "actor:pub-voz-das-mares:pubVozMangueND01",
@@ -110,8 +254,15 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null
     },
     {
       "id": "actor:pub-voz-das-mares:vSx6ZihEZ6Aw8OT8",
@@ -122,8 +273,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Você vai comer isso? Vai? Posso segurar enquanto você pensa.\"— Gali-Gali",
+          "corpo": "\"Você vai comer isso? Vai? Posso segurar enquanto você pensa.\"",
+          "autor": "— Gali-Gali"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Um bicho do tamanho de um ganso me encarou no beco com olhos ansiosos e gula honesta na face. Onívoro até o osso, ele come quase tudo e sobrevive onde a cidade esquece de varrer. Apurei que é praga, mas praga educada: espera você piscar. Não pisque.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Um bicho do tamanho de um ganso me encarou no beco com olhos ansiosos e gula honesta na face. Onívoro até o osso, ele come quase tudo e sobrevive onde a cidade esquece de varrer. Apurei que é praga, mas praga educada: espera você piscar. Não pisque.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_vSx6ZihEZ6Aw8OT8_biografia.png"
     },
     {
       "id": "actor:pub-voz-das-mares:wcLwUURAQA1o8akm",
@@ -134,8 +308,31 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Aqui não tem conversa, tem cobrança. Fala logo o que você deve e economiza o meu braço.\"— Capanga de Deenar",
+          "corpo": "\"Aqui não tem conversa, tem cobrança. Fala logo o que você deve e economiza o meu braço.\"",
+          "autor": "— Capanga de Deenar"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Um estivador de Nova Malpetrim me indicou o músculo do agiota Deenar antes que eu perguntasse: roupa de superfície, trejeito de cais e lança sempre à mão. Ele cobra dívida e mantém a ordem nos negócios do chefe, o que na prática é a mesma frase dita duas vezes. Paguei minha conta da taverna na hora, por educação.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Um estivador de Nova Malpetrim me indicou o músculo do agiota Deenar antes que eu perguntasse: roupa de superfície, trejeito de cais e lança sempre à mão. Ele cobra dívida e mantém a ordem nos negócios do chefe, o que na prática é a mesma frase dita duas vezes. Paguei minha conta da taverna na hora, por educação.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_wcLwUURAQA1o8akm_biografia.png"
     },
     {
       "id": "item:pub-voz-das-mares:pubVozEspadaCert",
@@ -146,8 +343,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "item:pub-voz-das-mares:pubVozBalsamo001",
@@ -158,8 +358,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "journalentry:pub-voz-das-mares:pubVozDiarioMain",
@@ -170,8 +373,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "item:pub-voz-das-mares:pubVozColarOceno",
@@ -182,8 +388,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "macro:pub-voz-das-mares:pubVozMacroTrack",
@@ -194,8 +403,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "rolltable:pub-voz-das-mares:pubVozTab11Encon",
@@ -206,8 +418,11 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     },
     {
       "id": "item:pub-voz-das-mares:pubVozBraceletO1",
@@ -218,8 +433,116 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "Y8MpWeXL0e33z2S8",
+      "nome": "Valentão (Minotauro Agiota)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_Y8MpWeXL0e33z2S8.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "Sz7sc6JTnUWukh9X",
+      "nome": "Lacerado (Lacedon Lacerado)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_Sz7sc6JTnUWukh9X.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "JlajlN60YsJZDhp9",
+      "nome": "Quebrar Tudo! (Canceronte Filhote)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_JlajlN60YsJZDhp9.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "4xegFTanaUTUMigX",
+      "nome": "Dependência de Água (Seguidor de Nerites)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_4xegFTanaUTUMigX.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "CB8drQn1vDfwjr4X",
+      "nome": "Cria das Águas (Nerites)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_CB8drQn1vDfwjr4X.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "4Eqp1xBjJiNsYrx1",
+      "nome": "Peste Oportunista (Kobold Patrulheiro)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_4Eqp1xBjJiNsYrx1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "0UkOWv1Gi1Vm9j4t",
+      "nome": "Dependência de Água (Capanga de Deenar)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_0UkOWv1Gi1Vm9j4t.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-01",
-  "total": 317,
+  "total": 319,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -2654,6 +2654,22 @@
       "reporte": "Vi o rastro de longe e não me aproximei. O chão ficou mudo, os bichos pararam de cantar e o vento desistiu no meio do caminho. Registro que não é uma criatura, é um veredito em movimento, e que esta edição só existe porque ainda há reinos para contar a história.",
       "papel": "fala+reporte",
       "lastro": "descricao_do_verbete"
+    },
+    {
+      "id": "pubTorreCativo01",
+      "nome": "Cativo",
+      "pack": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-ameacas",
+      "citacao": "Não me mates. Ainda estou aqui dentro. Eu só não consigo mais mexer no que sobrou de mim.",
+      "papel": "fala",
+      "lastro": "verbete_autoral"
+    },
+    {
+      "id": "pubTorreCentro01",
+      "nome": "Centro Nervoso de Arquean",
+      "pack": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-ameacas",
+      "citacao": "A menina queria uma cura. Eu dei a ela uma porta, e a porta não se fecha de dentro.",
+      "papel": "fala",
+      "lastro": "verbete_autoral"
     }
   ]
 }

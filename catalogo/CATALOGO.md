@@ -1,19 +1,19 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-02T04:49:49.221Z`
+> Atualizado em: `2026-12-05T16:47:17.251Z`
 
 ## Resumo Executivo
 - **Total de Artefatos nos Compêndios:** 6267 (**472** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
-- **Fontes Descobertas a Processar (`REGISTRADO`):** 0
-- **Materiais com Intake Concluído (`EM_DIGESTAO`):** 134 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
+- **Fontes Descobertas a Processar (`REGISTRADO`):** 1
+- **Materiais com Intake Concluído (`EM_DIGESTAO`):** 133 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
 
 ## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)
 | ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|---|---|
-| `DB-0210` | Dragão Brasil #210 | Dragão Brasil → Edição 210 | 2 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0211` | Dragão Brasil #211 | Dragão Brasil → Edição 211 | 8 | 0 | 0 | 1 | 0 | 0 | `PENDENTE` | `PENDENTE` | `EM_DIGESTAO` |
+| `DB-0210` | Dragão Brasil #210 | Dragão Brasil → Edição 210 | 2 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0211` | Dragão Brasil #211 | Dragão Brasil → Edição 211 | 8 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0226` | Dragão Brasil #226 | Dragão Brasil → Edição 226 | 3 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0227` | Dragão Brasil #227 | Dragão Brasil → Edição 227 | 5 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0228` | Dragão Brasil #228 | Dragão Brasil → Edição 228 | 4 | 19 | 1 | 0 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -21,12 +21,12 @@
 | `DB-0230` | Dragão Brasil #230 | Dragão Brasil → Edição 230 | 14 | 9 | 0 | 2 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0231` | Dragão Brasil #231 | Dragão Brasil → Edição 231 | 10 | 18 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0232` | Dragão Brasil #232 | Dragão Brasil → Edição 232 | 15 | 13 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0233` | Dragão Brasil #233 | Dragão Brasil → Edição 233 | 4 | 6 | 0 | 3 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0233` | Dragão Brasil #233 | Dragão Brasil → Edição 233 | 4 | 6 | 0 | 3 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | 4 | 11 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | 27 | 16 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 15 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 15 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-021` | Fúlgor dos Deuses — Edição 21 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 21 | 7 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-022` | Fúlgor dos Deuses — Edição 22 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 22 | 5 | 1 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-023` | Fúlgor dos Deuses — Edição 23 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 23 | 8 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -238,7 +238,6 @@
 | `DB-0207` | Dragão Brasil #207 | Dragão Brasil #207 | 78% (99/127) | 212 | `PENDENTE` |
 | `DB-0208` | Dragão Brasil #208 | Dragão Brasil #208 | 73% (106/145) | 236 | `PENDENTE` |
 | `DB-0209` | Dragão Brasil #209 | Dragão Brasil #209 | 75% (101/135) | 193 | `PENDENTE` |
-| `DB-0211` | Dragão Brasil #211 | Dragão Brasil #211 | 80% (95/119) | 210 | `PENDENTE` |
 | `DB-0212` | Dragão Brasil #212 | Dragão Brasil #212 | 73% (100/137) | 206 | `PENDENTE` |
 | `DB-0213` | Dragão Brasil #213 | Dragão Brasil #213 | 81% (112/139) | 226 | `PENDENTE` |
 | `DB-0214` | Dragão Brasil #214 | Dragão Brasil #214 | 77% (90/117) | 153 | `PENDENTE` |
@@ -279,6 +278,7 @@
 | `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | `EM_DIGESTAO` |
 | `PUB-SKYFALL-RPG` | Skyfall RPG | Cenários Compatíveis (T20 JdA) → Skyfall RPG | `EM_DIGESTAO` |
 | `PUB-SO-AVENTURAS-T20` | Só Aventuras T20 | Tormenta 20 — Livros & Aventuras → Só Aventuras T20 | `EM_DIGESTAO` |
+| `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` | Tormenta_20_JdA_Torre-dos-Pesadelos | Tormenta 20 — Livros & Aventuras → Tormenta_20_JdA_Torre-dos-Pesadelos | `REGISTRADO` |
 | `PUB-UMA-VISITA-A-VECTORA` | Uma Visita a Vectora | Tormenta 20 — Livros & Aventuras → Uma Visita a Vectora | `EM_DIGESTAO` |
 
 ### 4.2 Dragão Brasil & Revistas

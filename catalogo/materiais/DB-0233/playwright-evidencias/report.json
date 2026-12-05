@@ -1,0 +1,314 @@
+{
+  "material_id": "DB-0233",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.0",
+    "packsCount": 136,
+    "packFoldersCount": 39
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-05T06:41:21.095Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 4,
+    "atores_aprovados": 4,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "checks": [
+    {
+      "id": "actor:db-0233:db233Axel0000001",
+      "nome": "Axel",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233Axel0000001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Sente-se. Ninguém sai daqui precisando de médico.\"— Axel",
+          "corpo": "\"Sente-se. Ninguém sai daqui precisando de médico.\"",
+          "autor": "— Axel"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Construto grande, educado do jeito errado: bate para não matar, e bate muito bem. O que me interessa é o que o fogo faz com ele: joga chama no Axel e ele recupera vida, metade do que a chama valeria. E se a pancada pega, a cabeça roda: é atordoamento com Fort CD 18, uma vez por cena.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Construto grande, educado do jeito errado: bate para não matar, e bate muito bem. O que me interessa é o que o fogo faz com ele: joga chama no Axel e ele recupera vida, metade do que a chama valeria. E se a pancada pega, a cabeça roda: é atordoamento com Fort CD 18, uma vez por cena.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233Axel0000001_biografia.png"
+    },
+    {
+      "id": "actor:db-0233:db233BracoMec001",
+      "nome": "Braço Mecânico",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233BracoMec001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Aperto de mão é o meu jeito de cumprimentar.\"— Braço Mecânico",
+          "corpo": "\"Aperto de mão é o meu jeito de cumprimentar.\"",
+          "autor": "— Braço Mecânico"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"É um braço. Só isso, um braço, e ainda assim foi o que quase me levou. Segura com um teste bem feito e, no começo do turno dele, o aperto já está moendo. Trinta e cinco pontos de vida é o que se leva para parar de apertar; o resto é paciência.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"É um braço. Só isso, um braço, e ainda assim foi o que quase me levou. Segura com um teste bem feito e, no começo do turno dele, o aperto já está moendo. Trinta e cinco pontos de vida é o que se leva para parar de apertar; o resto é paciência.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233BracoMec001_biografia.png"
+    },
+    {
+      "id": "actor:db-0233:db233GlopOleo001",
+      "nome": "Glop de Óleo",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233GlopOleo001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Eu não escorro: eu escolho por onde descer.\"— Glop de Óleo",
+          "corpo": "\"Eu não escorro: eu escolho por onde descer.\"",
+          "autor": "— Glop de Óleo"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Encontrei o primeiro no piso da fábrica, fingindo ser poça de manutenção. Basta uma faísca perto e o desgraçado acende inteiro, e aí quem ele encostar também pega fogo. Aviso de escriba: não use fogo esperando resolver o problema, porque o problema é exatamente o fogo.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Encontrei o primeiro no piso da fábrica, fingindo ser poça de manutenção. Basta uma faísca perto e o desgraçado acende inteiro, e aí quem ele encostar também pega fogo. Aviso de escriba: não use fogo esperando resolver o problema, porque o problema é exatamente o fogo.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233GlopOleo001_biografia.png"
+    },
+    {
+      "id": "actor:db-0233:db233KharadMec01",
+      "nome": "Kharad Mecanizado",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233KharadMec01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O progresso não pede licença. Ele passa por cima.\"— Kharad Mecanizado",
+          "corpo": "\"O progresso não pede licença. Ele passa por cima.\"",
+          "autor": "— Kharad Mecanizado"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"A máquina do Kharad anda como quem já sabe onde vai chegar. Solta vapor e some na névoa, e quando o vapor abaixa ela já cruzou o galpão atropelando todo mundo numa única passada. O pulso elétrico é o pior para quem carrega metal: cinco a menos no teste, e a vista ofuscada.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"A máquina do Kharad anda como quem já sabe onde vai chegar. Solta vapor e some na névoa, e quando o vapor abaixa ela já cruzou o galpão atropelando todo mundo numa única passada. O pulso elétrico é o pior para quem carrega metal: cinco a menos no teste, e a vista ofuscada.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233KharadMec01_biografia.png"
+    },
+    {
+      "id": "journalentry:db-0233:db233CoracaoAco1",
+      "nome": "Coração de Aço (aventura)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\JournalEntry_db233CoracaoAco1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "item:db-0233:db233Zipana00001",
+      "nome": "Zipana",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_db233Zipana00001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "item:db-0233:db233AjudanteN01",
+      "nome": "Ajudante Nato",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_db233AjudanteN01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "item:db-0233:db233QareenUban1",
+      "nome": "Qareen Ubaneri",
+      "tipo": "Item",
+      "subtipo": "race",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_db233QareenUban1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "rolltable:db-0233:db233NomesUban01",
+      "nome": "Nomes Ubaneri (1d100)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\RollTable_db233NomesUban01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "EwenDKzZEXAfet5L",
+      "nome": "Combatente Misericordioso (Axel)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_EwenDKzZEXAfet5L.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "Qr792ab9FFK0KOJm",
+      "nome": "Constrição (Braço Mecânico)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_Qr792ab9FFK0KOJm.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "ytNrZkhxJ8zcqCfk",
+      "nome": "Corpo Combustível (Glop de Óleo)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_ytNrZkhxJ8zcqCfk.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "3I4DipaOvT4FVlJl",
+      "nome": "Liberar Vapor (Kharad Mecanizado)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_3I4DipaOvT4FVlJl.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    }
+  ]
+}
