@@ -5513,9 +5513,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_233.pdf",
       "hash_fonte": "sha256:995d020315dc3f289ffd0047b2a90aaed218d0cbfd19ae6e2ead3a2dc5749679",
-      "status": "DESATUALIZADO",
-      "auditoria_cega": "PENDENTE",
-      "playwright_status": "REPROVADO",
+      "status": "PUBLICADO",
+      "auditoria_cega": "CONCLUIDA",
+      "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "88% (85/97)",
@@ -9360,7 +9360,7 @@
     }
   },
   "atualizado_em": "2026-12-05T21:12:58.754Z",
-  "baseline_fingerprint": "sha256:937e6c79e5b3dcfda5f4b49ae48db66e2f0c8ad53db71c87839e37e17ac0b7c2",
+  "baseline_fingerprint": "sha256:3b681d82a286438b86075bba11707167d91c452ac46c652c8490dabd3b41f409",
   "tormenta20_versions": {
     "v14": "1.6.7",
     "v13": "1.5.015"

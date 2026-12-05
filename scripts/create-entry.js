@@ -1231,6 +1231,8 @@ function buildWeaponItem({
   criticoMargem = 20,
   criticoMultiplicador = 2,
   alcance = '',
+  tipo = '',
+  proposito = '',
   preco = 0,
   espacos = 1,
   propriedades = [],
@@ -1285,6 +1287,8 @@ function buildWeaponItem({
         multiplicador: critX
       },
       alcance,
+      ...(tipo ? { tipo } : {}),
+      ...(proposito ? { proposito } : {}),
       preco: Number(preco),
       espacos: Number(espacos),
       propriedades: propriedades || [],

@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.8 — 2026-12-05
+
+O loop de auditoria (`catalogo-runner --blind-audit`) reprovava a Zipana por `MISSING_CANONICAL_FIELD:
+tipo` — a arma não declarava a categoria, campo que a ficha mostra como seletor.
+
+- `buildWeaponItem` aceita `tipo` e `proposito` (opcionais, para não alterar o que já é gerado).
+- Zipana passa a `tipo: "marcial"` (a fonte diz "Arma Marcial Leve") e `proposito: "corpo-a-corpo"`.
+- `camposAusentes` deixa de exigir `tipo` de `race`/`classe`: o contrato genérico de `Item` lista
+  campos de todos os subtipos e 25/25 raças do acervo não têm esse campo — o contrato do subtipo é o
+  DataModel vivo, conferido no gate de tela.
+- Loop micro em `DB-0233`: **14/14 validados, 0 bloqueados**.
+
+
 ## v2.7.7 — 2026-12-05
 
 O cartão da **Zipana** ainda quebrava depois das correções da v2.7.6. A pilha do erro apontou

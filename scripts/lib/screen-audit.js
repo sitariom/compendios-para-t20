@@ -46,8 +46,17 @@ function camposAusentes(documento, tipo, canonicos) {
   const origemSistema = documento?.system || {};
   const faltando = [];
 
+  // O contrato genérico de Item lista campos de todos os subtipos. Exigir "tipo" de uma
+  // raça seria exigir campo que o sistema não usa (25/25 raças do acervo não o têm): o
+  // contrato do subtipo quem define é o DataModel vivo, conferido no gate de tela.
+  const SEM_TIPO = new Set(['race', 'classe']);
+  const subtipo = documento?.type || tipo;
+
   if (Array.isArray(def.sistema)) {
-    for (const chave of def.sistema) if (!(chave in origemSistema)) faltando.push(chave);
+    for (const chave of def.sistema) {
+      if (chave === 'tipo' && SEM_TIPO.has(subtipo)) continue;
+      if (!(chave in origemSistema)) faltando.push(chave);
+    }
   }
   if (Array.isArray(def.documento)) {
     for (const chave of def.documento) if (!(chave in (documento || {}))) faltando.push(chave);

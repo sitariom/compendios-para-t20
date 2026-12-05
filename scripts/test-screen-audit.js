@@ -30,6 +30,16 @@ test('camposAusentes aponta chave canônica que falta', () => {
   assert.deepStrictEqual(camposAusentes(doc, 'Actor', CANONICOS), ['dinheiro']);
 });
 
+test('camposAusentes não exige "tipo" de raça nem de classe', () => {
+  const canonicos = { Item: { sistema: ['tipo', 'description'], documento: [] } };
+  const raca = { type: 'race', system: { description: '' } };
+  const classe = { type: 'classe', system: { description: '' } };
+  const arma = { type: 'arma', system: { description: '' } };
+  assert.deepStrictEqual(camposAusentes(raca, 'Item', canonicos), []);
+  assert.deepStrictEqual(camposAusentes(classe, 'Item', canonicos), []);
+  assert.deepStrictEqual(camposAusentes(arma, 'Item', canonicos), ['tipo']);
+});
+
 test('camposAusentes ignora tipo sem contrato e documento sem sistema', () => {
   assert.deepStrictEqual(camposAusentes({}, 'Macro', CANONICOS), []);
   assert.deepStrictEqual(camposAusentes({ system: {} }, 'Item', CANONICOS), ['espacos', 'peso', 'preco', 'equipado']);

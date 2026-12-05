@@ -476,6 +476,8 @@ function buildZipana() {
   const item = buildWeaponItem({
     name: 'Zipana',
     empunhadura: 'leve',
+    tipo: 'marcial',
+    proposito: 'corpo-a-corpo',
     dano: '1d4',
     tipoDano: 'corte',
     criticoMargem: 19,
