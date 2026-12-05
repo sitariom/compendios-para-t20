@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.5",
+    "moduleVersion": "2.7.6",
     "packsCount": 141,
     "packFoldersCount": 40
   },
   "status": "REPROVADO",
-  "executado_em": "2026-12-05T22:06:15.966Z",
+  "executado_em": "2026-12-05T22:50:18.163Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -26,7 +26,7 @@
   ],
   "console_errors": [
     {
-      "text": "Error: Unresolved StringTerm for requested for evaluation\n    at StringTerm.evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:163702:32)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30572:20)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30578:78)\n    at async RollT20._evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:30550:19)\n    at async _roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:4960:12)\n    at async ItemT20.rollDamage (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7504:30)\n    at async ItemT20.roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:6977:4)\n    at async registrar (eval at evaluate (:370:30), <anonymous>:271:7)\n    at async auditarDocumentoNaPagina (eval at evaluate (:370:30), <anonymous>:341:11)\n    at async <anonymous>:381:23",
+      "text": "Error: Unresolved StringTerm for requested for evaluation\n    at StringTerm.evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:163702:32)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30572:20)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30578:78)\n    at async RollT20._evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:30550:19)\n    at async _roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:4960:12)\n    at async ItemT20.rollDamage (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7504:30)\n    at async ItemT20.roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:6977:4)\n    at async registrar (eval at evaluate (:370:30), <anonymous>:271:7)\n    at async auditarDocumentoNaPagina (eval at evaluate (:370:30), <anonymous>:346:11)\n    at async <anonymous>:381:23",
       "location": "https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs"
     },
     {
@@ -64,8 +64,8 @@
       "RollTable:doc": 1
     },
     "total_amostras": 15,
-    "aprovadas": 12,
-    "reprovadas": 3,
+    "aprovadas": 14,
+    "reprovadas": 1,
     "tipos_descobertos": []
   },
   "checks": [
@@ -122,6 +122,7 @@
           "detalhes.biography.public",
           "detalhes.equipamento",
           "detalhes.ataquesad",
+          "detalhes.role",
           "modificadores.atributos.for",
           "modificadores.atributos.des",
           "modificadores.atributos.con",
@@ -318,6 +319,7 @@
           "detalhes.biography.public",
           "detalhes.equipamento",
           "detalhes.ataquesad",
+          "detalhes.role",
           "modificadores.atributos.for",
           "modificadores.atributos.des",
           "modificadores.atributos.con",
@@ -611,7 +613,7 @@
           "tracos.resistencias.trevas.bonus"
         ],
         "comparados": 96,
-        "ignorados": 1,
+        "ignorados": 0,
         "na_tela": 96,
         "divergencias": []
       },
@@ -698,7 +700,7 @@
           "equipado2.type"
         ],
         "comparados": 21,
-        "ignorados": 1,
+        "ignorados": 0,
         "na_tela": 42,
         "divergencias": []
       },
@@ -713,6 +715,7 @@
           "alvo": "item arma:Zipana",
           "ok": false,
           "erro": "Cannot read properties of null (reading 'options')",
+          "pilha": "TypeError: Cannot read properties of null (reading 'options') |     at ItemT20.displayCard (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7315:22) |     at async registrar (eval at evaluate (:370:30), <anonymous>:271:7) |     at async auditarDocumentoNaPagina (eval at evaluate (:370:30), <anonymous>:346:11)",
           "pendente": false,
           "dialogo": {
             "titulo": "Configuração de uso de arma: Zipana",
@@ -932,7 +935,7 @@
       "tipo": "Item",
       "subtipo": "race",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_db233QareenUban1.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -958,22 +961,7 @@
         "comparados": 7,
         "ignorados": 0,
         "na_tela": 8,
-        "divergencias": [
-          {
-            "campo": "atributosDinamicos.description",
-            "documento": "+1 em Dois Atributos Diferentes",
-            "tela": "",
-            "opcoes": null,
-            "elemento": {
-              "tag": "INPUT",
-              "tipo": "text",
-              "visivel": true,
-              "desabilitado": true,
-              "lido": false
-            },
-            "motivo": "valor_divergente"
-          }
-        ]
+        "divergencias": []
       },
       "abas": [
         "details",
@@ -1095,7 +1083,7 @@
       "tipo": "RollTable",
       "subtipo": "doc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\RollTable_db233NomesUban01.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -1119,20 +1107,18 @@
       "efeitos": null,
       "paginas": null,
       "tabela": {
-        "total": 0,
-        "sorteados": 0,
+        "total": 34,
+        "sorteados": 34,
         "naoSorteados": [],
         "copia": false,
-        "erros": [
-          "draw no pack: nenhum resultado sorteado",
-          "copia criada sem resultados",
-          "draw visível não gerou cartão de tabela"
-        ],
+        "erros": [],
         "chat": {
-          "criado": false,
-          "cartao": false,
-          "texto": null,
-          "resultado": []
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 27 27 27 Kuri Kuri",
+          "resultado": [
+            "Kuri"
+          ]
         }
       },
       "macro": null,
@@ -1140,11 +1126,71 @@
       "deep_erro": null
     },
     {
-      "id": "EwenDKzZEXAfet5L",
-      "nome": "Combatente Misericordioso (Axel)",
+      "id": "1GtZSqes6awqqtYf",
+      "nome": "Pancada Atordoante (Axel)",
       "tipo": "Item",
       "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_EwenDKzZEXAfet5L.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_1GtZSqes6awqqtYf.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "rolls"
+        ],
+        "comparados": 16,
+        "ignorados": 0,
+        "na_tela": 16,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Pancada Atordoante",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "78ddnD1eFUv1ZVnU",
+      "nome": "Agarrar Aprimorado (Braço Mecânico)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_78ddnD1eFUv1ZVnU.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -1188,7 +1234,7 @@
       ],
       "rolagens": [
         {
-          "alvo": "item poder:Combatente Misericordioso",
+          "alvo": "item poder:Agarrar Aprimorado",
           "ok": true,
           "cartao": true,
           "dialogo": null,
@@ -1203,74 +1249,11 @@
       "deep_erro": null
     },
     {
-      "id": "Qr792ab9FFK0KOJm",
-      "nome": "Constrição (Braço Mecânico)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_Qr792ab9FFK0KOJm.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 0,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Constrição",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "ytNrZkhxJ8zcqCfk",
+      "id": "nUN6aSehMk4TrDt8",
       "nome": "Corpo Combustível (Glop de Óleo)",
       "tipo": "Item",
       "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_ytNrZkhxJ8zcqCfk.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_nUN6aSehMk4TrDt8.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,

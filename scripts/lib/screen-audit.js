@@ -462,6 +462,11 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
         alvo,
         ok: false,
         erro: String(e?.message || e),
+        pilha: String(e?.stack || '')
+          .split(/[\r\n]+/)
+          .slice(0, 4)
+          .join(' | ')
+          .slice(0, 500),
         pendente: !pronto,
         dialogo,
         dialogos: !pronto ? dialogosAbertos() : [],

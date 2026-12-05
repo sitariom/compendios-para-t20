@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.7.7 — 2026-12-05
+
+O cartão da **Zipana** ainda quebrava depois das correções da v2.7.6. A pilha do erro apontou
+`ItemT20.displayCard` (linha 7315 do sistema): `roll.options` era `null` porque
+`rollDamage` não resolveu um termo da fórmula.
+
+**Causa raiz:** `buildWeaponItem` gravava a **segunda parte do dano** como `["for","",""]`. O
+`rollDamage` do Tormenta20 só substitui o termo especial `padrao` (por `@for`/`@des`, conforme
+`proposito` e acuidade); um `for` solto vira `StringTerm` não resolvido → `Unresolved StringTerm`,
+rolagem `null` e exceção no cartão.
+
+- `scripts/create-entry.js`: partes do dano passam a `[[dano, tipoDano, ""], ["padrao", "", ""]]`.
+- `DB-0233`/Zipana regerada com o contrato novo.
+- Dívida aberta: **64 armas** de `src/packs/Itens_T20` ainda usam atributo solto no dano e falham
+  no mesmo caminho quando roladas em cena.
+
+
 ## v2.7.6 — 2026-12-05
 
 O gate profundo passou a rodar em material de legado (`DB-0233`) e encontrou quatro defeitos que

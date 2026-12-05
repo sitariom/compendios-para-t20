@@ -1259,7 +1259,9 @@ function buildWeaponItem({
       type: 'dano',
       parts: [
         [dano, tipoDano, ''],
-        [alcance ? '' : 'for', '', '']
+        // "padrao" faz o sistema trocar por @for/@des conforme proposito e acuidade.
+        // Um termo solto ("for") não é resolvido em rollDamage e quebra o cartão do item.
+        ['padrao', '', '']
       ],
       versatil: ''
     }
