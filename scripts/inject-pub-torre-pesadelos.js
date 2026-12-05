@@ -1076,9 +1076,9 @@ async function main() {
         type: 'RollTable',
         entries: [
           {
-            root: tabela,
-            // Foundry guarda os resultados como documentos embutidos: sem as chaves
-            // `!tables.results!<tabela>.<resultado>` a tabela abre vazia (gate: TABLE_NO_RESULTS).
+            // O documento raiz referencia os resultados por id; os objetos vão como embutidos.
+            // Gravar os objetos também no raiz fazia o Foundry carregar 0 resultados na tabela.
+            root: { ...tabela, results: (tabela.results || []).map((r) => r._id) },
             subEntries: (tabela.results || []).map((r) => ({
               key: `!tables.results!${tabela._id}.${r._id}`,
               val: r
