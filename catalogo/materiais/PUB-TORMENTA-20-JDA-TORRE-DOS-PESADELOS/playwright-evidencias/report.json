@@ -1,0 +1,191 @@
+{
+  "material_id": "PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.1",
+    "packsCount": 141,
+    "packFoldersCount": 40
+  },
+  "status": "REPROVADO",
+  "executado_em": "2026-12-05T20:00:40.683Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 2,
+    "atores_aprovados": 2,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "checks": [
+    {
+      "id": "actor:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreCativo01",
+      "nome": "Cativo",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Actor_pubTorreCativo01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Não me mates. Ainda estou aqui dentro. Eu só não consigo mais mexer no que sobrou de mim.\"— Cativo",
+          "corpo": "\"Não me mates. Ainda estou aqui dentro. Eu só não consigo mais mexer no que sobrou de mim.\"",
+          "autor": "— Cativo"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O que resta de Pride está preso ao chão por tubos que entram pelas pernas e nunca param de puxar. Não há ódio nos tentáculos: há um automatismo de estômago. Cortar um tentáculo custa cinco pontos de corte e compra três horas de alívio antes de ele voltar.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O que resta de Pride está preso ao chão por tubos que entram pelas pernas e nunca param de puxar. Não há ódio nos tentáculos: há um automatismo de estômago. Cortar um tentáculo custa cinco pontos de corte e compra três horas de alívio antes de ele voltar.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Actor_pubTorreCativo01_biografia.png"
+    },
+    {
+      "id": "actor:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreCentro01",
+      "nome": "Centro Nervoso de Arquean",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Actor_pubTorreCentro01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"A menina queria uma cura. Eu dei a ela uma porta, e a porta não se fecha de dentro.\"— Centro Nervoso de Arquean",
+          "corpo": "\"A menina queria uma cura. Eu dei a ela uma porta, e a porta não se fecha de dentro.\"",
+          "autor": "— Centro Nervoso de Arquean"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Coluna de osso cinzento do chão ao teto, coberta de olhos negros de tamanhos errados, e todas as raízes do porão convergindo para ela. Não é uma criatura que luta: é uma criatura que dura. Bater nela sem derrubar as cinco estruturas de cima é remendar o corpo pelos buracos.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Coluna de osso cinzento do chão ao teto, coberta de olhos negros de tamanhos errados, e todas as raízes do porão convergindo para ela. Não é uma criatura que luta: é uma criatura que dura. Bater nela sem derrubar as cinco estruturas de cima é remendar o corpo pelos buracos.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "statblock"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Actor_pubTorreCentro01_biografia.png"
+    },
+    {
+      "id": "item:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreTomo0001",
+      "nome": "Tomo do Pesadelo",
+      "tipo": "Item",
+      "subtipo": "tesouro",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Item_pubTorreTomo0001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "journalentry:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreDiario01",
+      "nome": "Torre dos Pesadelos — Aventura Completa",
+      "tipo": "JournalEntry",
+      "subtipo": "diario",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\JournalEntry_pubTorreDiario01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "rolltable:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreTabela01",
+      "nome": "Eventos do Pesadelo (1d4)",
+      "tipo": "RollTable",
+      "subtipo": "tabela",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\RollTable_pubTorreTabela01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "macro:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreMacro001",
+      "nome": "Painel do Mestre: Torre dos Pesadelos",
+      "tipo": "Macro",
+      "subtipo": "macro",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Macro_pubTorreMacro001.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "MtHMoEiMq8d1eUvV",
+      "nome": "Tentáculos (Cativo)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Item_MtHMoEiMq8d1eUvV.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.pub-torre-pesadelos-ameacas.Actor.pubTorreCativo01.Item.MtHMoEiMq8d1eUvV",
+      "biography": null,
+      "biography_screenshot": null
+    },
+    {
+      "id": "F1HFZ7clC7k7pdRV",
+      "nome": "Regeneração Biomecânica (Centro Nervoso de Arquean)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Item_F1HFZ7clC7k7pdRV.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.pub-torre-pesadelos-ameacas.Actor.pubTorreCentro01.Item.F1HFZ7clC7k7pdRV",
+      "biography": null,
+      "biography_screenshot": null
+    }
+  ]
+}

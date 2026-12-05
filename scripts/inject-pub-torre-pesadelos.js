@@ -60,6 +60,17 @@ const IDS = {
   macro: 'pubTorreMacro001'
 };
 
+/** Ids estáveis dos documentos embutidos — `buildSpecialPower` gera id aleatório a cada execução. */
+const IDS_EMBUTIDOS = [
+  'pubTorreCavTent1',
+  'pubTorreCavFonte',
+  'pubTorreCenManif',
+  'pubTorreCenMente',
+  'pubTorreCenNatur',
+  'pubTorreCenParti',
+  'pubTorreCenRegen'
+];
+
 /** Páginas do diário preenchidas por `buildDiario()` e consumidas pelas `subEntries`. */
 const PAGINAS_DIARIO = [];
 
@@ -952,7 +963,48 @@ function registrarNoCatalogo(artefatos) {
   mapa.contagem = contagem;
   fs.writeFileSync(mapaPath, JSON.stringify(mapa, null, 2) + '\n', 'utf8');
 
+  // `catalogo/artefatos.json` é a fonte do plano de amostragem do gate Playwright
+  // (`buildSamplePlan` filtra por `material_id`). Sem entrada aqui, o gate "aprova" com 0 amostras.
+  const artefatosPath = path.join(ROOT, 'catalogo', 'artefatos.json');
+  const geral = JSON.parse(fs.readFileSync(artefatosPath, 'utf8'));
+  const TIPOS = {
+    Actor: 'npc',
+    Item: 'tesouro',
+    JournalEntry: 'diario',
+    RollTable: 'tabela',
+    Macro: 'macro'
+  };
+  const existentes = (geral.artefatos || []).filter((a) => a.material_id !== MATERIAL);
+  for (const a of artefatos) {
+    const pack = a.pack;
+    existentes.push({
+      id: `${a.tipo.toLowerCase()}:${MATERIAL.toLowerCase()}:${a.artefato_id.split(':').pop()}`,
+      _id: a.artefato_id.split(':').pop(),
+      nome: a.nome,
+      tipo: a.tipo,
+      subtipo: TIPOS[a.tipo],
+      subtipo_label: 'Publicação JdA',
+      material_id: MATERIAL,
+      origem_tipo: 'CRIADO_AGENTE',
+      pack_atual: pack,
+      pasta_atual: null,
+      pack_destino_hierarquico: pack,
+      uuid: `Compendium.compendios-para-t20.${pack}.${a.tipo}.${a.artefato_id.split(':').pop()}`,
+      uuid_destino_hierarquico: `Compendium.compendios-para-t20.${pack}.${a.tipo}.${a.artefato_id.split(':').pop()}`,
+      status: 'EM_DIGESTAO',
+      iteracoes_loop: 1,
+      divergencias_abertas: 0,
+      auditoria_cega: 'PENDENTE',
+      atualizado_em: agora
+    });
+  }
+  geral.artefatos = existentes;
+  geral.total = existentes.length;
+  geral.gerado_em = agora;
+  fs.writeFileSync(artefatosPath, JSON.stringify(geral, null, 2) + '\n', 'utf8');
+
   console.log(`✓ catálogo — ${contagem.total} artefatos registrados em ${MATERIAL}`);
+  console.log(`✓ artefatos.json — ${artefatos.length} entradas para o plano de amostragem (total ${geral.total})`);
 }
 
 /* ------------------------------------------------------------------ *
@@ -974,11 +1026,22 @@ async function main() {
   const tabela = buildTabela();
   const macro = buildPainelMacro();
 
-  /** Documentos embutidos do ator já vêm com a chave pronta: `!actors.items!<atorId>.<itemId>`. */
-  const actorEntry = ({ actorDoc, embeddedDocs }) => ({
-    root: actorDoc,
-    subEntries: (embeddedDocs || []).map((e) => ({ key: e.key, val: e.doc }))
-  });
+  /**
+   * Documentos embutidos do ator já vêm com a chave pronta: `!actors.items!<atorId>.<itemId>`.
+   * O `_id` é substituído por um id estável: sem isso, cada execução gera ids novos e a árvore
+   * local divergem do módulo publicado, fazendo o gate de tela falhar com "UUID não encontrado".
+   */
+  let cursorEmbutido = 0;
+  const actorEntry = ({ actorDoc, embeddedDocs }) => {
+    const estaveis = (embeddedDocs || []).map(() => IDS_EMBUTIDOS[cursorEmbutido++]);
+    const subEntries = (embeddedDocs || []).map((e, i) => ({
+      key: `!actors.items!${actorDoc._id}.${estaveis[i]}`,
+      val: { ...e.doc, _id: estaveis[i] }
+    }));
+    // `actor.items` precisa apontar para os ids estáveis, senão a ficha fica sem habilidades.
+    const root = { ...actorDoc, items: estaveis };
+    return { root, subEntries };
+  };
 
   const pageEntries = PAGINAS_DIARIO.map((page) => ({
     key: `!journal.pages!${diario._id}.${page._id}`,

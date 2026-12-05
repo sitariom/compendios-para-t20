@@ -8793,10 +8793,10 @@
       "hash_fonte": "sha256:d3e3104bf3434741184789545677ab73d934e2666804941623c7bc7e31ce8a01",
       "status": "EM_DIGESTAO",
       "auditoria_cega": "PENDENTE",
-      "playwright_status": "PENDENTE",
+      "playwright_status": "REPROVADO",
       "cobertura_pdf": "0%",
-      "iteracoes_loop": 2,
-      "atualizado_em": "2026-12-05T19:39:30.002Z",
+      "iteracoes_loop": 4,
+      "atualizado_em": "2026-12-05T20:05:37.787Z",
       "contagem": {
         "total": 7,
         "atores": 2,
@@ -9357,5 +9357,5 @@
       "sistema_era": "INDEFINIDO"
     }
   },
-  "atualizado_em": "2026-12-05T19:39:30.002Z"
+  "atualizado_em": "2026-12-05T20:05:37.787Z"
 }

@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.7.2 — 2026-12-05
+
+Corrige a v2.7.1: os documentos embutidos dos atores de *Torre dos Pesadelos* recebiam `_id`
+aleatório a cada execução do injetor, então o id local não casava com o publicado e o gate de tela
+reprovava com `UUID não encontrado` ao abrir `Tentáculos (Cativo)` e `Regeneração Biomecânica
+(Centro Nervoso de Arquean)`.
+
+- Ids determinísticos para os 7 documentos embutidos (`pubTorreCavTent1`, `pubTorreCavFonte`,
+  `pubTorreCenManif`, `pubTorreCenMente`, `pubTorreCenNatur`, `pubTorreCenParti`,
+  `pubTorreCenRegen`), com `actor.items` reapontado para eles.
+- Reexecuções do injetor passam a ser idempotentes: nenhum churn de id, nenhuma divergência entre
+  árvore local e módulo publicado.
+- `catalogo/artefatos.json` passa a receber os 7 artefatos da publicação; sem isso o plano de
+  amostragem do gate Playwright era vazio e o gate "aprovava" com 0 amostras.
+
 ## v2.7.1 — 2026-12-05
 
 Publica a primeira adaptação de livro de `T20_valido` sob a política nova de colisão com o acervo
