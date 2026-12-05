@@ -5,6 +5,25 @@ Mais recente no topo. Cada entrada: **What / Why / Where / Learned**.
 
 ---
 
+## 2026-12-05 — Gate profundo no legado (DB-0233) e release v2.7.6
+
+Rodar o gate profundo em `DB-0233` expôs o que a Torre não exercitava (`arma`, `race`) e provou
+que o gate tinha **três falsos negativos**: tabela em pack travado (`drawn` nunca persiste),
+diálogo "Configuração de uso de arma" (rolagem só conclui após clique) e `Item#roll` sem ator
+(quebra com `reading 'effects'`). O gate passou a medir cobertura pelo **resultado devolvido pelo
+`draw()`**, a confirmar o modal e a rolar item através de um **ator temporário**.
+
+Quatro defeitos de conteúdo corrigidos no injetor do legado: raiz da tabela por **ids** (carregava 0
+resultados), `atributosDinamicos.value` do Qareen Ubaneri, `alcance: "none"` da Zipana (quebrava o
+diálogo de arma) e papel de NPC regerado (`""`/`lackey`). Conformidade: 243 verificações, 0 erros;
+testes de tela 12/12.
+
+**Learned:** `readOnly: true` do `classic-level` não evita churn — a varredura dos 141 packs gerou
+`CURRENT`/`MANIFEST` novos em 9 packs. E diagnóstico de gate se faz **antes** de mexer no conteúdo:
+o problema estava em como o teste interagia com a ficha, não nos dados.
+
+---
+
 ## 2026-12-05 — Torre dos Pesadelos publicada; colisão de legado medida
 
 **What.** Publicada `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` em 5 compêndios hierárquicos

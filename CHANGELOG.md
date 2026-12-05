@@ -1,5 +1,44 @@
 # Changelog
 
+## v2.7.6 — 2026-12-05
+
+O gate profundo passou a rodar em material de legado (`DB-0233`) e encontrou quatro defeitos que
+só aparecem na tela. Nenhum deles era detectável pelo caminho raso.
+
+### Gate de tela
+
+- **Tabela em pack travado**: `resetResults()`/update de `TableResult` são recusados
+  (`locked compendium`), então o flag `drawn` nunca persistia e o gate reprovava tabela correta.
+  A cobertura agora é medida pelo **resultado que cada `draw()` devolve**, com um sorteio visível
+  que exige **cartão de chat** contendo o resultado sorteado. Cópia no mundo ficou só como fallback.
+- **Diálogo de uso de arma**: o sistema abre "Configuração de uso de arma" antes de rolar. O gate
+  confirma o modal (como um usuário faria), registra o diálogo no relatório e não estoura mais
+  timeout de 9 s.
+- **Item de pack sem ator**: `Item#roll` do sistema exige dono e quebrava
+  (`Cannot read properties of null (reading 'effects')`). O gate cria um **ator temporário**, embute
+  uma cópia do item, rola pelo caminho real e apaga o ator.
+- **Campo não renderizado**: input invisível/oculto deixa de virar divergência (conta em
+  `ignorados`); a divergência passa a gravar `elemento { tag, tipo, visivel, desabilitado }`.
+
+### Conteúdo corrigido
+
+- `DB-0233` **Nomes Ubaneri (1d100)**: o documento raiz guardava os resultados inline e o Foundry
+  carregava **0 resultados**. A raiz agora lista **ids** e os 34 resultados ficam nas chaves
+  embutidas — mesmo defeito já corrigido na *Torre dos Pesadelos*.
+- `DB-0233` **Qareen Ubaneri**: `atributosDinamicos.value` vazio deixava a ficha sem a descrição
+  "+1 em Dois Atributos Diferentes". O pool de atributos passou a ser preenchido, como nas demais
+  raças do acervo.
+- `DB-0233` **Zipana**: `alcance: "none"` está fora do domínio do campo e quebrava o diálogo de uso
+  da arma; virou `short` (corpo a corpo), mantendo as partes de rolagem de `luta`.
+- **Papel de NPC**: os atores de `DB-0233` foram regerados e agora gravam `""`/`lackey` (o mapa
+  `padrao`→sem papel, `lacaio`→`lackey` corrigido na v2.7.4).
+
+## v2.7.5 — 2026-12-05
+
+- `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS`: a tabela *Eventos do Pesadelo (1d4)* tinha resultados
+  inline na raiz e carregava 0 resultados no Foundry; a raiz passou a referenciar os ids e o gate
+  profundo ficou **9/9**.
+
 ## v2.7.4 — 2026-12-05
 
 Gate de tela **profundo**: passa a conferir valor por valor, rolar tudo o que rola, executar macro e

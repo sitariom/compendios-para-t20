@@ -149,6 +149,7 @@ function vereditoAmostra(resultado) {
   if (resultado.playlist && !(resultado.playlist.sons > 0)) return false;
   if (resultado.paginas && resultado.paginas.some((p) => !p.chars)) return false;
   if (resultado.tabela && (resultado.tabela.naoSorteados || []).length) return false;
+  if (resultado.tabela && (resultado.tabela.erros || []).length) return false;
   return true;
 }
 
@@ -234,6 +235,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
 
   /* ---- campos: coleta em todas as abas ---- */
   const naTela = {};
+  const metaTela = {};
   const opcoesSelect = {};
   const coletar = () => {
     const root = raiz();
@@ -242,7 +244,17 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
       const nome = el.getAttribute('name');
       if (!nome) return;
       const valor = el.type === 'checkbox' ? Boolean(el.checked) : el.value;
-      if (!(nome in naTela)) naTela[nome] = valor;
+      if (!(nome in naTela)) {
+        naTela[nome] = valor;
+        const estilo = getComputedStyle(el);
+        metaTela[nome] = {
+          tag: el.tagName,
+          tipo: el.getAttribute('type') || null,
+          visivel: Boolean(el.getClientRects().length) && estilo.visibility !== 'hidden' && estilo.display !== 'none',
+          desabilitado: Boolean(el.disabled),
+          lido: Boolean(el.readOnly)
+        };
+      }
       if (el.tagName === 'SELECT' && !(nome in opcoesSelect)) {
         opcoesSelect[nome] = [...el.options].map((o) => o.value).filter((v) => v !== '');
       }
@@ -327,11 +339,18 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
       ignorados++;
       continue;
     }
+    const elemento = metaTela[nome] || null;
+    const semRenderizacao = elemento ? !elemento.visivel || elemento.tipo === 'hidden' : false;
+    if (semRenderizacao) {
+      ignorados++;
+      continue;
+    }
     divergencias.push({
       campo: caminho,
       documento: valor,
       tela,
       opcoes,
+      elemento,
       motivo: opcoes && !opcoes.includes(a) ? 'fora_do_dominio' : 'valor_divergente'
     });
   }
@@ -355,16 +374,104 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     return criarOriginal.call(this, dados, ...resto);
   };
 
-  const registrar = async (alvo, executar) => {
+  const registrarOriginal = ui.notifications.notify.bind(ui.notifications);
+  const avisos = [];
+  ui.notifications.notify = (msg, tipo, opts) => {
+    avisos.push(String(msg));
+    return registrarOriginal(msg, tipo, opts);
+  };
+
+  // Alguns fluxos do sistema abrem um modal ("Configuração de uso de arma"): a rolagem
+  // só conclui depois do clique, então o gate confirma o diálogo como um usuário faria.
+  const acharDialogo = () => {
+    const candidatos = [...document.querySelectorAll('dialog[open], .dialog, .application.dialog')];
+    return candidatos.find((el) => el.getClientRects().length) || null;
+  };
+
+  const confirmarDialogo = (el) => {
+    const titulo = (el.querySelector('.window-title, .dialog-title, h3')?.textContent || '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const botoes = [...el.querySelectorAll('button, .dialog-button')].filter((b) => b.getClientRects().length);
+    const alvoBotao =
+      botoes.find((b) => /confirmar|aplicar|rolar|atacar|usar|^ok$/i.test((b.textContent || '').trim())) || botoes[0];
+    const rotulo = (alvoBotao?.textContent || '').replace(/\s+/g, ' ').trim();
+    alvoBotao?.click();
+    return { titulo: titulo.slice(0, 90), botao: rotulo.slice(0, 40), botoes: botoes.map((b) => (b.textContent || '').trim()).slice(0, 8) };
+  };
+
+  const dialogosAbertos = () => {
+    const abertos = [];
+    for (const app of Object.values(ui.windows || {})) {
+      const el = app.element instanceof HTMLElement ? app.element : app.element?.[0];
+      if (el && el.getClientRects().length) {
+        const titulo = (app.title || el.querySelector('.window-title')?.textContent || '').trim();
+        if (titulo) abertos.push(titulo.slice(0, 80));
+      }
+    }
+    const d = acharDialogo();
+    if (d) {
+      const titulo = (d.querySelector('.window-title, .dialog-title, h3')?.textContent || d.textContent || '')
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (titulo && !abertos.includes(titulo.slice(0, 80))) abertos.push(titulo.slice(0, 80));
+    }
+    return abertos;
+  };
+
+  const registrar = async (alvo, executar, ms = 15000) => {
     const antes = cartoes.length;
+    const avisosAntes = avisos.length;
+    let pronto = false;
+    let dialogo = null;
+    let erro = null;
+    const promessa = Promise.resolve()
+      .then(executar)
+      .then(
+        () => {
+          pronto = true;
+        },
+        (e) => {
+          pronto = true;
+          erro = e;
+        }
+      );
+    const vigia = (async () => {
+      for (let i = 0; i < 40 && !pronto; i++) {
+        const d = acharDialogo();
+        if (d) {
+          dialogo = confirmarDialogo(d);
+          return;
+        }
+        await espera(100);
+      }
+    })();
     try {
-      await comLimite(executar(), 9000, alvo);
-      await espera(120);
-      res.rolagens.push({ alvo, ok: cartoes.length > antes, cartao: cartoes.length > antes });
+      await comLimite(promessa, ms, alvo);
+      await espera(150);
+      if (erro) throw erro;
+      res.rolagens.push({
+        alvo,
+        ok: cartoes.length > antes,
+        cartao: cartoes.length > antes,
+        dialogo,
+        avisos: avisos.slice(avisosAntes)
+      });
     } catch (e) {
-      res.rolagens.push({ alvo, ok: false, erro: String(e?.message || e) });
+      res.rolagens.push({
+        alvo,
+        ok: false,
+        erro: String(e?.message || e),
+        pendente: !pronto,
+        dialogo,
+        dialogos: !pronto ? dialogosAbertos() : [],
+        avisos: avisos.slice(avisosAntes)
+      });
+    } finally {
+      await vigia;
     }
   };
+
 
   try {
     if (doc.documentName === 'Actor') {
@@ -391,11 +498,42 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
       }
     } else if (doc.documentName === 'Item') {
       if (['arma', 'magia', 'consumivel', 'poder'].includes(doc.type) && typeof doc.roll === 'function') {
-        await registrar(`item ${doc.type}:${doc.name}`, () => doc.roll());
+        // Item#roll do sistema exige ator dono: replica o caminho real numa cópia temporária.
+        const alvo = `item ${doc.type}:${doc.name}`;
+        let ator = null;
+        try {
+          ator = await comLimite(
+            Actor.create(
+              { name: `[auditoria] ${doc.name}`.slice(0, 60), type: 'character', img: doc.img },
+              { renderSheet: false }
+            ),
+            10000,
+            'ator temporário'
+          );
+          const dados = doc.toObject();
+          delete dados._id;
+          delete dados.folder;
+          delete dados.ownership;
+          delete dados._stats;
+          if (dados.system && 'equipado' in dados.system) dados.system.equipado = true;
+          const [copia] = await comLimite(ator.createEmbeddedDocuments('Item', [dados]), 10000, 'item no ator');
+          await registrar(alvo, () => copia.roll());
+        } catch (e) {
+          res.rolagens.push({ alvo, ok: false, erro: String(e?.message || e), avisos: avisos.slice(-3) });
+        } finally {
+          if (ator) {
+            try {
+              await comLimite(ator.delete(), 8000, 'limpeza do ator');
+            } catch {
+              res.rolagens.push({ alvo: `limpeza:${alvo}`, ok: false, erro: `ator ${ator.id} permanece no mundo` });
+            }
+          }
+        }
       }
     }
   } finally {
     ChatMessage.create = criarOriginal;
+    ui.notifications.notify = registrarOriginal;
   }
   res.cartoes_chat = cartoes.length;
 
@@ -422,19 +560,107 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
 
   /* ---- tabela: todos os resultados ---- */
   if (doc.documentName === 'RollTable') {
+    // O sorteio de uma tabela em pack travado funciona, mas o flag "drawn" não persiste.
+    // Por isso a cobertura é medida pelo resultado que cada draw() devolve, e o sorteio
+    // visível confirma o cartão de chat. Cópia no mundo é só fallback de pack que recusa.
+    const erros = [];
     const resultados = lista(doc.results);
-    const limite = Math.max(4, resultados.length * 4);
+    const vistos = new Set();
+    const anotar = (sorteio) => {
+      for (const r of lista(sorteio?.results)) if (r?._id) vistos.add(r._id);
+    };
+
+    let falhou = null;
+    const limite = Math.max(12, resultados.length * 8);
     for (let i = 0; i < limite; i++) {
-      if (resultados.length && resultados.every((r) => r.drawn)) break;
+      if (resultados.length && vistos.size >= resultados.length) break;
       try {
-        await comLimite(doc.draw({ displayChat: false }), 5000, 'draw');
-      } catch {
+        anotar(await comLimite(doc.draw({ displayChat: false }), 8000, 'draw'));
+      } catch (e) {
+        falhou = e;
         break;
       }
+      await espera(40);
     }
-    const naoSorteados = resultados.filter((r) => !r.drawn).map((r) => r.name || r.text || '(sem nome)');
-    res.tabela = { total: resultados.length, naoSorteados };
+
+    let alvoVisivel = doc;
+    let copia = false;
+    if (falhou || !vistos.size) {
+      erros.push(`draw no pack: ${String(falhou?.message || 'nenhum resultado sorteado')}`);
+      const pack = doc.compendium || (doc.pack ? game.packs.get(doc.pack) : null);
+      try {
+        const dados = doc.toObject();
+        delete dados._id;
+        delete dados.folder;
+        delete dados.ownership;
+        delete dados._stats;
+        const criada = await comLimite(RollTable.create(dados, { renderSheet: false }), 10000, 'copia da tabela');
+        if (criada && lista(criada.results).length) {
+          alvoVisivel = criada;
+          copia = true;
+          for (let i = 0; i < limite && vistos.size < resultados.length; i++) {
+            try {
+              anotar(await comLimite(criada.draw({ displayChat: false }), 8000, 'draw na copia'));
+            } catch (e) {
+              erros.push(`draw na copia: ${String(e?.message || e)}`);
+              break;
+            }
+            await espera(40);
+          }
+        } else if (criada) {
+          erros.push('copia criada sem resultados');
+          await criada.delete().catch(() => null);
+        }
+        if (!pack) erros.push('documento sem pack de origem');
+      } catch (e) {
+        erros.push(`copia: ${String(e?.message || e)}`);
+      }
+    }
+
+    const naoSorteados = resultados.filter((r) => !vistos.has(r.id)).map((r) => r.name || r.text || '(sem nome)');
+    const tabela = {
+      total: resultados.length,
+      sorteados: resultados.length - naoSorteados.length,
+      naoSorteados,
+      copia,
+      erros
+    };
+
+    // Um sorteio com cartão visível prova o caminho de tela (roll -> chat), não só o retorno.
+    try {
+      const antes = game.messages.size;
+      const visivel = await comLimite(alvoVisivel.draw({ displayChat: true }), 8000, 'draw visível');
+      await espera(300);
+      const cartao = game.messages.contents
+        .slice(-4)
+        .reverse()
+        .find((m) => m.flags?.core?.RollTable);
+      const texto = (cartao?.content || '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      tabela.chat = {
+        criado: game.messages.size > antes,
+        cartao: Boolean(cartao),
+        texto: texto.slice(0, 400) || null,
+        resultado: lista(visivel?.results).map((r) => r.name || r.text)
+      };
+      if (!cartao) erros.push('draw visível não gerou cartão de tabela');
+      else if (!tabela.chat.resultado.some((n) => n && texto.includes(n)))
+        erros.push('cartão da tabela não mostra o resultado sorteado');
+    } catch (e) {
+      erros.push(`draw visível: ${String(e?.message || e)}`);
+    }
+    res.tabela = tabela;
+    if (copia) {
+      try {
+        await comLimite(alvoVisivel.delete(), 8000, 'remocao da copia');
+      } catch (e) {
+        erros.push(`limpeza: ${String(e?.message || e)}`);
+      }
+    }
   }
+
 
   /* ---- diário: todas as páginas ---- */
   if (doc.documentName === 'JournalEntry') {

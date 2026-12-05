@@ -2,41 +2,17 @@
   "material_id": "PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.3",
-    "confirmedDialog": false,
-    "versionAfter": "2.7.4",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.4",
+    "moduleVersion": "2.7.5",
     "packsCount": 141,
     "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-05T21:11:59.075Z",
+  "executado_em": "2026-12-05T21:44:13.430Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -709,8 +685,19 @@
       "efeitos": null,
       "paginas": null,
       "tabela": {
-        "total": 0,
-        "naoSorteados": []
+        "total": 3,
+        "sorteados": 3,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "As duas rolagens de 1d4 da aventura, reunidas. Use o resultado conforme o momento: início de combate (fantasma de Judara) ou incubação (zangão emergindo dos casulos, a partir da segunda rodada no térreo e no subsolo, se restarem casulos). Fonte: Tormenta 20 — JdA: Torre dos Pesadelos, p. 6, 9 e 11. 1d4 1d4 3 3 3 Nada Nada. O silêncio úmido da torre continua; nenhuma criatura nova aparece e Judara ",
+          "resultado": [
+            "Nada"
+          ]
+        }
       },
       "macro": null,
       "playlist": null,

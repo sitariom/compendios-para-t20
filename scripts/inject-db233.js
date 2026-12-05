@@ -489,6 +489,9 @@ function buildZipana() {
 <p>Um personagem deve ser treinado em Ofício (alquimia) para fabricar uma zipana. Esta arma não pode receber a melhoria material especial.</p>
 <p><em>Fonte: ${FONTE}, p. 21.</em></p>`
   });
+  // "none" não existe no domínio do campo (short|medium|long) e quebra o diálogo
+  // "Configuração de uso de arma": a zipana é uma arma de corpo a corpo (alcance curto).
+  item.system.alcance = 'short';
   item._id = IDS.zipana;
   return item;
 }
@@ -516,7 +519,10 @@ function buildQareenUbaneri() {
 </ul>`,
     system: {
       atributos: { for: 0, des: 0, con: 0, int: 0, sab: 1, car: 0 },
-      atributosDinamicos: { value: [], description: '+1 em Dois Atributos Diferentes' }
+      atributosDinamicos: {
+        value: ['for', 'des', 'con', 'int', 'sab', 'car'],
+        description: '+1 em Dois Atributos Diferentes'
+      }
     }
   });
   item._id = IDS.qareen;
@@ -766,7 +772,9 @@ async function gravarTabela(tabela) {
   })) {
     await db.del(key);
   }
-  await db.put(`!tables!${tabela._id}`, tabela);
+  // Foundry resolve a coleção embutida pelos ids: objeto inline na raiz carrega 0 resultados.
+  const raiz = { ...tabela, results: tabela.results.map((r) => r._id) };
+  await db.put(`!tables!${tabela._id}`, raiz);
   for (const r of tabela.results) {
     await db.put(`!tables.results!${tabela._id}.${r._id}`, r);
   }

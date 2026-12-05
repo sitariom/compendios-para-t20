@@ -389,13 +389,18 @@ async function main() {
   if (tabela) {
     check(() => assert.strictEqual(tabela.formula, '1d100', `fórmula ${tabela.formula}`), 'tabela → 1d100');
     check(() => assert.strictEqual(tabela.results.length, 34, `resultados ${tabela.results.length}`), 'tabela → 34 resultados');
+    // A raiz guarda ids; os resultados vivem nos subdocumentos embutidos.
+    const resultados = tabela.results
+      .map((id) => (docsTab.find((d) => d.key === `!tables.results!${tabela._id}.${id}`) || {}).doc)
+      .filter(Boolean);
+    check(() => assert.strictEqual(resultados.length, 34, `subdocumentos resolvidos ${resultados.length}`), 'tabela → ids resolvem para resultados');
     const cobertos = new Set();
-    for (const r of tabela.results) {
+    for (const r of resultados) {
       for (let i = r.range[0]; i <= r.range[1]; i++) cobertos.add(i);
     }
     check(() => assert.strictEqual(cobertos.size, 100, `faixas cobrem ${cobertos.size}/100`), 'tabela → faixas 1..100 sem lacuna');
     const nomesFonte = norm((extracao.paginas.find((p) => p.pagina === 16) || {}).texto);
-    const faltando = tabela.results.filter((r) => !nomesFonte.includes(norm(r.text)));
+    const faltando = resultados.filter((r) => !nomesFonte.includes(norm(r.text)));
     check(() => assert.deepStrictEqual(faltando.map((r) => r.text), [], `nomes fora da fonte: ${faltando.map((r) => r.text)}`), 'tabela → nomes verbatim da p. 16');
     const subResultados = docsTab.filter((d) => d.key.startsWith(`!tables.results!${tabela._id}.`));
     check(() => assert.strictEqual(subResultados.length, 34, `subdocumentos ${subResultados.length}`), 'tabela → resultados em subdocumentos LevelDB');
