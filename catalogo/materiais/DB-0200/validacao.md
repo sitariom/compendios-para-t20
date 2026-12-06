@@ -12,15 +12,15 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0200:2tSZogam8LVsFqwi` | COVIL PORTÁTIL — Dragão Brasil #200, p. 69–73 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:2zNVVJYv2dxC2tVR` | Dragão Brasil #200 — p. 133–135 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:8zY8gAVDlNs7hdo9` | Dragão Brasil #200 — p. 85–88 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:BUB5C61ChErafjLl` | Dragão Brasil #200 — p. 75–84 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:NDboFzcGuJiYMhIb` | MEDO DA — Dragão Brasil #200, p. 31–34 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:R0X7XJhWN7w5sDhp` | SÚMULA DE FEVEREIRO / 2024 — Dragão Brasil #200, p. 11–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:Sa9WuEMdIddGq34Q` | SERPE DOS CÂNIONS — Dragão Brasil #200, p. 123–132 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:UgJmh9novQyH0Dmf` | LENDAS DE ARTON NA — Dragão Brasil #200, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:apgANzL3R0zYqKTC` | NÍVEL DE DESAFIO — Dragão Brasil #200, p. 19–28 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:fdxpLXnQZQXNiJIc` | CÂNONE DE RETALHOS — Dragão Brasil #200, p. 51–60 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:iWRZDnQVAxIVngbw` | EXIBIÇÃO — Dragão Brasil #200, p. 61–66 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0200:kkn72ezJ8cSlKIBC` | PREOCUPAÇÕES — Dragão Brasil #200, p. 90–97 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0200:2tSZogam8LVsFqwi` | COVIL PORTÁTIL — Dragão Brasil #200, p. 69–73 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:2zNVVJYv2dxC2tVR` | Dragão Brasil #200 — p. 133–135 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:8zY8gAVDlNs7hdo9` | Dragão Brasil #200 — p. 85–88 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:BUB5C61ChErafjLl` | Dragão Brasil #200 — p. 75–84 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:NDboFzcGuJiYMhIb` | MEDO DA — Dragão Brasil #200, p. 31–34 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:R0X7XJhWN7w5sDhp` | SÚMULA DE FEVEREIRO / 2024 — Dragão Brasil #200, p. 11–17 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:Sa9WuEMdIddGq34Q` | SERPE DOS CÂNIONS — Dragão Brasil #200, p. 123–132 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:UgJmh9novQyH0Dmf` | LENDAS DE ARTON NA — Dragão Brasil #200, p. 1–10 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:apgANzL3R0zYqKTC` | NÍVEL DE DESAFIO — Dragão Brasil #200, p. 19–28 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:fdxpLXnQZQXNiJIc` | CÂNONE DE RETALHOS — Dragão Brasil #200, p. 51–60 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:iWRZDnQVAxIVngbw` | EXIBIÇÃO — Dragão Brasil #200, p. 61–66 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0200:kkn72ezJ8cSlKIBC` | PREOCUPAÇÕES — Dragão Brasil #200, p. 90–97 | JournalEntry | doc | 0 | `PUBLICADO` |

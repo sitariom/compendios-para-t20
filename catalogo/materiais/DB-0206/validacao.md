@@ -12,15 +12,15 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0206:7ysdLgGNuXpl33nB` | Dragão Brasil #206 — p. 5–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:Ag5eCReeadpskAJt` | RESENHA — Dragão Brasil #206, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:DPMixBX2cCx2XyB1` | SEJA UM APOIADOR — Dragão Brasil #206, p. 91–100 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:EBCrK5f3uypULIMW` | A AJUDA VEM — Dragão Brasil #206, p. 18–25 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:WmsQdCzN7HMzdT5l` | Dragão Brasil #206 — p. 73–80 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:ZWZdCvjHHp1Yn9oA` | DRAGAO — Dragão Brasil #206, p. 1 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:ay7lQ4DPky5gxMsm` | QUADRO ENIGMÁTICO — Dragão Brasil #206, p. 44–52 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:d6Ekcvw7rj6EJNA4` | INVESTIGAÇÃO ÚMIDA — Dragão Brasil #206, p. 27–36 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:f7LDeyKNPeH1PwE6` | Dragão Brasil #206 — p. 3 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:l4J4OPtT634Wnhdu` | CRIANDO — Dragão Brasil #206, p. 37–42 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:n9xThAGbN3Tk6gV9` | ISOLAMENTO — Dragão Brasil #206, p. 82–89 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0206:zJMJCNK1PFw27QPE` | Dragão Brasil #206 — p. 101–108 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0206:7ysdLgGNuXpl33nB` | Dragão Brasil #206 — p. 5–6 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:Ag5eCReeadpskAJt` | RESENHA — Dragão Brasil #206, p. 8–17 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:DPMixBX2cCx2XyB1` | SEJA UM APOIADOR — Dragão Brasil #206, p. 91–100 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:EBCrK5f3uypULIMW` | A AJUDA VEM — Dragão Brasil #206, p. 18–25 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:WmsQdCzN7HMzdT5l` | Dragão Brasil #206 — p. 73–80 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:ZWZdCvjHHp1Yn9oA` | DRAGAO — Dragão Brasil #206, p. 1 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:ay7lQ4DPky5gxMsm` | QUADRO ENIGMÁTICO — Dragão Brasil #206, p. 44–52 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:d6Ekcvw7rj6EJNA4` | INVESTIGAÇÃO ÚMIDA — Dragão Brasil #206, p. 27–36 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:f7LDeyKNPeH1PwE6` | Dragão Brasil #206 — p. 3 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:l4J4OPtT634Wnhdu` | CRIANDO — Dragão Brasil #206, p. 37–42 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:n9xThAGbN3Tk6gV9` | ISOLAMENTO — Dragão Brasil #206, p. 82–89 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0206:zJMJCNK1PFw27QPE` | Dragão Brasil #206 — p. 101–108 | JournalEntry | doc | 0 | `PUBLICADO` |

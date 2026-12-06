@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.16",
+  "version": "2.7.17",
   "authors": [
     {
       "name": "sitariom",
@@ -898,6 +898,13 @@
       "label": "Diários (PUB-LIVRO-BASICO)",
       "path": "packs/livros/pub-livro-basico/pub-livro-base-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-magias",
+      "label": "Magias (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-magias",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -2061,7 +2068,8 @@
           "name": "Tormenta 20 — Livro Básico (JdA)",
           "sorting": "m",
           "packs": [
-            "pub-livro-base-diarios"
+            "pub-livro-base-diarios",
+            "pub-livro-base-magias"
           ]
         },
         {

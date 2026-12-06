@@ -12,4 +12,4 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0218:ftqEJUUyB88pCM3s` | VESTIDO PARA LUTAR — Dragão Brasil #218, p. 95–98 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0218:ftqEJUUyB88pCM3s` | VESTIDO PARA LUTAR — Dragão Brasil #218, p. 95–98 | JournalEntry | doc | 0 | `PUBLICADO` |

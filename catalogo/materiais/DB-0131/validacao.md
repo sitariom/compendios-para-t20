@@ -12,5 +12,5 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0131:16FRGZNvqHv4C9IZ` | Dragão Brasil #131 — p. 11–12 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0131:hd1peypA1Ts03nUs` | TOOLBOX — Dragão Brasil #131, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0131:16FRGZNvqHv4C9IZ` | Dragão Brasil #131 — p. 11–12 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0131:hd1peypA1Ts03nUs` | TOOLBOX — Dragão Brasil #131, p. 1–10 | JournalEntry | doc | 0 | `PUBLICADO` |

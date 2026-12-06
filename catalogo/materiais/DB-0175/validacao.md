@@ -12,4 +12,4 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0175:evZYAupD00MvVYxf` | ISEKAI EM ARTON — Dragão Brasil #175, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0175:evZYAupD00MvVYxf` | ISEKAI EM ARTON — Dragão Brasil #175, p. 1–10 | JournalEntry | doc | 0 | `PUBLICADO` |

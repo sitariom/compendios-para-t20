@@ -12,8 +12,8 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-skyfall-rpg:Bk8yfZoOHyCe4Uc0` | Skyfall RPG — p. 3–12 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-skyfall-rpg:NATsUEs234EFl0xL` | Skyfall RPG — p. 33–42 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-skyfall-rpg:bNBCPvXX7baVWyDd` | Skyfall RPG — p. 13–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-skyfall-rpg:dnLdnREA1d0FraNi` | Skyfall RPG — p. 23–32 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-skyfall-rpg:ij8zMtIPqSgMvzdA` | ARMAS — Skyfall RPG, p. 43–50 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-skyfall-rpg:Bk8yfZoOHyCe4Uc0` | Skyfall RPG — p. 3–12 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-skyfall-rpg:NATsUEs234EFl0xL` | Skyfall RPG — p. 33–42 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-skyfall-rpg:bNBCPvXX7baVWyDd` | Skyfall RPG — p. 13–22 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-skyfall-rpg:dnLdnREA1d0FraNi` | Skyfall RPG — p. 23–32 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-skyfall-rpg:ij8zMtIPqSgMvzdA` | ARMAS — Skyfall RPG, p. 43–50 | JournalEntry | doc | 0 | `PUBLICADO` |

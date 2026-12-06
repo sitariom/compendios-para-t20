@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.7.17 — 2026-12-06
+
+- **Itens (magias) a partir do PDF**: `scripts/lib/spell-parser.js` lê o bloco de magia do texto
+  extraído e só aceita o que confere com o índice canônico do sistema em **nome, círculo e escola**.
+  `scripts/extract-runner.js` grava o item com os campos verbatim da fonte e o rodapé `Fonte:`.
+- **Livro Básico**: 154 magias criadas em `pub-livro-base-magias`; 44 blocos rejeitados com motivo
+  em `extract-report.json` (sem lastro canônico, escola ou círculo divergente).
+- `scripts/lib/statblock-parser.js`: parser de ficha de ameaça medido (nome, tipo/tamanho, Defesa,
+  Fort/Ref/Von, PV, atributos, ND, habilidades) — ainda sem publicação, ver relatório.
+
+
 ## v2.7.16 — 2026-12-06
 
 - **Packs regenerados**: a limpeza de churn da v2.7.15 apagou MANIFESTs que o `CURRENT` referenciava

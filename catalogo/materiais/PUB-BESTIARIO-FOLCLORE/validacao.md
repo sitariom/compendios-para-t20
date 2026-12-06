@@ -12,20 +12,20 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-bestiario-folclore:8fzxTs4fvdNLKBX4` | Bestiário do Folclore Brasileiro — p. 16–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:9PPTBqQ0U9NKPTYG` | Bestiário do Folclore Brasileiro — p. 65–74 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:DazQqRmTyia9bjIc` | Bestiário do Folclore Brasileiro — p. 59–61 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:IzqNoffq9e45mfSd` | Bestiário do Folclore Brasileiro — p. 5–14 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:Mvt9H0UYhmbiovQ1` | Bestiário do Folclore Brasileiro — p. 111–114 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:NQ8w6Ysqjlq5SZec` | Bestiário do Folclore Brasileiro — p. 35–44 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:OK9rhyXEZG9TDQQI` | Bestiário do Folclore Brasileiro — p. 85–94 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:PtlIExQRpsyYfxY0` | Bestiário do Folclore Brasileiro — p. 105–109 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:S6vxLxIJemvjR8QF` | Bestiário do Folclore Brasileiro — p. 23–31 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:YibHWJodjjYlANyU` | Bestiário do Folclore Brasileiro — p. 95–99 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:dte2H53GbYS0SrxF` | Bestiário do Folclore Brasileiro — p. 45 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:hdHRrt8imUo6yLyz` | Bestiário do Folclore Brasileiro — p. 101 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:m77uSOsJ5rTYVsi4` | Bestiário do Folclore Brasileiro — p. 47–49 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:pXQLdZ14kbJ4Bl4H` | Bestiário do Folclore Brasileiro — p. 19–21 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:pvEHRg3u2erE40qD` | Bestiário do Folclore Brasileiro — p. 53–57 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:r84V2DxGytHVsn93` | Bestiário do Folclore Brasileiro — p. 3 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-bestiario-folclore:rsh5gGOCzcY3cZBX` | Bestiário do Folclore Brasileiro — p. 75–84 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-bestiario-folclore:8fzxTs4fvdNLKBX4` | Bestiário do Folclore Brasileiro — p. 16–17 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:9PPTBqQ0U9NKPTYG` | Bestiário do Folclore Brasileiro — p. 65–74 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:DazQqRmTyia9bjIc` | Bestiário do Folclore Brasileiro — p. 59–61 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:IzqNoffq9e45mfSd` | Bestiário do Folclore Brasileiro — p. 5–14 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:Mvt9H0UYhmbiovQ1` | Bestiário do Folclore Brasileiro — p. 111–114 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:NQ8w6Ysqjlq5SZec` | Bestiário do Folclore Brasileiro — p. 35–44 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:OK9rhyXEZG9TDQQI` | Bestiário do Folclore Brasileiro — p. 85–94 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:PtlIExQRpsyYfxY0` | Bestiário do Folclore Brasileiro — p. 105–109 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:S6vxLxIJemvjR8QF` | Bestiário do Folclore Brasileiro — p. 23–31 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:YibHWJodjjYlANyU` | Bestiário do Folclore Brasileiro — p. 95–99 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:dte2H53GbYS0SrxF` | Bestiário do Folclore Brasileiro — p. 45 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:hdHRrt8imUo6yLyz` | Bestiário do Folclore Brasileiro — p. 101 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:m77uSOsJ5rTYVsi4` | Bestiário do Folclore Brasileiro — p. 47–49 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:pXQLdZ14kbJ4Bl4H` | Bestiário do Folclore Brasileiro — p. 19–21 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:pvEHRg3u2erE40qD` | Bestiário do Folclore Brasileiro — p. 53–57 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:r84V2DxGytHVsn93` | Bestiário do Folclore Brasileiro — p. 3 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-bestiario-folclore:rsh5gGOCzcY3cZBX` | Bestiário do Folclore Brasileiro — p. 75–84 | JournalEntry | doc | 0 | `PUBLICADO` |

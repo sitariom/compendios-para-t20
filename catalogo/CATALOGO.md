@@ -1,9 +1,9 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-06T06:49:05.481Z`
+> Atualizado em: `2026-12-06T17:15:44.658Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 7260 (**1465** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 7414 (**1619** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
@@ -96,7 +96,7 @@
 | `PUB-GUIA-DE-DEUSES-MENORES` | Guia de Deuses Menores | Tormenta 20 — Livros & Aventuras → Guia de Deuses Menores | 0 | 0 | 0 | 8 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GUIA-DE-NPCS` | Guia de NPCs | Tormenta 20 — Livros & Aventuras → Guia de NPCs | 0 | 0 | 0 | 8 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-HEROIS-DE-ARTON` | Heróis de Arton | Tormenta 20 — Livros & Aventuras → Heróis de Arton | 0 | 0 | 0 | 35 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | 0 | 0 | 0 | 48 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | 0 | 0 | 154 | 48 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-SKYFALL-RPG` | Skyfall RPG | Cenários Compatíveis (T20 JdA) → Skyfall RPG | 0 | 0 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-SO-AVENTURAS-T20` | Só Aventuras T20 | Tormenta 20 — Livros & Aventuras → Só Aventuras T20 | 0 | 0 | 0 | 21 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` | Tormenta_20_JdA_Torre-dos-Pesadelos | Tormenta 20 — Livros & Aventuras → Tormenta_20_JdA_Torre-dos-Pesadelos | 2 | 2 | 0 | 1 | 1 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |

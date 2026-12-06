@@ -12,4 +12,4 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0128:3Ccmn5MO3PKFgKLa` | Dragão Brasil #128 — p. 61–65 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0128:3Ccmn5MO3PKFgKLa` | Dragão Brasil #128 — p. 61–65 | JournalEntry | doc | 0 | `PUBLICADO` |

@@ -12,11 +12,11 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0220:ANy1p8krhi8EoxGz` | Dragão Brasil #220 — p. 18–23 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:KKxm5kcS85FRkdWl` | RESENHA — Dragão Brasil #220, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:QOdu2mFELjz2AvGr` | BLINDAGEM — Dragão Brasil #220, p. 25–30 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:UXnhcwjXxaQW216p` | CORRUPÇÃO SILEN- — Dragão Brasil #220, p. 44–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:WKKADvZBrnu0a8j9` | Dragão Brasil #220 — p. 53–56 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:diIwTd1dIzASRVen` | SEJA UM APOIADOR — Dragão Brasil #220, p. 83–92 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:eGleXURsmqbgippb` | Dragão Brasil #220 — p. 93–99 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:imBo9TeHnE7WIKrL` | DRAGAO — Dragão Brasil #220, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:ANy1p8krhi8EoxGz` | Dragão Brasil #220 — p. 18–23 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0220:KKxm5kcS85FRkdWl` | RESENHA — Dragão Brasil #220, p. 8–17 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0220:QOdu2mFELjz2AvGr` | BLINDAGEM — Dragão Brasil #220, p. 25–30 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0220:UXnhcwjXxaQW216p` | CORRUPÇÃO SILEN- — Dragão Brasil #220, p. 44–51 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0220:WKKADvZBrnu0a8j9` | Dragão Brasil #220 — p. 53–56 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0220:diIwTd1dIzASRVen` | SEJA UM APOIADOR — Dragão Brasil #220, p. 83–92 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0220:eGleXURsmqbgippb` | Dragão Brasil #220 — p. 93–99 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0220:imBo9TeHnE7WIKrL` | DRAGAO — Dragão Brasil #220, p. 1–6 | JournalEntry | doc | 0 | `PUBLICADO` |
