@@ -2,8 +2,9 @@
 
 - **Data:** 2026-12-06
 - **Releases:** v2.7.13 (fix de gate) → v2.7.14 (conteúdo)
-- **Estado:** **0 `EM_DIGESTAO`**. 71 materiais `VALIDADO` no loop micro, 881 diários verbatim
-  gravados em 68 materiais, 62 revistas classificadas como `SEM_CONTEUDO_T20`.
+- **Estado:** **0 `EM_DIGESTAO`**. **100 materiais `PUBLICADO`** (todos aprovados no gate de tela
+  Foundry, execução `--all`), 881 diários verbatim em 68 materiais, 62 revistas classificadas como
+  `SEM_CONTEUDO_T20`. Artefatos: 7.191 (1.396 criados pelo agente + 5.795 legado).
 
 ## O diagnóstico que decidiu o método
 
@@ -43,6 +44,7 @@ ficha, violando a regra do projeto (só entra o que a fonte diz).
 - 62 materiais sem nenhum artigo T20 → **`SEM_CONTEUDO_T20`** (estado terminal; antes ficavam
   eternamente em `EM_DIGESTAO`).
 - Loop micro: **917 artefatos validados, 0 bloqueados, 0 escalonados**.
+- Gate de tela: **100/100 materiais APROVADO**, 0 reprovação (amostragem por tipo, `--por-tipo 2`).
 
 ## Três defeitos de catálogo encontrados no caminho
 
