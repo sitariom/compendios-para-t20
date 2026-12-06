@@ -1,0 +1,478 @@
+#!/usr/bin/env node
+/**
+ * Digest Runner — transforma material `EM_DIGESTAO` em conteúdo de compêndio.
+ *
+ * Regra de ouro: só entra o que o PDF realmente diz. O runner não inventa ficha, não
+ * completa número e não deduz mecânica: ele recorta o texto do artigo Tormenta20 e
+ * grava um `JournalEntry` verbatim (uma página por página do PDF), com rodapé `Fonte:`.
+ *
+ * O gate de era é por PÁGINA, não por material: a mesma Dragão Brasil mistura 3D&T,
+ * D&D 3.5 e Tormenta20. Página com marcador Tormenta20 e sem marcador legado entra;
+ * o resto fica de fora e o motivo vai para `digest-report.json`.
+ *
+ * Uso:
+ *   node scripts/digest-runner.js --material DB-0202 [--apply]
+ *   node scripts/digest-runner.js --all-pendentes [--apply] [--limite 5]
+ *   node scripts/digest-runner.js --material PUB-GUIA-DE-NPCS --apply --min-chars 300
+ *
+ * Sem `--apply` é dry-run: imprime o plano e não abre LevelDB.
+ */
+
+const fs = require('fs');
+const path = require('path');
+const zlib = require('zlib');
+const { ClassicLevel } = require('classic-level');
+
+const { buildJournalEntry } = require('./create-entry');
+const { classificarEra } = require('./era-classifier');
+const { resolveTargetPack } = require('./catalogo-init');
+
+const ROOT = path.resolve(__dirname, '..');
+const CATALOGO_DIR = path.join(ROOT, 'catalogo');
+const CATALOGO_PATH = path.join(CATALOGO_DIR, 'catalogo.json');
+const MATERIAIS_DIR = path.join(CATALOGO_DIR, 'materiais');
+const MODULE_PATH = path.join(ROOT, 'module.json');
+
+// Marcadores que só existem na ficha Tormenta20 (Defesa, PV/PM, pontos de mana).
+const RE_T20 = /(^|[^A-Za-z])Defesa\s*\d+|\bPV\s*\d+\s*[,/]\s*PM\s*\d+|Pontos de Mana|\bPM\s*\d+\b/g;
+// Marcadores exclusivos do legado D20 3.5 / Tormenta RPG / 3D&T.
+const RE_LEGADO = /Classe de Armadura|Teste de Resist|\bCA\s*\d+|Fort\s*[+-]\d+\s*,\s*Ref|\bLB\s*;|3D&T|\bd20\s*System|\bSL\s*\d+/g;
+// Página de publicidade/expediente: não vira diário.
+const RE_RUIDO =
+  /expediente|expediente|diretor|redator|diagrama|revista drag[aã]o brasil|assine|assinatura|publicidade|promo[cç][aã]o|pre[cç]o|R\$\s*\d|catálogo|loja/i;
+
+const RE_HEADING = /^[A-ZÁÂÃÀÉÊÍÓÔÕÚÇ0-9][A-ZÁÂÃÀÉÊÍÓÔÕÚÇ0-9\s'’\-–—:,!.?&/()]{2,60}$/;
+
+function normaliza(s) {
+  return String(s || '').replace(/\s+/g, ' ').trim();
+}
+
+function slugify(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+/** Texto do PDF → HTML de página de diário, preservando parágrafos. */
+function textoParaHtml(texto) {
+  const linhas = String(texto || '').split(/\r?\n/);
+  const blocos = [];
+  let atual = [];
+  const fecha = () => {
+    const t = normaliza(atual.join(' '));
+    if (t) blocos.push(t);
+    atual = [];
+  };
+  for (const linha of linhas) {
+    const t = normaliza(linha);
+    if (!t) {
+      fecha();
+      continue;
+    }
+    // Intertítulo é linha curta SEM minúscula (caixa alta). Linha curta em caixa mista é
+    // continuação de parágrafo que o PDF quebrou — vira texto normal.
+    if (t.length <= 60 && /^[A-ZÁÂÃÀÉÊÍÓÔÕÚÇ0-9][^a-z]{2,59}$/.test(t) && atual.length > 0) {
+      fecha();
+      blocos.push(`##${t}`);
+      continue;
+    }
+    atual.push(t);
+  }
+  fecha();
+  return blocos
+    .map((b) => (b.startsWith('##') ? `<h3>${escapeHtml(b.slice(2))}</h3>` : `<p>${escapeHtml(b)}</p>`))
+    .join('');
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function lerExtracao(materialId) {
+  const gz = path.join(MATERIAIS_DIR, materialId, 'extracao.json.gz');
+  const plano = path.join(MATERIAIS_DIR, materialId, 'extracao.json');
+  if (fs.existsSync(gz)) return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8'));
+  if (fs.existsSync(plano)) return JSON.parse(fs.readFileSync(plano, 'utf8'));
+  return null;
+}
+
+function contarOcorrencias(re, texto) {
+  const m = String(texto).match(re);
+  return m ? m.length : 0;
+}
+
+/**
+ * Marcadores de sistema presentes na página.
+ *
+ * A Dragão Brasil mistura sistemas na mesma edição, e uma página de lore pode citar outro
+ * RPG de passagem. Contar marcadores (em vez de testar presença) evita jogar fora página
+ * de livro só porque o prefácio menciona "3D&T".
+ */
+function marcadores(texto) {
+  const t = String(texto || '');
+  return { t20: contarOcorrencias(RE_T20, t), legado: contarOcorrencias(RE_LEGADO, t) };
+}
+
+/** Página com texto suficiente e sem cara de anúncio/expediente. */
+// Marcas de expediente/créditos: página institucional, não é artigo.
+const RE_EXPEDIENTE =
+  /Desenvolvimento:|Diagrama[cç][aã]o:|Revis[ãa]o:|Equipe da Jamb[ôo]|Copyright ©|CNPJ|Sum[áa]rio|Todos os direitos reservados|Impresso na|Tiragem/gi;
+
+function paginaAproveitavel(texto) {
+  const t = String(texto || '');
+  if (normaliza(t).length < 200) return { entra: false, motivo: 'SEM_TEXTO_UTIL' };
+  const marcasExpediente = contarOcorrencias(RE_EXPEDIENTE, t);
+  if (marcasExpediente >= 3) return { entra: false, motivo: 'EXPEDIENTE' };
+  // Página de anúncio pode conter "PV" de propaganda; exige densidade de texto real.
+  if (RE_RUIDO.test(t) && normaliza(t).length < 900) return { entra: false, motivo: 'PUBLICIDADE_EXPEDIENTE' };
+  return { entra: true, motivo: null };
+}
+
+/** Compatibilidade: decisão de página isolada (usada em teste e em material de era única). */
+function classificarPagina(texto) {
+  const pag = paginaAproveitavel(texto);
+  if (!pag.entra) return pag;
+  const { t20, legado } = marcadores(texto);
+  if (legado > 0 && t20 <= legado) return { entra: false, motivo: 'LEGADO_NAO_T20' };
+  if (t20 === 0) return { entra: false, motivo: 'SEM_MARCADOR_T20' };
+  return { entra: true, motivo: null };
+}
+
+/**
+ * Agrupa páginas aproveitáveis em capítulos (quebra quando faltam mais de 2 páginas).
+ *
+ * `era` do material decide o critério: livro Tormenta20 aceita capítulo de lore sem ficha,
+ * revista de sistema misturado só aceita capítulo com assinatura Tormenta20.
+ */
+function agruparCapitulos(paginas, eraMaterial) {
+  const capitulos = [];
+  let atual = null;
+  for (const pg of paginas) {
+    if (!pg.entra) {
+      atual = null;
+      continue;
+    }
+    if (atual && pg.pagina <= atual.ate + 2) {
+      atual.paginas.push(pg);
+      atual.ate = pg.pagina;
+    } else {
+      atual = { de: pg.pagina, ate: pg.pagina, paginas: [pg] };
+      capitulos.push(atual);
+    }
+  }
+
+  for (const cap of capitulos) {
+    const t20 = cap.paginas.reduce((s, p) => s + p.t20, 0);
+    const legado = cap.paginas.reduce((s, p) => s + p.legado, 0);
+    cap.t20 = t20;
+    cap.legado = legado;
+    if (eraMaterial === 'T20') cap.entra = legado === 0 || t20 > legado;
+    else cap.entra = t20 > 0 && t20 > legado;
+    if (!cap.entra) {
+      for (const p of cap.paginas) {
+        p.entra = false;
+        p.motivo = eraMaterial === 'T20' ? 'CAPITULO_LEGADO' : 'CAPITULO_SEM_ASSINATURA_T20';
+      }
+    }
+  }
+  return capitulos.filter((c) => c.entra);
+}
+
+function tituloDoCapitulo(capitulo) {
+  for (const pg of capitulo.paginas) {
+    const linhas = String(pg.texto || '').split(/\r?\n/);
+    for (const linha of linhas.slice(0, 6)) {
+      const t = normaliza(linha);
+      if (t.length < 4 || t.length > 60) continue;
+      if (!RE_HEADING.test(t) || /^\d+$/.test(t)) continue;
+      // Cabeçalho de revista, expediente e créditos não nomeiam artigo.
+      if (/drag[aã]o brasil|revista|expediente|edi[cç][aã]o\s*\d+/i.test(t)) continue;
+      return t.replace(/[.!?]+$/, '');
+    }
+  }
+  return null;
+}
+
+function packDoMaterial(material) {
+  const slug = material.id.toLowerCase();
+  // Mesmo nome de pack que o `catalogo-init` espera (`resolveTargetPack`): o catálogo
+  // liga pack -> material pelo prefixo declarado em `T20_VALIDO_CATALOG`.
+  const packName = resolveTargetPack(material.id, 'JournalEntry');
+  if (material.id.startsWith('DB-')) {
+    const edicao = Number(material.edicao || material.id.replace('DB-', ''));
+    return {
+      packName,
+      packPath: `packs/revistas/dragao-brasil/edicao-${edicao}/${packName}`,
+      folderRaiz: 'Dragão Brasil',
+      folderNome: `Edição ${edicao}`
+    };
+  }
+  if (material.id.startsWith('RT20-')) {
+    const edicao = Number(material.id.replace('RT20-', ''));
+    return {
+      packName,
+      packPath: `packs/revistas/revista-tormenta-20/edicao-${edicao}/${packName}`,
+      folderRaiz: 'Revista Tormenta 20',
+      folderNome: `Edição ${edicao}`
+    };
+  }
+  const serie = material.serie || 'Tormenta 20 — Livros & Aventuras';
+  return {
+    packName,
+    packPath: `packs/livros/${slug}/${packName}`,
+    folderRaiz: serie,
+    folderNome: material.titulo
+  };
+}
+
+function registrarPack(mod, { packName, packPath, folderRaiz, folderNome, label }) {
+  let mudou = false;
+  if (!mod.packs.some((p) => p.name === packName)) {
+    mod.packs.push({ name: packName, label, path: packPath, type: 'JournalEntry', system: 'tormenta20' });
+    mod.packs.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+    mudou = true;
+  }
+  mod.packFolders = mod.packFolders || [];
+  let raiz = mod.packFolders.find((f) => f.name === folderRaiz);
+  if (!raiz) {
+    raiz = { name: folderRaiz, sorting: 'a', packs: [], folders: [] };
+    mod.packFolders.push(raiz);
+    mudou = true;
+  }
+  raiz.folders = raiz.folders || [];
+  let pasta = raiz.folders.find((f) => f.name === folderNome);
+  if (!pasta) {
+    pasta = { name: folderNome, sorting: 'm', packs: [] };
+    raiz.folders.push(pasta);
+    mudou = true;
+  }
+  if (!pasta.packs.includes(packName)) {
+    pasta.packs.push(packName);
+    pasta.packs.sort();
+    mudou = true;
+  }
+  raiz.folders.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
+  return mudou;
+}
+
+async function gravarDiarios(packPathAbs, diarios) {
+  fs.mkdirSync(packPathAbs, { recursive: true });
+  const db = new ClassicLevel(packPathAbs, { keyEncoding: 'utf8', valueEncoding: 'json' });
+  await db.open();
+  for (const diario of diarios) {
+    const raiz = { ...diario, pages: diario.pages.map((p) => p._id) };
+    await db.put(`!journal!${diario._id}`, raiz);
+    for (const page of diario.pages) {
+      await db.put(`!journal.pages!${diario._id}.${page._id}`, page);
+    }
+  }
+  await db.close();
+}
+
+function pageNamesUnicas(diarios) {
+  const vistos = new Set();
+  for (const d of diarios) {
+    for (const p of d.pages) {
+      if (vistos.has(p.name)) p.name = `${p.name} · ${d.name}`;
+      vistos.add(p.name);
+    }
+  }
+}
+
+/** Plano de digestão de um material (puro: não escreve nada). */
+function planejar(material, opcoes = {}) {
+  const { minChars = 300, maxPaginasPorCapitulo = 10, fontesMaximas = Infinity } = opcoes;
+  const ext = lerExtracao(material.id);
+  if (!ext) return { material, erro: 'SEM_EXTRACAO', diarios: [], rejeitadas: [] };
+
+  const eraMaterial = classificarEra(ext.paginas || []).era;
+  const paginas = (ext.paginas || []).map((pg) => {
+    const cls = paginaAproveitavel(pg.texto);
+    const m = cls.entra ? marcadores(pg.texto) : { t20: 0, legado: 0 };
+    return { pagina: pg.pagina, texto: pg.texto || '', entra: cls.entra, motivo: cls.motivo, ...m };
+  });
+
+  const capitulos = agruparCapitulos(paginas, eraMaterial);
+  const rejeitadas = paginas.filter((p) => !p.entra).map((p) => ({ pagina: p.pagina, motivo: p.motivo }));
+
+  const selecionados = [];
+  for (const cap of capitulos) {
+    const chars = cap.paginas.reduce((s, p) => s + normaliza(p.texto).length, 0);
+    if (chars < minChars) {
+      for (const p of cap.paginas) rejeitadas.push({ pagina: p.pagina, motivo: 'BLOCO_CURTO' });
+      continue;
+    }
+    // Divide capítulos longos em diários de no máximo N páginas.
+    for (let i = 0; i < cap.paginas.length; i += maxPaginasPorCapitulo) {
+      const fatia = cap.paginas.slice(i, i + maxPaginasPorCapitulo);
+      selecionados.push({ de: fatia[0].pagina, ate: fatia[fatia.length - 1].pagina, paginas: fatia });
+    }
+  }
+
+  const fonteLabel = `${material.titulo}${material.edicao ? '' : ''}`;
+  const diarios = selecionados.slice(0, fontesMaximas).map((cap) => {
+    const tituloArtigo = tituloDoCapitulo(cap);
+    const faixa = cap.de === cap.ate ? `p. ${cap.de}` : `p. ${cap.de}–${cap.ate}`;
+    const pages = cap.paginas.map((pg) => ({
+      title: `p. ${pg.pagina}`,
+      text:
+        textoParaHtml(pg.texto) +
+        `<p><em>Fonte: ${escapeHtml(fonteLabel)}, ${faixa} (p. ${pg.pagina}).</em></p>`
+    }));
+    const nome = tituloArtigo ? `${tituloArtigo} — ${fonteLabel}, ${faixa}` : `${fonteLabel} — ${faixa}`;
+    return { nome, pages };
+  });
+
+  return { material, eraMaterial, ext, diarios, rejeitadas, paginasT20: paginas.filter((p) => p.entra).length };
+}
+
+function relatorioMarkdown(plano) {
+  const { material, diarios, rejeitadas, paginasT20 } = plano;
+  const porMotivo = {};
+  for (const r of rejeitadas) porMotivo[r.motivo] = (porMotivo[r.motivo] || 0) + 1;
+  const linhas = [
+    `# Digesto — ${material.titulo} (${material.id})`,
+    '',
+    `- **Fonte:** \`${material.arquivo_fonte || '—'}\``,
+    `- **Páginas T20 aproveitadas:** ${paginasT20 ?? 0}`,
+    `- **Diários gerados:** ${diarios.length}`,
+    `- **Páginas descartadas:** ${rejeitadas.length}`,
+    '',
+    '## Motivos de descarte',
+    ''
+  ];
+  for (const [motivo, n] of Object.entries(porMotivo).sort((a, b) => b[1] - a[1])) {
+    linhas.push(`- \`${motivo}\`: ${n}`);
+  }
+  linhas.push('', '## Diários', '');
+  for (const d of diarios) linhas.push(`- ${d.nome} — ${d.pages.length} página(s)`);
+  return linhas.join('\n') + '\n';
+}
+
+async function processarMaterial(material, opcoes) {
+  const plano = planejar(material, opcoes);
+  if (plano.erro) {
+    console.log(`⚠️  ${material.id}: ${plano.erro} — nada a fazer.`);
+    return { criados: 0, plano };
+  }
+  console.log(
+    `📄 ${material.id} — ${plano.paginasT20} página(s) T20, ${plano.diarios.length} diário(s), ` +
+      `${plano.rejeitadas.length} página(s) descartada(s)`
+  );
+
+  const destino = packDoMaterial(material);
+  const relatorio = relatorioMarkdown(plano);
+  fs.mkdirSync(path.join(MATERIAIS_DIR, material.id), { recursive: true });
+
+  if (!opcoes.apply) {
+    console.log(`   [dry-run] gravaria ${plano.diarios.length} diário(s) em ${destino.packPath}`);
+    return { criados: 0, plano, destino };
+  }
+
+  fs.writeFileSync(path.join(MATERIAIS_DIR, material.id, 'digest-report.md'), relatorio, 'utf8');
+  fs.writeFileSync(
+    path.join(MATERIAIS_DIR, material.id, 'digest-report.json'),
+    JSON.stringify(
+      {
+        material_id: material.id,
+        gerado_em: new Date().toISOString(),
+        paginas_t20: plano.paginasT20,
+        diarios: plano.diarios.length,
+        rejeitadas: plano.rejeitadas.length,
+        motivos: plano.rejeitadas.reduce((acc, r) => ((acc[r.motivo] = (acc[r.motivo] || 0) + 1), acc), {}),
+        pack: destino.packPath,
+        concluido: true,
+        diarios_nomes: plano.diarios.map((d) => d.nome)
+      },
+      null,
+      2
+    ) + '\n',
+    'utf8'
+  );
+
+  if (plano.diarios.length === 0) {
+    console.log('   nada a publicar: a fonte não tem artigo Tormenta20 aproveitável.');
+    return { criados: 0, plano, destino };
+  }
+
+  const docs = plano.diarios.map((d) => {
+    const diario = buildJournalEntry({ name: d.nome, pages: d.pages });
+    diario.ownership = { default: -1 };
+    return diario;
+  });
+  pageNamesUnicas(docs);
+
+  await gravarDiarios(path.join(ROOT, destino.packPath), docs);
+
+  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
+  const mudou = registrarPack(mod, {
+    packName: destino.packName,
+    packPath: destino.packPath,
+    folderRaiz: destino.folderRaiz,
+    folderNome: destino.folderNome,
+    label: `Diários (${material.id})`
+  });
+  if (mudou) fs.writeFileSync(MODULE_PATH, JSON.stringify(mod, null, 2) + '\n', 'utf8');
+
+  console.log(`   ✅ ${docs.length} diário(s) em ${destino.packPath}${mudou ? ' (pack registrado)' : ''}`);
+  return { criados: docs.length, plano, destino, docs };
+}
+
+function parseArgs(argv) {
+  const opcoes = { apply: false, material: null, todos: false, limite: Infinity, minChars: 300 };
+  for (let i = 2; i < argv.length; i++) {
+    const a = argv[i];
+    if (a === '--apply') opcoes.apply = true;
+    else if (a === '--material' && argv[i + 1]) opcoes.material = argv[++i];
+    else if (a === '--all-pendentes') opcoes.todos = true;
+    else if (a === '--limite' && argv[i + 1]) opcoes.limite = Number(argv[++i]);
+    else if (a === '--min-chars' && argv[i + 1]) opcoes.minChars = Number(argv[++i]);
+  }
+  return opcoes;
+}
+
+async function main() {
+  const opcoes = parseArgs(process.argv);
+  const catalogo = JSON.parse(fs.readFileSync(CATALOGO_PATH, 'utf8'));
+  const materiais = Object.values(catalogo.materiais);
+
+  let alvos = [];
+  if (opcoes.material) {
+    const m = catalogo.materiais[opcoes.material];
+    if (!m) throw new Error(`Material ${opcoes.material} não está no catálogo.`);
+    alvos = [m];
+  } else if (opcoes.todos) {
+    alvos = materiais
+      .filter((m) => m.status === 'EM_DIGESTAO')
+      .sort((a, b) => a.id.localeCompare(b.id))
+      .slice(0, opcoes.limite);
+  } else {
+    console.log('Uso: node scripts/digest-runner.js (--material <ID> | --all-pendentes) [--apply] [--limite N]');
+    return;
+  }
+
+  let criados = 0;
+  let comConteudo = 0;
+  for (const material of alvos) {
+    const r = await processarMaterial(material, { ...opcoes, minChars: opcoes.minChars });
+    criados += r.criados;
+    if ((r.plano?.diarios || []).length) comConteudo++;
+  }
+
+  console.log(
+    `\nResumo: ${alvos.length} material(is) analisado(s), ${comConteudo} com conteúdo T20, ` +
+      `${criados} diário(s) gravado(s)${opcoes.apply ? '' : ' [dry-run]'}.`
+  );
+}
+
+if (require.main === module) {
+  main().catch((err) => {
+    console.error('❌ digest-runner:', err.message);
+    process.exit(1);
+  });
+}
+
+module.exports = { planejar, classificarPagina, marcadores, paginaAproveitavel, textoParaHtml, packDoMaterial, agruparCapitulos };

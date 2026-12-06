@@ -12,15 +12,15 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-023:fld023AcolPurist` | Acólito da Pureza Divina | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld023CarvEnfraq` | Carvarel Enfraquecido | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld023CarvFullgo` | Carvarel fullgori | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld023CultPurist` | Cultista da Pureza Divina | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld023EspiPurist` | Espião Purista | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld023GemaPurifi` | Gema da Purificação de Velmira (Desafio com Contagem Regressiva) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-023:fld023IdoloFullg` | Ídolo Fullgori | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld023RitualPuri` | Ritual Purista (Perigo Complexo ND 4) | Actor | hazard | 0 | `VALIDADO` |
-| `journalentry:rt20-023:fld023DiarioGlor` | Fúlgor dos Deuses — Edição 23: Glória à Humanidade | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-023:fld023MacroGlori` | Glória à Humanidade — Ritual, Gema e Ídolo (Edição 23) | Macro | script | 0 | `VALIDADO` |
-| `rolltable:rt20-023:fld023TabCacaPur` | Encontros Aleatórios (1d6) — Caça aos Puristas (Edição 23) | RollTable | doc | 0 | `VALIDADO` |
-| `rolltable:rt20-023:fld023TabJornada` | Encontros Aleatórios (1d6) — Jornada Suspeita (Edição 23) | RollTable | doc | 0 | `VALIDADO` |
+| `actor:rt20-023:fld023AcolPurist` | Acólito da Pureza Divina | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023CarvEnfraq` | Carvarel Enfraquecido | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023CarvFullgo` | Carvarel fullgori | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023CultPurist` | Cultista da Pureza Divina | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023EspiPurist` | Espião Purista | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023GemaPurifi` | Gema da Purificação de Velmira (Desafio com Contagem Regressiva) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023IdoloFullg` | Ídolo Fullgori | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023RitualPuri` | Ritual Purista (Perigo Complexo ND 4) | Actor | hazard | 0 | `PUBLICADO` |
+| `journalentry:rt20-023:fld023DiarioGlor` | Fúlgor dos Deuses — Edição 23: Glória à Humanidade | JournalEntry | doc | 0 | `PUBLICADO` |
+| `macro:rt20-023:fld023MacroGlori` | Glória à Humanidade — Ritual, Gema e Ídolo (Edição 23) | Macro | script | 0 | `PUBLICADO` |
+| `rolltable:rt20-023:fld023TabCacaPur` | Encontros Aleatórios (1d6) — Caça aos Puristas (Edição 23) | RollTable | doc | 0 | `PUBLICADO` |
+| `rolltable:rt20-023:fld023TabJornada` | Encontros Aleatórios (1d6) — Jornada Suspeita (Edição 23) | RollTable | doc | 0 | `PUBLICADO` |

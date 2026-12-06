@@ -12,6 +12,6 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:db-0210:fld210Capanga001` | Capanga | Actor | npc | 0 | `VALIDADO` |
-| `actor:db-0210:fld210LurshLyin1` | Lursh-Lyin Predador | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:db-0210:db210Ameacas0001` | Dragão Brasil #210 — NPCs & Criaturas | JournalEntry | doc | 0 | `VALIDADO` |
+| `actor:db-0210:fld210Capanga001` | Capanga | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0210:fld210LurshLyin1` | Lursh-Lyin Predador | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:db-0210:db210Ameacas0001` | Dragão Brasil #210 — NPCs & Criaturas | JournalEntry | doc | 0 | `PUBLICADO` |

@@ -69,6 +69,12 @@ const SUBTYPE_LABELS = {
   playlists: 'Playlists'
 };
 
+// Materiais cujos packs não seguem `<id do material>-`: sem o alias, os documentos caem
+// em `LEGADO-RAIZ` e o material perde os próprios artefatos no catálogo.
+const PACK_PREFIX_ALIASES = {
+  'PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS': ['pub-torre-pesadelos']
+};
+
 const EDITION_METADATA = {
   'DB-0233': { serie: 'Dragão Brasil', campanha: null, edicao: 233, titulo: 'Dragão Brasil #233', pdfMatch: /233/ },
   'DB-0226': { serie: 'Dragão Brasil', campanha: null, edicao: 226, titulo: 'Dragão Brasil #226', pdfMatch: /226/ },
@@ -499,6 +505,70 @@ async function main() {
 
   // 1. Registrar todas as edições e publicações criadas/processadas pelo agente
   const activePublications = new Map(Object.entries(EDITION_METADATA));
+
+  // Materiais processados pelo `scripts/digest-runner.js` (revistas e livros em lote): o
+  // relatório de digesto é a prova de que o agente gerou compêndio a partir da fonte.
+  const digestConcluidos = new Set();
+  // Digesto concluído sem nenhum artigo Tormenta20 (revista de outro sistema): estado
+  // terminal, para o material não ficar eternamente em `EM_DIGESTAO`.
+  const digestVazios = new Set();
+  const DIR_DIGESTO = path.join(CATALOGO_DIR, 'materiais');
+  if (fs.existsSync(DIR_DIGESTO)) {
+    for (const dir of fs.readdirSync(DIR_DIGESTO, { withFileTypes: true })) {
+      if (!dir.isDirectory()) continue;
+      const rel = path.join(DIR_DIGESTO, dir.name, 'digest-report.json');
+      if (!fs.existsSync(rel)) continue;
+      try {
+        const r = JSON.parse(fs.readFileSync(rel, 'utf8'));
+        if ((r.diarios || 0) > 0) digestConcluidos.add(dir.name);
+        else if (r.concluido) digestVazios.add(dir.name);
+      } catch {}
+    }
+  }
+  // Materiais com prefixo de pack próprio (alias): o pack não segue `<id do material>-`,
+  // então o vínculo precisa ser declarado. Sem isso os docs caem em `LEGADO-RAIZ`.
+  for (const [matId, prefixos] of Object.entries(PACK_PREFIX_ALIASES)) {
+    if (activePublications.has(matId)) continue;
+    const prev = existingCatalogo.materiais?.[matId];
+    if (!prev) continue;
+    activePublications.set(matId, {
+      serie: prev.serie,
+      campanha: prev.campanha || null,
+      edicao: prev.edicao || null,
+      tipo_publicacao: prev.tipo_publicacao || 'livro',
+      titulo: prev.titulo,
+      packPrefix: prefixos[0]
+    });
+  }
+
+  // Material já criado por script de injeção (`CRIADO_AGENTE`) segue sendo do agente mesmo
+  // que não esteja em `T20_VALIDO_CATALOG` — sem isso o init perde o vínculo pack -> material.
+  for (const [id, prev] of Object.entries(existingCatalogo.materiais || {})) {
+    if (prev?.origem_tipo !== 'CRIADO_AGENTE' || activePublications.has(id)) continue;
+    activePublications.set(id, {
+      serie: prev.serie,
+      campanha: prev.campanha || null,
+      edicao: prev.edicao || null,
+      tipo_publicacao: prev.tipo_publicacao || 'livro',
+      titulo: prev.titulo,
+      packPrefix: id.toLowerCase()
+    });
+  }
+
+  for (const matId of digestConcluidos) {
+    if (activePublications.has(matId)) continue;
+    const prev = existingCatalogo.materiais?.[matId];
+    if (!prev) continue;
+    activePublications.set(matId, {
+      serie: prev.serie,
+      campanha: prev.campanha || null,
+      edicao: prev.edicao || null,
+      tipo_publicacao: prev.tipo_publicacao || 'revista',
+      titulo: prev.titulo,
+      packPrefix: matId.toLowerCase()
+    });
+  }
+
   for (const pub of T20_VALIDO_CATALOG) {
     const injectScriptPath = path.join(__dirname, `inject-pub-${pub.scriptSlug}.js`);
     const prevMat = existingCatalogo.materiais?.[pub.id];
@@ -523,6 +593,9 @@ async function main() {
 
     let initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     if (hashChanged) initialStatus = 'DESATUALIZADO';
+    // Digesto concluído tira o material da fila de intake: ele já tem compêndio gerado.
+    else if (digestConcluidos.has(matId) && ['EM_DIGESTAO', 'REGISTRADO'].includes(prev?.status))
+      initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     else if (prev?.status && prev.status !== 'REGISTRADO') initialStatus = prev.status;
 
     materiaisMap.set(matId, preservarCamposDesconhecidos(prev, {
@@ -536,8 +609,8 @@ async function main() {
       hierarquia: meta.campanha
         ? [meta.serie, meta.campanha, `Edição ${meta.edicao}`]
         : (meta.edicao ? [meta.serie, `Edição ${meta.edicao}`] : [meta.serie, meta.titulo]),
-      arquivo_fonte: pdf ? pdf.arquivo : null,
-      hash_fonte: hash,
+      arquivo_fonte: pdf ? pdf.arquivo : (prev?.arquivo_fonte || null),
+      hash_fonte: hash || prev?.hash_fonte || null,
       status: initialStatus,
       auditoria_cega: prev?.auditoria_cega || 'PENDENTE',
       playwright_status: prev?.playwright_status || 'PENDENTE',
@@ -553,15 +626,19 @@ async function main() {
   const packPrefixToMatId = new Map();
   for (const matId of activePublications.keys()) {
     const pubMeta = T20_VALIDO_CATALOG.find(p => p.id === matId);
-    packPrefixToMatId.set(pubMeta ? `${pubMeta.packPrefix}-` : `${matId.toLowerCase()}-`, matId);
+    const prefixos = new Set([pubMeta ? `${pubMeta.packPrefix}-` : `${matId.toLowerCase()}-`]);
+    for (const alt of PACK_PREFIX_ALIASES[matId] || []) prefixos.add(`${alt}-`);
+    for (const pfx of prefixos) packPrefixToMatId.set(pfx, matId);
   }
+  // Prefixo mais longo primeiro: `pub-torre-pesadelos-` não pode perder para um prefixo curto.
+  const prefixosOrdenados = [...packPrefixToMatId.entries()].sort((a, b) => b[0].length - a[0].length);
   const LEGACY_ROOT_NAMES = new Set(['Ameacas_T20', 'Itens_T20', 'Macros_T20', 'Tabelas_T20', 'Diarios_T20', 'Playlist_T20']);
 
   // 2. Classificar todos os documentos reais em packs/
   for (const doc of allDocs) {
     let matId = null;
     if (!LEGACY_ROOT_NAMES.has(doc.pack)) {
-      for (const [pfx, mId] of packPrefixToMatId.entries()) {
+      for (const [pfx, mId] of prefixosOrdenados) {
         if (doc.pack.startsWith(pfx)) {
           matId = mId;
           break;
@@ -666,8 +743,11 @@ async function main() {
       arquivo_fonte: pdf.arquivo,
       ...(statInfo || {}),
       hash_fonte: hash || prevIntake?.hash_fonte || null,
-      status:
-        prevIntake?.status && prevIntake.status !== 'REGISTRADO' ? prevIntake.status : 'REGISTRADO',
+      status: digestVazios.has(pdf.id)
+        ? 'SEM_CONTEUDO_T20'
+        : prevIntake?.status && prevIntake.status !== 'REGISTRADO'
+          ? prevIntake.status
+          : 'REGISTRADO',
       auditoria_cega: prevIntake?.auditoria_cega || 'PENDENTE',
       playwright_status: prevIntake?.playwright_status || 'PENDENTE',
       cobertura_pdf: prevIntake?.cobertura_pdf || '0%',
@@ -721,6 +801,7 @@ async function main() {
     materiais_legado_manual: Object.values(materiaisObj).filter(m => m.origem_tipo === 'LEGADO_MANUAL').length,
     materiais_registrados_a_processar: Object.values(materiaisObj).filter(m => m.status === 'REGISTRADO').length,
     materiais_em_digestao: Object.values(materiaisObj).filter(m => m.status === 'EM_DIGESTAO').length,
+    materiais_sem_conteudo_t20: Object.values(materiaisObj).filter(m => m.status === 'SEM_CONTEUDO_T20').length,
     materiais_extracao_insuficiente: Object.values(materiaisObj).filter(
       m => m.status === 'EM_DIGESTAO' && /^\s*([0-5]?\d)%/.test(String(m.cobertura_extracao || ''))
     ).length

@@ -12,14 +12,14 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-021:fld021CicatrizKe` | Cicatriz de Keenn | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-021:fld021GorloggRan` | Gorlogg do Rancor | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-021:fld021GuardiaoCi` | Guardião das Cinzas | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-021:fld021ProtetorFu` | Protetor Fullgori | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-021:fld021ProtetorKe` | Protetor de Keenn | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-021:fld021RenascerDo` | Renascer Dourado (Perigo Complexo ND 9) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-021:fld021RunasProte` | Runas Protetoras (Perigo Complexo ND 1) | Actor | hazard | 0 | `VALIDADO` |
-| `journalentry:rt20-021:fld021DiarioCrip` | Fúlgor dos Deuses — Edição 21: A Cripta de Keenn | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-021:fld021MacroRunas` | A Cripta de Keenn — Perigos & Encontros (Edição 21) | Macro | script | 0 | `VALIDADO` |
-| `rolltable:rt20-021:fld021TabCongel1` | Guerreiro Congelado (Edição 21) | RollTable | doc | 0 | `VALIDADO` |
-| `rolltable:rt20-021:fld021TabEncont1` | Encontros Aleatórios — A Cripta de Keenn (Edição 21) | RollTable | doc | 0 | `VALIDADO` |
+| `actor:rt20-021:fld021CicatrizKe` | Cicatriz de Keenn | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-021:fld021GorloggRan` | Gorlogg do Rancor | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-021:fld021GuardiaoCi` | Guardião das Cinzas | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-021:fld021ProtetorFu` | Protetor Fullgori | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-021:fld021ProtetorKe` | Protetor de Keenn | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-021:fld021RenascerDo` | Renascer Dourado (Perigo Complexo ND 9) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-021:fld021RunasProte` | Runas Protetoras (Perigo Complexo ND 1) | Actor | hazard | 0 | `PUBLICADO` |
+| `journalentry:rt20-021:fld021DiarioCrip` | Fúlgor dos Deuses — Edição 21: A Cripta de Keenn | JournalEntry | doc | 0 | `PUBLICADO` |
+| `macro:rt20-021:fld021MacroRunas` | A Cripta de Keenn — Perigos & Encontros (Edição 21) | Macro | script | 0 | `PUBLICADO` |
+| `rolltable:rt20-021:fld021TabCongel1` | Guerreiro Congelado (Edição 21) | RollTable | doc | 0 | `PUBLICADO` |
+| `rolltable:rt20-021:fld021TabEncont1` | Encontros Aleatórios — A Cripta de Keenn (Edição 21) | RollTable | doc | 0 | `PUBLICADO` |

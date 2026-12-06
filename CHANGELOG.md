@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.7.14 — 2026-12-06
+
+- **Digesto em lote**: `scripts/digest-runner.js` transforma material `EM_DIGESTAO` em
+  compêndio — `JournalEntry` verbatim por capítulo Tormenta20, com rodapé `Fonte:` e gate de era
+  por capítulo (a mesma revista mistura 3D&T, D&D 3.5 e Tormenta20).
+- **881 diários novos** em 68 materiais; 62 revistas de outro sistema ficam em
+  `SEM_CONTEUDO_T20` (estado terminal, sem invenção de conteúdo).
+- **Catálogo**: `catalogo-init` reconhece material com `digest-report.json`, liga pack→material
+  por prefixo com alias (`PACK_PREFIX_ALIASES`) e não perde mais os artefatos da Torre dos
+  Pesadelos nem de material criado por script de injeção.
+- **Loop micro**: status agregado promove material `FONTE_DESCOBERTA` (antes só `CRIADO_AGENTE`),
+  o que destravava a Torre em `DESATUALIZADO` mesmo aprovada na tela.
+
+
 ## v2.7.13 — 2026-12-05
 
 - **Fórmula inválida em consumível**: `Bomba de Tinta` tinha a frase "Reflexos CD Destreza evita

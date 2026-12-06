@@ -12,5 +12,5 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-faq-123:pubFaq123Diario1` | Tormenta 20 FAQ 1.2 (v3) — Dúvidas Frequentes | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:pub-faq-123:pubFaq123Macro01` | Buscador Rápido: Dúvidas Frequentes (FAQ T20 1.2) | Macro | script | 0 | `VALIDADO` |
+| `journalentry:pub-faq-123:pubFaq123Diario1` | Tormenta 20 FAQ 1.2 (v3) — Dúvidas Frequentes | JournalEntry | doc | 0 | `PUBLICADO` |
+| `macro:pub-faq-123:pubFaq123Macro01` | Buscador Rápido: Dúvidas Frequentes (FAQ T20 1.2) | Macro | script | 0 | `PUBLICADO` |

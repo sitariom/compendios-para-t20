@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.13",
+  "version": "2.7.14",
   "authors": [
     {
       "name": "sitariom",
@@ -61,6 +61,279 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0115-diarios",
+      "label": "Diários (DB-0115)",
+      "path": "packs/revistas/dragao-brasil/edicao-115/db-0115-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0119-diarios",
+      "label": "Diários (DB-0119)",
+      "path": "packs/revistas/dragao-brasil/edicao-119/db-0119-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0123-diarios",
+      "label": "Diários (DB-0123)",
+      "path": "packs/revistas/dragao-brasil/edicao-123/db-0123-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0128-diarios",
+      "label": "Diários (DB-0128)",
+      "path": "packs/revistas/dragao-brasil/edicao-128/db-0128-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0131-diarios",
+      "label": "Diários (DB-0131)",
+      "path": "packs/revistas/dragao-brasil/edicao-131/db-0131-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0135-diarios",
+      "label": "Diários (DB-0135)",
+      "path": "packs/revistas/dragao-brasil/edicao-135/db-0135-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0138-diarios",
+      "label": "Diários (DB-0138)",
+      "path": "packs/revistas/dragao-brasil/edicao-138/db-0138-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0157-diarios",
+      "label": "Diários (DB-0157)",
+      "path": "packs/revistas/dragao-brasil/edicao-157/db-0157-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0169-diarios",
+      "label": "Diários (DB-0169)",
+      "path": "packs/revistas/dragao-brasil/edicao-169/db-0169-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0173-diarios",
+      "label": "Diários (DB-0173)",
+      "path": "packs/revistas/dragao-brasil/edicao-173/db-0173-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0174-diarios",
+      "label": "Diários (DB-0174)",
+      "path": "packs/revistas/dragao-brasil/edicao-174/db-0174-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0175-diarios",
+      "label": "Diários (DB-0175)",
+      "path": "packs/revistas/dragao-brasil/edicao-175/db-0175-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0176-diarios",
+      "label": "Diários (DB-0176)",
+      "path": "packs/revistas/dragao-brasil/edicao-176/db-0176-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0178-diarios",
+      "label": "Diários (DB-0178)",
+      "path": "packs/revistas/dragao-brasil/edicao-178/db-0178-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0179-diarios",
+      "label": "Diários (DB-0179)",
+      "path": "packs/revistas/dragao-brasil/edicao-179/db-0179-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0180-diarios",
+      "label": "Diários (DB-0180)",
+      "path": "packs/revistas/dragao-brasil/edicao-180/db-0180-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0182-diarios",
+      "label": "Diários (DB-0182)",
+      "path": "packs/revistas/dragao-brasil/edicao-182/db-0182-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0183-diarios",
+      "label": "Diários (DB-0183)",
+      "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0184-diarios",
+      "label": "Diários (DB-0184)",
+      "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0185-diarios",
+      "label": "Diários (DB-0185)",
+      "path": "packs/revistas/dragao-brasil/edicao-185/db-0185-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0186-diarios",
+      "label": "Diários (DB-0186)",
+      "path": "packs/revistas/dragao-brasil/edicao-186/db-0186-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0187-diarios",
+      "label": "Diários (DB-0187)",
+      "path": "packs/revistas/dragao-brasil/edicao-187/db-0187-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0188-diarios",
+      "label": "Diários (DB-0188)",
+      "path": "packs/revistas/dragao-brasil/edicao-188/db-0188-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0189-diarios",
+      "label": "Diários (DB-0189)",
+      "path": "packs/revistas/dragao-brasil/edicao-189/db-0189-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0191-diarios",
+      "label": "Diários (DB-0191)",
+      "path": "packs/revistas/dragao-brasil/edicao-191/db-0191-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0196-diarios",
+      "label": "Diários (DB-0196)",
+      "path": "packs/revistas/dragao-brasil/edicao-196/db-0196-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0197-diarios",
+      "label": "Diários (DB-0197)",
+      "path": "packs/revistas/dragao-brasil/edicao-197/db-0197-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0198-diarios",
+      "label": "Diários (DB-0198)",
+      "path": "packs/revistas/dragao-brasil/edicao-198/db-0198-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0199-diarios",
+      "label": "Diários (DB-0199)",
+      "path": "packs/revistas/dragao-brasil/edicao-199/db-0199-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0200-diarios",
+      "label": "Diários (DB-0200)",
+      "path": "packs/revistas/dragao-brasil/edicao-200/db-0200-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0201-diarios",
+      "label": "Diários (DB-0201)",
+      "path": "packs/revistas/dragao-brasil/edicao-201/db-0201-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0202-diarios",
+      "label": "Diários (DB-0202)",
+      "path": "packs/revistas/dragao-brasil/edicao-202/db-0202-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0203-diarios",
+      "label": "Diários (DB-0203)",
+      "path": "packs/revistas/dragao-brasil/edicao-203/db-0203-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0204-diarios",
+      "label": "Diários (DB-0204)",
+      "path": "packs/revistas/dragao-brasil/edicao-204/db-0204-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0205-diarios",
+      "label": "Diários (DB-0205)",
+      "path": "packs/revistas/dragao-brasil/edicao-205/db-0205-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0206-diarios",
+      "label": "Diários (DB-0206)",
+      "path": "packs/revistas/dragao-brasil/edicao-206/db-0206-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0207-diarios",
+      "label": "Diários (DB-0207)",
+      "path": "packs/revistas/dragao-brasil/edicao-207/db-0207-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0208-diarios",
+      "label": "Diários (DB-0208)",
+      "path": "packs/revistas/dragao-brasil/edicao-208/db-0208-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0209-diarios",
+      "label": "Diários (DB-0209)",
+      "path": "packs/revistas/dragao-brasil/edicao-209/db-0209-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0210-ameacas",
       "label": "Ameaças (DB-0210)",
       "path": "packs/revistas/dragao-brasil/edicao-210/db-0210-ameacas",
@@ -85,6 +358,104 @@
       "name": "db-0211-diarios",
       "label": "Diários (DB-0211)",
       "path": "packs/revistas/dragao-brasil/edicao-211/db-0211-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0212-diarios",
+      "label": "Diários (DB-0212)",
+      "path": "packs/revistas/dragao-brasil/edicao-212/db-0212-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0213-diarios",
+      "label": "Diários (DB-0213)",
+      "path": "packs/revistas/dragao-brasil/edicao-213/db-0213-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0214-diarios",
+      "label": "Diários (DB-0214)",
+      "path": "packs/revistas/dragao-brasil/edicao-214/db-0214-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0215-diarios",
+      "label": "Diários (DB-0215)",
+      "path": "packs/revistas/dragao-brasil/edicao-215/db-0215-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0216-diarios",
+      "label": "Diários (DB-0216)",
+      "path": "packs/revistas/dragao-brasil/edicao-216/db-0216-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0217-diarios",
+      "label": "Diários (DB-0217)",
+      "path": "packs/revistas/dragao-brasil/edicao-217/db-0217-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0218-diarios",
+      "label": "Diários (DB-0218)",
+      "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0219-diarios",
+      "label": "Diários (DB-0219)",
+      "path": "packs/revistas/dragao-brasil/edicao-219/db-0219-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0220-diarios",
+      "label": "Diários (DB-0220)",
+      "path": "packs/revistas/dragao-brasil/edicao-220/db-0220-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0221-diarios",
+      "label": "Diários (DB-0221)",
+      "path": "packs/revistas/dragao-brasil/edicao-221/db-0221-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0222-diarios",
+      "label": "Diários (DB-0222)",
+      "path": "packs/revistas/dragao-brasil/edicao-222/db-0222-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0223-diarios",
+      "label": "Diários (DB-0223)",
+      "path": "packs/revistas/dragao-brasil/edicao-223/db-0223-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0224-diarios",
+      "label": "Diários (DB-0224)",
+      "path": "packs/revistas/dragao-brasil/edicao-224/db-0224-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0225-diarios",
+      "label": "Diários (DB-0225)",
+      "path": "packs/revistas/dragao-brasil/edicao-225/db-0225-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
@@ -362,6 +733,20 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ameacas-art-diarios",
+      "label": "Diários (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-diarios",
+      "label": "Diários (PUB-BESTIARIO-DE-ARTON)",
+      "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-col-arton-ameacas",
       "label": "Ameaças (Coleção Arton — Encartes)",
       "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
@@ -390,6 +775,27 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-cor-rubi-diarios",
+      "label": "Diários (PUB-CORACAO-DE-RUBI)",
+      "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-diarios",
+      "label": "Diários (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-duelo-drag-diarios",
+      "label": "Diários (PUB-DUELO-DE-DRAGOES)",
+      "path": "packs/livros/pub-duelo-de-dragoes/pub-duelo-drag-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-enc-deuses-diarios",
       "label": "Diários (Encartes Mundos dos Deuses)",
       "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-diarios",
@@ -415,6 +821,34 @@
       "label": "Macros (FAQ T20 1.2)",
       "path": "packs/publicacoes/faq-123/pub-faq-123-macros",
       "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco1-diarios",
+      "label": "Diários (PUB-FIM-DOS-TEMPOS-1)",
+      "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco2-diarios",
+      "label": "Diários (PUB-FIM-DOS-TEMPOS-2)",
+      "path": "packs/livros/pub-fim-dos-tempos-2/pub-fdt-arco2-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-folclore-diarios",
+      "label": "Diários (PUB-BESTIARIO-FOLCLORE)",
+      "path": "packs/livros/pub-bestiario-folclore/pub-folclore-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fullgor-diarios",
+      "label": "Diários (PUB-FULLGOR-DOS-DEUSES)",
+      "path": "packs/livros/pub-fullgor-dos-deuses/pub-fullgor-diarios",
+      "type": "JournalEntry",
       "system": "tormenta20"
     },
     {
@@ -460,6 +894,62 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-gha-buscas-diarios",
+      "label": "Diários (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
+      "path": "packs/livros/pub-ghanor-livro-das-buscas/pub-gha-buscas-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ghanor-rpg-diarios",
+      "label": "Diários (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guerra-art-diarios",
+      "label": "Diários (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-diarios",
+      "label": "Diários (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-diarios",
+      "label": "Diários (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-lib-valk-diarios",
+      "label": "Diários (PUB-A-LIBERTACAO-DE-VALKARIA)",
+      "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-diarios",
+      "label": "Diários (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-so-av-diarios",
+      "label": "Diários (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-torre-pesadelos-ameacas",
       "label": "Ameaças & Perigos (Torre dos Pesadelos)",
       "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-ameacas",
@@ -492,6 +982,13 @@
       "label": "Tabelas (Torre dos Pesadelos)",
       "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-tabelas",
       "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-vis-vectora-diarios",
+      "label": "Diários (PUB-UMA-VISITA-A-VECTORA)",
+      "path": "packs/livros/pub-uma-visita-a-vectora/pub-vis-vectora-diarios",
+      "type": "JournalEntry",
       "system": "tormenta20"
     },
     {
@@ -1191,6 +1688,279 @@
       "packs": [],
       "folders": [
         {
+          "name": "Edição 115",
+          "sorting": "m",
+          "packs": [
+            "db-0115-diarios"
+          ]
+        },
+        {
+          "name": "Edição 119",
+          "sorting": "m",
+          "packs": [
+            "db-0119-diarios"
+          ]
+        },
+        {
+          "name": "Edição 123",
+          "sorting": "m",
+          "packs": [
+            "db-0123-diarios"
+          ]
+        },
+        {
+          "name": "Edição 128",
+          "sorting": "m",
+          "packs": [
+            "db-0128-diarios"
+          ]
+        },
+        {
+          "name": "Edição 131",
+          "sorting": "m",
+          "packs": [
+            "db-0131-diarios"
+          ]
+        },
+        {
+          "name": "Edição 135",
+          "sorting": "m",
+          "packs": [
+            "db-0135-diarios"
+          ]
+        },
+        {
+          "name": "Edição 138",
+          "sorting": "m",
+          "packs": [
+            "db-0138-diarios"
+          ]
+        },
+        {
+          "name": "Edição 157",
+          "sorting": "m",
+          "packs": [
+            "db-0157-diarios"
+          ]
+        },
+        {
+          "name": "Edição 169",
+          "sorting": "m",
+          "packs": [
+            "db-0169-diarios"
+          ]
+        },
+        {
+          "name": "Edição 173",
+          "sorting": "m",
+          "packs": [
+            "db-0173-diarios"
+          ]
+        },
+        {
+          "name": "Edição 174",
+          "sorting": "m",
+          "packs": [
+            "db-0174-diarios"
+          ]
+        },
+        {
+          "name": "Edição 175",
+          "sorting": "m",
+          "packs": [
+            "db-0175-diarios"
+          ]
+        },
+        {
+          "name": "Edição 176",
+          "sorting": "m",
+          "packs": [
+            "db-0176-diarios"
+          ]
+        },
+        {
+          "name": "Edição 178",
+          "sorting": "m",
+          "packs": [
+            "db-0178-diarios"
+          ]
+        },
+        {
+          "name": "Edição 179",
+          "sorting": "m",
+          "packs": [
+            "db-0179-diarios"
+          ]
+        },
+        {
+          "name": "Edição 180",
+          "sorting": "m",
+          "packs": [
+            "db-0180-diarios"
+          ]
+        },
+        {
+          "name": "Edição 182",
+          "sorting": "m",
+          "packs": [
+            "db-0182-diarios"
+          ]
+        },
+        {
+          "name": "Edição 183",
+          "sorting": "m",
+          "packs": [
+            "db-0183-diarios"
+          ]
+        },
+        {
+          "name": "Edição 184",
+          "sorting": "m",
+          "packs": [
+            "db-0184-diarios"
+          ]
+        },
+        {
+          "name": "Edição 185",
+          "sorting": "m",
+          "packs": [
+            "db-0185-diarios"
+          ]
+        },
+        {
+          "name": "Edição 186",
+          "sorting": "m",
+          "packs": [
+            "db-0186-diarios"
+          ]
+        },
+        {
+          "name": "Edição 187",
+          "sorting": "m",
+          "packs": [
+            "db-0187-diarios"
+          ]
+        },
+        {
+          "name": "Edição 188",
+          "sorting": "m",
+          "packs": [
+            "db-0188-diarios"
+          ]
+        },
+        {
+          "name": "Edição 189",
+          "sorting": "m",
+          "packs": [
+            "db-0189-diarios"
+          ]
+        },
+        {
+          "name": "Edição 191",
+          "sorting": "m",
+          "packs": [
+            "db-0191-diarios"
+          ]
+        },
+        {
+          "name": "Edição 196",
+          "sorting": "m",
+          "packs": [
+            "db-0196-diarios"
+          ]
+        },
+        {
+          "name": "Edição 197",
+          "sorting": "m",
+          "packs": [
+            "db-0197-diarios"
+          ]
+        },
+        {
+          "name": "Edição 198",
+          "sorting": "m",
+          "packs": [
+            "db-0198-diarios"
+          ]
+        },
+        {
+          "name": "Edição 199",
+          "sorting": "m",
+          "packs": [
+            "db-0199-diarios"
+          ]
+        },
+        {
+          "name": "Edição 200",
+          "sorting": "m",
+          "packs": [
+            "db-0200-diarios"
+          ]
+        },
+        {
+          "name": "Edição 201",
+          "sorting": "m",
+          "packs": [
+            "db-0201-diarios"
+          ]
+        },
+        {
+          "name": "Edição 202",
+          "sorting": "m",
+          "packs": [
+            "db-0202-diarios"
+          ]
+        },
+        {
+          "name": "Edição 203",
+          "sorting": "m",
+          "packs": [
+            "db-0203-diarios"
+          ]
+        },
+        {
+          "name": "Edição 204",
+          "sorting": "m",
+          "packs": [
+            "db-0204-diarios"
+          ]
+        },
+        {
+          "name": "Edição 205",
+          "sorting": "m",
+          "packs": [
+            "db-0205-diarios"
+          ]
+        },
+        {
+          "name": "Edição 206",
+          "sorting": "m",
+          "packs": [
+            "db-0206-diarios"
+          ]
+        },
+        {
+          "name": "Edição 207",
+          "sorting": "m",
+          "packs": [
+            "db-0207-diarios"
+          ]
+        },
+        {
+          "name": "Edição 208",
+          "sorting": "m",
+          "packs": [
+            "db-0208-diarios"
+          ]
+        },
+        {
+          "name": "Edição 209",
+          "sorting": "m",
+          "packs": [
+            "db-0209-diarios"
+          ]
+        },
+        {
           "name": "Edição 210",
           "sorting": "m",
           "packs": [
@@ -1204,6 +1974,104 @@
           "packs": [
             "db-0211-ameacas",
             "db-0211-diarios"
+          ]
+        },
+        {
+          "name": "Edição 212",
+          "sorting": "m",
+          "packs": [
+            "db-0212-diarios"
+          ]
+        },
+        {
+          "name": "Edição 213",
+          "sorting": "m",
+          "packs": [
+            "db-0213-diarios"
+          ]
+        },
+        {
+          "name": "Edição 214",
+          "sorting": "m",
+          "packs": [
+            "db-0214-diarios"
+          ]
+        },
+        {
+          "name": "Edição 215",
+          "sorting": "m",
+          "packs": [
+            "db-0215-diarios"
+          ]
+        },
+        {
+          "name": "Edição 216",
+          "sorting": "m",
+          "packs": [
+            "db-0216-diarios"
+          ]
+        },
+        {
+          "name": "Edição 217",
+          "sorting": "m",
+          "packs": [
+            "db-0217-diarios"
+          ]
+        },
+        {
+          "name": "Edição 218",
+          "sorting": "m",
+          "packs": [
+            "db-0218-diarios"
+          ]
+        },
+        {
+          "name": "Edição 219",
+          "sorting": "m",
+          "packs": [
+            "db-0219-diarios"
+          ]
+        },
+        {
+          "name": "Edição 220",
+          "sorting": "m",
+          "packs": [
+            "db-0220-diarios"
+          ]
+        },
+        {
+          "name": "Edição 221",
+          "sorting": "m",
+          "packs": [
+            "db-0221-diarios"
+          ]
+        },
+        {
+          "name": "Edição 222",
+          "sorting": "m",
+          "packs": [
+            "db-0222-diarios"
+          ]
+        },
+        {
+          "name": "Edição 223",
+          "sorting": "m",
+          "packs": [
+            "db-0223-diarios"
+          ]
+        },
+        {
+          "name": "Edição 224",
+          "sorting": "m",
+          "packs": [
+            "db-0224-diarios"
+          ]
+        },
+        {
+          "name": "Edição 225",
+          "sorting": "m",
+          "packs": [
+            "db-0225-diarios"
           ]
         },
         {
@@ -1302,6 +2170,13 @@
       "packs": [],
       "folders": [
         {
+          "name": "A Libertação de Valkária",
+          "sorting": "m",
+          "packs": [
+            "pub-lib-valk-diarios"
+          ]
+        },
+        {
           "name": "A Voz das Marés",
           "sorting": "m",
           "packs": [
@@ -1316,6 +2191,20 @@
           ]
         },
         {
+          "name": "Ameaças de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-ameacas-art-diarios"
+          ]
+        },
+        {
+          "name": "Bestiário de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-best-art-diarios"
+          ]
+        },
+        {
           "name": "Coleção Arton — Encartes",
           "sorting": "m",
           "packs": [
@@ -1326,11 +2215,88 @@
           ]
         },
         {
+          "name": "Coração de Rubi",
+          "sorting": "m",
+          "packs": [
+            "pub-cor-rubi-diarios"
+          ]
+        },
+        {
+          "name": "Deuses de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-deuses-art-diarios"
+          ]
+        },
+        {
+          "name": "Duelo de Dragões",
+          "sorting": "m",
+          "packs": [
+            "pub-duelo-drag-diarios"
+          ]
+        },
+        {
           "name": "Encartes Mundos dos Deuses",
           "sorting": "m",
           "packs": [
             "pub-enc-deuses-diarios",
             "pub-enc-deuses-tabelas"
+          ]
+        },
+        {
+          "name": "Fim dos Tempos — Arco 1",
+          "sorting": "m",
+          "packs": [
+            "pub-fdt-arco1-diarios"
+          ]
+        },
+        {
+          "name": "Fim dos Tempos — Arco 2",
+          "sorting": "m",
+          "packs": [
+            "pub-fdt-arco2-diarios"
+          ]
+        },
+        {
+          "name": "Fúlgor dos Deuses (Compilado)",
+          "sorting": "m",
+          "packs": [
+            "pub-fullgor-diarios"
+          ]
+        },
+        {
+          "name": "Guerra Artoniana",
+          "sorting": "m",
+          "packs": [
+            "pub-guerra-art-diarios"
+          ]
+        },
+        {
+          "name": "Guia de NPCs",
+          "sorting": "m",
+          "packs": [
+            "pub-guia-npcs-diarios"
+          ]
+        },
+        {
+          "name": "Heróis de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-herois-art-diarios"
+          ]
+        },
+        {
+          "name": "Só Aventuras T20",
+          "sorting": "m",
+          "packs": [
+            "pub-so-av-diarios"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Livro Básico (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-livro-base-diarios"
           ]
         },
         {
@@ -1351,6 +2317,13 @@
             "pub-torre-pesadelos-macros",
             "pub-torre-pesadelos-tabelas"
           ]
+        },
+        {
+          "name": "Uma Visita a Vectora",
+          "sorting": "m",
+          "packs": [
+            "pub-vis-vectora-diarios"
+          ]
         }
       ]
     },
@@ -1361,6 +2334,13 @@
       "packs": [],
       "folders": [
         {
+          "name": "A Lenda de Ghanor — O Livro das Buscas",
+          "sorting": "m",
+          "packs": [
+            "pub-gha-buscas-diarios"
+          ]
+        },
+        {
           "name": "A Lenda de Ghanor — Só Aventuras",
           "sorting": "m",
           "packs": [
@@ -1370,6 +2350,20 @@
             "pub-gha-av-poderes",
             "pub-gha-av-diarios",
             "pub-gha-av-tabelas"
+          ]
+        },
+        {
+          "name": "A Lenda de Ghanor RPG",
+          "sorting": "m",
+          "packs": [
+            "pub-ghanor-rpg-diarios"
+          ]
+        },
+        {
+          "name": "Bestiário do Folclore Brasileiro",
+          "sorting": "m",
+          "packs": [
+            "pub-folclore-diarios"
           ]
         }
       ]

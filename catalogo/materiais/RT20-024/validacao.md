@@ -12,24 +12,24 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-024:fld24AntesQuedaA` | Antes da Queda (Teste Estendido) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24ConcilioMae` | Concílio das Mães (Desafio Social) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24CriancaSolo` | Criança do Solo Mudo | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24EmissariaDe` | Emissária Deturpada | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24InfanciaPro` | Infância Profanada (Combate em Massa) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24PerfumePeri` | Perfume e Perigo (Teste Estendido da Jornada) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24TresVirtude` | As Três Virtudes de Lena (Provação do Portão) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24TuneisVidaA` | Túneis da Vida Ardente (Perigo Complexo) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-024:fld24ZumbisFullg` | Zumbis Fullgori | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:rt20-024:fld24DiarioJardi` | Fúlgor dos Deuses — Edição 24: O Jardim e o Tumor | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-024:fld24MacroJardim` | O Jardim e o Tumor — Contadores & Tabelas (Edição 24) | Macro | script | 0 | `VALIDADO` |
-| `item:rt20-024:fld24GracaFlorLu` | Graça da Flor-Luz | Item | poder | 0 | `VALIDADO` |
-| `item:rt20-024:fld24ParcFlorCel` | Parceiro: Flor-Luz Celestial (Ajudante e Médico Veterano) | Item | poder | 0 | `VALIDADO` |
-| `item:rt20-024:fld24ParcFlorLuz` | Parceiro: Flor-Luz (Médico Iniciante) | Item | poder | 0 | `VALIDADO` |
-| `item:rt20-024:fld24ProtecaoFlu` | Proteção da Flur-Luz | Item | poder | 0 | `VALIDADO` |
-| `item:rt20-024:fld24PurificaFlo` | Purificação (Benefício da Flor-Luz) | Item | poder | 0 | `VALIDADO` |
-| `item:rt20-024:fld24VitalFlorLu` | Vitalidade da Flor-Luz | Item | poder | 0 | `VALIDADO` |
-| `rolltable:rt20-024:fld24TabCuraAgrA` | Cura Agressiva (1d4) — Edição 24 | RollTable | doc | 0 | `VALIDADO` |
-| `rolltable:rt20-024:fld24TabEnc1d6AB` | Encontros Aleatórios (1d6) — Edição 24 | RollTable | doc | 0 | `VALIDADO` |
-| `rolltable:rt20-024:fld24TabEnc1d8AB` | Encontros Aleatórios (1d8) — Edição 24 | RollTable | doc | 0 | `VALIDADO` |
-| `rolltable:rt20-024:fld24TabFalhaTun` | Falhas nos Túneis da Vida Ardente (1d6) — Edição 24 | RollTable | doc | 0 | `VALIDADO` |
+| `actor:rt20-024:fld24AntesQuedaA` | Antes da Queda (Teste Estendido) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24ConcilioMae` | Concílio das Mães (Desafio Social) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24CriancaSolo` | Criança do Solo Mudo | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24EmissariaDe` | Emissária Deturpada | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24InfanciaPro` | Infância Profanada (Combate em Massa) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24PerfumePeri` | Perfume e Perigo (Teste Estendido da Jornada) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24TresVirtude` | As Três Virtudes de Lena (Provação do Portão) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24TuneisVidaA` | Túneis da Vida Ardente (Perigo Complexo) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-024:fld24ZumbisFullg` | Zumbis Fullgori | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:rt20-024:fld24DiarioJardi` | Fúlgor dos Deuses — Edição 24: O Jardim e o Tumor | JournalEntry | doc | 0 | `PUBLICADO` |
+| `macro:rt20-024:fld24MacroJardim` | O Jardim e o Tumor — Contadores & Tabelas (Edição 24) | Macro | script | 0 | `PUBLICADO` |
+| `item:rt20-024:fld24GracaFlorLu` | Graça da Flor-Luz | Item | poder | 0 | `PUBLICADO` |
+| `item:rt20-024:fld24ParcFlorCel` | Parceiro: Flor-Luz Celestial (Ajudante e Médico Veterano) | Item | poder | 0 | `PUBLICADO` |
+| `item:rt20-024:fld24ParcFlorLuz` | Parceiro: Flor-Luz (Médico Iniciante) | Item | poder | 0 | `PUBLICADO` |
+| `item:rt20-024:fld24ProtecaoFlu` | Proteção da Flur-Luz | Item | poder | 0 | `PUBLICADO` |
+| `item:rt20-024:fld24PurificaFlo` | Purificação (Benefício da Flor-Luz) | Item | poder | 0 | `PUBLICADO` |
+| `item:rt20-024:fld24VitalFlorLu` | Vitalidade da Flor-Luz | Item | poder | 0 | `PUBLICADO` |
+| `rolltable:rt20-024:fld24TabCuraAgrA` | Cura Agressiva (1d4) — Edição 24 | RollTable | doc | 0 | `PUBLICADO` |
+| `rolltable:rt20-024:fld24TabEnc1d6AB` | Encontros Aleatórios (1d6) — Edição 24 | RollTable | doc | 0 | `PUBLICADO` |
+| `rolltable:rt20-024:fld24TabEnc1d8AB` | Encontros Aleatórios (1d8) — Edição 24 | RollTable | doc | 0 | `PUBLICADO` |
+| `rolltable:rt20-024:fld24TabFalhaTun` | Falhas nos Túneis da Vida Ardente (1d6) — Edição 24 | RollTable | doc | 0 | `PUBLICADO` |

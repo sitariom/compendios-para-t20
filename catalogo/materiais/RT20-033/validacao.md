@@ -12,13 +12,13 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-033:fld33BatalhasHis` | Batalhas Históricas (Perigo Complexo ND 13) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-033:fld33CartorioCom` | O Cartório da Compreensão (Desafio Social, sem ND) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-033:fld33KluncBarbar` | Klunc, o Bárbaro | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-033:fld33ProboPatrul` | Probo | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-033:fld33RuinaLembra` | A Ruína que Lembra (Perigo Complexo ND 13) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-033:fld33SelvaDePedr` | Selva de Pedra (Perigo Complexo ND 13) | Actor | hazard | 0 | `VALIDADO` |
-| `actor:rt20-033:fld33TomosInfini` | Tomos Infinitos (Perigo Complexo ND 13) | Actor | hazard | 0 | `VALIDADO` |
-| `journalentry:rt20-033:fld33DiarioVisit` | Fúlgor dos Deuses — Edição 33: Visita à Memória | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-033:fld33MacroVisita` | Visita à Memória — Perigos & Visões (Edição 33) | Macro | script | 0 | `VALIDADO` |
-| `rolltable:rt20-033:fld33TabVisaoTom` | Visões do Tomo da Memória (Edição 33) | RollTable | doc | 0 | `VALIDADO` |
+| `actor:rt20-033:fld33BatalhasHis` | Batalhas Históricas (Perigo Complexo ND 13) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-033:fld33CartorioCom` | O Cartório da Compreensão (Desafio Social, sem ND) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-033:fld33KluncBarbar` | Klunc, o Bárbaro | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-033:fld33ProboPatrul` | Probo | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-033:fld33RuinaLembra` | A Ruína que Lembra (Perigo Complexo ND 13) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-033:fld33SelvaDePedr` | Selva de Pedra (Perigo Complexo ND 13) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-033:fld33TomosInfini` | Tomos Infinitos (Perigo Complexo ND 13) | Actor | hazard | 0 | `PUBLICADO` |
+| `journalentry:rt20-033:fld33DiarioVisit` | Fúlgor dos Deuses — Edição 33: Visita à Memória | JournalEntry | doc | 0 | `PUBLICADO` |
+| `macro:rt20-033:fld33MacroVisita` | Visita à Memória — Perigos & Visões (Edição 33) | Macro | script | 0 | `PUBLICADO` |
+| `rolltable:rt20-033:fld33TabVisaoTom` | Visões do Tomo da Memória (Edição 33) | RollTable | doc | 0 | `PUBLICADO` |

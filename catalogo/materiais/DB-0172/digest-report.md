@@ -1,0 +1,14 @@
+# Digesto — Dragão Brasil #172 (DB-0172)
+
+- **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\dragao_brasil\Edicoes_Completas\Dragao_Brasil_172.pdf`
+- **Páginas T20 aproveitadas:** 0
+- **Diários gerados:** 0
+- **Páginas descartadas:** 59
+
+## Motivos de descarte
+
+- `CAPITULO_LEGADO`: 51
+- `SEM_TEXTO_UTIL`: 8
+
+## Diários
+

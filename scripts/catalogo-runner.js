@@ -635,8 +635,12 @@ async function runCatalogoRunner(options = {}) {
     byMat.get(a.material_id).push(a);
   }
   for (const [matId, mat] of Object.entries(catalogo.materiais)) {
-    if (mat.origem_tipo !== 'CRIADO_AGENTE') continue;
+    // O status agregado acompanha todo material que tenha artefato criado pelo agente — inclusive os
+    // do intake novo (`FONTE_DESCOBERTA`). Antes só `CRIADO_AGENTE` era promovido, então material
+    // aprovado na tela ficava preso em DESATUALIZADO para sempre.
+    if (mat.origem_tipo === 'LEGADO_MANUAL') continue;
     const arts = byMat.get(matId) || [];
+    if (!arts.some(a => a.origem_tipo === 'CRIADO_AGENTE')) continue;
     if (arts.some(a => a.status === 'ESCALONADO_CAUSA_RAIZ' || a.status === 'DESATUALIZADO')) {
       mat.status = 'DESATUALIZADO';
     } else if (arts.some(a => a.status === 'REPROVADO')) {
