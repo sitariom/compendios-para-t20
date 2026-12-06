@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T05:07:44.092Z",
+  "executado_em": "2026-12-06T06:44:56.056Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -902,9 +902,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Falas oficiais do Coral Branco durante o confronto na Parte 3, Cena 3 (p. 15). 1d10 1d10 1 1 1 Nada Precisa Ser Feito \"Nada precisa ser feito. A dor acaba quando a vontade cessa.\"",
+          "texto": "Falas oficiais do Coral Branco durante o confronto na Parte 3, Cena 3 (p. 15). 1d10 1d10 3 3 3 Solte o Peso \"Solte o peso de ser alguém. Não lute. Deixe-se ficar.\"",
           "resultado": [
-            "Nada Precisa Ser Feito"
+            "Solte o Peso"
           ]
         }
       },
@@ -950,9 +950,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Falas oficiais dos Devotos de Marah Fullgori durante a emboscada na Parte 2, Cena 3 (p. 11). 1d10 1d10 8 8 8 Fechem os Olhos \"Fechem os olhos. Deixem comigo.\"",
+          "texto": "Falas oficiais dos Devotos de Marah Fullgori durante a emboscada na Parte 2, Cena 3 (p. 11). 1d10 1d10 3 3 3 Descansem Para Sempre \"Marah quer que descansem. Para sempre.\"",
           "resultado": [
-            "Fechem os Olhos"
+            "Descansem Para Sempre"
           ]
         }
       },

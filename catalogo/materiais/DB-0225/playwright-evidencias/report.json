@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:45:53.610Z",
+  "executado_em": "2026-12-06T06:26:01.180Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0225:49hsm9fhcvf709yw",
-      "nome": "CHEFE DE FASE — Dragão Brasil #225, p. 88–97",
+      "id": "journalentry:db-0225:0Qhmvh8RyLgRHZfp",
+      "nome": "ABRIGO COBRA — Dragão Brasil #225, p. 52–61",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_49hsm9fhcvf709yw.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_0Qhmvh8RyLgRHZfp.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 88",
-          "chars": 2766,
+          "nome": "p. 52",
+          "chars": 1864,
           "temFonte": true
         },
         {
-          "nome": "p. 89",
-          "chars": 2692,
+          "nome": "p. 53",
+          "chars": 3280,
           "temFonte": true
         },
         {
-          "nome": "p. 90",
-          "chars": 1269,
+          "nome": "p. 54",
+          "chars": 960,
           "temFonte": true
         },
         {
-          "nome": "p. 91",
-          "chars": 3024,
+          "nome": "p. 55",
+          "chars": 2668,
           "temFonte": true
         },
         {
-          "nome": "p. 92",
-          "chars": 603,
+          "nome": "p. 56",
+          "chars": 2222,
           "temFonte": true
         },
         {
-          "nome": "p. 93",
-          "chars": 2912,
+          "nome": "p. 57",
+          "chars": 1381,
           "temFonte": true
         },
         {
-          "nome": "p. 94",
-          "chars": 2490,
+          "nome": "p. 58",
+          "chars": 1552,
           "temFonte": true
         },
         {
-          "nome": "p. 95",
-          "chars": 702,
+          "nome": "p. 59",
+          "chars": 1462,
           "temFonte": true
         },
         {
-          "nome": "p. 96",
-          "chars": 273,
+          "nome": "p. 60",
+          "chars": 1261,
           "temFonte": true
         },
         {
-          "nome": "p. 97",
-          "chars": 2344,
+          "nome": "p. 61",
+          "chars": 1553,
           "temFonte": true
         }
       ],
@@ -134,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0225:7rAZHDSbXiNd88TA",
-      "nome": "CAPACIDADE DE CARGA — Dragão Brasil #225, p. 31–40",
+      "id": "journalentry:db-0225:1JYNxPOfciV85eYG",
+      "nome": "VARIAÇÕES DE AGÊNCIA — Dragão Brasil #225, p. 18–24",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_7rAZHDSbXiNd88TA.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_1JYNxPOfciV85eYG.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,53 +163,38 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 31",
-          "chars": 3252,
+          "nome": "p. 18",
+          "chars": 2752,
           "temFonte": true
         },
         {
-          "nome": "p. 32",
-          "chars": 2764,
+          "nome": "p. 19",
+          "chars": 1539,
           "temFonte": true
         },
         {
-          "nome": "p. 33",
-          "chars": 2223,
+          "nome": "p. 20",
+          "chars": 865,
           "temFonte": true
         },
         {
-          "nome": "p. 34",
-          "chars": 2681,
+          "nome": "p. 21",
+          "chars": 3456,
           "temFonte": true
         },
         {
-          "nome": "p. 35",
-          "chars": 2184,
+          "nome": "p. 22",
+          "chars": 2236,
           "temFonte": true
         },
         {
-          "nome": "p. 36",
-          "chars": 3024,
+          "nome": "p. 23",
+          "chars": 3508,
           "temFonte": true
         },
         {
-          "nome": "p. 37",
-          "chars": 1359,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 38",
-          "chars": 1297,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 39",
-          "chars": 2270,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 40",
-          "chars": 1621,
+          "nome": "p. 24",
+          "chars": 1851,
           "temFonte": true
         }
       ],

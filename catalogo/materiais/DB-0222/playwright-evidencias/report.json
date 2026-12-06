@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:45:35.930Z",
+  "executado_em": "2026-12-06T06:25:51.631Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0222:8W07ywrnFa3hIeqO",
-      "nome": "COMPLEMENTOS DE — Dragão Brasil #222, p. 5–6",
+      "id": "journalentry:db-0222:H92Oyhc3S3ikRCAl",
+      "nome": "ATLETA — Dragão Brasil #222, p. 32–33",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_8W07ywrnFa3hIeqO.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_H92Oyhc3S3ikRCAl.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,13 +78,13 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 5",
-          "chars": 1827,
+          "nome": "p. 32",
+          "chars": 593,
           "temFonte": true
         },
         {
-          "nome": "p. 6",
-          "chars": 2624,
+          "nome": "p. 33",
+          "chars": 2662,
           "temFonte": true
         }
       ],
@@ -94,11 +94,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0222:e3xm5h8kk7eLi8jW",
-      "nome": "DRAGAO — Dragão Brasil #222, p. 1–3",
+      "id": "journalentry:db-0222:I5W4XcIRlLZCXypJ",
+      "nome": "TOOLBOX — Dragão Brasil #222, p. 45–54",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_e3xm5h8kk7eLi8jW.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_I5W4XcIRlLZCXypJ.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -123,18 +123,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 1",
-          "chars": 409,
+          "nome": "p. 45",
+          "chars": 2244,
           "temFonte": true
         },
         {
-          "nome": "p. 2",
-          "chars": 3155,
+          "nome": "p. 46",
+          "chars": 700,
           "temFonte": true
         },
         {
-          "nome": "p. 3",
-          "chars": 1611,
+          "nome": "p. 47",
+          "chars": 3468,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 3465,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 2710,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 3425,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 51",
+          "chars": 2600,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 52",
+          "chars": 3435,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 53",
+          "chars": 2961,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 54",
+          "chars": 2178,
           "temFonte": true
         }
       ],

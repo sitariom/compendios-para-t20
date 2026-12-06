@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T05:05:22.553Z",
+  "executado_em": "2026-12-06T06:42:56.072Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -993,9 +993,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Falas de Rashid durante o primeiro confronto na Casa de Thanatus. 1d10 1d10 4 4 4 Academia Perfeita \"A Academia será perfeita quando todos vocês forem parte dela!\"",
+          "texto": "Falas de Rashid durante o primeiro confronto na Casa de Thanatus. 1d10 1d10 8 8 8 Reforma Não Acabou \"Se resistem… é porque a reforma não acabou.\"",
           "resultado": [
-            "Academia Perfeita"
+            "Reforma Não Acabou"
           ]
         }
       },
@@ -1041,9 +1041,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Súplicas e declarações de Rashid durante a batalha final no Templo do Saber. 1d8 1d8 4 4 4 Preciso Consertar \"Tudo desmorona… eu preciso consertar…\"",
+          "texto": "Súplicas e declarações de Rashid durante a batalha final no Templo do Saber. 1d8 1d8 5 5 5 Perfeição Dói \"A perfeição dói. Eu aceito a dor.\"",
           "resultado": [
-            "Preciso Consertar"
+            "Perfeição Dói"
           ]
         }
       },

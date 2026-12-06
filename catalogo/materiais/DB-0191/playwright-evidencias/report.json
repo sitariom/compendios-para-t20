@@ -6,13 +6,24 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.15",
+    "moduleVersion": "2.7.16",
     "packsCount": 207,
     "packFoldersCount": 114
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T06:11:30.228Z",
-  "pregame_errors": [],
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T06:23:23.747Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -32,52 +43,145 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 0,
-    "reprovadas": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0191:2la16eAbf5nIMv7r",
+      "id": "journalentry:db-0191:0Tqpx5RmiXYfgPGV",
+      "nome": "Dragão Brasil #191 — p. 13–15",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0191\\playwright-evidencias\\JournalEntry_0Tqpx5RmiXYfgPGV.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 13",
+          "chars": 2272,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 3802,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 1811,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0191:35hk26gd94Klbhhs",
       "nome": "A DÉCIMA — Dragão Brasil #191, p. 53–62",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0191\\playwright-evidencias\\JournalEntry_2la16eAbf5nIMv7r.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0191-diarios.JournalEntry.2la16eAbf5nIMv7r",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0191\\playwright-evidencias\\JournalEntry_35hk26gd94Klbhhs.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": null,
+      "paginas": [
+        {
+          "nome": "p. 53",
+          "chars": 1806,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 54",
+          "chars": 2919,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 55",
+          "chars": 265,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 56",
+          "chars": 996,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 57",
+          "chars": 4805,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 58",
+          "chars": 3749,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 59",
+          "chars": 4505,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 60",
+          "chars": 2832,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 61",
+          "chars": 1602,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 62",
+          "chars": 1266,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0191-diarios.JournalEntry.2la16eAbf5nIMv7r"
-    },
-    {
-      "id": "journalentry:db-0191:3QlLmrQdjz88tU6t",
-      "nome": "Dragão Brasil #191 — p. 46–51",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0191\\playwright-evidencias\\JournalEntry_3QlLmrQdjz88tU6t.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0191-diarios.JournalEntry.3QlLmrQdjz88tU6t",
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": null,
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0191-diarios.JournalEntry.3QlLmrQdjz88tU6t"
+      "deep_erro": null
     }
   ]
 }

@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T05:01:46.290Z",
+  "executado_em": "2026-12-06T06:39:57.792Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -805,9 +805,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Habilidade dos Zumbis Fullgori (Fúlgor dos Deuses — Edição 24, p. 28): Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita). Complemento: Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente. 1d4 1d4 4 4 4 4 — lento lento",
+          "texto": "Habilidade dos Zumbis Fullgori (Fúlgor dos Deuses — Edição 24, p. 28): Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita). Complemento: Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente. 1d4 1d4 2 2 2 2 — cego cego",
           "resultado": [
-            "4 — lento"
+            "2 — cego"
           ]
         }
       },
@@ -855,7 +855,7 @@
           "cartao": true,
           "texto": "Tabela impressa em Fúlgor dos Deuses — Edição 24 (RT20-024), p. 7: Encontros Aleatórios (1d6) , 6 resultados. Role um encontro após cada teste do grupo na jornada de Perfume e Perigo (p. 7). Fidelidade de extração: no PDF extraído o segundo resultado está impresso como 1 , repetindo o valor do primeiro; a lista numerada dos encontros no mesmo trecho confirma a ordem (p. 7) — o 1 da segunda linha é",
           "resultado": [
-            "Vozes no Espelho D’Água"
+            "Canções de Ninar Sem Voz"
           ]
         }
       },

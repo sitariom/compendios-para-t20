@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:54:43.542Z",
+  "executado_em": "2026-12-06T06:33:44.727Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-ghanor-livro-das-buscas:bKxbvFb7iZJB90nD",
-      "nome": "POR UM PUNHADO DE PRATA — A Lenda de Ghanor — O Livro das Buscas, p. 17–26",
+      "id": "journalentry:pub-ghanor-livro-das-buscas:48vwWNbLGH73HhAe",
+      "nome": "EM PELE DE LOBO — A Lenda de Ghanor — O Livro das Buscas, p. 51–60",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_bKxbvFb7iZJB90nD.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_48vwWNbLGH73HhAe.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 17",
-          "chars": 4124,
+          "nome": "p. 51",
+          "chars": 3450,
           "temFonte": true
         },
         {
-          "nome": "p. 18",
-          "chars": 4331,
+          "nome": "p. 52",
+          "chars": 4060,
           "temFonte": true
         },
         {
-          "nome": "p. 19",
-          "chars": 4309,
+          "nome": "p. 53",
+          "chars": 4771,
           "temFonte": true
         },
         {
-          "nome": "p. 20",
-          "chars": 4133,
+          "nome": "p. 54",
+          "chars": 4838,
           "temFonte": true
         },
         {
-          "nome": "p. 21",
-          "chars": 3603,
+          "nome": "p. 55",
+          "chars": 4458,
           "temFonte": true
         },
         {
-          "nome": "p. 22",
-          "chars": 3025,
+          "nome": "p. 56",
+          "chars": 4900,
           "temFonte": true
         },
         {
-          "nome": "p. 23",
-          "chars": 1982,
+          "nome": "p. 57",
+          "chars": 4288,
           "temFonte": true
         },
         {
-          "nome": "p. 24",
-          "chars": 4191,
+          "nome": "p. 58",
+          "chars": 4291,
           "temFonte": true
         },
         {
-          "nome": "p. 25",
-          "chars": 2551,
+          "nome": "p. 59",
+          "chars": 4452,
           "temFonte": true
         },
         {
-          "nome": "p. 26",
-          "chars": 2710,
+          "nome": "p. 60",
+          "chars": 4010,
           "temFonte": true
         }
       ],
@@ -134,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-ghanor-livro-das-buscas:BTx1JmcU8nxndHiR",
-      "nome": "POR UM PUNHADO DE PRATA — A Lenda de Ghanor — O Livro das Buscas, p. 27–36",
+      "id": "journalentry:pub-ghanor-livro-das-buscas:A468Q2Kv6mDe5TLc",
+      "nome": "SEMENTES DE AVENTURAS — A Lenda de Ghanor — O Livro das Buscas, p. 97–99",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_BTx1JmcU8nxndHiR.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_A468Q2Kv6mDe5TLc.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,53 +163,18 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 27",
-          "chars": 3793,
+          "nome": "p. 97",
+          "chars": 2773,
           "temFonte": true
         },
         {
-          "nome": "p. 28",
-          "chars": 361,
+          "nome": "p. 98",
+          "chars": 4721,
           "temFonte": true
         },
         {
-          "nome": "p. 29",
-          "chars": 4528,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 30",
-          "chars": 4254,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 31",
-          "chars": 3583,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 32",
-          "chars": 2403,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 33",
-          "chars": 4032,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 34",
-          "chars": 3917,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 35",
-          "chars": 3708,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 36",
-          "chars": 3297,
+          "nome": "p. 99",
+          "chars": 1134,
           "temFonte": true
         }
       ],

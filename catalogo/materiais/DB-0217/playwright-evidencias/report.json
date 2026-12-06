@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:45:03.641Z",
+  "executado_em": "2026-12-06T06:25:32.898Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0217:0TTni8QdPUdelxEA",
-      "nome": "BRUXA DE PALHA — Dragão Brasil #217, p. 25–32",
+      "id": "journalentry:db-0217:24yIEsNeuH567bQf",
+      "nome": "DRAGAO — Dragão Brasil #217, p. 1–6",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_0TTni8QdPUdelxEA.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_24yIEsNeuH567bQf.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,43 +78,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 25",
-          "chars": 2500,
+          "nome": "p. 1",
+          "chars": 507,
           "temFonte": true
         },
         {
-          "nome": "p. 26",
-          "chars": 1613,
+          "nome": "p. 2",
+          "chars": 3015,
           "temFonte": true
         },
         {
-          "nome": "p. 27",
-          "chars": 1692,
+          "nome": "p. 3",
+          "chars": 1589,
           "temFonte": true
         },
         {
-          "nome": "p. 28",
-          "chars": 2361,
+          "nome": "p. 4",
+          "chars": 583,
           "temFonte": true
         },
         {
-          "nome": "p. 29",
-          "chars": 2043,
+          "nome": "p. 5",
+          "chars": 1303,
           "temFonte": true
         },
         {
-          "nome": "p. 30",
-          "chars": 2923,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 31",
-          "chars": 1265,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 32",
-          "chars": 2801,
+          "nome": "p. 6",
+          "chars": 1249,
           "temFonte": true
         }
       ],
@@ -124,11 +114,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0217:0tV9JnrxgEBn3XAj",
-      "nome": "GUARDIÃO 3/ FURIOSO 1/ MESTRE DAS — Dragão Brasil #217, p. 89–98",
+      "id": "journalentry:db-0217:3Ev8shNmj03SCWa7",
+      "nome": "AÇÕES — Dragão Brasil #217, p. 35–40",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_0tV9JnrxgEBn3XAj.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_3Ev8shNmj03SCWa7.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -153,53 +143,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 89",
-          "chars": 2203,
+          "nome": "p. 35",
+          "chars": 3038,
           "temFonte": true
         },
         {
-          "nome": "p. 90",
-          "chars": 1817,
+          "nome": "p. 36",
+          "chars": 1715,
           "temFonte": true
         },
         {
-          "nome": "p. 91",
-          "chars": 2003,
+          "nome": "p. 37",
+          "chars": 2179,
           "temFonte": true
         },
         {
-          "nome": "p. 92",
-          "chars": 1859,
+          "nome": "p. 38",
+          "chars": 1716,
           "temFonte": true
         },
         {
-          "nome": "p. 93",
-          "chars": 2085,
+          "nome": "p. 39",
+          "chars": 2785,
           "temFonte": true
         },
         {
-          "nome": "p. 94",
-          "chars": 1705,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 95",
-          "chars": 1840,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 96",
-          "chars": 1843,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 97",
-          "chars": 1120,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 98",
-          "chars": 3094,
+          "nome": "p. 40",
+          "chars": 1559,
           "temFonte": true
         }
       ],

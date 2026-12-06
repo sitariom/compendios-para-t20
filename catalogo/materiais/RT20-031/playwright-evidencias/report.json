@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T05:09:03.770Z",
+  "executado_em": "2026-12-06T06:46:04.325Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -961,9 +961,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Falas oficiais de Lisandra Deturpada durante o confronto na Parte 4, Cena 2 (p. 17). 1d10 1d10 1 1 1 Me Fez um Monstro \"Ele me fez um monstro. Um monstro!\"",
+          "texto": "Falas oficiais de Lisandra Deturpada durante o confronto na Parte 4, Cena 2 (p. 17). 1d10 1d10 3 3 3 Casulos Malditos \"Esses casulos malditos! Sujando a casa de Allihanna!\"",
           "resultado": [
-            "Me Fez um Monstro"
+            "Casulos Malditos"
           ]
         }
       },
@@ -1009,9 +1009,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Os quatro desfechos possíveis dos 4 turnos de diálogo em O Peso da Presença (Parte 3, Cena 3, p. 14). 1d4 1d4 1 1 1 4 Sucessos — Aceitação Plena Lisandra aceita os personagens como guardiões legítimos: remove todas as condições e restaura todos os PV e PM do grupo.",
+          "texto": "Os quatro desfechos possíveis dos 4 turnos de diálogo em O Peso da Presença (Parte 3, Cena 3, p. 14). 1d4 1d4 3 3 3 1 Sucesso — Tolerância Lisandra tolera o grupo com reservas e restaura metade dos PV e PM.",
           "resultado": [
-            "4 Sucessos — Aceitação Plena"
+            "1 Sucesso — Tolerância"
           ]
         }
       },

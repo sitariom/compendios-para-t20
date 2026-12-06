@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:56:30.501Z",
+  "executado_em": "2026-12-06T06:35:26.959Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-so-aventuras-t20:6Ji7WxsCALC6gSdZ",
-      "nome": "Só Aventuras T20 — p. 55–62",
+      "id": "journalentry:pub-so-aventuras-t20:0PV2DhIoDie35mDO",
+      "nome": "É LUGAR PARA INVASORES, SAIAM, OU FAREI — Só Aventuras T20, p. 43–52",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SO-AVENTURAS-T20\\playwright-evidencias\\JournalEntry_6Ji7WxsCALC6gSdZ.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SO-AVENTURAS-T20\\playwright-evidencias\\JournalEntry_0PV2DhIoDie35mDO.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,43 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 55",
-          "chars": 2382,
+          "nome": "p. 43",
+          "chars": 4126,
           "temFonte": true
         },
         {
-          "nome": "p. 56",
-          "chars": 4264,
+          "nome": "p. 44",
+          "chars": 4423,
           "temFonte": true
         },
         {
-          "nome": "p. 57",
-          "chars": 3810,
+          "nome": "p. 45",
+          "chars": 3836,
           "temFonte": true
         },
         {
-          "nome": "p. 58",
-          "chars": 3832,
+          "nome": "p. 46",
+          "chars": 4599,
           "temFonte": true
         },
         {
-          "nome": "p. 59",
-          "chars": 4916,
+          "nome": "p. 47",
+          "chars": 3749,
           "temFonte": true
         },
         {
-          "nome": "p. 60",
-          "chars": 2984,
+          "nome": "p. 48",
+          "chars": 2926,
           "temFonte": true
         },
         {
-          "nome": "p. 61",
-          "chars": 3096,
+          "nome": "p. 49",
+          "chars": 4829,
           "temFonte": true
         },
         {
-          "nome": "p. 62",
-          "chars": 4456,
+          "nome": "p. 50",
+          "chars": 4326,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 51",
+          "chars": 4617,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 52",
+          "chars": 4122,
           "temFonte": true
         }
       ],
@@ -124,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-so-aventuras-t20:7SorhXImON4jpGSn",
-      "nome": "Só Aventuras T20 — p. 73–82",
+      "id": "journalentry:pub-so-aventuras-t20:5fFETm9UdZJlcGqH",
+      "nome": "ND 4 — Só Aventuras T20, p. 83–91",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SO-AVENTURAS-T20\\playwright-evidencias\\JournalEntry_7SorhXImON4jpGSn.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SO-AVENTURAS-T20\\playwright-evidencias\\JournalEntry_5fFETm9UdZJlcGqH.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -153,53 +163,48 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 73",
-          "chars": 2218,
+          "nome": "p. 83",
+          "chars": 4281,
           "temFonte": true
         },
         {
-          "nome": "p. 74",
-          "chars": 3449,
+          "nome": "p. 84",
+          "chars": 3908,
           "temFonte": true
         },
         {
-          "nome": "p. 75",
-          "chars": 4608,
+          "nome": "p. 85",
+          "chars": 3657,
           "temFonte": true
         },
         {
-          "nome": "p. 76",
-          "chars": 2782,
+          "nome": "p. 86",
+          "chars": 4262,
           "temFonte": true
         },
         {
-          "nome": "p. 77",
-          "chars": 4035,
+          "nome": "p. 87",
+          "chars": 3318,
           "temFonte": true
         },
         {
-          "nome": "p. 78",
-          "chars": 3791,
+          "nome": "p. 88",
+          "chars": 3742,
           "temFonte": true
         },
         {
-          "nome": "p. 79",
-          "chars": 4899,
+          "nome": "p. 89",
+          "chars": 4965,
           "temFonte": true
         },
         {
-          "nome": "p. 80",
-          "chars": 2668,
+          "nome": "p. 90",
+          "chars": 4466,
           "temFonte": true
         },
         {
-          "nome": "p. 81",
-          "chars": 4081,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 82",
-          "chars": 3891,
+          "nome": "p. 91",
+          "chars": 4765,
           "temFonte": true
         }
       ],

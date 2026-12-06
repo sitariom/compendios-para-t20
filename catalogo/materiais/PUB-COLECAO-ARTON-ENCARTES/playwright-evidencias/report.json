@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:53:32.582Z",
+  "executado_em": "2026-12-06T06:32:45.864Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -736,9 +736,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Role 1d6 ao consumir uma Essência de Mana Concentrada ou Pura do Empório Purpúrea (Coleção Arton — Encartes, p. 14). 1d6 1d6 1 1 1 Erro de empacotamento! A dose gera apenas os efeitos de uma Essência de Mana Agu Erro de empacotamento! A dose gera apenas os efeitos de uma Essência de Mana Aguada (1d4 PM; se 4, rerrole). Sem reembolso.",
+          "texto": "Role 1d6 ao consumir uma Essência de Mana Concentrada ou Pura do Empório Purpúrea (Coleção Arton — Encartes, p. 14). 1d6 1d6 6 6 6 Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM) Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM) ou Pura (3d4 PM).",
           "resultado": [
-            "Erro de empacotamento! A dose gera apenas os efeitos de uma Essência de Mana Agu"
+            "Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM)"
           ]
         }
       },
@@ -784,9 +784,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Rumores e encontros temáticos durante o festival da Noite das Máscaras em Ahlen (Coleção Arton — Encartes, p. 8). 1d8 1d8 5 5 5 A gangue de goblins mascarados de Gladro tenta surrupiar vinhos caros de uma ade A gangue de goblins mascarados de Gladro tenta surrupiar vinhos caros de uma adega nobre.",
+          "texto": "Rumores e encontros temáticos durante o festival da Noite das Máscaras em Ahlen (Coleção Arton — Encartes, p. 8). 1d8 1d8 3 3 3 Atrações itinerantes disputam o palco de uma praça ao som da banda de seis braço Atrações itinerantes disputam o palco de uma praça ao som da banda de seis braços de Taglia Maglia.",
           "resultado": [
-            "A gangue de goblins mascarados de Gladro tenta surrupiar vinhos caros de uma ade"
+            "Atrações itinerantes disputam o palco de uma praça ao som da banda de seis braço"
           ]
         }
       },

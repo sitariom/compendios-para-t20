@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:45:42.327Z",
+  "executado_em": "2026-12-06T06:25:55.510Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0223:2YNXHyJvgfe5KZBA",
-      "nome": "BUFÃO — Dragão Brasil #223, p. 97–105",
+      "id": "journalentry:db-0223:9JmqS6MeKiaXB9md",
+      "nome": "Dragão Brasil #223 — p. 6",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0223\\playwright-evidencias\\JournalEntry_2YNXHyJvgfe5KZBA.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0223\\playwright-evidencias\\JournalEntry_9JmqS6MeKiaXB9md.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,48 +78,8 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 97",
-          "chars": 2775,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 98",
-          "chars": 1593,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 99",
-          "chars": 1440,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 100",
-          "chars": 1691,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 101",
-          "chars": 3298,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 102",
-          "chars": 655,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 103",
-          "chars": 2905,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 104",
-          "chars": 2886,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 105",
-          "chars": 1958,
+          "nome": "p. 6",
+          "chars": 590,
           "temFonte": true
         }
       ],
@@ -129,11 +89,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0223:6vQKPdHOZjjW4bSO",
-      "nome": "PODERES DE SANGUE — Dragão Brasil #223, p. 25–29",
+      "id": "journalentry:db-0223:BGiJ4cmnPEoqRNm1",
+      "nome": "Dragão Brasil #223 — p. 89",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0223\\playwright-evidencias\\JournalEntry_6vQKPdHOZjjW4bSO.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0223\\playwright-evidencias\\JournalEntry_BGiJ4cmnPEoqRNm1.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -158,28 +118,8 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 25",
-          "chars": 1273,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 26",
-          "chars": 1870,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 27",
-          "chars": 2620,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 28",
-          "chars": 1581,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 29",
-          "chars": 1790,
+          "nome": "p. 89",
+          "chars": 2050,
           "temFonte": true
         }
       ],

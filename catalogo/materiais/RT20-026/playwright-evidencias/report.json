@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T05:03:15.750Z",
+  "executado_em": "2026-12-06T06:41:12.678Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -943,9 +943,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de eventos aleatórios e pistas nos subterrâneos de Valkaria durante a perseguição à Alma da Bigorna. 1d6 1d6 4 4 4 Estilhas Cristalinas Esquecidas O grupo encontra resquícios de uma batalha entre ladrões: 1d6 estilhas fullgori em meio a sangue seco e cinzas.",
+          "texto": "Tabela de eventos aleatórios e pistas nos subterrâneos de Valkaria durante a perseguição à Alma da Bigorna. 1d6 1d6 1 1 1 Pichações da Raposa Dourada Pichações em tinta fosforescente mostram o símbolo de Hyninn com olhos de chama dourada, apontando para canais fluviais abandonados.",
           "resultado": [
-            "Estilhas Cristalinas Esquecidas"
+            "Pichações da Raposa Dourada"
           ]
         }
       },
@@ -991,9 +991,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Frases dramáticas e blasfêmias pronunciadas por Xellmaras, a Ladra Acorrentada, durante o confronto. 1d8 1d8 6 6 6 Serva da Dor \"O Fullgor me libertou da vergonha do crime. Agora, sirvo à dor.\"",
+          "texto": "Frases dramáticas e blasfêmias pronunciadas por Xellmaras, a Ladra Acorrentada, durante o confronto. 1d8 1d8 5 5 5 O Preço \"Os Forjadores rezam por força. Eu mostro o preço.\"",
           "resultado": [
-            "Serva da Dor"
+            "O Preço"
           ]
         }
       },

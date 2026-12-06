@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:51:37.686Z",
+  "executado_em": "2026-12-06T06:31:04.012Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -763,9 +763,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de encontros noturnos e urbanos com ameaças licantrópicas em Arton. 1d6 1d6 5 5 5 Terror na Costa Predador submarino ataca embarcação.",
+          "texto": "Tabela de encontros noturnos e urbanos com ameaças licantrópicas em Arton. 1d6 1d6 2 2 2 Infiltração Roedora Bando de homens-rato atacando pelo subsolo.",
           "resultado": [
-            "Terror na Costa"
+            "Infiltração Roedora"
           ]
         }
       },
@@ -811,9 +811,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de encontros e perigos nas trilhas fronteiriças da aventura Breves Jornadas: Monstros e Homens. 1d6 1d6 6 6 6 Totens de Megalokk Ritual tribal vegetal hostil.",
+          "texto": "Tabela de encontros e perigos nas trilhas fronteiriças da aventura Breves Jornadas: Monstros e Homens. 1d6 1d6 4 4 4 Patrulha Purista Cavalaria blindada purista.",
           "resultado": [
-            "Totens de Megalokk"
+            "Patrulha Purista"
           ]
         }
       },

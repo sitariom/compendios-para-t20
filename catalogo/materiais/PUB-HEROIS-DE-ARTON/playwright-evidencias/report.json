@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:56:16.220Z",
+  "executado_em": "2026-12-06T06:35:08.591Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-herois-de-arton:0g1BB9pvbCwP2fpc",
-      "nome": "Heróis de Arton — p. 116–125",
+      "id": "journalentry:pub-herois-de-arton:0GunFgIiqjkjLU7b",
+      "nome": "Heróis de Arton — p. 100–103",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-HEROIS-DE-ARTON\\playwright-evidencias\\JournalEntry_0g1BB9pvbCwP2fpc.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-HEROIS-DE-ARTON\\playwright-evidencias\\JournalEntry_0GunFgIiqjkjLU7b.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,23 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 116",
-          "chars": 3334,
+          "nome": "p. 100",
+          "chars": 2910,
           "temFonte": true
         },
         {
-          "nome": "p. 117",
-          "chars": 3196,
+          "nome": "p. 101",
+          "chars": 3036,
           "temFonte": true
         },
         {
-          "nome": "p. 118",
-          "chars": 4542,
+          "nome": "p. 102",
+          "chars": 3692,
           "temFonte": true
         },
         {
-          "nome": "p. 119",
-          "chars": 3653,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 120",
-          "chars": 4139,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 121",
-          "chars": 3302,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 122",
-          "chars": 4285,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 123",
-          "chars": 4175,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 124",
-          "chars": 3445,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 125",
-          "chars": 4027,
+          "nome": "p. 103",
+          "chars": 3132,
           "temFonte": true
         }
       ],
@@ -134,11 +104,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-herois-de-arton:5RUQcF3LoAV42xPU",
-      "nome": "Heróis de Arton — p. 156–165",
+      "id": "journalentry:pub-herois-de-arton:0qKwF0Sp0oNyHXL5",
+      "nome": "Heróis de Arton — p. 146–155",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-HEROIS-DE-ARTON\\playwright-evidencias\\JournalEntry_5RUQcF3LoAV42xPU.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-HEROIS-DE-ARTON\\playwright-evidencias\\JournalEntry_0qKwF0Sp0oNyHXL5.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,53 +133,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 156",
-          "chars": 4209,
+          "nome": "p. 146",
+          "chars": 4162,
           "temFonte": true
         },
         {
-          "nome": "p. 157",
-          "chars": 3374,
+          "nome": "p. 147",
+          "chars": 4185,
           "temFonte": true
         },
         {
-          "nome": "p. 158",
-          "chars": 3754,
+          "nome": "p. 148",
+          "chars": 2886,
           "temFonte": true
         },
         {
-          "nome": "p. 159",
-          "chars": 2789,
+          "nome": "p. 149",
+          "chars": 3901,
           "temFonte": true
         },
         {
-          "nome": "p. 160",
-          "chars": 5028,
+          "nome": "p. 150",
+          "chars": 2043,
           "temFonte": true
         },
         {
-          "nome": "p. 161",
-          "chars": 3390,
+          "nome": "p. 151",
+          "chars": 4467,
           "temFonte": true
         },
         {
-          "nome": "p. 162",
-          "chars": 2658,
+          "nome": "p. 152",
+          "chars": 4786,
           "temFonte": true
         },
         {
-          "nome": "p. 163",
-          "chars": 2856,
+          "nome": "p. 153",
+          "chars": 4212,
           "temFonte": true
         },
         {
-          "nome": "p. 164",
-          "chars": 3749,
+          "nome": "p. 154",
+          "chars": 2582,
           "temFonte": true
         },
         {
-          "nome": "p. 165",
-          "chars": 1357,
+          "nome": "p. 155",
+          "chars": 3183,
           "temFonte": true
         }
       ],

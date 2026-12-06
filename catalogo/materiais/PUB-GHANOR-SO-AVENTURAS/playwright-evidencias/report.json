@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:55:54.847Z",
+  "executado_em": "2026-12-06T06:34:44.112Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -1055,9 +1055,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Melhorias especiais forjadas no Bairro dos Anões de Tyráslia (+9.000 PP, p. 68). 1d4 1d4 2 2 2 Letal (arma): ignora até 10 pontos de RD, +1 na margem de ameaça. Letal (arma): ignora até 10 pontos de RD, +1 na margem de ameaça.",
+          "texto": "Melhorias especiais forjadas no Bairro dos Anões de Tyráslia (+9.000 PP, p. 68). 1d4 1d4 4 4 4 Rúnar (armadura e escudo): resistência a magia +3 e RD 5 contra magias de evocaç Rúnar (armadura e escudo): resistência a magia +3 e RD 5 contra magias de evocação.",
           "resultado": [
-            "Letal (arma): ignora até 10 pontos de RD, +1 na margem de ameaça."
+            "Rúnar (armadura e escudo): resistência a magia +3 e RD 5 contra magias de evocaç"
           ]
         }
       },
@@ -1103,9 +1103,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Encontros marítimos nos mares do Norte, Sammelen e Tempestuoso (p. 96–97). 1d6 1d6 1 1 1 Mar do Norte — Iceberg (Ofício marinheiro CD 20 ou 8d6 impacto no navio) ou Rjuv Mar do Norte — Iceberg (Ofício marinheiro CD 20 ou 8d6 impacto no navio) ou Rjuvkingues em drácar.",
+          "texto": "Encontros marítimos nos mares do Norte, Sammelen e Tempestuoso (p. 96–97). 1d6 1d6 4 4 4 Mar de Sammelen — Sargaços (3 testes CD 10 +5/teste ou encalha 2d6 dias). Mar de Sammelen — Sargaços (3 testes CD 10 +5/teste ou encalha 2d6 dias).",
           "resultado": [
-            "Mar do Norte — Iceberg (Ofício marinheiro CD 20 ou 8d6 impacto no navio) ou Rjuv"
+            "Mar de Sammelen — Sargaços (3 testes CD 10 +5/teste ou encalha 2d6 dias)."
           ]
         }
       },

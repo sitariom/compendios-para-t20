@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:49:48.710Z",
+  "executado_em": "2026-12-06T06:29:29.663Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -1134,9 +1134,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de obstáculos e encontros durante as manobras e perseguições veiculares da Corrida Brutal nas Ruínas de Tyrondir. 1d6 1d6 3 3 3 3) Ataque Furtivo de Arzak 3) Ataque Furtivo de Arzak: O assassino Arzak emparelha com seu veículo e ataca com seu kum’shrak eviscerador .",
+          "texto": "Tabela de obstáculos e encontros durante as manobras e perseguições veiculares da Corrida Brutal nas Ruínas de Tyrondir. 1d6 1d6 4 4 4 4) Aranha-Golem a Vapor 4) Aranha-Golem a Vapor: Dok aciona as caldeiras de sua aranha mecânica liberando vapor escaldante (Reflexos CD 20 ou –5 na visão por 1 rodada).",
           "resultado": [
-            "3) Ataque Furtivo de Arzak"
+            "4) Aranha-Golem a Vapor"
           ]
         }
       },
@@ -1182,9 +1182,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Ideias e ganchos oficiais para envolver os aventureiros nas tramas do Arquilich Ferren Asloth e do Reino dos Pesadelos. 1d6 1d6 3 3 3 3) A Defesa da Aldeia 3) A Defesa da Aldeia: Uma vila nas fronteiras é atacada por saqueadores mortos-vivos com caudas de metal e carne translúcida. O grupo descobre que são mercenários oníricos testados em combate real por Ferren.",
+          "texto": "Ideias e ganchos oficiais para envolver os aventureiros nas tramas do Arquilich Ferren Asloth e do Reino dos Pesadelos. 1d6 1d6 2 2 2 2) A Corrida pela Relíquia 2) A Corrida pela Relíquia: Os heróis são enviados para resgatar um tomo arcano ancestral sobre energias planares, disputando cada passo contra mercenários oníricos enviados pelo Arquilich.",
           "resultado": [
-            "3) A Defesa da Aldeia"
+            "2) A Corrida pela Relíquia"
           ]
         }
       },

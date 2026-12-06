@@ -6,13 +6,24 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.15",
+    "moduleVersion": "2.7.16",
     "packsCount": 207,
     "packFoldersCount": 114
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T06:11:44.529Z",
-  "pregame_errors": [],
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T06:24:04.746Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -32,52 +43,165 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 0,
-    "reprovadas": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0205:2HQb2bgCC7hjfV3Q",
-      "nome": "Dragão Brasil #205 — p. 120–122",
+      "id": "journalentry:db-0205:3HE53VyOyKxEeIey",
+      "nome": "SEJA UM APOIADOR — Dragão Brasil #205, p. 110–119",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_2HQb2bgCC7hjfV3Q.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0205-diarios.JournalEntry.2HQb2bgCC7hjfV3Q",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_3HE53VyOyKxEeIey.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": null,
+      "paginas": [
+        {
+          "nome": "p. 110",
+          "chars": 2072,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 111",
+          "chars": 2901,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 112",
+          "chars": 2580,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 113",
+          "chars": 2917,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 114",
+          "chars": 2803,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 115",
+          "chars": 3048,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 116",
+          "chars": 2838,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 117",
+          "chars": 2845,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 118",
+          "chars": 2826,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 119",
+          "chars": 2657,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0205-diarios.JournalEntry.2HQb2bgCC7hjfV3Q"
+      "deep_erro": null
     },
     {
-      "id": "journalentry:db-0205:5AiS5T1qyeNej81X",
-      "nome": "BICHO DE SETE CABEÇAS — Dragão Brasil #205, p. 19–24",
+      "id": "journalentry:db-0205:4SOWjvG8qw86cPN4",
+      "nome": "PODERES DE — Dragão Brasil #205, p. 54–60",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_5AiS5T1qyeNej81X.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0205-diarios.JournalEntry.5AiS5T1qyeNej81X",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_4SOWjvG8qw86cPN4.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": null,
+      "paginas": [
+        {
+          "nome": "p. 54",
+          "chars": 474,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 55",
+          "chars": 3219,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 56",
+          "chars": 2168,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 57",
+          "chars": 1663,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 58",
+          "chars": 2836,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 59",
+          "chars": 1810,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 60",
+          "chars": 1817,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0205-diarios.JournalEntry.5AiS5T1qyeNej81X"
+      "deep_erro": null
     }
   ]
 }

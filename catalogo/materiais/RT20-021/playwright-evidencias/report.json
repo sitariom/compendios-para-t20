@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:59:05.750Z",
+  "executado_em": "2026-12-06T06:37:41.029Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -699,9 +699,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Enunciado verbatim do PDF (p. 10): “Mestre, role 1d6:”. 1d6 1d6 1 1 1 Cadáver comum Cadáver comum, devoto de Keenn em sua última súplica.",
+          "texto": "Enunciado verbatim do PDF (p. 10): “Mestre, role 1d6:”. 1d6 1d6 5 5 5 Guardião das cinzas Guardião das cinzas, com maça e escudo pesado, que se ergue e ataca.",
           "resultado": [
-            "Cadáver comum"
+            "Guardião das cinzas"
           ]
         }
       },

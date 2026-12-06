@@ -6,13 +6,24 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.15",
+    "moduleVersion": "2.7.16",
     "packsCount": 207,
     "packFoldersCount": 114
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T06:11:37.528Z",
-  "pregame_errors": [],
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T06:23:43.452Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -32,52 +43,120 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 0,
-    "reprovadas": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0200:90WDAv0oWx4YH9Fi",
-      "nome": "Dragão Brasil #200 — p. 75–84",
+      "id": "journalentry:db-0200:2tSZogam8LVsFqwi",
+      "nome": "COVIL PORTÁTIL — Dragão Brasil #200, p. 69–73",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0200\\playwright-evidencias\\JournalEntry_90WDAv0oWx4YH9Fi.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0200-diarios.JournalEntry.90WDAv0oWx4YH9Fi",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0200\\playwright-evidencias\\JournalEntry_2tSZogam8LVsFqwi.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": null,
+      "paginas": [
+        {
+          "nome": "p. 69",
+          "chars": 3422,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 70",
+          "chars": 1742,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 71",
+          "chars": 2700,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 72",
+          "chars": 662,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 73",
+          "chars": 1937,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0200-diarios.JournalEntry.90WDAv0oWx4YH9Fi"
+      "deep_erro": null
     },
     {
-      "id": "journalentry:db-0200:E11QKP4UoYtBoUK6",
-      "nome": "MEDO DA — Dragão Brasil #200, p. 31–34",
+      "id": "journalentry:db-0200:2zNVVJYv2dxC2tVR",
+      "nome": "Dragão Brasil #200 — p. 133–135",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0200\\playwright-evidencias\\JournalEntry_E11QKP4UoYtBoUK6.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0200-diarios.JournalEntry.E11QKP4UoYtBoUK6",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0200\\playwright-evidencias\\JournalEntry_2zNVVJYv2dxC2tVR.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": null,
+      "paginas": [
+        {
+          "nome": "p. 133",
+          "chars": 3857,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 134",
+          "chars": 3476,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 135",
+          "chars": 3494,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0200-diarios.JournalEntry.E11QKP4UoYtBoUK6"
+      "deep_erro": null
     }
   ]
 }

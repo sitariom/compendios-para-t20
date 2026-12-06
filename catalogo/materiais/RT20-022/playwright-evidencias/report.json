@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:59:55.906Z",
+  "executado_em": "2026-12-06T06:38:23.591Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -791,9 +791,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "“Cada teste, bem-sucedido ou não, resulta em um encontro aleatório (role 1d8 no quadro; se rolar um mesmo encontro duas vezes seguidas, role outra vez).” (p. 11) 1d8 1d8 2 2 2 Câmara Vazia Câmara Vazia (descanso, p. 11). “Descanso ligeiro. Recupera 1 PV e 1 PM.” — e +2 em Iniciativa ou +2 em Sobrevivência, conforme as escolhas do grupo (p. 11).",
+          "texto": "“Cada teste, bem-sucedido ou não, resulta em um encontro aleatório (role 1d8 no quadro; se rolar um mesmo encontro duas vezes seguidas, role outra vez).” (p. 11) 1d8 1d8 8 8 8 Matilha Terrier Estas criaturas são terriers, pequenos elementais da terra descritos em Ameaças de Arton (p. 97). Existem 1d4 terriers na câmara, mas apenas 1 se ergue. Diferenciar os outros de pedras comuns é dificílimo, ex",
           "resultado": [
-            "Câmara Vazia"
+            "Matilha Terrier"
           ]
         }
       },
@@ -839,9 +839,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "“No início de cada rodada, role 1d6 para definir um dos efeitos a seguir.” (p. 22) O perigo dura 5 rodadas: Fuga das Minas (Perigo Complexo ND 2) . 1d6 1d6 1 1 1 1-2) Destroços Destroços. Destroços caem do teto. Cada personagem deve fazer um teste de Reflexos (CD 15). Se falhar, sofre 2d6 pontos de dano de impacto.",
+          "texto": "“No início de cada rodada, role 1d6 para definir um dos efeitos a seguir.” (p. 22) O perigo dura 5 rodadas: Fuga das Minas (Perigo Complexo ND 2) . 1d6 1d6 3 3 3 3-4) Fenda no chão Fenda no chão. Rachaduras se abrem no chão. Cada personagem deve fazer um teste de Acrobacia ou Atletismo (CD 15). Se falhar, tropeça e sofre –5 em seu próximo teste contra o perigo.",
           "resultado": [
-            "1-2) Destroços"
+            "3-4) Fenda no chão"
           ]
         }
       },

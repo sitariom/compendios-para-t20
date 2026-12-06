@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:56:23.240Z",
+  "executado_em": "2026-12-06T06:35:14.426Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-livro-basico:0WLhK9vPlVZbzy4c",
-      "nome": "Tormenta 20 — Livro Básico (JdA) — p. 278–285",
+      "id": "journalentry:pub-livro-basico:0sIJJWNvxWptSgEl",
+      "nome": "Tormenta 20 — Livro Básico (JdA) — p. 139–143",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\JournalEntry_0WLhK9vPlVZbzy4c.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\JournalEntry_0sIJJWNvxWptSgEl.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,43 +78,28 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 278",
-          "chars": 2166,
+          "nome": "p. 139",
+          "chars": 3395,
           "temFonte": true
         },
         {
-          "nome": "p. 279",
-          "chars": 2076,
+          "nome": "p. 140",
+          "chars": 3654,
           "temFonte": true
         },
         {
-          "nome": "p. 280",
-          "chars": 4192,
+          "nome": "p. 141",
+          "chars": 3865,
           "temFonte": true
         },
         {
-          "nome": "p. 281",
-          "chars": 4641,
+          "nome": "p. 142",
+          "chars": 3927,
           "temFonte": true
         },
         {
-          "nome": "p. 282",
-          "chars": 4257,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 283",
-          "chars": 4266,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 284",
-          "chars": 4758,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 285",
-          "chars": 3430,
+          "nome": "p. 143",
+          "chars": 4152,
           "temFonte": true
         }
       ],
@@ -124,11 +109,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-livro-basico:1gaaOLi5Fm1BgL2e",
-      "nome": "Tormenta 20 — Livro Básico (JdA) — p. 32–41",
+      "id": "journalentry:pub-livro-basico:1lFYG0imIZCOvQ3Z",
+      "nome": "Tormenta 20 — Livro Básico (JdA) — p. 76–85",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\JournalEntry_1gaaOLi5Fm1BgL2e.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\JournalEntry_1lFYG0imIZCOvQ3Z.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -153,53 +138,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 32",
-          "chars": 2317,
+          "nome": "p. 76",
+          "chars": 4492,
           "temFonte": true
         },
         {
-          "nome": "p. 33",
-          "chars": 3221,
+          "nome": "p. 77",
+          "chars": 2667,
           "temFonte": true
         },
         {
-          "nome": "p. 34",
-          "chars": 2556,
+          "nome": "p. 78",
+          "chars": 3369,
           "temFonte": true
         },
         {
-          "nome": "p. 35",
-          "chars": 2957,
+          "nome": "p. 79",
+          "chars": 4031,
           "temFonte": true
         },
         {
-          "nome": "p. 36",
-          "chars": 2899,
+          "nome": "p. 80",
+          "chars": 4354,
           "temFonte": true
         },
         {
-          "nome": "p. 37",
-          "chars": 2236,
+          "nome": "p. 81",
+          "chars": 3513,
           "temFonte": true
         },
         {
-          "nome": "p. 38",
-          "chars": 3065,
+          "nome": "p. 82",
+          "chars": 3927,
           "temFonte": true
         },
         {
-          "nome": "p. 39",
-          "chars": 1906,
+          "nome": "p. 83",
+          "chars": 4865,
           "temFonte": true
         },
         {
-          "nome": "p. 40",
-          "chars": 278,
+          "nome": "p. 84",
+          "chars": 3499,
           "temFonte": true
         },
         {
-          "nome": "p. 41",
-          "chars": 3211,
+          "nome": "p. 85",
+          "chars": 3838,
           "temFonte": true
         }
       ],

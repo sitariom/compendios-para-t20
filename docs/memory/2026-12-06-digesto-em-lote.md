@@ -62,3 +62,30 @@ ficha, violando a regra do projeto (só entra o que a fonte diz).
 **Learned:** para acervo de revista, o artefato confiável é o **texto com lastro**, não a ficha
 inferida. O gate de tela compara texto renderizado com o documento — o que passa é o que foi
 transcrito; o que foi inventado reprova.
+
+## Correção de gate (v2.7.15/2.7.16) — o erro que eu tinha introduzido
+
+`Defesa` **não** é marcador exclusivo de Tormenta20: o Tormenta RPG (edição anterior) também usa
+`Defesa` e `ND`. A prova forte passou a ser **mana** (`PM N` / `Pontos de Mana`), e publicação vinda
+de `T20_valido` é Tormenta20 por definição do catálogo.
+
+Consequência medida: 8 revistas da era Tormenta RPG (DB #176, #186, #189, #197, #203, #216, #219,
+#224) voltaram para `SEM_CONTEUDO_T20` — estavam publicadas com conteúdo de outro sistema — e 5
+publicações que o gate anterior descartava ganharam diários (Atlas de Arton, Guia de Deuses Menores,
+Skyfall RPG, DB #227, DB #228).
+
+## Incidente de pack (v2.7.15 → v2.7.16)
+
+A limpeza de churn (`git ls-files --others packs/ | xargs rm -f`) rodou **antes** do commit e apagou
+os `MANIFEST` recém-criados que o `CURRENT` referenciava: os 207 packs ficaram ilegíveis e o módulo
+publicado não abria nenhum compêndio. Correção: reescrever todos os packs de digesto e verificar
+abrindo cada LevelDB (207/207). **Regra nova:** churn de `packs/` é commitado (`git add -A`
+primeiro); nunca se apagam arquivos não rastreados de pack antes do commit.
+
+## Estado final
+
+- **95 PUBLICADO**, 67 `SEM_CONTEUDO_T20`, 68 `LEGADO_MANUAL` — 230/230 em estado terminal.
+- 7.260 artefatos (1.465 do agente + 5.795 legado); loop micro e gate de tela (--all) aprovados.
+- Acervo legado medido em read-only (`scripts/audit-legado-loop.js`, `catalogo/legado-auditoria.json`):
+  1.950 conformes, 3.845 com dívida de contrato (efeitos fora do BaseEffect, imagem/token legado,
+  perícias incompletas). Dívida declarada, não silenciada.

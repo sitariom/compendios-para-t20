@@ -1,0 +1,222 @@
+{
+  "material_id": "PUB-ATLAS-DE-ARTON",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T06:32:02.627Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-atlas-de-arton:0Yo8A4wXwsRG5U3i",
+      "nome": "Atlas de Arton — p. 460–469",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-ATLAS-DE-ARTON\\playwright-evidencias\\JournalEntry_0Yo8A4wXwsRG5U3i.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 460",
+          "chars": 4631,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 461",
+          "chars": 4788,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 462",
+          "chars": 4286,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 463",
+          "chars": 2996,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 464",
+          "chars": 4869,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 465",
+          "chars": 3462,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 466",
+          "chars": 4092,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 467",
+          "chars": 3901,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 468",
+          "chars": 2321,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 469",
+          "chars": 5220,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-atlas-de-arton:1SGf0oSDNKsW5yx9",
+      "nome": "Atlas de Arton — p. 450–459",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-ATLAS-DE-ARTON\\playwright-evidencias\\JournalEntry_1SGf0oSDNKsW5yx9.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 450",
+          "chars": 4350,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 451",
+          "chars": 4879,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 452",
+          "chars": 4598,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 453",
+          "chars": 2205,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 454",
+          "chars": 5171,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 455",
+          "chars": 4437,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 456",
+          "chars": 2968,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 457",
+          "chars": 2795,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 458",
+          "chars": 4561,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 459",
+          "chars": 4373,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

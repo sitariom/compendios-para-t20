@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:44:36.885Z",
+  "executado_em": "2026-12-06T06:25:17.195Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,86 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0213:B3uacNG7dLgF5H0Q",
+      "id": "journalentry:db-0213:6qjJ39DpoPpGKFOq",
+      "nome": "ESPADA CAÓTICA — Dragão Brasil #213, p. 62–69",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_6qjJ39DpoPpGKFOq.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 62",
+          "chars": 1792,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 63",
+          "chars": 2878,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 64",
+          "chars": 975,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 65",
+          "chars": 2976,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 66",
+          "chars": 3000,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 67",
+          "chars": 3060,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 68",
+          "chars": 3160,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 69",
+          "chars": 1561,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0213:Bgx8pR0xpDh6iun7",
       "nome": "RESENHA — Dragão Brasil #213, p. 8–17",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_B3uacNG7dLgF5H0Q.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_Bgx8pR0xpDh6iun7.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -125,91 +200,6 @@
         {
           "nome": "p. 17",
           "chars": 1669,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0213:bkuaBSNJD0I1ErNA",
-      "nome": "SA'HI, — Dragão Brasil #213, p. 95–104",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_bkuaBSNJD0I1ErNA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 95",
-          "chars": 1541,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 96",
-          "chars": 1677,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 97",
-          "chars": 2321,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 98",
-          "chars": 1850,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 99",
-          "chars": 3462,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 100",
-          "chars": 1051,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 101",
-          "chars": 3180,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 102",
-          "chars": 2510,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 103",
-          "chars": 2789,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 104",
-          "chars": 503,
           "temFonte": true
         }
       ],

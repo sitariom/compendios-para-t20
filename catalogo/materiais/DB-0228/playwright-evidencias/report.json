@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:47:52.603Z",
+  "executado_em": "2026-12-06T06:27:46.283Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -1314,9 +1314,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela oficial de perigo complexo para a fuga dos Subterrâneos de Trebuck (Dragão Brasil #228). No início de cada rodada, role 1d6 para determinar o evento de desabamento. 1d6 1d6 5 5 5 &lt;strong&gt;5) Bloqueio:&lt;/strong&gt; 5) Bloqueio: Um desabamento vai bloquear o caminho! O personagem pode desistir desta rota e procurar outra (perde a ação nesta rodada, mas age normalmente a partir da próxi",
+          "texto": "Tabela oficial de perigo complexo para a fuga dos Subterrâneos de Trebuck (Dragão Brasil #228). No início de cada rodada, role 1d6 para determinar o evento de desabamento. 1d6 1d6 1 1 1 &lt;strong&gt;1-2) Destroços:&lt;/stron 1-2) Destroços: Destroços caem do teto. Cada personagem deve fazer um teste de Reflexos (CD 25) . Se falhar, sofre 4d6 pontos de dano de impacto (8d6 se falhar por 10 ou mais",
           "resultado": [
-            "<strong>5) Bloqueio:</strong>"
+            "<strong>1-2) Destroços:</stron"
           ]
         }
       },
@@ -1362,9 +1362,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de rolagem (1d17) para sortear encontros, missões ou patronos religiosos baseados nas organizações da Dragão Brasil #228. 1d17 1d17 13 13 13 &lt;strong&gt;Memorialistas (Tanna-T Memorialistas (Tanna-Toh): Escribas sagrados que preservam a história artoniana através da magia Memorizar Conhecimento.",
+          "texto": "Tabela de rolagem (1d17) para sortear encontros, missões ou patronos religiosos baseados nas organizações da Dragão Brasil #228. 1d17 1d17 12 12 12 &lt;strong&gt;Lança Silente (Arsenal Lança Silente (Arsenal / Keenn): Cavaleiros e generais devotos da guerra perpétua portadores da temida Arma Silente de adamante.",
           "resultado": [
-            "<strong>Memorialistas (Tanna-T"
+            "<strong>Lança Silente (Arsenal"
           ]
         }
       },

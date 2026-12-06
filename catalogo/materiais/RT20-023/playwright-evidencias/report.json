@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T05:00:56.021Z",
+  "executado_em": "2026-12-06T06:39:15.323Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -729,9 +729,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Quadro \"Encontros Aleatórios (1d6)\" da Cena 3 da Parte 3: Caça aos Puristas (p. 22). \"Cada teste de Sobrevivência, bem-sucedido ou não, resulta em um encontro aleatório (role 1d6 no quadro acima).\" (p. 22) Cinco entradas: a primeira abrange dois resultados (1-2). 1d6 1d6 2 2 2 1-2. Rastros Recentes Se chegaram a este encontro como resultado de um teste bem-sucedido, recebem +2 nos próximos testes ",
+          "texto": "Quadro \"Encontros Aleatórios (1d6)\" da Cena 3 da Parte 3: Caça aos Puristas (p. 22). \"Cada teste de Sobrevivência, bem-sucedido ou não, resulta em um encontro aleatório (role 1d6 no quadro acima).\" (p. 22) Cinco entradas: a primeira abrange dois resultados (1-2). 1d6 1d6 4 4 4 4. Espião Purista O espião tem a mesma ficha do espião purista visto na Parte 2, Cena 2: Emboscados. Notar o espião na mes",
           "resultado": [
-            "1-2. Rastros Recentes"
+            "4. Espião Purista"
           ]
         }
       },
@@ -777,9 +777,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Quadro \"Encontros Aleatórios (1d6)\" da Cena 2 da Parte 1: Jornada Suspeita (p. 6). \"Cada teste, bem-sucedido ou não, resulta em um encontro aleatório (role 1d6 no quadro). Se rolar um mesmo encontro duas vezes seguidas, role de novo ou escolha outro.\" (p. 6) Cada resultado traz as regras verbatim do encontro (p. 6–8). 1d6 1d6 6 6 6 6. Perigo: Medusa Misticismo (CD 20) diz que, quando alguém é petr",
+          "texto": "Quadro \"Encontros Aleatórios (1d6)\" da Cena 2 da Parte 1: Jornada Suspeita (p. 6). \"Cada teste, bem-sucedido ou não, resulta em um encontro aleatório (role 1d6 no quadro). Se rolar um mesmo encontro duas vezes seguidas, role de novo ou escolha outro.\" (p. 6) Cada resultado traz as regras verbatim do encontro (p. 6–8). 1d6 1d6 4 4 4 4. Ecos Lamentosos Um teste de Religião (CD 20) revela que a estát",
           "resultado": [
-            "6. Perigo: Medusa"
+            "4. Ecos Lamentosos"
           ]
         }
       },

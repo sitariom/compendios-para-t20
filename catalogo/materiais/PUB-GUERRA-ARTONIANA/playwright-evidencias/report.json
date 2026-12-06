@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:56:00.950Z",
+  "executado_em": "2026-12-06T06:34:50.863Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-guerra-artoniana:1s5LnS5smyhUk953",
-      "nome": "Guerra Artoniana — p. 19",
+      "id": "journalentry:pub-guerra-artoniana:0HkuFgCVLOVSvmtR",
+      "nome": "Guerra Artoniana — p. 369–378",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_1s5LnS5smyhUk953.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_0HkuFgCVLOVSvmtR.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,8 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 19",
-          "chars": 3687,
+          "nome": "p. 369",
+          "chars": 3022,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 370",
+          "chars": 3328,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 371",
+          "chars": 4265,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 372",
+          "chars": 4901,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 373",
+          "chars": 3398,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 374",
+          "chars": 3968,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 375",
+          "chars": 1242,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 376",
+          "chars": 4419,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 377",
+          "chars": 3828,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 378",
+          "chars": 4464,
           "temFonte": true
         }
       ],
@@ -89,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-guerra-artoniana:dFDxzqOS37wSrwF1",
-      "nome": "Guerra Artoniana — p. 116–123",
+      "id": "journalentry:pub-guerra-artoniana:4FjHhhK1SExCsc4I",
+      "nome": "PRÓLOGO — Guerra Artoniana, p. 157–166",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_dFDxzqOS37wSrwF1.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_4FjHhhK1SExCsc4I.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -118,43 +163,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 116",
-          "chars": 4130,
+          "nome": "p. 157",
+          "chars": 3981,
           "temFonte": true
         },
         {
-          "nome": "p. 117",
-          "chars": 4575,
+          "nome": "p. 158",
+          "chars": 4166,
           "temFonte": true
         },
         {
-          "nome": "p. 118",
-          "chars": 4941,
+          "nome": "p. 159",
+          "chars": 4334,
           "temFonte": true
         },
         {
-          "nome": "p. 119",
-          "chars": 4379,
+          "nome": "p. 160",
+          "chars": 4015,
           "temFonte": true
         },
         {
-          "nome": "p. 120",
-          "chars": 3596,
+          "nome": "p. 161",
+          "chars": 2981,
           "temFonte": true
         },
         {
-          "nome": "p. 121",
-          "chars": 2437,
+          "nome": "p. 162",
+          "chars": 563,
           "temFonte": true
         },
         {
-          "nome": "p. 122",
-          "chars": 4174,
+          "nome": "p. 163",
+          "chars": 4233,
           "temFonte": true
         },
         {
-          "nome": "p. 123",
-          "chars": 3195,
+          "nome": "p. 164",
+          "chars": 4803,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 165",
+          "chars": 4415,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 166",
+          "chars": 2922,
           "temFonte": true
         }
       ],

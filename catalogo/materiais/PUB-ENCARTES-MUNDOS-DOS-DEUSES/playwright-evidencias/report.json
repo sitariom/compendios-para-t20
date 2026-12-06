@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:54:06.648Z",
+  "executado_em": "2026-12-06T06:33:14.442Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -228,9 +228,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Determina aleatoriamente um dos 20 Mundos Divinos descritos em Encartes Mundos dos Deuses (1d20). 1d20 1d20 11 11 11 Serena (Marah) Serena — Mundo Divino de Marah: Campos eternamente floridos onde feridas se curam e armas falham, mas que esconde calabouços no palácio onde sentimentos violentos são pacificados em cânticos eternos.",
+          "texto": "Determina aleatoriamente um dos 20 Mundos Divinos descritos em Encartes Mundos dos Deuses (1d20). 1d20 1d20 1 1 1 Al-Gazara (Nimb) Al-Gazara — Mundo Divino de Nimb: Plano onde leis da física e do senso comum se invertem a cada instante: grama azul nos céus, gravata arquimaga, vila de tulipas teatrais e servos impossíveis que executam os desígnios insondáveis do Deus do Caos.",
           "resultado": [
-            "Serena (Marah)"
+            "Al-Gazara (Nimb)"
           ]
         }
       },

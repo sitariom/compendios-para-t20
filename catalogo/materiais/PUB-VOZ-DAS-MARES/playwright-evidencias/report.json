@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:58:21.528Z",
+  "executado_em": "2026-12-06T06:37:03.343Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -1196,9 +1196,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Role 1d6 a cada dois testes de Sobrevivência na travessia das ruínas da Velha Malpetrim (p. 9–11). 1d6 1d6 3 3 3 Capanga de Deenar 3. Capangas de Deenar (4x Capanga de Deenar)",
+          "texto": "Role 1d6 a cada dois testes de Sobrevivência na travessia das ruínas da Velha Malpetrim (p. 9–11). 1d6 1d6 4 4 4 4. O fantasma do Macaco Caolho (role Tabela 1-2: Eventos Estranhos) 4. O fantasma do Macaco Caolho (role Tabela 1-2: Eventos Estranhos)",
           "resultado": [
-            "Capanga de Deenar"
+            "4. O fantasma do Macaco Caolho (role Tabela 1-2: Eventos Estranhos)"
           ]
         }
       },
@@ -1244,9 +1244,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Auspícios do Macaco Caolho Empalhado para quem acreditar no presságio (1d6, p. 10). 1d6 1d6 2 2 2 T$ 1d6+1 desaparecem da bolsa do personagem. T$ 1d6+1 desaparecem da bolsa do personagem.",
+          "texto": "Auspícios do Macaco Caolho Empalhado para quem acreditar no presságio (1d6, p. 10). 1d6 1d6 5 5 5 Encontra 1d4 essências de mana e 1d6 bálsamos restauradores entre as ruínas. Encontra 1d4 essências de mana e 1d6 bálsamos restauradores entre as ruínas.",
           "resultado": [
-            "T$ 1d6+1 desaparecem da bolsa do personagem."
+            "Encontra 1d4 essências de mana e 1d6 bálsamos restauradores entre as ruínas."
           ]
         }
       },

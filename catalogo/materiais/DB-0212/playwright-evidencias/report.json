@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:44:30.054Z",
+  "executado_em": "2026-12-06T06:25:11.447Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0212:gfMkDm6MY0oTRbAB",
-      "nome": "MOTIM NA — Dragão Brasil #212, p. 50–59",
+      "id": "journalentry:db-0212:4lMTVOFelVRubCbg",
+      "nome": "Dragão Brasil #212 — p. 109–110",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0212\\playwright-evidencias\\JournalEntry_gfMkDm6MY0oTRbAB.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0212\\playwright-evidencias\\JournalEntry_4lMTVOFelVRubCbg.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,13 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 50",
-          "chars": 1819,
+          "nome": "p. 109",
+          "chars": 2159,
           "temFonte": true
         },
         {
-          "nome": "p. 51",
-          "chars": 2898,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 52",
-          "chars": 972,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 53",
-          "chars": 3037,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 54",
-          "chars": 1462,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 55",
-          "chars": 2606,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 56",
-          "chars": 1765,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 57",
-          "chars": 1615,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 58",
-          "chars": 1452,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 59",
-          "chars": 1944,
+          "nome": "p. 110",
+          "chars": 1630,
           "temFonte": true
         }
       ],
@@ -134,11 +94,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0212:HDwOsTAmRT2W5i3J",
-      "nome": "Dragão Brasil #212 — p. 71",
+      "id": "journalentry:db-0212:bro3ba59Ovc9bG0F",
+      "nome": "GUARDA-SANGUE — Dragão Brasil #212, p. 25–30",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0212\\playwright-evidencias\\JournalEntry_HDwOsTAmRT2W5i3J.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0212\\playwright-evidencias\\JournalEntry_bro3ba59Ovc9bG0F.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,8 +123,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 71",
-          "chars": 2472,
+          "nome": "p. 25",
+          "chars": 3088,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 936,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 2956,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 2953,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 2675,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 2866,
           "temFonte": true
         }
       ],

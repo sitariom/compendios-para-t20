@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:44:49.706Z",
+  "executado_em": "2026-12-06T06:25:27.713Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0215:1CFZW9oDzS3W3Qky",
-      "nome": "KITS DE — Dragão Brasil #215, p. 97–100",
+      "id": "journalentry:db-0215:2QNUBKxlt8McfWbb",
+      "nome": "DRAGAO — Dragão Brasil #215, p. 1–4",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0215\\playwright-evidencias\\JournalEntry_1CFZW9oDzS3W3Qky.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0215\\playwright-evidencias\\JournalEntry_2QNUBKxlt8McfWbb.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,23 +78,23 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 97",
-          "chars": 3068,
+          "nome": "p. 1",
+          "chars": 483,
           "temFonte": true
         },
         {
-          "nome": "p. 98",
-          "chars": 2823,
+          "nome": "p. 2",
+          "chars": 3621,
           "temFonte": true
         },
         {
-          "nome": "p. 99",
-          "chars": 3047,
+          "nome": "p. 3",
+          "chars": 1518,
           "temFonte": true
         },
         {
-          "nome": "p. 100",
-          "chars": 2450,
+          "nome": "p. 4",
+          "chars": 1025,
           "temFonte": true
         }
       ],
@@ -104,11 +104,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0215:3tvd6AnNQONPjpwy",
-      "nome": "Dragão Brasil #215 — p. 33–42",
+      "id": "journalentry:db-0215:73fCD1WwVhUwdzrR",
+      "nome": "Dragão Brasil #215 — p. 77–86",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0215\\playwright-evidencias\\JournalEntry_3tvd6AnNQONPjpwy.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0215\\playwright-evidencias\\JournalEntry_73fCD1WwVhUwdzrR.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -133,53 +133,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 33",
-          "chars": 2976,
+          "nome": "p. 77",
+          "chars": 2411,
           "temFonte": true
         },
         {
-          "nome": "p. 34",
-          "chars": 3366,
+          "nome": "p. 78",
+          "chars": 2352,
           "temFonte": true
         },
         {
-          "nome": "p. 35",
-          "chars": 3027,
+          "nome": "p. 79",
+          "chars": 3416,
           "temFonte": true
         },
         {
-          "nome": "p. 36",
-          "chars": 1622,
+          "nome": "p. 80",
+          "chars": 2848,
           "temFonte": true
         },
         {
-          "nome": "p. 37",
-          "chars": 2473,
+          "nome": "p. 81",
+          "chars": 3020,
           "temFonte": true
         },
         {
-          "nome": "p. 38",
-          "chars": 1780,
+          "nome": "p. 82",
+          "chars": 3333,
           "temFonte": true
         },
         {
-          "nome": "p. 39",
-          "chars": 1985,
+          "nome": "p. 83",
+          "chars": 2287,
           "temFonte": true
         },
         {
-          "nome": "p. 40",
-          "chars": 1166,
+          "nome": "p. 84",
+          "chars": 2997,
           "temFonte": true
         },
         {
-          "nome": "p. 41",
-          "chars": 1663,
+          "nome": "p. 85",
+          "chars": 3160,
           "temFonte": true
         },
         {
-          "nome": "p. 42",
-          "chars": 1618,
+          "nome": "p. 86",
+          "chars": 2327,
           "temFonte": true
         }
       ],

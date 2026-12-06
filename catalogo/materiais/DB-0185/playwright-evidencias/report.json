@@ -6,13 +6,24 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.15",
+    "moduleVersion": "2.7.16",
     "packsCount": 207,
     "packFoldersCount": 114
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T06:11:25.178Z",
-  "pregame_errors": [],
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T06:23:08.646Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -32,52 +43,100 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 0,
-    "reprovadas": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0185:0AFFIOmaeJzIVZBH",
-      "nome": "MENTE — Dragão Brasil #185, p. 44–47",
+      "id": "journalentry:db-0185:4veCGA9lwmq2HVB4",
+      "nome": "Dragão Brasil #185 — p. 11",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0185\\playwright-evidencias\\JournalEntry_0AFFIOmaeJzIVZBH.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0185-diarios.JournalEntry.0AFFIOmaeJzIVZBH",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0185\\playwright-evidencias\\JournalEntry_4veCGA9lwmq2HVB4.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": null,
+      "paginas": [
+        {
+          "nome": "p. 11",
+          "chars": 3031,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0185-diarios.JournalEntry.0AFFIOmaeJzIVZBH"
+      "deep_erro": null
     },
     {
-      "id": "journalentry:db-0185:8Q5IVVQrXGwV6xEa",
-      "nome": "A VOLTA DO HERÓI — Dragão Brasil #185, p. 36–42",
+      "id": "journalentry:db-0185:6M0Kytgw44xbBGGi",
+      "nome": "ND 11 — Dragão Brasil #185, p. 65–67",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0185\\playwright-evidencias\\JournalEntry_8Q5IVVQrXGwV6xEa.png",
-      "ok": false,
-      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0185-diarios.JournalEntry.8Q5IVVQrXGwV6xEa",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0185\\playwright-evidencias\\JournalEntry_6M0Kytgw44xbBGGi.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": null,
+      "paginas": [
+        {
+          "nome": "p. 65",
+          "chars": 334,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 66",
+          "chars": 2791,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 67",
+          "chars": 930,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0185-diarios.JournalEntry.8Q5IVVQrXGwV6xEa"
+      "deep_erro": null
     }
   ]
 }

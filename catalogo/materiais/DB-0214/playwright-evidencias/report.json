@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:44:43.553Z",
+  "executado_em": "2026-12-06T06:25:22.361Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0214:3eVWp6qvu6rv5Uwb",
-      "nome": "Dragão Brasil #214 — p. 93–100",
+      "id": "journalentry:db-0214:ahJmnIKDDPYar9xk",
+      "nome": "ENFRENTANDO O MEDO — Dragão Brasil #214, p. 25–31",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0214\\playwright-evidencias\\JournalEntry_3eVWp6qvu6rv5Uwb.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0214\\playwright-evidencias\\JournalEntry_ahJmnIKDDPYar9xk.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,43 +78,38 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 93",
-          "chars": 2141,
+          "nome": "p. 25",
+          "chars": 2848,
           "temFonte": true
         },
         {
-          "nome": "p. 94",
-          "chars": 2215,
+          "nome": "p. 26",
+          "chars": 2164,
           "temFonte": true
         },
         {
-          "nome": "p. 95",
-          "chars": 2235,
+          "nome": "p. 27",
+          "chars": 2359,
           "temFonte": true
         },
         {
-          "nome": "p. 96",
-          "chars": 2259,
+          "nome": "p. 28",
+          "chars": 2036,
           "temFonte": true
         },
         {
-          "nome": "p. 97",
-          "chars": 1919,
+          "nome": "p. 29",
+          "chars": 2787,
           "temFonte": true
         },
         {
-          "nome": "p. 98",
-          "chars": 1741,
+          "nome": "p. 30",
+          "chars": 1209,
           "temFonte": true
         },
         {
-          "nome": "p. 99",
-          "chars": 2107,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 100",
-          "chars": 1346,
+          "nome": "p. 31",
+          "chars": 1716,
           "temFonte": true
         }
       ],
@@ -124,11 +119,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0214:4PTEhGW0zlD8SzXP",
-      "nome": "A MONTANHA — Dragão Brasil #214, p. 73–80",
+      "id": "journalentry:db-0214:AtWWt79B3wZIaokK",
+      "nome": "DRAGAO — Dragão Brasil #214, p. 1–6",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0214\\playwright-evidencias\\JournalEntry_4PTEhGW0zlD8SzXP.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0214\\playwright-evidencias\\JournalEntry_AtWWt79B3wZIaokK.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -153,43 +148,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 73",
-          "chars": 2934,
+          "nome": "p. 1",
+          "chars": 447,
           "temFonte": true
         },
         {
-          "nome": "p. 74",
-          "chars": 3092,
+          "nome": "p. 2",
+          "chars": 2775,
           "temFonte": true
         },
         {
-          "nome": "p. 75",
-          "chars": 1951,
+          "nome": "p. 3",
+          "chars": 1536,
           "temFonte": true
         },
         {
-          "nome": "p. 76",
-          "chars": 1716,
+          "nome": "p. 4",
+          "chars": 1337,
           "temFonte": true
         },
         {
-          "nome": "p. 77",
-          "chars": 3365,
+          "nome": "p. 5",
+          "chars": 939,
           "temFonte": true
         },
         {
-          "nome": "p. 78",
-          "chars": 968,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 79",
-          "chars": 3180,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 80",
-          "chars": 2875,
+          "nome": "p. 6",
+          "chars": 1058,
           "temFonte": true
         }
       ],

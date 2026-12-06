@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.16",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T04:54:51.149Z",
+  "executado_em": "2026-12-06T06:33:50.961Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-ghanor-rpg:0dFiIDNnSGq8URqT",
-      "nome": "CRIAÇÃO DE PERSONAGEM — A Lenda de Ghanor RPG, p. 67–76",
+      "id": "journalentry:pub-ghanor-rpg:0QZlj7libLJWK2h3",
+      "nome": "CAPÍTULO TRÊS — A Lenda de Ghanor RPG, p. 124–131",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0dFiIDNnSGq8URqT.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0QZlj7libLJWK2h3.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,43 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 67",
-          "chars": 3627,
+          "nome": "p. 124",
+          "chars": 3899,
           "temFonte": true
         },
         {
-          "nome": "p. 68",
-          "chars": 4213,
+          "nome": "p. 125",
+          "chars": 1853,
           "temFonte": true
         },
         {
-          "nome": "p. 69",
-          "chars": 3065,
+          "nome": "p. 126",
+          "chars": 3198,
           "temFonte": true
         },
         {
-          "nome": "p. 70",
-          "chars": 4183,
+          "nome": "p. 127",
+          "chars": 3737,
           "temFonte": true
         },
         {
-          "nome": "p. 71",
-          "chars": 2008,
+          "nome": "p. 128",
+          "chars": 4682,
           "temFonte": true
         },
         {
-          "nome": "p. 72",
-          "chars": 4075,
+          "nome": "p. 129",
+          "chars": 3647,
           "temFonte": true
         },
         {
-          "nome": "p. 73",
-          "chars": 3932,
+          "nome": "p. 130",
+          "chars": 3548,
           "temFonte": true
         },
         {
-          "nome": "p. 74",
-          "chars": 3256,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 75",
-          "chars": 3273,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 76",
-          "chars": 4877,
+          "nome": "p. 131",
+          "chars": 3637,
           "temFonte": true
         }
       ],
@@ -134,11 +124,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-ghanor-rpg:0Ubdq1AzXRlDoK1R",
+      "id": "journalentry:pub-ghanor-rpg:0vrWdCcjIzipJg2V",
       "nome": "BESTIÁRIO DE GHANOR — A Lenda de Ghanor RPG, p. 253–262",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0Ubdq1AzXRlDoK1R.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0vrWdCcjIzipJg2V.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
