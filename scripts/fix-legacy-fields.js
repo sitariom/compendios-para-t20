@@ -104,7 +104,9 @@ async function processarPack(dir, opcoes) {
     if (!doc || typeof doc !== 'object') continue;
     let mudou = false;
     const marcas = [];
-    if (key.startsWith('!items!')) {
+    // Itens embutidos em atores vivem em `!actors.items!<ator>.<item>` — a primeira versão
+    // só olhava `!items!` e deixou passar armas de NPC (Alabarda, Garras…).
+    if (key.startsWith('!items!') || key.startsWith('!actors.items!')) {
       if (opcoes.dano && corrigirDano(doc)) {
         mudou = true;
         marcas.push('dano');

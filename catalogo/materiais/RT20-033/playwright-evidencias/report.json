@@ -2,41 +2,17 @@
   "material_id": "RT20-033",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.4.3",
-    "confirmedDialog": false,
-    "versionAfter": "2.5.0",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.5.0",
-    "packsCount": 108,
-    "packFoldersCount": 32
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-30T19:27:28.534Z",
+  "executado_em": "2026-12-06T02:14:46.628Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -52,6 +28,37 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 5,
+    "atores_aprovados": 5,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:hazard",
+      "Actor:npc",
+      "Item:magia",
+      "Item:poder",
+      "JournalEntry:doc",
+      "Macro:script",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:hazard": 3,
+      "Actor:npc": 2,
+      "JournalEntry:doc": 1,
+      "Macro:script": 1,
+      "RollTable:doc": 1,
+      "Item:poder": 2,
+      "Item:magia": 4
+    },
+    "total_amostras": 14,
+    "aprovadas": 14,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
   "checks": [
     {
       "id": "actor:rt20-033:fld33BatalhasHis",
@@ -62,8 +69,34 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:rt20-033:fld33CartorioCom",
@@ -74,32 +107,36 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-033:fld33KluncBarbar",
-      "nome": "Klunc, o Bárbaro",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33KluncBarbar.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-033:fld33ProboPatrul",
-      "nome": "Probo",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33ProboPatrul.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [
+          "attributes.nd"
+        ],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:rt20-033:fld33RuinaLembra",
@@ -110,32 +147,464 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "actor:rt20-033:fld33SelvaDePedr",
-      "nome": "Selva de Pedra (Perigo Complexo ND 13)",
+      "id": "actor:rt20-033:fld33KluncBarbar",
+      "nome": "Klunc, o Bárbaro",
       "tipo": "Actor",
-      "subtipo": "hazard",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33SelvaDePedr.png",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33KluncBarbar.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Klunc não gosta de livro! Livro sabor ruim!\"— Klunc, o Bárbaro",
+          "corpo": "\"Klunc não gosta de livro! Livro sabor ruim!\"",
+          "autor": "— Klunc, o Bárbaro"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Encontrei Klunc na ala de conflitos da Biblioteca dos Planos, arengando com uma estante e tentando quebrar a arma mais perigosa que visse pela frente. Ele não guarda tesouro e, quando cai, vira névoa e volta para o livro de onde saiu, o que ofende a conclusão de qualquer repórter. Tanna-Toh me explicou que o passado não muda. Klunc, ao que parece, também não.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Encontrei Klunc na ala de conflitos da Biblioteca dos Planos, arengando com uma estante e tentando quebrar a arma mais perigosa que visse pela frente. Ele não guarda tesouro e, quando cai, vira névoa e volta para o livro de onde saiu, o que ofende a conclusão de qualquer repórter. Tanna-Toh me explicou que o passado não muda. Klunc, ao que parece, também não.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33KluncBarbar_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Machado de guerra energético",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Machado de guerra energético",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Klunc mais Klunc",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Klunc mais Klunc",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "actor:rt20-033:fld33TomosInfini",
-      "nome": "Tomos Infinitos (Perigo Complexo ND 13)",
+      "id": "actor:rt20-033:fld33ProboPatrul",
+      "nome": "Probo",
       "tipo": "Actor",
-      "subtipo": "hazard",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33TomosInfini.png",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33ProboPatrul.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"A cidade não erra. Quando algo não se encaixa, não é a ordem que falha, é o elemento.\"— Probo",
+          "corpo": "\"A cidade não erra. Quando algo não se encaixa, não é a ordem que falha, é o elemento.\"",
+          "autor": "— Probo"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"A Patrulha da Ordem Registrada em Terápolis não grita nem corre: caminha em passos iguais, com runas se acendendo na pedra clara como linha de formulário. Probo me explicou que a cidade não erra e que o elemento é que não se encaixa. Escrevi a reportagem sem uma vírgula fora do lugar. Nunca me senti tão avaliado.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"A Patrulha da Ordem Registrada em Terápolis não grita nem corre: caminha em passos iguais, com runas se acendendo na pedra clara como linha de formulário. Probo me explicou que a cidade não erra e que o elemento é que não se encaixa. Escrevi a reportagem sem uma vírgula fora do lugar. Nunca me senti tão avaliado.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33ProboPatrul_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "detalhes.role",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 1,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Espada bastarda sagrada",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Espada bastarda sagrada",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Disfarce Ilusório",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Dissipar Magia",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Imobilizar",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Silêncio",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "journalentry:rt20-033:fld33DiarioVisit",
@@ -146,20 +615,66 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "rolltable:rt20-033:fld33TabVisaoTom",
-      "nome": "Visões do Tomo da Memória (Edição 33)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\RollTable_fld33TabVisaoTom.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "1. Introdução",
+          "chars": 2777,
+          "temFonte": false
+        },
+        {
+          "nome": "2. Parte 1 — O Portal Guardado",
+          "chars": 3511,
+          "temFonte": false
+        },
+        {
+          "nome": "3. Parte 2 — Cidade sem Fim",
+          "chars": 1659,
+          "temFonte": false
+        },
+        {
+          "nome": "4. Parte 3 — A Biblioteca dos Planos",
+          "chars": 2555,
+          "temFonte": false
+        },
+        {
+          "nome": "5. Parte 4 — História Viva",
+          "chars": 1912,
+          "temFonte": false
+        },
+        {
+          "nome": "6. Tomo da Memória e Conclusão",
+          "chars": 1614,
+          "temFonte": false
+        },
+        {
+          "nome": "7. NPCs e Criaturas",
+          "chars": 1607,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "macro:rt20-033:fld33MacroVisita",
@@ -170,8 +685,83 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 12,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": {
+        "executada": true,
+        "erro": null,
+        "dialogo": "Visita à Memória — Perigos & Visões (Edição 33) A Ruína que Lembra — Sucessos: 0/4 [ ] [ ] [ ] [ ] · Falhas: 0/3 [ ] [ ] [ ] Perigo: A Ruína que Lembra (4 x 3)Selva de Pedra (5 x 3)Tomos Infinitos (5 x 3)Batalhas Históricas (4 x 3)A Ruína que Lembra: cada teste exige também Vontade CD 28; Religião CD 30 vale dois sucessos. Selva de Pedra e Tomos Infinitos usam 5 x 3; Batalhas Históricas, 4 x 3. + ",
+        "notificacoes": []
+      },
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:rt20-033:fld33TabVisaoTom",
+      "nome": "Visões do Tomo da Memória (Edição 33)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\RollTable_fld33TabVisaoTom.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Cada personagem testemunha brevemente uma cena (role 1d6) e faz um teste. Em caso de sucesso, adquire aprendizado valioso e conquista uma vantagem mecânica na próxima aventura (p. 19–20). Atenção: o resultado 6 tem CD 30 ; os demais, CD 28. 1d6 1d6 4 4 4 Aliança do Caos A cena irrompe em movimento incessante. Florestas esmagadas por marchas, ruínas humanas reinventadas da noite para o dia, torres ",
+          "resultado": [
+            "Aliança do Caos"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "9datoVGzI4P4y4pv",
@@ -182,8 +772,64 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 26,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Klunc mais Klunc",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Klunc mais Klunc",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "HKMpN9sWOaQsTtSO",
@@ -194,8 +840,56 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "rolls"
+        ],
+        "comparados": 17,
+        "ignorados": 0,
+        "na_tela": 17,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Ler seus Direitos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "JMzw4yWBH41CwW4W",
@@ -206,8 +900,63 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Dissipar Magia",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "RmiDUP8MaXschcFa",
@@ -218,8 +967,62 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 22,
+        "ignorados": 0,
+        "na_tela": 22,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Disfarce Ilusório",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "S2yTV2yGr8wtBp4y",
@@ -230,8 +1033,63 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Silêncio",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "ulVVgZ0sBN9KCm4Y",
@@ -242,8 +1100,62 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 22,
+        "ignorados": 0,
+        "na_tela": 22,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Imobilizar",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

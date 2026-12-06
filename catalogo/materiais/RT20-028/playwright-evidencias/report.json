@@ -2,41 +2,17 @@
   "material_id": "RT20-028",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.0.0",
-    "confirmedDialog": false,
-    "versionAfter": "2.0.1",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.0.1",
-    "packsCount": 58,
-    "packFoldersCount": 20
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-28T02:25:56.674Z",
+  "executado_em": "2026-12-06T02:07:34.687Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -52,19 +28,40 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
-  "checks": [
-    {
-      "id": "actor:rt20-028:fld28LiriavelQui",
-      "nome": "Liriavel, Forma de Quimera",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Actor_fld28LiriavelQui.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+  "biography_summary": {
+    "atores_verificados": 3,
+    "atores_aprovados": 3,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:hazard",
+      "Actor:npc",
+      "Item:equipamento",
+      "Item:magia",
+      "Item:poder",
+      "JournalEntry:doc",
+      "Macro:script",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:hazard": 1,
+      "Actor:npc": 2,
+      "Item:equipamento": 3,
+      "Item:poder": 5,
+      "JournalEntry:doc": 1,
+      "Macro:script": 1,
+      "RollTable:doc": 3,
+      "Item:magia": 4
     },
+    "total_amostras": 20,
+    "aprovadas": 20,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
     {
       "id": "actor:rt20-028:fld28PerigoTempl",
       "nome": "Templo do Saber em Mutação (Edição 28)",
@@ -74,8 +71,282 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:rt20-028:fld28LiriavelQui",
+      "nome": "Liriavel, Forma de Quimera",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Actor_fld28LiriavelQui.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Relaxem, calouros: é recepção, não execução. Se sair fumaça demais, é porque eu gostei de vocês.\"— Liriavel, Forma de Quimera",
+          "corpo": "\"Relaxem, calouros: é recepção, não execução. Se sair fumaça demais, é porque eu gostei de vocês.\"",
+          "autor": "— Liriavel, Forma de Quimera"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Achei que íamos virar churrasco de quimera no primeiro segundo dentro da Academia! Três cabeças rugindo, fogo pra todo lado... e de repente a fera virou uma fadinha minúscula rindo do nosso susto! Magos são completamente malucos! Liriavel Cintilara me garantiu: ‘Se não brilha, eu brilho por você!’\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Achei que íamos virar churrasco de quimera no primeiro segundo dentro da Academia! Três cabeças rugindo, fogo pra todo lado... e de repente a fera virou uma fadinha minúscula rindo do nosso susto! Magos são completamente malucos! Liriavel Cintilara me garantiu: ‘Se não brilha, eu brilho por você!’\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Actor_fld28LiriavelQui_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Duas Mordidas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Duas Mordidas",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Marrada",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Marrada",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Duas Garras",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Duas Garras",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Cabeça de Bode",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Cabeça de Bode",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Cabeça de Dragão",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Cabeça de Dragão",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:rt20-028:fld28RashidFullg",
@@ -86,20 +357,234 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "journalentry:rt20-028:fld28DiarioAcoAr",
-      "nome": "Fúlgor dos Deuses — Edição 28: Aço e Arcano",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\JournalEntry_fld28DiarioAcoAr.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Eu preciso consertar. Tudo deve ficar perfeito.\"— Rashid, Fullgori",
+          "corpo": "\"Eu preciso consertar. Tudo deve ficar perfeito.\"",
+          "autor": "— Rashid, Fullgori"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O próprio construtor da Academia Arcana rachou de alto a baixo com veias de ouro líquido! Ele atravessava paredes como se fossem água, erguia pilares do nada e jorrava ácido enquanto pedia perdão à própria Wynna!\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O próprio construtor da Academia Arcana rachou de alto a baixo com veias de ouro líquido! Ele atravessava paredes como se fossem água, erguia pilares do nada e jorrava ácido enquanto pedia perdão à própria Wynna!\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Actor_fld28RashidFullg_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 733,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "pericias.ofic_arquiteto.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 98,
+        "ignorados": 0,
+        "na_tela": 98,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Pancada",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Pancada",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Amarras Etéreas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Amarras Etéreas",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Controlar Terra",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Dissipar Magia",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Jato Corrosivo",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Jato Corrosivo",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:rt20-028:fld28ChavePortaA",
@@ -110,20 +595,171 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 13,
+        "ignorados": 0,
+        "na_tela": 13,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "macro:rt20-028:fld28MacroUrgenc",
-      "nome": "Rastreador de Urgência & Eventos do Campus (Edição 28)",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Macro_fld28MacroUrgenc.png",
+      "id": "item:rt20-028:fld28GemaWynnaAA",
+      "nome": "Gema do Renascimento de Rashid (Bênção de Wynna)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_fld28GemaWynnaAA.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:rt20-028:fld28MatricForjA",
+      "nome": "Matrícula Forjada da Academia Arcana",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_fld28MatricForjA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 13,
+        "ignorados": 0,
+        "na_tela": 13,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:rt20-028:fld28DesejoWynna",
@@ -134,8 +770,325 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Desejo de Wynna",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:rt20-028:fld28ParcAcadAAA",
+      "nome": "Parceiro: Suporte Arcano da Academia (Vladislav Tpish)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_fld28ParcAcadAAA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Parceiro: Suporte Arcano da Academia (Vladislav Tpish)",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Suporte Arcano da Academia (+2 CD e +2d8 Dano Mágico)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:rt20-028:fld28ParcLiriavA",
+      "nome": "Parceiro: Liriavel Cintilara",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_fld28ParcLiriavA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Parceiro: Liriavel Cintilara",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Parceira Ajudante Mestre (+4 Conh/Dipl/Mist)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-028:fld28DiarioAcoAr",
+      "nome": "Fúlgor dos Deuses — Edição 28: Aço e Arcano",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\JournalEntry_fld28DiarioAcoAr.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "Apresentação & Sinopse: Aço e Arcano",
+          "chars": 970,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 1: Portões e Disfarces",
+          "chars": 829,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 2: A Fada e o Gênio",
+          "chars": 847,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 3: A Decisão do Reitor",
+          "chars": 940,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 4: Rashid de Wynna",
+          "chars": 971,
+          "temFonte": false
+        },
+        {
+          "nome": "Regras Especiais: Contador de Urgência & Salvaguardas",
+          "chars": 766,
+          "temFonte": false
+        },
+        {
+          "nome": "Bestiário & NPCs da Edição 28",
+          "chars": 463,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "macro:rt20-028:fld28MacroUrgenc",
+      "nome": "Rastreador de Urgência & Eventos do Campus (Edição 28)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Macro_fld28MacroUrgenc.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 12,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": {
+        "executada": true,
+        "erro": null,
+        "dialogo": "Edição 28 — Contador de Urgência & Ruas que Respiram Urgência Atual: +0 na CD Falhas aumentam a Urgência; um 20 natural em testes de risco reduz em 1. Urgência +120 Natural (-1)Rolar Evento (1d6)",
+        "notificacoes": []
+      },
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "rolltable:rt20-028:fld28TabFrasesRa",
@@ -146,8 +1099,548 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 10,
+        "sorteados": 10,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Falas de Rashid durante o primeiro confronto na Casa de Thanatus. 1d10 1d10 9 9 9 Destruam-me \"Destruam-me… antes que eu reconstrua vocês…\"",
+          "resultado": [
+            "Destruam-me"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:rt20-028:fld28TabFrasesTe",
+      "nome": "Frases de Combate no Templo do Saber (Edição 28)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\RollTable_fld28TabFrasesTe.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 8,
+        "sorteados": 8,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Súplicas e declarações de Rashid durante a batalha final no Templo do Saber. 1d8 1d8 3 3 3 Perdoe-me \"Wynna… perdoe-me…\"",
+          "resultado": [
+            "Perdoe-me"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:rt20-028:fld28TabRuasResp",
+      "nome": "Ruas que Respiram — Eventos Aleatórios (Edição 28)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\RollTable_fld28TabRuasResp.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de eventos aleatórios rolada após cada teste do desafio Ruas que Respiram na Academia Arcana. 1d6 1d6 2 2 2 Escada Crescente Uma escada espirala para cima sem aviso. Todos devem passar em um teste de Acrobacia CD 18 para não cair; falha = atraso, Urgência +1.",
+          "resultado": [
+            "Escada Crescente"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "0EdDlf86UrJ3xyyl",
+      "nome": "Cabeça de Dragão (Liriavel, Forma de Quimera)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_0EdDlf86UrJ3xyyl.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "efeito"
+        ],
+        "comparados": 16,
+        "ignorados": 0,
+        "na_tela": 21,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Cabeça de Dragão",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Cabeça de Dragão",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "20cTaWJHIjKL6y10",
+      "nome": "Dissipar Magia (Rashid, Fullgori)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_20cTaWJHIjKL6y10.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Dissipar Magia",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "7H9kgCfNfMMlt5ET",
+      "nome": "Teofagia (Rashid, Fullgori)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_7H9kgCfNfMMlt5ET.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Teofagia",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "Par6e6juqHuog77V",
+      "nome": "Controlar Terra (Rashid, Fullgori)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_Par6e6juqHuog77V.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Controlar Terra",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "lUlVlNbBIpeSl07c",
+      "nome": "Jato Corrosivo (Rashid, Fullgori)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_lUlVlNbBIpeSl07c.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "efeito",
+          "equipado2.type"
+        ],
+        "comparados": 22,
+        "ignorados": 0,
+        "na_tela": 27,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Jato Corrosivo",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Jato Corrosivo",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "q6nyK2WEO0WlGKnx",
+      "nome": "Amarras Etéreas (Rashid, Fullgori)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-028\\playwright-evidencias\\Item_q6nyK2WEO0WlGKnx.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "area",
+          "efeito",
+          "equipado2.type"
+        ],
+        "comparados": 22,
+        "ignorados": 0,
+        "na_tela": 27,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Amarras Etéreas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Amarras Etéreas",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

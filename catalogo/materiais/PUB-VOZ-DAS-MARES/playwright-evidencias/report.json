@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.0",
-    "packsCount": 136,
-    "packFoldersCount": 39
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-05T06:39:08.392Z",
+  "executado_em": "2026-12-06T01:59:22.241Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,12 +29,81 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 9,
-    "atores_aprovados": 9,
+    "atores_verificados": 4,
+    "atores_aprovados": 4,
     "atores_reprovados": 0,
     "falhas": []
   },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:hazard",
+      "Actor:npc",
+      "Item:arma",
+      "Item:consumivel",
+      "Item:equipamento",
+      "Item:poder",
+      "Item:tesouro",
+      "JournalEntry:doc",
+      "Macro:script",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:hazard": 1,
+      "Actor:npc": 3,
+      "Item:arma": 3,
+      "Item:consumivel": 3,
+      "Item:equipamento": 3,
+      "Item:tesouro": 2,
+      "JournalEntry:doc": 1,
+      "Macro:script": 1,
+      "RollTable:doc": 3,
+      "Item:poder": 3
+    },
+    "total_amostras": 23,
+    "aprovadas": 23,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
   "checks": [
+    {
+      "id": "actor:pub-voz-das-mares:pubVozMangueND01",
+      "nome": "Sala de Mangue (Perigo Complexo ND 1)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_pubVozMangueND01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
     {
       "id": "actor:pub-voz-das-mares:2BmrArallXxZUgPR",
       "nome": "Minotauro Agiota",
@@ -47,6 +116,7 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": {
         "ok": true,
         "falhas": [],
@@ -65,10 +135,179 @@
         "aba": {
           "ativada": "journal",
           "visivel": "journal",
-          "original": "statblock"
+          "original": "effects"
         }
       },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_2BmrArallXxZUgPR_biografia.png"
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_2BmrArallXxZUgPR_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Socão",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Socão",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Chifres",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Chifres",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:pub-voz-das-mares:4G73juhBKoLBCKaD",
@@ -82,6 +321,7 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": {
         "ok": true,
         "falhas": [],
@@ -100,115 +340,179 @@
         "aba": {
           "ativada": "journal",
           "visivel": "journal",
-          "original": "statblock"
+          "original": "effects"
         }
       },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_4G73juhBKoLBCKaD_biografia.png"
-    },
-    {
-      "id": "actor:pub-voz-das-mares:NwYa6TWEc2vbjkZs",
-      "nome": "Canceronte Filhote",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_NwYa6TWEc2vbjkZs.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Filhote, sim. Só que a maré me obedece e você está no meu costão.\"— Canceronte Filhote",
-          "corpo": "\"Filhote, sim. Só que a maré me obedece e você está no meu costão.\"",
-          "autor": "— Canceronte Filhote"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Pescadores me levaram até um costão rochoso onde um caranguejo do tamanho de um portão se achava em casa. Casco azulado brilhando igual armadura, força destrutiva e nenhum senso de humor, mesmo sendo filhote. Apurei que a mãe não apareceu, e isso é a melhor notícia do dia.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Pescadores me levaram até um costão rochoso onde um caranguejo do tamanho de um portão se achava em casa. Casco azulado brilhando igual armadura, força destrutiva e nenhum senso de humor, mesmo sendo filhote. Apurei que a mãe não apareceu, e isso é a melhor notícia do dia.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "statblock"
-        }
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_4G73juhBKoLBCKaD_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
       },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_NwYa6TWEc2vbjkZs_biografia.png"
-    },
-    {
-      "id": "actor:pub-voz-das-mares:Og81NruQOj2Z0Huo",
-      "nome": "Seguidor de Nerites",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_Og81NruQOj2Z0Huo.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"A Voz das Marés fala baixo, então eu falo alto por ela. Dê um passo atrás e ninguém se machuca.\"— Seguidor de Nerites",
-          "corpo": "\"A Voz das Marés fala baixo, então eu falo alto por ela. Dê um passo atrás e ninguém se machuca.\"",
-          "autor": "— Seguidor de Nerites"
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
         },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Apuramos que a congregação da Velha Malpetrim tem guarda própria: elfos-do-mar de roupa simples, símbolo de Oceano no peito e lança na mão. Eles não cobram entrada, mas não deixam ninguém chegar perto da Voz das Marés sem a permissão de Nerites. Tentei explicar que era imprensa. A lança não entendeu.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Apuramos que a congregação da Velha Malpetrim tem guarda própria: elfos-do-mar de roupa simples, símbolo de Oceano no peito e lança na mão. Eles não cobram entrada, mas não deixam ninguém chegar perto da Voz das Marés sem a permissão de Nerites. Tentei explicar que era imprensa. A lança não entendeu.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        {
+          "alvo": "ataque arma:Garra",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Garra",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
         },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "statblock"
+        {
+          "alvo": "ataque arma:Mordida",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Mordida",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
         }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_Og81NruQOj2Z0Huo_biografia.png"
-    },
-    {
-      "id": "actor:pub-voz-das-mares:ZLEu4zaPuBFhLFj7",
-      "nome": "Nerites",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ZLEu4zaPuBFhLFj7.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Oceano sumiu, mas o mar continua batendo na porta. Eu ainda escuto, e é por isso que eu fico.\"— Nerites",
-          "corpo": "\"Oceano sumiu, mas o mar continua batendo na porta. Eu ainda escuto, e é por isso que eu fico.\"",
-          "autor": "— Nerites"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Nerites me recebeu no templo improvisado nas ruínas da Velha Malpetrim, de gibão de escamas e tridente apoiado na parede. Ela conta que seguiu um chamado vago até achar a Voz das Marés e tomou o achado como sinal, juntando outros elfos-do-mar em volta. Não duvidei. Fé de quem escuta o mar é argumento difícil de rebater.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Nerites me recebeu no templo improvisado nas ruínas da Velha Malpetrim, de gibão de escamas e tridente apoiado na parede. Ela conta que seguiu um chamado vago até achar a Voz das Marés e tomou o achado como sinal, juntando outros elfos-do-mar em volta. Não duvidei. Fé de quem escuta o mar é argumento difícil de rebater.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "statblock"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ZLEu4zaPuBFhLFj7_biografia.png"
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:pub-voz-das-mares:ibK1Kdj9vZTj7q9N",
@@ -222,6 +526,7 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": {
         "ok": true,
         "falhas": [],
@@ -240,99 +545,177 @@
         "aba": {
           "ativada": "journal",
           "visivel": "journal",
-          "original": "statblock"
+          "original": "effects"
         }
       },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ibK1Kdj9vZTj7q9N_biografia.png"
-    },
-    {
-      "id": "actor:pub-voz-das-mares:pubVozMangueND01",
-      "nome": "Sala de Mangue (Perigo Complexo ND 1)",
-      "tipo": "Actor",
-      "subtipo": "hazard",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_pubVozMangueND01.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": {
-        "ok": true,
-        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
-        "falhas": []
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_ibK1Kdj9vZTj7q9N_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
       },
-      "biography_screenshot": null
-    },
-    {
-      "id": "actor:pub-voz-das-mares:vSx6ZihEZ6Aw8OT8",
-      "nome": "Gali-Gali",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_vSx6ZihEZ6Aw8OT8.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Você vai comer isso? Vai? Posso segurar enquanto você pensa.\"— Gali-Gali",
-          "corpo": "\"Você vai comer isso? Vai? Posso segurar enquanto você pensa.\"",
-          "autor": "— Gali-Gali"
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
         },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Um bicho do tamanho de um ganso me encarou no beco com olhos ansiosos e gula honesta na face. Onívoro até o osso, ele come quase tudo e sobrevive onde a cidade esquece de varrer. Apurei que é praga, mas praga educada: espera você piscar. Não pisque.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Um bicho do tamanho de um ganso me encarou no beco com olhos ansiosos e gula honesta na face. Onívoro até o osso, ele come quase tudo e sobrevive onde a cidade esquece de varrer. Apurei que é praga, mas praga educada: espera você piscar. Não pisque.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        {
+          "alvo": "ataque arma:Lança",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Lança",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
         },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "statblock"
+        {
+          "alvo": "ataque arma:Funda",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Funda",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
         }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_vSx6ZihEZ6Aw8OT8_biografia.png"
-    },
-    {
-      "id": "actor:pub-voz-das-mares:wcLwUURAQA1o8akm",
-      "nome": "Capanga de Deenar",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_wcLwUURAQA1o8akm.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Aqui não tem conversa, tem cobrança. Fala logo o que você deve e economiza o meu braço.\"— Capanga de Deenar",
-          "corpo": "\"Aqui não tem conversa, tem cobrança. Fala logo o que você deve e economiza o meu braço.\"",
-          "autor": "— Capanga de Deenar"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Um estivador de Nova Malpetrim me indicou o músculo do agiota Deenar antes que eu perguntasse: roupa de superfície, trejeito de cais e lança sempre à mão. Ele cobra dívida e mantém a ordem nos negócios do chefe, o que na prática é a mesma frase dita duas vezes. Paguei minha conta da taverna na hora, por educação.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Um estivador de Nova Malpetrim me indicou o músculo do agiota Deenar antes que eu perguntasse: roupa de superfície, trejeito de cais e lança sempre à mão. Ele cobra dívida e mantém a ordem nos negócios do chefe, o que na prática é a mesma frase dita duas vezes. Paguei minha conta da taverna na hora, por educação.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "statblock"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Actor_wcLwUURAQA1o8akm_biografia.png"
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:pub-voz-das-mares:pubVozEspadaCert",
@@ -346,8 +729,215 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 43,
+        "faltando": [],
+        "total_folhas": 48,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "equipado2.type"
+        ],
+        "comparados": 21,
+        "ignorados": 1,
+        "na_tela": 42,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item arma:Espada Longa Certeira",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Espada Longa Certeira",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozEspadaLong",
+      "nome": "Espada Longa",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozEspadaLong.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 43,
+        "faltando": [],
+        "total_folhas": 48,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "equipado2.type"
+        ],
+        "comparados": 21,
+        "ignorados": 1,
+        "na_tela": 42,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item arma:Espada Longa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Espada Longa",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozLancaCerte",
+      "nome": "Lança Certeira",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozLancaCerte.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 43,
+        "faltando": [],
+        "total_folhas": 48,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "equipado2.type"
+        ],
+        "comparados": 21,
+        "ignorados": 0,
+        "na_tela": 42,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item arma:Lança Certeira",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Lança Certeira",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:pub-voz-das-mares:pubVozBalsamo001",
@@ -361,23 +951,231 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 40,
+        "faltando": [],
+        "total_folhas": 52,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "subtipo"
+        ],
+        "comparados": 25,
+        "ignorados": 1,
+        "na_tela": 30,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item consumivel:Bálsamo Restaurador",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de consumivel: Bálsamo Restaurador",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "journalentry:pub-voz-das-mares:pubVozDiarioMain",
-      "nome": "A Voz das Marés — Aventura Completa (Kit Introdutório)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\JournalEntry_pubVozDiarioMain.png",
+      "id": "item:pub-voz-das-mares:pubVozEssenciaM1",
+      "nome": "Essência de Mana (A Voz das Marés)",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozEssenciaM1.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 40,
+        "faltando": [],
+        "total_folhas": 52,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "subtipo"
+        ],
+        "comparados": 25,
+        "ignorados": 1,
+        "na_tela": 30,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item consumivel:Essência de Mana (A Voz das Marés)",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de consumivel: Essência de Mana (A Voz das Marés)",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozOleoBalei1",
+      "nome": "Óleo de Baleia",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozOleoBalei1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 40,
+        "faltando": [],
+        "total_folhas": 52,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls",
+          "subtipo"
+        ],
+        "comparados": 25,
+        "ignorados": 1,
+        "na_tela": 25,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item consumivel:Óleo de Baleia",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:pub-voz-das-mares:pubVozColarOceno",
@@ -391,38 +1189,167 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "macro:pub-voz-das-mares:pubVozMacroTrack",
-      "nome": "Rastreador: Teste Estendido, Sala de Mangue & Ar Molhado (A Voz das Marés)",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Macro_pubVozMacroTrack.png",
+      "id": "item:pub-voz-das-mares:pubVozCotaMalha1",
+      "nome": "Cota de Malha",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozCotaMalha1.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 15,
+        "ignorados": 0,
+        "na_tela": 15,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "rolltable:pub-voz-das-mares:pubVozTab11Encon",
-      "nome": "Tabela 1-1: Encontros no Caminho (A Voz das Marés)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\RollTable_pubVozTab11Encon.png",
+      "id": "item:pub-voz-das-mares:pubVozCouraca001",
+      "nome": "Couraça",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozCouraca001.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 15,
+        "ignorados": 0,
+        "na_tela": 15,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:pub-voz-das-mares:pubVozBraceletO1",
@@ -436,8 +1363,355 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 37,
+        "faltando": [],
+        "total_folhas": 42,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 8,
+        "ignorados": 0,
+        "na_tela": 8,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-voz-das-mares:pubVozPerolaNeg1",
+      "nome": "Pérola Negra (Nerites)",
+      "tipo": "Item",
+      "subtipo": "tesouro",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_pubVozPerolaNeg1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 37,
+        "faltando": [],
+        "total_folhas": 42,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 8,
+        "ignorados": 0,
+        "na_tela": 8,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-voz-das-mares:pubVozDiarioMain",
+      "nome": "A Voz das Marés — Aventura Completa (Kit Introdutório)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\JournalEntry_pubVozDiarioMain.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "1. Introdução & Resumo da Aventura",
+          "chars": 524,
+          "temFonte": false
+        },
+        {
+          "nome": "2. Parte 1: Ardidos como Pimenta & Cenas 1–2",
+          "chars": 537,
+          "temFonte": false
+        },
+        {
+          "nome": "3. Parte 1: Cena 3 — Velha Malpetrim & Ar Molhado",
+          "chars": 717,
+          "temFonte": false
+        },
+        {
+          "nome": "4. Parte 2: Áreas 1 a 3 (Mansão Azul)",
+          "chars": 494,
+          "temFonte": false
+        },
+        {
+          "nome": "5. Parte 2: Áreas 4 a 6 & Confronto Final",
+          "chars": 621,
+          "temFonte": false
+        },
+        {
+          "nome": "6. Epílogo, Negociação & Ganchos",
+          "chars": 376,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "macro:pub-voz-das-mares:pubVozMacroTrack",
+      "nome": "Rastreador: Teste Estendido, Sala de Mangue & Ar Molhado (A Voz das Marés)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Macro_pubVozMacroTrack.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 12,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": {
+        "executada": true,
+        "erro": null,
+        "dialogo": "Rastreador — A Voz das Marés A Voz das Marés — Rastreador de Aventura Sobrevivência nas Ruínas (CD 15, meta 5/3): 0 sucessos / 0 falhas Sala de Mangue ND 1 (meta 3/4): 0 sucessos / 0 falhas Ar Molhado: –2 ataque, –5 Percepção, magias de fogo falham (gastam PM). Óleo de Baleia remove penalidades de combate na cena. +1 Sucesso Ruínas+1 Falha Ruínas+1 Sucesso Mangue+1 Falha MangueEnguias (1d6 Elétric",
+        "notificacoes": []
+      },
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-voz-das-mares:pubVozTab11Encon",
+      "nome": "Tabela 1-1: Encontros no Caminho (A Voz das Marés)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\RollTable_pubVozTab11Encon.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Role 1d6 a cada dois testes de Sobrevivência na travessia das ruínas da Velha Malpetrim (p. 9–11). 1d6 1d6 6 6 6 6. Nada? Nada (Onda gigante — Reflexos CD 20 ou submerso em área de Ar Molhado) 6. Nada? Nada (Onda gigante — Reflexos CD 20 ou submerso em área de Ar Molhado)",
+          "resultado": [
+            "6. Nada? Nada (Onda gigante — Reflexos CD 20 ou submerso em área de Ar Molhado)"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-voz-das-mares:pubVozTab12Event",
+      "nome": "Tabela 1-2: Eventos Estranhos (A Voz das Marés)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\RollTable_pubVozTab12Event.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 4,
+        "sorteados": 4,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Auspícios do Macaco Caolho Empalhado para quem acreditar no presságio (1d6, p. 10). 1d6 1d6 5 5 5 Encontra 1d4 essências de mana e 1d6 bálsamos restauradores entre as ruínas. Encontra 1d4 essências de mana e 1d6 bálsamos restauradores entre as ruínas.",
+          "resultado": [
+            "Encontra 1d4 essências de mana e 1d6 bálsamos restauradores entre as ruínas."
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-voz-das-mares:pubVozTab21Recom",
+      "nome": "Tabela 2-1: Recompensas da Casa (A Voz das Marés)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\RollTable_pubVozTab21Recom.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 10,
+        "sorteados": 10,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tesouros perdidos encontrados nas salas da casa azul na Velha Malpetrim (1d10, p. 13). 1d10 1d10 7 7 7 Bálsamo Restaurador 1d4+1 bálsamos restauradores",
+          "resultado": [
+            "Bálsamo Restaurador"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "Y8MpWeXL0e33z2S8",
@@ -451,8 +1725,71 @@
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "subtipo"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Valentão",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Bônus de Valentão",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "Sz7sc6JTnUWukh9X",
@@ -466,53 +1803,61 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
-    },
-    {
-      "id": "JlajlN60YsJZDhp9",
-      "nome": "Quebrar Tudo! (Canceronte Filhote)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_JlajlN60YsJZDhp9.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": null,
-      "biography_screenshot": null
-    },
-    {
-      "id": "4xegFTanaUTUMigX",
-      "nome": "Dependência de Água (Seguidor de Nerites)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_4xegFTanaUTUMigX.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": null,
-      "biography_screenshot": null
-    },
-    {
-      "id": "CB8drQn1vDfwjr4X",
-      "nome": "Cria das Águas (Nerites)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_CB8drQn1vDfwjr4X.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
-      "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "subtipo"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Lacerado",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "4Eqp1xBjJiNsYrx1",
@@ -526,23 +1871,71 @@
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
-    },
-    {
-      "id": "0UkOWv1Gi1Vm9j4t",
-      "nome": "Dependência de Água (Capanga de Deenar)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-VOZ-DAS-MARES\\playwright-evidencias\\Item_0UkOWv1Gi1Vm9j4t.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "subtipo"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Peste Oportunista",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Dano Oportunista",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

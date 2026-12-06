@@ -109,7 +109,7 @@ async function main() {
     relatorio.packs_lidos++;
     for (const [key, doc] of docs) {
       if (!doc || typeof doc !== 'object') continue;
-      if (key.startsWith('!items!')) {
+      if (key.startsWith('!items!') || key.startsWith('!actors.items!')) {
         relatorio.itens_lidos++;
         const ruins = termosSoltos(doc);
         if (ruins.length) {

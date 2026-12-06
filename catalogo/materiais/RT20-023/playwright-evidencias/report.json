@@ -2,30 +2,16 @@
   "material_id": "RT20-023",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.6.0",
-    "confirmedDialog": false,
-    "versionAfter": "2.6.0",
-    "notifications": [
-      {
-        "msg": "PACKAGE.AlreadyUpdated",
-        "type": "info"
-      }
-    ],
-    "notifText": "Compêndios para T20 is already up to date."
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.6.0",
-    "packsCount": 126,
-    "packFoldersCount": 36
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-01T03:46:02.513Z",
+  "executado_em": "2026-12-06T02:02:15.701Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -42,67 +28,38 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 5,
+    "atores_aprovados": 5,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:hazard",
+      "Actor:npc",
+      "Item:magia",
+      "Item:poder",
+      "JournalEntry:doc",
+      "Macro:script",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:hazard": 2,
+      "Actor:npc": 3,
+      "JournalEntry:doc": 1,
+      "Macro:script": 1,
+      "RollTable:doc": 2,
+      "Item:magia": 4,
+      "Item:poder": 3
+    },
+    "total_amostras": 16,
+    "aprovadas": 16,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
   "checks": [
-    {
-      "id": "actor:rt20-023:fld023AcolPurist",
-      "nome": "Acólito da Pureza Divina",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023AcolPurist.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-023:fld023CarvEnfraq",
-      "nome": "Carvarel Enfraquecido",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023CarvEnfraq.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-023:fld023CarvFullgo",
-      "nome": "Carvarel fullgori",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023CarvFullgo.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-023:fld023CultPurist",
-      "nome": "Cultista da Pureza Divina",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023CultPurist.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-023:fld023EspiPurist",
-      "nome": "Espião Purista",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023EspiPurist.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
     {
       "id": "actor:rt20-023:fld023GemaPurifi",
       "nome": "Gema da Purificação de Velmira (Desafio com Contagem Regressiva)",
@@ -112,20 +69,36 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-023:fld023IdoloFullg",
-      "nome": "Ídolo Fullgori",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023IdoloFullg.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [
+          "attributes.nd"
+        ],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:rt20-023:fld023RitualPuri",
@@ -136,8 +109,686 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
+        "falhas": []
+      },
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:rt20-023:fld023AcolPurist",
+      "nome": "Acólito da Pureza Divina",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023AcolPurist.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Não é crueldade, é limpeza. Arsenal não sussurra, ele ordena. Ajoelhe, que a minha bênção ainda tem paciência.\"— Acólito da Pureza Divina",
+          "corpo": "\"Não é crueldade, é limpeza. Arsenal não sussurra, ele ordena. Ajoelhe, que a minha bênção ainda tem paciência.\"",
+          "autor": "— Acólito da Pureza Divina"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Apuramos que o acólito da célula purista de Izmorra é quem segura a tropa de pé, benzendo e fechando ferida dos cultistas antes de entrar na briga. Encontrei os símbolos sagrados e o estoque de poções guardados de um jeito que dá medo de tocar. Ele só pegou o martelo quando metade dos seus caiu.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Apuramos que o acólito da célula purista de Izmorra é quem segura a tropa de pé, benzendo e fechando ferida dos cultistas antes de entrar na briga. Encontrei os símbolos sagrados e o estoque de poções guardados de um jeito que dá medo de tocar. Ele só pegou o martelo quando metade dos seus caiu.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023AcolPurist_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "detalhes.role",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 1,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Martelo de guerra",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Martelo de guerra",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Arma Espiritual",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Arma Espiritual",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Arma Mágica",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Bênção",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Curar Ferimentos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Curar Ferimentos",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:rt20-023:fld023CarvEnfraq",
+      "nome": "Carvarel Enfraquecido",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023CarvEnfraq.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Para vocês, impuros, eu sou castigo. Para os escolhidos, eu sou sinal. Em qualquer versão, eu sou o machado.\"— Carvarel Enfraquecido",
+          "corpo": "\"Para vocês, impuros, eu sou castigo. Para os escolhidos, eu sou sinal. Em qualquer versão, eu sou o machado.\"",
+          "autor": "— Carvarel Enfraquecido"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Apuramos que os carvareis enfraquecidos formam os guardiões abissais, cabeça de bode sobre corpo peludo, soldado da matança, sem plano e sem freio. Encontrei dois deles e um bradou que era punição divina para nós e sinal dos deuses para eles. Depois da luta recolhi o machado cruel e vi que a doutrina não dava troco.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Apuramos que os carvareis enfraquecidos formam os guardiões abissais, cabeça de bode sobre corpo peludo, soldado da matança, sem plano e sem freio. Encontrei dois deles e um bradou que era punição divina para nós e sinal dos deuses para eles. Depois da luta recolhi o machado cruel e vi que a doutrina não dava troco.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023CarvEnfraq_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "detalhes.role",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 1,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Machado de guerra cruel",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Machado de guerra cruel",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Chifres",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Chifres",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:rt20-023:fld023CarvFullgo",
+      "nome": "Carvarel fullgori",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023CarvFullgo.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Não pergunte meu nome, eu gastei ele. Resta o machado e a ordem de rosnar.\"— Carvarel fullgori",
+          "corpo": "\"Não pergunte meu nome, eu gastei ele. Resta o machado e a ordem de rosnar.\"",
+          "autor": "— Carvarel fullgori"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O carvarel da porta profanada já não falava, só rosnava, e a luz doente levou o que sobrava de razão. Apurei com a fonte em Promessa de Cinzas que eles viraram cão de guarda dos fanáticos puristas. Lá também está escrito que demônio é ser divino, feito pelo lado cruel dos deuses. Não conforta nem um pouco.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O carvarel da porta profanada já não falava, só rosnava, e a luz doente levou o que sobrava de razão. Apurei com a fonte em Promessa de Cinzas que eles viraram cão de guarda dos fanáticos puristas. Lá também está escrito que demônio é ser divino, feito pelo lado cruel dos deuses. Não conforta nem um pouco.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Actor_fld023CarvFullgo_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "detalhes.role",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 1,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Machado de guerra cruel",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Machado de guerra cruel",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Chifres",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Chifres",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "journalentry:rt20-023:fld023DiarioGlor",
@@ -148,20 +799,66 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "rolltable:rt20-023:fld023TabCacaPur",
-      "nome": "Encontros Aleatórios (1d6) — Caça aos Puristas (Edição 23)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\RollTable_fld023TabCacaPur.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "1. Ficha da Edição 23 · Glória à Humanidade",
+          "chars": 2294,
+          "temFonte": false
+        },
+        {
+          "nome": "2. Parte 1 — O Silêncio de Izmorra",
+          "chars": 2165,
+          "temFonte": false
+        },
+        {
+          "nome": "3. Parte 2 — Segredo Terrível",
+          "chars": 2271,
+          "temFonte": false
+        },
+        {
+          "nome": "4. Parte 3 — Pureza Divina",
+          "chars": 4550,
+          "temFonte": false
+        },
+        {
+          "nome": "5. Parte 4 — Deturpação do Mal",
+          "chars": 2589,
+          "temFonte": false
+        },
+        {
+          "nome": "6. NPCs e Criaturas",
+          "chars": 4965,
+          "temFonte": false
+        },
+        {
+          "nome": "7. Rol de heróis e heroínas",
+          "chars": 1454,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "macro:rt20-023:fld023MacroGlori",
@@ -172,8 +869,131 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 12,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": {
+        "executada": true,
+        "erro": null,
+        "dialogo": "Glória à Humanidade — Ritual, Gema e Ídolo (Edição 23) Ritual Purista — Sucessos: 0/5 [ ] [ ] [ ] [ ] [ ] · Falhas: 0/4 [ ] [ ] [ ] [ ] · CD do perigo: 12 (puristas restantes)Modo: Ritual Purista (5 x 4)Gema da Purificação (8 rodadas)Puristas restantes (CD do ritual): Ritual Purista (p. 25): 5 sucessos antes de 4 falhas; a CD inicial é o total de puristas restantes (máximo CD 30). Gema da Purifica",
+        "notificacoes": []
+      },
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:rt20-023:fld023TabCacaPur",
+      "nome": "Encontros Aleatórios (1d6) — Caça aos Puristas (Edição 23)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\RollTable_fld023TabCacaPur.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 5,
+        "sorteados": 5,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Quadro \"Encontros Aleatórios (1d6)\" da Cena 3 da Parte 3: Caça aos Puristas (p. 22). \"Cada teste de Sobrevivência, bem-sucedido ou não, resulta em um encontro aleatório (role 1d6 no quadro acima).\" (p. 22) Cinco entradas: a primeira abrange dois resultados (1-2). 1d6 1d6 6 6 6 6. Guardião Carvarel Um demônio carvarel enfraquecido (p. 28) como aqueles enfrentados na Parte 1, Cena 3: Guardiões Abiss",
+          "resultado": [
+            "6. Guardião Carvarel"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:rt20-023:fld023TabJornada",
+      "nome": "Encontros Aleatórios (1d6) — Jornada Suspeita (Edição 23)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\RollTable_fld023TabJornada.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Quadro \"Encontros Aleatórios (1d6)\" da Cena 2 da Parte 1: Jornada Suspeita (p. 6). \"Cada teste, bem-sucedido ou não, resulta em um encontro aleatório (role 1d6 no quadro). Se rolar um mesmo encontro duas vezes seguidas, role de novo ou escolha outro.\" (p. 6) Cada resultado traz as regras verbatim do encontro (p. 6–8). 1d6 1d6 6 6 6 6. Perigo: Medusa Misticismo (CD 20) diz que, quando alguém é petr",
+          "resultado": [
+            "6. Perigo: Medusa"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "KWwNiwqC1SQJAiZF",
@@ -184,8 +1004,64 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Arma Mágica",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "USHi6lal3F5tk8Nh",
@@ -196,8 +1072,63 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Bênção",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "bWAmC0BqZNZSrVnl",
@@ -208,8 +1139,69 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 25,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Curar Ferimentos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Curar Ferimentos",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "jstJk5AlVp4KIZIq",
@@ -220,8 +1212,59 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Ódio Puro",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "pRub1c3mYEG9Y8jr",
@@ -232,8 +1275,69 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 25,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Arma Espiritual",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Arma Espiritual",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "CcgcXafPWNLly8J8",
@@ -244,8 +1348,59 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Marrada",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "PqQze0fbNtGrcEZC",
@@ -256,44 +1411,59 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "Q84eMvXFLVORCpnf",
-      "nome": "Ódio Puro (Cultista da Pureza Divina)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Item_Q84eMvXFLVORCpnf.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "4mBxPIXVlgV8gsJ4",
-      "nome": "Ataque Furtivo (Espião Purista)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Item_4mBxPIXVlgV8gsJ4.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "8zx8pH8TihF8kKMY",
-      "nome": "Teofagia (Ídolo Fullgori)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-023\\playwright-evidencias\\Item_8zx8pH8TihF8kKMY.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Marrada Fullgori",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

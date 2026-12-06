@@ -2,41 +2,17 @@
   "material_id": "RT20-026",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.0.0",
-    "confirmedDialog": false,
-    "versionAfter": "2.0.1",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.0.1",
-    "packsCount": 58,
-    "packFoldersCount": 20
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-28T02:25:13.869Z",
+  "executado_em": "2026-12-06T02:05:15.329Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -52,6 +28,37 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 3,
+    "atores_aprovados": 3,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:npc",
+      "Item:equipamento",
+      "Item:magia",
+      "Item:poder",
+      "JournalEntry:doc",
+      "Macro:script",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:npc": 3,
+      "Item:equipamento": 2,
+      "Item:poder": 6,
+      "JournalEntry:doc": 1,
+      "Macro:script": 1,
+      "RollTable:doc": 3,
+      "Item:magia": 3
+    },
+    "total_amostras": 19,
+    "aprovadas": 19,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
   "checks": [
     {
       "id": "actor:rt20-026:4Chz9YQv6oC4R5gs",
@@ -62,8 +69,247 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Hyninn ri dos tolos que buscam a verdade. O Fullgor ensina que até a verdade é moldável.\"— Sacerdote de Hyninn Deturpado",
+          "corpo": "\"Hyninn ri dos tolos que buscam a verdade. O Fullgor ensina que até a verdade é moldável.\"",
+          "autor": "— Sacerdote de Hyninn Deturpado"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Ele não pregava fé, mas sim o escárnio. Vestindo mantos sacerdotais manchados de óleo e fuligem, canalizava milagres distorcidos e, quando acuado, transformou-se numa abominação de cristal que quase despedaçou nosso guerreiro!\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Ele não pregava fé, mas sim o escárnio. Vestindo mantos sacerdotais manchados de óleo e fuligem, canalizava milagres distorcidos e, quando acuado, transformou-se numa abominação de cristal que quase despedaçou nosso guerreiro!\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Actor_4Chz9YQv6oC4R5gs_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "detalhes.role",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 1,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Adaga",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Adaga",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Arma Espiritual",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Arma Espiritual",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Curar Ferimentos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Curar Ferimentos",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "magia magia:Despedaçar",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Despedaçar",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Forma de Macaco Pamgra",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Forma de Macaco Pamgra",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:rt20-026:6lKAcCvfQj9FReP7",
@@ -74,8 +320,218 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"ROOOAAARRR!\"— Tigre-de-Hyninn Deturpado",
+          "corpo": "\"ROOOAAARRR!\"",
+          "autor": "— Tigre-de-Hyninn Deturpado"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Um felino com cinco tentáculos de onde deveriam brotar pelos e três mandíbulas que mordem o nada. Quando atacamos, nossas flechas e espadas atravessaram seu corpo como se ele fosse pura fumaça dourada!\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Um felino com cinco tentáculos de onde deveriam brotar pelos e três mandíbulas que mordem o nada. Quando atacamos, nossas flechas e espadas atravessaram seu corpo como se ele fosse pura fumaça dourada!\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Actor_6lKAcCvfQj9FReP7_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Duas Garras",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Duas Garras",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Três Mordidas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Três Mordidas",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Cinco Tentáculos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Cinco Tentáculos",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:rt20-026:C6JxlK5xzXU8PYuK",
@@ -86,56 +542,190 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-026:E8hgaWNdM2kqv4oo",
-      "nome": "Aço Selvagem",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Actor_E8hgaWNdM2kqv4oo.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-026:gaMGB2dL8R0Rv2mY",
-      "nome": "Xellmaras, a Ladra Acorrentada",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Actor_gaMGB2dL8R0Rv2mY.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:rt20-026:wbA5Rt8dqRkHQWdC",
-      "nome": "Gangue de Hyninn Deturpada",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Actor_wbA5Rt8dqRkHQWdC.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "journalentry:rt20-026:fld26DiarioForja",
-      "nome": "Fúlgor dos Deuses — Edição 26: Forja da Vingança",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\JournalEntry_fld26DiarioForja.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O martelo não reconhece nomes. O fogo não honra títulos.\"— Asmithar Martelo-Mudo",
+          "corpo": "\"O martelo não reconhece nomes. O fogo não honra títulos.\"",
+          "autor": "— Asmithar Martelo-Mudo"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Aproximei-me da forja esperando ver um mero clérigo, mas encontrei uma montanha de músculos e cicatrizes moldando o aço incandescente com a tranquilidade de quem reza. O calor quase derreteu minha pena, mas eu não ousei me mover. Ele não forjava apenas armas... ele forjava o próprio juízo. Reze para não ser julgado pelo seu martelo.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Aproximei-me da forja esperando ver um mero clérigo, mas encontrei uma montanha de músculos e cicatrizes moldando o aço incandescente com a tranquilidade de quem reza. O calor quase derreteu minha pena, mas eu não ousei me mover. Ele não forjava apenas armas... ele forjava o próprio juízo. Reze para não ser julgado pelo seu martelo.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Actor_C6JxlK5xzXU8PYuK_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Armamento Sagrado",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Armamento Sagrado",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:rt20-026:fld26AcoSillaria",
@@ -146,20 +736,125 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 13,
+        "ignorados": 1,
+        "na_tela": 13,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "macro:rt20-026:fld26MacroForjaS",
-      "nome": "Forjar Aço Sillariano (Fúlgor dos Deuses)",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Macro_fld26MacroForjaS.png",
+      "id": "item:rt20-026:fld26AlmaBigorna",
+      "nome": "Alma da Bigorna",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_fld26AlmaBigorna.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 13,
+        "ignorados": 1,
+        "na_tela": 13,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Bênção da Bigorna (+5 Ofício Armeiro e Religião)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:rt20-026:fld26AbsorcaoAnt",
@@ -170,8 +865,306 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Qualidade: Absorção Antidivina",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:rt20-026:fld26AntidevotoQ",
+      "nome": "Qualidade: Antidevoto",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_fld26AntidevotoQ.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Qualidade: Antidevoto",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:rt20-026:fld26ArmaAntidiv",
+      "nome": "Qualidade: Arma Antidivina",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_fld26ArmaAntidiv.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatFlavor",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Qualidade: Arma Antidivina",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-026:fld26DiarioForja",
+      "nome": "Fúlgor dos Deuses — Edição 26: Forja da Vingança",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\JournalEntry_fld26DiarioForja.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "Apresentação & Sinopse: Forja da Vingança",
+          "chars": 1144,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 1: A Forja Aguarda",
+          "chars": 996,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 2: Alma Roubada",
+          "chars": 965,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 3: Sob o Campo de Keenn",
+          "chars": 749,
+          "temFonte": false
+        },
+        {
+          "nome": "Parte 4: A Ferro e Fogo",
+          "chars": 1163,
+          "temFonte": false
+        },
+        {
+          "nome": "Regras Especiais: Aço da Vingança & Criaturas Divinas",
+          "chars": 1704,
+          "temFonte": false
+        },
+        {
+          "nome": "Bestiário & NPCs da Edição 26",
+          "chars": 1023,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "macro:rt20-026:fld26MacroForjaS",
+      "nome": "Forjar Aço Sillariano (Fúlgor dos Deuses)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Macro_fld26MacroForjaS.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 12,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": {
+        "executada": true,
+        "erro": null,
+        "dialogo": "Forja do Aço Sillariano — Edição 26 Os Forjadores Litúrgicos aguardam as estilhas fullgori para consagrar o aço sillariano. Nome do Item/Arma: Portador: Absorção Antidivina (10 estilhas) Recupera 1 PM ao causar dano a criatura divina (1/cena). Arma Antidivina (10 estilhas) Dano da arma aumenta em um passo contra criaturas divinas. Defesa Antidivina (10 estilhas) +2 na Defesa contra criaturas divin",
+        "notificacoes": []
+      },
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "rolltable:rt20-026:fld26TabEncontro",
@@ -182,8 +1175,561 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de eventos aleatórios e pistas nos subterrâneos de Valkaria durante a perseguição à Alma da Bigorna. 1d6 1d6 3 3 3 Mendigo Abençoado Um antigo devoto de Keenn pede esmolas e murmura sobre correntes que tilintam sozinhas sob o Campo de Keenn.",
+          "resultado": [
+            "Mendigo Abençoado"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:rt20-026:fld26TabFraseXel",
+      "nome": "Frases de Combate de Xellmaras (Edição 26)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\RollTable_fld26TabFraseXel.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 8,
+        "sorteados": 8,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Frases dramáticas e blasfêmias pronunciadas por Xellmaras, a Ladra Acorrentada, durante o confronto. 1d8 1d8 1 1 1 Bolsas dos Deuses \"Hyninn ensina que até os deuses têm bolsas.\"",
+          "resultado": [
+            "Bolsas dos Deuses"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:rt20-026:fld26TabQualidad",
+      "nome": "Qualidades Antidivinas de Aço Sillariano (Edição 26)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\RollTable_fld26TabQualidad.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 10,
+        "sorteados": 10,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Determinação aleatória de qualidades forjadas no aço sillariano para NPCs ou recompensas espontâneas. 1d10 1d10 3 3 3 Defesa Antidivina +2 na Defesa contra criaturas divinas.",
+          "resultado": [
+            "Defesa Antidivina"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "0vi3EZiQy2ayaJDY",
+      "nome": "Arma Espiritual (Sacerdote de Hyninn Deturpado)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_0vi3EZiQy2ayaJDY.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 25,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Arma Espiritual",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Arma Espiritual",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Arma Espiritual (+2 Defesa)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "Ae8Qcc5QXJS4QDJH",
+      "nome": "Curar Ferimentos (Sacerdote de Hyninn Deturpado)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_Ae8Qcc5QXJS4QDJH.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 25,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Curar Ferimentos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Curar Ferimentos",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "MKXFwnLWTO5J45Je",
+      "nome": "Despedaçar (Sacerdote de Hyninn Deturpado)",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_MKXFwnLWTO5J45Je.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "equipado2.type"
+        ],
+        "comparados": 22,
+        "ignorados": 0,
+        "na_tela": 27,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Despedaçar",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de magia: Despedaçar",
+            "botao": "Lançar Magia",
+            "botoes": [
+              "Lançar Magia",
+              "Preparar Poção"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "NcsiLcFrbOFLu7ag",
+      "nome": "Bênção do Gatuno (Sacerdote de Hyninn Deturpado)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_NcsiLcFrbOFLu7ag.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Bênção do Gatuno",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "ZwAs4lK05hynKwbD",
+      "nome": "Borrão Dourado (Tigre-de-Hyninn Deturpado)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_ZwAs4lK05hynKwbD.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Borrão Dourado",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "RLDGAO3nDsN3bAho",
+      "nome": "Desprezo pelo Ordinário (Asmithar Martelo-Mudo)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-026\\playwright-evidencias\\Item_RLDGAO3nDsN3bAho.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Desprezo pelo Ordinário",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

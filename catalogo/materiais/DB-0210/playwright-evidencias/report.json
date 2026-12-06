@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.8",
+    "moduleVersion": "2.7.11",
     "packsCount": 141,
     "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T01:35:40.276Z",
+  "executado_em": "2026-12-06T01:47:38.844Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -201,7 +201,7 @@
           "tracos.resistencias.trevas.bonus"
         ],
         "comparados": 96,
-        "ignorados": 1,
+        "ignorados": 0,
         "na_tela": 96,
         "divergencias": []
       },
@@ -299,6 +299,7 @@
           "detalhes.biography.public",
           "detalhes.equipamento",
           "detalhes.ataquesad",
+          "detalhes.role",
           "modificadores.atributos.for",
           "modificadores.atributos.des",
           "modificadores.atributos.con",

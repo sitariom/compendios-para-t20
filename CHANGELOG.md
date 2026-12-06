@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.7.12 — 2026-12-05
+
+- **Armas embutidas em atores** também passam pelo contrato de dano: `fix-legacy-fields` agora varre
+  `!actors.items!` (antes só `!items!`), o que corrigiu **11 armas de NPC** — a Alabarda do Soldado
+  quebrava o cartão em `reading 'options'`.
+- **Sorteio forçado em pack travado**: `draw({ results: [id] })` falha com `reading 'replacement'`
+  no compêndio; quando sobra resultado não coberto, o gate cria uma cópia no mundo, força lá e apaga.
+
+
 ## v2.7.11 — 2026-12-05
 
 Dois defeitos reais encontrados ao rodar o gate em lote nos 27 materiais prontos:

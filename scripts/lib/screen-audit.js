@@ -609,70 +609,51 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
 
   /* ---- tabela: todos os resultados ---- */
   if (doc.documentName === 'RollTable') {
-    // O sorteio de uma tabela em pack travado funciona, mas o flag "drawn" não persiste.
-    // Por isso a cobertura é medida pelo resultado que cada draw() devolve, e o sorteio
-    // visível confirma o cartão de chat. Cópia no mundo é só fallback de pack que recusa.
+    // Sorteio em pack travado emite erro de console ("may not update documents in the locked
+    // compendium") e contamina o relatório global. A tabela é copiada para o mundo, sorteada
+    // lá (cobertura + cartão) e apagada. O documento do pack não é tocado.
     const erros = [];
     const resultados = lista(doc.results);
     const vistos = new Set();
+    let alvo = doc;
+    let copia = false;
+    try {
+      const dados = doc.toObject();
+      delete dados._id;
+      delete dados.folder;
+      delete dados.ownership;
+      delete dados._stats;
+      const criada = await comLimite(RollTable.create(dados, { renderSheet: false }), 10000, 'copia da tabela');
+      if (criada && lista(criada.results).length === resultados.length) {
+        alvo = criada;
+        copia = true;
+      } else if (criada) {
+        await criada.delete().catch(() => null);
+        erros.push(`copia com ${lista(criada.results).length} resultados, esperado ${resultados.length}`);
+      }
+    } catch (e) {
+      erros.push(`copia: ${String(e?.message || e)}`);
+    }
+
     const anotar = (sorteio) => {
       for (const r of lista(sorteio?.results)) if (r?._id) vistos.add(r._id);
     };
-
-    let falhou = null;
     const limite = Math.max(12, resultados.length * 8);
     for (let i = 0; i < limite; i++) {
-      if (resultados.length && vistos.size >= resultados.length) break;
+      if (vistos.size >= resultados.length) break;
       try {
-        anotar(await comLimite(doc.draw({ displayChat: false }), 8000, 'draw'));
+        anotar(await comLimite(alvo.draw({ displayChat: false }), 8000, 'draw'));
       } catch (e) {
-        falhou = e;
+        erros.push(`draw: ${String(e?.message || e)}`);
         break;
       }
       await espera(40);
     }
-
-    let alvoVisivel = doc;
-    let copia = false;
-    if (falhou || !vistos.size) {
-      erros.push(`draw no pack: ${String(falhou?.message || 'nenhum resultado sorteado')}`);
-      const pack = doc.compendium || (doc.pack ? game.packs.get(doc.pack) : null);
-      try {
-        const dados = doc.toObject();
-        delete dados._id;
-        delete dados.folder;
-        delete dados.ownership;
-        delete dados._stats;
-        const criada = await comLimite(RollTable.create(dados, { renderSheet: false }), 10000, 'copia da tabela');
-        if (criada && lista(criada.results).length) {
-          alvoVisivel = criada;
-          copia = true;
-          for (let i = 0; i < limite && vistos.size < resultados.length; i++) {
-            try {
-              anotar(await comLimite(criada.draw({ displayChat: false }), 8000, 'draw na copia'));
-            } catch (e) {
-              erros.push(`draw na copia: ${String(e?.message || e)}`);
-              break;
-            }
-            await espera(40);
-          }
-        } else if (criada) {
-          erros.push('copia criada sem resultados');
-          await criada.delete().catch(() => null);
-        }
-        if (!pack) erros.push('documento sem pack de origem');
-      } catch (e) {
-        erros.push(`copia: ${String(e?.message || e)}`);
-      }
-    }
-
-    // Sorteio aleatório pode não cobrir 100% (coletor de cupons). Os que faltarem são
-    // forçados pelo id: prova que todo resultado é sorteável e não depende da sorte.
+    // Coletor de cupons pode não fechar 100%: o que faltar é sorteado pelo id.
     for (const r of resultados) {
       if (vistos.has(r.id)) continue;
       try {
-        const forcado = await comLimite(doc.draw({ results: [r.id], displayChat: false }), 8000, 'draw forçado');
-        if (lista(forcado?.results).some((x) => x?._id === r.id)) vistos.add(r.id);
+        anotar(await comLimite(alvo.draw({ results: [r.id], displayChat: false }), 8000, 'draw forçado'));
       } catch (e) {
         erros.push(`draw forçado ${r.name || r.id}: ${String(e?.message || e)}`);
       }
@@ -688,10 +669,9 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
       erros
     };
 
-    // Um sorteio com cartão visível prova o caminho de tela (roll -> chat), não só o retorno.
     try {
       const antes = game.messages.size;
-      const visivel = await comLimite(alvoVisivel.draw({ displayChat: true }), 8000, 'draw visível');
+      const visivel = await comLimite(alvo.draw({ displayChat: true }), 8000, 'draw visível');
       await espera(300);
       const cartao = game.messages.contents
         .slice(-4)
@@ -716,7 +696,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     res.tabela = tabela;
     if (copia) {
       try {
-        await comLimite(alvoVisivel.delete(), 8000, 'remocao da copia');
+        await comLimite(alvo.delete(), 8000, 'remocao da copia');
       } catch (e) {
         erros.push(`limpeza: ${String(e?.message || e)}`);
       }

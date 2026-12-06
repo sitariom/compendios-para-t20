@@ -2,30 +2,16 @@
   "material_id": "PUB-COLECAO-ARTON-ENCARTES",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.4.1",
-    "confirmedDialog": false,
-    "versionAfter": "2.4.1",
-    "notifications": [
-      {
-        "msg": "PACKAGE.AlreadyUpdated",
-        "type": "info"
-      }
-    ],
-    "notifText": "Compêndios para T20 is already up to date.\n\nAdmin authentication successful"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.4.1",
-    "packsCount": 104,
-    "packFoldersCount": 31
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
-  "status": "APROVADO",
-  "executado_em": "2026-11-30T06:18:36.887Z",
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T01:56:13.274Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -38,23 +24,49 @@
       "location": "https://lipesrpg.com.br/designer-(56).webp"
     }
   ],
-  "console_errors": [],
+  "console_errors": [
+    {
+      "text": "Error: Unresolved StringTerm for requested for evaluation\n    at StringTerm.evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:163702:32)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30572:20)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30578:78)\n    at async RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30578:22)\n    at async RollT20._evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:30550:19)\n    at async _roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:4960:12)\n    at async ItemT20.rollDamage (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7504:30)\n    at async ItemT20.roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:6977:4)\n    at async registrar (eval at evaluate (:370:30), <anonymous>:276:7)\n    at async auditarDocumentoNaPagina (eval at evaluate (:370:30), <anonymous>:321:11)",
+      "location": "https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs"
+    },
+    {
+      "text": "Avaliação de rolagem falhou: Unresolved StringTerm for requested for evaluation ",
+      "location": "https://lipesrpg.com.br/scripts/foundry.mjs"
+    }
+  ],
   "page_errors": [],
   "network_errors": [],
-  "ui_errors": [],
-  "checks": [
-    {
-      "id": "actor:pub-colecao-arton-encartes:JXiITgEfK6d7L7fw",
-      "nome": "Shatrur",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_JXiITgEfK6d7L7fw.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+  "ui_errors": [
+    "Avaliação de rolagem falhou: Unresolved StringTerm for requested for evaluation"
+  ],
+  "biography_summary": {
+    "atores_verificados": 3,
+    "atores_aprovados": 3,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:npc",
+      "Item:consumivel",
+      "Item:poder",
+      "JournalEntry:doc",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:npc": 3,
+      "Item:consumivel": 3,
+      "JournalEntry:doc": 1,
+      "RollTable:doc": 3,
+      "Item:poder": 2
     },
+    "total_amostras": 12,
+    "aprovadas": 11,
+    "reprovadas": 1,
+    "tipos_descobertos": []
+  },
+  "checks": [
     {
       "id": "actor:pub-colecao-arton-encartes:arEC9ghmprJ6VMhR",
       "nome": "Orc do Rosnado",
@@ -64,8 +76,391 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Eu sou o primeiro a subir e o último a saber por quê. Ainda assim, eu subo.\"— Orc do Rosnado",
+          "corpo": "\"Eu sou o primeiro a subir e o último a saber por quê. Ainda assim, eu subo.\"",
+          "autor": "— Orc do Rosnado"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Os lacaios de Shatrur são muitos, mal armados e cheios de um propósito que tomaram emprestado. Um deles me contou que o grito do chefe firma a mão e faz o golpe render mais, e ele nem sabe explicar como. Apurei que sozinhos são fáceis e em bando viram problema de aritmética. E eu sou péssimo em aritmética.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Os lacaios de Shatrur são muitos, mal armados e cheios de um propósito que tomaram emprestado. Um deles me contou que o grito do chefe firma a mão e faz o golpe render mais, e ele nem sabe explicar como. Apurei que sozinhos são fáceis e em bando viram problema de aritmética. E eu sou péssimo em aritmética.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_arEC9ghmprJ6VMhR_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Espada Curta",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Espada Curta",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:pub-colecao-arton-encartes:JXiITgEfK6d7L7fw",
+      "nome": "Shatrur",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_JXiITgEfK6d7L7fw.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Eu não prometo vitória, prometo que ninguém fica sozinho no chão. Rosnado, comigo, que o resto a gente improvisa.\"— Shatrur",
+          "corpo": "\"Eu não prometo vitória, prometo que ninguém fica sozinho no chão. Rosnado, comigo, que o resto a gente improvisa.\"",
+          "autor": "— Shatrur"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Apuramos que o Rosnado coleciona mais derrotas que vitórias, mas Shatrur continua de pé na frente do bando, gritando até o último orc repetir. Um estudioso me jurou que ninguém tem notícias de Hurlaagh há anos e que o que aconteceu em Lamnor mudou o cálculo. Escrevi com cuidado: carisma assim derruba reino e derruba repórter.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Apuramos que o Rosnado coleciona mais derrotas que vitórias, mas Shatrur continua de pé na frente do bando, gritando até o último orc repetir. Um estudioso me jurou que ninguém tem notícias de Hurlaagh há anos e que o que aconteceu em Lamnor mudou o cálculo. Escrevi com cuidado: carisma assim derruba reino e derruba repórter.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_JXiITgEfK6d7L7fw_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Escudo Pesado",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Escudo Pesado",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Lança",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Lança",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:pub-colecao-arton-encartes:lmZnrFbOJLNpTflR",
@@ -73,23 +468,197 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_lmZnrFbOJLNpTflR.png",
-      "ok": true,
+      "ok": false,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:pub-colecao-arton-encartes:sjv7gBGpUd8gTlXa",
-      "nome": "Guardião",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_sjv7gBGpUd8gTlXa.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Formação firme. Se eu cair, o próximo fecha o vão, e é assim que a linha aguenta.\"— Soldado",
+          "corpo": "\"Formação firme. Se eu cair, o próximo fecha o vão, e é assim que a linha aguenta.\"",
+          "autor": "— Soldado"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Vi a linha do Exército do Reinado fechar o vão quando o camarada da frente caiu, e o passo seguinte veio mais firme, não mais lento. Apurei que a força deles não é individual: é disciplina, alabarda e brunea repetidas em fileira. Fui embora antes que precisassem de mim na formação, por gentileza de ambos os lados.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Vi a linha do Exército do Reinado fechar o vão quando o camarada da frente caiu, e o passo seguinte veio mais firme, não mais lento. Apurei que a força deles não é individual: é disciplina, alabarda e brunea repetidas em fileira. Fui embora antes que precisassem de mim na formação, por gentileza de ambos os lados.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_lmZnrFbOJLNpTflR_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "attributes.sentidos.custom",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Alabarda",
+          "ok": false,
+          "erro": "Cannot read properties of null (reading 'options')",
+          "pilha": "TypeError: Cannot read properties of null (reading 'options') |     at ItemT20.displayCard (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7315:22) |     at async registrar (eval at evaluate (:370:30), <anonymous>:276:7) |     at async auditarDocumentoNaPagina (eval at evaluate (:370:30), <anonymous>:321:11)",
+          "pendente": false,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Alabarda",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "dialogos": [],
+          "avisos": [
+            "Avaliação de rolagem falhou: Unresolved StringTerm for requested for evaluation"
+          ]
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "item:pub-colecao-arton-encartes:27SYpe5hVypaJkNN",
@@ -100,8 +669,242 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 40,
+        "faltando": [],
+        "total_folhas": 52,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 26,
+        "ignorados": 1,
+        "na_tela": 26,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item consumivel:Desengripante Ósseo",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Desengripante Ósseo (+1 Destreza)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-colecao-arton-encartes:8W86r0JoJbqXo3KV",
+      "nome": "Lubrificante de Ouvido",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Item_8W86r0JoJbqXo3KV.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 40,
+        "faltando": [],
+        "total_folhas": 52,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 26,
+        "ignorados": 1,
+        "na_tela": 26,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item consumivel:Lubrificante de Ouvido",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Lubrificante de Ouvido (+2 Inic/Perc)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-colecao-arton-encartes:BstDI4Arm9IhFItt",
+      "nome": "Panaceia para Todos os Males",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Item_BstDI4Arm9IhFItt.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 40,
+        "faltando": [],
+        "total_folhas": 52,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "alvo",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 25,
+        "ignorados": 1,
+        "na_tela": 25,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item consumivel:Panaceia para Todos os Males",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "journalentry:pub-colecao-arton-encartes:pubColArtDiario1",
@@ -112,8 +915,71 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "1. A Corte de Shivara (p. 2)",
+          "chars": 1256,
+          "temFonte": false
+        },
+        {
+          "nome": "2. O Exército do Reinado (p. 3–4)",
+          "chars": 1070,
+          "temFonte": false
+        },
+        {
+          "nome": "3. A Heráldica de Arton (p. 5–6)",
+          "chars": 467,
+          "temFonte": false
+        },
+        {
+          "nome": "4. A Noite das Máscaras em Ahlen (p. 7–8)",
+          "chars": 1264,
+          "temFonte": false
+        },
+        {
+          "nome": "5. Triunphus — Um Bom Lugar para Morrer (p. 9–10)",
+          "chars": 1146,
+          "temFonte": false
+        },
+        {
+          "nome": "6. Shatrur e o Rosnado (p. 11–12)",
+          "chars": 505,
+          "temFonte": false
+        },
+        {
+          "nome": "7. Empório Purpúrea (p. 13–14)",
+          "chars": 773,
+          "temFonte": false
+        },
+        {
+          "nome": "8. Procurados pela Supremacia Purista (p. 15–16)",
+          "chars": 1072,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "rolltable:pub-colecao-arton-encartes:pubColArtTabLogi",
@@ -124,8 +990,278 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 2,
+        "sorteados": 2,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Role 1d6 ao consumir uma Essência de Mana Concentrada ou Pura do Empório Purpúrea (Coleção Arton — Encartes, p. 14). 1d6 1d6 3 3 3 Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM) Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM) ou Pura (3d4 PM).",
+          "resultado": [
+            "Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM)"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-colecao-arton-encartes:pubColArtTabMasc",
+      "nome": "A Noite das Máscaras — Rumores e Encontros em Ahlen",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\RollTable_pubColArtTabMasc.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 8,
+        "sorteados": 8,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Rumores e encontros temáticos durante o festival da Noite das Máscaras em Ahlen (Coleção Arton — Encartes, p. 8). 1d8 1d8 2 2 2 Um nobre mascarado procura discretamente por um anel com Pupila de Beluhga após Um nobre mascarado procura discretamente por um anel com Pupila de Beluhga após suspeitar de Delírio Verde.",
+          "resultado": [
+            "Um nobre mascarado procura discretamente por um anel com Pupila de Beluhga após"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-colecao-arton-encartes:pubColArtTabProc",
+      "nome": "Cartazes da Supremacia Purista — Alvo Procurado",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\RollTable_pubColArtTabProc.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Determina aleatoriamente um cartaz de procurado afixado por agentes da Supremacia Purista (Coleção Arton — Encartes, p. 15–16). 1d6 1d6 6 6 6 Klunc, o Bárbaro — Recompensa: T$ 70.000 (massacre de tropas, avistado rumo às S Klunc, o Bárbaro — Recompensa: T$ 70.000 (massacre de tropas, avistado rumo às Sanguinárias).",
+          "resultado": [
+            "Klunc, o Bárbaro — Recompensa: T$ 70.000 (massacre de tropas, avistado rumo às S"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "1TKXUlNgdoCwhtlC",
+      "nome": "Grito de Guerra (Shatrur)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Item_1TKXUlNgdoCwhtlC.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.value",
+          "area",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "subtipo"
+        ],
+        "comparados": 15,
+        "ignorados": 0,
+        "na_tela": 15,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Grito de Guerra",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "muFFC75hazOoaLGN",
+      "nome": "Valentia (Soldado)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Item_muFFC75hazOoaLGN.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.value",
+          "area",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls",
+          "subtipo"
+        ],
+        "comparados": 15,
+        "ignorados": 0,
+        "na_tela": 15,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Valentia",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Valentia",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

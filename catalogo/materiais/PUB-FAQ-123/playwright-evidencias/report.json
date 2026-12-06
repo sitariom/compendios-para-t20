@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.0",
-    "packsCount": 136,
-    "packFoldersCount": 39
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-05T06:00:28.348Z",
+  "executado_em": "2026-12-06T01:56:31.604Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -34,6 +34,21 @@
     "atores_reprovados": 0,
     "falhas": []
   },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc",
+      "Macro:script"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 1,
+      "Macro:script": 1
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
   "checks": [
     {
       "id": "journalentry:pub-faq-123:pubFaq123Diario1",
@@ -44,10 +59,81 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "1. Apresentação — Supremo Tribunal Regreiro (v1.2)",
+          "chars": 366,
+          "temFonte": false
+        },
+        {
+          "nome": "2. Capítulo 1: Construção de Personagens (p. 2–30)",
+          "chars": 109672,
+          "temFonte": false
+        },
+        {
+          "nome": "3. Capítulo 2: Perícias e Poderes (p. 31–38)",
+          "chars": 29351,
+          "temFonte": false
+        },
+        {
+          "nome": "4. Capítulo 3: Equipamento (p. 39–41)",
+          "chars": 10385,
+          "temFonte": false
+        },
+        {
+          "nome": "5. Capítulo 4: Magia (p. 42–49)",
+          "chars": 31147,
+          "temFonte": false
+        },
+        {
+          "nome": "6. Capítulo 5: Jogando (p. 50–55)",
+          "chars": 23073,
+          "temFonte": false
+        },
+        {
+          "nome": "7. Capítulo 6: O Mestre (p. 56–57)",
+          "chars": 7328,
+          "temFonte": false
+        },
+        {
+          "nome": "8. Capítulo 7: Ameaças (p. 58–59)",
+          "chars": 6991,
+          "temFonte": false
+        },
+        {
+          "nome": "9. Capítulo 8: Recompensas (p. 60–64)",
+          "chars": 17817,
+          "temFonte": false
+        },
+        {
+          "nome": "10. Apêndice: Condições & Esclarecimentos Finais (p. 65–68)",
+          "chars": 14671,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "macro:pub-faq-123:pubFaq123Macro01",
@@ -58,10 +144,35 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 12,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": {
+        "executada": true,
+        "erro": null,
+        "dialogo": "Buscador Rápido — FAQ T20 1.2 Termo de regra / poder / magia: Buscar & AbrirAbrir Índice",
+        "notificacoes": []
+      },
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

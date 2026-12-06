@@ -6,13 +6,24 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.8",
+    "moduleVersion": "2.7.11",
     "packsCount": 141,
     "packFoldersCount": 40
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T01:17:18.410Z",
-  "pregame_errors": [],
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T01:48:08.721Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -36,8 +47,8 @@
       "Item:poder": 2
     },
     "total_amostras": 6,
-    "aprovadas": 5,
-    "reprovadas": 1,
+    "aprovadas": 6,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
@@ -47,7 +58,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0211\\playwright-evidencias\\Actor_fld211Claudius01.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -190,7 +201,7 @@
           "tracos.resistencias.trevas.bonus"
         ],
         "comparados": 96,
-        "ignorados": 1,
+        "ignorados": 0,
         "na_tela": 96,
         "divergencias": []
       },
@@ -229,21 +240,15 @@
         },
         {
           "alvo": "ataque arma:Chifres",
-          "ok": false,
-          "erro": "timeout de 15000ms em ataque arma:Chifres",
-          "pilha": "Error: timeout de 15000ms em ataque arma:Chifres |     at eval (eval at evaluate (:370:30), <anonymous>:23:52)",
-          "pendente": true,
+          "ok": true,
+          "cartao": true,
           "dialogo": {
-            "titulo": "Configuração de uso de arma: Machado de batalha",
+            "titulo": "Configuração de uso de arma: Chifres",
             "botao": "Usar Habilidade",
             "botoes": [
               "Usar Habilidade"
             ]
           },
-          "dialogos": [
-            "Claudius",
-            "Configuração de uso de arma: Chifres"
-          ],
           "avisos": []
         }
       ],
@@ -403,7 +408,7 @@
           "tracos.resistencias.trevas.bonus"
         ],
         "comparados": 96,
-        "ignorados": 1,
+        "ignorados": 0,
         "na_tela": 96,
         "divergencias": []
       },
@@ -597,7 +602,7 @@
           "tracos.resistencias.trevas.bonus"
         ],
         "comparados": 96,
-        "ignorados": 1,
+        "ignorados": 0,
         "na_tela": 96,
         "divergencias": []
       },

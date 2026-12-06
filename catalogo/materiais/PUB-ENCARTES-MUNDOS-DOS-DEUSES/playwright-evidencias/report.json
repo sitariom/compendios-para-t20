@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.0",
-    "packsCount": 136,
-    "packFoldersCount": 39
+    "moduleVersion": "2.7.11",
+    "packsCount": 141,
+    "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-05T06:22:13.609Z",
+  "executado_em": "2026-12-06T01:56:23.990Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -34,6 +34,21 @@
     "atores_reprovados": 0,
     "falhas": []
   },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 1,
+      "RollTable:doc": 1
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
   "checks": [
     {
       "id": "journalentry:pub-encartes-mundos-dos-deuses:pubEncDeusesJrn1",
@@ -47,8 +62,133 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "1. Os Símbolos Sagrados do Panteão (p. 1–2)",
+          "chars": 524,
+          "temFonte": false
+        },
+        {
+          "nome": "2. Al-Gazara — Mundo Divino de Nimb (p. 4)",
+          "chars": 344,
+          "temFonte": false
+        },
+        {
+          "nome": "3. Arbória — Mundo Divino de Allihanna (p. 6)",
+          "chars": 328,
+          "temFonte": false
+        },
+        {
+          "nome": "4. Chacina — Mundo Divino de Megalokk (p. 8)",
+          "chars": 297,
+          "temFonte": false
+        },
+        {
+          "nome": "5. Drashantyr — Mundo Divino de Kallyadranoch (p. 10)",
+          "chars": 307,
+          "temFonte": false
+        },
+        {
+          "nome": "6. Magika — Mundo Divino de Wynna (p. 12)",
+          "chars": 303,
+          "temFonte": false
+        },
+        {
+          "nome": "7. Odisseia — Mundo Divino de Valkaria (p. 14)",
+          "chars": 292,
+          "temFonte": false
+        },
+        {
+          "nome": "8. Ordine — Mundo Divino de Khalmyr (p. 16)",
+          "chars": 288,
+          "temFonte": false
+        },
+        {
+          "nome": "9. Pelágia — Mundo Divino de Oceano (p. 18)",
+          "chars": 301,
+          "temFonte": false
+        },
+        {
+          "nome": "10. Pyra — Mundo Divino de Thyatis (p. 20)",
+          "chars": 313,
+          "temFonte": false
+        },
+        {
+          "nome": "11. Ramknal — Mundo Divino de Hyninn (p. 22)",
+          "chars": 284,
+          "temFonte": false
+        },
+        {
+          "nome": "12. Serena — Mundo Divino de Marah (p. 24)",
+          "chars": 290,
+          "temFonte": false
+        },
+        {
+          "nome": "13. Shand’krar — Mundo Divino de Aharadak (p. 26)",
+          "chars": 313,
+          "temFonte": false
+        },
+        {
+          "nome": "14. Solaris — Mundo Divino de Azgher (p. 28)",
+          "chars": 270,
+          "temFonte": false
+        },
+        {
+          "nome": "15. Sombria — Mundo Divino de Tenebra (p. 30)",
+          "chars": 287,
+          "temFonte": false
+        },
+        {
+          "nome": "16. Sora — Mundo Divino de Lin-Wu (p. 32)",
+          "chars": 275,
+          "temFonte": false
+        },
+        {
+          "nome": "17. Terápolis — Mundo Divino de Tanna-Toh (p. 34)",
+          "chars": 310,
+          "temFonte": false
+        },
+        {
+          "nome": "18. Thworakkar — Mundo Divino de Thwor (p. 36)",
+          "chars": 299,
+          "temFonte": false
+        },
+        {
+          "nome": "19. Venomia — Mundo Divino de Sszzaas (p. 38)",
+          "chars": 265,
+          "temFonte": false
+        },
+        {
+          "nome": "20. Vitalia — Mundo Divino de Lena (p. 40)",
+          "chars": 268,
+          "temFonte": false
+        },
+        {
+          "nome": "21. Werra — Mundo Divino de Arsenal (p. 42)",
+          "chars": 296,
+          "temFonte": false
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "rolltable:pub-encartes-mundos-dos-deuses:pubEncDeusesTab1",
@@ -62,8 +202,41 @@
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
+      "modo": "deep",
       "biography": null,
-      "biography_screenshot": null
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 20,
+        "sorteados": 20,
+        "naoSorteados": [],
+        "copia": false,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Determina aleatoriamente um dos 20 Mundos Divinos descritos em Encartes Mundos dos Deuses (1d20). 1d20 1d20 7 7 7 Ordine (Khalmyr) Ordine — Mundo Divino de Khalmyr: Reino de simetria rigorosa, lavouras em ângulos perfeitos e aves voando em formação fechada, onde nenhuma casualidade perturba a balança da Justiça.",
+          "resultado": [
+            "Ordine (Khalmyr)"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

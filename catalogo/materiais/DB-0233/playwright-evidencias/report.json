@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.8",
+    "moduleVersion": "2.7.11",
     "packsCount": 141,
     "packFoldersCount": 40
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T00:03:22.371Z",
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T01:55:22.715Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -53,8 +53,8 @@
       "RollTable:doc": 1
     },
     "total_amostras": 15,
-    "aprovadas": 15,
-    "reprovadas": 0,
+    "aprovadas": 14,
+    "reprovadas": 1,
     "tipos_descobertos": []
   },
   "checks": [
@@ -1067,7 +1067,7 @@
       "tipo": "RollTable",
       "subtipo": "doc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\RollTable_db233NomesUban01.png",
-      "ok": true,
+      "ok": false,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -1092,16 +1092,20 @@
       "paginas": null,
       "tabela": {
         "total": 34,
-        "sorteados": 34,
-        "naoSorteados": [],
+        "sorteados": 33,
+        "naoSorteados": [
+          "Diouf"
+        ],
         "copia": false,
-        "erros": [],
+        "erros": [
+          "draw forçado Diouf: Cannot read properties of undefined (reading 'replacement')"
+        ],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 46 46 46 Banyale Banyale",
+          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 19 19 19 Baleri Baleri",
           "resultado": [
-            "Banyale"
+            "Baleri"
           ]
         }
       },
