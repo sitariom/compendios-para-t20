@@ -89,3 +89,37 @@ primeiro); nunca se apagam arquivos não rastreados de pack antes do commit.
 - Acervo legado medido em read-only (`scripts/audit-legado-loop.js`, `catalogo/legado-auditoria.json`):
   1.950 conformes, 3.845 com dívida de contrato (efeitos fora do BaseEffect, imagem/token legado,
   perícias incompletas). Dívida declarada, não silenciada.
+
+## Camada mecânica (v2.7.17) — magias sim, atores ainda não
+
+**Magias: feito.** `scripts/lib/spell-parser.js` lê o bloco de magia do texto extraído
+(`Nome` / `Tipo círculo (Escola)` / `Execução: …; Alcance: …; …`) e só aceita o que confere com
+`scripts/data/tormenta20-spells.json` em **nome + círculo + escola** — lastro canônico, não heurística.
+`scripts/extract-runner.js` grava o item com os campos **verbatim** da fonte (o gate de tela compara
+texto renderizado com o documento) e rodapé `Fonte:`.
+Resultado: **154 magias** em `packs/livros/pub-livro-basico/pub-livro-base-magias`; 44 blocos
+rejeitados com motivo (41 sem lastro canônico, 2 escola divergente, 1 círculo divergente).
+Loop micro 202/202 (154 magias + 48 diários) e gate de tela APROVADO.
+
+**Atores: medido, não publicado.** `scripts/lib/statblock-parser.js` fecha nome, tipo/tamanho,
+Defesa, Fort/Ref/Von, PV, atributos, ND, deslocamento, tesouro, ataques e habilidades — mas o
+rendimento real é baixo porque o texto do PDF sai em duas colunas e o nome da ameaça quase nunca
+fica na linha imediatamente acima da linha de `Defesa`:
+
+| Material | páginas com ficha | blocos fechados | casados com o acervo | valores conferem |
+|---|---:|---:|---:|---:|
+| Ameaças de Arton | 275 | 40 | 30 | 19 |
+| Guia de NPCs | ~80 | 32 | 28 | 25 |
+| Bestiário de Arton | 190 | 35 | 17 | 2 |
+
+Duas saídas possíveis, ambas fora do que dá para fazer num passo só:
+(a) parser com reconstrução de layout (ordenar as colunas pela posição do texto no PDF) — exige
+reprocessar a extração com coordenadas, não só com texto corrido;
+(b) migrar o acervo legado por livro (`LEGADO-AMEACAS-DE-ARTON` → `PUB-AMEACAS-DE-ARTON`, 485 atores
+em Ameaças) — cobertura total, mas esses artefatos hoje reprovam o contrato (3.845 com dívida:
+`EFFECT_NOT_BASE_MODEL`, token/imagem legado), então a migração vem depois de uma remediação.
+
+**Tabelas e macros: não criados.** A extração não preserva a estrutura de linhas de tabela
+(`faixa | resultado`) com confiança suficiente para montar `RollTable` sem inventar resultado; as
+macros dos materiais já publicados foram escritas à mão (DB-0210…0233, RT20, Torre) e não há
+padrão textual equivalente nas revistas antigas.

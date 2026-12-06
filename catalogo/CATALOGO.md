@@ -1,6 +1,6 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-06T17:15:44.658Z`
+> Atualizado em: `2026-12-06T17:23:50.382Z`
 
 ## Resumo Executivo
 - **Total de Artefatos nos Compêndios:** 7414 (**1619** processados pelo agente em compêndios hierárquicos; **5795** no acervo legado manual)
