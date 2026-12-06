@@ -73,6 +73,44 @@ function corrigirDano(item) {
   return mudou;
 }
 
+/** Fórmula aceitável para o parser do Foundry: dados, números, atributos e operadores. */
+const FORMULA_OK = /^[\s0-9dD+\-*/%().@a-zA-Z_]*$/;
+
+function pareceFormula(texto) {
+  const t = String(texto || '').trim();
+  if (!t) return true;
+  if (!FORMULA_OK.test(t)) return false;
+  // frase em português costuma ter espaço entre palavras — fórmula válida não tem duas palavras
+  const palavras = t.split(/\s+/).filter(Boolean);
+  if (palavras.length > 1 && !/[+\-*/%]/.test(t)) return false;
+  return true;
+}
+
+/**
+ * Roll do tipo `formula` com frase no lugar da fórmula quebra o parser de rolagem do Foundry
+ * ("Expected ... but C found"). O texto é preservado em `chatFlavor` e a parte é limpa.
+ */
+function corrigirFormula(item) {
+  const rolls = item?.system?.rolls;
+  if (!Array.isArray(rolls)) return false;
+  let mudou = false;
+  for (const roll of rolls) {
+    if (!roll || roll.type !== 'formula' || !Array.isArray(roll.parts)) continue;
+    for (const parte of roll.parts) {
+      if (!Array.isArray(parte)) continue;
+      const texto = String(parte[0] ?? '').trim();
+      if (!texto || pareceFormula(texto)) continue;
+      parte[0] = '';
+      const flavor = String(item.system.chatFlavor || '');
+      if (!flavor.includes(texto)) {
+        item.system.chatFlavor = `${flavor}${flavor ? ' ' : ''}<p><em>${texto}</em></p>`;
+      }
+      mudou = true;
+    }
+  }
+  return mudou;
+}
+
 function corrigirRole(ator) {
   const role = ator?.system?.detalhes?.role;
   if (role === undefined || ROLE_VALIDO.has(String(role))) return false;
@@ -111,6 +149,10 @@ async function processarPack(dir, opcoes) {
         mudou = true;
         marcas.push('dano');
       }
+      if (opcoes.formula && corrigirFormula(doc)) {
+        mudou = true;
+        marcas.push('formula');
+      }
       if (opcoes.atributos && corrigirAtributosDinamicos(doc)) {
         mudou = true;
         marcas.push('atributos');
@@ -138,7 +180,8 @@ async function main() {
     apply: argv.includes('--apply'),
     dano: true,
     role: true,
-    atributos: true
+    atributos: true,
+    formula: true
   };
   const only = argv.find((a) => a.startsWith('--only='));
   if (only) {
@@ -146,6 +189,7 @@ async function main() {
     opcoes.dano = alvos.includes('dano');
     opcoes.role = alvos.includes('role');
     opcoes.atributos = alvos.includes('atributos');
+    opcoes.formula = alvos.includes('formula');
   }
 
   console.log(`modo: ${opcoes.apply ? 'APLICAR' : 'simular (dry-run)'} | dano=${opcoes.dano} role=${opcoes.role} atributos=${opcoes.atributos}`);

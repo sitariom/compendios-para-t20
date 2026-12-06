@@ -692,8 +692,27 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
         texto: texto.slice(0, 400) || null,
         resultado: lista(visivel?.results).map((r) => r.name || r.text)
       };
+      const limpar = (s) =>
+        String(s || '')
+          .replace(/&lt;/g, '<')
+          .replace(/&gt;/g, '>')
+          .replace(/&amp;/g, '&')
+          .replace(/&#39;/g, "'")
+          .replace(/&quot;/g, '"')
+          .replace(/<[^>]+>/g, ' ')
+          .replace(/s+/g, ' ')
+          .trim();
+      const textoLimpo = limpar(texto);
       if (!cartao) erros.push('draw visível não gerou cartão de tabela');
-      else if (!tabela.chat.resultado.some((n) => n && texto.includes(n)))
+      else if (
+        !tabela.chat.resultado.some((n) => {
+          if (!n) return false;
+          const nome = limpar(n);
+          // o cartão mostra o texto do resultado (com prefixo de faixa); compara pelo começo do nome
+          const recorte = nome.slice(0, Math.min(40, nome.length));
+          return textoLimpo.includes(recorte);
+        })
+      )
         erros.push('cartão da tabela não mostra o resultado sorteado');
     } catch (e) {
       erros.push(`draw visível: ${String(e?.message || e)}`);

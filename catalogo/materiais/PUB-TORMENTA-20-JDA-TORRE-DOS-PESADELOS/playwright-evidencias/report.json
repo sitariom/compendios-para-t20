@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.8",
+    "moduleVersion": "2.7.12",
     "packsCount": 141,
     "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T00:04:59.520Z",
+  "executado_em": "2026-12-06T03:33:51.173Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -692,14 +692,14 @@
         "total": 3,
         "sorteados": 3,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "As duas rolagens de 1d4 da aventura, reunidas. Use o resultado conforme o momento: início de combate (fantasma de Judara) ou incubação (zangão emergindo dos casulos, a partir da segunda rodada no térreo e no subsolo, se restarem casulos). Fonte: Tormenta 20 — JdA: Torre dos Pesadelos, p. 6, 9 e 11. 1d4 1d4 2 2 2 Nada Nada. O silêncio úmido da torre continua; nenhuma criatura nova aparece e Judara ",
+          "texto": "As duas rolagens de 1d4 da aventura, reunidas. Use o resultado conforme o momento: início de combate (fantasma de Judara) ou incubação (zangão emergindo dos casulos, a partir da segunda rodada no térreo e no subsolo, se restarem casulos). Fonte: Tormenta 20 — JdA: Torre dos Pesadelos, p. 6, 9 e 11. 1d4 1d4 1 1 1 Incubação Incubação: um zangão do pesadelo adulto emerge de um casulo (só se restarem ",
           "resultado": [
-            "Nada"
+            "Incubação"
           ]
         }
       },

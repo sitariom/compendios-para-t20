@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.7.13 — 2026-12-05
+
+- **Fórmula inválida em consumível**: `Bomba de Tinta` tinha a frase "Reflexos CD Destreza evita
+  condição lento" como fórmula de rolagem e o parser do Foundry explodia
+  (`Expected … but "C" found`). `fix-legacy-fields` passa a limpar a parte e preservar o texto em
+  `chatFlavor` — 4 itens corrigidos.
+- **Cartão de tabela**: a comparação agora decodifica entidades HTML (`&lt;strong&gt;`) e aceita o
+  começo do nome do resultado, que no cartão vem prefixado pela faixa (`3-4) Fenda no Chão`).
+
+
 ## v2.7.12 — 2026-12-05
 
 - **Armas embutidas em atores** também passam pelo contrato de dano: `fix-legacy-fields` agora varre
