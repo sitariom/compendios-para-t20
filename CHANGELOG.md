@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.11 — 2026-12-05
+
+Dois defeitos reais encontrados ao rodar o gate em lote nos 27 materiais prontos:
+
+- **Diálogo de arma de rolagem anterior**: o vigia do gate clicava no modal **residual** da rolagem
+  anterior (animação), deixando o modal novo aberto e estourando 15 s em `Garras`/`Chifres`. Agora
+  só vale modal que **aparece depois** do início da rolagem.
+- **Rodapé `Fonte:` ausente**: 88 atores de 7 materiais (DB-0226…DB-0232, RT20-025…032) tinham
+  biografia sem rodapé. Novo `scripts/fix-biografia-fonte.js` acrescenta
+  `<p><em>Fonte: <material>, p. <páginas>.</em></p>` usando o **mapa PDF** de cada material
+  (`mapa_pdf_artefatos.json`), sem tocar no resto do texto.
+
+
 ## v2.7.10 — 2026-12-05
 
 O loop do catálogo destravou: **433/433 artefatos validados, 0 bloqueados** no gate DataModel v13+v14.

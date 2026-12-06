@@ -448,6 +448,9 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
   const registrar = async (alvo, executar, ms = 15000) => {
     const antes = cartoes.length;
     const avisosAntes = avisos.length;
+    // Modal da rolagem anterior pode continuar no DOM durante a animação: só vale o que
+    // aparecer depois deste ponto, senão o clique cai no diálogo errado e a rolagem trava.
+    const dialogosAntes = new Set([...document.querySelectorAll('dialog[open], .dialog, .application.dialog')]);
     let pronto = false;
     let dialogo = null;
     let erro = null;
@@ -463,9 +466,11 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
         }
       );
     const vigia = (async () => {
-      for (let i = 0; i < 40 && !pronto; i++) {
+      for (let i = 0; i < 60 && !pronto; i++) {
         const d = acharDialogo();
-        if (d) {
+        if (d && !dialogosAntes.has(d)) {
+          // dá um instante para o handler do modal montar o conteúdo antes do clique
+          await espera(120);
           dialogo = confirmarDialogo(d);
           return;
         }
