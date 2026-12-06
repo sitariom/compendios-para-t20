@@ -12,51 +12,51 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-livro-basico:0mUGVkiXWWWFo80x` | Tormenta 20 — Livro Básico (JdA) — p. 66–75 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:2MYnHaKsmin5wVD4` | Tormenta 20 — Livro Básico (JdA) — p. 216–217 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:4t3BOEgs13yp5YOF` | Tormenta 20 — Livro Básico (JdA) — p. 377–386 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:4tQ3wzTl8w3ijHGn` | Tormenta 20 — Livro Básico (JdA) — p. 387–396 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:6YFWgCA5SiIAhYyC` | Tormenta 20 — Livro Básico (JdA) — p. 240–242 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:7EzmmKxdlVHWnXOg` | Tormenta 20 — Livro Básico (JdA) — p. 14–19 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:8hz3hAdqV6m9L8ux` | Tormenta 20 — Livro Básico (JdA) — p. 176–185 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:97t9CoTPrW4YmnKi` | Tormenta 20 — Livro Básico (JdA) — p. 119–128 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:9BIzoYT3gORJCl1p` | Tormenta 20 — Livro Básico (JdA) — p. 139–143 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:AwuV3GJi2USqzwKa` | Tormenta 20 — Livro Básico (JdA) — p. 146–155 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:EubulJcpuDsBQHrg` | Tormenta 20 — Livro Básico (JdA) — p. 129–138 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:M4NtduE2EPMISTvc` | Tormenta 20 — Livro Básico (JdA) — p. 206–215 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:MgC34q1iMiHGjfTz` | Tormenta 20 — Livro Básico (JdA) — p. 230–239 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:N2tg5JC9P5yCt9jT` | Tormenta 20 — Livro Básico (JdA) — p. 367–376 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:PClj2kld5IL51Scy` | ND 2 — Tormenta 20 — Livro Básico (JdA), p. 297–306 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:PiCOJf8iIpmULbbX` | 01-02 — Tormenta 20 — Livro Básico (JdA), p. 332–341 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:PlvvauvG81vDAVtX` | Tormenta 20 — Livro Básico (JdA) — p. 327–329 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:QAw8eHZjlqgzy9uY` | Tormenta 20 — Livro Básico (JdA) — p. 2 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:SC18MBxnwyiARWLM` | Tormenta 20 — Livro Básico (JdA) — p. 186–195 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:SC5Y9pC6Ww1CNuIB` | Tormenta 20 — Livro Básico (JdA) — p. 156–165 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:WaPt3dYY5vPtHK55` | DEFESA — Tormenta 20 — Livro Básico (JdA), p. 400–407 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:XgkVgmKKNzEIR6T6` | Tormenta 20 — Livro Básico (JdA) — p. 96–105 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:aCshXMz66mKHmbg3` | Tormenta 20 — Livro Básico (JdA) — p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:aZ80ndXgqxJQbolN` | Tormenta 20 — Livro Básico (JdA) — p. 6–7 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:bUiO6TepzkQiuWFt` | Tormenta 20 — Livro Básico (JdA) — p. 9–10 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:elGVbbMTzOUavirA` | Tormenta 20 — Livro Básico (JdA) — p. 86–95 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:gJjmaTIqzQRuQxx0` | Tormenta 20 — Livro Básico (JdA) — p. 32–41 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:gWWGko9tOFesVI1x` | Tormenta 20 — Livro Básico (JdA) — p. 52–61 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:i5fMlExCmY40YZbN` | Tormenta 20 — Livro Básico (JdA) — p. 357–366 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:k2xCxDV419DNnfkB` | Tormenta 20 — Livro Básico (JdA) — p. 22–31 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:lij0yH1pFcuRbwLA` | Tormenta 20 — Livro Básico (JdA) — p. 76–85 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:m27NOvg9N3QMAsle` | ND 5 — Tormenta 20 — Livro Básico (JdA), p. 307–316 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:nCVHVrL2zbHshgqi` | ND 1/4 — Tormenta 20 — Livro Básico (JdA), p. 287–296 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:oTXQOAkq9uVJeMPf` | Tormenta 20 — Livro Básico (JdA) — p. 352–355 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:qnaTEe6Fhz9Si5fI` | Tormenta 20 — Livro Básico (JdA) — p. 248–257 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:qnd5Ey8mi84B3Avb` | Tormenta 20 — Livro Básico (JdA) — p. 116–117 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:rE5B4DVMgLOPz6tB` | Tormenta 20 — Livro Básico (JdA) — p. 166–173 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:rL9OWldOKJOyDt6q` | Tormenta 20 — Livro Básico (JdA) — p. 106–115 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:s5YmpQ7tSpwg4ewv` | Tormenta 20 — Livro Básico (JdA) — p. 342–351 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:sRsg9rODTfYYGtAr` | Tormenta 20 — Livro Básico (JdA) — p. 220–229 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:sZuPGiYcd09GHaon` | Tormenta 20 — Livro Básico (JdA) — p. 258–267 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:t0cWtowU9TNG7Mij` | Tormenta 20 — Livro Básico (JdA) — p. 62–64 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:v37kWccPnbAcEfhF` | Tormenta 20 — Livro Básico (JdA) — p. 397–398 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:vfPszKZNMMZg3z79` | Tormenta 20 — Livro Básico (JdA) — p. 244–245 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:wvx03BEdIe851Fxe` | Tormenta 20 — Livro Básico (JdA) — p. 268–277 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:xEb3JR9HIEe75prD` | Tormenta 20 — Livro Básico (JdA) — p. 278–285 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:xY8IOGMWbXs8Ge6t` | Tormenta 20 — Livro Básico (JdA) — p. 317–326 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-livro-basico:xaKlFXIZv2UsRZUG` | Tormenta 20 — Livro Básico (JdA) — p. 196–205 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:0sIJJWNvxWptSgEl` | Tormenta 20 — Livro Básico (JdA) — p. 139–143 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:1lFYG0imIZCOvQ3Z` | Tormenta 20 — Livro Básico (JdA) — p. 76–85 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:3J8SJrHd22aPZt5i` | Tormenta 20 — Livro Básico (JdA) — p. 14–19 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:47cggiCuWB2QvZl5` | Tormenta 20 — Livro Básico (JdA) — p. 32–41 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:5Z9cu3KTpNb10ima` | ND 5 — Tormenta 20 — Livro Básico (JdA), p. 307–316 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:AMOl6KQcKEgwdR54` | Tormenta 20 — Livro Básico (JdA) — p. 258–267 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:AxSdbb2l71JrQHf4` | Tormenta 20 — Livro Básico (JdA) — p. 96–105 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:BTO8kD7C90ah8K8T` | Tormenta 20 — Livro Básico (JdA) — p. 52–61 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:BrRf1xOrbuUkG6gq` | Tormenta 20 — Livro Básico (JdA) — p. 342–351 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:DGzndvaXIbl0pJS7` | Tormenta 20 — Livro Básico (JdA) — p. 186–195 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:ErzIzo6Kps5RJEOV` | Tormenta 20 — Livro Básico (JdA) — p. 66–75 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:GNcEMCGwHdCxvI7v` | Tormenta 20 — Livro Básico (JdA) — p. 357–366 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:JePU994pR2qOmmmJ` | Tormenta 20 — Livro Básico (JdA) — p. 327–329 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:NXN7dC0eamgul9N6` | Tormenta 20 — Livro Básico (JdA) — p. 248–257 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:O3XXCkz5OUh2wJcj` | Tormenta 20 — Livro Básico (JdA) — p. 268–277 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:OlKLxLrtdhwG9AOC` | Tormenta 20 — Livro Básico (JdA) — p. 146–155 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:OsuSYbh6T4tlVcok` | Tormenta 20 — Livro Básico (JdA) — p. 397–398 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:PRSi3T5DKJv6rbko` | Tormenta 20 — Livro Básico (JdA) — p. 6–7 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:PVmP1osCuJYeIi2T` | Tormenta 20 — Livro Básico (JdA) — p. 116–117 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:SbtLZ1FHMFqqZpxj` | Tormenta 20 — Livro Básico (JdA) — p. 196–205 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:UybyufnlTvwJ2xUD` | Tormenta 20 — Livro Básico (JdA) — p. 166–173 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:W1BvDyytxzJDMJ19` | Tormenta 20 — Livro Básico (JdA) — p. 9–10 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:XGCVelfyWzmfBTHC` | Tormenta 20 — Livro Básico (JdA) — p. 2 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:YCiaCtfE3xky1gwI` | Tormenta 20 — Livro Básico (JdA) — p. 176–185 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:a3dEbnhfKEpD2PKv` | Tormenta 20 — Livro Básico (JdA) — p. 367–376 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:bwEWx7vHB0TpY5zm` | Tormenta 20 — Livro Básico (JdA) — p. 377–386 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:czrpK8ZsEKv3G1Kv` | Tormenta 20 — Livro Básico (JdA) — p. 129–138 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:dPeLyMtbONn1nxAp` | 01-02 — Tormenta 20 — Livro Básico (JdA), p. 332–341 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:dyFoaPjIeJ2EYlZF` | DEFESA — Tormenta 20 — Livro Básico (JdA), p. 400–407 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:eihZnh5zLNcZXfoY` | Tormenta 20 — Livro Básico (JdA) — p. 106–115 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:j084I1ALwr1Pl5nt` | Tormenta 20 — Livro Básico (JdA) — p. 119–128 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:j19yLb34sDYDRfSI` | Tormenta 20 — Livro Básico (JdA) — p. 86–95 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:nK4C067lns2W62fS` | Tormenta 20 — Livro Básico (JdA) — p. 156–165 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:nP4bxUnce5bwIqNO` | ND 1/4 — Tormenta 20 — Livro Básico (JdA), p. 287–296 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:pfViMxCU9QI4q9He` | Tormenta 20 — Livro Básico (JdA) — p. 206–215 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:q7eMhwoaPkzxrRQt` | Tormenta 20 — Livro Básico (JdA) — p. 230–239 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:qCte2npXnbUDHber` | Tormenta 20 — Livro Básico (JdA) — p. 62–64 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:qYZvuwybXLAzmrpm` | Tormenta 20 — Livro Básico (JdA) — p. 278–285 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:rdDMeT2rks3Lq8Ro` | Tormenta 20 — Livro Básico (JdA) — p. 387–396 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:sZXZYFZoiIDCmyeJ` | Tormenta 20 — Livro Básico (JdA) — p. 22–31 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:t3r18FhwOEGXIUe4` | Tormenta 20 — Livro Básico (JdA) — p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:w2jCr4f6ZLUlP7sL` | Tormenta 20 — Livro Básico (JdA) — p. 216–217 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:xS0Yaa7Kmfl7nqHR` | Tormenta 20 — Livro Básico (JdA) — p. 317–326 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:xynDhcdPQO8Umt1k` | ND 2 — Tormenta 20 — Livro Básico (JdA), p. 297–306 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:yG3H9psifjrtUYyV` | Tormenta 20 — Livro Básico (JdA) — p. 244–245 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:yMMQ6tttLU81umrR` | Tormenta 20 — Livro Básico (JdA) — p. 352–355 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:yWNTvo8d2KOPLzrz` | Tormenta 20 — Livro Básico (JdA) — p. 240–242 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-livro-basico:yjJhxyJFMQmU8gp4` | Tormenta 20 — Livro Básico (JdA) — p. 220–229 | JournalEntry | doc | 0 | `VALIDADO` |

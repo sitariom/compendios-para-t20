@@ -12,19 +12,19 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0191:2la16eAbf5nIMv7r` | A DÉCIMA — Dragão Brasil #191, p. 53–62 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:3QlLmrQdjz88tU6t` | Dragão Brasil #191 — p. 46–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:80x3NugNZX0ydH4s` | Dragão Brasil #191 — p. 77–81 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:EyierrT866oNnEZt` | D I C A S D E M E S T R E — Dragão Brasil #191, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:GsrQLfJqX1y8OKDg` | A D A P T A Ç Ã O — Dragão Brasil #191, p. 41–42 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:KZKTc4WxvIrUkj2l` | Dragão Brasil #191 — p. 74 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:ORKDaZCQ5AiL6jyG` | A D A P T A Ç Ã O — Dragão Brasil #191, p. 31–40 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:PGvM1XjyXWa2Jy4j` | CONSELHEIROS — Dragão Brasil #191, p. 113–121 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:PXUZ6bqlbQrqCHJq` | Dragão Brasil #191 — p. 11 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:RUeXyc2ioAgt9bAO` | DESENVOLVA OS — Dragão Brasil #191, p. 24–28 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:cplJ6PxeU0IDTD6v` | Dragão Brasil #191 — p. 64–73 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:oGCmKqMsl5dhQnSV` | DRAGAO — Dragão Brasil #191, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:rZZgwwCOaDe3z8tY` | Dragão Brasil #191 — p. 83–85 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:sn5mkLFcDFjDoWsE` | Dragão Brasil #191 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:ubbOJDjtM9IKtsT4` | A SEGUNDA CELA — Dragão Brasil #191, p. 99–105 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0191:w9AwzTrlG8o2INXT` | PRÓLOGO — Dragão Brasil #191, p. 89–98 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:0Tqpx5RmiXYfgPGV` | Dragão Brasil #191 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:35hk26gd94Klbhhs` | A DÉCIMA — Dragão Brasil #191, p. 53–62 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:GMLXKxYimRAI8rwe` | A SEGUNDA CELA — Dragão Brasil #191, p. 99–105 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:HkMiDmxJV7jjoYJv` | Dragão Brasil #191 — p. 11 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:SF2gx0nGwyiLlaGE` | Dragão Brasil #191 — p. 46–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:TOsNRTzw6T0b3IIi` | D I C A S D E M E S T R E — Dragão Brasil #191, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:arf9OHtc7WOBhgwv` | Dragão Brasil #191 — p. 64–73 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:bj9Ds44toA4zcTv5` | PRÓLOGO — Dragão Brasil #191, p. 89–98 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:eTmJo3rDGA8OxoD7` | DRAGAO — Dragão Brasil #191, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:g16JobmmGhpVXdbs` | A D A P T A Ç Ã O — Dragão Brasil #191, p. 41–42 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:k7owxo6zHPLlo8eG` | CONSELHEIROS — Dragão Brasil #191, p. 113–121 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:kCRQCJ3v6vOU33er` | DESENVOLVA OS — Dragão Brasil #191, p. 24–28 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:nT5Hw4cnKNkjGSIS` | Dragão Brasil #191 — p. 83–85 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:o1r1mYnQ7u0sCwfo` | A D A P T A Ç Ã O — Dragão Brasil #191, p. 31–40 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:u9lhDhIquDfnO8Yr` | Dragão Brasil #191 — p. 77–81 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0191:yB4vakC44rAqjuho` | Dragão Brasil #191 — p. 74 | JournalEntry | doc | 0 | `VALIDADO` |

@@ -12,17 +12,17 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0199:0tEKw1nLhCrH4OJD` | AVENTU — Dragão Brasil #199, p. 3 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:5xAEAjIKVL2QKwCv` | A VOLTA DA LEBRE — Dragão Brasil #199, p. 50–59 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:5yLRgIu2tCnpNhXm` | Dragão Brasil #199 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:DX5yD6ij4aOjM32a` | Dragão Brasil #199 — p. 99–101 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:GuApFwfv93v86Ydo` | A D A P T A Ç Ã O — Dragão Brasil #199, p. 31–40 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:LlSPOK53oEtzvIT5` | LIGA DOS DEFENSORES — Dragão Brasil #199, p. 1 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:MrtvJ8UXxUqFkilU` | A D A P T A Ç Ã O — Dragão Brasil #199, p. 41–48 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:Yvr54T9JZqn8sr5C` | Dragão Brasil #199 — p. 60–63 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:a7qH2Hi5BTGlz332` | A CAPA — Dragão Brasil #199, p. 5–11 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:fBpWhOOw2zJaGLJQ` | Dragão Brasil #199 — p. 66–71 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:j9XbQPHRkHwZGH2G` | SAMURAI — Dragão Brasil #199, p. 91–97 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:kGi2DiSHdweKbPtu` | Dragão Brasil #199 — p. 81–90 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:mdhefK4DtkksgvIU` | D I C A S D E M E S T R E — Dragão Brasil #199, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0199:s0NM0OwV0kMpJvFa` | Dragão Brasil #199 — p. 24–28 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:2ZESx1vi8rN8TzZr` | Dragão Brasil #199 — p. 66–71 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:3fGIJuXDEtqzMFd4` | Dragão Brasil #199 — p. 99–101 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:8LpZKAuGy06mG3Cc` | Dragão Brasil #199 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:Cfny7sEA2Ds2xFmD` | A D A P T A Ç Ã O — Dragão Brasil #199, p. 31–40 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:E8RXAhhWFYwjphY6` | AVENTU — Dragão Brasil #199, p. 3 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:JPNNTzrFzG2c3KZE` | Dragão Brasil #199 — p. 81–90 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:NXNnY2b1N0FXTyVZ` | Dragão Brasil #199 — p. 60–63 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:W3wKxtRwbgRbNSj7` | A D A P T A Ç Ã O — Dragão Brasil #199, p. 41–48 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:X2AOcJgOgAXe8Mns` | D I C A S D E M E S T R E — Dragão Brasil #199, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:YzoUWC9wzm4uZmbx` | Dragão Brasil #199 — p. 24–28 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:ePJp7rLHmpz8ohGw` | A VOLTA DA LEBRE — Dragão Brasil #199, p. 50–59 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:fig3tDfZNs4gn2rT` | LIGA DOS DEFENSORES — Dragão Brasil #199, p. 1 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:iwmFJV3dEIiXiYw8` | SAMURAI — Dragão Brasil #199, p. 91–97 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0199:rYMqDhw09gTnnsVv` | A CAPA — Dragão Brasil #199, p. 5–11 | JournalEntry | doc | 0 | `VALIDADO` |

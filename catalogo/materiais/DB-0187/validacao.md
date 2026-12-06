@@ -12,20 +12,20 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0187:3jMbUjzKSM69i1el` | C H E F E D E F A S E — Dragão Brasil #187, p. 112–113 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:6GpngRfqlzl1KFix` | DISTINTAMENTE — Dragão Brasil #187, p. 69–71 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:BeZxNWskRbLCtQjh` | Dragão Brasil #187 — p. 85–89 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:DsnXJGocPcmHSt7Q` | FUMÓDROMO — Dragão Brasil #187, p. 102–111 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:Ls90nENu7QWscQ90` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 35–38 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:NMb9gaPX8GjWrcbv` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 47–48 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:Pp2CBA3yGeBBBfYd` | RANDE APOTECÁRIO, SEGUE MINHA NARRATIVA, OU A TRANSCRIÇÃO — Dragão Brasil #187, p. 74–83 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:WH53c1BL7rrlX29T` | D I C A S D E M E S T R E — Dragão Brasil #187, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:fXE0htY1uVZy9ifU` | Dragão Brasil #187 — p. 24–30 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:foScAIuPxXgvMVZr` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 44–45 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:nLMX3qp23qd4dSAL` | Dragão Brasil #187 — p. 97–100 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:vxPg2yQzbHdBuD6p` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 40–41 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:w7ISzQt0UtPP1WCe` | T O O L B O X — Dragão Brasil #187, p. 59–67 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:yXRqKs8UfMLVkzkQ` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 50–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:zIjKfRlU3GHR4p1m` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 54–56 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:zKFUwOXQjPVnbY71` | ND 4 — Dragão Brasil #187, p. 91–93 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0187:zfTcUIYT9GiMrWWA` | Dragão Brasil #187 — p. 13–14 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:BpP5f9c4FrhIF3l6` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 54–56 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:FuNVSRqSMmN8MMSi` | C H E F E D E F A S E — Dragão Brasil #187, p. 112–113 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:MYnr1dAYga00AoPA` | Dragão Brasil #187 — p. 13–14 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:PbFkKNEDmThuX1Cc` | Dragão Brasil #187 — p. 97–100 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:PgU7g1kgHHrwXbxp` | T O O L B O X — Dragão Brasil #187, p. 59–67 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:SbBG3xLVI7p0vifg` | Dragão Brasil #187 — p. 85–89 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:XUNAqMENzDfTgAnp` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 35–38 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:fcwUJCJY0EhuBZ82` | ND 4 — Dragão Brasil #187, p. 91–93 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:gxDIyNkLWCLEjYZh` | DISTINTAMENTE — Dragão Brasil #187, p. 69–71 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:kiPT6mlJDHdH2FDc` | D I C A S D E M E S T R E — Dragão Brasil #187, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:o2NQlWNurr3k0N2Z` | Dragão Brasil #187 — p. 24–30 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:oU37fAKmNbSJ1KsI` | RANDE APOTECÁRIO, SEGUE MINHA NARRATIVA, OU A TRANSCRIÇÃO — Dragão Brasil #187, p. 74–83 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:okjZ4UB6RZQFPrbX` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 50–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:p4012k3d81PDIH9e` | FUMÓDROMO — Dragão Brasil #187, p. 102–111 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:q2p0GSI2BFCtxm81` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 44–45 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:x9H0T6A1v973BXfU` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 47–48 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0187:y1ap4emiuVx5n8DF` | A D A P T A Ç Ã O — Dragão Brasil #187, p. 40–41 | JournalEntry | doc | 0 | `VALIDADO` |

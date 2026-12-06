@@ -6,24 +6,13 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.15",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T04:39:42.874Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T06:10:56.604Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -43,65 +32,31 @@
       "JournalEntry:doc": 1
     },
     "total_amostras": 1,
-    "aprovadas": 1,
-    "reprovadas": 0,
+    "aprovadas": 0,
+    "reprovadas": 1,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0115:Th0h9fz32L9ZLTU1",
+      "id": "journalentry:db-0115:qDxdavJQLwzEPx9U",
       "nome": "AMIGOS DE KLUNC — Dragão Brasil #115, p. 69–72",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0115\\playwright-evidencias\\JournalEntry_Th0h9fz32L9ZLTU1.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0115\\playwright-evidencias\\JournalEntry_qDxdavJQLwzEPx9U.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0115-diarios.JournalEntry.qDxdavJQLwzEPx9U",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 69",
-          "chars": 8127,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 70",
-          "chars": 9038,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 71",
-          "chars": 9068,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 72",
-          "chars": 1546,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0115-diarios.JournalEntry.qDxdavJQLwzEPx9U"
     }
   ]
 }

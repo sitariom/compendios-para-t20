@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.7.16 — 2026-12-06
+
+- **Packs regenerados**: a limpeza de churn da v2.7.15 apagou MANIFESTs que o `CURRENT` referenciava
+  e o módulo publicado não abria nenhum pack. Todos os packs de digesto foram reescritos do zero e
+  os 207 packs do módulo foram verificados abrindo cada LevelDB.
+- **Regra de higiene corrigida**: o churn de `packs/` é commitado (`git add -A` primeiro); nunca se
+  apagam arquivos não rastreados de pack antes do commit.
+
+
 ## v2.7.15 — 2026-12-06
 
 - **Gate de era corrigido**: `Defesa` e `ND` NÃO são exclusivos de Tormenta20 — o Tormenta RPG

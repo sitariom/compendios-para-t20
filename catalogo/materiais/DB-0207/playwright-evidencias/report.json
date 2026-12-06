@@ -6,24 +6,13 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.15",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T04:43:24.823Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T06:11:47.753Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -43,160 +32,52 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 2,
-    "reprovadas": 0,
+    "aprovadas": 0,
+    "reprovadas": 2,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0207:0Azxw1X6n6dE9KTy",
+      "id": "journalentry:db-0207:1J6m43SKu3HSQFvE",
+      "nome": "ENFRENTANDO O BLOQUEIO — Dragão Brasil #207, p. 45–54",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0207\\playwright-evidencias\\JournalEntry_1J6m43SKu3HSQFvE.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0207-diarios.JournalEntry.1J6m43SKu3HSQFvE",
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": null,
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0207-diarios.JournalEntry.1J6m43SKu3HSQFvE"
+    },
+    {
+      "id": "journalentry:db-0207:6uGzreYR8j0gSt3n",
       "nome": "DRAGAO — Dragão Brasil #207, p. 1–6",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0207\\playwright-evidencias\\JournalEntry_0Azxw1X6n6dE9KTy.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0207\\playwright-evidencias\\JournalEntry_6uGzreYR8j0gSt3n.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0207-diarios.JournalEntry.6uGzreYR8j0gSt3n",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 1",
-          "chars": 502,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 2",
-          "chars": 2858,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 3",
-          "chars": 1165,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 4",
-          "chars": 750,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 5",
-          "chars": 2124,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 6",
-          "chars": 1362,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0207:7aue7DV8YVha9uCp",
-      "nome": "FERAS DE — Dragão Brasil #207, p. 35–44",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0207\\playwright-evidencias\\JournalEntry_7aue7DV8YVha9uCp.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 35",
-          "chars": 3096,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 36",
-          "chars": 2308,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 37",
-          "chars": 2880,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 38",
-          "chars": 1683,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 39",
-          "chars": 2080,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 40",
-          "chars": 2293,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 41",
-          "chars": 2994,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 42",
-          "chars": 2613,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 43",
-          "chars": 2281,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 44",
-          "chars": 1898,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0207-diarios.JournalEntry.6uGzreYR8j0gSt3n"
     }
   ]
 }

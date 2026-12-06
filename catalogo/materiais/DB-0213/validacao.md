@@ -12,15 +12,15 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0213:19f0N1lvx0cmsvXB` | MANTO & ADAGA — Dragão Brasil #213, p. 47–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:JbSKO736ZdkHpSOb` | AÇÕES DE AFINIDADE — Dragão Brasil #213, p. 27–35 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:Kp0YJGhnYNAYhXuh` | Dragão Brasil #213 — p. 117–124 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:Mvs2aVBlUgQPd9ET` | ESPADA CAÓTICA — Dragão Brasil #213, p. 62–69 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:NOBl6xsCZBKPFzea` | DRAGAO — Dragão Brasil #213, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:RWdITxOK2biOkQvx` | ARTE POR DAN RAMOS — Dragão Brasil #213, p. 76–82 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:Wp0nb5oaJMwcsG22` | O QUE — Dragão Brasil #213, p. 18–24 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:aspVoqim3WKTm8Kx` | Dragão Brasil #213 — p. 53–60 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:hNWMBbykWfSSiZmF` | Dragão Brasil #213 — p. 71–74 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:n2XYS8JTi5ZaUMHb` | RESENHA — Dragão Brasil #213, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:p9J3D4fLg4qkqqyU` | CAVALEIRO DA LUA — Dragão Brasil #213, p. 37–46 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0213:rL4tsqMlPBeyL8vb` | SEJA UM APOIADOR — Dragão Brasil #213, p. 107–116 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:6qjJ39DpoPpGKFOq` | ESPADA CAÓTICA — Dragão Brasil #213, p. 62–69 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:Bgx8pR0xpDh6iun7` | RESENHA — Dragão Brasil #213, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:EmdhaVfXHvEL2R8v` | CAVALEIRO DA LUA — Dragão Brasil #213, p. 37–46 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:chepmyvYrZE3r3kJ` | ARTE POR DAN RAMOS — Dragão Brasil #213, p. 76–82 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:f3y9keyNPuu0RMGF` | AÇÕES DE AFINIDADE — Dragão Brasil #213, p. 27–35 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:iEMcEqs7R1E0nUNN` | DRAGAO — Dragão Brasil #213, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:kHjfvxOudqyd1lh3` | SEJA UM APOIADOR — Dragão Brasil #213, p. 107–116 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:kTA9FKmP0DcPLNPE` | Dragão Brasil #213 — p. 117–124 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:lese31Y0SV2j78yL` | Dragão Brasil #213 — p. 71–74 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:q9hW65etMdF9vSoZ` | O QUE — Dragão Brasil #213, p. 18–24 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:rLvPdcTyOfJD2Wso` | MANTO & ADAGA — Dragão Brasil #213, p. 47–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0213:stA0wYCSKHTK2qBf` | Dragão Brasil #213 — p. 53–60 | JournalEntry | doc | 0 | `VALIDADO` |

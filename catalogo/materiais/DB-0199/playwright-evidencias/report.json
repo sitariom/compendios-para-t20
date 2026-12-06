@@ -6,24 +6,13 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.15",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T04:42:31.378Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T06:11:35.666Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -43,120 +32,52 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 2,
-    "reprovadas": 0,
+    "aprovadas": 0,
+    "reprovadas": 2,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0199:3PSeXjVzU8HSFDSX",
-      "nome": "D I C A S D E M E S T R E — Dragão Brasil #199, p. 18–22",
+      "id": "journalentry:db-0199:0tEKw1nLhCrH4OJD",
+      "nome": "AVENTU — Dragão Brasil #199, p. 3",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0199\\playwright-evidencias\\JournalEntry_3PSeXjVzU8HSFDSX.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0199\\playwright-evidencias\\JournalEntry_0tEKw1nLhCrH4OJD.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0199-diarios.JournalEntry.0tEKw1nLhCrH4OJD",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 18",
-          "chars": 2043,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 19",
-          "chars": 255,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 20",
-          "chars": 3447,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 21",
-          "chars": 376,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 22",
-          "chars": 3684,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0199-diarios.JournalEntry.0tEKw1nLhCrH4OJD"
     },
     {
-      "id": "journalentry:db-0199:56UkdKDKiRrZqAIg",
-      "nome": "Dragão Brasil #199 — p. 99–101",
+      "id": "journalentry:db-0199:5xAEAjIKVL2QKwCv",
+      "nome": "A VOLTA DA LEBRE — Dragão Brasil #199, p. 50–59",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0199\\playwright-evidencias\\JournalEntry_56UkdKDKiRrZqAIg.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0199\\playwright-evidencias\\JournalEntry_5xAEAjIKVL2QKwCv.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0199-diarios.JournalEntry.5xAEAjIKVL2QKwCv",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 99",
-          "chars": 2071,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 100",
-          "chars": 3018,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 101",
-          "chars": 2883,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0199-diarios.JournalEntry.5xAEAjIKVL2QKwCv"
     }
   ]
 }

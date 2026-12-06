@@ -12,17 +12,17 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0205:2HQb2bgCC7hjfV3Q` | Dragão Brasil #205 — p. 120–122 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:5AiS5T1qyeNej81X` | BICHO DE SETE CABEÇAS — Dragão Brasil #205, p. 19–24 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:9fVptRyuZdPJqNB3` | NAHOBINO — Dragão Brasil #205, p. 33–42 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:AWIffAtpLJxMVzuo` | Dragão Brasil #205 — p. 85–86 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:MIWOu9oEDX1fzha9` | DRAGAO — Dragão Brasil #205, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:MMsBLxOsyRuftP57` | TRANSCENDENDO COM — Dragão Brasil #205, p. 27–31 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:PG1RWSv2GoXmEnlG` | RESUMO DA AVENTURA — Dragão Brasil #205, p. 63–72 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:QOdcHTT6cgzOVwsI` | SEJA UM APOIADOR — Dragão Brasil #205, p. 110–119 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:QrP5u737Dn3lSO6I` | PODERES DE — Dragão Brasil #205, p. 54–60 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:Ubjx5Gl71HkHtjRK` | GOSTANDO — Dragão Brasil #205, p. 44–53 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:UpCaZdOTryT87PXp` | Dragão Brasil #205 — p. 88–92 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:eQePpRDTbJbRNqT6` | MARMITAS E — Dragão Brasil #205, p. 105–108 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:qKgpUVvCDkH5fjzB` | RESENHA — Dragão Brasil #205, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0205:z5O9CYEAKsglp1ih` | ASTRAS NA — Dragão Brasil #205, p. 75–84 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:3HE53VyOyKxEeIey` | SEJA UM APOIADOR — Dragão Brasil #205, p. 110–119 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:4SOWjvG8qw86cPN4` | PODERES DE — Dragão Brasil #205, p. 54–60 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:52UVJAt6LwmdRgBn` | RESUMO DA AVENTURA — Dragão Brasil #205, p. 63–72 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:70LF1jLxzsNpvapv` | Dragão Brasil #205 — p. 85–86 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:8A1KgCWFd0GOT7JW` | Dragão Brasil #205 — p. 120–122 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:GEnjqjrS5nlvYRP3` | BICHO DE SETE CABEÇAS — Dragão Brasil #205, p. 19–24 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:SkXUUxa6eDRujgL6` | GOSTANDO — Dragão Brasil #205, p. 44–53 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:VLWMj5kWQWKf4x3m` | Dragão Brasil #205 — p. 88–92 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:WnSlbFkAkwAnjPr0` | ASTRAS NA — Dragão Brasil #205, p. 75–84 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:XPrT0mh4QDH2jCLd` | RESENHA — Dragão Brasil #205, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:hyNhNIObhR5m1nvW` | NAHOBINO — Dragão Brasil #205, p. 33–42 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:opMZI220A2NxIhmP` | TRANSCENDENDO COM — Dragão Brasil #205, p. 27–31 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:r2it5ekinFINMleV` | MARMITAS E — Dragão Brasil #205, p. 105–108 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0205:sGdfh4EoVj9XylnJ` | DRAGAO — Dragão Brasil #205, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |

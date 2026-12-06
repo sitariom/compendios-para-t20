@@ -12,16 +12,16 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0217:4P2Z0tjCyeHL2xFk` | SEJA UM APOIADOR — Dragão Brasil #217, p. 112–121 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:83JtWR8BcIg7josb` | BRUXA DE PALHA — Dragão Brasil #217, p. 25–32 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:9OCJttyTTloSz75v` | TORRE INVERTIDA — Dragão Brasil #217, p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:BPIbo7aNf7pZmiXO` | Dragão Brasil #217 — p. 62–64 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:FiJk5hfINcBqDsQG` | Dragão Brasil #217 — p. 122–126 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:IvrpjKCo3yHSAmdc` | VALE A PENA — Dragão Brasil #217, p. 18–23 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:JU83P6788mBuNlXh` | AÇÕES — Dragão Brasil #217, p. 35–40 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:P4UJ5GyUBat9ebdj` | O MUNDO ERA UMA CABEÇA CORTADA — Dragão Brasil #217, p. 67–69 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:UkR1edLuo67PX5nM` | Dragão Brasil #217 — p. 107–110 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:VeZ6wyVBHpLYMB2y` | FLAUTA ENVOLVENTE — Dragão Brasil #217, p. 71–77 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:lAZYYQ4tkPzUZrCv` | RESENHA — Dragão Brasil #217, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:mzeRnNP7mf6TGeB1` | NICOLA DEGOBBIS — Dragão Brasil #217, p. 52–61 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0217:r9MKdUpq8pLhsvXj` | DRAGAO — Dragão Brasil #217, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:24yIEsNeuH567bQf` | DRAGAO — Dragão Brasil #217, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:3Ev8shNmj03SCWa7` | AÇÕES — Dragão Brasil #217, p. 35–40 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:8wrRc0JM6yqyvuqO` | SEJA UM APOIADOR — Dragão Brasil #217, p. 112–121 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:AXtcpsMH2dhsGcDU` | O MUNDO ERA UMA CABEÇA CORTADA — Dragão Brasil #217, p. 67–69 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:NjcY5HH8pDHOWOrb` | RESENHA — Dragão Brasil #217, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:RbhP04ji9HsFwrvl` | Dragão Brasil #217 — p. 107–110 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:RzvaJ0HIaiShQSY0` | TORRE INVERTIDA — Dragão Brasil #217, p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:p8W9UPQMNyCuTu5R` | Dragão Brasil #217 — p. 62–64 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:pK1fDwTKBpHv5g6v` | VALE A PENA — Dragão Brasil #217, p. 18–23 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:uFDje3mDFVLMMcDe` | Dragão Brasil #217 — p. 122–126 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:wNTUHYs9EPpo1h17` | FLAUTA ENVOLVENTE — Dragão Brasil #217, p. 71–77 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:wXwo32NFXqYRZ6RE` | BRUXA DE PALHA — Dragão Brasil #217, p. 25–32 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0217:xMSkPSXfjToQFWg7` | NICOLA DEGOBBIS — Dragão Brasil #217, p. 52–61 | JournalEntry | doc | 0 | `VALIDADO` |

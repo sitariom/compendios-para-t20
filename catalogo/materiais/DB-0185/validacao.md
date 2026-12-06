@@ -12,15 +12,15 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0185:0AFFIOmaeJzIVZBH` | MENTE — Dragão Brasil #185, p. 44–47 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:8Q5IVVQrXGwV6xEa` | A VOLTA DO HERÓI — Dragão Brasil #185, p. 36–42 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:EuNJC8ygNywS67hG` | Dragão Brasil #185 — p. 13–14 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:VHDjVjaOcEVbprqQ` | Dragão Brasil #185 — p. 11 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:Y8E6PAyj2iQ6m8jE` | CHEFE DE FASE — Dragão Brasil #185, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:ZHQI31rZ3SxQQoZb` | ND 11 — Dragão Brasil #185, p. 65–67 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:bKjI4SF7weZYSdOr` | Dragão Brasil #185 — p. 60–63 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:c99ZQePnSzcRPukF` | INTERFLORADO — Dragão Brasil #185, p. 20–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:lzewgaAVdxXBXvz6` | D I C A S D E M E S T R E — Dragão Brasil #185, p. 16–18 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:n8P8CNnhko8SI2Uf` | Dragão Brasil #185 — p. 81–85 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:vN7oJ7hYWni1WQsb` | Dragão Brasil #185 — p. 71–80 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0185:yLdUoY7PGowgiFIk` | Dragão Brasil #185 — p. 50–59 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:4veCGA9lwmq2HVB4` | Dragão Brasil #185 — p. 11 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:6M0Kytgw44xbBGGi` | ND 11 — Dragão Brasil #185, p. 65–67 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:PEUOojRsg3Znavwb` | Dragão Brasil #185 — p. 71–80 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:RYwpf4Zf2P6NY7Lu` | CHEFE DE FASE — Dragão Brasil #185, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:UaRVsRrK7z0rGxSB` | A VOLTA DO HERÓI — Dragão Brasil #185, p. 36–42 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:W183cHILGTVAeoUR` | Dragão Brasil #185 — p. 13–14 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:WKfsYrAwjrJ32wnx` | INTERFLORADO — Dragão Brasil #185, p. 20–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:beuoQzJzFiojxtUC` | Dragão Brasil #185 — p. 50–59 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:jQz3aRl0hJ8OvzpO` | D I C A S D E M E S T R E — Dragão Brasil #185, p. 16–18 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:pROfoNTAkv9qPBW0` | Dragão Brasil #185 — p. 81–85 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:r3aIxVNsFxAgAMoR` | Dragão Brasil #185 — p. 60–63 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0185:zxfP99zoOydeyUyc` | MENTE — Dragão Brasil #185, p. 44–47 | JournalEntry | doc | 0 | `VALIDADO` |

@@ -12,12 +12,12 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0201:81hxWceC61wLzoSC` | TEM DRAGÃO — Dragão Brasil #201, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:8WOKkGZSe6d16vg2` | CINZENTO E QUADRADO — Dragão Brasil #201, p. 27–31 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:AB0opSdwISF3X5Zg` | Dragão Brasil #201 — p. 77–84 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:QN9E3LVWIQ4jhOe0` | EXPLORAR — Dragão Brasil #201, p. 97–106 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:QowMqnhU9URJjBT6` | Dragão Brasil #201 — p. 93–94 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:dDkaCJrITVoGCriz` | RESENHA — Dragão Brasil #201, p. 8–16 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:iHI7wXqoDYHgOAuO` | A IMPORTÂNCIA — Dragão Brasil #201, p. 19–25 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:qitXVrKx3z6AbIX2` | FUGA DA SELVA — Dragão Brasil #201, p. 86–91 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:txsLrgpAtyYJh64f` | Dragão Brasil #201 — p. 107–110 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:36LREJGw4WQMsBoH` | TEM DRAGÃO — Dragão Brasil #201, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:EXLaO3yO6ubvYpWX` | FUGA DA SELVA — Dragão Brasil #201, p. 86–91 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:TJMYRt5StIxWRyvV` | RESENHA — Dragão Brasil #201, p. 8–16 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:caSa0PzHjXIPZHFJ` | Dragão Brasil #201 — p. 77–84 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:j415IOiS9PIKa840` | Dragão Brasil #201 — p. 107–110 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:mtDYR818yXZebNtP` | CINZENTO E QUADRADO — Dragão Brasil #201, p. 27–31 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:shllzvnXLH3eobDf` | Dragão Brasil #201 — p. 93–94 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:uFoHGvcwzaR6jdxG` | EXPLORAR — Dragão Brasil #201, p. 97–106 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:w56ZJklSw5IoPJjr` | A IMPORTÂNCIA — Dragão Brasil #201, p. 19–25 | JournalEntry | doc | 0 | `VALIDADO` |

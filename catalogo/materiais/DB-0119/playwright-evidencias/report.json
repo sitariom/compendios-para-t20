@@ -6,24 +6,13 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.15",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T04:39:48.701Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T06:10:58.313Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -43,110 +32,52 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 2,
-    "reprovadas": 0,
+    "aprovadas": 0,
+    "reprovadas": 2,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0119:92LbV77kGHkkd640",
+      "id": "journalentry:db-0119:Ce22iZHNe25X8pY3",
       "nome": "Dragão Brasil #119 — p. 58",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0119\\playwright-evidencias\\JournalEntry_92LbV77kGHkkd640.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0119\\playwright-evidencias\\JournalEntry_Ce22iZHNe25X8pY3.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0119-diarios.JournalEntry.Ce22iZHNe25X8pY3",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 58",
-          "chars": 5456,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0119-diarios.JournalEntry.Ce22iZHNe25X8pY3"
     },
     {
-      "id": "journalentry:db-0119:KfOAEh0oENANEWjy",
+      "id": "journalentry:db-0119:CRKzLzjFZZFMta1E",
       "nome": "Dragão Brasil #119 — p. 61–65",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0119\\playwright-evidencias\\JournalEntry_KfOAEh0oENANEWjy.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0119\\playwright-evidencias\\JournalEntry_CRKzLzjFZZFMta1E.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0119-diarios.JournalEntry.CRKzLzjFZZFMta1E",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 61",
-          "chars": 7832,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 62",
-          "chars": 8984,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 63",
-          "chars": 8686,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 64",
-          "chars": 8835,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 65",
-          "chars": 6968,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0119-diarios.JournalEntry.CRKzLzjFZZFMta1E"
     }
   ]
 }

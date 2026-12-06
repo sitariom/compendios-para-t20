@@ -12,36 +12,36 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-fim-dos-tempos-1:1UcO3YATSe83Rj91` | ND 2 — Fim dos Tempos — Arco 1, p. 84–93 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:2SkVM7y9upTkJTxp` | Fim dos Tempos — Arco 1 — p. 9–15 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:3YuXFEdlc9uqRvQH` | Fim dos Tempos — Arco 1 — p. 40–45 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:40u9DCKMgPhBDML6` | Fim dos Tempos — Arco 1 — p. 17–26 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:6Rohw0rNRDFMNwE8` | Fim dos Tempos — Arco 1 — p. 147–156 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:9DQG3TZiijjNxrLj` | Fim dos Tempos — Arco 1 — p. 96–97 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:9Gu1BxA1dwoXVnGG` | Fim dos Tempos — Arco 1 — p. 55–57 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:9QzI0blfZrQlXFro` | Fim dos Tempos — Arco 1 — p. 229 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:9Uv23fw5IbfArL7V` | Fim dos Tempos — Arco 1 — p. 27–28 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:BBugrD9sOzA0CJA5` | CRIATURAS — Fim dos Tempos — Arco 1, p. 200–207 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:EUdpJM1jARBJ6obx` | Fim dos Tempos — Arco 1 — p. 195–198 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:KHeOlamNkaBrunDJ` | Fim dos Tempos — Arco 1 — p. 99–108 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:LeWnH3E49LZFMXa9` | Fim dos Tempos — Arco 1 — p. 109–113 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:NHORTF7Ujbp2TnyK` | Fim dos Tempos — Arco 1 — p. 65 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:TMnwvT7pMfrDeds7` | 00:00 — Fim dos Tempos — Arco 1, p. 157–166 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:TY3Nz1r3thi5dCQm` | ND 3 — Fim dos Tempos — Arco 1, p. 67–75 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:U1dPKqmwQWbCOZcj` | Fim dos Tempos — Arco 1 — p. 179–188 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:VQGLDmkd5hycIUXf` | Fim dos Tempos — Arco 1 — p. 145 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:VxyshIHLG2kTIxf2` | Fim dos Tempos — Arco 1 — p. 59–63 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:XLQofo22kyXifaSd` | Fim dos Tempos — Arco 1 — p. 30–39 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:aaRHMR2yKCdGsorq` | 03:00 — Fim dos Tempos — Arco 1, p. 167–176 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:cVhCWUk18wvWfbJ1` | Fim dos Tempos — Arco 1 — p. 189–193 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:d476UZXLmJzcJKsS` | Fim dos Tempos — Arco 1 — p. 177 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:efomoMeKeWWJnOYf` | Fim dos Tempos — Arco 1 — p. 135–144 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:ffcsDRXZhj9rUbBu` | Fim dos Tempos — Arco 1 — p. 209–218 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:iJrxYEz9izNomiYb` | Fim dos Tempos — Arco 1 — p. 47–53 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:kg3NVIKZg8LSXtfu` | Fim dos Tempos — Arco 1 — p. 77–82 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:l938cyxaYHiUXF2X` | Fim dos Tempos — Arco 1 — p. 115–124 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:lCJEWWx5SA7UNUR1` | Fim dos Tempos — Arco 1 — p. 219–228 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:nGyI3dEbUxmrXCbY` | Fim dos Tempos — Arco 1 — p. 129–133 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:shjsj1ob6oEpt7PJ` | Fim dos Tempos — Arco 1 — p. 7 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:t5obPokLc1NnmWY8` | ND 2 — Fim dos Tempos — Arco 1, p. 94 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fim-dos-tempos-1:wEqkKFGM0Q7gI9Pa` | Fim dos Tempos — Arco 1 — p. 125–127 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:0s5lEVe7Ck7Wa2Oi` | Fim dos Tempos — Arco 1 — p. 27–28 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:5HfaXDZkmF4QAA2e` | 00:00 — Fim dos Tempos — Arco 1, p. 157–166 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:66nnWbftHVCabRUa` | Fim dos Tempos — Arco 1 — p. 179–188 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:6FYbFI5dBPFbSazR` | Fim dos Tempos — Arco 1 — p. 129–133 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:6LWmAHbEVBr71qc3` | CRIATURAS — Fim dos Tempos — Arco 1, p. 200–207 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:BO6UuZKjHgd2qxix` | Fim dos Tempos — Arco 1 — p. 145 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:CyH6uiXmxwqfQUDa` | 03:00 — Fim dos Tempos — Arco 1, p. 167–176 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:EGlGWpWGUDB4VGnz` | Fim dos Tempos — Arco 1 — p. 65 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:ERQSeowTKqWbjnCf` | Fim dos Tempos — Arco 1 — p. 99–108 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:Eh7QRPl3RUx4u1Sg` | Fim dos Tempos — Arco 1 — p. 219–228 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:Ejh9BP0yxIYPz8aZ` | Fim dos Tempos — Arco 1 — p. 59–63 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:GY1oOv2Bauwv6mTv` | Fim dos Tempos — Arco 1 — p. 47–53 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:H0SoShkZLdHoZGKC` | ND 2 — Fim dos Tempos — Arco 1, p. 94 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:HnfM7mnkma2MPUsH` | Fim dos Tempos — Arco 1 — p. 17–26 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:MKXhpsOcO2mZBXdQ` | Fim dos Tempos — Arco 1 — p. 77–82 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:N6MZfGa7fi87LFee` | ND 2 — Fim dos Tempos — Arco 1, p. 84–93 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:PQCFZBSSPPArxSJh` | Fim dos Tempos — Arco 1 — p. 189–193 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:QysRj8ctivhSRwIc` | Fim dos Tempos — Arco 1 — p. 177 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:WDJ72s5SAg6gpeLp` | Fim dos Tempos — Arco 1 — p. 55–57 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:XCU92ypFXpNEOcYO` | Fim dos Tempos — Arco 1 — p. 9–15 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:bqZgvGnDckYwCvfx` | Fim dos Tempos — Arco 1 — p. 7 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:fzJamWYMA6hxyoIy` | Fim dos Tempos — Arco 1 — p. 229 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:jUvgJYgrfgWhOSzm` | Fim dos Tempos — Arco 1 — p. 109–113 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:m6YAQl0QNfZc5NBK` | Fim dos Tempos — Arco 1 — p. 209–218 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:p8GzrlTIzEWiVgLg` | Fim dos Tempos — Arco 1 — p. 147–156 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:sM6iDLhwfC3uhdXr` | Fim dos Tempos — Arco 1 — p. 115–124 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:tY2baoDOArhsi7dI` | Fim dos Tempos — Arco 1 — p. 195–198 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:ty1QuT7BMkGWKyUP` | Fim dos Tempos — Arco 1 — p. 135–144 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:vTblzTZbeIAAja5s` | Fim dos Tempos — Arco 1 — p. 125–127 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:wO3CmNe6RmkjwbEy` | ND 3 — Fim dos Tempos — Arco 1, p. 67–75 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:wXkcQglhugu7fJ10` | Fim dos Tempos — Arco 1 — p. 40–45 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:wjD7OHfcmV9jKFgk` | Fim dos Tempos — Arco 1 — p. 30–39 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fim-dos-tempos-1:ztJLpoNVB3TqYbz4` | Fim dos Tempos — Arco 1 — p. 96–97 | JournalEntry | doc | 0 | `VALIDADO` |

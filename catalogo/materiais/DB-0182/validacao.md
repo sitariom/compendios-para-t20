@@ -12,14 +12,14 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0182:1ucekO1O7iHiKnpz` | Dragão Brasil #182 — p. 81–85 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:2e1UmrPy6MlJSETD` | CONSELHEIROS — Dragão Brasil #182, p. 109–116 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:B1iqRbSE5uzeWYd6` | Dragão Brasil #182 — p. 75–79 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:CGOE5gh8EIJiVpmL` | Dragão Brasil #182 — p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:KGzYE8Ypry9Dkx3g` | Dragão Brasil #182 — p. 55–57 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:ZVubP1f8ZLMdvsgw` | D I C A S D E M E S T R E — Dragão Brasil #182, p. 20–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:f80h2aGwQZb94srm` | Dragão Brasil #182 — p. 52 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:ku40anSXPycgTS1x` | MISSÃO: CARGA MORTAL — Dragão Brasil #182, p. 61–70 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:n1a7jybrR8UTmIN8` | SEGURANÇA DA SPA VD 5 — Dragão Brasil #182, p. 71–73 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:yVQlLcL5V5WYJYH2` | Dragão Brasil #182 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:yki0slUNyNLGjVZL` | Dragão Brasil #182 — p. 87–89 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:6x4R2Up7cbOigHCx` | Dragão Brasil #182 — p. 87–89 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:94SR8ToAzHOUaUMZ` | CONSELHEIROS — Dragão Brasil #182, p. 109–116 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:Bkscbii7gTNa1Z4x` | Dragão Brasil #182 — p. 75–79 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:CDQ37gIWFfLU7SKv` | Dragão Brasil #182 — p. 55–57 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:DgJRh5H4gVN6LltA` | Dragão Brasil #182 — p. 81–85 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:QI0ua9GmgqG4a48u` | Dragão Brasil #182 — p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:UHxnzU77hzdNQqUh` | SEGURANÇA DA SPA VD 5 — Dragão Brasil #182, p. 71–73 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:c53u2hiTbxTaMEkg` | MISSÃO: CARGA MORTAL — Dragão Brasil #182, p. 61–70 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:nSzfYAZhgXE0lf5H` | D I C A S D E M E S T R E — Dragão Brasil #182, p. 20–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:sXTVUui6taYAXG1K` | Dragão Brasil #182 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:zIedNRmECkTuM5bT` | Dragão Brasil #182 — p. 52 | JournalEntry | doc | 0 | `VALIDADO` |

@@ -6,24 +6,13 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.15",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T04:40:29.437Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T06:11:08.860Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -43,170 +32,52 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 2,
-    "reprovadas": 0,
+    "aprovadas": 0,
+    "reprovadas": 2,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0169:2ok9xNjM2YkYBLLg",
+      "id": "journalentry:db-0169:9COCaVim0nU2qPod",
       "nome": "Dragão Brasil #169 — p. 22–31",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0169\\playwright-evidencias\\JournalEntry_2ok9xNjM2YkYBLLg.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0169\\playwright-evidencias\\JournalEntry_9COCaVim0nU2qPod.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0169-diarios.JournalEntry.9COCaVim0nU2qPod",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 22",
-          "chars": 2992,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 23",
-          "chars": 2975,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 24",
-          "chars": 3127,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 25",
-          "chars": 3139,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 26",
-          "chars": 3411,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 27",
-          "chars": 3305,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 28",
-          "chars": 3170,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 29",
-          "chars": 2854,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 30",
-          "chars": 6382,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 31",
-          "chars": 6773,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0169-diarios.JournalEntry.9COCaVim0nU2qPod"
     },
     {
-      "id": "journalentry:db-0169:d1oI2eD8Ccbg2hXU",
+      "id": "journalentry:db-0169:k3d346xNmiKjSuKa",
       "nome": "Dragão Brasil #169 — p. 32–39",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0169\\playwright-evidencias\\JournalEntry_d1oI2eD8Ccbg2hXU.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0169\\playwright-evidencias\\JournalEntry_k3d346xNmiKjSuKa.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0169-diarios.JournalEntry.k3d346xNmiKjSuKa",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 32",
-          "chars": 6619,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 33",
-          "chars": 4353,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 34",
-          "chars": 336,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 35",
-          "chars": 6730,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 36",
-          "chars": 7193,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 37",
-          "chars": 4930,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 38",
-          "chars": 6242,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 39",
-          "chars": 6333,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0169-diarios.JournalEntry.k3d346xNmiKjSuKa"
     }
   ]
 }

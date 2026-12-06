@@ -6,24 +6,13 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.15",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T04:40:15.653Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T06:11:05.337Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -43,135 +32,52 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 2,
-    "reprovadas": 0,
+    "aprovadas": 0,
+    "reprovadas": 2,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0138:2OTokO8CbTpHHmja",
+      "id": "journalentry:db-0138:DM5j5k9vfBaS6Tjd",
+      "nome": "ANTERIORMENTE, — Dragão Brasil #138, p. 54–62",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_DM5j5k9vfBaS6Tjd.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0138-diarios.JournalEntry.DM5j5k9vfBaS6Tjd",
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": null,
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0138-diarios.JournalEntry.DM5j5k9vfBaS6Tjd"
+    },
+    {
+      "id": "journalentry:db-0138:LEwi543YflNHLje4",
       "nome": "TERROR & MAESTRIA — Dragão Brasil #138, p. 24–33",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_2OTokO8CbTpHHmja.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_LEwi543YflNHLje4.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0138-diarios.JournalEntry.LEwi543YflNHLje4",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 24",
-          "chars": 4778,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 25",
-          "chars": 4405,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 26",
-          "chars": 3976,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 27",
-          "chars": 3791,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 28",
-          "chars": 3811,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 29",
-          "chars": 3703,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 30",
-          "chars": 4172,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 31",
-          "chars": 4086,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 32",
-          "chars": 4203,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 33",
-          "chars": 4395,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0138:b5mbiSZzlKAZtQSn",
-      "nome": "Dragão Brasil #138 — p. 34",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_b5mbiSZzlKAZtQSn.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 34",
-          "chars": 2004,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0138-diarios.JournalEntry.LEwi543YflNHLje4"
     }
   ]
 }

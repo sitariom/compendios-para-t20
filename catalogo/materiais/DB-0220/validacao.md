@@ -12,11 +12,11 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0220:0Y85uvJfTCvDrJg3` | CORRUPÇÃO SILEN- — Dragão Brasil #220, p. 44–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:2LJ8vP7uqT0Jlap8` | RESENHA — Dragão Brasil #220, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:Dw9O6FbWOtnFChBH` | Dragão Brasil #220 — p. 53–56 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:IXw52B7tojhIXbZN` | Dragão Brasil #220 — p. 93–99 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:PTV7pQbtmOvawjAC` | Dragão Brasil #220 — p. 18–23 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:aJwdY3koazZZUUxc` | SEJA UM APOIADOR — Dragão Brasil #220, p. 83–92 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:pW71y2ybiV8IMmCf` | BLINDAGEM — Dragão Brasil #220, p. 25–30 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0220:u0hWgtGX3Yr0DTfL` | DRAGAO — Dragão Brasil #220, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:ANy1p8krhi8EoxGz` | Dragão Brasil #220 — p. 18–23 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:KKxm5kcS85FRkdWl` | RESENHA — Dragão Brasil #220, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:QOdu2mFELjz2AvGr` | BLINDAGEM — Dragão Brasil #220, p. 25–30 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:UXnhcwjXxaQW216p` | CORRUPÇÃO SILEN- — Dragão Brasil #220, p. 44–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:WKKADvZBrnu0a8j9` | Dragão Brasil #220 — p. 53–56 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:diIwTd1dIzASRVen` | SEJA UM APOIADOR — Dragão Brasil #220, p. 83–92 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:eGleXURsmqbgippb` | Dragão Brasil #220 — p. 93–99 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0220:imBo9TeHnE7WIKrL` | DRAGAO — Dragão Brasil #220, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |

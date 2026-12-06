@@ -12,6 +12,6 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0138:DM5j5k9vfBaS6Tjd` | ANTERIORMENTE, — Dragão Brasil #138, p. 54–62 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0138:LEwi543YflNHLje4` | TERROR & MAESTRIA — Dragão Brasil #138, p. 24–33 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0138:mT74RxwOzTHjw6Zq` | Dragão Brasil #138 — p. 34 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0138:LTUVxRwiilZEAtkF` | TERROR & MAESTRIA — Dragão Brasil #138, p. 24–33 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0138:LiRBNvjYFPqmllTa` | ANTERIORMENTE, — Dragão Brasil #138, p. 54–62 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0138:gNqjEc0QCGT4aqVr` | Dragão Brasil #138 — p. 34 | JournalEntry | doc | 0 | `VALIDADO` |

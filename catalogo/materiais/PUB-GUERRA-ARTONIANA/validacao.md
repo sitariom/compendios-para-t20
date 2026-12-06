@@ -12,45 +12,45 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-guerra-artoniana:3EsCLGUuYb9tLOEO` | Guerra Artoniana — p. 125–128 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:3gzlKT5eP0N3mQ7X` | Guerra Artoniana — p. 401 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:40qKFenPwBIohFn3` | PRÓLOGO — Guerra Artoniana, p. 287–296 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:5KYeculgbp1dFoLi` | Guerra Artoniana — p. 337 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:5d4MBVsEBqcb3px1` | Guerra Artoniana — p. 28–37 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:6kkxzmj84JR8jWKP` | Guerra Artoniana — p. 177–186 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:8n8lK4Gdys76YvJX` | PRÓLOGO — Guerra Artoniana, p. 267–276 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:9DcPdmCGuyqkkNms` | Guerra Artoniana — p. 130–139 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:AveA4FpEr1RSiy7Z` | PRÓLOGO — Guerra Artoniana, p. 307–316 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:GEfOToDD5LYR0HZd` | Guerra Artoniana — p. 38–47 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:J4YxUO3hydw7LgE6` | Guerra Artoniana — p. 257–266 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:JNENnpvyXMxlovg9` | Guerra Artoniana — p. 6–7 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:KkGrf5YTBVbBEIPI` | Guerra Artoniana — p. 197–206 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:Kx5mmXNLTuGtB90e` | ND 3 — Guerra Artoniana, p. 391–399 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:MEgBGbergCFgj9Tg` | ND 1/4 — Guerra Artoniana, p. 379–388 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:MTVpPC1z0I3cmrFn` | Guerra Artoniana — p. 98–104 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:Os3tErnc5UuLyCex` | Guerra Artoniana — p. 48–57 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:UXBYjaSovrIkgSmf` | Guerra Artoniana — p. 359–368 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:UdYW6G0NqDlU3yfR` | ND 17 — Guerra Artoniana, p. 349–358 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:WHDmq8tM3mjlBKTq` | Guerra Artoniana — p. 68–77 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:Xd6qFQdxHDezAV8E` | O FALSO CLÃ DA LÓTUS — Guerra Artoniana, p. 88–97 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:YIno74TRZkGT0d4z` | PRÓLOGO — Guerra Artoniana, p. 317–326 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:ZBxw2yUQkKi3MKHN` | PRÓLOGO — Guerra Artoniana, p. 227–236 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:ZMoSdMuTOFr7BXOZ` | PRÓLOGO — Guerra Artoniana, p. 167–176 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:ZXbDYtkLm0tzTACW` | ARQUEMIS-A, — Guerra Artoniana, p. 217–226 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:a7odGfJEN6ENRWPv` | PRÓLOGO — Guerra Artoniana, p. 327–336 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:aw1gDMEJgBeaeGe3` | Guerra Artoniana — p. 21–26 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:eXtLj1iV0Yz79Zav` | Guerra Artoniana — p. 78–87 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:excw31aZWs5Xg6vE` | Guerra Artoniana — p. 140–145 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:h5bS7lOUIFJ7yB6E` | Guerra Artoniana — p. 116–123 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:hmnvss0do8nGgnt0` | PRÓLOGO — Guerra Artoniana, p. 339–348 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:iNfmfZRq7DJlsLmH` | Guerra Artoniana — p. 237–246 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:lnJEOlFQDP84t7dQ` | ND 15 — Guerra Artoniana, p. 277–285 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:oXjn2C3p2rcbLKLq` | PRÓLOGO — Guerra Artoniana, p. 187–196 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:pTENr2gKGwCSM5rl` | Guerra Artoniana — p. 297–306 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:rwmlaNMJaC7Sts1t` | Guerra Artoniana — p. 58–67 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:uEzRq4ecbMjzxbzJ` | DOS NOSSOS DEUSES ANTES DO SACRIFÍCIO — Guerra Artoniana, p. 147–156 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:uYEghJHcG6349YWS` | MALDITOS — Guerra Artoniana, p. 247–256 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:wgtiYkzZgTvRieMb` | Guerra Artoniana — p. 106–115 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:x5DAVAGyCEB3zOpR` | PRÓLOGO — Guerra Artoniana, p. 157–166 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:yt07lWTmdIwSiz0c` | Guerra Artoniana — p. 369–378 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-guerra-artoniana:zQtWAlr0SxkPDO8P` | PRÓLOGO — Guerra Artoniana, p. 207–216 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:0HkuFgCVLOVSvmtR` | Guerra Artoniana — p. 369–378 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:4FjHhhK1SExCsc4I` | PRÓLOGO — Guerra Artoniana, p. 157–166 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:66Js5slC5s2mQkS3` | Guerra Artoniana — p. 125–128 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:EiPPtoZyAYEkOH5f` | Guerra Artoniana — p. 38–47 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:EslM2bcbzEmfq7Xm` | PRÓLOGO — Guerra Artoniana, p. 327–336 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:FX8YxtZROMui9rLB` | Guerra Artoniana — p. 106–115 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:FflaFzTwGbOXUA2x` | Guerra Artoniana — p. 297–306 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:I5eDhnM7xPlxTN0s` | Guerra Artoniana — p. 337 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:Ju7t0oRrtSLJrurf` | PRÓLOGO — Guerra Artoniana, p. 167–176 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:MCmUEgGqm80Jo7A1` | ND 17 — Guerra Artoniana, p. 349–358 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:Q2jRccfeNhQ8uQYg` | ARQUEMIS-A, — Guerra Artoniana, p. 217–226 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:RVZj3HZNfPk0JceF` | Guerra Artoniana — p. 177–186 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:UgVUQcdBEPZjsF4y` | ND 3 — Guerra Artoniana, p. 391–399 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:ZjD8ygwiFqTrG5xo` | Guerra Artoniana — p. 401 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:ZuBF9rJFXVQSqf7S` | PRÓLOGO — Guerra Artoniana, p. 207–216 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:bgfkzHuD2wDl6cSq` | Guerra Artoniana — p. 58–67 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:cSeZL5RWQGiFdReW` | PRÓLOGO — Guerra Artoniana, p. 339–348 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:cyuWlA480ZybWJ5x` | PRÓLOGO — Guerra Artoniana, p. 307–316 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:dmVdu7zhQI0LlHS1` | Guerra Artoniana — p. 21–26 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:eQQ5CCuJbQIThg5s` | ND 1/4 — Guerra Artoniana, p. 379–388 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:eRSU6KaHTLj7pflt` | PRÓLOGO — Guerra Artoniana, p. 267–276 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:emvJNf6NxwM662HM` | ND 15 — Guerra Artoniana, p. 277–285 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:fvSuQitUTQNLMuOu` | Guerra Artoniana — p. 130–139 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:gDlMDAkuRrJLGZGu` | PRÓLOGO — Guerra Artoniana, p. 287–296 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:jgjHqODym0sfGwUr` | Guerra Artoniana — p. 140–145 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:k4gTZ7ffASSlnaJB` | Guerra Artoniana — p. 116–123 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:ltoUEhQaDsYdvEJu` | DOS NOSSOS DEUSES ANTES DO SACRIFÍCIO — Guerra Artoniana, p. 147–156 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:mMjgDQ1nU69mpYNs` | Guerra Artoniana — p. 257–266 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:oAXNvMwA8VHRgLKG` | PRÓLOGO — Guerra Artoniana, p. 227–236 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:owR7VkdagU8A9Gkb` | Guerra Artoniana — p. 359–368 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:pYFRwx4fwDmWGYK4` | Guerra Artoniana — p. 197–206 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:qDuSK2hERQn5W9Kq` | MALDITOS — Guerra Artoniana, p. 247–256 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:qKYlyOmPvxdCWiK1` | Guerra Artoniana — p. 237–246 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:qZayBWkvUZhEHEIx` | O FALSO CLÃ DA LÓTUS — Guerra Artoniana, p. 88–97 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:rMHVG59kybJCtNbg` | Guerra Artoniana — p. 98–104 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:rywFRWFaAeVnVhJy` | Guerra Artoniana — p. 68–77 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:stBYBy97m0zBjGyD` | Guerra Artoniana — p. 28–37 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:w04oHr5LPy3v5Tvv` | PRÓLOGO — Guerra Artoniana, p. 317–326 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:xW5fqxnT0626v9ma` | Guerra Artoniana — p. 78–87 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:yuHnxHFwBDnfkfSd` | PRÓLOGO — Guerra Artoniana, p. 187–196 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:yuik7M9fJwJEVjyO` | Guerra Artoniana — p. 48–57 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-guerra-artoniana:ywje7PmvylGRZDM4` | Guerra Artoniana — p. 6–7 | JournalEntry | doc | 0 | `VALIDADO` |

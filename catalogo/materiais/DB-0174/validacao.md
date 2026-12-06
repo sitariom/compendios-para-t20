@@ -12,5 +12,5 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0174:Bv5pYbrgOsH86V5p` | GRANDE TRAGÉDIA EM PORTSMOUTH — Dragão Brasil #174, p. 18–27 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0174:vg2sbOMAKm9kIBqK` | B R E V E S J O R N A D A S — Dragão Brasil #174, p. 28–34 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0174:0ub5Sq7OAKPeaD8u` | GRANDE TRAGÉDIA EM PORTSMOUTH — Dragão Brasil #174, p. 18–27 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0174:WUbUlSj1TnPrnZGK` | B R E V E S J O R N A D A S — Dragão Brasil #174, p. 28–34 | JournalEntry | doc | 0 | `VALIDADO` |

@@ -6,24 +6,13 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.14",
-    "packsCount": 212,
-    "packFoldersCount": 111
+    "moduleVersion": "2.7.15",
+    "packsCount": 207,
+    "packFoldersCount": 114
   },
-  "status": "APROVADO",
-  "executado_em": "2026-12-06T04:42:51.572Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "status": "REPROVADO",
+  "executado_em": "2026-12-06T06:11:41.179Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -43,180 +32,52 @@
       "JournalEntry:doc": 2
     },
     "total_amostras": 2,
-    "aprovadas": 2,
-    "reprovadas": 0,
+    "aprovadas": 0,
+    "reprovadas": 2,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "journalentry:db-0202:267NZDEu1FnO6YFy",
-      "nome": "PREFEITURA DE NEO SAMPA — Dragão Brasil #202, p. 93–102",
+      "id": "journalentry:db-0202:1TqMxSDnUP1zb7H8",
+      "nome": "RESENHA — Dragão Brasil #202, p. 8–17",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0202\\playwright-evidencias\\JournalEntry_267NZDEu1FnO6YFy.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0202\\playwright-evidencias\\JournalEntry_1TqMxSDnUP1zb7H8.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0202-diarios.JournalEntry.1TqMxSDnUP1zb7H8",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 93",
-          "chars": 2560,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 94",
-          "chars": 2767,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 95",
-          "chars": 2367,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 96",
-          "chars": 2050,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 97",
-          "chars": 2487,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 98",
-          "chars": 1783,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 99",
-          "chars": 2759,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 100",
-          "chars": 1717,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 101",
-          "chars": 2014,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 102",
-          "chars": 3018,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0202-diarios.JournalEntry.1TqMxSDnUP1zb7H8"
     },
     {
-      "id": "journalentry:db-0202:9TAqnEPSYYfRE3LY",
-      "nome": "MORFO — Dragão Brasil #202, p. 47–56",
+      "id": "journalentry:db-0202:2Ou3xaFjoasiWWiV",
+      "nome": "DRAGAO — Dragão Brasil #202, p. 1–3",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0202\\playwright-evidencias\\JournalEntry_9TAqnEPSYYfRE3LY.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0202\\playwright-evidencias\\JournalEntry_2Ou3xaFjoasiWWiV.png",
+      "ok": false,
+      "error": "UUID não encontrado: Compendium.compendios-para-t20.db-0202-diarios.JournalEntry.2Ou3xaFjoasiWWiV",
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
+      "campos": null,
       "abas": [],
       "rolagens": [],
       "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 47",
-          "chars": 1800,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 48",
-          "chars": 1416,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 49",
-          "chars": 1559,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 50",
-          "chars": 2037,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 51",
-          "chars": 1393,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 52",
-          "chars": 1816,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 53",
-          "chars": 3044,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 54",
-          "chars": 417,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 55",
-          "chars": 2884,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 56",
-          "chars": 3137,
-          "temFonte": true
-        }
-      ],
+      "paginas": null,
       "tabela": null,
       "macro": null,
       "playlist": null,
-      "deep_erro": null
+      "deep_erro": "UUID não encontrado: Compendium.compendios-para-t20.db-0202-diarios.JournalEntry.2Ou3xaFjoasiWWiV"
     }
   ]
 }

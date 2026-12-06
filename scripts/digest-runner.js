@@ -530,7 +530,7 @@ async function main() {
     alvos = materiais
       .filter(
         (m) =>
-          ['EM_DIGESTAO', 'PUBLICADO', 'SEM_CONTEUDO_T20', 'PROCESSADO_VALIDACAO_PENDENTE'].includes(m.status) &&
+          ['EM_DIGESTAO', 'PUBLICADO', 'VALIDADO', 'SEM_CONTEUDO_T20', 'PROCESSADO_VALIDACAO_PENDENTE'].includes(m.status) &&
           fs.existsSync(path.join(MATERIAIS_DIR, m.id, 'extracao.json.gz'))
       )
       .sort((a, b) => a.id.localeCompare(b.id))

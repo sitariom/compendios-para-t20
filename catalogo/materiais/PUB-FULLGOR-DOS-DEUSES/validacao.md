@@ -12,16 +12,16 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-fullgor-dos-deuses:4ow3lBiQSuKV86WR` | Fúlgor dos Deuses (Compilado) — p. 13–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:EsNhrhKgyGKYNT8I` | Fúlgor dos Deuses (Compilado) — p. 74 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:FHsuWQCl0wRbODgj` | Fúlgor dos Deuses (Compilado) — p. 64–73 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:NPxwfijJovcunHPG` | Fúlgor dos Deuses (Compilado) — p. 109–118 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:U1CEhotNUsmVX1eT` | Fúlgor dos Deuses (Compilado) — p. 119–127 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:WapWF1V5XbTN6Fx1` | Fúlgor dos Deuses (Compilado) — p. 3–12 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:Y6Sbmoe5Q8g3SUPe` | Fúlgor dos Deuses (Compilado) — p. 44–53 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:bPY0BUyYAosDgd21` | Fúlgor dos Deuses (Compilado) — p. 34–43 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:g5VhIeWw4ChoQcXJ` | Fúlgor dos Deuses (Compilado) — p. 76–85 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:gnyLroHxwnREnGvE` | Fúlgor dos Deuses (Compilado) — p. 86–95 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:mRanKQp8jBaAvAjE` | Fúlgor dos Deuses (Compilado) — p. 54–60 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:sqDIYocnfWz7KCMv` | RIO. MORREU COMO UM DEUS. SUA LENDA SERÁ — Fúlgor dos Deuses (Compilado), p. 23–30 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-fullgor-dos-deuses:vb5f02AthelgNWyb` | Fúlgor dos Deuses (Compilado) — p. 99–108 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:8yekQfXjsRixJo2g` | Fúlgor dos Deuses (Compilado) — p. 54–60 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:DyokfBRR1S3kzwNI` | Fúlgor dos Deuses (Compilado) — p. 34–43 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:Iu6Xw631X1Kh3Oyp` | Fúlgor dos Deuses (Compilado) — p. 119–127 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:JTqEulf5jIA9KYil` | Fúlgor dos Deuses (Compilado) — p. 86–95 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:W9YFKcu71Hw9fN5w` | Fúlgor dos Deuses (Compilado) — p. 109–118 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:anUd3rrj1BlIRQlI` | Fúlgor dos Deuses (Compilado) — p. 99–108 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:gYd77dR9I0BGkMOG` | Fúlgor dos Deuses (Compilado) — p. 13–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:lINKlbrFW51D6O9R` | Fúlgor dos Deuses (Compilado) — p. 74 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:mfDGrK3LIoNqtETH` | Fúlgor dos Deuses (Compilado) — p. 76–85 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:ouNrqXg6ohIYAo9Z` | Fúlgor dos Deuses (Compilado) — p. 64–73 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:q3rqnndT9CP7G6NA` | Fúlgor dos Deuses (Compilado) — p. 3–12 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:sZm2s558eT1rzfDL` | Fúlgor dos Deuses (Compilado) — p. 44–53 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-fullgor-dos-deuses:xIiBUTumvvoT18at` | RIO. MORREU COMO UM DEUS. SUA LENDA SERÁ — Fúlgor dos Deuses (Compilado), p. 23–30 | JournalEntry | doc | 0 | `VALIDADO` |

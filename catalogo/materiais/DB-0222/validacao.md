@@ -12,16 +12,16 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0222:76YkA8KX48eytuRR` | ATLETA — Dragão Brasil #222, p. 32–33 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:9w8BLFuQqTmXWE05` | Dragão Brasil #222 — p. 103–111 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:D2xvdC2UaWoKQO57` | VIOLINO DA ÚLTIMA PEÇA — Dragão Brasil #222, p. 25–30 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:DUqLi7CwXdEYIa9X` | TOOLBOX — Dragão Brasil #222, p. 45–54 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:IL80mWX5yzmG0lyL` | DRAGAO — Dragão Brasil #222, p. 1–3 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:OdBxFnWSAdRLrEjG` | RESENHA — Dragão Brasil #222, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:PwZuWEy1RgCIYbKa` | RITUAL DAS ARMAS — Dragão Brasil #222, p. 55–61 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:SFWDLDZeitQDLZr2` | Dragão Brasil #222 — p. 77–86 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:ZDlYwBWOMAesbttk` | NOELVERSO — Dragão Brasil #222, p. 93–102 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:aOKcZ09MhzgV5yNQ` | ESTÔMAGO DE FERRO — Dragão Brasil #222, p. 35–44 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:ms0TCpnCCAEbiCWw` | CHEFE DE FASE — Dragão Brasil #222, p. 87–91 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:tntZHRczo3gAC2Sb` | COMPLEMENTOS DE — Dragão Brasil #222, p. 5–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0222:w4NynwzKx9lK1hy2` | OS PRINCÍPIOS ZEN — Dragão Brasil #222, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:H92Oyhc3S3ikRCAl` | ATLETA — Dragão Brasil #222, p. 32–33 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:I5W4XcIRlLZCXypJ` | TOOLBOX — Dragão Brasil #222, p. 45–54 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:LIJu59f6W3WaBldN` | DRAGAO — Dragão Brasil #222, p. 1–3 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:MpvN8JNhvD0NBaEc` | RITUAL DAS ARMAS — Dragão Brasil #222, p. 55–61 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:NVx1033IkmvwOpTj` | NOELVERSO — Dragão Brasil #222, p. 93–102 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:OOHMT6noVR8kD0Mh` | VIOLINO DA ÚLTIMA PEÇA — Dragão Brasil #222, p. 25–30 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:Sp3iLzEFkzVXBkNO` | OS PRINCÍPIOS ZEN — Dragão Brasil #222, p. 18–22 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:U5KIbac395wuJVdp` | CHEFE DE FASE — Dragão Brasil #222, p. 87–91 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:nx9fpZy99XTfOmZv` | COMPLEMENTOS DE — Dragão Brasil #222, p. 5–6 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:s27UBGlHk3fiIqq8` | Dragão Brasil #222 — p. 103–111 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:tdvf1R329t2WV4Am` | RESENHA — Dragão Brasil #222, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:tmbch8ty5Ok5Glu2` | ESTÔMAGO DE FERRO — Dragão Brasil #222, p. 35–44 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0222:v5W3Q75RSh00LERK` | Dragão Brasil #222 — p. 77–86 | JournalEntry | doc | 0 | `VALIDADO` |
