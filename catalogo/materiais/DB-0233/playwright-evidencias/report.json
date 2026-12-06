@@ -2,17 +2,41 @@
   "material_id": "DB-0233",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": null,
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.7.11",
+    "confirmedDialog": false,
+    "versionAfter": "2.7.12",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
+    "moduleVersion": "2.7.12",
     "packsCount": 141,
     "packFoldersCount": 40
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T01:55:22.715Z",
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T02:38:30.343Z",
   "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
     {
       "type": "http",
       "status": 404,
@@ -53,8 +77,8 @@
       "RollTable:doc": 1
     },
     "total_amostras": 15,
-    "aprovadas": 14,
-    "reprovadas": 1,
+    "aprovadas": 15,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
@@ -1067,7 +1091,7 @@
       "tipo": "RollTable",
       "subtipo": "doc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\RollTable_db233NomesUban01.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -1092,20 +1116,16 @@
       "paginas": null,
       "tabela": {
         "total": 34,
-        "sorteados": 33,
-        "naoSorteados": [
-          "Diouf"
-        ],
-        "copia": false,
-        "erros": [
-          "draw forçado Diouf: Cannot read properties of undefined (reading 'replacement')"
-        ],
+        "sorteados": 34,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 19 19 19 Baleri Baleri",
+          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 38 38 38 Odu Odu",
           "resultado": [
-            "Baleri"
+            "Odu"
           ]
         }
       },

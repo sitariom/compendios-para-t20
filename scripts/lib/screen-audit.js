@@ -580,7 +580,12 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     let ok = true;
     // Pack travado recusa update de ActiveEffect: alternar ida-e-volta é impossível. Em vez de
     // reprovar por permissão, confere que os efeitos existem e aparecem na aba de efeitos.
-    const packDoc = doc.compendium || (doc.pack ? game.packs.get(doc.pack) : null);
+    // Item embutido em ator de compêndio não expõe `compendium`: o pack vem do pai.
+    const raizPack = doc.compendium
+      || (doc.pack ? game.packs.get(doc.pack) : null)
+      || doc.parent?.compendium
+      || (doc.parent?.pack ? game.packs.get(doc.parent.pack) : null);
+    const packDoc = raizPack;
     if (packDoc?.locked) {
       const renderizados = raiz()?.querySelectorAll('.effects-list .item, .effects-list li, [data-tab="effects"] .item').length || 0;
       res.efeitos = {

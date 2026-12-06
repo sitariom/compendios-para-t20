@@ -2,16 +2,30 @@
   "material_id": "PUB-COLECAO-ARTON-ENCARTES",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": null,
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.7.12",
+    "confirmedDialog": false,
+    "versionAfter": "2.7.12",
+    "notifications": [
+      {
+        "msg": "PACKAGE.AlreadyUpdated",
+        "type": "info"
+      }
+    ],
+    "notifText": "Compêndios para T20 is already up to date.\n\nAdmin authentication successful"
+  },
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
+    "moduleVersion": "2.7.12",
     "packsCount": 141,
     "packFoldersCount": 40
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T01:56:13.274Z",
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T02:39:53.960Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -24,21 +38,10 @@
       "location": "https://lipesrpg.com.br/designer-(56).webp"
     }
   ],
-  "console_errors": [
-    {
-      "text": "Error: Unresolved StringTerm for requested for evaluation\n    at StringTerm.evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:163702:32)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30572:20)\n    at RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30578:78)\n    at async RollT20._evaluateASTAsync (https://lipesrpg.com.br/scripts/foundry.mjs:30578:22)\n    at async RollT20._evaluate (https://lipesrpg.com.br/scripts/foundry.mjs:30550:19)\n    at async _roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:4960:12)\n    at async ItemT20.rollDamage (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7504:30)\n    at async ItemT20.roll (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:6977:4)\n    at async registrar (eval at evaluate (:370:30), <anonymous>:276:7)\n    at async auditarDocumentoNaPagina (eval at evaluate (:370:30), <anonymous>:321:11)",
-      "location": "https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs"
-    },
-    {
-      "text": "Avaliação de rolagem falhou: Unresolved StringTerm for requested for evaluation ",
-      "location": "https://lipesrpg.com.br/scripts/foundry.mjs"
-    }
-  ],
+  "console_errors": [],
   "page_errors": [],
   "network_errors": [],
-  "ui_errors": [
-    "Avaliação de rolagem falhou: Unresolved StringTerm for requested for evaluation"
-  ],
+  "ui_errors": [],
   "biography_summary": {
     "atores_verificados": 3,
     "atores_aprovados": 3,
@@ -62,8 +65,8 @@
       "Item:poder": 2
     },
     "total_amostras": 12,
-    "aprovadas": 11,
-    "reprovadas": 1,
+    "aprovadas": 12,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
@@ -468,7 +471,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-COLECAO-ARTON-ENCARTES\\playwright-evidencias\\Actor_lmZnrFbOJLNpTflR.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -636,10 +639,8 @@
         },
         {
           "alvo": "ataque arma:Alabarda",
-          "ok": false,
-          "erro": "Cannot read properties of null (reading 'options')",
-          "pilha": "TypeError: Cannot read properties of null (reading 'options') |     at ItemT20.displayCard (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7315:22) |     at async registrar (eval at evaluate (:370:30), <anonymous>:276:7) |     at async auditarDocumentoNaPagina (eval at evaluate (:370:30), <anonymous>:321:11)",
-          "pendente": false,
+          "ok": true,
+          "cartao": true,
           "dialogo": {
             "titulo": "Configuração de uso de arma: Alabarda",
             "botao": "Usar Habilidade",
@@ -647,10 +648,7 @@
               "Usar Habilidade"
             ]
           },
-          "dialogos": [],
-          "avisos": [
-            "Avaliação de rolagem falhou: Unresolved StringTerm for requested for evaluation"
-          ]
+          "avisos": []
         }
       ],
       "efeitos": null,
@@ -1014,14 +1012,14 @@
         "total": 2,
         "sorteados": 2,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Role 1d6 ao consumir uma Essência de Mana Concentrada ou Pura do Empório Purpúrea (Coleção Arton — Encartes, p. 14). 1d6 1d6 3 3 3 Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM) Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM) ou Pura (3d4 PM).",
+          "texto": "Role 1d6 ao consumir uma Essência de Mana Concentrada ou Pura do Empório Purpúrea (Coleção Arton — Encartes, p. 14). 1d6 1d6 1 1 1 Erro de empacotamento! A dose gera apenas os efeitos de uma Essência de Mana Agu Erro de empacotamento! A dose gera apenas os efeitos de uma Essência de Mana Aguada (1d4 PM; se 4, rerrole). Sem reembolso.",
           "resultado": [
-            "Lote autêntico: aplique normalmente os efeitos da Essência Concentrada (2d4 PM)"
+            "Erro de empacotamento! A dose gera apenas os efeitos de uma Essência de Mana Agu"
           ]
         }
       },
@@ -1062,14 +1060,14 @@
         "total": 8,
         "sorteados": 8,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Rumores e encontros temáticos durante o festival da Noite das Máscaras em Ahlen (Coleção Arton — Encartes, p. 8). 1d8 1d8 2 2 2 Um nobre mascarado procura discretamente por um anel com Pupila de Beluhga após Um nobre mascarado procura discretamente por um anel com Pupila de Beluhga após suspeitar de Delírio Verde.",
+          "texto": "Rumores e encontros temáticos durante o festival da Noite das Máscaras em Ahlen (Coleção Arton — Encartes, p. 8). 1d8 1d8 3 3 3 Atrações itinerantes disputam o palco de uma praça ao som da banda de seis braço Atrações itinerantes disputam o palco de uma praça ao som da banda de seis braços de Taglia Maglia.",
           "resultado": [
-            "Um nobre mascarado procura discretamente por um anel com Pupila de Beluhga após"
+            "Atrações itinerantes disputam o palco de uma praça ao som da banda de seis braço"
           ]
         }
       },
@@ -1110,7 +1108,7 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
