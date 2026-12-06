@@ -56,6 +56,6 @@
 ## Fase 9 — Execução e fechamento
 
 - [x] 9.1 Gate profundo em `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` (ator, item, diário, tabela, macro) — **9/9**, tabela 3/3 com cartão de chat.
-- [ ] 9.2 Gate profundo em um material com magias e itens (`DB-0233`) para provar os subtipos — em andamento: 15 amostras, `arma`/`race`/`poder` cobertos; diálogo de arma, item via ator temporário e tabela em pack travado já corrigidos.
-- [ ] 9.3 Auditoria cega no mesmo material, com os campos canônicos ativos.
-- [ ] 9.4 `openspec validate --all --strict`, testes, limpeza de churn e `docs/memory`.
+- [x] 9.2 Gate profundo em `DB-0233` (arma, race, poder, tabela, diário) — **15/15** em v2.7.7; o material provou tabela em pack travado, diálogo de arma e `Item#roll` via ator temporário.
+- [x] 9.3 Auditoria cega com os campos canônicos ativos — `catalogo-runner --blind-audit --material DB-0233`: **14/14 validados, 0 bloqueados**.
+- [x] 9.4 `openspec validate --all --strict` (**16/0**), `test:screen-audit` **13/13**, conformidade DB-0233 **243/0**, churn limpo (141 packs íntegros) e `docs/memory`.

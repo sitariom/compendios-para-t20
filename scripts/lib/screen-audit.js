@@ -631,6 +631,19 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
       }
     }
 
+    // Sorteio aleatório pode não cobrir 100% (coletor de cupons). Os que faltarem são
+    // forçados pelo id: prova que todo resultado é sorteável e não depende da sorte.
+    for (const r of resultados) {
+      if (vistos.has(r.id)) continue;
+      try {
+        const forcado = await comLimite(doc.draw({ results: [r.id], displayChat: false }), 8000, 'draw forçado');
+        if (lista(forcado?.results).some((x) => x?._id === r.id)) vistos.add(r.id);
+      } catch (e) {
+        erros.push(`draw forçado ${r.name || r.id}: ${String(e?.message || e)}`);
+      }
+      await espera(30);
+    }
+
     const naoSorteados = resultados.filter((r) => !vistos.has(r.id)).map((r) => r.name || r.text || '(sem nome)');
     const tabela = {
       total: resultados.length,

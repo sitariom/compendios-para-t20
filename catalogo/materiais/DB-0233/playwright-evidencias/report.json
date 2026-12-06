@@ -2,41 +2,17 @@
   "material_id": "DB-0233",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.6",
-    "confirmedDialog": false,
-    "versionAfter": "2.7.7",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.7",
+    "moduleVersion": "2.7.8",
     "packsCount": 141,
     "packFoldersCount": 40
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-05T23:44:18.148Z",
+  "executado_em": "2026-12-06T00:03:22.371Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -1123,9 +1099,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 60 60 60 Djallo Djallo",
+          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 46 46 46 Banyale Banyale",
           "resultado": [
-            "Djallo"
+            "Banyale"
           ]
         }
       },
@@ -1134,11 +1110,11 @@
       "deep_erro": null
     },
     {
-      "id": "cDxkmEOgOuuNPSGH",
-      "nome": "Combatente Misericordioso (Axel)",
+      "id": "VYe10IYuzmjTdHoG",
+      "nome": "Fonte Elemental do Fogo (Axel)",
       "tipo": "Item",
       "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_cDxkmEOgOuuNPSGH.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_VYe10IYuzmjTdHoG.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -1182,7 +1158,7 @@
       ],
       "rolagens": [
         {
-          "alvo": "item poder:Combatente Misericordioso",
+          "alvo": "item poder:Fonte Elemental do Fogo",
           "ok": true,
           "cartao": true,
           "dialogo": null,
@@ -1197,11 +1173,11 @@
       "deep_erro": null
     },
     {
-      "id": "1kH1IoTPzwcprUIw",
-      "nome": "Constrição (Braço Mecânico)",
+      "id": "CdWYhs1zzAb3Fygw",
+      "nome": "Agarrar Aprimorado (Braço Mecânico)",
       "tipo": "Item",
       "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_1kH1IoTPzwcprUIw.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_CdWYhs1zzAb3Fygw.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -1245,7 +1221,7 @@
       ],
       "rolagens": [
         {
-          "alvo": "item poder:Constrição",
+          "alvo": "item poder:Agarrar Aprimorado",
           "ok": true,
           "cartao": true,
           "dialogo": null,
@@ -1260,11 +1236,11 @@
       "deep_erro": null
     },
     {
-      "id": "PMhI0vjYSsH1a0ij",
+      "id": "IY9kd2CjE6qmuxpq",
       "nome": "Corpo Combustível (Glop de Óleo)",
       "tipo": "Item",
       "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_PMhI0vjYSsH1a0ij.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_IY9kd2CjE6qmuxpq.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,

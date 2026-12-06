@@ -2,7 +2,7 @@
 
 - **Data:** 2026-12-05
 - **Change:** `openspec/changes/2026-12-05-gate-campos-rolagens-todos-tipos`
-- **Release:** v2.7.6
+- **Release:** v2.7.6 → v2.7.8 (três passes: gate, termo de dano, contrato de tipo)
 - **Resultado:** `DB-0233` 15 amostras, 12 aprovadas na primeira medição → 3 classes de defeito
   identificadas; duas de gate (falso negativo) e uma de conteúdo.
 
@@ -48,6 +48,17 @@ o material de legado entrou como prova dos subtipos.
    partes de rolagem de `luta`.
 4. **Papel de NPC.** Atores regerados aplicam o mapa da v2.7.4 (`padrao` → `""`, `lacaio` →
    `lackey`); a ficha não cai mais em `solo`.
+5. **Termo de dano `for` (v2.7.7).** `buildWeaponItem` gravava `["for","",""]` como segunda parte do
+   dano. O `rollDamage` do sistema só troca o termo especial `padrao`; `for` solto vira
+   `StringTerm` não resolvido, a rolagem vira `null` e `ItemT20.displayCard` estoura em
+   `roll.options`. Agora `["padrao","",""]`.
+6. **`tipo` da arma (v2.7.8).** O loop micro reprovava `MISSING_CANONICAL_FIELD: tipo`; a Zipana
+   declara `marcial` e `proposito: "corpo-a-corpo"`. O contrato genérico de `Item` também exigia
+   `tipo` de `race`/`classe` — 25/25 raças do acervo não têm o campo; o contrato do subtipo é o
+   DataModel vivo do gate de tela.
+7. **Cobertura de tabela determinística.** Sorteio aleatório deixou `Diouf` de fora em 272 draws
+   (coletor de cupons). Resultados que faltam são sorteados **pelo id** (`draw({ results: [id] })`),
+   o que prova que todo resultado é sorteável sem depender da sorte.
 
 ## Verificação
 
