@@ -1,15 +1,77 @@
 # Digesto — Atlas de Arton (PUB-ATLAS-DE-ARTON)
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\T20_valido\Tormenta_20_JdA_Atlas_de_Arton.pdf`
-- **Páginas T20 aproveitadas:** 0
-- **Diários gerados:** 0
-- **Páginas descartadas:** 484
+- **Páginas T20 aproveitadas:** 440
+- **Diários gerados:** 62
+- **Páginas descartadas:** 45
 
 ## Motivos de descarte
 
-- `CAPITULO_SEM_ASSINATURA_T20`: 440
 - `SEM_TEXTO_UTIL`: 43
 - `EXPEDIENTE`: 1
+- `BLOCO_CURTO`: 1
 
 ## Diários
 
+- Atlas de Arton — p. 9–11 — 3 página(s)
+- Atlas de Arton — p. 13–22 — 10 página(s)
+- Atlas de Arton — p. 23–32 — 10 página(s)
+- Atlas de Arton — p. 33–42 — 10 página(s)
+- Atlas de Arton — p. 43–45 — 3 página(s)
+- Atlas de Arton — p. 48–53 — 6 página(s)
+- Atlas de Arton — p. 55–64 — 10 página(s)
+- Atlas de Arton — p. 65–69 — 5 página(s)
+- Atlas de Arton — p. 71–79 — 9 página(s)
+- Atlas de Arton — p. 81–90 — 10 página(s)
+- Atlas de Arton — p. 91–95 — 5 página(s)
+- Atlas de Arton — p. 97–106 — 10 página(s)
+- Atlas de Arton — p. 107 — 1 página(s)
+- Atlas de Arton — p. 109–118 — 10 página(s)
+- Atlas de Arton — p. 119 — 1 página(s)
+- Atlas de Arton — p. 121–130 — 10 página(s)
+- Atlas de Arton — p. 131–135 — 5 página(s)
+- Atlas de Arton — p. 137–146 — 10 página(s)
+- Atlas de Arton — p. 147 — 1 página(s)
+- Atlas de Arton — p. 149–158 — 10 página(s)
+- Atlas de Arton — p. 159–168 — 10 página(s)
+- Atlas de Arton — p. 169–171 — 3 página(s)
+- Atlas de Arton — p. 174–175 — 2 página(s)
+- Atlas de Arton — p. 177–186 — 10 página(s)
+- Atlas de Arton — p. 187–193 — 7 página(s)
+- Atlas de Arton — p. 195–204 — 10 página(s)
+- Atlas de Arton — p. 205–207 — 3 página(s)
+- Atlas de Arton — p. 209–218 — 10 página(s)
+- Atlas de Arton — p. 219 — 1 página(s)
+- Atlas de Arton — p. 221–230 — 10 página(s)
+- Atlas de Arton — p. 231–235 — 5 página(s)
+- Atlas de Arton — p. 237–246 — 10 página(s)
+- Atlas de Arton — p. 247–251 — 5 página(s)
+- Atlas de Arton — p. 253–262 — 10 página(s)
+- Atlas de Arton — p. 263–272 — 10 página(s)
+- Atlas de Arton — p. 273–282 — 10 página(s)
+- Atlas de Arton — p. 283 — 1 página(s)
+- Atlas de Arton — p. 285–294 — 10 página(s)
+- Atlas de Arton — p. 296–304 — 9 página(s)
+- Atlas de Arton — p. 306–315 — 10 página(s)
+- Atlas de Arton — p. 316–323 — 8 página(s)
+- Atlas de Arton — p. 326–327 — 2 página(s)
+- Atlas de Arton — p. 329–338 — 10 página(s)
+- Atlas de Arton — p. 339–343 — 5 página(s)
+- Atlas de Arton — p. 345–354 — 10 página(s)
+- Atlas de Arton — p. 355–363 — 9 página(s)
+- Atlas de Arton — p. 365–373 — 9 página(s)
+- O DE SER T O DA P ER DIÇ ÃO — Atlas de Arton, p. 375–384 — 10 página(s)
+- Atlas de Arton — p. 385 — 1 página(s)
+- Atlas de Arton — p. 387–395 — 9 página(s)
+- Atlas de Arton — p. 397–406 — 10 página(s)
+- Atlas de Arton — p. 407 — 1 página(s)
+- Atlas de Arton — p. 409–414 — 6 página(s)
+- Atlas de Arton — p. 416–423 — 8 página(s)
+- Atlas de Arton — p. 426–435 — 10 página(s)
+- Atlas de Arton — p. 436–445 — 10 página(s)
+- Atlas de Arton — p. 446–447 — 2 página(s)
+- Atlas de Arton — p. 450–459 — 10 página(s)
+- Atlas de Arton — p. 460–469 — 10 página(s)
+- Atlas de Arton — p. 470–479 — 10 página(s)
+- Atlas de Arton — p. 480–482 — 3 página(s)
+- Atlas de Arton — p. 484 — 1 página(s)

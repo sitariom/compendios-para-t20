@@ -25,7 +25,7 @@ const { ClassicLevel } = require('classic-level');
 
 const { buildJournalEntry } = require('./create-entry');
 const { classificarEra } = require('./era-classifier');
-const { resolveTargetPack } = require('./catalogo-init');
+const { resolveTargetPack, PACK_PREFIX_ALIASES } = require('./catalogo-init');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOGO_DIR = path.join(ROOT, 'catalogo');
@@ -33,10 +33,14 @@ const CATALOGO_PATH = path.join(CATALOGO_DIR, 'catalogo.json');
 const MATERIAIS_DIR = path.join(CATALOGO_DIR, 'materiais');
 const MODULE_PATH = path.join(ROOT, 'module.json');
 
-// Marcadores que só existem na ficha Tormenta20 (Defesa, PV/PM, pontos de mana).
-const RE_T20 = /(^|[^A-Za-z])Defesa\s*\d+|\bPV\s*\d+\s*[,/]\s*PM\s*\d+|Pontos de Mana|\bPM\s*\d+\b/g;
-// Marcadores exclusivos do legado D20 3.5 / Tormenta RPG / 3D&T.
-const RE_LEGADO = /Classe de Armadura|Teste de Resist|\bCA\s*\d+|Fort\s*[+-]\d+\s*,\s*Ref|\bLB\s*;|3D&T|\bd20\s*System|\bSL\s*\d+/g;
+// Evidência FORTE de Tormenta20: mana (`PM`) e `ND` só existem nessa edição. `Defesa` NÃO prova
+// nada sozinha: o Tormenta RPG (edição anterior) também usa Defesa em vez de Classe de Armadura.
+const RE_T20_FORTE = /\bPM\s*\d+|Pontos de Mana/g;
+// Evidência fraca: ficha com Defesa (Tormenta20 ou Tormenta RPG).
+const RE_T20_FRACA = /(^|[^A-Za-z])Defesa\s*\d+/g;
+// Marcadores exclusivos do legado: D20 3.5, Tormenta RPG (NP + atributos em linha) e 3D&T.
+const RE_LEGADO =
+  /Classe de Armadura|Teste de Resist|\bCA\s*\d+|\bLB\s*;|3D&T|\bd20\s*System|\bSL\s*\d+|\bNP\s*\d|For\s*\d+\s*,\s*Des\s*\d+/g;
 // Página de publicidade/expediente: não vira diário.
 const RE_RUIDO =
   /expediente|expediente|diretor|redator|diagrama|revista drag[aã]o brasil|assine|assinatura|publicidade|promo[cç][aã]o|pre[cç]o|R\$\s*\d|catálogo|loja/i;
@@ -113,7 +117,11 @@ function contarOcorrencias(re, texto) {
  */
 function marcadores(texto) {
   const t = String(texto || '');
-  return { t20: contarOcorrencias(RE_T20, t), legado: contarOcorrencias(RE_LEGADO, t) };
+  return {
+    t20: contarOcorrencias(RE_T20_FORTE, t),
+    t20fraco: contarOcorrencias(RE_T20_FRACA, t),
+    legado: contarOcorrencias(RE_LEGADO, t)
+  };
 }
 
 /** Página com texto suficiente e sem cara de anúncio/expediente. */
@@ -135,9 +143,9 @@ function paginaAproveitavel(texto) {
 function classificarPagina(texto) {
   const pag = paginaAproveitavel(texto);
   if (!pag.entra) return pag;
-  const { t20, legado } = marcadores(texto);
+  const { t20, t20fraco, legado } = marcadores(texto);
   if (legado > 0 && t20 <= legado) return { entra: false, motivo: 'LEGADO_NAO_T20' };
-  if (t20 === 0) return { entra: false, motivo: 'SEM_MARCADOR_T20' };
+  if (t20 === 0 && t20fraco === 0) return { entra: false, motivo: 'SEM_MARCADOR_T20' };
   return { entra: true, motivo: null };
 }
 
@@ -166,19 +174,35 @@ function agruparCapitulos(paginas, eraMaterial) {
 
   for (const cap of capitulos) {
     const t20 = cap.paginas.reduce((s, p) => s + p.t20, 0);
+    const t20fraco = cap.paginas.reduce((s, p) => s + (p.t20fraco || 0), 0);
     const legado = cap.paginas.reduce((s, p) => s + p.legado, 0);
+    const sumDef = t20fraco;
+    const hasNd = cap.paginas.some((p) => /ND\s*\d/.test(p.texto || ''));
     cap.t20 = t20;
+    cap.t20fraco = t20fraco;
     cap.legado = legado;
-    if (eraMaterial === 'T20') cap.entra = legado === 0 || t20 > legado;
-    else cap.entra = t20 > 0 && t20 > legado;
+    // Livro de Tormenta20 aceita capítulo de lore (sem ficha). Revista de sistema misturado exige
+    // evidência FORTE (PM/ND): `Defesa` sozinha também aparece no Tormenta RPG.
+    if (eraMaterial === 'T20') cap.entra = legado === 0 || t20 + t20fraco > legado;
+    else cap.entra = (t20 >= 1 || (legado === 0 && sumDef > 0 && hasNd)) && legado === 0;
     if (!cap.entra) {
       for (const p of cap.paginas) {
         p.entra = false;
         p.motivo = eraMaterial === 'T20' ? 'CAPITULO_LEGADO' : 'CAPITULO_SEM_ASSINATURA_T20';
       }
+      continue;
+    }
+    // Dentro de capítulo aceito, página de outro sistema não entra.
+    if (eraMaterial !== 'T20') {
+      for (const p of cap.paginas) {
+        if (p.t20 === 0 && p.legado > 0) {
+          p.entra = false;
+          p.motivo = 'PAGINA_LEGADO_NO_CAPITULO';
+        }
+      }
     }
   }
-  return capitulos.filter((c) => c.entra);
+  return capitulos.filter((c) => c.entra && c.paginas.some((p) => p.entra));
 }
 
 function tituloDoCapitulo(capitulo) {
@@ -258,10 +282,32 @@ function registrarPack(mod, { packName, packPath, folderRaiz, folderNome, label 
   return mudou;
 }
 
+function desregistrarPack(mod, packName) {
+  const antes = mod.packs.length;
+  mod.packs = mod.packs.filter((p) => p.name !== packName);
+  for (const f of mod.packFolders || []) {
+    f.packs = (f.packs || []).filter((n) => n !== packName);
+    for (const sub of f.folders || []) sub.packs = (sub.packs || []).filter((n) => n !== packName);
+  }
+  mod.packFolders = (mod.packFolders || []).filter(
+    (f) => (f.packs || []).length > 0 || (f.folders || []).length > 0 || f.name === 'Dragão Brasil'
+  );
+  for (const f of mod.packFolders) {
+    f.folders = (f.folders || []).filter((sub) => (sub.packs || []).length > 0);
+  }
+  if (mod.packs.length !== antes) {
+    fs.writeFileSync(MODULE_PATH, JSON.stringify(mod, null, 2) + String.fromCharCode(10), 'utf8');
+  }
+  return mod.packs.length !== antes;
+}
+
 async function gravarDiarios(packPathAbs, diarios) {
   fs.mkdirSync(packPathAbs, { recursive: true });
   const db = new ClassicLevel(packPathAbs, { keyEncoding: 'utf8', valueEncoding: 'json' });
   await db.open();
+  // Reexecução idempotente: o pack é exclusivo do material, então limpamos o que houver antes.
+  for await (const [key] of db.iterator({ gte: '!journal!', lte: '!journal!￿' })) await db.del(key);
+  for await (const [key] of db.iterator({ gte: '!journal.pages!', lte: '!journal.pages!￿' })) await db.del(key);
   for (const diario of diarios) {
     const raiz = { ...diario, pages: diario.pages.map((p) => p._id) };
     await db.put(`!journal!${diario._id}`, raiz);
@@ -288,7 +334,12 @@ function planejar(material, opcoes = {}) {
   const ext = lerExtracao(material.id);
   if (!ext) return { material, erro: 'SEM_EXTRACAO', diarios: [], rejeitadas: [] };
 
-  const eraMaterial = classificarEra(ext.paginas || []).era;
+  // Prior de catálogo: material que veio de `T20_valido` é publicação Tormenta20 por definição
+  // (a pasta é o canon da edição). O gate por marcador existe para as REVISTAS, que misturam
+  // 3D&T, Tormenta RPG e D20 na mesma edição.
+  const daPastaT20 = String(material.arquivo_fonte || '').replace(/\\/g, '/').includes('T20_valido');
+  const eraDetectada = classificarEra(ext.paginas || []).era;
+  const eraMaterial = daPastaT20 || eraDetectada === 'T20' ? 'T20' : eraDetectada;
   const paginas = (ext.paginas || []).map((pg) => {
     const cls = paginaAproveitavel(pg.texto);
     const m = cls.entra ? marcadores(pg.texto) : { t20: 0, legado: 0 };
@@ -367,6 +418,28 @@ async function processarMaterial(material, opcoes) {
   const relatorio = relatorioMarkdown(plano);
   fs.mkdirSync(path.join(MATERIAIS_DIR, material.id), { recursive: true });
 
+  const modAtual = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
+  const packJaExiste = modAtual.packs.some((p) => p.name === destino.packName);
+  const relatorioPath = path.join(MATERIAIS_DIR, material.id, 'digest-report.json');
+  // Pack de mesmo nome já registrado e SEM relatório de digesto = pack de autoria manual
+  // (`inject-*`). O runner não toca: limpar esse pack apagaria conteúdo escrito à mão.
+  // Outro pack de diários do mesmo material (prefixo alternativo) também bloqueia: a Torre dos
+  // Pesadelos já tem `pub-torre-pesadelos-diarios` escrito à mão.
+  const prefixosDoMaterial = [material.id.toLowerCase(), ...(PACK_PREFIX_ALIASES[material.id] || [])];
+  const diarioManualIrmao = modAtual.packs.find(
+    (p) =>
+      p.name !== destino.packName &&
+      p.type === 'JournalEntry' &&
+      p.name.endsWith('-diarios') &&
+      prefixosDoMaterial.some((pref) => p.name.startsWith(`${pref}-`))
+  );
+  if ((packJaExiste && !fs.existsSync(relatorioPath)) || (diarioManualIrmao && !fs.existsSync(relatorioPath))) {
+    console.log(
+      `   ⏭️  ${(diarioManualIrmao || { name: destino.packName }).name} já existe com autoria manual — segue intocado.`
+    );
+    return { criados: 0, plano, destino, pulado: true };
+  }
+
   if (!opcoes.apply) {
     console.log(`   [dry-run] gravaria ${plano.diarios.length} diário(s) em ${destino.packPath}`);
     return { criados: 0, plano, destino };
@@ -394,8 +467,14 @@ async function processarMaterial(material, opcoes) {
   );
 
   if (plano.diarios.length === 0) {
+    // Reexecução: o material pode ter perdido todo o conteúdo com um gate mais estrito.
+    if (fs.existsSync(path.join(ROOT, destino.packPath))) {
+      fs.rmSync(path.join(ROOT, destino.packPath), { recursive: true, force: true });
+      console.log(`   🧹 pack ${destino.packName} removido (sem artigo Tormenta20 aproveitável).`);
+    }
+    desregistrarPack(modAtual, destino.packName);
     console.log('   nada a publicar: a fonte não tem artigo Tormenta20 aproveitável.');
-    return { criados: 0, plano, destino };
+    return { criados: 0, plano, destino, removido: true };
   }
 
   const docs = plano.diarios.map((d) => {
@@ -428,6 +507,7 @@ function parseArgs(argv) {
     if (a === '--apply') opcoes.apply = true;
     else if (a === '--material' && argv[i + 1]) opcoes.material = argv[++i];
     else if (a === '--all-pendentes') opcoes.todos = true;
+    else if (a === '--reprocessar') opcoes.reprocessar = true;
     else if (a === '--limite' && argv[i + 1]) opcoes.limite = Number(argv[++i]);
     else if (a === '--min-chars' && argv[i + 1]) opcoes.minChars = Number(argv[++i]);
   }
@@ -444,6 +524,17 @@ async function main() {
     const m = catalogo.materiais[opcoes.material];
     if (!m) throw new Error(`Material ${opcoes.material} não está no catálogo.`);
     alvos = [m];
+  } else if (opcoes.reprocessar) {
+    // Reexecução da onda inteira: materiais que já têm digesto (para atualizar/remover) mais os
+    // que ganharam conteúdo com um gate refinado.
+    alvos = materiais
+      .filter(
+        (m) =>
+          ['EM_DIGESTAO', 'PUBLICADO', 'SEM_CONTEUDO_T20', 'PROCESSADO_VALIDACAO_PENDENTE'].includes(m.status) &&
+          fs.existsSync(path.join(MATERIAIS_DIR, m.id, 'extracao.json.gz'))
+      )
+      .sort((a, b) => a.id.localeCompare(b.id))
+      .slice(0, opcoes.limite);
   } else if (opcoes.todos) {
     alvos = materiais
       .filter((m) => m.status === 'EM_DIGESTAO')

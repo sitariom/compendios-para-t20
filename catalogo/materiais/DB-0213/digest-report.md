@@ -1,13 +1,14 @@
 # Digesto — Dragão Brasil #213 (DB-0213)
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\dragao_brasil\Edicoes_Completas\Dragao_Brasil_213.pdf`
-- **Páginas T20 aproveitadas:** 112
-- **Diários gerados:** 14
-- **Páginas descartadas:** 27
+- **Páginas T20 aproveitadas:** 92
+- **Diários gerados:** 12
+- **Páginas descartadas:** 47
 
 ## Motivos de descarte
 
 - `SEM_TEXTO_UTIL`: 27
+- `CAPITULO_LEGADO`: 20
 
 ## Diários
 
@@ -21,7 +22,5 @@
 - ESPADA CAÓTICA — Dragão Brasil #213, p. 62–69 — 8 página(s)
 - Dragão Brasil #213 — p. 71–74 — 4 página(s)
 - ARTE POR DAN RAMOS — Dragão Brasil #213, p. 76–82 — 7 página(s)
-- A CIDADE VIVA — Dragão Brasil #213, p. 85–94 — 10 página(s)
-- SA'HI, — Dragão Brasil #213, p. 95–104 — 10 página(s)
 - SEJA UM APOIADOR — Dragão Brasil #213, p. 107–116 — 10 página(s)
 - Dragão Brasil #213 — p. 117–124 — 8 página(s)

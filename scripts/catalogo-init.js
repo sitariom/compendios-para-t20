@@ -593,7 +593,9 @@ async function main() {
 
     let initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     if (hashChanged) initialStatus = 'DESATUALIZADO';
-    // Digesto concluído tira o material da fila de intake: ele já tem compêndio gerado.
+    // Digesto concluído sem conteúdo T20 é estado terminal — inclusive para material que já
+    // estava publicado com uma versão anterior, mais permissiva, do gate de era.
+    else if (digestVazios.has(matId)) initialStatus = 'SEM_CONTEUDO_T20';
     else if (digestConcluidos.has(matId) && ['EM_DIGESTAO', 'REGISTRADO'].includes(prev?.status))
       initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     else if (prev?.status && prev.status !== 'REGISTRADO') initialStatus = prev.status;
@@ -925,4 +927,11 @@ if (require.main === module) {
   });
 }
 
-module.exports = { main, resolveTargetPack, EDITION_METADATA, SUBTYPE_LABELS, preservarCamposDesconhecidos };
+module.exports = {
+  main,
+  resolveTargetPack,
+  EDITION_METADATA,
+  PACK_PREFIX_ALIASES,
+  SUBTYPE_LABELS,
+  preservarCamposDesconhecidos
+};

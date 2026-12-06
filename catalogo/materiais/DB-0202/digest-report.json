@@ -1,13 +1,15 @@
 {
   "material_id": "DB-0202",
-  "gerado_em": "2026-12-06T04:21:04.712Z",
-  "paginas_t20": 118,
-  "diarios": 14,
-  "rejeitadas": 29,
+  "gerado_em": "2026-12-06T06:02:39.083Z",
+  "paginas_t20": 80,
+  "diarios": 15,
+  "rejeitadas": 67,
   "motivos": {
-    "SEM_TEXTO_UTIL": 29
+    "SEM_TEXTO_UTIL": 29,
+    "CAPITULO_LEGADO": 38
   },
   "pack": "packs/revistas/dragao-brasil/edicao-202/db-0202-diarios",
+  "concluido": true,
   "diarios_nomes": [
     "DRAGAO — Dragão Brasil #202, p. 1–3",
     "A MIM, — Dragão Brasil #202, p. 5–6",
@@ -15,13 +17,14 @@
     "Dragão Brasil #202 — p. 18",
     "AS VANTAGENS — Dragão Brasil #202, p. 21–27",
     "A FUNDAÇÃO — Dragão Brasil #202, p. 29–34",
-    "CICLOPE — Dragão Brasil #202, p. 37–46",
-    "MORFO — Dragão Brasil #202, p. 47–56",
-    "Dragão Brasil #202 — p. 57–66",
-    "Dragão Brasil #202 — p. 67",
     "Dragão Brasil #202 — p. 69–72",
-    "Dragão Brasil #202 — p. 74–80",
     "O RECOMEÇO — Dragão Brasil #202, p. 83–92",
-    "PREFEITURA DE NEO SAMPA — Dragão Brasil #202, p. 93–102"
+    "PREFEITURA DE NEO SAMPA — Dragão Brasil #202, p. 93–102",
+    "HERÓIS DA VIZINHANÇA — Dragão Brasil #202, p. 104–107",
+    "Dragão Brasil #202 — p. 109–110",
+    "SERÃO — Dragão Brasil #202, p. 112–113",
+    "USANDO PAUL — Dragão Brasil #202, p. 115–117",
+    "ORIENTAÇÃO E — Dragão Brasil #202, p. 119–128",
+    "Dragão Brasil #202 — p. 129–134"
   ]
 }

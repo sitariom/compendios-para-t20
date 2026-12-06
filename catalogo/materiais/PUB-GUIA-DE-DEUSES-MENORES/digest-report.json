@@ -1,15 +1,23 @@
 {
   "material_id": "PUB-GUIA-DE-DEUSES-MENORES",
-  "gerado_em": "2026-12-06T04:29:52.166Z",
-  "paginas_t20": 0,
-  "diarios": 0,
-  "rejeitadas": 68,
+  "gerado_em": "2026-12-06T06:02:53.993Z",
+  "paginas_t20": 64,
+  "diarios": 8,
+  "rejeitadas": 4,
   "motivos": {
     "SEM_TEXTO_UTIL": 3,
-    "EXPEDIENTE": 1,
-    "CAPITULO_SEM_ASSINATURA_T20": 64
+    "EXPEDIENTE": 1
   },
   "pack": "packs/livros/pub-guia-de-deuses-menores/pub-deuses-men-diarios",
   "concluido": true,
-  "diarios_nomes": []
+  "diarios_nomes": [
+    "Guia de Deuses Menores — p. 4–13",
+    "Guia de Deuses Menores — p. 14–23",
+    "Guia de Deuses Menores — p. 24–33",
+    "Guia de Deuses Menores — p. 34–43",
+    "Guia de Deuses Menores — p. 44–53",
+    "Guia de Deuses Menores — p. 54–63",
+    "Guia de Deuses Menores — p. 64–66",
+    "Guia de Deuses Menores — p. 68"
+  ]
 }

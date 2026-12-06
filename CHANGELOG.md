@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.15 — 2026-12-06
+
+- **Gate de era corrigido**: `Defesa` e `ND` NÃO são exclusivos de Tormenta20 — o Tormenta RPG
+  também usa os dois. A prova forte passou a ser mana (`PM N`/`Pontos de Mana`), com prior de
+  catálogo para as publicações de `T20_valido`.
+- **Reconferência da onda**: 986 artefatos revalidados no loop micro, 0 bloqueados. 8 revistas da
+  era Tormenta RPG voltaram para `SEM_CONTEUDO_T20`; 5 publicações que o gate anterior comia
+  ganharam diários (Atlas de Arton, Guia de Deuses Menores, Skyfall, DB #227, DB #228).
+- **Digesto idempotente**: reexecutar limpa e reescreve o pack do material; material que perde
+  todo o conteúdo tem pack removido e sai do `module.json`. Pack de autoria manual
+  (`inject-*`) nunca é tocado.
+
+
 ## v2.7.14 — 2026-12-06
 
 - **Digesto em lote**: `scripts/digest-runner.js` transforma material `EM_DIGESTAO` em

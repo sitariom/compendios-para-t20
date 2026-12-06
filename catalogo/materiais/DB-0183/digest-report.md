@@ -1,14 +1,14 @@
 # Digesto — Dragão Brasil #183 (DB-0183)
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\dragao_brasil\Edicoes_Completas\Dragao_Brasil_183.pdf`
-- **Páginas T20 aproveitadas:** 82
-- **Diários gerados:** 16
-- **Páginas descartadas:** 54
+- **Páginas T20 aproveitadas:** 79
+- **Diários gerados:** 15
+- **Páginas descartadas:** 57
 
 ## Motivos de descarte
 
 - `SEM_TEXTO_UTIL`: 31
-- `CAPITULO_LEGADO`: 23
+- `CAPITULO_LEGADO`: 26
 
 ## Diários
 
@@ -26,5 +26,4 @@
 - AEROPORCO — Dragão Brasil #183, p. 91–92 — 2 página(s)
 - CENA 5 — Dragão Brasil #183, p. 95–104 — 10 página(s)
 - PERSONAGENS DO MESTRE — Dragão Brasil #183, p. 105–107 — 3 página(s)
-- C H E F E D E F A S E — Dragão Brasil #183, p. 109–111 — 3 página(s)
 - Dragão Brasil #183 — p. 113–115 — 3 página(s)

@@ -1,13 +1,14 @@
 # Digesto — Dragão Brasil #205 (DB-0205)
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\dragao_brasil\Edicoes_Completas\Dragao_Brasil_205.pdf`
-- **Páginas T20 aproveitadas:** 107
-- **Diários gerados:** 15
-- **Páginas descartadas:** 40
+- **Páginas T20 aproveitadas:** 98
+- **Diários gerados:** 14
+- **Páginas descartadas:** 49
 
 ## Motivos de descarte
 
 - `SEM_TEXTO_UTIL`: 40
+- `CAPITULO_LEGADO`: 9
 
 ## Diários
 
@@ -22,7 +23,6 @@
 - ASTRAS NA — Dragão Brasil #205, p. 75–84 — 10 página(s)
 - Dragão Brasil #205 — p. 85–86 — 2 página(s)
 - Dragão Brasil #205 — p. 88–92 — 5 página(s)
-- MOTOCRÂNIO — Dragão Brasil #205, p. 94–102 — 9 página(s)
 - MARMITAS E — Dragão Brasil #205, p. 105–108 — 4 página(s)
 - SEJA UM APOIADOR — Dragão Brasil #205, p. 110–119 — 10 página(s)
 - Dragão Brasil #205 — p. 120–122 — 3 página(s)

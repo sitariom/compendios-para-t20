@@ -1,13 +1,13 @@
 # Digesto — Dragão Brasil #182 (DB-0182)
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\dragao_brasil\Edicoes_Completas\Dragao_Brasil_182.pdf`
-- **Páginas T20 aproveitadas:** 60
-- **Diários gerados:** 12
-- **Páginas descartadas:** 72
+- **Páginas T20 aproveitadas:** 54
+- **Diários gerados:** 11
+- **Páginas descartadas:** 78
 
 ## Motivos de descarte
 
-- `CAPITULO_LEGADO`: 37
+- `CAPITULO_LEGADO`: 43
 - `SEM_TEXTO_UTIL`: 35
 
 ## Diários
@@ -22,5 +22,4 @@
 - Dragão Brasil #182 — p. 75–79 — 5 página(s)
 - Dragão Brasil #182 — p. 81–85 — 5 página(s)
 - Dragão Brasil #182 — p. 87–89 — 3 página(s)
-- MÚSICA E MORTOS — Dragão Brasil #182, p. 91–96 — 6 página(s)
 - CONSELHEIROS — Dragão Brasil #182, p. 109–116 — 8 página(s)

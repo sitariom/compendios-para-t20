@@ -1,13 +1,14 @@
 # Digesto — Dragão Brasil #199 (DB-0199)
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\dragao_brasil\Edicoes_Completas\Dragao_Brasil_199.pdf`
-- **Páginas T20 aproveitadas:** 104
-- **Diários gerados:** 17
-- **Páginas descartadas:** 24
+- **Páginas T20 aproveitadas:** 80
+- **Diários gerados:** 14
+- **Páginas descartadas:** 48
 
 ## Motivos de descarte
 
 - `SEM_TEXTO_UTIL`: 24
+- `CAPITULO_LEGADO`: 24
 
 ## Diários
 
@@ -22,9 +23,6 @@
 - A VOLTA DA LEBRE — Dragão Brasil #199, p. 50–59 — 10 página(s)
 - Dragão Brasil #199 — p. 60–63 — 4 página(s)
 - Dragão Brasil #199 — p. 66–71 — 6 página(s)
-- Dragão Brasil #199 — p. 73–78 — 6 página(s)
 - Dragão Brasil #199 — p. 81–90 — 10 página(s)
 - SAMURAI — Dragão Brasil #199, p. 91–97 — 7 página(s)
 - Dragão Brasil #199 — p. 99–101 — 3 página(s)
-- P E Q U E N A S A V E N T U R A S — Dragão Brasil #199, p. 103–112 — 10 página(s)
-- CONSELHEIROS — Dragão Brasil #199, p. 113–120 — 8 página(s)

@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.14",
+  "version": "2.7.15",
   "authors": [
     {
       "name": "sitariom",
@@ -145,13 +145,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "db-0176-diarios",
-      "label": "Diários (DB-0176)",
-      "path": "packs/revistas/dragao-brasil/edicao-176/db-0176-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
       "name": "db-0178-diarios",
       "label": "Diários (DB-0178)",
       "path": "packs/revistas/dragao-brasil/edicao-178/db-0178-diarios",
@@ -201,13 +194,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "db-0186-diarios",
-      "label": "Diários (DB-0186)",
-      "path": "packs/revistas/dragao-brasil/edicao-186/db-0186-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
       "name": "db-0187-diarios",
       "label": "Diários (DB-0187)",
       "path": "packs/revistas/dragao-brasil/edicao-187/db-0187-diarios",
@@ -222,13 +208,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "db-0189-diarios",
-      "label": "Diários (DB-0189)",
-      "path": "packs/revistas/dragao-brasil/edicao-189/db-0189-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
       "name": "db-0191-diarios",
       "label": "Diários (DB-0191)",
       "path": "packs/revistas/dragao-brasil/edicao-191/db-0191-diarios",
@@ -239,13 +218,6 @@
       "name": "db-0196-diarios",
       "label": "Diários (DB-0196)",
       "path": "packs/revistas/dragao-brasil/edicao-196/db-0196-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "db-0197-diarios",
-      "label": "Diários (DB-0197)",
-      "path": "packs/revistas/dragao-brasil/edicao-197/db-0197-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
@@ -281,13 +253,6 @@
       "name": "db-0202-diarios",
       "label": "Diários (DB-0202)",
       "path": "packs/revistas/dragao-brasil/edicao-202/db-0202-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "db-0203-diarios",
-      "label": "Diários (DB-0203)",
-      "path": "packs/revistas/dragao-brasil/edicao-203/db-0203-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
@@ -390,13 +355,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "db-0216-diarios",
-      "label": "Diários (DB-0216)",
-      "path": "packs/revistas/dragao-brasil/edicao-216/db-0216-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
       "name": "db-0217-diarios",
       "label": "Diários (DB-0217)",
       "path": "packs/revistas/dragao-brasil/edicao-217/db-0217-diarios",
@@ -407,13 +365,6 @@
       "name": "db-0218-diarios",
       "label": "Diários (DB-0218)",
       "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "db-0219-diarios",
-      "label": "Diários (DB-0219)",
-      "path": "packs/revistas/dragao-brasil/edicao-219/db-0219-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
@@ -442,13 +393,6 @@
       "name": "db-0223-diarios",
       "label": "Diários (DB-0223)",
       "path": "packs/revistas/dragao-brasil/edicao-223/db-0223-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "db-0224-diarios",
-      "label": "Diários (DB-0224)",
-      "path": "packs/revistas/dragao-brasil/edicao-224/db-0224-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
@@ -740,6 +684,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-atlas-art-diarios",
+      "label": "Diários (PUB-ATLAS-DE-ARTON)",
+      "path": "packs/livros/pub-atlas-de-arton/pub-atlas-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-best-art-diarios",
       "label": "Diários (PUB-BESTIARIO-DE-ARTON)",
       "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-diarios",
@@ -785,6 +736,13 @@
       "name": "pub-deuses-art-diarios",
       "label": "Diários (PUB-DEUSES-DE-ARTON)",
       "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-men-diarios",
+      "label": "Diários (PUB-GUIA-DE-DEUSES-MENORES)",
+      "path": "packs/livros/pub-guia-de-deuses-menores/pub-deuses-men-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
@@ -939,6 +897,13 @@
       "name": "pub-livro-base-diarios",
       "label": "Diários (PUB-LIVRO-BASICO)",
       "path": "packs/livros/pub-livro-basico/pub-livro-base-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-skyfall-diarios",
+      "label": "Diários (PUB-SKYFALL-RPG)",
+      "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
@@ -1520,166 +1485,8 @@
         "Tabelas_T20",
         "Diarios_T20",
         "Playlist_T20"
-      ]
-    },
-    {
-      "name": "Revista Tormenta 20",
-      "sorting": "a",
-      "color": "#7b1fa2",
-      "packs": [],
-      "folders": [
-        {
-          "name": "Fúlgor dos Deuses",
-          "sorting": "m",
-          "color": "#b71c1c",
-          "packs": [],
-          "folders": [
-            {
-              "name": "Edição 21 — A Cripta de Keenn",
-              "sorting": "m",
-              "packs": [
-                "rt20-021-ameacas",
-                "rt20-021-diarios",
-                "rt20-021-tabelas",
-                "rt20-021-macros"
-              ]
-            },
-            {
-              "name": "Edição 22",
-              "sorting": "m",
-              "packs": [
-                "rt20-022-ameacas",
-                "rt20-022-diarios",
-                "rt20-022-tabelas",
-                "rt20-022-macros",
-                "rt20-022-poderes"
-              ]
-            },
-            {
-              "name": "Edição 23 — Glória à Humanidade",
-              "sorting": "m",
-              "packs": [
-                "rt20-023-ameacas",
-                "rt20-023-diarios",
-                "rt20-023-tabelas",
-                "rt20-023-macros"
-              ]
-            },
-            {
-              "name": "Edição 24",
-              "sorting": "m",
-              "packs": [
-                "rt20-024-ameacas",
-                "rt20-024-diarios",
-                "rt20-024-tabelas",
-                "rt20-024-macros",
-                "rt20-024-poderes"
-              ]
-            },
-            {
-              "name": "Edição 25",
-              "sorting": "m",
-              "packs": [
-                "rt20-025-ameacas"
-              ]
-            },
-            {
-              "name": "Edição 26 — Forja da Vingança",
-              "sorting": "m",
-              "packs": [
-                "rt20-026-ameacas",
-                "rt20-026-diarios",
-                "rt20-026-equipamentos",
-                "rt20-026-macros",
-                "rt20-026-poderes",
-                "rt20-026-tabelas"
-              ]
-            },
-            {
-              "name": "Edição 27 — Dia e Noite",
-              "sorting": "m",
-              "packs": [
-                "rt20-027-ameacas",
-                "rt20-027-diarios",
-                "rt20-027-equipamentos",
-                "rt20-027-macros",
-                "rt20-027-poderes",
-                "rt20-027-tabelas"
-              ]
-            },
-            {
-              "name": "Edição 28 — Aço e Arcano",
-              "sorting": "m",
-              "packs": [
-                "rt20-028-ameacas",
-                "rt20-028-diarios",
-                "rt20-028-equipamentos",
-                "rt20-028-macros",
-                "rt20-028-poderes",
-                "rt20-028-tabelas"
-              ]
-            },
-            {
-              "name": "Edição 29 — Dor Profunda",
-              "sorting": "m",
-              "packs": [
-                "rt20-029-ameacas",
-                "rt20-029-diarios",
-                "rt20-029-equipamentos",
-                "rt20-029-macros",
-                "rt20-029-poderes",
-                "rt20-029-tabelas"
-              ]
-            },
-            {
-              "name": "Edição 30 — Guerra e Paz",
-              "sorting": "m",
-              "packs": [
-                "rt20-030-ameacas",
-                "rt20-030-diarios",
-                "rt20-030-equipamentos",
-                "rt20-030-macros",
-                "rt20-030-poderes",
-                "rt20-030-tabelas"
-              ]
-            },
-            {
-              "name": "Edição 31 — Pecados do Pai",
-              "sorting": "m",
-              "packs": [
-                "rt20-031-ameacas",
-                "rt20-031-diarios",
-                "rt20-031-equipamentos",
-                "rt20-031-macros",
-                "rt20-031-poderes",
-                "rt20-031-tabelas"
-              ]
-            },
-            {
-              "name": "Edição 32 — Como um Deus",
-              "sorting": "m",
-              "packs": [
-                "rt20-032-ameacas",
-                "rt20-032-diarios",
-                "rt20-032-equipamentos",
-                "rt20-032-macros",
-                "rt20-032-poderes",
-                "rt20-032-tabelas"
-              ]
-            },
-            {
-              "name": "Edição 33 — Visita à Memória",
-              "sorting": "m",
-              "packs": [
-                "rt20-033-ameacas",
-                "rt20-033-diarios",
-                "rt20-033-macros",
-                "rt20-033-tabelas"
-              ]
-            }
-          ]
-        }
-      ]
+      ],
+      "folders": []
     },
     {
       "name": "Dragão Brasil",
@@ -1772,13 +1579,6 @@
           ]
         },
         {
-          "name": "Edição 176",
-          "sorting": "m",
-          "packs": [
-            "db-0176-diarios"
-          ]
-        },
-        {
           "name": "Edição 178",
           "sorting": "m",
           "packs": [
@@ -1828,13 +1628,6 @@
           ]
         },
         {
-          "name": "Edição 186",
-          "sorting": "m",
-          "packs": [
-            "db-0186-diarios"
-          ]
-        },
-        {
           "name": "Edição 187",
           "sorting": "m",
           "packs": [
@@ -1849,13 +1642,6 @@
           ]
         },
         {
-          "name": "Edição 189",
-          "sorting": "m",
-          "packs": [
-            "db-0189-diarios"
-          ]
-        },
-        {
           "name": "Edição 191",
           "sorting": "m",
           "packs": [
@@ -1867,13 +1653,6 @@
           "sorting": "m",
           "packs": [
             "db-0196-diarios"
-          ]
-        },
-        {
-          "name": "Edição 197",
-          "sorting": "m",
-          "packs": [
-            "db-0197-diarios"
           ]
         },
         {
@@ -1909,13 +1688,6 @@
           "sorting": "m",
           "packs": [
             "db-0202-diarios"
-          ]
-        },
-        {
-          "name": "Edição 203",
-          "sorting": "m",
-          "packs": [
-            "db-0203-diarios"
           ]
         },
         {
@@ -2005,13 +1777,6 @@
           ]
         },
         {
-          "name": "Edição 216",
-          "sorting": "m",
-          "packs": [
-            "db-0216-diarios"
-          ]
-        },
-        {
           "name": "Edição 217",
           "sorting": "m",
           "packs": [
@@ -2023,13 +1788,6 @@
           "sorting": "m",
           "packs": [
             "db-0218-diarios"
-          ]
-        },
-        {
-          "name": "Edição 219",
-          "sorting": "m",
-          "packs": [
-            "db-0219-diarios"
           ]
         },
         {
@@ -2058,13 +1816,6 @@
           "sorting": "m",
           "packs": [
             "db-0223-diarios"
-          ]
-        },
-        {
-          "name": "Edição 224",
-          "sorting": "m",
-          "packs": [
-            "db-0224-diarios"
           ]
         },
         {
@@ -2198,6 +1949,13 @@
           ]
         },
         {
+          "name": "Atlas de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-atlas-art-diarios"
+          ]
+        },
+        {
           "name": "Bestiário de Arton",
           "sorting": "m",
           "packs": [
@@ -2272,6 +2030,13 @@
           ]
         },
         {
+          "name": "Guia de Deuses Menores",
+          "sorting": "m",
+          "packs": [
+            "pub-deuses-men-diarios"
+          ]
+        },
+        {
           "name": "Guia de NPCs",
           "sorting": "m",
           "packs": [
@@ -2306,6 +2071,11 @@
             "pub-faq-123-diarios",
             "pub-faq-123-macros"
           ]
+        },
+        {
+          "name": "Tormenta_20_JdA_Torre-dos-Pesadelos",
+          "sorting": "m",
+          "packs": []
         },
         {
           "name": "Torre dos Pesadelos",
@@ -2364,6 +2134,13 @@
           "sorting": "m",
           "packs": [
             "pub-folclore-diarios"
+          ]
+        },
+        {
+          "name": "Skyfall RPG",
+          "sorting": "m",
+          "packs": [
+            "pub-skyfall-diarios"
           ]
         }
       ]

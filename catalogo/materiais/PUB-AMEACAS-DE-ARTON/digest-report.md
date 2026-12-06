@@ -2,7 +2,7 @@
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\T20_valido\Tormenta_20_JdA_Ameacas_de_Arton.pdf`
 - **Páginas T20 aproveitadas:** 410
-- **Diários gerados:** 14
+- **Diários gerados:** 48
 - **Páginas descartadas:** 26
 
 ## Motivos de descarte
@@ -27,3 +27,37 @@
 - ND 20 — Ameaças de Arton, p. 109–118 — 10 página(s)
 - Ameaças de Arton — p. 119–124 — 6 página(s)
 - Ameaças de Arton — p. 126–135 — 10 página(s)
+- Ameaças de Arton — p. 136–145 — 10 página(s)
+- Ameaças de Arton — p. 146–155 — 10 página(s)
+- Ameaças de Arton — p. 156–165 — 10 página(s)
+- Ameaças de Arton — p. 166–175 — 10 página(s)
+- Ameaças de Arton — p. 176–177 — 2 página(s)
+- Ameaças de Arton — p. 179–188 — 10 página(s)
+- Ameaças de Arton — p. 189 — 1 página(s)
+- Ameaças de Arton — p. 191–200 — 10 página(s)
+- Ameaças de Arton — p. 201–210 — 10 página(s)
+- Ameaças de Arton — p. 212–221 — 10 página(s)
+- Ameaças de Arton — p. 222–231 — 10 página(s)
+- Ameaças de Arton — p. 232–241 — 10 página(s)
+- Ameaças de Arton — p. 242–251 — 10 página(s)
+- Ameaças de Arton — p. 253–262 — 10 página(s)
+- Ameaças de Arton — p. 263–272 — 10 página(s)
+- Ameaças de Arton — p. 273–282 — 10 página(s)
+- Ameaças de Arton — p. 283–292 — 10 página(s)
+- Ameaças de Arton — p. 293–302 — 10 página(s)
+- Ameaças de Arton — p. 303–312 — 10 página(s)
+- Ameaças de Arton — p. 313–322 — 10 página(s)
+- Ameaças de Arton — p. 323–332 — 10 página(s)
+- Ameaças de Arton — p. 333–342 — 10 página(s)
+- Ameaças de Arton — p. 343–352 — 10 página(s)
+- Ameaças de Arton — p. 353–362 — 10 página(s)
+- CHEFE — Ameaças de Arton, p. 363–372 — 10 página(s)
+- Ameaças de Arton — p. 373 — 1 página(s)
+- Ameaças de Arton — p. 376–385 — 10 página(s)
+- Ameaças de Arton — p. 386–391 — 6 página(s)
+- Ameaças de Arton — p. 394–403 — 10 página(s)
+- Ameaças de Arton — p. 404–413 — 10 página(s)
+- ND  — Ameaças de Arton, p. 414–423 — 10 página(s)
+- Ameaças de Arton — p. 424–433 — 10 página(s)
+- Ameaças de Arton — p. 434 — 1 página(s)
+- Ameaças de Arton — p. 436 — 1 página(s)

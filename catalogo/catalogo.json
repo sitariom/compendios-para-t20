@@ -1,16 +1,16 @@
 {
   "versao": "2.0.0",
   "resumo": {
-    "gerado_em": "2026-12-06T05:24:49.537Z",
+    "gerado_em": "2026-12-06T06:04:17.145Z",
     "total_materiais": 230,
-    "total_artefatos": 7191,
-    "criados_agente": 1396,
+    "total_artefatos": 7260,
+    "criados_agente": 1465,
     "legado_manual": 5795,
     "materiais_processados_pendentes_validacao": 0,
     "materiais_legado_manual": 68,
     "materiais_registrados_a_processar": 0,
     "materiais_em_digestao": 0,
-    "materiais_sem_conteudo_t20": 62,
+    "materiais_sem_conteudo_t20": 70,
     "materiais_extracao_insuficiente": 0
   },
   "fontes": {
@@ -51,7 +51,7 @@
         "macros": 0,
         "total": 42
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -97,7 +97,7 @@
         "macros": 0,
         "total": 54
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -143,7 +143,7 @@
         "macros": 0,
         "total": 125
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -172,9 +172,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_115.pdf",
       "hash_fonte": "sha256:768e71a45ac9ecd3cb89f229c975dad420b95d714aea52f95072310336e1b8d4",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "86% (62/72)",
@@ -187,7 +187,7 @@
         "macros": 0,
         "total": 70
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 78957463,
       "modificado_em": "2026-10-14T17:26:18.000Z",
       "contagem": {
@@ -235,7 +235,7 @@
         "macros": 0,
         "total": 80
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -281,7 +281,7 @@
         "macros": 0,
         "total": 56
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -327,7 +327,7 @@
         "macros": 0,
         "total": 94
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -356,9 +356,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_119.pdf",
       "hash_fonte": "sha256:d29287f6a63c0446186614907d9e02817cd20dfe0a9a37f134e008f0b5044be4",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "91% (59/65)",
@@ -371,7 +371,7 @@
         "macros": 0,
         "total": 61
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 75110078,
       "modificado_em": "2026-10-14T17:30:34.000Z",
       "contagem": {
@@ -419,7 +419,7 @@
         "macros": 0,
         "total": 78
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -465,7 +465,7 @@
         "macros": 0,
         "total": 77
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -511,7 +511,7 @@
         "macros": 0,
         "total": 52
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -540,9 +540,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_123.pdf",
       "hash_fonte": "sha256:ae6bce3969570637f411dea5d9fcd34d57deff1ac83ca03f69dc44bf1ec23242",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "91% (53/58)",
@@ -555,7 +555,7 @@
         "macros": 0,
         "total": 56
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 19873947,
       "modificado_em": "2026-10-14T17:31:58.000Z",
       "contagem": {
@@ -603,7 +603,7 @@
         "macros": 0,
         "total": 68
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -649,7 +649,7 @@
         "macros": 0,
         "total": 85
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -695,7 +695,7 @@
         "macros": 0,
         "total": 89
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -741,7 +741,7 @@
         "macros": 0,
         "total": 56
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -770,9 +770,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_128.pdf",
       "hash_fonte": "sha256:84cde2a274578ac8cc703e2d59ad3922ede3d91a1e6a5b170c9842c805b841b8",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "91% (59/65)",
@@ -785,16 +785,16 @@
         "macros": 0,
         "total": 47
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 38795505,
       "modificado_em": "2026-10-14T03:21:45.000Z",
       "contagem": {
-        "total": 3,
+        "total": 1,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 3,
+        "diarios": 1,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -833,7 +833,7 @@
         "macros": 0,
         "total": 66
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -879,7 +879,7 @@
         "macros": 0,
         "total": 60
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -908,9 +908,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_131.pdf",
       "hash_fonte": "sha256:757af0c60c26ffb87941cf4506b6887ce819058c2340870dbccaea74777bc84b",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "91% (61/67)",
@@ -923,7 +923,7 @@
         "macros": 0,
         "total": 60
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 10035015,
       "modificado_em": "2026-10-14T17:33:01.000Z",
       "contagem": {
@@ -971,7 +971,7 @@
         "macros": 0,
         "total": 56
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1017,7 +1017,7 @@
         "macros": 0,
         "total": 82
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1063,7 +1063,7 @@
         "macros": 0,
         "total": 81
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1092,9 +1092,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_135.pdf",
       "hash_fonte": "sha256:68aab95ab9a01a9949c34917b4f8e9d01238d205ee22c1f5f4d7fd8100b8ab41",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "95% (56/59)",
@@ -1107,7 +1107,7 @@
         "macros": 0,
         "total": 48
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 8407634,
       "modificado_em": "2026-10-13T22:25:41.000Z",
       "contagem": {
@@ -1155,7 +1155,7 @@
         "macros": 0,
         "total": 55
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1201,7 +1201,7 @@
         "macros": 0,
         "total": 75
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1230,9 +1230,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_138.pdf",
       "hash_fonte": "sha256:fce89981df81474712b57d7072027971d2735865fafb129f1d0ba7ed0a5a1f58",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "90% (56/62)",
@@ -1245,7 +1245,7 @@
         "macros": 1,
         "total": 103
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 18107219,
       "modificado_em": "2026-10-13T22:25:52.000Z",
       "contagem": {
@@ -1293,7 +1293,7 @@
         "macros": 0,
         "total": 47
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1339,7 +1339,7 @@
         "macros": 0,
         "total": 58
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1385,7 +1385,7 @@
         "macros": 0,
         "total": 56
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1431,7 +1431,7 @@
         "macros": 0,
         "total": 124
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1477,7 +1477,7 @@
         "macros": 0,
         "total": 114
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1523,7 +1523,7 @@
         "macros": 0,
         "total": 98
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1569,7 +1569,7 @@
         "macros": 0,
         "total": 112
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1615,7 +1615,7 @@
         "macros": 0,
         "total": 111
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1661,7 +1661,7 @@
         "macros": 0,
         "total": 104
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1707,7 +1707,7 @@
         "macros": 0,
         "total": 102
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1753,7 +1753,7 @@
         "macros": 0,
         "total": 97
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1799,7 +1799,7 @@
         "macros": 0,
         "total": 88
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1845,7 +1845,7 @@
         "macros": 0,
         "total": 89
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1891,7 +1891,7 @@
         "macros": 0,
         "total": 91
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1937,7 +1937,7 @@
         "macros": 0,
         "total": 98
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -1983,7 +1983,7 @@
         "macros": 1,
         "total": 95
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2029,7 +2029,7 @@
         "macros": 0,
         "total": 82
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2075,7 +2075,7 @@
         "macros": 0,
         "total": 93
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2104,9 +2104,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_157.pdf",
       "hash_fonte": "sha256:94faae9748531d7a94cef1f340ac3c253cdb2e718c52bbd3190ebc30e862e50d",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "87% (53/61)",
@@ -2119,7 +2119,7 @@
         "macros": 0,
         "total": 83
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 25467934,
       "modificado_em": "2026-10-13T02:53:40.000Z",
       "contagem": {
@@ -2167,7 +2167,7 @@
         "macros": 0,
         "total": 83
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2213,7 +2213,7 @@
         "macros": 1,
         "total": 88
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2259,7 +2259,7 @@
         "macros": 0,
         "total": 81
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2305,7 +2305,7 @@
         "macros": 0,
         "total": 120
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2351,7 +2351,7 @@
         "macros": 0,
         "total": 150
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2397,7 +2397,7 @@
         "macros": 0,
         "total": 86
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2443,7 +2443,7 @@
         "macros": 0,
         "total": 66
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2489,7 +2489,7 @@
         "macros": 0,
         "total": 99
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2535,7 +2535,7 @@
         "macros": 0,
         "total": 100
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2581,7 +2581,7 @@
         "macros": 1,
         "total": 116
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2627,7 +2627,7 @@
         "macros": 0,
         "total": 136
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2656,9 +2656,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_169.pdf",
       "hash_fonte": "sha256:b27556d342060bde35c5fb8c37b6aeae4bf9da16a85d11f066334de742370fad",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "86% (48/56)",
@@ -2671,7 +2671,7 @@
         "macros": 0,
         "total": 103
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 23471165,
       "modificado_em": "2026-10-13T03:07:56.000Z",
       "contagem": {
@@ -2719,7 +2719,7 @@
         "macros": 0,
         "total": 104
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2765,7 +2765,7 @@
         "macros": 0,
         "total": 88
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2811,7 +2811,7 @@
         "macros": 0,
         "total": 95
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -2840,9 +2840,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_173.pdf",
       "hash_fonte": "sha256:4efcc950dbc072ceda88b38806a5b123a9fe1ec668976aaab265fe4b1256a891",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "93% (57/61)",
@@ -2855,16 +2855,16 @@
         "macros": 0,
         "total": 95
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 32726608,
       "modificado_em": "2026-10-13T03:11:49.000Z",
       "contagem": {
-        "total": 5,
+        "total": 3,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 5,
+        "diarios": 3,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -2886,9 +2886,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_174.pdf",
       "hash_fonte": "sha256:ffec266f0a012619cfe0a2b009061a560aa9b877b23be47a75ebf2b09e980b12",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "86% (50/58)",
@@ -2901,7 +2901,7 @@
         "macros": 0,
         "total": 97
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 24038758,
       "modificado_em": "2026-10-13T03:12:32.000Z",
       "contagem": {
@@ -2932,9 +2932,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_175.pdf",
       "hash_fonte": "sha256:47bd712fe484c77ed9afc78924ab3c84830bfa2bd29722465cfbd79e848940ab",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "92% (56/61)",
@@ -2947,16 +2947,16 @@
         "macros": 0,
         "total": 115
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 26503288,
       "modificado_em": "2026-10-13T03:13:18.000Z",
       "contagem": {
-        "total": 2,
+        "total": 1,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 2,
+        "diarios": 1,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -2978,7 +2978,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_176.pdf",
       "hash_fonte": "sha256:acb0b3d6882cb427cf66fdba31b7282efe9103b7386f395f21ec78ff3bac2616",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -2993,16 +2993,16 @@
         "macros": 0,
         "total": 87
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 7593372,
       "modificado_em": "2026-10-13T03:13:32.000Z",
       "contagem": {
-        "total": 2,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 2,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -3041,7 +3041,7 @@
         "macros": 0,
         "total": 103
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3070,9 +3070,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_178.pdf",
       "hash_fonte": "sha256:047de6524e86fe965d03d60923153fbd02e0139e4a585b9a6e328e3de2a02df8",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "94% (50/53)",
@@ -3085,7 +3085,7 @@
         "macros": 0,
         "total": 100
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 9448921,
       "modificado_em": "2026-10-12T06:02:18.000Z",
       "contagem": {
@@ -3116,9 +3116,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_179.pdf",
       "hash_fonte": "sha256:cbdad176eba1ac4ce00b629ba237f300d0485859842c2075e8d408e924c30f3a",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "96% (50/52)",
@@ -3131,7 +3131,7 @@
         "macros": 0,
         "total": 109
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 8353225,
       "modificado_em": "2026-10-12T06:02:18.000Z",
       "contagem": {
@@ -3162,9 +3162,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_180.pdf",
       "hash_fonte": "sha256:b3cdf520f8bcea9b0acbba405a9d72cd711c56be88c0a6a54924a8c0b251a5c9",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "92% (47/51)",
@@ -3177,7 +3177,7 @@
         "macros": 0,
         "total": 116
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 10186602,
       "modificado_em": "2026-10-12T06:02:19.000Z",
       "contagem": {
@@ -3225,7 +3225,7 @@
         "macros": 0,
         "total": 125
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3254,9 +3254,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_182.pdf",
       "hash_fonte": "sha256:e44024a09000e76aab7e9e15ef794937136faf1b9fd34d4d25534db5d017a8e6",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "73% (97/132)",
@@ -3269,16 +3269,16 @@
         "macros": 0,
         "total": 212
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 21481946,
       "modificado_em": "2026-10-12T06:02:20.000Z",
       "contagem": {
-        "total": 12,
+        "total": 11,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 12,
+        "diarios": 11,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -3300,9 +3300,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_183.pdf",
       "hash_fonte": "sha256:4d5c235180a740c696c0e1a277514916ee918af8b3c789c06ba37671141dd928",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "77% (105/136)",
@@ -3315,16 +3315,16 @@
         "macros": 0,
         "total": 188
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 21851049,
       "modificado_em": "2026-10-12T06:02:20.000Z",
       "contagem": {
-        "total": 16,
+        "total": 15,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 16,
+        "diarios": 15,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -3346,9 +3346,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_184.pdf",
       "hash_fonte": "sha256:5b6f2f0cdef4247d66fefd96fcfa3390f66f909b575988eb3335bb5039c50596",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "89% (48/54)",
@@ -3361,7 +3361,7 @@
         "macros": 0,
         "total": 137
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 11366691,
       "modificado_em": "2026-10-12T06:02:20.000Z",
       "contagem": {
@@ -3392,9 +3392,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_185.pdf",
       "hash_fonte": "sha256:ca8b7f70ac00d6007f8cf50063dcaf5744550bb0cd176a2896dd8caf9ed1fb0a",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "60% (89/148)",
@@ -3407,7 +3407,7 @@
         "macros": 0,
         "total": 143
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 26800844,
       "modificado_em": "2026-10-12T06:02:21.000Z",
       "contagem": {
@@ -3438,7 +3438,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_186.pdf",
       "hash_fonte": "sha256:59e64338b6b540cad84a6ad9828c1e2f54abdca2d5e3fa4ee8dc58352e285a3c",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -3453,16 +3453,16 @@
         "macros": 0,
         "total": 153
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 101810810,
       "modificado_em": "2026-10-11T21:09:33.000Z",
       "contagem": {
-        "total": 3,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 3,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -3484,9 +3484,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_187.pdf",
       "hash_fonte": "sha256:7cefdc3a976d23a7243c5cbc686089f97c7d03f17ac64bcf8755904fcf99634d",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "73% (98/134)",
@@ -3499,7 +3499,7 @@
         "macros": 0,
         "total": 194
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 23551310,
       "modificado_em": "2026-10-12T06:02:24.000Z",
       "contagem": {
@@ -3530,9 +3530,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_188.pdf",
       "hash_fonte": "sha256:b09dd633acb8b71db3a4094eb69332e0e27e6d3028197c0b8202d2a5d9373bc0",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "77% (94/122)",
@@ -3545,7 +3545,7 @@
         "macros": 0,
         "total": 143
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 48715060,
       "modificado_em": "2026-10-12T06:02:25.000Z",
       "contagem": {
@@ -3576,7 +3576,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_189.pdf",
       "hash_fonte": "sha256:be4a3ebbd5fd4eded6f514bb83f84bc2c2e5611bd88e1def533029e237097b8a",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -3591,16 +3591,16 @@
         "macros": 0,
         "total": 190
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 42046240,
       "modificado_em": "2026-10-12T06:02:26.000Z",
       "contagem": {
-        "total": 2,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 2,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -3639,7 +3639,7 @@
         "macros": 0,
         "total": 206
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3668,9 +3668,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_191.pdf",
       "hash_fonte": "sha256:41fd6273a9952935e33dcc8527de1e528b95fa0ba3be8fe2678464bf2fa533a0",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "74% (101/136)",
@@ -3683,7 +3683,7 @@
         "macros": 0,
         "total": 173
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 38264992,
       "modificado_em": "2026-10-12T06:02:29.000Z",
       "contagem": {
@@ -3731,7 +3731,7 @@
         "macros": 0,
         "total": 193
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3777,7 +3777,7 @@
         "macros": 0,
         "total": 181
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3823,7 +3823,7 @@
         "macros": 0,
         "total": 200
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3869,7 +3869,7 @@
         "macros": 0,
         "total": 171
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -3898,9 +3898,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_196.pdf",
       "hash_fonte": "sha256:23ab122815a06ff0d1434a437210462007c7bb5386d39c51ccd6282497b6d88b",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "72% (91/126)",
@@ -3913,16 +3913,16 @@
         "macros": 0,
         "total": 188
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 40565488,
       "modificado_em": "2026-10-12T06:02:35.000Z",
       "contagem": {
-        "total": 14,
+        "total": 13,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 14,
+        "diarios": 13,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -3944,7 +3944,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_197.pdf",
       "hash_fonte": "sha256:7292822402badbd451c16a8882225076c4a33822bc04fa525390b5d2000440ae",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -3959,16 +3959,16 @@
         "macros": 0,
         "total": 159
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 55390177,
       "modificado_em": "2026-10-12T06:02:37.000Z",
       "contagem": {
-        "total": 3,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 3,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -3990,9 +3990,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_198.pdf",
       "hash_fonte": "sha256:c834fb3b71d96b56da65f0f58be03db8c97d16ff2dc6c70d14d498bb61b1e1be",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "78% (93/120)",
@@ -4005,7 +4005,7 @@
         "macros": 0,
         "total": 241
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 31864521,
       "modificado_em": "2026-10-12T06:02:38.000Z",
       "contagem": {
@@ -4036,9 +4036,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_199.pdf",
       "hash_fonte": "sha256:a6c3bba57aa22802780cf03b38e42001cd433a5432dd112c7075959e6b638ebe",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "81% (104/128)",
@@ -4051,16 +4051,16 @@
         "macros": 0,
         "total": 175
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 44259276,
       "modificado_em": "2026-10-12T06:02:39.000Z",
       "contagem": {
-        "total": 17,
+        "total": 14,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 17,
+        "diarios": 14,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4082,9 +4082,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_200.pdf",
       "hash_fonte": "sha256:f2aa8b269f4238f816d0fc9914c2228f61de8022cb57c236921c6457fb62a19e",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "86% (124/145)",
@@ -4097,7 +4097,7 @@
         "macros": 0,
         "total": 237
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 32082716,
       "modificado_em": "2026-10-12T06:02:40.000Z",
       "contagem": {
@@ -4128,9 +4128,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_201.pdf",
       "hash_fonte": "sha256:3ae83cb868479650e6afb989f1c4fe9c8f5f825ae745c61c27da0c3f162be26a",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "81% (100/123)",
@@ -4143,16 +4143,16 @@
         "macros": 0,
         "total": 184
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 31660925,
       "modificado_em": "2026-10-12T06:02:41.000Z",
       "contagem": {
-        "total": 14,
+        "total": 9,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 14,
+        "diarios": 9,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4174,9 +4174,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_202.pdf",
       "hash_fonte": "sha256:a46de9d45d623204989189c7aca36a27d36053078ff81eebc78535aff1eb04a5",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "80% (118/147)",
@@ -4189,16 +4189,16 @@
         "macros": 0,
         "total": 265
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 41818049,
       "modificado_em": "2026-10-13T04:06:01.000Z",
       "contagem": {
-        "total": 14,
+        "total": 15,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 14,
+        "diarios": 15,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4220,7 +4220,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_203.pdf",
       "hash_fonte": "sha256:c1718cff5f953edd5eb5def6512e06869243d7cc37591bd2c7148afc0e3b7246",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -4235,16 +4235,16 @@
         "macros": 0,
         "total": 236
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 37536368,
       "modificado_em": "2026-10-12T06:02:42.000Z",
       "contagem": {
-        "total": 7,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 7,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4266,9 +4266,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_204.pdf",
       "hash_fonte": "sha256:69a7d34ddb11224a3111f3ce6c69d2719fd47804b03af48839078406e13fafb1",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "74% (103/139)",
@@ -4281,16 +4281,16 @@
         "macros": 0,
         "total": 217
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 33297839,
       "modificado_em": "2026-10-12T06:02:43.000Z",
       "contagem": {
-        "total": 11,
+        "total": 10,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 11,
+        "diarios": 10,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4312,9 +4312,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_205.pdf",
       "hash_fonte": "sha256:f7df94a48167194d69f4b11a67ce8c2d9180c95e4cbf7ec489b8f65c53e87325",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "73% (107/147)",
@@ -4327,16 +4327,16 @@
         "macros": 0,
         "total": 225
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 43606289,
       "modificado_em": "2026-10-12T06:02:45.000Z",
       "contagem": {
-        "total": 15,
+        "total": 14,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 15,
+        "diarios": 14,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4358,9 +4358,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_206.pdf",
       "hash_fonte": "sha256:497f846e10df12ea3168c81ac3af46cab9be623385afc3848b98f901081b418e",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "74% (99/133)",
@@ -4373,16 +4373,16 @@
         "macros": 0,
         "total": 168
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 37717659,
       "modificado_em": "2026-10-13T02:37:44.000Z",
       "contagem": {
-        "total": 14,
+        "total": 12,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 14,
+        "diarios": 12,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4404,9 +4404,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_207.pdf",
       "hash_fonte": "sha256:c201313449c6b7978b0207407add9dea77e8fa561b83972216d94d314c807ecb",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "78% (99/127)",
@@ -4419,16 +4419,16 @@
         "macros": 0,
         "total": 212
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 30714417,
       "modificado_em": "2026-09-28T05:50:08.000Z",
       "contagem": {
-        "total": 11,
+        "total": 9,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 11,
+        "diarios": 9,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4450,9 +4450,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_208.pdf",
       "hash_fonte": "sha256:ae9aa459e357f69b79c98760abf41faa08e2865ee1c6760d5073d002ad837e8b",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "73% (106/145)",
@@ -4465,16 +4465,16 @@
         "macros": 0,
         "total": 236
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 51412145,
       "modificado_em": "2026-09-28T05:48:31.000Z",
       "contagem": {
-        "total": 15,
+        "total": 14,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 15,
+        "diarios": 14,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4496,9 +4496,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_209.pdf",
       "hash_fonte": "sha256:d68e561464cf00555b787b479f95a644435b5ffb978c09b8d79821256fd671c1",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "75% (101/135)",
@@ -4511,7 +4511,7 @@
         "macros": 0,
         "total": 193
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 32305836,
       "modificado_em": "2026-09-28T05:47:31.000Z",
       "contagem": {
@@ -4557,7 +4557,7 @@
         "macros": 0,
         "total": 150
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 3,
         "atores": 2,
@@ -4602,7 +4602,7 @@
         "macros": 0,
         "total": 210
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 9,
         "atores": 8,
@@ -4632,9 +4632,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_212.pdf",
       "hash_fonte": "sha256:60aed36eb236603fe8adef646facc4b34e9bf7642cfddd0fb749976c4bb250f5",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "73% (100/137)",
@@ -4647,16 +4647,16 @@
         "macros": 0,
         "total": 206
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 41657301,
       "modificado_em": "2026-09-28T05:43:49.000Z",
       "contagem": {
-        "total": 12,
+        "total": 10,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 12,
+        "diarios": 10,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4678,9 +4678,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_213.pdf",
       "hash_fonte": "sha256:1a248d5b4738f23397c723b813e9a84eb70480d8abaca603c05f06aed155bbe9",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "81% (112/139)",
@@ -4693,16 +4693,16 @@
         "macros": 0,
         "total": 226
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 41325118,
       "modificado_em": "2026-10-13T04:05:17.000Z",
       "contagem": {
-        "total": 14,
+        "total": 12,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 14,
+        "diarios": 12,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4724,9 +4724,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_214.pdf",
       "hash_fonte": "sha256:9bf329302a3ddaa675471a8d3cdd21ddb43dd2173327cac0ed255885d97c1dd0",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "77% (90/117)",
@@ -4739,16 +4739,16 @@
         "macros": 0,
         "total": 153
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 34423829,
       "modificado_em": "2026-09-28T05:42:36.000Z",
       "contagem": {
-        "total": 10,
+        "total": 6,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 10,
+        "diarios": 6,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4770,9 +4770,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_215.pdf",
       "hash_fonte": "sha256:eec5a88e1dfd3d5cfd259fdb089cf99c1583bd6ae5bdd09da02c4661716e54b6",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "76% (105/139)",
@@ -4785,16 +4785,16 @@
         "macros": 0,
         "total": 178
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 48275744,
       "modificado_em": "2026-09-28T05:41:41.000Z",
       "contagem": {
-        "total": 15,
+        "total": 13,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 15,
+        "diarios": 13,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4816,7 +4816,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_216.pdf",
       "hash_fonte": "sha256:21ef36771b1ecb2b23808fa87c2a14f80ae66f0e029930c5c605ed154bdbb3ed",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -4831,16 +4831,16 @@
         "macros": 0,
         "total": 186
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 36234821,
       "modificado_em": "2026-09-28T05:41:05.000Z",
       "contagem": {
-        "total": 3,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 3,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4862,9 +4862,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_217.pdf",
       "hash_fonte": "sha256:e1b966b401146bafbd70970f2c08424fc2977acafdf7b8bdeebcff3573071093",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "83% (115/139)",
@@ -4877,16 +4877,16 @@
         "macros": 0,
         "total": 214
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 40199328,
       "modificado_em": "2026-09-28T05:39:40.000Z",
       "contagem": {
-        "total": 16,
+        "total": 13,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 16,
+        "diarios": 13,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4908,9 +4908,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_218.pdf",
       "hash_fonte": "sha256:3bed48e7678bf9f58980f9e3afc92cc1014fc5399471cfb5c431b3644fbb8cf9",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "82% (106/129)",
@@ -4923,16 +4923,16 @@
         "macros": 0,
         "total": 180
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 27813343,
       "modificado_em": "2026-09-28T05:39:03.000Z",
       "contagem": {
-        "total": 5,
+        "total": 1,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 5,
+        "diarios": 1,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -4954,7 +4954,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_219.pdf",
       "hash_fonte": "sha256:164063bfa9397c45098c839d38a7a254b52cabe76125d5a356131082e114ea3e",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -4969,16 +4969,16 @@
         "macros": 0,
         "total": 211
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 28028657,
       "modificado_em": "2026-09-28T05:38:02.000Z",
       "contagem": {
-        "total": 7,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 7,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -5000,9 +5000,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_220.pdf",
       "hash_fonte": "sha256:0edf2fc4b37d95e96c30d17387563a33da858bfa732a63efd98f57f10e6c4288",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "76% (88/116)",
@@ -5015,16 +5015,16 @@
         "macros": 0,
         "total": 173
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 22273396,
       "modificado_em": "2026-10-13T16:33:41.000Z",
       "contagem": {
-        "total": 12,
+        "total": 8,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 12,
+        "diarios": 8,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -5046,9 +5046,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_221.pdf",
       "hash_fonte": "sha256:7628925bc786903309fe0b97b78aa8a636d7f6cccb489e27cf79c0cdd73515ab",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "79% (93/117)",
@@ -5061,16 +5061,16 @@
         "macros": 0,
         "total": 203
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 41531015,
       "modificado_em": "2026-10-12T06:03:39.000Z",
       "contagem": {
-        "total": 13,
+        "total": 11,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 13,
+        "diarios": 11,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -5092,9 +5092,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_222.pdf",
       "hash_fonte": "sha256:1e3037fc44cc814c8bf1911fa326f9f03e4af16fef2d40c71110f97eb95ad202",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "86% (101/117)",
@@ -5107,16 +5107,16 @@
         "macros": 0,
         "total": 180
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 29762549,
       "modificado_em": "2026-10-13T02:38:34.000Z",
       "contagem": {
-        "total": 15,
+        "total": 13,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 15,
+        "diarios": 13,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -5138,9 +5138,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_223.pdf",
       "hash_fonte": "sha256:583a33017170c7e874c004b5127c3e44ca68a9e1ee1c85eb4901243b685e450b",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "88% (113/129)",
@@ -5153,7 +5153,7 @@
         "macros": 0,
         "total": 202
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 46559808,
       "modificado_em": "2026-10-12T06:03:40.000Z",
       "contagem": {
@@ -5184,7 +5184,7 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_224.pdf",
       "hash_fonte": "sha256:f23ad1f292455874024a02d68995e118cfb71b3e0fd0d6df84644f8883a892a4",
-      "status": "PUBLICADO",
+      "status": "SEM_CONTEUDO_T20",
       "auditoria_cega": "CONCLUIDA",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "0%",
@@ -5199,16 +5199,16 @@
         "macros": 0,
         "total": 173
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 29858697,
       "modificado_em": "2026-10-12T06:03:41.000Z",
       "contagem": {
-        "total": 1,
+        "total": 0,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 1,
+        "diarios": 0,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -5230,9 +5230,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\dragao_brasil\\Edicoes_Completas\\Dragao_Brasil_225.pdf",
       "hash_fonte": "sha256:662daae20f22726e7e758aa047906b2b1612274d3b2ed25114cd854a7e55e2bb",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "85% (106/125)",
@@ -5245,7 +5245,7 @@
         "macros": 0,
         "total": 185
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 44523910,
       "modificado_em": "2026-09-28T05:31:41.000Z",
       "contagem": {
@@ -5281,7 +5281,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (4/4)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 4,
         "atores": 3,
@@ -5315,7 +5315,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (5/5)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 5,
         "atores": 5,
@@ -5349,7 +5349,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "92% (24/26)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 26,
         "atores": 4,
@@ -5383,7 +5383,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "95% (19/20)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 20,
         "atores": 4,
@@ -5417,7 +5417,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (29/29)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 29,
         "atores": 14,
@@ -5451,7 +5451,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "91% (32/35)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 35,
         "atores": 10,
@@ -5485,7 +5485,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (35/35)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 35,
         "atores": 15,
@@ -5529,7 +5529,7 @@
         "macros": 0,
         "total": 272
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 14,
         "atores": 4,
@@ -5564,7 +5564,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 88,
         "atores": 88,
@@ -5596,7 +5596,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 6,
         "atores": 6,
@@ -5628,7 +5628,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 4,
         "atores": 0,
@@ -5660,7 +5660,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 485,
         "atores": 485,
@@ -5692,7 +5692,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 9,
         "atores": 0,
@@ -5724,7 +5724,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 13,
         "atores": 0,
@@ -5756,7 +5756,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 141,
         "atores": 0,
@@ -5788,7 +5788,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -5820,7 +5820,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 61,
         "atores": 61,
@@ -5852,7 +5852,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 68,
         "atores": 68,
@@ -5884,7 +5884,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 9,
         "atores": 0,
@@ -5916,7 +5916,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 72,
         "atores": 0,
@@ -5948,7 +5948,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -5980,7 +5980,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 5,
         "atores": 0,
@@ -6012,7 +6012,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -6044,7 +6044,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 174,
         "atores": 0,
@@ -6076,7 +6076,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 65,
         "atores": 65,
@@ -6108,7 +6108,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 3,
         "atores": 0,
@@ -6140,7 +6140,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 17,
         "atores": 0,
@@ -6172,7 +6172,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 79,
         "atores": 79,
@@ -6204,7 +6204,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 12,
         "atores": 0,
@@ -6236,7 +6236,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 564,
         "atores": 564,
@@ -6268,7 +6268,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 191,
         "atores": 191,
@@ -6300,7 +6300,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -6332,7 +6332,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 4,
         "atores": 0,
@@ -6364,7 +6364,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 197,
         "atores": 0,
@@ -6396,7 +6396,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 3,
         "atores": 0,
@@ -6428,7 +6428,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 11,
         "atores": 0,
@@ -6460,7 +6460,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 8,
         "atores": 0,
@@ -6492,7 +6492,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 29,
         "atores": 29,
@@ -6524,7 +6524,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 56,
         "atores": 56,
@@ -6556,7 +6556,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -6588,7 +6588,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 148,
         "atores": 0,
@@ -6620,7 +6620,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 248,
         "atores": 0,
@@ -6652,7 +6652,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 183,
         "atores": 0,
@@ -6684,7 +6684,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 199,
         "atores": 0,
@@ -6716,7 +6716,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 117,
         "atores": 117,
@@ -6748,7 +6748,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 99,
         "atores": 99,
@@ -6780,7 +6780,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -6812,7 +6812,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 8,
         "atores": 0,
@@ -6844,7 +6844,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 10,
         "atores": 0,
@@ -6876,7 +6876,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -6908,7 +6908,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 26,
         "atores": 0,
@@ -6940,7 +6940,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 1,
         "atores": 1,
@@ -6972,7 +6972,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 7,
         "atores": 0,
@@ -7004,7 +7004,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 27,
         "atores": 0,
@@ -7036,7 +7036,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 39,
         "atores": 0,
@@ -7068,7 +7068,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -7100,7 +7100,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 9,
         "atores": 0,
@@ -7132,7 +7132,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 43,
         "atores": 43,
@@ -7164,7 +7164,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -7196,7 +7196,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 12,
         "atores": 0,
@@ -7228,7 +7228,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 13,
         "atores": 0,
@@ -7260,7 +7260,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 50,
         "atores": 50,
@@ -7292,7 +7292,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 137,
         "atores": 0,
@@ -7324,7 +7324,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 7,
         "atores": 0,
@@ -7356,7 +7356,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 1509,
         "atores": 0,
@@ -7388,7 +7388,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 86,
         "atores": 0,
@@ -7420,7 +7420,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 1,
         "atores": 0,
@@ -7452,7 +7452,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 34,
         "atores": 0,
@@ -7484,7 +7484,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -7516,7 +7516,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 80,
         "atores": 80,
@@ -7548,7 +7548,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 68,
         "atores": 0,
@@ -7580,7 +7580,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -7612,7 +7612,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 49,
         "atores": 0,
@@ -7644,7 +7644,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 49,
         "atores": 0,
@@ -7676,7 +7676,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 126,
         "atores": 0,
@@ -7708,7 +7708,7 @@
       "playwright_status": "NAO_APLICAVEL_LEGADO",
       "cobertura_pdf": "N/A (Legado Manual)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 6,
         "atores": 0,
@@ -7735,9 +7735,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_A_Libertacao_de_Valkaria.pdf",
       "hash_fonte": "sha256:a263158f8219257bb183f8a8ba56de350a77740480e712d874ee240954dd4d46",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "80% (159/198)",
@@ -7750,16 +7750,16 @@
         "macros": 0,
         "total": 236
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 79519166,
       "modificado_em": "2025-05-01T03:58:56.000Z",
       "contagem": {
-        "total": 30,
+        "total": 27,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 30,
+        "diarios": 27,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -7781,9 +7781,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Ameacas_de_Arton.pdf",
       "hash_fonte": "sha256:1f138aa3838b0a31f3af9f6bf5e62a69ddf826a4b9c5092a5015bc9ed9c78ba2",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "96% (418/436)",
@@ -7796,16 +7796,16 @@
         "macros": 0,
         "total": 580
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 89894152,
       "modificado_em": "2023-12-19T13:55:19.000Z",
       "contagem": {
-        "total": 14,
+        "total": 48,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 14,
+        "diarios": 48,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -7820,17 +7820,15 @@
       "campanha": null,
       "edicao": null,
       "tipo_publicacao": "livro",
-      "origem_tipo": "FONTE_DESCOBERTA",
+      "origem_tipo": "CRIADO_AGENTE",
       "hierarquia": [
         "Tormenta 20 — Livros & Aventuras",
         "Atlas de Arton"
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Atlas_de_Arton.pdf",
-      "tamanho_bytes": 95393144,
-      "modificado_em": "2023-12-19T13:55:15.000Z",
       "hash_fonte": "sha256:3a47669968e1ff2493a16066d6c3ec1c0d9fd0449da26b99ed84c3dd3fc2fb74",
-      "status": "SEM_CONTEUDO_T20",
-      "auditoria_cega": "PENDENTE",
+      "status": "VALIDADO",
+      "auditoria_cega": "CONCLUIDA",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
@@ -7844,14 +7842,16 @@
         "macros": 0,
         "total": 165
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
+      "tamanho_bytes": 95393144,
+      "modificado_em": "2023-12-19T13:55:15.000Z",
       "contagem": {
-        "total": 0,
+        "total": 62,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 0,
+        "diarios": 62,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -7873,9 +7873,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Bestiario_de_Arton.pdf",
       "hash_fonte": "sha256:20fb8e95164fc5e83d50639b508df53216620838cf4ad01f0351464939da1398",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "94% (179/190)",
@@ -7888,7 +7888,7 @@
         "macros": 0,
         "total": 272
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 84397091,
       "modificado_em": "2026-12-05T05:01:21.440Z",
       "contagem": {
@@ -7919,9 +7919,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Bestiario_do_folclore_brasileiro.pdf",
       "hash_fonte": "sha256:5af8419fac330b6c168c5e6872131bbec7e965525b77ff68662a1e01910ebebb",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "85% (104/122)",
@@ -7934,16 +7934,16 @@
         "macros": 0,
         "total": 169
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 33717229,
       "modificado_em": "2026-04-16T01:23:39.139Z",
       "contagem": {
-        "total": 19,
+        "total": 17,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 19,
+        "diarios": 17,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -7970,7 +7970,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "95% (18/19)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 19,
         "atores": 4,
@@ -7999,9 +7999,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Coracao_de_Rubi.pdf",
       "hash_fonte": "sha256:976df340c9f3fa0696ac2d09e184f2ca189a1695293ec00674c9e64ca4fa2922",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "94% (122/130)",
@@ -8014,7 +8014,7 @@
         "macros": 0,
         "total": 193
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 14249974,
       "modificado_em": "2023-11-14T02:07:30.000Z",
       "contagem": {
@@ -8045,9 +8045,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Deuses_de_Arton.pdf",
       "hash_fonte": "sha256:ac45446da85c4ed1d1792c9221265bfca859d972c2bc393538f9c08da531a23a",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "94% (305/324)",
@@ -8060,7 +8060,7 @@
         "macros": 0,
         "total": 240
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 100070893,
       "modificado_em": "2025-05-21T23:38:46.000Z",
       "contagem": {
@@ -8091,9 +8091,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Duelo_De_Dragoes.pdf",
       "hash_fonte": "sha256:c01bdd5ef2ba8f1d930fc324f6eb72eac8dbfce0ba666a0a96f927445ecffbea",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "92% (534/581)",
@@ -8106,7 +8106,7 @@
         "macros": 0,
         "total": 590
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 132397094,
       "modificado_em": "2025-11-06T01:08:21.532Z",
       "contagem": {
@@ -8142,7 +8142,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (2/2)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -8176,7 +8176,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (2/2)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 2,
         "atores": 0,
@@ -8205,9 +8205,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Fim_dos_Tempos_Arco_1.pdf",
       "hash_fonte": "sha256:cdefa1d073ea6cf875971c6f29a016ed050b17a92c739bb9ee163c92525dd6a4",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "89% (204/229)",
@@ -8220,7 +8220,7 @@
         "macros": 0,
         "total": 149
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 69171034,
       "modificado_em": "2023-01-05T14:34:47.000Z",
       "contagem": {
@@ -8251,9 +8251,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Fim_dos_Tempos_Arco_2.pdf",
       "hash_fonte": "sha256:3c72cc14e8dfef21afba5a6adcffab42e4bbf0f42cd8846550a81f63e63f80e2",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "94% (306/326)",
@@ -8266,7 +8266,7 @@
         "macros": 0,
         "total": 231
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 75039338,
       "modificado_em": "2025-12-08T18:55:10.680Z",
       "contagem": {
@@ -8297,9 +8297,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Fullgor_dos_Deuses.pdf",
       "hash_fonte": "sha256:e063c0b91bde85b894ac0691874a65a95310d4aa926cf02acbfa38021a892e4f",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "93% (119/128)",
@@ -8312,7 +8312,7 @@
         "macros": 0,
         "total": 164
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 32622033,
       "modificado_em": "2026-03-14T19:38:51.209Z",
       "contagem": {
@@ -8343,9 +8343,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Lenda_Ghanor_RPG_O_Livro_das_Buscas.pdf",
       "hash_fonte": "sha256:eb60f8856eab1d33632cc1a679d384ac0fc4abc6a0e157b9bd0fa9d8c260bb5e",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "94% (93/99)",
@@ -8358,7 +8358,7 @@
         "macros": 0,
         "total": 279
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 9469649,
       "modificado_em": "2025-10-05T21:35:10.663Z",
       "contagem": {
@@ -8389,9 +8389,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Lenda_Ghanor_RPG.pdf",
       "hash_fonte": "sha256:20df76ee597f070b1a5efe4fe3689bf23218759ea4a95dc2a2df4413b9a7aed5",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "95% (324/340)",
@@ -8404,7 +8404,7 @@
         "macros": 0,
         "total": 351
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 82718574,
       "modificado_em": "2023-01-05T00:04:23.000Z",
       "contagem": {
@@ -8440,7 +8440,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "98% (46/47)",
       "iteracoes_loop": 1,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 47,
         "atores": 27,
@@ -8469,9 +8469,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Guerra_Artoniana.pdf",
       "hash_fonte": "sha256:c678f04c1fda6bc6abf9c8b0d036a69739ff68ad3fb0834e59704a730b584e3c",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "96% (384/401)",
@@ -8484,16 +8484,16 @@
         "macros": 0,
         "total": 367
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 56427079,
       "modificado_em": "2025-04-21T01:48:51.000Z",
       "contagem": {
-        "total": 12,
+        "total": 42,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 12,
+        "diarios": 42,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -8508,17 +8508,15 @@
       "campanha": null,
       "edicao": null,
       "tipo_publicacao": "suplemento",
-      "origem_tipo": "FONTE_DESCOBERTA",
+      "origem_tipo": "CRIADO_AGENTE",
       "hierarquia": [
         "Tormenta 20 — Livros & Aventuras",
         "Guia de Deuses Menores"
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Guia_de_Deuses_Menores.pdf",
-      "tamanho_bytes": 22735732,
-      "modificado_em": "2025-05-21T23:14:56.000Z",
       "hash_fonte": "sha256:fe7077b710a1a0bcf665a0e45dc708f383a056752e4fea9c5f5de05273883d08",
-      "status": "SEM_CONTEUDO_T20",
-      "auditoria_cega": "PENDENTE",
+      "status": "VALIDADO",
+      "auditoria_cega": "CONCLUIDA",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
@@ -8532,14 +8530,16 @@
         "macros": 0,
         "total": 48
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
+      "tamanho_bytes": 22735732,
+      "modificado_em": "2025-05-21T23:14:56.000Z",
       "contagem": {
-        "total": 0,
+        "total": 8,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 0,
+        "diarios": 8,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -8561,9 +8561,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Guia_de_NPCs.pdf",
       "hash_fonte": "sha256:3fe76674f67684439cdd540bfb2ce5de287113d1734f224b03ae8619e2ff790a",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "96% (80/83)",
@@ -8576,7 +8576,7 @@
         "macros": 0,
         "total": 171
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 19104514,
       "modificado_em": "2024-05-26T18:27:39.000Z",
       "contagem": {
@@ -8607,9 +8607,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Herois_de_Arton.pdf",
       "hash_fonte": "sha256:39132d3f604f3883c16591163c5eecf5490f492aedf2ce8942acb3ff1314ea9c",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "96% (319/332)",
@@ -8622,7 +8622,7 @@
         "macros": 0,
         "total": 236
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 68445887,
       "modificado_em": "2025-05-21T23:38:43.000Z",
       "contagem": {
@@ -8653,9 +8653,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20-JdA_livro_basico.pdf",
       "hash_fonte": "sha256:e3e61ee500144207a65fbe429d3b4f6aa29e00afc15e96bb7585d754deb4378b",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 5,
       "cobertura_extracao": "94% (382/407)",
@@ -8668,7 +8668,7 @@
         "macros": 0,
         "total": 431
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 89430581,
       "modificado_em": "2025-05-23T00:55:59.000Z",
       "contagem": {
@@ -8692,17 +8692,15 @@
       "campanha": null,
       "edicao": null,
       "tipo_publicacao": "livro",
-      "origem_tipo": "FONTE_DESCOBERTA",
+      "origem_tipo": "CRIADO_AGENTE",
       "hierarquia": [
         "Cenários Compatíveis (T20 JdA)",
         "Skyfall RPG"
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_compativel_Skyfall_RPG.pdf",
-      "tamanho_bytes": 32387466,
-      "modificado_em": "2026-02-13T01:25:15.570Z",
       "hash_fonte": "sha256:c7f17b062c735bb3e67c7e456549e077dd26812cad81d98804cf665646deb311",
-      "status": "SEM_CONTEUDO_T20",
-      "auditoria_cega": "PENDENTE",
+      "status": "VALIDADO",
+      "auditoria_cega": "CONCLUIDA",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
@@ -8716,14 +8714,16 @@
         "macros": 0,
         "total": 47
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
+      "tamanho_bytes": 32387466,
+      "modificado_em": "2026-02-13T01:25:15.570Z",
       "contagem": {
-        "total": 0,
+        "total": 5,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 0,
+        "diarios": 5,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -8745,9 +8745,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_So_Aventuras_T20.pdf",
       "hash_fonte": "sha256:0b538781a4ad8116c27dbf3e97893c937e701c17a5690e728f5c4daa6641a684",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "91% (148/163)",
@@ -8760,16 +8760,16 @@
         "macros": 0,
         "total": 198
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 19903825,
       "modificado_em": "2023-03-14T00:50:41.000Z",
       "contagem": {
-        "total": 11,
+        "total": 21,
         "atores": 0,
         "itens": 0,
         "magias": 0,
         "magias_embutidas": 0,
-        "diarios": 11,
+        "diarios": 21,
         "tabelas": 0,
         "macros": 0,
         "playlists": 0,
@@ -8806,7 +8806,7 @@
         "macros": 0,
         "total": 23
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 12512901,
       "modificado_em": "2026-12-05T05:01:28.202Z",
       "contagem": {
@@ -8838,9 +8838,9 @@
       ],
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Uma_visita_a_Vectora.pdf",
       "hash_fonte": "sha256:7e469c86db33b1c611728cfe61121718a5861a4ed55e353fd780a9ec61deb87e",
-      "status": "PUBLICADO",
+      "status": "VALIDADO",
       "auditoria_cega": "CONCLUIDA",
-      "playwright_status": "APROVADO",
+      "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
       "iteracoes_loop": 4,
       "cobertura_extracao": "95% (40/42)",
@@ -8853,7 +8853,7 @@
         "macros": 0,
         "total": 44
       },
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "tamanho_bytes": 16769529,
       "modificado_em": "2026-07-28T20:41:19.000Z",
       "contagem": {
@@ -8889,7 +8889,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (29/29)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 29,
         "atores": 9,
@@ -8924,7 +8924,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (11/11)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 11,
         "atores": 7,
@@ -8959,7 +8959,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (11/11)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 11,
         "atores": 5,
@@ -8994,7 +8994,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (12/12)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 12,
         "atores": 8,
@@ -9029,7 +9029,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (21/21)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 21,
         "atores": 9,
@@ -9064,7 +9064,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (7/7)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 7,
         "atores": 7,
@@ -9099,7 +9099,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (28/28)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 28,
         "atores": 6,
@@ -9134,7 +9134,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (17/17)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 17,
         "atores": 6,
@@ -9169,7 +9169,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "93% (13/14)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 14,
         "atores": 3,
@@ -9204,7 +9204,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (13/13)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 13,
         "atores": 4,
@@ -9239,7 +9239,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (18/18)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 18,
         "atores": 7,
@@ -9274,7 +9274,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (16/16)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 16,
         "atores": 8,
@@ -9309,7 +9309,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (15/15)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 15,
         "atores": 6,
@@ -9344,7 +9344,7 @@
       "playwright_status": "APROVADO",
       "cobertura_pdf": "100% (10/10)",
       "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-06T05:24:49.537Z",
+      "atualizado_em": "2026-12-06T06:04:17.145Z",
       "contagem": {
         "total": 10,
         "atores": 7,
@@ -9359,5 +9359,10 @@
       "motivo_desatualizacao": "Alteração detectada em specs/create-entry.js",
       "sistema_era": "INDEFINIDO"
     }
+  },
+  "baseline_fingerprint": "sha256:3b681d82a286438b86075bba11707167d91c452ac46c652c8490dabd3b41f409",
+  "tormenta20_versions": {
+    "v14": "1.6.7",
+    "v13": "1.5.015"
   }
 }
