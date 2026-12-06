@@ -40,6 +40,14 @@ test('camposAusentes não exige "tipo" de raça nem de classe', () => {
   assert.deepStrictEqual(camposAusentes(arma, 'Item', canonicos), ['tipo']);
 });
 
+test('camposAusentes não exige campos de NPC de uma ameaça complexa (hazard)', () => {
+  const canonicos = { Actor: { sistema: ['attributes', 'detalhes', 'pericias', 'tracos'], documento: [] } };
+  const hazard = { type: 'hazard', system: { attributes: {}, detalhes: {} } };
+  assert.deepStrictEqual(camposAusentes(hazard, 'Actor', canonicos), []);
+  const npc = { type: 'npc', system: { attributes: {}, detalhes: {} } };
+  assert.deepStrictEqual(camposAusentes(npc, 'Actor', canonicos), ['pericias', 'tracos']);
+});
+
 test('camposAusentes ignora tipo sem contrato e documento sem sistema', () => {
   assert.deepStrictEqual(camposAusentes({}, 'Macro', CANONICOS), []);
   assert.deepStrictEqual(camposAusentes({ system: {} }, 'Item', CANONICOS), ['espacos', 'peso', 'preco', 'equipado']);

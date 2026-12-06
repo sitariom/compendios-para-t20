@@ -24,6 +24,8 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
+const { camposAusentes } = require('./lib/screen-audit');
+const canonicos = require('./data/campos-canonicos.json');
 
 const ROOT = path.resolve(__dirname, '..');
 const PACKS_DIR = path.join(ROOT, 'packs');
@@ -90,7 +92,8 @@ async function main() {
     dano_termo_solto: [],
     role_fora_dominio: [],
     tabela_raiz_objeto: [],
-    atributo_dinamico_vazio: []
+    atributo_dinamico_vazio: [],
+    campos_ausentes: []
   };
 
   for (const dir of packs) {
@@ -122,8 +125,16 @@ async function main() {
         if (doc.type === 'race' && ad && Array.isArray(ad.value) && ad.value.length === 0 && ad.description) {
           relatorio.atributo_dinamico_vazio.push({ pack: rel, id: doc._id, nome: doc.name });
         }
+        const faltando = camposAusentes(doc, 'Item', canonicos);
+        if (faltando.length) {
+          relatorio.campos_ausentes.push({ pack: rel, id: doc._id, nome: doc.name, tipo: doc.type, campos: faltando });
+        }
       } else if (key.startsWith('!actors!')) {
         relatorio.atores_lidos++;
+        const faltandoAtor = camposAusentes(doc, 'Actor', canonicos);
+        if (faltandoAtor.length) {
+          relatorio.campos_ausentes.push({ pack: rel, id: doc._id, nome: doc.name, tipo: doc.type, campos: faltandoAtor });
+        }
         const role = doc.system?.detalhes?.role;
         if (role !== undefined && !ROLE_VALIDO.has(String(role))) {
           relatorio.role_fora_dominio.push({ pack: rel, id: doc._id, nome: doc.name, role });
@@ -141,7 +152,8 @@ async function main() {
     dano_termo_solto: relatorio.dano_termo_solto.length,
     role_fora_dominio: relatorio.role_fora_dominio.length,
     tabela_raiz_objeto: relatorio.tabela_raiz_objeto.length,
-    atributo_dinamico_vazio: relatorio.atributo_dinamico_vazio.length
+    atributo_dinamico_vazio: relatorio.atributo_dinamico_vazio.length,
+    campos_ausentes: relatorio.campos_ausentes.length
   };
 
   if (json) {
@@ -156,6 +168,7 @@ async function main() {
   console.log(`ROLE_FORA_DOMINIO ......... ${relatorio.totais.role_fora_dominio}`);
   console.log(`TABELA_RAIZ_OBJETO ........ ${relatorio.totais.tabela_raiz_objeto}`);
   console.log(`ATRIBUTO_DINAMICO_VAZIO ... ${relatorio.totais.atributo_dinamico_vazio}`);
+  console.log(`CAMPOS_CANONICOS_AUSENTES   ${relatorio.totais.campos_ausentes}`);
   const amostra = (lista, n = 6) =>
     lista
       .slice(0, n)

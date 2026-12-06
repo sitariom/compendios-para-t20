@@ -14,13 +14,22 @@ const path = require('path');
 
 const RAIZ = path.resolve(__dirname, '..', '..');
 const CANONICOS_PATH = path.join(RAIZ, 'scripts', 'data', 'campos-canonicos.json');
+const SCHEMA_PATH = path.join(RAIZ, 'scripts', 'data', 'schema-t20.json');
 
 /* ------------------------------------------------------------------ *
  * Camada 1 — helpers puros
  * ------------------------------------------------------------------ */
 
 function carregarCanonicos() {
-  return JSON.parse(fs.readFileSync(CANONICOS_PATH, 'utf8'));
+  const canonicos = JSON.parse(fs.readFileSync(CANONICOS_PATH, 'utf8'));
+  // O contrato do subtipo é o schema do DataModel, capturado do sistema vivo por
+  // `validate-foundry-playwright.js --dump-schema`. Sem o arquivo, vale o genérico.
+  try {
+    canonicos.__schema = JSON.parse(fs.readFileSync(SCHEMA_PATH, 'utf8'));
+  } catch {
+    /* schema ausente: cai no contrato genérico */
+  }
+  return canonicos;
 }
 
 /** Nome do tipo de documento no formato do Foundry a partir do `tipo` do catálogo. */
@@ -46,15 +55,23 @@ function camposAusentes(documento, tipo, canonicos) {
   const origemSistema = documento?.system || {};
   const faltando = [];
 
-  // O contrato genérico de Item lista campos de todos os subtipos. Exigir "tipo" de uma
-  // raça seria exigir campo que o sistema não usa (25/25 raças do acervo não o têm): o
-  // contrato do subtipo quem define é o DataModel vivo, conferido no gate de tela.
-  const SEM_TIPO = new Set(['race', 'classe']);
+  // O contrato genérico lista campos de todos os subtipos. O contrato do subtipo quem define é
+  // o DataModel vivo (gate de tela); aqui os campos que o subtipo legitimamente não usa saem.
   const subtipo = documento?.type || tipo;
+  const schemaSubtipo = canonicos.__schema?.[tipoDeDocumento(tipo)]?.[subtipo];
+  const FORA_DO_SUBTIPO = {
+    // Raça/classe não têm categoria de arma: 25/25 raças do acervo não trazem "tipo".
+    race: ['tipo'],
+    classe: ['tipo'],
+    // Ameaça complexa: o DataModel só tem "attributes" e "detalhes".
+    hazard: ['atributos', 'dinheiro', 'modificadores', 'pericias', 'resources', 'tracos']
+  };
+  const ignorar = new Set(FORA_DO_SUBTIPO[subtipo] || []);
 
-  if (Array.isArray(def.sistema)) {
-    for (const chave of def.sistema) {
-      if (chave === 'tipo' && SEM_TIPO.has(subtipo)) continue;
+  const contrato = Array.isArray(schemaSubtipo) && schemaSubtipo.length ? schemaSubtipo : def.sistema;
+  if (Array.isArray(contrato)) {
+    for (const chave of contrato) {
+      if (ignorar.has(chave)) continue;
       if (!(chave in origemSistema)) faltando.push(chave);
     }
   }

@@ -1,5 +1,27 @@
 # Changelog
 
+## v2.7.10 — 2026-12-05
+
+O loop do catálogo destravou: **433/433 artefatos validados, 0 bloqueados** no gate DataModel v13+v14.
+
+### Contrato por subtipo, não genérico
+
+- `validate-foundry-playwright.js --dump-schema` captura o **schema do DataModel vivo**
+  (`CONFIG.*.dataModels[tipo].schema.fields`) para `scripts/data/schema-t20.json`: 5 subtipos de
+  `Actor`, 10 de `Item`, com os campos reais de cada um (Tormenta20 1.5.015 / Foundry 13.351).
+- `camposAusentes` passa a exigir o contrato **do subtipo**. A lista genérica de `Item` era a união
+  de todos os tipos: cobrava `peso`/`preco`/`qtd` de 1.898 poderes e `tipo` de 25 raças — 2.785
+  falsos positivos.
+- Ausência de campo que o DataModel preenche por default vira **aviso de completude**, não bloqueio
+  (`--strict-campos` mantém o comportamento antigo). Quem prova preenchimento é o gate de tela.
+
+### Runner sem churn e sem travar no OneDrive
+
+- Cada pack é **copiado para temporário** e aberto **uma vez** (cache) — antes abria o LevelDB do
+  repositório por artefato, gerava churn em 141 packs e falhava na compactação
+  (`RenameFile CURRENT: Acesso negado` no Windows/OneDrive).
+
+
 ## v2.7.9 — 2026-12-05
 
 Dívida de campos do legado **medida e zerada** nos 141 packs publicados (2.848 itens, 2.276

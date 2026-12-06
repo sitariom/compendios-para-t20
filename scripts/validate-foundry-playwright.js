@@ -1116,7 +1116,7 @@ async function runPlaywrightValidation(options = {}) {
   const isSmoke = Boolean(options.smoke);
   const isAll = Boolean(options.all);
 
-  if (!isSmoke && !isAll && !materialId) {
+  if (!isSmoke && !isAll && !materialId && !options.dumpSchema) {
     throw new Error('Uso: node scripts/validate-foundry-playwright.js (--smoke | --all | --material <ID>) [--plan-only] [--headed]');
   }
 
@@ -1147,7 +1147,9 @@ async function runPlaywrightValidation(options = {}) {
     const artefatosData = JSON.parse(fs.readFileSync(ARTEFATOS_PATH, 'utf8'));
     artefatos = artefatosData.artefatos || [];
 
-    if (isAll) {
+    if (options.dumpSchema) {
+      targetIds = [];
+    } else if (isAll) {
       targetIds = Object.keys(catalogo.materiais || {}).filter(id =>
         ['VALIDADO', 'PROCESSADO_VALIDACAO_PENDENTE', 'PUBLICADO'].includes(catalogo.materiais[id]?.status)
       );
@@ -1262,6 +1264,35 @@ async function runPlaywrightValidation(options = {}) {
     capturePhase = 'inworld';
     await installUiErrorInterceptor(page);
 
+    if (options.dumpSchema) {
+      const schema = await page.evaluate(() => {
+        const mapa = (colecao) => {
+          const saida = {};
+          for (const [tipo, modelo] of Object.entries(colecao?.dataModels || {})) {
+            const campos = modelo?.schema?.fields;
+            saida[tipo] = campos && typeof campos === 'object' ? Object.keys(campos) : [];
+          }
+          return saida;
+        };
+        return {
+          geradoEm: new Date().toISOString(),
+          sistema: { id: game.system.id, versao: game.system.version },
+          foundry: game.version,
+          Actor: mapa(CONFIG.Actor),
+          Item: mapa(CONFIG.Item),
+          JournalEntry: mapa(CONFIG.JournalEntry),
+          RollTable: mapa(CONFIG.RollTable)
+        };
+      });
+      const destino = path.join(ROOT_DIR, 'scripts', 'data', 'schema-t20.json');
+      fs.writeFileSync(destino, JSON.stringify(schema, null, 2), 'utf8');
+      const total = Object.values(schema)
+        .filter((v) => v && typeof v === 'object' && !Array.isArray(v))
+        .reduce((acc, grupo) => acc + Object.keys(grupo).length, 0);
+      console.log(`[playwright] schema do DataModel salvo em ${path.relative(ROOT_DIR, destino)} (${total} subtipos, sistema ${schema.sistema.id} ${schema.sistema.versao}).`);
+      return true;
+    }
+
     if (isSmoke) {
       return await runSmokeValidation(page, {
         url,
@@ -1323,6 +1354,7 @@ function parseCliArgs(argv) {
     else if (a === '--keep-running') opts.returnToSetup = false;
     else if (a === '--no-deep') opts.deep = false;
     else if (a === '--por-tipo' && argv[i + 1]) opts.porTipo = Number(argv[++i]);
+    else if (a === '--dump-schema') opts.dumpSchema = true;
   }
   return opts;
 }

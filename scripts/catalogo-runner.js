@@ -12,6 +12,7 @@
  */
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
 const { ClassicLevel } = require('classic-level');
@@ -174,12 +175,55 @@ function checkReentryTriggers(catalogo, artefatos, dataModels) {
 }
 
 /**
- * Carrega documento + subdocumentos de um pack LevelDB.
+ * Cache de packs abertos em cópia temporária.
+ *
+ * Abrir o LevelDB do repositório no Windows/OneDrive falha na compactação ("RenameFile CURRENT:
+ * Acesso negado") e ainda gera churn em 141 packs. O runner só lê: cada pack é copiado para um
+ * diretório temporário na primeira leitura e reutilizado até o fim da execução.
+ */
+let _packCache = null;
+let _packTmp = null;
+
+async function abrirPackLeitura(packDef) {
+  if (!_packCache) {
+    _packCache = new Map();
+    _packTmp = fs.mkdtempSync(path.join(os.tmpdir(), 'runner-packs-'));
+  }
+  if (_packCache.has(packDef.absPath)) return _packCache.get(packDef.absPath);
+  const destino = path.join(_packTmp, String(_packCache.size));
+  fs.cpSync(packDef.absPath, destino, { recursive: true });
+  const db = new ClassicLevel(destino, { valueEncoding: 'json' });
+  await db.open();
+  _packCache.set(packDef.absPath, db);
+  return db;
+}
+
+async function fecharPackCache() {
+  if (!_packCache) return;
+  for (const db of _packCache.values()) {
+    try {
+      await db.close();
+    } catch {
+      /* fecha o que der */
+    }
+  }
+  _packCache.clear();
+  if (_packTmp) {
+    try {
+      fs.rmSync(_packTmp, { recursive: true, force: true });
+    } catch {
+      /* temporário do sistema */
+    }
+    _packTmp = null;
+  }
+}
+
+/**
+ * Carrega documento + subdocumentos de um pack LevelDB (cópia temporária em cache).
  */
 async function loadArtifactRecord(packDef, art) {
-  const db = new ClassicLevel(packDef.absPath, { valueEncoding: 'json' });
-  await db.open();
-  try {
+  const db = await abrirPackLeitura(packDef);
+  {
     const rootKey = `!${packDef.namespace}!${art._id}`;
     const doc = await db.get(rootKey).catch(() => null);
     const subDocs = [];
@@ -205,8 +249,6 @@ async function loadArtifactRecord(packDef, art) {
       }
     }
     return { doc, subDocs, subEffects };
-  } finally {
-    await db.close();
   }
 }
 
@@ -274,13 +316,14 @@ function canonicos() {
   return _canonicos;
 }
 
-function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = false) {
+function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = false, opcoes = {}) {
   const divergences = [];
+  const avisos = [];
   const { doc, subDocs, subEffects } = record;
 
   if (!doc) {
     divergences.push({ code: 'MISSING_DOCUMENT', msg: `Documento ${art._id} não encontrado em ${art.pack_atual}` });
-    return divergences;
+    return { divergences, avisos };
   }
 
   if (!/^[a-zA-Z0-9]{16}$/.test(doc._id || '')) {
@@ -398,19 +441,28 @@ function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = fals
     }
   }
 
-  // Campos canônicos do tipo (fonte: scripts/data/campos-canonicos.json).
-  // O DataModel aceita campo ausente; o contrato de completude, não.
+  // Campos canônicos do subtipo (fonte: schema do DataModel vivo em scripts/data/schema-t20.json,
+  // com campos-canonicos.json como fallback). Ausência de campo que o DataModel preenche por
+  // default não quebra a ficha — quem prova o preenchimento é o gate de tela, que compara valor
+  // renderizado com valor do documento. Aqui a ausência é `aviso` (dívida de completude) e só
+  // bloqueia com --strict-campos.
   const faltando = camposAusentes(doc, art.tipo, canonicos());
   if (faltando.length) {
     art.campos_faltando = faltando;
-    for (const campo of faltando) {
-      divergences.push({ code: 'MISSING_CANONICAL_FIELD', msg: `Campo canônico ausente: ${campo}` });
+    avisos.push({
+      code: 'MISSING_CANONICAL_FIELD',
+      msg: `Campo canônico ausente: ${faltando.join(', ')}`
+    });
+    if (opcoes.strictCampos) {
+      for (const campo of faltando) {
+        divergences.push({ code: 'MISSING_CANONICAL_FIELD', msg: `Campo canônico ausente: ${campo}` });
+      }
     }
   } else {
     delete art.campos_faltando;
   }
 
-  return divergences;
+  return { divergences, avisos };
 }
 
 function updateMaterialDocs(mat, arts, dataModels) {
@@ -459,6 +511,7 @@ async function runCatalogoRunner(options = {}) {
   }
 
   const escalationCounts = loadPreviousEscalationCounts();
+  const opcoes = { strictCampos: Boolean(options.strictCampos) };
   const targetMaterial = options.material || null;
   const blindAudit = Boolean(options.blindAudit);
 
@@ -480,6 +533,7 @@ async function runCatalogoRunner(options = {}) {
   let validated = 0;
   let blocked = 0;
   let escalated = 0;
+  let totalAvisos = 0;
   let blockedArtifact = null;
 
   for (const art of queue) {
@@ -489,7 +543,14 @@ async function runCatalogoRunner(options = {}) {
     art.status = 'EM_VALIDAÇÃO';
 
     const record = packDef ? await loadArtifactRecord(packDef, art) : { doc: null, subDocs: [], subEffects: [] };
-    const divergences = evaluateSingleArtifact(art, record, mat, blindAudit);
+    const avaliacao = evaluateSingleArtifact(art, record, mat, blindAudit, opcoes);
+    const { divergences } = avaliacao;
+    if (avaliacao.avisos.length) {
+      art.avisos = avaliacao.avisos;
+      totalAvisos += avaliacao.avisos.length;
+    } else {
+      delete art.avisos;
+    }
     art.divergencias_abertas = divergences.length;
     art.atualizado_em = new Date().toISOString();
 
@@ -565,6 +626,8 @@ async function runCatalogoRunner(options = {}) {
     });
   }
 
+  await fecharPackCache();
+
   // Atualiza status agregado por material
   const byMat = new Map();
   for (const a of artefatosData.artefatos) {
@@ -604,6 +667,7 @@ function parseCliArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--material' && argv[i + 1]) opts.material = argv[++i];
     else if (argv[i] === '--blind-audit') opts.blindAudit = true;
+    else if (argv[i] === '--strict-campos') opts.strictCampos = true;
   }
   return opts;
 }
