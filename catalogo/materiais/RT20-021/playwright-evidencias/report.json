@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T02:00:14.225Z",
+  "executado_em": "2026-12-06T04:59:05.750Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 5,
-    "atores_aprovados": 5,
+    "atores_verificados": 4,
+    "atores_aprovados": 4,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -46,14 +46,14 @@
     ],
     "amostras_por_tipo": {
       "Actor:hazard": 2,
-      "Actor:npc": 3,
+      "Actor:npc": 2,
       "JournalEntry:doc": 1,
       "Macro:script": 1,
       "RollTable:doc": 2,
-      "Item:poder": 3
+      "Item:poder": 2
     },
-    "total_amostras": 12,
-    "aprovadas": 12,
+    "total_amostras": 10,
+    "aprovadas": 10,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -553,238 +553,6 @@
       "deep_erro": null
     },
     {
-      "id": "actor:rt20-021:fld021GuardiaoCi",
-      "nome": "Guardião das Cinzas",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-021\\playwright-evidencias\\Actor_fld021GuardiaoCi.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"O juramento foi feito. Até que nosso deus o desfaça. Ninguém mais.\"— Guardião das Cinzas",
-          "corpo": "\"O juramento foi feito. Até que nosso deus o desfaça. Ninguém mais.\"",
-          "autor": "— Guardião das Cinzas"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"No meio de um salão de congelados, um guardião de cota reforçada se ergueu com maça e escudo pesado e veio sem pressa nenhuma. Apurei, ouvindo quem entende de religião, que esses guardas perderam a fé aos poucos e foram obrigados a ficar. Registro que juramento não morre junto com o soldado.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"No meio de um salão de congelados, um guardião de cota reforçada se ergueu com maça e escudo pesado e veio sem pressa nenhuma. Apurei, ouvindo quem entende de religião, que esses guardas perderam a fé aos poucos e foram obrigados a ficar. Registro que juramento não morre junto com o soldado.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-021\\playwright-evidencias\\Actor_fld021GuardiaoCi_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 719,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.ataquesad",
-          "detalhes.role",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.value",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.value",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 96,
-        "ignorados": 1,
-        "na_tela": 96,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Arma da Ira (Escudo pesado e maça)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Arma da Ira (Escudo pesado e maça)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Arma da Ira (Lança montada)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Arma da Ira (Lança montada)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Arma da Ira (Machado de guerra)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Arma da Ira (Machado de guerra)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Arma da Ira (Montante)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Arma da Ira (Montante)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "journalentry:rt20-021:fld021DiarioCrip",
       "nome": "Fúlgor dos Deuses — Edição 21: A Cripta de Keenn",
       "tipo": "JournalEntry",
@@ -926,14 +694,14 @@
         "total": 3,
         "sorteados": 3,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Enunciado verbatim do PDF (p. 10): “Mestre, role 1d6:”. 1d6 1d6 6 6 6 Soterrado vagante Soterrado vagante (Ameaças de Arton, p. 353; se não tiver este acessório, 5 e 6 resultam em um guardião das cinzas).",
+          "texto": "Enunciado verbatim do PDF (p. 10): “Mestre, role 1d6:”. 1d6 1d6 1 1 1 Cadáver comum Cadáver comum, devoto de Keenn em sua última súplica.",
           "resultado": [
-            "Soterrado vagante"
+            "Cadáver comum"
           ]
         }
       },
@@ -974,14 +742,14 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Cada tentativa no teste estendido de Sobrevivência (CD 15, 3 sucessos) da Cena 2 da Parte 1 — “Aço e Cinzas” — resulta em um encontro aleatório: “role 1d6 no quadro” (p. 8). Resultados verbatim da tabela da p. 9. 1d6 1d6 4 4 4 Gorloggs Malditos Gorloggs Malditos",
+          "texto": "Cada tentativa no teste estendido de Sobrevivência (CD 15, 3 sucessos) da Cena 2 da Parte 1 — “Aço e Cinzas” — resulta em um encontro aleatório: “role 1d6 no quadro” (p. 8). Resultados verbatim da tabela da p. 9. 1d6 1d6 1 1 1 Bárbaro Solitário Bárbaro Solitário",
           "resultado": [
-            "Gorloggs Malditos"
+            "Bárbaro Solitário"
           ]
         }
       },
@@ -1102,69 +870,6 @@
       "rolagens": [
         {
           "alvo": "item poder:Agarrar Aprimorado",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "f1dCNHJ8n7rJIezP",
-      "nome": "Arma da Ira (Guardião das Cinzas)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-021\\playwright-evidencias\\Item_f1dCNHJ8n7rJIezP.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 0,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Arma da Ira",
           "ok": true,
           "cartao": true,
           "dialogo": null,

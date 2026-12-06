@@ -1,0 +1,212 @@
+{
+  "material_id": "PUB-SO-AVENTURAS-T20",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:56:30.501Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-so-aventuras-t20:6Ji7WxsCALC6gSdZ",
+      "nome": "Só Aventuras T20 — p. 55–62",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SO-AVENTURAS-T20\\playwright-evidencias\\JournalEntry_6Ji7WxsCALC6gSdZ.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 55",
+          "chars": 2382,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 56",
+          "chars": 4264,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 57",
+          "chars": 3810,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 58",
+          "chars": 3832,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 59",
+          "chars": 4916,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 60",
+          "chars": 2984,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 61",
+          "chars": 3096,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 62",
+          "chars": 4456,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-so-aventuras-t20:7SorhXImON4jpGSn",
+      "nome": "Só Aventuras T20 — p. 73–82",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SO-AVENTURAS-T20\\playwright-evidencias\\JournalEntry_7SorhXImON4jpGSn.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 73",
+          "chars": 2218,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 74",
+          "chars": 3449,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 75",
+          "chars": 4608,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 76",
+          "chars": 2782,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 77",
+          "chars": 4035,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 78",
+          "chars": 3791,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 79",
+          "chars": 4899,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 80",
+          "chars": 2668,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 81",
+          "chars": 4081,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 82",
+          "chars": 3891,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

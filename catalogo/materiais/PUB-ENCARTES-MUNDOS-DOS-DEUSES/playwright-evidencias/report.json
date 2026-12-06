@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T01:56:23.990Z",
+  "executado_em": "2026-12-06T04:54:06.648Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -223,14 +223,14 @@
         "total": 20,
         "sorteados": 20,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Determina aleatoriamente um dos 20 Mundos Divinos descritos em Encartes Mundos dos Deuses (1d20). 1d20 1d20 7 7 7 Ordine (Khalmyr) Ordine — Mundo Divino de Khalmyr: Reino de simetria rigorosa, lavouras em ângulos perfeitos e aves voando em formação fechada, onde nenhuma casualidade perturba a balança da Justiça.",
+          "texto": "Determina aleatoriamente um dos 20 Mundos Divinos descritos em Encartes Mundos dos Deuses (1d20). 1d20 1d20 11 11 11 Serena (Marah) Serena — Mundo Divino de Marah: Campos eternamente floridos onde feridas se curam e armas falham, mas que esconde calabouços no palácio onde sentimentos violentos são pacificados em cânticos eternos.",
           "resultado": [
-            "Ordine (Khalmyr)"
+            "Serena (Marah)"
           ]
         }
       },

@@ -1,0 +1,202 @@
+{
+  "material_id": "DB-0214",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:44:43.553Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0214:3eVWp6qvu6rv5Uwb",
+      "nome": "Dragão Brasil #214 — p. 93–100",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0214\\playwright-evidencias\\JournalEntry_3eVWp6qvu6rv5Uwb.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 93",
+          "chars": 2141,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 94",
+          "chars": 2215,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 95",
+          "chars": 2235,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 96",
+          "chars": 2259,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 97",
+          "chars": 1919,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 98",
+          "chars": 1741,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 99",
+          "chars": 2107,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 100",
+          "chars": 1346,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0214:4PTEhGW0zlD8SzXP",
+      "nome": "A MONTANHA — Dragão Brasil #214, p. 73–80",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0214\\playwright-evidencias\\JournalEntry_4PTEhGW0zlD8SzXP.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 73",
+          "chars": 2934,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 74",
+          "chars": 3092,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 75",
+          "chars": 1951,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 76",
+          "chars": 1716,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 77",
+          "chars": 3365,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 78",
+          "chars": 968,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 79",
+          "chars": 3180,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 80",
+          "chars": 2875,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

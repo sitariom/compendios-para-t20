@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T01:50:28.919Z",
+  "executado_em": "2026-12-06T04:48:50.155Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 3,
-    "atores_aprovados": 3,
+    "atores_verificados": 2,
+    "atores_aprovados": 2,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -46,16 +46,16 @@
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:npc": 3,
+      "Actor:npc": 2,
       "Item:arma": 1,
-      "Item:consumivel": 3,
+      "Item:consumivel": 2,
       "Item:equipamento": 1,
-      "Item:poder": 6,
+      "Item:poder": 4,
       "JournalEntry:doc": 2,
       "RollTable:doc": 1
     },
-    "total_amostras": 17,
-    "aprovadas": 17,
+    "total_amostras": 13,
+    "aprovadas": 13,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -514,241 +514,6 @@
       "deep_erro": null
     },
     {
-      "id": "actor:db-0229:gq8KPreBas229AAA",
-      "nome": "Presa do Grande Basilisco",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0229\\playwright-evidencias\\Actor_gq8KPreBas229AAA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"*O Grande Pai nos nutre com sua baba e seu olhar. O veneno que mata os fracos é o sangue que cura os devotos da presa eterna!*, Ladainha dos cultistas na ravina.\"— Presa do Grande Basilisco",
-          "corpo": "\"*O Grande Pai nos nutre com sua baba e seu olhar. O veneno que mata os fracos é o sangue que cura os devotos da presa eterna!*, Ladainha dos cultistas na ravina.\"",
-          "autor": "— Presa do Grande Basilisco"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Cuidado extremo ao enfrentar esses fanáticos! Eles intencionalmente se ferem com lâminas envenenadas porque a toxina cura suas feridas em vez de matá-los. Uma heresia médica completa!\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Cuidado extremo ao enfrentar esses fanáticos! Eles intencionalmente se ferem com lâminas envenenadas porque a toxina cura suas feridas em vez de matá-los. Uma heresia médica completa!\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0229\\playwright-evidencias\\Actor_gq8KPreBas229AAA_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 719,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.equipamento",
-          "detalhes.ataquesad",
-          "detalhes.role",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.value",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 96,
-        "ignorados": 1,
-        "na_tela": 96,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Machado de Batalha Envenenado",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Machado de Batalha Envenenado",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "poder poder:Ódio Sórdido",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Ódio Sórdido",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "poder poder:Vitalidade Peçonhenta",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Vitalidade Peçonhenta",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "poder poder:Veneno: Peçonha Concentrada",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Veneno: Peçonha Concentrada",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:db-0229:E5ARH2Hpt3RdsBrS",
       "nome": "Machado de Batalha do Culto do Basilisco",
       "tipo": "Item",
@@ -992,97 +757,6 @@
       "deep_erro": null
     },
     {
-      "id": "item:db-0229:TCMrwRlPK87zGYMd",
-      "nome": "Peçonha Concentrada",
-      "tipo": "Item",
-      "subtipo": "consumivel",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0229\\playwright-evidencias\\Item_TCMrwRlPK87zGYMd.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 40,
-        "faltando": [],
-        "total_folhas": 52,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "alvo",
-          "area",
-          "efeito",
-          "resistencia.atributo",
-          "upgrades.melhoria1",
-          "upgrades.melhoria2",
-          "upgrades.melhoria3",
-          "upgrades.melhoria4",
-          "upgrades.material",
-          "upgrades.encanto1",
-          "upgrades.encanto2",
-          "upgrades.encanto3"
-        ],
-        "comparados": 28,
-        "ignorados": 2,
-        "na_tela": 38,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "enhancements",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item consumivel:Peçonha Concentrada",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de consumivel: Peçonha Concentrada",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": {
-        "total": 1,
-        "ok": true,
-        "motivo": "pack-travado",
-        "renderizados": 7,
-        "detalhes": [
-          {
-            "nome": "Condição: Envenenado (Peçonha Concentrada CD 26)",
-            "alternado": false
-          }
-        ]
-      },
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:db-0229:uCGImb2DmCZfW42N",
       "nome": "Couro de Basilisco Ancestral",
       "tipo": "Item",
@@ -1300,90 +974,6 @@
       "deep_erro": null
     },
     {
-      "id": "item:db-0229:eD2XJH2Xzs0pXwk1",
-      "nome": "Parceira: Kir’zanaath Odello (Kiki)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0229\\playwright-evidencias\\Item_eD2XJH2Xzs0pXwk1.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 1,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Parceira: Kir’zanaath Odello (Kiki)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": {
-        "total": 3,
-        "ok": true,
-        "motivo": "pack-travado",
-        "renderizados": 9,
-        "detalhes": [
-          {
-            "nome": "Iniciante: Barda Investigadora (+2 Atuação, Investigação e Culinária)",
-            "alternado": false
-          },
-          {
-            "nome": "Veterano: Leitura de Pessoas (+3 Perícias e Sentidos Investigativos)",
-            "alternado": false
-          },
-          {
-            "nome": "Mestre: Inspiração das Serpentes (+4 Perícias e Inspiração de Bardo)",
-            "alternado": false
-          }
-        ]
-      },
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "journalentry:db-0229:jCaesColinas229A",
       "nome": "Cenário: Os Cães das Colinas (DB #229)",
       "tipo": "JournalEntry",
@@ -1556,14 +1146,14 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela oficial de encontros aleatórios para as marchas nas Montanhas Sanguinárias durante a aventura O Olho do Basilisco (Dragão Brasil #229). A cada dia de viagem, role 1d6. 1d6 1d6 6 6 6 6) Rastejante Voraz 6) Rastejante Voraz: O solo treme com violência e uma centopeia-dragão colossal emerge do subsolo faminta tentando engolir os personagens.",
+          "texto": "Tabela oficial de encontros aleatórios para as marchas nas Montanhas Sanguinárias durante a aventura O Olho do Basilisco (Dragão Brasil #229). A cada dia de viagem, role 1d6. 1d6 1d6 3 3 3 3) Revoada de Serpes 3) Revoada de Serpes: O bater ensurdecedor de dezenas de asas de couro ecoa pelas fendas. Uma Revoada de Serpes (ND 8) faminta atacará a área em 1d4 rodadas, permitindo que os heróis se prep",
           "resultado": [
-            "6) Rastejante Voraz"
+            "3) Revoada de Serpes"
           ]
         }
       },
@@ -1725,87 +1315,6 @@
         "detalhes": [
           {
             "nome": "Natureza Abascanta (50% Evasão Mágica)",
-            "alternado": false
-          }
-        ]
-      },
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "6VzFsTHRRiiIqemy",
-      "nome": "Ódio Sórdido (Presa do Grande Basilisco)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0229\\playwright-evidencias\\Item_6VzFsTHRRiiIqemy.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo"
-        ],
-        "comparados": 14,
-        "ignorados": 1,
-        "na_tela": 19,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Ódio Sórdido",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Ódio Sórdido",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": {
-        "total": 1,
-        "ok": true,
-        "motivo": "pack-travado",
-        "renderizados": 7,
-        "detalhes": [
-          {
-            "nome": "Ódio Sórdido (+2 Ataque, +1d6 Dano)",
             "alternado": false
           }
         ]

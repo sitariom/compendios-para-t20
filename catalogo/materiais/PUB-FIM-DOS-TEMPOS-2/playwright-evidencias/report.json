@@ -1,0 +1,222 @@
+{
+  "material_id": "PUB-FIM-DOS-TEMPOS-2",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:54:28.731Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-fim-dos-tempos-2:05Rnvs7QvjgsaKOQ",
+      "nome": "Fim dos Tempos — Arco 2 — p. 19–28",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FIM-DOS-TEMPOS-2\\playwright-evidencias\\JournalEntry_05Rnvs7QvjgsaKOQ.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 19",
+          "chars": 4275,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 20",
+          "chars": 3658,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 4971,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 4212,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 23",
+          "chars": 4787,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 4860,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 5012,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 2510,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 4415,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 4606,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-fim-dos-tempos-2:2O85yW5LSu4IuukW",
+      "nome": "Fim dos Tempos — Arco 2 — p. 95–104",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FIM-DOS-TEMPOS-2\\playwright-evidencias\\JournalEntry_2O85yW5LSu4IuukW.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 95",
+          "chars": 2076,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 96",
+          "chars": 3372,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 97",
+          "chars": 4924,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 98",
+          "chars": 4607,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 99",
+          "chars": 4763,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 100",
+          "chars": 4187,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 101",
+          "chars": 4302,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 102",
+          "chars": 3761,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 103",
+          "chars": 4494,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 104",
+          "chars": 4418,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

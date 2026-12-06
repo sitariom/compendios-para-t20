@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T01:53:11.801Z",
+  "executado_em": "2026-12-06T04:50:53.742Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 3,
-    "atores_aprovados": 3,
+    "atores_verificados": 2,
+    "atores_aprovados": 2,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -45,15 +45,15 @@
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:npc": 3,
+      "Actor:npc": 2,
       "Item:equipamento": 2,
-      "Item:poder": 6,
-      "JournalEntry:doc": 3,
-      "RollTable:doc": 3,
-      "Item:magia": 9
+      "Item:poder": 4,
+      "JournalEntry:doc": 2,
+      "RollTable:doc": 2,
+      "Item:magia": 5
     },
-    "total_amostras": 26,
-    "aprovadas": 26,
+    "total_amostras": 17,
+    "aprovadas": 17,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -485,230 +485,6 @@
       "deep_erro": null
     },
     {
-      "id": "actor:db-0231:gq8231BiancoAAAA",
-      "nome": "Bianco",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Actor_gq8231BiancoAAAA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Você vai fazer palhaçada quando me ver de perto. Não ria, eu não gosto de barulho.\"— Bianco",
-          "corpo": "\"Você vai fazer palhaçada quando me ver de perto. Não ria, eu não gosto de barulho.\"",
-          "autor": "— Bianco"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Os sobreviventes falam de roupas inteiramente brancas, boca triste pintada de preto e um deslizar sem som entre as tendas. Um guarda da vila me avisou dos ângulos cegos, ele se aproveita da distração causada pelo Rojo e golpeia por trás. Fui ao circo com o caderno na mão e voltei com ele no colo. O que assusta não é o riso, é o silêncio.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Os sobreviventes falam de roupas inteiramente brancas, boca triste pintada de preto e um deslizar sem som entre as tendas. Um guarda da vila me avisou dos ângulos cegos, ele se aproveita da distração causada pelo Rojo e golpeia por trás. Fui ao circo com o caderno na mão e voltei com ele no colo. O que assusta não é o riso, é o silêncio.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Actor_gq8231BiancoAAAA_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 719,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.ataquesad",
-          "detalhes.role",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.value",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.value",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 96,
-        "ignorados": 1,
-        "na_tela": 96,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Pancada",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Pancada",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Área Escorregadia",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Hipnotismo",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Imagem Espelhada",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Primor Atlético",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:db-0231:i8231PresaOnixAA",
       "nome": "Presa de Ônix",
       "tipo": "Item",
@@ -969,71 +745,6 @@
       "deep_erro": null
     },
     {
-      "id": "item:db-0231:i8231CortinaPoeA",
-      "nome": "Cortina de Poeira",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Item_i8231CortinaPoeA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "rolltags",
-          "automationtags",
-          "chatFlavor",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 1,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Cortina de Poeira",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "journalentry:db-0231:j8231CircoSombrA",
       "nome": "Aventura: Circo Sombrio (DB #231)",
       "tipo": "JournalEntry",
@@ -1144,86 +855,6 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0231:j8231HalakTurAAA",
-      "nome": "A Vastidão Dourada de Halak-Tûr (DB #231)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\JournalEntry_j8231HalakTurAAA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "Introdução e Geografia do Deserto da Perdição",
-          "chars": 676,
-          "temFonte": false
-        },
-        {
-          "nome": "Os Ferani e o Cisma de Liderança",
-          "chars": 705,
-          "temFonte": false
-        },
-        {
-          "nome": "A Dança da Areia, Classe Miragem e Canção da Pedra",
-          "chars": 751,
-          "temFonte": false
-        },
-        {
-          "nome": "Ventos do Leste: Kuans e Dai-kerat",
-          "chars": 624,
-          "temFonte": false
-        },
-        {
-          "nome": "Tradições do Leste: Arco, Cavalo e Falcão",
-          "chars": 541,
-          "temFonte": false
-        },
-        {
-          "nome": "Outros Povos, Sahiri e Herança Zarkhassiana",
-          "chars": 465,
-          "temFonte": false
-        },
-        {
-          "nome": "Religião e Fé: Azgher, Sszzaas e Tanna-Toh",
-          "chars": 589,
-          "temFonte": false
-        },
-        {
-          "nome": "Locais de Interesse e Perigos das Areias",
-          "chars": 520,
-          "temFonte": false
-        },
-        {
-          "nome": "Bestiário e Ameaças do Deserto da Perdição",
-          "chars": 695,
-          "temFonte": false
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "rolltable:db-0231:t8231EncDiurnosA",
       "nome": "Encontros Diurnos em Halak-Tûr (DB #231)",
       "tipo": "RollTable",
@@ -1256,14 +887,14 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de encontros sob o sol escaldante das dunas de Halak-Tûr, o Deserto da Perdição. 1d6 1d6 3 3 3 Caverna da Anshira Refúgio seguro em gruta mística.",
+          "texto": "Tabela de encontros sob o sol escaldante das dunas de Halak-Tûr, o Deserto da Perdição. 1d6 1d6 5 5 5 Ninho em Cânion Rochoso Perigo de terreno e monstros voadores em cânions.",
           "resultado": [
-            "Caverna da Anshira"
+            "Ninho em Cânion Rochoso"
           ]
         }
       },
@@ -1304,62 +935,14 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de perigos e horrores mortos-vivos sob a noite gélida de Tenebra em Halak-Tûr. 1d6 1d6 4 4 4 Frio Sobrenatural Condição climática hostil das noites do deserto.",
+          "texto": "Tabela de perigos e horrores mortos-vivos sob a noite gélida de Tenebra em Halak-Tûr. 1d6 1d6 1 1 1 Patrulha de Ressecados Batedores esqueléticos atacam na calada da noite.",
           "resultado": [
-            "Frio Sobrenatural"
-          ]
-        }
-      },
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "rolltable:db-0231:t8231GanchosDesA",
-      "nome": "Ganchos de Aventura em Halak-Tûr (DB #231)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\RollTable_t8231GanchosDesA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 13,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": {
-        "total": 6,
-        "sorteados": 6,
-        "naoSorteados": [],
-        "copia": false,
-        "erros": [],
-        "chat": {
-          "criado": true,
-          "cartao": true,
-          "texto": "Ideias e ganchos de aventura oficiais para mestres ambientarem campanhas e breves jornadas no Deserto da Perdição. 1d6 1d6 2 2 2 A Tumba Zarkhassiana Exploração de masmorra zarkhassiana e horror morto-vivo.",
-          "resultado": [
-            "A Tumba Zarkhassiana"
+            "Patrulha de Ressecados"
           ]
         }
       },
@@ -1820,341 +1403,6 @@
       "rolagens": [
         {
           "alvo": "item poder:Deslizamento Camuflado",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "LZyoAXZ306dduyHk",
-      "nome": "Sombra Branca (Bianco)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Item_LZyoAXZ306dduyHk.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 1,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Sombra Branca",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "QbCm5hlb5gek2gaV",
-      "nome": "Hipnotismo (Bianco)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Item_QbCm5hlb5gek2gaV.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatFlavor",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "area",
-          "efeito",
-          "rolls",
-          "equipado2.type"
-        ],
-        "comparados": 23,
-        "ignorados": 0,
-        "na_tela": 23,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Hipnotismo",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "TozfwSzUiSM8KgDJ",
-      "nome": "Imagem Espelhada (Bianco)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Item_TozfwSzUiSM8KgDJ.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatFlavor",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls",
-          "equipado2.type"
-        ],
-        "comparados": 20,
-        "ignorados": 0,
-        "na_tela": 20,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Imagem Espelhada",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "c9xTP7qYJETKRfCS",
-      "nome": "Área Escorregadia (Bianco)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Item_c9xTP7qYJETKRfCS.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatFlavor",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "alvo",
-          "efeito",
-          "rolls",
-          "equipado2.type"
-        ],
-        "comparados": 22,
-        "ignorados": 0,
-        "na_tela": 22,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Área Escorregadia",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "vcJKX9AOt7E9zH7k",
-      "nome": "Primor Atlético (Bianco)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0231\\playwright-evidencias\\Item_vcJKX9AOt7E9zH7k.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatFlavor",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls",
-          "equipado2.type"
-        ],
-        "comparados": 20,
-        "ignorados": 0,
-        "na_tela": 20,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Primor Atlético",
           "ok": true,
           "cartao": true,
           "dialogo": null,

@@ -2,41 +2,17 @@
   "material_id": "DB-0228",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.12",
-    "confirmedDialog": false,
-    "versionAfter": "2.7.13",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.13",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T03:58:30.823Z",
+  "executado_em": "2026-12-06T04:47:52.603Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -53,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 4,
-    "atores_aprovados": 4,
+    "atores_verificados": 3,
+    "atores_aprovados": 3,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -72,16 +48,16 @@
     ],
     "amostras_por_tipo": {
       "Actor:hazard": 1,
-      "Actor:npc": 3,
+      "Actor:npc": 2,
       "Item:arma": 2,
       "Item:consumivel": 2,
-      "Item:equipamento": 3,
+      "Item:equipamento": 2,
       "Item:magia": 1,
-      "Item:poder": 6,
+      "Item:poder": 4,
       "RollTable:doc": 2
     },
-    "total_amostras": 20,
-    "aprovadas": 20,
+    "total_amostras": 16,
+    "aprovadas": 16,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -551,226 +527,6 @@
           "cartao": true,
           "dialogo": {
             "titulo": "Configuração de uso de poder: Gosma Corrosiva",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "actor:db-0228:vvsdGwGzTR1mQSVX",
-      "nome": "Slark",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Actor_vvsdGwGzTR1mQSVX.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"*Hssss... carne quente... carne que desceu ao escuro...*, Os sussurros desarticulados ecoam entre as frestas do teto.\"— Slark",
-          "corpo": "\"*Hssss... carne quente... carne que desceu ao escuro...*, Os sussurros desarticulados ecoam entre as frestas do teto.\"",
-          "autor": "— Slark"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Criaturas pálidas com olhos leitosos que espreitam nas sombras do teto das cavernas. Nunca caminhe sob estalagmites sem olhar para cima.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Criaturas pálidas com olhos leitosos que espreitam nas sombras do teto das cavernas. Nunca caminhe sob estalagmites sem olhar para cima.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Actor_vvsdGwGzTR1mQSVX_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 719,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.equipamento",
-          "detalhes.ataquesad",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.value",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 96,
-        "ignorados": 0,
-        "na_tela": 96,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Garras",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Garras",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "poder poder:Queda Livre",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Queda Livre",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "poder poder:Saliva",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Saliva",
             "botao": "Usar Habilidade",
             "botoes": [
               "Usar Habilidade"
@@ -1282,74 +1038,6 @@
       "deep_erro": null
     },
     {
-      "id": "item:db-0228:gN999QNxQmybgyTo",
-      "nome": "Rosário da Vida",
-      "tipo": "Item",
-      "subtipo": "equipamento",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Item_gN999QNxQmybgyTo.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "upgrades.melhoria1",
-          "upgrades.melhoria2",
-          "upgrades.melhoria3",
-          "upgrades.melhoria4",
-          "upgrades.material",
-          "upgrades.encanto1",
-          "upgrades.encanto2",
-          "upgrades.encanto3",
-          "rolls"
-        ],
-        "comparados": 13,
-        "ignorados": 1,
-        "na_tela": 13,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [],
-      "efeitos": {
-        "total": 1,
-        "ok": true,
-        "motivo": "pack-travado",
-        "renderizados": 7,
-        "detalhes": [
-          {
-            "nome": "Bênção Maternal de Lena (Cura de Luz Aumentada)",
-            "alternado": false
-          }
-        ]
-      },
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:db-0228:i8AY07MHjmXRUCwC",
       "nome": "Memorizar Conhecimento",
       "tipo": "Item",
@@ -1589,86 +1277,6 @@
       "deep_erro": null
     },
     {
-      "id": "item:db-0228:apEjmWLSDKFIII3D",
-      "nome": "Parceiro: Guaxininjas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Item_apEjmWLSDKFIII3D.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo"
-        ],
-        "comparados": 14,
-        "ignorados": 2,
-        "na_tela": 24,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Parceiro: Guaxininjas",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Parceiro: Guaxininjas",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": {
-        "total": 1,
-        "ok": true,
-        "motivo": "pack-travado",
-        "renderizados": 7,
-        "detalhes": [
-          {
-            "nome": "Táticas de Emboscada Tamuraniana (+1d6 Dano Furtivo)",
-            "alternado": false
-          }
-        ]
-      },
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "rolltable:db-0228:TbDesabamento228",
       "nome": "Desabamento dos Túneis: Efeitos por Rodada (DB #228)",
       "tipo": "RollTable",
@@ -1706,9 +1314,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela oficial de perigo complexo para a fuga dos Subterrâneos de Trebuck (Dragão Brasil #228). No início de cada rodada, role 1d6 para determinar o evento de desabamento. 1d6 1d6 4 4 4 &lt;strong&gt;3-4) Fenda no Chão:&lt;/s 3-4) Fenda no Chão: Rachaduras se abrem no solo da caverna. Cada personagem deve fazer um teste de Acrobacia ou Atletismo (CD 25) . Se falhar, tropeça e sofre –5 em sua próxi",
+          "texto": "Tabela oficial de perigo complexo para a fuga dos Subterrâneos de Trebuck (Dragão Brasil #228). No início de cada rodada, role 1d6 para determinar o evento de desabamento. 1d6 1d6 5 5 5 &lt;strong&gt;5) Bloqueio:&lt;/strong&gt; 5) Bloqueio: Um desabamento vai bloquear o caminho! O personagem pode desistir desta rota e procurar outra (perde a ação nesta rodada, mas age normalmente a partir da próxi",
           "resultado": [
-            "<strong>3-4) Fenda no Chão:</s"
+            "<strong>5) Bloqueio:</strong>"
           ]
         }
       },
@@ -1911,87 +1519,6 @@
         "detalhes": [
           {
             "nome": "Gosma Corrosiva (Dano Ácido Residual)",
-            "alternado": false
-          }
-        ]
-      },
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "htyoVcLXTwpX6n3G",
-      "nome": "Queda Livre (Slark)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Item_htyoVcLXTwpX6n3G.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo"
-        ],
-        "comparados": 14,
-        "ignorados": 1,
-        "na_tela": 19,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Queda Livre",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Queda Livre",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": {
-        "total": 1,
-        "ok": true,
-        "motivo": "pack-travado",
-        "renderizados": 7,
-        "detalhes": [
-          {
-            "nome": "Terreno Elevado (+2 Ataque)",
             "alternado": false
           }
         ]

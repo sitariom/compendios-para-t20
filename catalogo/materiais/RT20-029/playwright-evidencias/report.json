@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T02:08:41.015Z",
+  "executado_em": "2026-12-06T05:06:27.193Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -52,10 +52,10 @@
       "Item:poder": 4,
       "JournalEntry:doc": 1,
       "Macro:script": 1,
-      "RollTable:doc": 3
+      "RollTable:doc": 2
     },
-    "total_amostras": 15,
-    "aprovadas": 15,
+    "total_amostras": 14,
+    "aprovadas": 14,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -1051,7 +1051,7 @@
         "total": 4,
         "sorteados": 4,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
@@ -1099,62 +1099,14 @@
         "total": 10,
         "sorteados": 10,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Falas oficiais do Guardião do Lamento Abissal durante o combate no templo submerso (p. 14). 1d10 1d10 4 4 4 Mestre Abandonado \"O mestre não partiu. Foi abandonado!\"",
+          "texto": "Falas oficiais do Guardião do Lamento Abissal durante o combate no templo submerso (p. 14). 1d10 1d10 1 1 1 O Silêncio Dói \"Ele não responde… e o silêncio dói!\"",
           "resultado": [
-            "Mestre Abandonado"
-          ]
-        }
-      },
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "rolltable:rt20-029:fld29TabFrasesMy",
-      "nome": "Mynath, o Eco Dourado — Provocações por Estágio (Edição 29)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-029\\playwright-evidencias\\RollTable_fld29TabFrasesMy.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 13,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": {
-        "total": 18,
-        "sorteados": 18,
-        "naoSorteados": [],
-        "copia": false,
-        "erros": [],
-        "chat": {
-          "criado": true,
-          "cartao": true,
-          "texto": "Todas as 18 provocações oficiais de Mynath nos Estágios I (1–6), II (7–12) e III (13–18) na Parte 4, Cena 2 (p. 18). 1d18 1d18 17 17 17 [Estágio III] Corrige Falhas \"O Fullgor corrige falhas. Vocês insistem nelas!\"",
-          "resultado": [
-            "[Estágio III] Corrige Falhas"
+            "O Silêncio Dói"
           ]
         }
       },

@@ -257,3 +257,24 @@ não a causa (apresentar prosa editorial como citação).
 
 **Learned:** separar **papéis** (voz do personagem × coluna do observador) resolve o que banir a
 persona não resolvia — mas exige que o gate passe a cobrar verbatim só de quem é fonte.
+
+## 2026-12-06 — Digesto em lote: os 133 `EM_DIGESTAO` viraram catálogo
+
+Medi primeiro o que havia de Tormenta20 nos 133 materiais pendentes: 14.674 páginas extraídas,
+apenas ~1.200 com marcador T20, e 19.331 "candidatos" heurísticos que eram, em boa parte, nomes
+citados em matéria de outro sistema (a DB #112 é uma adaptação de Stranger Things para 3D&T e
+"detectava" 4 magias que não são fichas). Decisão: **não converter candidato em artefato**; criar
+`scripts/digest-runner.js`, que grava `JournalEntry` **verbatim** do artigo T20 com rodapé `Fonte:`
+e gate de era **por capítulo** (contagem de marcadores exclusivos, não presença — prefácio que cita
+"3D&T" não derruba um livro). Resultado: **881 diários em 68 materiais**, 62 revistas em
+`SEM_CONTEUDO_T20`, loop micro **917/917 sem bloqueio**.
+
+Três defeitos de catálogo caíram junto: (1) o status agregado só promovia `CRIADO_AGENTE`, o que
+prendia a Torre dos Pesadelos em `DESATUALIZADO` mesmo aprovada na tela; (2) o `catalogo-init`
+perdia o vínculo pack→material quando o pack não seguia `<id>-`, jogando os 7 artefatos da Torre em
+`LEGADO-RAIZ` — resolvido com `PACK_PREFIX_ALIASES`; (3) digesto concluído continuava `EM_DIGESTAO`
+porque o init preservava o status anterior.
+
+**Learned:** em acervo de revista, o artefato confiável é o **texto com lastro**, não a ficha
+inferida — o gate de tela compara texto renderizado com o documento, então o que passa é o que foi
+transcrito.

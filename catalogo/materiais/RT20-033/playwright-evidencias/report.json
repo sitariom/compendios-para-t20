@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T02:14:46.628Z",
+  "executado_em": "2026-12-06T05:11:32.461Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 5,
-    "atores_aprovados": 5,
+    "atores_verificados": 4,
+    "atores_aprovados": 4,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -46,7 +46,7 @@
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:hazard": 3,
+      "Actor:hazard": 2,
       "Actor:npc": 2,
       "JournalEntry:doc": 1,
       "Macro:script": 1,
@@ -54,8 +54,8 @@
       "Item:poder": 2,
       "Item:magia": 4
     },
-    "total_amostras": 14,
-    "aprovadas": 14,
+    "total_amostras": 13,
+    "aprovadas": 13,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -124,44 +124,6 @@
         "vazios": [
           "attributes.nd"
         ],
-        "comparados": 1,
-        "ignorados": 0,
-        "na_tela": 1,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "actor:rt20-033:fld33RuinaLembra",
-      "nome": "A Ruína que Lembra (Perigo Complexo ND 13)",
-      "tipo": "Actor",
-      "subtipo": "hazard",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-033\\playwright-evidencias\\Actor_fld33RuinaLembra.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
-        "falhas": []
-      },
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 15,
-        "faltando": [],
-        "total_folhas": 4,
-        "vazios": [],
         "comparados": 1,
         "ignorados": 0,
         "na_tela": 1,
@@ -748,14 +710,14 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Cada personagem testemunha brevemente uma cena (role 1d6) e faz um teste. Em caso de sucesso, adquire aprendizado valioso e conquista uma vantagem mecânica na próxima aventura (p. 19–20). Atenção: o resultado 6 tem CD 30 ; os demais, CD 28. 1d6 1d6 4 4 4 Aliança do Caos A cena irrompe em movimento incessante. Florestas esmagadas por marchas, ruínas humanas reinventadas da noite para o dia, torres ",
+          "texto": "Cada personagem testemunha brevemente uma cena (role 1d6) e faz um teste. Em caso de sucesso, adquire aprendizado valioso e conquista uma vantagem mecânica na próxima aventura (p. 19–20). Atenção: o resultado 6 tem CD 30 ; os demais, CD 28. 1d6 1d6 6 6 6 Horror Aberrante A visão chega sem bordas. O céu sangra, e o sangue corrói. Demônios-insetos descem como ideias erradas que nunca deveriam ter ex",
           "resultado": [
-            "Aliança do Caos"
+            "Horror Aberrante"
           ]
         }
       },

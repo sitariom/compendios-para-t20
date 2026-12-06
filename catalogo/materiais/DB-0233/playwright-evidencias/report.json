@@ -2,41 +2,17 @@
   "material_id": "DB-0233",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.11",
-    "confirmedDialog": false,
-    "versionAfter": "2.7.12",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.12",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T02:38:30.343Z",
+  "executado_em": "2026-12-06T04:52:27.098Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -53,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 3,
-    "atores_aprovados": 3,
+    "atores_verificados": 2,
+    "atores_aprovados": 2,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -69,15 +45,15 @@
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:npc": 3,
+      "Actor:npc": 2,
       "Item:arma": 1,
-      "Item:poder": 6,
+      "Item:poder": 4,
       "Item:race": 1,
-      "JournalEntry:doc": 3,
+      "JournalEntry:doc": 2,
       "RollTable:doc": 1
     },
-    "total_amostras": 15,
-    "aprovadas": 15,
+    "total_amostras": 11,
+    "aprovadas": 11,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -476,202 +452,6 @@
       "deep_erro": null
     },
     {
-      "id": "actor:db-0233:db233GlopOleo001",
-      "nome": "Glop de Óleo",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233GlopOleo001.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Eu não escorro: eu escolho por onde descer.\"— Glop de Óleo",
-          "corpo": "\"Eu não escorro: eu escolho por onde descer.\"",
-          "autor": "— Glop de Óleo"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Encontrei o primeiro no piso da fábrica, fingindo ser poça de manutenção. Basta uma faísca perto e o desgraçado acende inteiro, e aí quem ele encostar também pega fogo. Aviso de escriba: não use fogo esperando resolver o problema, porque o problema é exatamente o fogo.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Encontrei o primeiro no piso da fábrica, fingindo ser poça de manutenção. Basta uma faísca perto e o desgraçado acende inteiro, e aí quem ele encostar também pega fogo. Aviso de escriba: não use fogo esperando resolver o problema, porque o problema é exatamente o fogo.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Actor_db233GlopOleo001_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 719,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.equipamento",
-          "detalhes.ataquesad",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.value",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.value",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 96,
-        "ignorados": 0,
-        "na_tela": 96,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Pancada",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Pancada",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:db-0233:db233Zipana00001",
       "nome": "Zipana",
       "tipo": "Item",
@@ -874,70 +654,6 @@
       "deep_erro": null
     },
     {
-      "id": "item:db-0233:db233Celebrant01",
-      "nome": "Celebrante da Vida",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_db233Celebrant01.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls",
-          "subtipo"
-        ],
-        "comparados": 14,
-        "ignorados": 0,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Celebrante da Vida",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:db-0233:db233QareenUban1",
       "nome": "Qareen Ubaneri",
       "tipo": "Item",
@@ -1052,40 +768,6 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0233:db233NpcsCriat01",
-      "nome": "NPCs & Criaturas (p. 57–58)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\JournalEntry_db233NpcsCriat01.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "rolltable:db-0233:db233NomesUban01",
       "nome": "Nomes Ubaneri (1d100)",
       "tipo": "RollTable",
@@ -1123,9 +805,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 38 38 38 Odu Odu",
+          "texto": "Tabela de nomes ubaneri publicada em Dragão Brasil #233, p. 16. 1d100 1d100 60 60 60 Djallo Djallo",
           "resultado": [
-            "Odu"
+            "Djallo"
           ]
         }
       },
@@ -1246,69 +928,6 @@
       "rolagens": [
         {
           "alvo": "item poder:Agarrar Aprimorado",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "IY9kd2CjE6qmuxpq",
-      "nome": "Corpo Combustível (Glop de Óleo)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0233\\playwright-evidencias\\Item_IY9kd2CjE6qmuxpq.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 0,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Corpo Combustível",
           "ok": true,
           "cartao": true,
           "dialogo": null,

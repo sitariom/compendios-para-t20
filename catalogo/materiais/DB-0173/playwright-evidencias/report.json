@@ -1,0 +1,222 @@
+{
+  "material_id": "DB-0173",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:40:36.245Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0173:4SFbmAnxpZEr6uO1",
+      "nome": "B R E V E S J O R N A D A S — Dragão Brasil #173, p. 30–39",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0173\\playwright-evidencias\\JournalEntry_4SFbmAnxpZEr6uO1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 30",
+          "chars": 3346,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 3582,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 32",
+          "chars": 3863,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 33",
+          "chars": 3539,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 34",
+          "chars": 3778,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 2903,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 6115,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 37",
+          "chars": 7295,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 38",
+          "chars": 1211,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 39",
+          "chars": 421,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0173:AlY4B4PWd1zGJ0XF",
+      "nome": "A APOSTA DESAFIADORA DOS CINCO — Dragão Brasil #173, p. 20–29",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0173\\playwright-evidencias\\JournalEntry_AlY4B4PWd1zGJ0XF.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 20",
+          "chars": 2466,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 7152,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 7327,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 23",
+          "chars": 4218,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 5647,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 4722,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 4461,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 3105,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 2464,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 1720,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

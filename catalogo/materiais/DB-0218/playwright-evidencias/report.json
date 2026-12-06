@@ -1,0 +1,192 @@
+{
+  "material_id": "DB-0218",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:45:10.181Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0218:fEgyKi2KEw2LBiGd",
+      "nome": "ENFRENTANDO DAIJU — Dragão Brasil #218, p. 73–82",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0218\\playwright-evidencias\\JournalEntry_fEgyKi2KEw2LBiGd.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 73",
+          "chars": 3295,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 74",
+          "chars": 2441,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 75",
+          "chars": 2759,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 76",
+          "chars": 2978,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 77",
+          "chars": 3495,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 78",
+          "chars": 2790,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 79",
+          "chars": 1769,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 80",
+          "chars": 3091,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 81",
+          "chars": 2635,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 82",
+          "chars": 2731,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0218:irieg9ygxYra791V",
+      "nome": "VESTIDO PARA LUTAR — Dragão Brasil #218, p. 95–98",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0218\\playwright-evidencias\\JournalEntry_irieg9ygxYra791V.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 95",
+          "chars": 2849,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 96",
+          "chars": 3259,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 97",
+          "chars": 2852,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 98",
+          "chars": 2459,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

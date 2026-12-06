@@ -1,0 +1,197 @@
+{
+  "material_id": "DB-0128",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:40:00.943Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0128:bHuGZOpkPm4BNYGI",
+      "nome": "Dragão Brasil #128 — p. 40–49",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0128\\playwright-evidencias\\JournalEntry_bHuGZOpkPm4BNYGI.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 40",
+          "chars": 5486,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 41",
+          "chars": 6133,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 42",
+          "chars": 5022,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 43",
+          "chars": 4746,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 44",
+          "chars": 6600,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 45",
+          "chars": 6255,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 46",
+          "chars": 4451,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 47",
+          "chars": 6236,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 4786,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 4927,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0128:qUw8zxiAil8PwHMK",
+      "nome": "Dragão Brasil #128 — p. 61–65",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0128\\playwright-evidencias\\JournalEntry_qUw8zxiAil8PwHMK.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 61",
+          "chars": 7005,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 62",
+          "chars": 7885,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 63",
+          "chars": 7479,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 64",
+          "chars": 5510,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 65",
+          "chars": 1666,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

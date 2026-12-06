@@ -1,0 +1,222 @@
+{
+  "material_id": "PUB-UMA-VISITA-A-VECTORA",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:57:14.888Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-uma-visita-a-vectora:E2s5GTy3D9zhvUGu",
+      "nome": "Uma Visita a Vectora — p. 13–22",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-UMA-VISITA-A-VECTORA\\playwright-evidencias\\JournalEntry_E2s5GTy3D9zhvUGu.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 13",
+          "chars": 1795,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 3119,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 4610,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 3788,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 3290,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 18",
+          "chars": 4735,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 19",
+          "chars": 3346,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 20",
+          "chars": 2444,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 4650,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 4636,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-uma-visita-a-vectora:kpHrfwWte7IsPSIv",
+      "nome": "Uma Visita a Vectora — p. 23–32",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-UMA-VISITA-A-VECTORA\\playwright-evidencias\\JournalEntry_kpHrfwWte7IsPSIv.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 23",
+          "chars": 1618,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 1771,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 4870,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 5138,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 3094,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 4262,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 4291,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 4384,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 4247,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 32",
+          "chars": 2093,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

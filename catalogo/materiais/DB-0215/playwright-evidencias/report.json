@@ -1,0 +1,192 @@
+{
+  "material_id": "DB-0215",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:44:49.706Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0215:1CFZW9oDzS3W3Qky",
+      "nome": "KITS DE — Dragão Brasil #215, p. 97–100",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0215\\playwright-evidencias\\JournalEntry_1CFZW9oDzS3W3Qky.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 97",
+          "chars": 3068,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 98",
+          "chars": 2823,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 99",
+          "chars": 3047,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 100",
+          "chars": 2450,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0215:3tvd6AnNQONPjpwy",
+      "nome": "Dragão Brasil #215 — p. 33–42",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0215\\playwright-evidencias\\JournalEntry_3tvd6AnNQONPjpwy.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 33",
+          "chars": 2976,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 34",
+          "chars": 3366,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 3027,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 1622,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 37",
+          "chars": 2473,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 38",
+          "chars": 1780,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 39",
+          "chars": 1985,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 40",
+          "chars": 1166,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 41",
+          "chars": 1663,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 42",
+          "chars": 1618,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

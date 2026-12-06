@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T02:03:19.160Z",
+  "executado_em": "2026-12-06T05:01:46.290Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 6,
-    "atores_aprovados": 6,
+    "atores_verificados": 4,
+    "atores_aprovados": 4,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -45,15 +45,15 @@
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:hazard": 3,
-      "Actor:npc": 3,
-      "Item:poder": 6,
+      "Actor:hazard": 2,
+      "Actor:npc": 2,
+      "Item:poder": 4,
       "JournalEntry:doc": 1,
       "Macro:script": 1,
-      "RollTable:doc": 3
+      "RollTable:doc": 2
     },
-    "total_amostras": 17,
-    "aprovadas": 17,
+    "total_amostras": 12,
+    "aprovadas": 12,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -104,46 +104,6 @@
       "tipo": "Actor",
       "subtipo": "hazard",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24ConcilioMae.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
-        "falhas": []
-      },
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 15,
-        "faltando": [],
-        "total_folhas": 4,
-        "vazios": [
-          "attributes.nd"
-        ],
-        "comparados": 1,
-        "ignorados": 0,
-        "na_tela": 1,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "actor:rt20-024:fld24InfanciaPro",
-      "nome": "Infância Profanada (Combate em Massa)",
-      "tipo": "Actor",
-      "subtipo": "hazard",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24InfanciaPro.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -573,202 +533,6 @@
       "deep_erro": null
     },
     {
-      "id": "actor:rt20-024:fld24ZumbisFullg",
-      "nome": "Zumbis Fullgori",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24ZumbisFullg.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Não me mate. Já me mataram e olha no que deu. Levanta logo, que eu preciso de companhia nesta fila.\"— Zumbis Fullgori",
-          "corpo": "\"Não me mate. Já me mataram e olha no que deu. Levanta logo, que eu preciso de companhia nesta fila.\"",
-          "autor": "— Zumbis Fullgori"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Apuramos que os zumbis fullgori são cadáveres vítimas da praga e que voltam enquanto a Emissária estiver de pé, sempre aos pares por pessoa. Encontrei a câmara central com os oito se erguendo, e cada um que caía dava lugar a outro. A boa notícia é que luz não os machuca e trevas sim. Ninguém tinha trevas no bolso.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Apuramos que os zumbis fullgori são cadáveres vítimas da praga e que voltam enquanto a Emissária estiver de pé, sempre aos pares por pessoa. Encontrei a câmara central com os oito se erguendo, e cada um que caía dava lugar a outro. A boa notícia é que luz não os machuca e trevas sim. Ninguém tinha trevas no bolso.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Actor_fld24ZumbisFullg_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 719,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.equipamento",
-          "detalhes.ataquesad",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.value",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.value",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 96,
-        "ignorados": 0,
-        "na_tela": 96,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Toque fullgori",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Toque fullgori",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:rt20-024:fld24GracaFlorLu",
       "nome": "Graça da Flor-Luz",
       "tipo": "Item",
@@ -881,69 +645,6 @@
       "rolagens": [
         {
           "alvo": "item poder:Parceiro: Flor-Luz Celestial (Ajudante e Médico Veterano)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "item:rt20-024:fld24ParcFlorLuz",
-      "nome": "Parceiro: Flor-Luz (Médico Iniciante)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Item_fld24ParcFlorLuz.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 0,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Parceiro: Flor-Luz (Médico Iniciante)",
           "ok": true,
           "cartao": true,
           "dialogo": null,
@@ -1099,14 +800,14 @@
         "total": 4,
         "sorteados": 4,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Habilidade dos Zumbis Fullgori (Fúlgor dos Deuses — Edição 24, p. 28): Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita). Complemento: Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente. 1d4 1d4 2 2 2 2 — cego cego",
+          "texto": "Habilidade dos Zumbis Fullgori (Fúlgor dos Deuses — Edição 24, p. 28): Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita). Complemento: Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente. 1d4 1d4 4 4 4 4 — lento lento",
           "resultado": [
-            "2 — cego"
+            "4 — lento"
           ]
         }
       },
@@ -1147,60 +848,12 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
           "texto": "Tabela impressa em Fúlgor dos Deuses — Edição 24 (RT20-024), p. 7: Encontros Aleatórios (1d6) , 6 resultados. Role um encontro após cada teste do grupo na jornada de Perfume e Perigo (p. 7). Fidelidade de extração: no PDF extraído o segundo resultado está impresso como 1 , repetindo o valor do primeiro; a lista numerada dos encontros no mesmo trecho confirma a ordem (p. 7) — o 1 da segunda linha é",
-          "resultado": [
-            "A Trilha que se Repete"
-          ]
-        }
-      },
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "rolltable:rt20-024:fld24TabEnc1d8AB",
-      "nome": "Encontros Aleatórios (1d8) — Edição 24",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\RollTable_fld24TabEnc1d8AB.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 13,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": {
-        "total": 8,
-        "sorteados": 8,
-        "naoSorteados": [],
-        "copia": false,
-        "erros": [],
-        "chat": {
-          "criado": true,
-          "cartao": true,
-          "texto": "Tabela impressa em Fúlgor dos Deuses — Edição 24 (RT20-024), p. 18: Encontros Aleatórios (1d8) , 8 resultados, usada na Cena 1 da Parte 3 (Rumo ao Jardim). Fidelidade de extração: o título diz (1d8) e há 8 linhas, mas o cabeçalho da coluna está impresso 1d6 no PDF extraído (provável erro da edição), e duas linhas aparecem como 1 . Reproduzido como está. 1d8 1d8 5 5 5 Vozes no Espelho D’Água Vozes ",
           "resultado": [
             "Vozes no Espelho D’Água"
           ]
@@ -1325,69 +978,6 @@
               "Usar Habilidade"
             ]
           },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "9829lOdvLa4phy5V",
-      "nome": "Detonação Regenerativa (Zumbis Fullgori)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-024\\playwright-evidencias\\Item_9829lOdvLa4phy5V.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 0,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Detonação Regenerativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
           "avisos": []
         }
       ],

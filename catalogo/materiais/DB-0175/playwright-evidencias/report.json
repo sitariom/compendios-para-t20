@@ -1,0 +1,197 @@
+{
+  "material_id": "DB-0175",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:40:49.248Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0175:BC5SeuHl8Y8fhOWv",
+      "nome": "ISEKAI EM ARTON — Dragão Brasil #175, p. 1–10",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0175\\playwright-evidencias\\JournalEntry_BC5SeuHl8Y8fhOWv.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 1",
+          "chars": 926,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 2",
+          "chars": 1042,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 3",
+          "chars": 4095,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 4",
+          "chars": 4367,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 5",
+          "chars": 6503,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 5895,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 6779,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 2909,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 4905,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 6495,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0175:OVc45QfFFO60mmO9",
+      "nome": "A D A P T A Ç Ã O — Dragão Brasil #175, p. 13–17",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0175\\playwright-evidencias\\JournalEntry_OVc45QfFFO60mmO9.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 13",
+          "chars": 6180,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 5532,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 5302,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 6002,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 3516,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "material_id": "PUB-FULLGOR-DOS-DEUSES",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:54:35.951Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-fullgor-dos-deuses:1GHBGkwXXwv1y8t4",
+      "nome": "Fúlgor dos Deuses (Compilado) — p. 86–95",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FULLGOR-DOS-DEUSES\\playwright-evidencias\\JournalEntry_1GHBGkwXXwv1y8t4.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 86",
+          "chars": 4957,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 87",
+          "chars": 2016,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 88",
+          "chars": 3315,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 89",
+          "chars": 3363,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 90",
+          "chars": 2192,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 91",
+          "chars": 4546,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 92",
+          "chars": 2379,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 93",
+          "chars": 4035,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 94",
+          "chars": 6714,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 95",
+          "chars": 5408,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-fullgor-dos-deuses:8hsj7yy8EHTjnktn",
+      "nome": "Fúlgor dos Deuses (Compilado) — p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FULLGOR-DOS-DEUSES\\playwright-evidencias\\JournalEntry_8hsj7yy8EHTjnktn.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 3",
+          "chars": 3697,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 4",
+          "chars": 2935,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 5",
+          "chars": 1815,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 3389,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 3295,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 4055,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 2430,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 3926,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 3471,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 3499,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

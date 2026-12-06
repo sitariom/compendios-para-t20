@@ -1,0 +1,222 @@
+{
+  "material_id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:54:43.542Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-ghanor-livro-das-buscas:bKxbvFb7iZJB90nD",
+      "nome": "POR UM PUNHADO DE PRATA — A Lenda de Ghanor — O Livro das Buscas, p. 17–26",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_bKxbvFb7iZJB90nD.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 17",
+          "chars": 4124,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 18",
+          "chars": 4331,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 19",
+          "chars": 4309,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 20",
+          "chars": 4133,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 3603,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 3025,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 23",
+          "chars": 1982,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 4191,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 2551,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 2710,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-ghanor-livro-das-buscas:BTx1JmcU8nxndHiR",
+      "nome": "POR UM PUNHADO DE PRATA — A Lenda de Ghanor — O Livro das Buscas, p. 27–36",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_BTx1JmcU8nxndHiR.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 27",
+          "chars": 3793,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 361,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 4528,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 4254,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 3583,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 32",
+          "chars": 2403,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 33",
+          "chars": 4032,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 34",
+          "chars": 3917,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 3708,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 3297,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

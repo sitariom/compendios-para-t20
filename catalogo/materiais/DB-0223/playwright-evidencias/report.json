@@ -1,0 +1,192 @@
+{
+  "material_id": "DB-0223",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:45:42.327Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0223:2YNXHyJvgfe5KZBA",
+      "nome": "BUFÃO — Dragão Brasil #223, p. 97–105",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0223\\playwright-evidencias\\JournalEntry_2YNXHyJvgfe5KZBA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 97",
+          "chars": 2775,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 98",
+          "chars": 1593,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 99",
+          "chars": 1440,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 100",
+          "chars": 1691,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 101",
+          "chars": 3298,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 102",
+          "chars": 655,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 103",
+          "chars": 2905,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 104",
+          "chars": 2886,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 105",
+          "chars": 1958,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0223:6vQKPdHOZjjW4bSO",
+      "nome": "PODERES DE SANGUE — Dragão Brasil #223, p. 25–29",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0223\\playwright-evidencias\\JournalEntry_6vQKPdHOZjjW4bSO.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 25",
+          "chars": 1273,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 1870,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 2620,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 1581,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 1790,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

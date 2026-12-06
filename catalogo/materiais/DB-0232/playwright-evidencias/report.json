@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T01:54:13.095Z",
+  "executado_em": "2026-12-06T04:51:37.686Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 3,
-    "atores_aprovados": 3,
+    "atores_verificados": 2,
+    "atores_aprovados": 2,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -43,13 +43,13 @@
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:npc": 3,
-      "Item:poder": 6,
-      "JournalEntry:doc": 3,
-      "RollTable:doc": 3
+      "Actor:npc": 2,
+      "Item:poder": 4,
+      "JournalEntry:doc": 2,
+      "RollTable:doc": 2
     },
-    "total_amostras": 15,
-    "aprovadas": 15,
+    "total_amostras": 10,
+    "aprovadas": 10,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -474,254 +474,6 @@
       "deep_erro": null
     },
     {
-      "id": "actor:db-0232:gq8232LoboCacAAA",
-      "nome": "Lobisomem Caçador de Recompensas",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0232\\playwright-evidencias\\Actor_gq8232LoboCacAAA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Sou pago para achar quem não quer ser achado. O vento trabalha do meu lado e a besta resolve o resto. Corra, se preferir: o cheiro fica.\"— Lobisomem Caçador de Recompensas",
-          "corpo": "\"Sou pago para achar quem não quer ser achado. O vento trabalha do meu lado e a besta resolve o resto. Corra, se preferir: o cheiro fica.\"",
-          "autor": "— Lobisomem Caçador de Recompensas"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"A Guarda Real de Deheon confirmou o que eu suspeitava: o rastreador de besta envenenada é um anão veterano que abraçou a maldição como ofício. Ele não caça por fome, caça por contrato, e isso é bem pior do que qualquer fera solta. Só não escrevam que eu gritei quando ele farejou o ar na minha direção.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"A Guarda Real de Deheon confirmou o que eu suspeitava: o rastreador de besta envenenada é um anão veterano que abraçou a maldição como ofício. Ele não caça por fome, caça por contrato, e isso é bem pior do que qualquer fera solta. Só não escrevam que eu gritei quando ele farejou o ar na minha direção.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0232\\playwright-evidencias\\Actor_gq8232LoboCacAAA_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 747,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.role",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "pericias.ades_lobos.bonus",
-          "pericias.perc_subterraneo.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.value",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 100,
-        "ignorados": 1,
-        "na_tela": 100,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Lança (Forma Humanoide)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Lança (Forma Humanoide)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Lança (Forma Híbrida)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Lança (Forma Híbrida)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Besta Leve",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Besta Leve",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Garras e Mordida",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Garras e Mordida",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Mordida (Forma de Lobo)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Mordida (Forma de Lobo)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:db-0232:i8232AvMitralAAA",
       "nome": "Licantropia: Aversão a Mitral",
       "tipo": "Item",
@@ -840,72 +592,6 @@
       "rolagens": [
         {
           "alvo": "item poder:Controlar Licantropia",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "item:db-0232:i8232DoencaLicaA",
-      "nome": "Maldição: Licantropia",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0232\\playwright-evidencias\\Item_i8232DoencaLicaA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "rolltags",
-          "automationtags",
-          "chatFlavor",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls",
-          "subtipo"
-        ],
-        "comparados": 14,
-        "ignorados": 1,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Maldição: Licantropia",
           "ok": true,
           "cartao": true,
           "dialogo": null,
@@ -1040,86 +726,6 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0232:j8232MonstHomemA",
-      "nome": "Aventura: Monstros e Homens (DB #232)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0232\\playwright-evidencias\\JournalEntry_j8232MonstHomemA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "Resumo da Aventura e Gancho",
-          "chars": 355,
-          "temFonte": false
-        },
-        {
-          "nome": "Cena 1: Monstros à Solta",
-          "chars": 230,
-          "temFonte": false
-        },
-        {
-          "nome": "Cena 2: Onde as Feras Vivem",
-          "chars": 243,
-          "temFonte": false
-        },
-        {
-          "nome": "Cena 3: Perseguidores",
-          "chars": 175,
-          "temFonte": false
-        },
-        {
-          "nome": "Cena 4: Cuidado Onde Pisa",
-          "chars": 211,
-          "temFonte": false
-        },
-        {
-          "nome": "Cena 5: Sinal de Allihanna",
-          "chars": 217,
-          "temFonte": false
-        },
-        {
-          "nome": "Cena 6: Acampamento Maligno",
-          "chars": 203,
-          "temFonte": false
-        },
-        {
-          "nome": "Cena 7: Clareira Profanada",
-          "chars": 233,
-          "temFonte": false
-        },
-        {
-          "nome": "Epílogo: Planos Monstruosos",
-          "chars": 255,
-          "temFonte": false
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "rolltable:db-0232:t8232EncLicanAAA",
       "nome": "Encontros com Licantropos em Arton (DB #232)",
       "tipo": "RollTable",
@@ -1152,7 +758,7 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
@@ -1200,7 +806,7 @@
         "total": 6,
         "sorteados": 6,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
@@ -1208,54 +814,6 @@
           "texto": "Tabela de encontros e perigos nas trilhas fronteiriças da aventura Breves Jornadas: Monstros e Homens. 1d6 1d6 6 6 6 Totens de Megalokk Ritual tribal vegetal hostil.",
           "resultado": [
             "Totens de Megalokk"
-          ]
-        }
-      },
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "rolltable:db-0232:t8232GanchLicaAA",
-      "nome": "Ganchos de Aventura com Licantropos (DB #232)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0232\\playwright-evidencias\\RollTable_t8232GanchLicaAA.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 13,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": {
-        "total": 6,
-        "sorteados": 6,
-        "naoSorteados": [],
-        "copia": false,
-        "erros": [],
-        "chat": {
-          "criado": true,
-          "cartao": true,
-          "texto": "Ganchos de aventura oficiais para introduzir mistérios e horrores licantrópicos em campanhas de Tormenta20. 1d6 1d6 5 5 5 O Navio Fantasma Mistério náutico de horror e sobrevivência.",
-          "resultado": [
-            "O Navio Fantasma"
           ]
         }
       },
@@ -1388,71 +946,6 @@
               "Usar Habilidade"
             ]
           },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "3HvwgpaHZSMLVwql",
-      "nome": "Empatia com Lobos (Lobisomem Caçador de Recompensas)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0232\\playwright-evidencias\\Item_3HvwgpaHZSMLVwql.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "range.units",
-          "alcance",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 1,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Empatia com Lobos",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
           "avisos": []
         }
       ],

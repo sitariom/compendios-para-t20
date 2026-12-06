@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.11",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T02:12:05.477Z",
+  "executado_em": "2026-12-06T05:09:03.770Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -29,8 +29,8 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 6,
-    "atores_aprovados": 6,
+    "atores_verificados": 4,
+    "atores_aprovados": 4,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -47,17 +47,17 @@
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:hazard": 3,
-      "Actor:npc": 3,
+      "Actor:hazard": 2,
+      "Actor:npc": 2,
       "Item:equipamento": 1,
-      "Item:poder": 5,
+      "Item:poder": 4,
       "JournalEntry:doc": 1,
       "Macro:script": 1,
-      "RollTable:doc": 3,
-      "Item:magia": 11
+      "RollTable:doc": 2,
+      "Item:magia": 6
     },
-    "total_amostras": 28,
-    "aprovadas": 28,
+    "total_amostras": 19,
+    "aprovadas": 19,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -106,44 +106,6 @@
       "tipo": "Actor",
       "subtipo": "hazard",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31EnxameFullg.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
-        "falhas": []
-      },
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 15,
-        "faltando": [],
-        "total_folhas": 4,
-        "vazios": [],
-        "comparados": 1,
-        "ignorados": 0,
-        "na_tela": 1,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "actor:rt20-031:fld31NaturezaDet",
-      "nome": "Natureza Deturpada (Perigo Complexo ND 11)",
-      "tipo": "Actor",
-      "subtipo": "hazard",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31NaturezaDet.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -643,288 +605,6 @@
       "deep_erro": null
     },
     {
-      "id": "actor:rt20-031:fld31LisandraDet",
-      "nome": "Lisandra Deturpada",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31LisandraDet.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Meu pai me ensinou a lutar. Nunca ensinou a parar.\"— Lisandra Deturpada",
-          "corpo": "\"Meu pai me ensinou a lutar. Nunca ensinou a parar.\"",
-          "autor": "— Lisandra Deturpada"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Filha de Arsenal, campeã de Allihanna e mesmo se contendo quase nos partiu em dois com aquela espada de madeira! Cada casulo dourado destruído arrancava um pouco do domínio do Fullgor sobre ela!\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Filha de Arsenal, campeã de Allihanna e mesmo se contendo quase nos partiu em dois com aquela espada de madeira! Cada casulo dourado destruído arrancava um pouco do domínio do Fullgor sobre ela!\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Actor_fld31LisandraDet_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 719,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.divindade",
-          "detalhes.biography.public",
-          "detalhes.ataquesad",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.acro.bonus",
-          "pericias.ades.bonus",
-          "pericias.atle.bonus",
-          "pericias.atua.bonus",
-          "pericias.cava.bonus",
-          "pericias.conh.bonus",
-          "pericias.cura.bonus",
-          "pericias.dipl.bonus",
-          "pericias.enga.bonus",
-          "pericias.fort.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inic.bonus",
-          "pericias.inti.bonus",
-          "pericias.intu.bonus",
-          "pericias.inve.bonus",
-          "pericias.joga.bonus",
-          "pericias.ladi.bonus",
-          "pericias.luta.bonus",
-          "pericias.mist.bonus",
-          "pericias.nobr.bonus",
-          "pericias.perc.bonus",
-          "pericias.pilo.bonus",
-          "pericias.pont.bonus",
-          "pericias.refl.bonus",
-          "pericias.reli.bonus",
-          "pericias.sobr.bonus",
-          "pericias.vont.bonus",
-          "pericias.alfa.bonus",
-          "pericias.alqu.bonus",
-          "pericias.arme.bonus",
-          "pericias.arte.bonus",
-          "pericias.cozi.bonus",
-          "pericias.enge.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.value",
-          "tracos.idiomas.custom",
-          "tracos.profArmaduras.value",
-          "tracos.profArmaduras.custom",
-          "tracos.profArmas.value",
-          "tracos.profArmas.custom",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 96,
-        "ignorados": 0,
-        "na_tela": 96,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Espada Bastarda (Madeira Magnífica)",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Espada Bastarda (Madeira Magnífica)",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "ataque arma:Gavinhas",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Gavinhas",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "poder poder:Chuva de Estacas",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Chuva de Estacas",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "poder poder:Criar Toscos",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de poder: Criar Toscos",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Controlar Plantas",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Curar Ferimentos",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de magia: Curar Ferimentos",
-            "botao": "Lançar Magia",
-            "botoes": [
-              "Lançar Magia",
-              "Preparar Poção"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Dissipar Magia",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Raio Polar",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de magia: Raio Polar",
-            "botao": "Lançar Magia",
-            "botoes": [
-              "Lançar Magia",
-              "Preparar Poção"
-            ]
-          },
-          "avisos": []
-        },
-        {
-          "alvo": "magia magia:Libertação",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
       "id": "item:rt20-031:fld31EstilhaFull",
       "nome": "Estilhas Cristalinas do Fullgor (Edição 31)",
       "tipo": "Item",
@@ -1276,14 +956,14 @@
         "total": 10,
         "sorteados": 10,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Falas oficiais de Lisandra Deturpada durante o confronto na Parte 4, Cena 2 (p. 17). 1d10 1d10 3 3 3 Casulos Malditos \"Esses casulos malditos! Sujando a casa de Allihanna!\"",
+          "texto": "Falas oficiais de Lisandra Deturpada durante o confronto na Parte 4, Cena 2 (p. 17). 1d10 1d10 1 1 1 Me Fez um Monstro \"Ele me fez um monstro. Um monstro!\"",
           "resultado": [
-            "Casulos Malditos"
+            "Me Fez um Monstro"
           ]
         }
       },
@@ -1324,62 +1004,14 @@
         "total": 4,
         "sorteados": 4,
         "naoSorteados": [],
-        "copia": false,
+        "copia": true,
         "erros": [],
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Os quatro desfechos possíveis dos 4 turnos de diálogo em O Peso da Presença (Parte 3, Cena 3, p. 14). 1d4 1d4 4 4 4 0 Sucessos — Fechamento Lisandra se fecha e segue sozinha (\"Vocês trazem aço demais, ruído demais\").",
+          "texto": "Os quatro desfechos possíveis dos 4 turnos de diálogo em O Peso da Presença (Parte 3, Cena 3, p. 14). 1d4 1d4 1 1 1 4 Sucessos — Aceitação Plena Lisandra aceita os personagens como guardiões legítimos: remove todas as condições e restaura todos os PV e PM do grupo.",
           "resultado": [
-            "0 Sucessos — Fechamento"
-          ]
-        }
-      },
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "rolltable:rt20-031:fld31TabRecompGr",
-      "nome": "Gratidão de Allihanna — Recompensas por Deturpação (Edição 31)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\RollTable_fld31TabRecompGr.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 13,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": {
-        "total": 4,
-        "sorteados": 4,
-        "naoSorteados": [],
-        "copia": false,
-        "erros": [],
-        "chat": {
-          "criado": true,
-          "cartao": true,
-          "texto": "Faixas de premiação final concedidas por Lisandra e Allihanna em O Que Permanece (Parte 4, Cena 3, p. 18). 1d4 1d4 4 4 4 10+ Pontos — Limite Recompensados com tesouro de ND 9.",
-          "resultado": [
-            "10+ Pontos — Limite"
+            "4 Sucessos — Aceitação Plena"
           ]
         }
       },
@@ -1909,412 +1541,6 @@
           "ok": true,
           "cartao": true,
           "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "0ruJdNl8mZuZlY57",
-      "nome": "Dissipar Magia (Lisandra Deturpada)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_0ruJdNl8mZuZlY57.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "area",
-          "efeito",
-          "rolls",
-          "equipado2.type"
-        ],
-        "comparados": 22,
-        "ignorados": 0,
-        "na_tela": 22,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Dissipar Magia",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "28Glmj2gDS3tPTKt",
-      "nome": "Força da Natureza (Lisandra Deturpada)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_28Glmj2gDS3tPTKt.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 29,
-        "faltando": [],
-        "total_folhas": 30,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "duracao.special",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls"
-        ],
-        "comparados": 14,
-        "ignorados": 0,
-        "na_tela": 14,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item poder:Força da Natureza",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "MrG1YVt0HKm78KeJ",
-      "nome": "Raio Polar (Lisandra Deturpada)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_MrG1YVt0HKm78KeJ.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "alvo",
-          "efeito",
-          "equipado2.type"
-        ],
-        "comparados": 22,
-        "ignorados": 0,
-        "na_tela": 27,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Raio Polar",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de magia: Raio Polar",
-            "botao": "Lançar Magia",
-            "botoes": [
-              "Lançar Magia",
-              "Preparar Poção"
-            ]
-          },
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "WhElppBOrKKmPARX",
-      "nome": "Controlar Plantas (Lisandra Deturpada)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_WhElppBOrKKmPARX.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "alvo",
-          "efeito",
-          "rolls",
-          "equipado2.type"
-        ],
-        "comparados": 22,
-        "ignorados": 0,
-        "na_tela": 22,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Controlar Plantas",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "jYPwKM6RwPSlk2OB",
-      "nome": "Libertação (Lisandra Deturpada)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_jYPwKM6RwPSlk2OB.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "rolls",
-          "equipado2.type"
-        ],
-        "comparados": 20,
-        "ignorados": 0,
-        "na_tela": 20,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Libertação",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "sxONRVEThVHpDx7f",
-      "nome": "Curar Ferimentos (Lisandra Deturpada)",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-031\\playwright-evidencias\\Item_sxONRVEThVHpDx7f.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 34,
-        "faltando": [],
-        "total_folhas": 39,
-        "vazios": [
-          "description.unidentified",
-          "origin",
-          "tags",
-          "rolltags",
-          "automationtags",
-          "chatGif",
-          "ativacao.condicao",
-          "ativacao.qtd",
-          "ativacao.special",
-          "consume.amount",
-          "consume.target",
-          "consume.type",
-          "duracao.special",
-          "range.value",
-          "area",
-          "efeito",
-          "resistencia.txt",
-          "resistencia.pericia",
-          "resistencia.atributo",
-          "equipado2.type"
-        ],
-        "comparados": 20,
-        "ignorados": 0,
-        "na_tela": 30,
-        "divergencias": []
-      },
-      "abas": [
-        "description",
-        "details",
-        "effects"
-      ],
-      "rolagens": [
-        {
-          "alvo": "item magia:Curar Ferimentos",
-          "ok": true,
-          "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de magia: Curar Ferimentos",
-            "botao": "Lançar Magia",
-            "botoes": [
-              "Lançar Magia",
-              "Preparar Poção"
-            ]
-          },
           "avisos": []
         }
       ],

@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.13",
-    "packsCount": 141,
-    "packFoldersCount": 40
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T03:59:55.923Z",
+  "executado_em": "2026-12-06T04:57:07.560Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -40,16 +40,16 @@
       "Actor:npc",
       "Item:poder",
       "Item:tesouro",
-      "JournalEntry:diario",
-      "Macro:macro",
-      "RollTable:tabela"
+      "JournalEntry:doc",
+      "Macro:script",
+      "RollTable:doc"
     ],
     "amostras_por_tipo": {
       "Actor:npc": 2,
       "Item:tesouro": 2,
-      "JournalEntry:diario": 1,
-      "Macro:macro": 1,
-      "RollTable:tabela": 1,
+      "JournalEntry:doc": 1,
+      "Macro:script": 1,
+      "RollTable:doc": 1,
       "Item:poder": 2
     },
     "total_amostras": 9,
@@ -544,7 +544,7 @@
       "id": "journalentry:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreDiario01",
       "nome": "Torre dos Pesadelos — Aventura Completa",
       "tipo": "JournalEntry",
-      "subtipo": "diario",
+      "subtipo": "doc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\JournalEntry_pubTorreDiario01.png",
       "ok": true,
       "brokenImgs": [],
@@ -624,7 +624,7 @@
       "id": "macro:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreMacro001",
       "nome": "Painel do Mestre: Torre dos Pesadelos",
       "tipo": "Macro",
-      "subtipo": "macro",
+      "subtipo": "script",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\Macro_pubTorreMacro001.png",
       "ok": true,
       "brokenImgs": [],
@@ -663,7 +663,7 @@
       "id": "rolltable:pub-tormenta-20-jda-torre-dos-pesadelos:pubTorreTabela01",
       "nome": "Eventos do Pesadelo (1d4)",
       "tipo": "RollTable",
-      "subtipo": "tabela",
+      "subtipo": "doc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS\\playwright-evidencias\\RollTable_pubTorreTabela01.png",
       "ok": true,
       "brokenImgs": [],
@@ -697,9 +697,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "As duas rolagens de 1d4 da aventura, reunidas. Use o resultado conforme o momento: início de combate (fantasma de Judara) ou incubação (zangão emergindo dos casulos, a partir da segunda rodada no térreo e no subsolo, se restarem casulos). Fonte: Tormenta 20 — JdA: Torre dos Pesadelos, p. 6, 9 e 11. 1d4 1d4 1 1 1 Incubação Incubação: um zangão do pesadelo adulto emerge de um casulo (só se restarem ",
+          "texto": "As duas rolagens de 1d4 da aventura, reunidas. Use o resultado conforme o momento: início de combate (fantasma de Judara) ou incubação (zangão emergindo dos casulos, a partir da segunda rodada no térreo e no subsolo, se restarem casulos). Fonte: Tormenta 20 — JdA: Torre dos Pesadelos, p. 6, 9 e 11. 1d4 1d4 3 3 3 Nada Nada. O silêncio úmido da torre continua; nenhuma criatura nova aparece e Judara ",
           "resultado": [
-            "Incubação"
+            "Nada"
           ]
         }
       },
