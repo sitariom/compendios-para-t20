@@ -10,9 +10,20 @@
     "packsCount": 141,
     "packFoldersCount": 40
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T01:16:35.469Z",
-  "pregame_errors": [],
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T01:35:40.276Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
@@ -36,8 +47,8 @@
       "Item:poder": 2
     },
     "total_amostras": 5,
-    "aprovadas": 4,
-    "reprovadas": 1,
+    "aprovadas": 5,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
@@ -241,7 +252,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0210\\playwright-evidencias\\Actor_fld210LurshLyin1.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -424,21 +435,15 @@
         },
         {
           "alvo": "ataque arma:Garras",
-          "ok": false,
-          "erro": "timeout de 15000ms em ataque arma:Garras",
-          "pilha": "Error: timeout de 15000ms em ataque arma:Garras |     at eval (eval at evaluate (:370:30), <anonymous>:23:52)",
-          "pendente": true,
+          "ok": true,
+          "cartao": true,
           "dialogo": {
-            "titulo": "Configuração de uso de arma: Mordida",
+            "titulo": "Configuração de uso de arma: Garras",
             "botao": "Usar Habilidade",
             "botoes": [
               "Usar Habilidade"
             ]
           },
-          "dialogos": [
-            "Lursh-Lyin Predador",
-            "Configuração de uso de arma: Garras"
-          ],
           "avisos": []
         }
       ],
@@ -535,13 +540,7 @@
           "alvo": "item poder:Ímpeto Agressor",
           "ok": true,
           "cartao": true,
-          "dialogo": {
-            "titulo": "Configuração de uso de arma: Garras",
-            "botao": "Usar Habilidade",
-            "botoes": [
-              "Usar Habilidade"
-            ]
-          },
+          "dialogo": null,
           "avisos": []
         }
       ],

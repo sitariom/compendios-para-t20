@@ -2,62 +2,61 @@
   "material_id": "DB-0226",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": null,
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.7.8",
+    "confirmedDialog": false,
+    "versionAfter": "2.7.11",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.8",
+    "moduleVersion": "2.7.11",
     "packsCount": 141,
     "packFoldersCount": 40
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-06T01:17:50.677Z",
-  "pregame_errors": [],
-  "console_errors": [
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T01:38:02.864Z",
+  "pregame_errors": [
     {
-      "text": "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\". ",
-      "location": "https://lipesrpg.com.br/scripts/foundry.mjs"
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
     },
     {
-      "text": "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\". ",
-      "location": "https://lipesrpg.com.br/scripts/foundry.mjs"
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
     },
     {
-      "text": "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\". ",
-      "location": "https://lipesrpg.com.br/scripts/foundry.mjs"
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
     }
   ],
+  "console_errors": [],
   "page_errors": [],
   "network_errors": [],
-  "ui_errors": [
-    "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\".",
-    "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\".",
-    "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\"."
-  ],
+  "ui_errors": [],
   "biography_summary": {
     "atores_verificados": 3,
-    "atores_aprovados": 0,
-    "atores_reprovados": 3,
-    "falhas": [
-      {
-        "nome": "Espectro do Pesadelo",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      },
-      {
-        "nome": "Tyrant",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      },
-      {
-        "nome": "Come-Sonhos",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      }
-    ]
+    "atores_aprovados": 3,
+    "atores_reprovados": 0,
+    "falhas": []
   },
   "modo": "deep",
   "cobertura": {
@@ -72,8 +71,8 @@
       "Item:poder": 3
     },
     "total_amostras": 7,
-    "aprovadas": 1,
-    "reprovadas": 6,
+    "aprovadas": 7,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
@@ -83,7 +82,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0226\\playwright-evidencias\\Actor_7UyOrY1k439sFonD.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -91,10 +90,8 @@
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"Você dormiu em paz demais para ser meu hóspede. Vou levar os seus sonhos e devolver só o cansaço.\"— Espectro do Pesadelo",
@@ -280,7 +277,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0226\\playwright-evidencias\\Actor_AOuINuG6UNmsJTIL.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -288,10 +285,8 @@
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"Não adianta correr. Eu não sinto dor, não sinto pena e não sei parar.\"— Tyrant",
@@ -477,7 +472,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0226\\playwright-evidencias\\Actor_MVyBvkSfAQJKrgjn.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -485,10 +480,8 @@
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"*Nheh-nheh-nheh... sonhe mais fundo, pequeno aventureiro, sua mente é tão doce...*.\"— Come-Sonhos",
@@ -729,7 +722,7 @@
       "tipo": "Item",
       "subtipo": "poder",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0226\\playwright-evidencias\\Item_6YJwN4dJKQ5XORFi.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -783,12 +776,13 @@
       ],
       "efeitos": {
         "total": 1,
-        "ok": false,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
         "detalhes": [
           {
             "nome": "Vulnerabilidade à Luz Solar (Debilitado)",
-            "ok": false,
-            "erro": "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\"."
+            "alternado": false
           }
         ]
       },
@@ -804,7 +798,7 @@
       "tipo": "Item",
       "subtipo": "poder",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0226\\playwright-evidencias\\Item_CaGCcm4sdYIVPPjL.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -858,12 +852,13 @@
       ],
       "efeitos": {
         "total": 1,
-        "ok": false,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
         "detalhes": [
           {
             "nome": "Super Tyrant (Limitador Rompido)",
-            "ok": false,
-            "erro": "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\"."
+            "alternado": false
           }
         ]
       },
@@ -879,7 +874,7 @@
       "tipo": "Item",
       "subtipo": "poder",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0226\\playwright-evidencias\\Item_0SrT5uNvI4uEMkt0.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -933,12 +928,13 @@
       ],
       "efeitos": {
         "total": 1,
-        "ok": false,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
         "detalhes": [
           {
             "nome": "Devorar Sonhos (PV Temporários)",
-            "ok": false,
-            "erro": "You may not update documents in the locked compendium \"compendios-para-t20.db-0226-ameacas\"."
+            "alternado": false
           }
         ]
       },

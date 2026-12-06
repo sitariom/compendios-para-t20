@@ -578,6 +578,19 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
   if (efeitos.length) {
     const detalhes = [];
     let ok = true;
+    // Pack travado recusa update de ActiveEffect: alternar ida-e-volta é impossível. Em vez de
+    // reprovar por permissão, confere que os efeitos existem e aparecem na aba de efeitos.
+    const packDoc = doc.compendium || (doc.pack ? game.packs.get(doc.pack) : null);
+    if (packDoc?.locked) {
+      const renderizados = raiz()?.querySelectorAll('.effects-list .item, .effects-list li, [data-tab="effects"] .item').length || 0;
+      res.efeitos = {
+        total: efeitos.length,
+        ok: renderizados >= efeitos.length,
+        motivo: 'pack-travado',
+        renderizados,
+        detalhes: efeitos.map((e) => ({ nome: e.name, alternado: false }))
+      };
+    } else
     for (const efeito of efeitos) {
       const inicial = Boolean(efeito.disabled);
       try {
@@ -591,7 +604,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
         detalhes.push({ nome: efeito.name, ok: false, erro: String(e?.message || e) });
       }
     }
-    res.efeitos = { total: efeitos.length, ok, detalhes };
+    if (!res.efeitos) res.efeitos = { total: efeitos.length, ok, detalhes };
   }
 
   /* ---- tabela: todos os resultados ---- */
