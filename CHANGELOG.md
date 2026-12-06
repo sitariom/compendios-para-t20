@@ -1,5 +1,31 @@
 # Changelog
 
+## v2.7.9 — 2026-12-05
+
+Dívida de campos do legado **medida e zerada** nos 141 packs publicados (2.848 itens, 2.276
+atores), com dois scripts novos:
+
+- `scripts/audit-legacy-fields.js` — diagnóstico read-only (copia o pack para temporário, sem
+  churn): termo solto no dano, role fora de domínio, raiz de tabela com objetos, raça sem pool.
+- `scripts/fix-legacy-fields.js` — correção em lote com dry-run por padrão.
+
+Corrigidos **155 documentos**:
+
+| Defeito | Antes | Depois |
+|---|---|---|
+| Dano com atributo solto (`for`/`des`) | 66 | 0 |
+| `detalhes.role` fora de `''|solo|lackey|special` | 85 | 0 |
+| Raça com `atributosDinamicos.value` vazio | 5 | 1 (Jotunn, intencional) |
+
+- Dano: a parte vira `padrao` (o `rollDamage` troca por `@for`/`@des`).
+- Role: `padrao`→`''`, `lacaio`→`lackey`, `especial`→`special`; valores de outro sistema
+  (`striker`, `boss`, `bando`, `monstro`, `morto-vivo`, `humanoide`, `espirito`) viram `''` e o
+  original fica em `flags.auditoriaRole.original` — nada se perde.
+- Raças: Naidora e Kender recebem os seis atributos; Vampiro todos menos Constituição; Danim todos
+  menos Força. Jotunn fica sem pool porque a descrição não define escolha de atributos (só a
+  variante Fogo/Gelo/Rocha).
+
+
 ## v2.7.8 — 2026-12-05
 
 O loop de auditoria (`catalogo-runner --blind-audit`) reprovava a Zipana por `MISSING_CANONICAL_FIELD:
