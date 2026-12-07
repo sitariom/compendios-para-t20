@@ -146,12 +146,13 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 ## 7. Métricas de acompanhamento
 
-| Métrica | Hoje | Meta F5 |
+| Métrica | Hoje (2026-12-07, `catalogo/vereditos.md`) | Meta F5 |
 |---|---:|---:|
-| Materiais com cinco vereditos | 0 (parcial) | 195 |
-| Materiais `SEM_CONTEUDO_T20` sem parecer | 72 | 0 |
+| Materiais no escopo com cinco vereditos | **78 de 182** | 182 |
+| Pendência por tipo (`PENDENTE`) | atores 68 · itens 96 · diários 3 · tabelas 92 · macros 100 | 0 |
+| Materiais `SEM_CONTEUDO_T20` sem parecer | **0** (67 com veredito `AUSENTE_NA_FONTE`) | 0 |
 | Artefatos novos (agente) | 1.850 | ~4.500 (estimativa a medir, não a prometer) |
-| Packs declarados × no disco | 243 × 267 | iguais |
+| Packs declarados × no disco | **298 × 298** | iguais |
 | Cobertura de extração mediana | ~90% | ≥ 90% com `EXTRACAO_INSUFICIENTE` zerado |
 
 ---

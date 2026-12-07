@@ -1,0 +1,144 @@
+#!/usr/bin/env node
+/**
+ * Veredito por TIPO de artefato, por material — a régua de "completo" do programa.
+ *
+ * O catálogo conta documentos; ele não diz se a ausência de um tipo é *fonte sem o conteúdo*,
+ * *material de outro sistema* ou *trabalho que ainda não foi feito*. Este script responde isso
+ * para os cinco tipos (atores, itens, diários, tabelas, macros) e grava
+ * `catalogo/vereditos.json` + `catalogo/vereditos.md`.
+ *
+ * Vereditos:
+ *   CRIADO           — existe documento do tipo no compêndio do material (prova: contagem > 0)
+ *   AUSENTE_NA_FONTE — a varredura do PDF cobriu as páginas e não há artigo do tipo
+ *                      (prova: `digest-report.json` com `paginas_t20: 0`, ou `diarios: 0`)
+ *   FORA_DE_ESCOPO   — material de Tormenta RPG 3.5 (decisão D2: escopo é T20 + compatíveis)
+ *   PENDENTE         — falta extrator/processamento do tipo (é a fila real)
+ *
+ * Uso:
+ *   node scripts/vereditos.js            # grava catalogo/vereditos.{json,md}
+ *   node scripts/vereditos.js --check    # falha (exit 1) se ainda houver PENDENTE
+ */
+
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const TIPOS = ['atores', 'itens', 'diarios', 'tabelas', 'macros'];
+const ROTULO_TIPO = { atores: 'Atores', itens: 'Itens', diarios: 'Diários', tabelas: 'Tabelas', macros: 'Macros' };
+
+/**
+ * Veredito de um tipo para um material. Puro: recebe o material do catálogo e o digesto (ou null).
+ *
+ * @param {{contagem?: Record<string, number>, sistema_era?: string}} material
+ * @param {string} tipo um de TIPOS
+ * @param {{paginas_t20?: number, diarios?: number, concluido?: boolean} | null} digest
+ * @returns {{veredito: 'CRIADO'|'AUSENTE_NA_FONTE'|'FORA_DE_ESCOPO'|'PENDENTE', prova: string}}
+ */
+function veredictoDoTipo(material, tipo, digest) {
+  const quantidade = Number((material.contagem || {})[tipo] || 0);
+  if (quantidade > 0) return { veredito: 'CRIADO', prova: `${quantidade} documento(s) no pack` };
+
+  if (material.sistema_era === 'TORMENTA_RPG_3.5') {
+    return { veredito: 'FORA_DE_ESCOPO', prova: 'era Tormenta RPG 3.5 (D2)' };
+  }
+  if (!digest) return { veredito: 'PENDENTE', prova: 'sem digesto nem extrator do tipo' };
+  if (Number(digest.paginas_t20 || 0) === 0) {
+    return { veredito: 'AUSENTE_NA_FONTE', prova: 'digesto: 0 página Tormenta 20' };
+  }
+  if (tipo === 'diarios' && digest.concluido && Number(digest.diarios || 0) === 0) {
+    return { veredito: 'AUSENTE_NA_FONTE', prova: 'digesto: 0 artigo nas páginas T20' };
+  }
+  return { veredito: 'PENDENTE', prova: `sem extrator de ${ROTULO_TIPO[tipo].toLowerCase()}` };
+}
+
+/** Lê o digesto do material, se existir. */
+function lerDigesto(materiaisDir, id) {
+  const arquivo = path.join(materiaisDir, id, 'digest-report.json');
+  if (!fs.existsSync(arquivo)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(arquivo, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+/** Calcula os vereditos dos materiais no escopo (o legado manual fica de fora: não tem PDF). */
+function calcularVereditos(materiais, materiaisDir) {
+  const linhas = [];
+  for (const material of materiais) {
+    if (material.status === 'LEGADO_MANUAL') continue;
+    const digest = lerDigesto(materiaisDir, material.id);
+    const tipos = {};
+    for (const tipo of TIPOS) tipos[tipo] = veredictoDoTipo(material, tipo, digest);
+    linhas.push({
+      id: material.id,
+      titulo: material.titulo,
+      serie: material.serie,
+      edicao: material.edicao ?? null,
+      status: material.status,
+      sistema_era: material.sistema_era || null,
+      digesto: Boolean(digest),
+      tipos,
+      pendentes: TIPOS.filter((t) => tipos[t].veredito === 'PENDENTE').length
+    });
+  }
+  return linhas.sort((a, b) => (a.serie || '').localeCompare(b.serie || '') || (a.edicao || 0) - (b.edicao || 0));
+}
+
+function resumir(linhas) {
+  const porTipo = {};
+  for (const tipo of TIPOS) {
+    porTipo[tipo] = { CRIADO: 0, AUSENTE_NA_FONTE: 0, FORA_DE_ESCOPO: 0, PENDENTE: 0 };
+    for (const l of linhas) porTipo[tipo][l.tipos[tipo].veredito]++;
+  }
+  const completos = linhas.filter((l) => l.pendentes === 0).length;
+  return { materiais: linhas.length, completos, pendentes: linhas.length - completos, porTipo };
+}
+
+function markdown(resumo, linhas) {
+  const md = [
+    '# Vereditos por tipo — acervo T20',
+    '',
+    `Materiais no escopo: **${resumo.materiais}** · com os cinco tipos resolvidos: **${resumo.completos}** · ainda com pendência: **${resumo.pendentes}**`,
+    '',
+    '| tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |',
+    '| --- | ---: | ---: | ---: | ---: |'
+  ];
+  for (const tipo of TIPOS) {
+    const c = resumo.porTipo[tipo];
+    md.push(`| ${ROTULO_TIPO[tipo]} | ${c.CRIADO} | ${c.AUSENTE_NA_FONTE} | ${c.FORA_DE_ESCOPO} | ${c.PENDENTE} |`);
+  }
+  md.push('', '## Materiais com pendência (fila real)', '', '| material | série | ed. | pendentes | tipos pendentes |', '| --- | --- | ---: | --- | --- |');
+  for (const l of linhas.filter((x) => x.pendentes > 0)) {
+    const tipos = TIPOS.filter((t) => l.tipos[t].veredito === 'PENDENTE').join(', ');
+    md.push(`| \`${l.id}\` | ${l.serie || '—'} | ${l.edicao ?? '—'} | ${l.pendentes} | ${tipos} |`);
+  }
+  return md.join('\n') + '\n';
+}
+
+function main() {
+  const catalogo = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/catalogo.json'), 'utf8'));
+  const materiaisDir = path.join(ROOT, 'catalogo/materiais');
+  const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir);
+  const resumo = resumir(linhas);
+
+  fs.writeFileSync(
+    path.join(ROOT, 'catalogo/vereditos.json'),
+    JSON.stringify({ gerado_em: new Date().toISOString(), resumo, materiais: linhas }, null, 1) + '\n'
+  );
+  fs.writeFileSync(path.join(ROOT, 'catalogo/vereditos.md'), markdown(resumo, linhas));
+
+  console.log(`materiais no escopo: ${resumo.materiais} | completos: ${resumo.completos} | pendentes: ${resumo.pendentes}`);
+  for (const tipo of TIPOS) {
+    const c = resumo.porTipo[tipo];
+    console.log(`  ${ROTULO_TIPO[tipo].padEnd(9)} criado=${c.CRIADO} ausente=${c.AUSENTE_NA_FONTE} fora=${c.FORA_DE_ESCOPO} pendente=${c.PENDENTE}`);
+  }
+  if (process.argv.includes('--check') && resumo.pendentes > 0) {
+    console.error(`\n❌ ${resumo.pendentes} material(is) ainda com tipo sem veredito.`);
+    process.exit(1);
+  }
+}
+
+if (require.main === module) main();
+
+module.exports = { veredictoDoTipo, calcularVereditos, resumir, TIPOS };

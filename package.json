@@ -68,7 +68,9 @@
     "test:playwright-biography": "node --test scripts/test-playwright-biography.js",
     "validate:pub:torre-pesadelos": "node scripts/validate-pub-torre-pesadelos.js",
     "test:screen-audit": "node --test scripts/test-screen-audit.js",
-    "test:era": "node --test scripts/test-era-classifier.js"
+    "test:era": "node --test scripts/test-era-classifier.js",
+    "vereditos": "node scripts/vereditos.js",
+    "test:vereditos": "node --test scripts/test-vereditos.js"
   },
   "repository": {
     "type": "git",
