@@ -1,0 +1,347 @@
+#!/usr/bin/env node
+/**
+ * Extrator CONSERVADOR de tabelas de rolagem a partir do texto extraído do PDF.
+ *
+ * Regra de aceitação (nada é inventado):
+ *  1. a página manda rolar um dado — `role 1dN` / `1dN para determinar`;
+ *  2. existem entradas numeradas `1)`, `2)`, … contíguas de 1 a N;
+ *  3. **N é igual à face do dado** (`1d4` com 4 entradas). Se não bater, não entra.
+ *
+ * Sem essas três provas o material continua `PENDENTE` no veredito — a fila é honesta.
+ *
+ * Uso:
+ *   node scripts/extrair-tabelas.js --material DB-0230
+ *   node scripts/extrair-tabelas.js --all-pendentes --apply [--limite N]
+ */
+
+const fs = require('fs');
+const path = require('path');
+const zlib = require('zlib');
+const { ClassicLevel } = require('classic-level');
+const { generateId } = require('./create-entry');
+const { resolveTargetPack } = require('./catalogo-init');
+
+const ROOT = path.resolve(__dirname, '..');
+const MATERIAIS_DIR = path.join(ROOT, 'catalogo/materiais');
+const MODULE_PATH = path.join(ROOT, 'module.json');
+
+/** Lê a extração do material: layout (preferido), comprimida ou plana. */
+function lerExtracao(materialId) {
+  const dir = path.join(MATERIAIS_DIR, materialId);
+  const layout = path.join(dir, 'extracao-layout.json.gz');
+  const gz = path.join(dir, 'extracao.json.gz');
+  const plano = path.join(dir, 'extracao.json');
+  const comoPaginas = (dados) =>
+    (dados.paginas || []).map((pg) => ({
+      pagina: pg.pagina,
+      texto: pg.texto_layout || pg.texto || ''
+    }));
+  if (fs.existsSync(layout)) return comoPaginas(JSON.parse(zlib.gunzipSync(fs.readFileSync(layout)).toString('utf8')));
+  if (fs.existsSync(gz)) return comoPaginas(JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')));
+  if (fs.existsSync(plano)) {
+    const dados = JSON.parse(fs.readFileSync(plano, 'utf8'));
+    if (Array.isArray(dados.paginas) && dados.paginas.length) return comoPaginas(dados);
+  }
+  return null;
+}
+
+const RE_ENTRADA = /^(\d{1,2})\)\s*(.+)$/;
+const RE_ROLAGEM = /rol(?:e|em)\s*1d(\d+)|1d(\d+)\s*(?:para|na tabela)/i;
+const RE_PARADA = /^(for|des|con|int|sab|car)\s*[−–-]?\d|^(per[ií]cias|equipamento|tesouro|magias|iniciativa|defesa|pontos de vida|deslocamento|corpo a corpo|nd)\b/i;
+const RE_TITULO = /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9][A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\s'’\-–:,.!?]{5,}$/;
+
+/** Junta o texto de uma entrada até a próxima entrada/cabeçalho. */
+function textoDaEntrada(linhas, inicio) {
+  const partes = [linhas[inicio].replace(RE_ENTRADA, '$2').trim()];
+  for (let i = inicio + 1; i < linhas.length; i++) {
+    const l = linhas[i].trim();
+    if (!l) break;
+    if (RE_ENTRADA.test(l)) break;
+    if (RE_TITULO.test(l)) break;
+    if (RE_PARADA.test(l)) break;
+    partes.push(l);
+    if (partes.join(' ').length > 1200) break;
+  }
+  return partes.join(' ').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Detecta tabelas prováveis numa página.
+ * @param {{pagina: number, texto: string}} pg
+ * @returns {Array<{nome: string, formula: string, itens: Array<{range:[number,number], texto:string}>, pagina: number}>}
+ */
+function detectarTabelasNaPagina(pg) {
+  const texto = String(pg.texto || '');
+  const m = RE_ROLAGEM.exec(texto);
+  if (!m) return [];
+  const face = Number(m[1] || m[2]);
+  if (!Number.isInteger(face) || face < 2) return [];
+
+  const linhas = texto.split(/\r?\n/);
+  const indices = [];
+  for (let i = 0; i < linhas.length; i++) if (RE_ENTRADA.test(linhas[i].trim())) indices.push(i);
+  if (indices.length < 2) return [];
+
+  // A instrução de rolagem tem de estar colada na lista (até 4 linhas antes da entrada 1).
+  // Sem isso, uma página com `role 1d4` numa caixa e uma lista numerada de outra matéria vira
+  // "tabela" — foi o caso da DB #196 p. 68 (Granada de Chamas com 3d6+8).
+  const linhaRolagem = linhas.findIndex((l) => RE_ROLAGEM.test(l));
+  if (linhaRolagem < 0) return [];
+  if (indices[0] <= linhaRolagem || indices[0] - linhaRolagem > 4) return [];
+
+  // Só a primeira sequência contígua 1..N da página (tabelas vizinhas viram outra página/entrada).
+  const itens = [];
+  const inicio = indices[0];
+  for (const idx of indices) {
+    const numero = Number(RE_ENTRADA.exec(linhas[idx].trim())[1]);
+    if (numero !== itens.length + 1) break;
+    const corpo = textoDaEntrada(linhas, idx);
+    if (corpo.length < 10) {
+      itens.length = 0;
+      break;
+    }
+    itens.push({ range: [numero, numero], texto: corpo });
+  }
+  if (itens.length !== face) return [];
+
+  let nome = null;
+  for (let i = inicio - 1; i >= 0 && i >= inicio - 15; i--) {
+    const l = linhas[i].trim();
+    if (RE_TITULO.test(l) && l.length >= 6) {
+      nome = l.replace(/\s{2,}/g, ' ').trim();
+      break;
+    }
+  }
+  return [{ nome, formula: `1d${face}`, itens, pagina: pg.pagina, textoPagina: texto }];
+}
+
+/** Nome legível quando o PDF imprime o cabeçalho com letras espaçadas ("NA TUREZA DO PESADELO").
+ *
+ * Só junta duas partes quando a junção existe de fato no texto da página (`natureza` no corpo do
+ * artigo) — evita transformar "DO PESADELO" em "DOPESADELO".
+ */
+function normalizarNome(nome, material, pagina, textoPagina = '') {
+  if (!nome) return `Tabela — ${material.titulo}, p. ${pagina}`;
+  const tokens = nome.replace(/\s+/g, ' ').trim().split(' ');
+  const juntos = [];
+  for (const token of tokens) {
+    const anterior = juntos[juntos.length - 1];
+    const podeJuntar =
+      anterior &&
+      /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{1,2}$/.test(anterior) &&
+      /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{3,}$/.test(token) &&
+      new RegExp(`\\b${(anterior + token).toLowerCase()}\\b`, 'i').test(textoPagina);
+    if (podeJuntar) juntos[juntos.length - 1] = anterior + token;
+    else juntos.push(token);
+  }
+  const compacto = juntos.join(' ');
+  return compacto
+    .toLowerCase()
+    .replace(/(^|\s)([a-záéíóúâêôãõç])/g, (_, pre, c) => pre + c.toUpperCase());
+}
+
+function docTabela(material, tabela, indice) {
+  const id = generateId();
+  const nome = normalizarNome(tabela.nome, material, tabela.pagina, tabela.textoPagina);
+  const results = tabela.itens.map((item) => generateId());
+  const doc = {
+    _id: id,
+    name: `${nome} (${material.titulo})`,
+    img: 'icons/svg/d20-grey.svg',
+    description: `<p>Tabela de rolagem transcrita de <em>${material.titulo}</em>, p. ${tabela.pagina}. Role ${tabela.formula}.</p>`,
+    results,
+    formula: tabela.formula,
+    replacement: true,
+    displayRoll: true,
+    folder: null,
+    sort: 100000 + indice * 1000,
+    ownership: { default: 0 },
+    flags: { tormenta20: { source: material.titulo }, compendios: { gerado_por: 'extrair-tabelas', pagina: tabela.pagina } },
+    _stats: {
+      coreVersion: '13.351',
+      systemId: 'tormenta20',
+      systemVersion: '1.5.015',
+      createdTime: Date.now(),
+      modifiedTime: Date.now(),
+      lastModifiedBy: null
+    }
+  };
+  const subdocs = tabela.itens.map((item, i) => [
+    `!tables.results!${id}.${results[i]}`,
+    { _id: results[i], type: 'text', text: item.texto, img: 'icons/svg/d20-grey.svg', weight: 1, range: item.range, drawn: false }
+  ]);
+  return { key: `!tables!${id}`, doc, subdocs };
+}
+
+function destinoDoMaterial(material, mod) {
+  const packName = resolveTargetPack(material.id, 'RollTable');
+  if (material.id.startsWith('DB-')) {
+    const edicao = Number(material.edicao || material.id.replace('DB-', ''));
+    return { packName, packPath: `packs/revistas/dragao-brasil/edicao-${edicao}/${packName}`, folderRaiz: 'Dragão Brasil', folderNome: `Edição ${edicao}` };
+  }
+  if (material.id.startsWith('RT20-')) {
+    const edicao = Number(material.id.replace('RT20-', ''));
+    return { packName, packPath: `packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-${edicao}/${packName}`, folderRaiz: 'Revista Tormenta 20', folderNome: `Edição ${edicao}` };
+  }
+  // Publicação: herda o diretório e a pasta do pack irmão do mesmo material (convenção do módulo).
+  const prefixo = packName.replace(/-tabelas$/, '');
+  const irmao = ((mod && mod.packs) || []).find((pk) => pk.name.startsWith(prefixo + '-'));
+  const dir = irmao ? path.posix.dirname(irmao.path) : `packs/livros/${material.id.toLowerCase()}`;
+  let folderRaiz = material.serie || 'Publicações';
+  let folderNome = material.titulo;
+  for (const raiz of (mod && mod.packFolders) || []) {
+    const sub = (raiz.folders || []).find((f) => irmao && (f.packs || []).includes(irmao.name));
+    if (sub) { folderRaiz = raiz.name; folderNome = sub.name; break; }
+    if (irmao && (raiz.packs || []).includes(irmao.name)) { folderRaiz = raiz.name; break; }
+  }
+  return { packName, packPath: `${dir}/${packName}`, folderRaiz, folderNome };
+}
+
+/**
+ * Decide se o pack pode receber as tabelas. Pack com tabela de autoria manual fica intocado;
+ * pack gerado por este script é limpo e regravado (idempotência com texto corrigido).
+ */
+async function prepararPack(packPath, aplicar) {
+  const abs = path.join(ROOT, packPath);
+  if (!fs.existsSync(abs)) return { podeEscrever: true, existente: false };
+  const db = new ClassicLevel(abs, { valueEncoding: 'json' });
+  await db.open();
+  try {
+    const tabelas = [];
+    for await (const [k, v] of db.iterator()) if (String(k).startsWith('!tables!')) tabelas.push(v);
+    if (!tabelas.length) return { podeEscrever: true, existente: true };
+    const todasGeradas = tabelas.every(
+      (t) => t.flags && t.flags.compendios && t.flags.compendios.gerado_por === 'extrair-tabelas'
+    );
+    if (!todasGeradas) return { podeEscrever: false, motivo: 'pack tem tabela de autoria manual' };
+    if (aplicar) {
+      const ids = new Set(tabelas.map((t) => t._id));
+      const apagar = [];
+      for await (const [k] of db.iterator()) {
+        const chave = String(k);
+        if (chave.startsWith('!tables!') && ids.has(chave.split('!').pop())) apagar.push(chave);
+        else if (chave.startsWith('!tables.results!') && ids.has(chave.split('!')[2].split('.')[0])) apagar.push(chave);
+      }
+      for (const chave of apagar) await db.del(chave);
+    }
+    return { podeEscrever: true, existente: true, regenerado: true };
+  } finally {
+    await db.close();
+  }
+}
+
+async function gravar(material, destino, tabelas) {
+  const abs = path.join(ROOT, destino.packPath);
+  fs.mkdirSync(abs, { recursive: true });
+  const db = new ClassicLevel(abs, { valueEncoding: 'json' });
+  await db.open();
+  try {
+    const docs = tabelas.map((t, i) => docTabela(material, t, i));
+    for (const d of docs) {
+      await db.put(d.key, d.doc);
+      for (const [k, v] of d.subdocs) await db.put(k, v);
+    }
+    return docs;
+  } finally {
+    await db.close();
+  }
+}
+
+function registrarPack(mod, destino, material) {
+  let mudou = false;
+  if (!mod.packs.some((p) => p.name === destino.packName)) {
+    mod.packs.push({
+      name: destino.packName,
+      label: `Tabelas (${material.id})`,
+      path: destino.packPath,
+      type: 'RollTable',
+      system: 'tormenta20'
+    });
+    mod.packs.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+    mudou = true;
+  }
+  // Pasta do módulo (mesma estrutura de `registrarPack` do digest-runner): root = série,
+  // subpasta = publicação/edição.
+  mod.packFolders = mod.packFolders || [];
+  let raiz = mod.packFolders.find((f) => f.name === destino.folderRaiz);
+  if (!raiz) {
+    raiz = { name: destino.folderRaiz, sorting: 'a', packs: [], folders: [] };
+    mod.packFolders.push(raiz);
+    mudou = true;
+  }
+  raiz.folders = raiz.folders || [];
+  let pasta = raiz.folders.find((f) => f.name === destino.folderNome);
+  if (!pasta) {
+    pasta = { name: destino.folderNome, sorting: 'm', packs: [] };
+    raiz.folders.push(pasta);
+    mudou = true;
+  }
+  if (!pasta.packs.includes(destino.packName)) {
+    pasta.packs.push(destino.packName);
+    mudou = true;
+  }
+  return mudou;
+}
+
+async function main() {
+  const argv = process.argv;
+  const aplicar = argv.includes('--apply');
+  const materialArg = argv.indexOf('--material') > -1 ? argv[argv.indexOf('--material') + 1] : null;
+  const limite = argv.indexOf('--limite') > -1 ? Number(argv[argv.indexOf('--limite') + 1]) : Infinity;
+
+  const catalogo = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/catalogo.json'), 'utf8'));
+  const vereditos = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/vereditos.json'), 'utf8'));
+
+  let alvos;
+  if (materialArg) {
+    const m = catalogo.materiais[materialArg];
+    if (!m) throw new Error(`material ${materialArg} não está no catálogo`);
+    alvos = [m];
+  } else {
+    alvos = vereditos.materiais
+      .filter((v) => v.tipos.tabelas.veredito === 'PENDENTE')
+      .map((v) => catalogo.materiais[v.id])
+      .filter(Boolean)
+      .slice(0, limite);
+  }
+
+  let totalTabelas = 0;
+  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
+  let modMudou = false;
+
+  for (const material of alvos) {
+    const paginas = lerExtracao(material.id);
+    if (!paginas) {
+      console.log(`⚠️  ${material.id}: sem extração em disco`);
+      continue;
+    }
+    const destino = destinoDoMaterial(material, mod);
+    const estado = await prepararPack(destino.packPath, aplicar);
+    if (!estado.podeEscrever) {
+      console.log(`⏭️  ${material.id}: ${estado.motivo} — intocado`);
+      continue;
+    }
+    const tabelas = paginas.flatMap((pg) => detectarTabelasNaPagina(pg));
+    if (!tabelas.length) continue;
+    totalTabelas += tabelas.length;
+    if (!aplicar) {
+      console.log(`[dry-run] ${material.id}: ${tabelas.length} tabela(s) — ${tabelas.map((t) => t.nome || '?' + t.formula).join(' | ')}`);
+      continue;
+    }
+    await gravar(material, destino, tabelas);
+    if (registrarPack(mod, destino, material)) modMudou = true;
+    console.log(`✅ ${material.id}: ${tabelas.length} tabela(s) em ${destino.packPath}`);
+  }
+
+  if (aplicar && modMudou) fs.writeFileSync(MODULE_PATH, JSON.stringify(mod, null, 2) + '\n', 'utf8');
+  console.log(`\ntabelas detectadas: ${totalTabelas}${aplicar ? ' (gravadas)' : ' [dry-run]'}`);
+}
+
+if (require.main === module) {
+  main().catch((erro) => {
+    console.error('❌ extrair-tabelas:', erro.message);
+    process.exit(1);
+  });
+}
+
+module.exports = { detectarTabelasNaPagina, normalizarNome, destinoDoMaterial, lerExtracao };

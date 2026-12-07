@@ -222,6 +222,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0196-tabelas",
+      "label": "Tabelas (DB-0196)",
+      "path": "packs/revistas/dragao-brasil/edicao-196/db-0196-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0198-diarios",
       "label": "Diários (DB-0198)",
       "path": "packs/revistas/dragao-brasil/edicao-198/db-0198-diarios",
@@ -240,6 +247,13 @@
       "label": "Diários (DB-0200)",
       "path": "packs/revistas/dragao-brasil/edicao-200/db-0200-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0200-tabelas",
+      "label": "Tabelas (DB-0200)",
+      "path": "packs/revistas/dragao-brasil/edicao-200/db-0200-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1034,10 +1048,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ameacas-art-tabelas",
+      "label": "Tabelas (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-atlas-art-diarios",
       "label": "Diários (PUB-ATLAS-DE-ARTON)",
       "path": "packs/livros/pub-atlas-de-arton/pub-atlas-art-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-tabelas",
+      "label": "Tabelas (PUB-ATLAS-DE-ARTON)",
+      "path": "packs/livros/pub-atlas-de-arton/pub-atlas-art-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1087,6 +1115,13 @@
       "label": "Diários (PUB-DEUSES-DE-ARTON)",
       "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-tabelas",
+      "label": "Tabelas (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1223,10 +1258,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-guerra-art-tabelas",
+      "label": "Tabelas (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-guia-npcs-diarios",
       "label": "Diários (PUB-GUIA-DE-NPCS)",
       "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-tabelas",
+      "label": "Tabelas (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1269,6 +1318,13 @@
       "label": "Diários (PUB-SO-AVENTURAS-T20)",
       "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-so-av-tabelas",
+      "label": "Tabelas (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1783,6 +1839,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "rt20-025-tabelas",
+      "label": "Tabelas (RT20-025)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-25/rt20-025-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "rt20-026-ameacas",
       "label": "Ameaças (RT20-026)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas",
@@ -2289,7 +2352,8 @@
           "name": "Edição 196",
           "sorting": "m",
           "packs": [
-            "db-0196-diarios"
+            "db-0196-diarios",
+            "db-0196-tabelas"
           ]
         },
         {
@@ -2310,7 +2374,8 @@
           "name": "Edição 200",
           "sorting": "m",
           "packs": [
-            "db-0200-diarios"
+            "db-0200-diarios",
+            "db-0200-tabelas"
           ]
         },
         {
@@ -2582,14 +2647,16 @@
           "name": "Ameaças de Arton",
           "sorting": "m",
           "packs": [
-            "pub-ameacas-art-diarios"
+            "pub-ameacas-art-diarios",
+            "pub-ameacas-art-tabelas"
           ]
         },
         {
           "name": "Atlas de Arton",
           "sorting": "m",
           "packs": [
-            "pub-atlas-art-diarios"
+            "pub-atlas-art-diarios",
+            "pub-atlas-art-tabelas"
           ]
         },
         {
@@ -2620,7 +2687,8 @@
           "name": "Deuses de Arton",
           "sorting": "m",
           "packs": [
-            "pub-deuses-art-diarios"
+            "pub-deuses-art-diarios",
+            "pub-deuses-art-tabelas"
           ]
         },
         {
@@ -2663,7 +2731,8 @@
           "name": "Guerra Artoniana",
           "sorting": "m",
           "packs": [
-            "pub-guerra-art-diarios"
+            "pub-guerra-art-diarios",
+            "pub-guerra-art-tabelas"
           ]
         },
         {
@@ -2677,7 +2746,8 @@
           "name": "Guia de NPCs",
           "sorting": "m",
           "packs": [
-            "pub-guia-npcs-diarios"
+            "pub-guia-npcs-diarios",
+            "pub-guia-npcs-tabelas"
           ]
         },
         {
@@ -2691,7 +2761,8 @@
           "name": "Só Aventuras T20",
           "sorting": "m",
           "packs": [
-            "pub-so-av-diarios"
+            "pub-so-av-diarios",
+            "pub-so-av-tabelas"
           ]
         },
         {
@@ -2926,6 +2997,13 @@
           "sorting": "m",
           "packs": [
             "rt20-009-diarios"
+          ]
+        },
+        {
+          "name": "Edição 25",
+          "sorting": "m",
+          "packs": [
+            "rt20-025-tabelas"
           ]
         }
       ]

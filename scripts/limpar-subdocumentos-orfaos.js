@@ -24,35 +24,30 @@ const { ClassicLevel } = require('classic-level');
 
 const ROOT = path.resolve(__dirname, '..');
 
-/** Lista os packs LevelDB do repositório (topo de packs/ + packs/legado/<material>/<pack>). */
+/** Lista os packs LevelDB do repositório a partir do `module.json` (fonte autoritativa).
+ *
+ * A varredura de diretório só alcançava o nível de `packs/` e por isso ignorava
+ * `packs/revistas/...`, `packs/livros/...` e `packs/publicacoes/...` — foi onde ficaram os 4
+ * resultados órfãos de `db-0196-tabelas`.
+ */
 function listarPacks() {
-  const packs = [];
-  const base = path.join(ROOT, 'packs');
-  for (const entrada of fs.readdirSync(base, { withFileTypes: true })) {
-    if (!entrada.isDirectory()) continue;
-    const caminho = path.join(base, entrada.name);
-    if (entrada.name === 'legado') {
-      for (const material of fs.readdirSync(caminho)) {
-        const dirMaterial = path.join(caminho, material);
-        if (!fs.statSync(dirMaterial).isDirectory()) continue;
-        for (const pack of fs.readdirSync(dirMaterial)) {
-          const dirPack = path.join(dirMaterial, pack);
-          if (fs.existsSync(path.join(dirPack, 'CURRENT'))) packs.push(dirPack);
-        }
-      }
-      continue;
-    }
-    if (fs.existsSync(path.join(caminho, 'CURRENT'))) packs.push(caminho);
+  const mod = JSON.parse(fs.readFileSync(path.join(ROOT, 'module.json'), 'utf8'));
+  const packs = new Set();
+  for (const def of mod.packs || []) {
+    const abs = path.join(ROOT, def.path || '');
+    if (fs.existsSync(path.join(abs, 'CURRENT'))) packs.add(abs);
   }
-  return packs;
+  return [...packs];
 }
 
 /** A chave é embutida? Devolve o id do documento pai, ou null. */
 function paiDaChave(chave) {
   const [cabeca, resto] = String(chave).slice(1).split('!');
   if (!resto) return null;
-  if (cabeca === 'actors' || cabeca === 'items') return null;
-  if (cabeca.startsWith('actors.') || cabeca.startsWith('items.')) return resto.split('.')[0];
+  if (cabeca === 'actors' || cabeca === 'items' || cabeca === 'tables') return null;
+  if (cabeca.startsWith('actors.') || cabeca.startsWith('items.') || cabeca === 'tables.results') {
+    return resto.split('.')[0];
+  }
   return null;
 }
 
@@ -73,7 +68,7 @@ async function main() {
       for await (const [chave] of db.iterator()) {
         if (!paiDaChave(chave)) {
           const [cabeca, resto] = String(chave).slice(1).split('!');
-          if (cabeca === 'actors' || cabeca === 'items') principais.add(resto);
+          if (cabeca === 'actors' || cabeca === 'items' || cabeca === 'tables') principais.add(resto);
         }
       }
       for await (const [chave] of db.iterator()) {

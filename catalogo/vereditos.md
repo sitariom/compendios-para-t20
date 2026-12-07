@@ -7,7 +7,7 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **78** · ainda c
 | Atores | 47 | 63 | 4 | 68 |
 | Itens | 19 | 63 | 4 | 96 |
 | Diários | 112 | 63 | 4 | 3 |
-| Tabelas | 23 | 63 | 4 | 92 |
+| Tabelas | 32 | 63 | 4 | 83 |
 | Macros | 15 | 63 | 4 | 100 |
 
 ## Materiais com pendência (fila real)
@@ -41,10 +41,10 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **78** · ainda c
 | `DB-0187` | Dragão Brasil | 187 | 4 | atores, itens, tabelas, macros |
 | `DB-0188` | Dragão Brasil | 188 | 4 | atores, itens, tabelas, macros |
 | `DB-0191` | Dragão Brasil | 191 | 4 | atores, itens, tabelas, macros |
-| `DB-0196` | Dragão Brasil | 196 | 4 | atores, itens, tabelas, macros |
+| `DB-0196` | Dragão Brasil | 196 | 3 | atores, itens, macros |
 | `DB-0198` | Dragão Brasil | 198 | 4 | atores, itens, tabelas, macros |
 | `DB-0199` | Dragão Brasil | 199 | 4 | atores, itens, tabelas, macros |
-| `DB-0200` | Dragão Brasil | 200 | 4 | atores, itens, tabelas, macros |
+| `DB-0200` | Dragão Brasil | 200 | 3 | atores, itens, macros |
 | `DB-0201` | Dragão Brasil | 201 | 4 | atores, itens, tabelas, macros |
 | `DB-0202` | Dragão Brasil | 202 | 4 | atores, itens, tabelas, macros |
 | `DB-0204` | Dragão Brasil | 204 | 4 | atores, itens, tabelas, macros |
@@ -96,25 +96,25 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **78** · ainda c
 | `RT20-020` | Revista Tormenta 20 | 20 | 3 | itens, tabelas, macros |
 | `RT20-021` | Revista Tormenta 20 | 21 | 1 | itens |
 | `RT20-023` | Revista Tormenta 20 | 23 | 1 | itens |
-| `RT20-025` | Revista Tormenta 20 | 25 | 4 | itens, diarios, tabelas, macros |
+| `RT20-025` | Revista Tormenta 20 | 25 | 3 | itens, diarios, macros |
 | `RT20-033` | Revista Tormenta 20 | 33 | 1 | itens |
 | `PUB-A-LIBERTACAO-DE-VALKARIA` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
-| `PUB-AMEACAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
-| `PUB-ATLAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
+| `PUB-AMEACAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, macros |
+| `PUB-ATLAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, macros |
 | `PUB-BESTIARIO-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
 | `PUB-COLECAO-ARTON-ENCARTES` | Tormenta 20 — Livros & Aventuras | — | 1 | macros |
 | `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
-| `PUB-DEUSES-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
+| `PUB-DEUSES-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, macros |
 | `PUB-DUELO-DE-DRAGOES` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
 | `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, macros |
 | `PUB-FAQ-123` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas |
 | `PUB-FIM-DOS-TEMPOS-1` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
 | `PUB-FIM-DOS-TEMPOS-2` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
 | `PUB-FULLGOR-DOS-DEUSES` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
-| `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
+| `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, macros |
 | `PUB-GUIA-DE-DEUSES-MENORES` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
-| `PUB-GUIA-DE-NPCS` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
+| `PUB-GUIA-DE-NPCS` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, macros |
 | `PUB-HEROIS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
 | `PUB-LIVRO-BASICO` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
-| `PUB-SO-AVENTURAS-T20` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |
+| `PUB-SO-AVENTURAS-T20` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, macros |
 | `PUB-UMA-VISITA-A-VECTORA` | Tormenta 20 — Livros & Aventuras | — | 4 | atores, itens, tabelas, macros |

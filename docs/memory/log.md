@@ -468,3 +468,32 @@ cabeçalho legível o diário fica com a faixa de páginas.
 todas custou 5 edições sem diário. (2) `> 2×` com igualdade exata é armadilha de limiar: 16 vs 8 é
 "duas vezes", não "mais que duas vezes". (3) Init que reconstrói o catálogo a partir de packs
 precisa conhecer **todo** layout de pack — a reorganização da F0 cegou o init para o legado.
+
+## 2026-12-07 (8) — Extrator de tabela com prova de rolagem
+
+**O que.** `scripts/extrair-tabelas.js`: 13 tabelas de rolagem extraídas e gravadas em 9 packs
+(DB #196 e #200, RT20 #25, Ameaças de Arton 3, Atlas, Deuses, Guerra Artoniana, Guia de NPCs 1,
+Só Aventuras 3), 76 resultados. `catalogo:init` fechou 250 materiais / 7.478 artefatos; vereditos
+de tabela: criado 23 → 32, pendente 92 → 83.
+
+**Como decide.** Só aceita com três provas juntas: instrução explícita de rolagem (`role 1dN`),
+entradas numeradas contíguas de 1 a N e **N igual à face do dado**. A instrução tem de estar até 4
+linhas antes da entrada 1 — sem isso, `role 1d4` de uma caixa e uma lista numerada de outra matéria
+na mesma página viravam "tabela". Texto da entrada para na linha de ficha (`For 0, Des 4…`,
+`Perícias`, `Tesouro`, `ND`), que antes vazava para dentro do resultado.
+
+**Defeitos corrigidos no caminho.**
+1. `limpar-subdocumentos-orfaos.js` listava packs varrendo só o nível de `packs/` e por isso
+   **nunca olhava `packs/revistas`, `packs/livros` e `packs/publicacoes`**. Agora lê os paths do
+   `module.json`. Removeu 76 resultados órfãos das minhas próprias reexecuções.
+2. A limpeza passou a entender `!tables.results!<tabela>.<resultado>` (antes só `actors.*`/`items.*`).
+
+**Evidência.** `npm run audit` 429 (inalterado: 418 avisos de imagem + 11 IDs antigos);
+`test:tabelas` 5/5 (aceita tabela provada, recusa lista sem rolagem, recusa face que não bate,
+recusa ordem quebrada, normaliza cabeçalho com letras espaçadas); `test:era` 6/6; `test:vereditos` 6/6.
+Conferido no pack: 13 tabelas geradas, 76 resultados, zero resultado órfão.
+
+**Learned.** (1) "Tabela" em PDF não é só texto alinhado: a prova mais forte é a própria instrução
+de rolagem casando com o número de entradas. (2) Ferramenta de limpeza que varre diretório precisa
+ser confrontada com a fonte autoritativa (`module.json`), senão fica cega para metade da árvore.
+(3) `\b` dentro de template literal é backspace — regex montada como string tem de usar `\b`.

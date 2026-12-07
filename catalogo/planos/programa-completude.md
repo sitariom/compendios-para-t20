@@ -74,10 +74,10 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 | Estágio | Ferramenta hoje | Lacuna |
 |---|---|---|
-| registrar | `scripts/catalogo-init.js` (4 fontes, hash SHA-256) | não preserva material sem digesto; reparo manual (`reparar-materiais-rt20.js`) |
+| registrar | `scripts/catalogo-init.js` (4 fontes, hash SHA-256) | reparo manual pontual (`reparar-materiais-rt20.js`) |
 | extrair | `scripts/extract-layout.py` (ordem de leitura por coordenadas) | — |
 | digerir | `scripts/digest-runner.js` (verbatim + gate de era por capítulo) | era por *série* para RT20 |
-| autorar | 41 scripts `inject-*.js` (um por material) | **sem extrator de item, tabela e macro** — é o gargalo real |
+| autorar | 41 `inject-*.js` + `scripts/extrair-tabelas.js` (tabela com prova de rolagem) | **sem extrator de item e macro** — é o gargalo real |
 | validar | `audit.js`, `validate-spec-conformance.js`, `validate-foundry-playwright.js`, `audit-fichas-lote.js` | gate profundo cobra rodapé/token do legado (não se aplica) |
 | publicar | `build-module-zip.ps1`, release GitHub, update no mundo de teste | — |
 
@@ -149,9 +149,9 @@ registrar → extrair → digerir → autorar → validar → publicar
 | Métrica | Hoje (2026-12-07, `catalogo/vereditos.md`) | Meta F5 |
 |---|---:|---:|
 | Materiais no escopo com cinco vereditos | **78 de 182** | 182 |
-| Pendência por tipo (`PENDENTE`) | atores 68 · itens 96 · diários 3 · tabelas 92 · macros 100 | 0 |
+| Pendência por tipo (`PENDENTE`) | atores 68 · itens 96 · diários 3 · tabelas **83** · macros 100 | 0 |
 | Materiais `SEM_CONTEUDO_T20` sem parecer | **0** (67 com veredito `AUSENTE_NA_FONTE`) | 0 |
-| Artefatos novos (agente) | 1.850 | ~4.500 (estimativa a medir, não a prometer) |
+| Artefatos novos (agente) | **1.877** | ~4.500 (estimativa a medir, não a prometer) |
 | Packs declarados × no disco | **298 × 298** | iguais |
 | Cobertura de extração mediana | ~90% | ≥ 90% com `EXTRACAO_INSUFICIENTE` zerado |
 

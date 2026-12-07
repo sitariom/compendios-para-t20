@@ -70,7 +70,9 @@
     "test:screen-audit": "node --test scripts/test-screen-audit.js",
     "test:era": "node --test scripts/test-era-classifier.js",
     "vereditos": "node scripts/vereditos.js",
-    "test:vereditos": "node --test scripts/test-vereditos.js"
+    "test:vereditos": "node --test scripts/test-vereditos.js",
+    "extrair:tabelas": "node scripts/extrair-tabelas.js",
+    "test:tabelas": "node --test scripts/test-extrair-tabelas.js"
   },
   "repository": {
     "type": "git",
