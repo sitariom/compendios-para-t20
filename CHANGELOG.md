@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.7.20 — 2026-12-07
+
+- **Duelo de Dragões organizado por edição**: 179 atores que estavam todos na pasta
+  "Duelo de Dragões" do pack `Ameacas_T20` foram distribuídos para 20 packs
+  `rt20-00N-ameacas`, um por edição da Revista Tormenta 20, com material `RT20-001..020`
+  no catálogo.
+- **Critério**: a edição vem da página do PDF em que o nome do ator aparece com "Pontos de
+  Vida" e o PV impresso bate com o do ator. Dragão reimpresso fica na primeira aparição e
+  guarda todas as edições em `flags.compendios.edicoes_duelo`.
+- **12 atores** ficaram na origem por não terem edição comprovada (nome só em prosa).
+
+
 ## v2.7.19 — 2026-12-07
 
 - **Auditoria de fidelidade de fichas**: `scripts/audit-fichas-lote.js` cruzou 523 fichas
