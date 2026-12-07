@@ -1,0 +1,716 @@
+{
+  "material_id": "RT20-020",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.7.20",
+    "confirmedDialog": false,
+    "versionAfter": "2.7.20",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.21",
+    "packsCount": 243,
+    "packFoldersCount": 129
+  },
+  "status": "REPROVADO",
+  "executado_em": "2026-12-07T16:28:38.826Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/claw.svg"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/claw.svg"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    }
+  ],
+  "console_errors": [
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    }
+  ],
+  "page_errors": [],
+  "network_errors": [
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
+    }
+  ],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 3,
+    "atores_aprovados": 0,
+    "atores_reprovados": 3,
+    "falhas": [
+      {
+        "nome": "Beluhga, a Dragoa-Rainha do Gelo",
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ]
+      },
+      {
+        "nome": "Beluhga, a Voz de Kallyadranoch",
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ]
+      },
+      {
+        "nome": "Edauros",
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ]
+      }
+    ]
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:npc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:npc": 3
+    },
+    "total_amostras": 3,
+    "aprovadas": 0,
+    "reprovadas": 3,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "actor:legado-duelo-de-dragoes:ithehvYS7Mq0zYYV",
+      "nome": "Beluhga, a Dragoa-Rainha do Gelo",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_ithehvYS7Mq0zYYV.png",
+      "ok": false,
+      "brokenImgs": [
+        "icons/svg/dragon.svg"
+      ],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": false,
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O inverno não é uma punição, é o abraço gélido da perfeição silenciando o caos febril dos vivos. Submetam-se à tempestade ou estilhacem-se.\"— Beluhga, a Dragoa-Rainha do Gelo",
+          "corpo": "\"O inverno não é uma punição, é o abraço gélido da perfeição silenciando o caos febril dos vivos. Submetam-se à tempestade ou estilhacem-se.\"",
+          "autor": "— Beluhga, a Dragoa-Rainha do Gelo"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Uma deusa que virou montaria do Paladino, morreu, virou assombração e agora teve seu poder corrompido por um elfo louco? Pobre Beluhga. Mas não sinta muita pena: quando ela soltou um mero suspiro de irritação, a temperatura caiu tão violentamente que minha caneta congelou na mão e o arcanista do nosso grupo virou um picolé decorativo em segundos. Majestosa? Sem dúvida. Um cataclismo com escamas? Absolutamente.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Uma deusa que virou montaria do Paladino, morreu, virou assombração e agora teve seu poder corrompido por um elfo louco? Pobre Beluhga. Mas não sinta muita pena: quando ela soltou um mero suspiro de irritação, a temperatura caiu tão violentamente que minha caneta congelou na mão e o arcanista do nosso grupo virou um picolé decorativo em segundos. Majestosa? Sem dúvida. Um cataclismo com escamas? Absolutamente.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_ithehvYS7Mq0zYYV_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 649,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.ofic.bonus",
+          "pericias.ofic.label",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 86,
+        "ignorados": 0,
+        "na_tela": 86,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:legado-duelo-de-dragoes:rr2b1P6Pn8emwI4T",
+      "nome": "Beluhga, a Voz de Kallyadranoch",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_rr2b1P6Pn8emwI4T.png",
+      "ok": false,
+      "brokenImgs": [
+        "icons/svg/dragon.svg"
+      ],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": false,
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"A minha voz carrega o peso das geleiras e a ganância inesgotável das chamas. Ajoelhem-se perante o Deus dos Dragões!\"— Beluhga, a Voz de Kallyadranoch",
+          "corpo": "\"A minha voz carrega o peso das geleiras e a ganância inesgotável das chamas. Ajoelhem-se perante o Deus dos Dragões!\"",
+          "autor": "— Beluhga, a Voz de Kallyadranoch"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Encontrei o que fizeram da Dragoa-Rainha das Uivantes e não recomendo o passeio. Apuramos que a corrupção tem voz: um avatar animado pelos poderes de Edauros para servir de recipiente à fúria de Kallyadranoch. Ela fala de gelo e de ganância com a mesma boca, e o ar entorta em volta quando se move. Não há abrigo, nem elemento, nem reza que sirva.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Encontrei o que fizeram da Dragoa-Rainha das Uivantes e não recomendo o passeio. Apuramos que a corrupção tem voz: um avatar animado pelos poderes de Edauros para servir de recipiente à fúria de Kallyadranoch. Ela fala de gelo e de ganância com a mesma boca, e o ar entorta em volta quando se move. Não há abrigo, nem elemento, nem reza que sirva.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_rr2b1P6Pn8emwI4T_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 649,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.ofic.bonus",
+          "pericias.ofic.label",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 86,
+        "ignorados": 0,
+        "na_tela": 86,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:legado-duelo-de-dragoes:WMzLKlqZTzkZXiEe",
+      "nome": "Edauros",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_WMzLKlqZTzkZXiEe.png",
+      "ok": false,
+      "brokenImgs": [
+        "icons/svg/dragon.svg"
+      ],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": false,
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"A natureza pacata dos elfos sempre me causou repulsa. Nós temos sangue de dragão, e é através do fogo, do poder e do medo que o mundo deve ser moldado!\"— Edauros",
+          "corpo": "\"A natureza pacata dos elfos sempre me causou repulsa. Nós temos sangue de dragão, e é através do fogo, do poder e do medo que o mundo deve ser moldado!\"",
+          "autor": "— Edauros"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Enfrentar Edauros é enfrentar a própria contradição de Arton: um elfo que rejeitou a floresta para se tornar uma aberração dracônica. Ele não é mais o feiticeiro esguio de cabelos ensebados e riso falso. Como Avatar e Sumo-Sacerdote de Kallyadranoch, a sua forma é colossal, as suas garras estilhaçam pedras, mas a verdadeira monstruosidade está na magia, feitiços ininterruptos, cortes de vento invisíveis que nos fatiaram dezenas de vezes antes de ele sequer mover a mandíbula.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Enfrentar Edauros é enfrentar a própria contradição de Arton: um elfo que rejeitou a floresta para se tornar uma aberração dracônica. Ele não é mais o feiticeiro esguio de cabelos ensebados e riso falso. Como Avatar e Sumo-Sacerdote de Kallyadranoch, a sua forma é colossal, as suas garras estilhaçam pedras, mas a verdadeira monstruosidade está na magia, feitiços ininterruptos, cortes de vento invisíveis que nos fatiaram dezenas de vezes antes de ele sequer mover a mandíbula.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_WMzLKlqZTzkZXiEe_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 649,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.ofic.bonus",
+          "pericias.ofic.label",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 86,
+        "ignorados": 0,
+        "na_tela": 86,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}
