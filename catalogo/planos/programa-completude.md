@@ -1,8 +1,9 @@
 # Programa de completude do acervo T20 → Foundry VTT
 
-> Gerado em `2026-12-07`, HEAD `261cb2d` (v2.7.22). Substitui a fila de 2026-12-05 como
-> documento de direção: a fila dizia *o que falta processar*, este documento diz
-> **o que significa "completo" e em que ordem se chega lá**.
+> Gerado em `2026-12-07`, HEAD `261cb2d` (v2.7.22); **estado reverificado em 2026-12-07,
+> HEAD `b95069f`**. Substitui a fila de 2026-12-05 como documento de direção: a fila dizia
+> *o que falta processar*, este documento diz **o que significa "completo" e em que ordem se
+> chega lá**. Números de §1 e §7 são medidos do repositório, não estimados.
 
 ---
 
@@ -16,25 +17,24 @@
 
 ---
 
-## 1. Estado verificado em disco
+## 1. Estado verificado em disco (HEAD `b95069f`)
 
-| Série | Materiais | Status | Atores | Itens | Diários | Tabelas | Macros |
-|---|---:|---|---:|---:|---:|---:|---:|
-| Dragão Brasil #112–#233 | 122 | 55 `PUBLICADO` · 67 `SEM_CONTEUDO_T20` | 69 | 78 | 401 | 16 | 0 |
-| Revista Tormenta 20 #1–#33 | 33 | 13 `PUBLICADO` · 15 `PROCESSADO` · 5 `SEM_CONTEUDO` | 262 | 53 | 62 | 33 | 12 |
-| Tormenta 20 — Livros & Aventuras | 22 | 22 `PUBLICADO` | 15 | 28 | 534 | 8 | 3 |
-| Cenários compatíveis | 5 | 5 `PUBLICADO` | 27 | 16 | 75 | 3 | 0 |
-| Acervo legado (68 materiais) | 68 | `LEGADO_MANUAL` | 1.903 | 2.582 | 10 | 91 | 27 |
-| **Total** | **250** | | **2.276** | **2.757** | **1.082** | **151** | **42** |
+| Série | Materiais | Status | Atores | Itens | Magias | Diários | Tabelas | Macros |
+|---|---:|---|---:|---:|---:|---:|---:|---:|
+| Dragão Brasil #112–#233 | 122 | 55 `PUBLICADO` · 67 `SEM_CONTEUDO_T20` | 69 | 78 | 1 | 424 | 20 | 0 |
+| Revista Tormenta 20 #1–#33 | 33 | 13 `PUBLICADO` · 20 `PROCESSADO_VALIDACAO_PENDENTE` | 262 | 53 | 0 | 79 | 34 | 12 |
+| Tormenta 20 — Livros & Aventuras | 23 | 23 `PUBLICADO` | 33 | 29 | 154 | 562 | 21 | 1 |
+| Acervo legado (68 materiais) + 4 publicações | 72 | 68 `LEGADO_MANUAL` · 4 `PUBLICADO` | 1.911 | 2.584 | 89 | 57 | 94 | 29 |
+| **Total** | **250** | | **2.275** | **2.744** | **244** | **1.122** | **169** | **42** |
 
-Estado do repositório que **não** está no catálogo:
+Somatório do catálogo: **7.509 artefatos** (7.504 + as 5 tabelas novas), distribuídos em 314 packs.
 
-- `module.json` v2.7.22 declara **243 packs**; `packs/` tem **267** `CURRENT` no disco.
-- `packs/legado/` (untracked): **28 dos 50 packs** planejados, **2.082** dos 4.559 documentos, **4 packs ilegíveis**, **0 registros** no `module.json`.
-- `packs/Ameacas_T20` (28.375 registros) e `packs/Itens_T20` (5.188) seguem **intactos** — a migração copiou, não moveu.
-- Único delta versionado em `catalogo/catalogo.json`: `playwright_status: REPROVADO` no material legado do Duelo (evidência real do gate, manter).
+Árvore do módulo, medida e coberta por teste (`npm run test:packs`):
 
----
+- `module.json` declara **314 packs**; `packs/` tem **314** diretórios LevelDB — **igual**, zero órfão.
+- O diretório vazio herdado `packs/revistas/revista-tormenta-20/edicao-026/rt20-026-poderes` saiu de
+  `packs/` (movido para `.tmp/packs-orfaos/`, nada apagado).
+- `packs/legado/` está registrado: 50 packs, 4.560 documentos (F0, commit `ec8c6ba`).
 
 ## 2. Por que "2.418 artefatos novos" ainda não é "completo"
 
@@ -87,17 +87,22 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 ## 5. Ondas
 
-### F0 — Estabilizar a árvore (bloqueia tudo) — ✅ concluída em 2026-12-07 (commit `ec8c6ba`)
+### F0 — Estabilizar a árvore (bloqueia tudo) — ✅ concluída em 2026-12-07 (commits `ec8c6ba`, `b5b07b8`)
 1. `node scripts/dedupe-organizar-legado.js --apply` idempotente: completar os 50 packs, provar 4.559 documentos, corrigir os 4 packs ilegíveis.
 2. Registrar os 50 packs no `module.json`; alinhar `packs/` (267) com o declarado (243 + 50).
 3. Baseline verde: `npm run audit`, `validate:conformance`, `test:biography`, `openspec validate --specs --strict`.
 4. Commit único (migração + catálogo), sem release.
 
-**Saída:** `packs/` = `module.json`, nenhum pack ilegível, `git status` sem churn de LevelDB.
+**Saída:** `packs/` = `module.json` (314 = 314, provado por `scripts/test-packs-coerencia.js`),
+nenhum pack ilegível. A guarda nasceu depois: o commit das 5 tabelas gravou 4 packs **sem**
+declaração e o teste passou a impedir a repetição (commit `8f16356`).
 
-### F1 — Fechar a Revista Tormenta 20 (33 materiais, 1 série) — 🔄 em andamento (passos 1–2 feitos em `875f9b5`)
+### F1 — Fechar a Revista Tormenta 20 (33 materiais, 1 série) — 🔄 parcial (passos 1–2 feitos em `875f9b5`)
 1. ✅ Era **por série** (`classificarEraDoMaterial`), com teste próprio; 39 eras corrigidas no remap.
 2. ✅ #1–#4 e #15 digeridas: 14 diários verbatim em 5 packs; catálogo em 20 `PROCESSADO` e 67 `SEM_CONTEUDO`.
+3. ⛔ #5–#20: a auditoria cega + Playwright **exige autorização do dono** para atualizar o módulo no
+   mundo Foundry de teste (`npm run validate:playwright:update`) — sistema compartilhado. Sem ela o
+   passo não anda; autorar itens/tabelas/macros dessas edições depende dessa autorização.
 3. #5–#20: auditoria cega + Playwright → `PUBLICADO`; depois autorar **itens, tabelas e macros** com o extrator novo.
 4. #21–#33: já publicadas; conferir se falta algum dos cinco tipos e registrar veredito.
 
@@ -153,23 +158,38 @@ a assinatura do tipo na triagem), ordenada por material.
 
 ---
 
-## 7. Métricas de acompanhamento
+## 7. Métricas de acompanhamento (medidas em `b95069f`)
 
-| Métrica | Hoje (2026-12-07, `catalogo/vereditos.md`) | Meta F5 |
+| Métrica | Hoje (`catalogo/vereditos.md`) | Meta F5 |
 |---|---:|---:|
 | Materiais no escopo com cinco vereditos | **93 de 182** | 182 |
-| Pendência por tipo (`PENDENTE`) | atores 54 · itens 82 · diários **0** · tabelas 58 · macros 0 | 0 |
+| Pendência por tipo (`PENDENTE`) | atores 54 · itens 82 · diários **0** · tabelas 54 · macros 0 | 0 |
+| Fichas de ator parseáveis na fila (`catalogo/fila-medida.md`) | **343** em 33 materiais | virar ator com biografia de duas vozes |
+| Páginas com tabela de item na fila | **530** | virar item (exige leitura de coluna) |
 | Materiais `SEM_CONTEUDO_T20` sem parecer | **0** (67 com veredito `AUSENTE_NA_FONTE`) | 0 |
-| Artefatos novos (agente) | **1.877** | ~4.500 (estimativa a medir, não a prometer) |
-| Packs declarados × no disco | **298 × 298** | iguais |
-| Cobertura de extração mediana | ~90% | ≥ 90% com `EXTRACAO_INSUFICIENTE` zerado |
+| Packs declarados × no disco | **314 × 314** (`npm run test:packs`) | iguais |
+| Suíte de testes | **12 arquivos**, 12 verdes (+ AVRL retroativo isolado, 727/0) | verde |
+| `npm run audit` | 347 (326 de imagem + IDs ≠16, pré-existentes) | 0 |
 
----
+Leitura honesta da fila: **atores e itens não fecham por automação com as regras atuais**.
+Atores porque o Gate B exige biografia de duas vozes (fala verbatim do PDF ou registrada em
+`scripts/data/biografias-voz-e-reporte.json` + reporte de Grunk ≥80 caracteres); itens porque a
+tabela vem achatada no texto do layout e exige alinhamento de colunas. Apertar a regra de item para
+reduzir a fila reclassificaria 81 materiais como `AUSENTE_NA_FONTE` — falso, dado que 530 páginas
+têm tabela de equipamento.
 
-## 8. Próximas cinco ações (executáveis)
+## 8. Próximas cinco ações (executáveis hoje)
 
-1. `node scripts/dedupe-organizar-legado.js --apply` — conferir `packs/legado` 50/50 e 4.559 documentos.
-2. Registrar os 50 packs no `module.json` e commitar a árvore estável.
-3. `openspec/changes/completude-acervo-t20/` — proposal + delta specs + tasks (gate SDD do programa).
-4. Corrigir a era por série no `digest-runner` e digerir RT20 #1–#4 e #15.
-5. Autorar o extrator de tabela (maior lacuna: 554 candidatos na DB, 1.286 nas RT20) e provar em RT20 #5–#20.
+1. **Autorização do dono** para `npm run validate:playwright:update` — destrava RT20 #5–#20
+   (`PUBLICADO`), hoje os únicos 20 materiais `PROCESSADO_VALIDACAO_PENDENTE`.
+2. **Autorar em lotes, com revisor:** 343 fichas de ator já parseadas (Duelo 53, Ameaças 50,
+   Bestiário 40, Guia de NPCs 38) — cada uma exige escolha de fala verbatim + reporte de Grunk.
+3. **Extrator de item por coluna** (530 páginas): usar a geometria do PDF (`extract-layout.py`) em
+   vez do texto achatado; provar em Ameaças de Arton p. 396–400 e Heróis de Arton p. 220–226.
+4. **Tabelas:** 20 materiais têm página com estrutura de tabela que o extrator ainda não fecha
+   (formato de entrada diferente); medir cada um e estender a regra só com prova preservada.
+5. **Fechamento:** `npm run ci:quality` + release + gate de tela `--all` (depende do item 1).
+
+Itens concluídos do plano antigo: dedupe/registro do legado (F0), era por série e digests RT20 #1–#4
+e #15 (F1), extrator de tabela com prova de rolagem (13 tabelas em 9 materiais + 5 nesta rodada),
+validador por material (`scripts/lib/packs.js`), coerência packs × `module.json` com teste.
