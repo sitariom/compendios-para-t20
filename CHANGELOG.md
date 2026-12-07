@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.7.23 — 2026-12-07
+
+- **51 itens autorados em Heróis de Arton**: extrator de item por geometria da tabela
+  (`extract-geometria.py` + `extrair-itens.js`) e autoria canônica (`autorar-itens.js`).
+  38 armas + 13 equipamentos, cada um com `Fonte:` e página. Itens `CRIADO` 19 → 20.
+- **5 tabelas novas** em 4 materiais (DB-0174 p. 26, DB-0212 p. 79, Bestiário de Arton p. 149
+  e 161, Fim dos Tempos 1 p. 107): o extrator passou a aceitar entrada `1 – texto` e a
+  procurar a entrada 1 depois da instrução de rolagem. Tabelas `CRIADO` 32 → 36.
+- **Validador por material**: `validate:db229` e `validate:db230` leem o pack do material
+  (`scripts/lib/packs.js`) — 0 erros onde havia 20 e um crash.
+- **Duplicata por `_id` entre packs** removida na edição 26 e injetor corrigido (roteia item
+  por tipo, não repovoa packs legados).
+- **Coerência `packs/` × `module.json`** virou teste (`test:packs`): 316 declarados, 316 no
+  disco. Fila medida por material em `catalogo/fila-medida.md`.
+
 ## v2.7.22 — 2026-12-07
 
 - **Título de diário não é linha de ficha**: o heurístico de capítulo passou a recusar
