@@ -1,9 +1,9 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-07T22:00:24.745Z`
+> Atualizado em: `2026-12-07T23:12:38.272Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 7504 (**1903** processados pelo agente em compêndios hierárquicos; **5601** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 7509 (**1908** processados pelo agente em compêndios hierárquicos; **5601** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 20
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
@@ -22,7 +22,7 @@
 | `DB-0157` | Dragão Brasil #157 | Dragão Brasil → Edição 157 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0169` | Dragão Brasil #169 | Dragão Brasil → Edição 169 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0173` | Dragão Brasil #173 | Dragão Brasil → Edição 173 | 0 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0174` | Dragão Brasil #174 | Dragão Brasil → Edição 174 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0174` | Dragão Brasil #174 | Dragão Brasil → Edição 174 | 0 | 0 | 0 | 2 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0175` | Dragão Brasil #175 | Dragão Brasil → Edição 175 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0176` | Dragão Brasil #176 | Dragão Brasil → Edição 176 | 0 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `SEM_CONTEUDO_T20` |
 | `DB-0178` | Dragão Brasil #178 | Dragão Brasil → Edição 178 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -53,7 +53,7 @@
 | `DB-0209` | Dragão Brasil #209 | Dragão Brasil → Edição 209 | 0 | 0 | 0 | 15 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0210` | Dragão Brasil #210 | Dragão Brasil → Edição 210 | 2 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0211` | Dragão Brasil #211 | Dragão Brasil → Edição 211 | 8 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0212` | Dragão Brasil #212 | Dragão Brasil → Edição 212 | 0 | 0 | 0 | 10 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0212` | Dragão Brasil #212 | Dragão Brasil → Edição 212 | 0 | 0 | 0 | 10 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0213` | Dragão Brasil #213 | Dragão Brasil → Edição 213 | 0 | 0 | 0 | 12 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0214` | Dragão Brasil #214 | Dragão Brasil → Edição 214 | 0 | 0 | 0 | 6 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0215` | Dragão Brasil #215 | Dragão Brasil → Edição 215 | 0 | 0 | 0 | 13 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -78,7 +78,7 @@
 | `PUB-A-LIBERTACAO-DE-VALKARIA` | A Libertação de Valkária | Tormenta 20 — Livros & Aventuras → A Libertação de Valkária | 0 | 0 | 0 | 27 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-AMEACAS-DE-ARTON` | Ameaças de Arton | Tormenta 20 — Livros & Aventuras → Ameaças de Arton | 0 | 0 | 0 | 49 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-ATLAS-DE-ARTON` | Atlas de Arton | Tormenta 20 — Livros & Aventuras → Atlas de Arton | 0 | 0 | 0 | 62 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-BESTIARIO-DE-ARTON` | Bestiário de Arton | Tormenta 20 — Livros & Aventuras → Bestiário de Arton | 0 | 0 | 0 | 22 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-BESTIARIO-DE-ARTON` | Bestiário de Arton | Tormenta 20 — Livros & Aventuras → Bestiário de Arton | 0 | 0 | 0 | 22 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-BESTIARIO-FOLCLORE` | Bestiário do Folclore Brasileiro | Cenários Compatíveis (T20 JdA) → Bestiário do Folclore Brasileiro | 0 | 0 | 0 | 17 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | 4 | 11 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-CORACAO-DE-RUBI` | Coração de Rubi | Tormenta 20 — Livros & Aventuras → Coração de Rubi | 0 | 0 | 0 | 16 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -86,7 +86,7 @@
 | `PUB-DUELO-DE-DRAGOES` | Duelo de Dragões | Tormenta 20 — Livros & Aventuras → Duelo de Dragões | 0 | 0 | 0 | 64 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-FIM-DOS-TEMPOS-1` | Fim dos Tempos — Arco 1 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 1 | 0 | 0 | 0 | 33 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-FIM-DOS-TEMPOS-1` | Fim dos Tempos — Arco 1 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 1 | 0 | 0 | 0 | 33 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-FIM-DOS-TEMPOS-2` | Fim dos Tempos — Arco 2 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 2 | 0 | 0 | 0 | 39 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-FULLGOR-DOS-DEUSES` | Fúlgor dos Deuses (Compilado) | Tormenta 20 — Livros & Aventuras → Fúlgor dos Deuses (Compilado) | 0 | 0 | 0 | 13 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GHANOR-LIVRO-DAS-BUSCAS` | A Lenda de Ghanor — O Livro das Buscas | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — O Livro das Buscas | 0 | 0 | 0 | 12 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |

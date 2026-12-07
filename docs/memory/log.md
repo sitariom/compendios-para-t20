@@ -657,3 +657,32 @@ macros 1, tabelas 3 (24 resultados).
 **Learned.** Script de injeção canônica é parte do contrato de endereço: enquanto ele escrevia no
 pack "genérico", todo teste que o chamava **recriava** a duplicata que a limpeza tinha removido.
 Corrigir a limpeza sem corrigir o injetor seria trabalho descartável na execução seguinte.
+
+## 2026-12-07 (17) — Extrator de tabela aceita a diagramação real (`1 – texto`)
+
+**O que.** A fila de tabelas tinha **58 materiais** e o extrator devolvia zero. Medindo página a
+página, a causa não era falta de tabela: era o formato da entrada. As regras passaram a aceitar
+`1)`, `1.` e `1 – texto` (o travessão é a forma mais comum na Dragão Brasil), e a **entrada 1 é
+procurada** depois da instrução de rolagem em vez de presumir a primeira linha numerada — um
+parágrafo quebrado começando em `25).` (DB #174, p. 26) escondia a tabela inteira.
+
+**Dois cortes de texto que estavam errados.** (a) `Pontos de Vida` na lista de campos de ficha
+cortava a entrada quando a palavra aparecia em prosa — agora o campo só encerra se vier com valor
+(`Pontos de Vida 36`). (b) A última entrada engolia o cabeçalho da habilidade seguinte quando ela
+vinha na mesma linha (`... 1d4 rodadas). Mordida Descendente (Movimento) O tirano...`) — corte
+restrito ao padrão `Nome (Ação)` do sistema.
+
+**Resultado.** 5 tabelas provadas e gravadas em 4 materiais: DB-0174 p. 26 (1d4), DB-0212 p. 79
+(1d6), Bestiário de Arton p. 149 (1d4) e p. 161 (1d6), Fim dos Tempos — Arco 1 p. 107 (1d8).
+Vereditos: tabelas `CRIADO` **32 → 36**, `PENDENTE` **58 → 54**. Testes do extrator: 5 → **8**, todos
+verdes; suíte 10/10; `validate:db229/db230/fullgor26` sem erro.
+
+**Medição nova da fila.** A triagem passou a separar página com **estrutura de tabela** (≥2 entradas
+numeradas) de página que só cita rolagem em prosa: das 54 pendências de tabela, **20 têm estrutura**
+e **34 são prosa** (`role 1d20, divida por 2` dentro de uma perícia, como na DB-0115). Prosa não
+vira veredito: continua `PENDENTE` até alguém provar que não há tabela.
+
+**Learned.** "Extrator não acha nada" quase nunca é ausência de conteúdo — é descompasso entre a
+regra e a diagramação. Antes de relaxar o critério, medir o formato real das entradas: aqui a
+prova (face do dado == N entradas contíguas) ficou intacta e só a forma de reconhecer a entrada
+mudou.

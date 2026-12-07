@@ -10,7 +10,10 @@
  * Marcadores (conservadores, todos estruturais):
  *   atores — `ND <n>` + `Defesa <n>` + (`Pontos de Vida` | `PV <n>`) na MESMA página;
  *   itens  — (`Preço` | `T$ <n>`) + (`Dano` | `Arma` | `Armadura` | `Consumível` | `Item`) na mesma página;
- *   tabelas — instrução de rolagem (`role 1dN`, `1dN para determinar`) na página;
+ *   tabelas — instrução de rolagem (`role 1dN`, `1dN para determinar`) na página; a triagem
+ *             também separa as páginas que têm **estrutura de tabela** (≥2 entradas numeradas
+ *             `1)`/`2)`) das que só citam rolagem em prosa (ex.: "role 1d20 e divida por 2"
+ *             dentro de uma perícia). Prosa não vira veredito: só informa o tamanho da fila;
  *   macros — nenhum: macro é automação de Foundry, não existe macro impressa (regra estrutural).
  *
  * Uso:
@@ -30,6 +33,8 @@ const RE_PV = /Pontos de Vida|\bPV\s*\d/i;
 const RE_PRECO = /\bPre[çc]o\b|\bT\$\s*\d/;
 const RE_ITEM = /\bDano\b|\bArma\b|\bArmadura\b|\bConsum[íi]vel\b|\bItem\b/i;
 const RE_ROLAGEM = /\brol(?:e|ar|em)\s*1d\d|\b1d\d+\s*(?:para|na tabela)/i;
+// Entrada de tabela numerada (`1)`, `2.`, `3 -` no começo da linha): o extrator exige 1..N contíguos.
+const RE_ENTRADA_TABELA = /^\s*(\d{1,2})\s*[).\-–]\s+\S/gm;
 
 function lerExtracao(materialId) {
   const dir = path.join(MATERIAIS_DIR, materialId);
@@ -56,12 +61,18 @@ function contarPaginasComMarcador(paginas, tipo) {
   const lidas = (paginas || []).length;
   if (tipo === 'macros') return { paginas_lidas: lidas, paginas_marcadas: 0 };
   let marcadas = 0;
+  let comEstrutura = 0;
   for (const pg of paginas || []) {
     const t = String(pg.texto || '');
     if (tipo === 'atores' && RE_ND.test(t) && RE_DEFESA.test(t) && RE_PV.test(t)) marcadas++;
     if (tipo === 'itens' && RE_PRECO.test(t) && RE_ITEM.test(t)) marcadas++;
-    if (tipo === 'tabelas' && RE_ROLAGEM.test(t)) marcadas++;
+    if (tipo === 'tabelas' && RE_ROLAGEM.test(t)) {
+      marcadas++;
+      const entradas = new Set((t.match(RE_ENTRADA_TABELA) || []).map((linha) => Number(linha.trim().match(/^\d+/)[0])));
+      if (entradas.size >= 2) comEstrutura++;
+    }
   }
+  if (tipo === 'tabelas') return { paginas_lidas: lidas, paginas_marcadas: marcadas, paginas_com_estrutura: comEstrutura };
   return { paginas_lidas: lidas, paginas_marcadas: marcadas };
 }
 

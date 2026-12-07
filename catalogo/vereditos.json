@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T22:04:34.379Z",
+ "gerado_em": "2026-12-07T23:13:45.379Z",
  "resumo": {
   "materiais": 182,
   "completos": 93,
@@ -24,10 +24,10 @@
     "PENDENTE": 0
    },
    "tabelas": {
-    "CRIADO": 32,
+    "CRIADO": 36,
     "AUSENTE_NA_FONTE": 88,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 58
+    "PENDENTE": 54
    },
    "macros": {
     "CRIADO": 15,
@@ -2204,15 +2204,15 @@
      "prova": "2 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0175",
@@ -3420,15 +3420,15 @@
      "prova": "10 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0213",
@@ -5276,15 +5276,15 @@
      "prova": "22 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "5 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "PUB-COLECAO-ARTON-ENCARTES",
@@ -5500,15 +5500,15 @@
      "prova": "33 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "10 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "PUB-FIM-DOS-TEMPOS-2",

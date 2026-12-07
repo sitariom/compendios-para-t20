@@ -7,7 +7,7 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **93** · ainda c
 | Atores | 47 | 77 | 4 | 54 |
 | Itens | 19 | 77 | 4 | 82 |
 | Diários | 115 | 63 | 4 | 0 |
-| Tabelas | 32 | 88 | 4 | 58 |
+| Tabelas | 36 | 88 | 4 | 54 |
 | Macros | 15 | 163 | 4 | 0 |
 
 ## Materiais com pendência (fila real)
@@ -29,7 +29,7 @@ trabalho, não uma estimativa.
 | `DB-0157` | Dragão Brasil | 157 | 3 | atores, itens, tabelas | atores: 2p · itens: 1p · tabelas: 1p |
 | `DB-0169` | Dragão Brasil | 169 | 1 | atores | atores: 4p |
 | `DB-0173` | Dragão Brasil | 173 | 2 | atores, itens | atores: 4p · itens: 1p |
-| `DB-0174` | Dragão Brasil | 174 | 3 | atores, itens, tabelas | atores: 7p · itens: 6p · tabelas: 2p |
+| `DB-0174` | Dragão Brasil | 174 | 2 | atores, itens | atores: 7p · itens: 6p |
 | `DB-0175` | Dragão Brasil | 175 | 3 | atores, itens, tabelas | atores: 1p · itens: 1p · tabelas: 1p |
 | `DB-0178` | Dragão Brasil | 178 | 3 | atores, itens, tabelas | atores: 3p · itens: 4p · tabelas: 1p |
 | `DB-0179` | Dragão Brasil | 179 | 2 | atores, itens | atores: 7p · itens: 2p |
@@ -55,7 +55,7 @@ trabalho, não uma estimativa.
 | `DB-0209` | Dragão Brasil | 209 | 3 | atores, itens, tabelas | atores: 6p · itens: 1p · tabelas: 1p |
 | `DB-0210` | Dragão Brasil | 210 | 1 | itens | itens: 2p |
 | `DB-0211` | Dragão Brasil | 211 | 2 | itens, tabelas | itens: 3p · tabelas: 2p |
-| `DB-0212` | Dragão Brasil | 212 | 3 | atores, itens, tabelas | atores: 3p · itens: 1p · tabelas: 3p |
+| `DB-0212` | Dragão Brasil | 212 | 2 | atores, itens | atores: 3p · itens: 1p |
 | `DB-0213` | Dragão Brasil | 213 | 3 | atores, itens, tabelas | atores: 3p · itens: 3p · tabelas: 3p |
 | `DB-0214` | Dragão Brasil | 214 | 3 | atores, itens, tabelas | atores: 3p · itens: 2p · tabelas: 1p |
 | `DB-0215` | Dragão Brasil | 215 | 2 | atores, itens | atores: 2p · itens: 3p |
@@ -91,12 +91,12 @@ trabalho, não uma estimativa.
 | `PUB-A-LIBERTACAO-DE-VALKARIA` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 36p · itens: 7p · tabelas: 31p |
 | `PUB-AMEACAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 263p · itens: 51p |
 | `PUB-ATLAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 12p |
-| `PUB-BESTIARIO-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 127p · itens: 17p · tabelas: 5p |
+| `PUB-BESTIARIO-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 127p · itens: 17p |
 | `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 25p · itens: 17p · tabelas: 11p |
 | `PUB-DEUSES-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 52p · itens: 25p |
 | `PUB-DUELO-DE-DRAGOES` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 106p · itens: 40p · tabelas: 20p |
 | `PUB-FAQ-123` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 9p |
-| `PUB-FIM-DOS-TEMPOS-1` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 15p · itens: 3p · tabelas: 10p |
+| `PUB-FIM-DOS-TEMPOS-1` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 15p · itens: 3p |
 | `PUB-FIM-DOS-TEMPOS-2` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 23p · itens: 18p · tabelas: 22p |
 | `PUB-FULLGOR-DOS-DEUSES` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 11p · itens: 2p · tabelas: 10p |
 | `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 51p · itens: 39p |

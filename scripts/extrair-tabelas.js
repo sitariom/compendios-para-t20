@@ -45,9 +45,14 @@ function lerExtracao(materialId) {
   return null;
 }
 
-const RE_ENTRADA = /^(\d{1,2})\)\s*(.+)$/;
+// Aceita as três formas que a diagramação usa para numerar entrada de tabela:
+// `1) texto`, `1. texto` e `1 – texto`. A faixa `1-2` fica de fora (sem espaço após o traço),
+// porque é intervalo de resultado, não entrada — aceitá-la exigiria inventar o texto.
+const RE_ENTRADA = /^(\d{1,2})\s*(?:[).]\s*|[–-]\s+)(\S.*)$/;
 const RE_ROLAGEM = /rol(?:e|em)\s*1d(\d+)|1d(\d+)\s*(?:para|na tabela)/i;
-const RE_PARADA = /^(for|des|con|int|sab|car)\s*[−–-]?\d|^(per[ií]cias|equipamento|tesouro|magias|iniciativa|defesa|pontos de vida|deslocamento|corpo a corpo|nd)\b/i;
+// Campo de ficha encerra a entrada SÓ quando vem com valor (`Pontos de Vida 36`); a mesma
+// palavra em prosa (`pontos de vida por 1 rodada.`) é conteúdo da tabela e não pode cortar.
+const RE_PARADA = /^(for|des|con|int|sab|car)\s*[−–-]?\s*\d|^(per[ií]cias|equipamento|tesouro|magias|iniciativa|defesa|pontos de vida|deslocamento|corpo a corpo|nd)\s*[:.]?\s*\d/i;
 const RE_TITULO = /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9][A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\s'’\-–:,.!?]{5,}$/;
 
 /** Junta o texto de uma entrada até a próxima entrada/cabeçalho. */
@@ -59,10 +64,27 @@ function textoDaEntrada(linhas, inicio) {
     if (RE_ENTRADA.test(l)) break;
     if (RE_TITULO.test(l)) break;
     if (RE_PARADA.test(l)) break;
+    // Título do artigo seguinte entra na mesma coluna do texto: linha curta, sem pontuação
+    // final, logo depois de uma frase fechada. Sem isso, a última entrada da tabela engole o
+    // cabeçalho alheio ("Mordida Descendente (Movimento)", "Vampirismo Oportuno").
+    const anteriorFechada = /[.!?]$/.test(partes[partes.length - 1]);
+    if (anteriorFechada && l.length <= 45 && !/[.,;:!?]$/.test(l)) break;
     partes.push(l);
     if (partes.join(' ').length > 1200) break;
   }
-  return partes.join(' ').replace(/\s+/g, ' ').trim();
+  return cortarAntesDeHabilidade(partes.join(' ').replace(/\s+/g, ' ').trim());
+}
+
+// A última entrada da tabela pode vir na mesma linha do cabeçalho da habilidade seguinte
+// ("... 1d4 rodadas). Mordida Descendente (Movimento) O tirano faz ..."). Cabeçalho de habilidade
+// de criatura é sempre `Nome (Ação)`, com uma das ações do sistema — corte só nesse padrão.
+const ACOES = 'Movimento|Padrão|Reação|Livre|Completa|Passiva|Movimento ou Padrão|Padrão ou Movimento';
+const RE_HABILIDADE_SEGUINTE = new RegExp(String.raw`\.\s+[A-ZÀ-Ú][\wÀ-ú'’-]+(?:\s+[\wÀ-ú'’-]+){0,3}\s*\((?:${ACOES})\)`);
+
+function cortarAntesDeHabilidade(texto) {
+  const m = RE_HABILIDADE_SEGUINTE.exec(texto);
+  if (!m) return texto;
+  return texto.slice(0, m.index + 1).trim();
 }
 
 /**
@@ -82,17 +104,24 @@ function detectarTabelasNaPagina(pg) {
   for (let i = 0; i < linhas.length; i++) if (RE_ENTRADA.test(linhas[i].trim())) indices.push(i);
   if (indices.length < 2) return [];
 
-  // A instrução de rolagem tem de estar colada na lista (até 4 linhas antes da entrada 1).
+  // A instrução de rolagem tem de estar colada na ENTRADA 1 (até 8 linhas antes dela: o texto
+  // costuma explicar o efeito em 3-5 linhas antes de numerar).
   // Sem isso, uma página com `role 1d4` numa caixa e uma lista numerada de outra matéria vira
   // "tabela" — foi o caso da DB #196 p. 68 (Granada de Chamas com 3d6+8).
+  // A entrada 1 é procurada, não presumida: parágrafo quebrado pode começar com `25).` (DB #174
+  // p. 26) e seria tomado como primeira entrada, escondendo a tabela de verdade.
   const linhaRolagem = linhas.findIndex((l) => RE_ROLAGEM.test(l));
   if (linhaRolagem < 0) return [];
-  if (indices[0] <= linhaRolagem || indices[0] - linhaRolagem > 4) return [];
+  const primeiraEntrada = indices.find((idx) => {
+    const numero = Number(RE_ENTRADA.exec(linhas[idx].trim())[1]);
+    return numero === 1 && idx > linhaRolagem && idx - linhaRolagem <= 8;
+  });
+  if (primeiraEntrada === undefined) return [];
 
   // Só a primeira sequência contígua 1..N da página (tabelas vizinhas viram outra página/entrada).
   const itens = [];
-  const inicio = indices[0];
-  for (const idx of indices) {
+  const inicio = primeiraEntrada;
+  for (const idx of indices.filter((i) => i >= inicio)) {
     const numero = Number(RE_ENTRADA.exec(linhas[idx].trim())[1]);
     if (numero !== itens.length + 1) break;
     const corpo = textoDaEntrada(linhas, idx);

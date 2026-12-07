@@ -23,7 +23,23 @@ test('item exige preço e vocabulário de item na mesma página', () => {
 test('tabela exige instrução de rolagem na página', () => {
   assert.deepEqual(contarPaginasComMarcador([{ texto: 'Role 1d6 e consulte a tabela.' }, { texto: 'Tabela de preços' }], 'tabelas'), {
     paginas_lidas: 2,
-    paginas_marcadas: 1
+    paginas_marcadas: 1,
+    paginas_com_estrutura: 0
+  });
+});
+
+test('rolagem em prosa conta como marcador, mas não como estrutura de tabela', () => {
+  const PROSA = 'Se a rolagem for 1 natural, role 1d20, divida por 2 e some 10.';
+  const TABELA = [
+    'Role 1d6 na tabela:',
+    '1) Um bando de goblins',
+    '2) Uma carroça tombada',
+    '3) Nada'
+  ].join(String.fromCharCode(10));
+  assert.deepEqual(contarPaginasComMarcador([{ texto: PROSA }, { texto: TABELA }], 'tabelas'), {
+    paginas_lidas: 2,
+    paginas_marcadas: 2,
+    paginas_com_estrutura: 1
   });
 });
 
