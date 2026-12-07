@@ -135,6 +135,10 @@ a assinatura do tipo na triagem), ordenada por material.
 
 ## 6. Guardas (aprendidas nas sessões anteriores)
 
+- **Scripts de conteúdo não podem apontar para pack fixo**: `inject-fullgor26` e o teste retroativo
+  da AVRL liam/escreviam `Ameacas_T20`/`Itens_T20`, esvaziados pela reorganização por publicação —
+  o teste passou a falhar com `Cannot read properties of undefined`. Conteúdo novo mora no pack
+  hierárquico da edição (`rt20-026-ameacas`, `-poderes`, `-diarios`, `-tabelas`).
 - **Nunca** mover documento de pack sem levar os **subdocumentos embutidos**: o LevelDB guarda
   `!actors.items!<id>.<sub>`, `!actors.items.effects!<id>.<sub>.<sub>` e `!items.effects!<id>.<sub>`
   em chaves próprias. Mover só o principal deixou 1.818 órfãos na reorganização do Duelo e 28.965

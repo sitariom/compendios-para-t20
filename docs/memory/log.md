@@ -574,3 +574,19 @@ Gate de fechamento documentado: `npm run vereditos -- --check`.
 
 **Learned.** Antes de construir extrator, medir o teto dele com dados reais: duas extensões
 plausíveis valiam 1 e 4 materiais — a decisão de não fazer foi mais valiosa que a de fazer.
+
+## 2026-12-07 (13) — A migração quebrou o teste da AVRL e a suíte voltou ao verde
+
+**O que.** `test-avrl-retroactive-fullgor26.js` falhava com `Cannot read properties of undefined
+(reading 'prototypeToken')`: ele injetava anomalias direto em `Ameacas_T20`/`Itens_T20`, packs que a
+F0 esvaziou. A edição 26 vive nos packs hierárquicos (`rt20-026-ameacas`, `-poderes`, `-diarios`,
+`-tabelas`) desde a reorganização. Corrigi o teste **e** `inject-fullgor26.js` (que ainda escrevia
+nos packs legados) para usar os packs da edição.
+
+**Resultado.** Teste retroativo: 727 verificações, 0 erros, 100%. Suíte inteira verde
+(11 arquivos de teste, 0 falhas). `audit` caiu de 429 para **341** — a reinjeção canônica da edição
+26 normalizou ícones e IDs daquele pack (avisos de imagem 418 → 326).
+
+**Learned.** Reorganização de pack é mudança de contrato: todo script que cita pack por nome vira
+dívida imediata. O teste não estava errado sobre o conteúdo — estava errado sobre o **endereço**.
+Varredura sugerida para a F5: `grep -l "Ameacas_T20\|Itens_T20" scripts/` e tratar caso a caso.

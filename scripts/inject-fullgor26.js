@@ -25,6 +25,10 @@ const {
 } = require('./create-entry');
 
 const PACKS_DIR = path.join(__dirname, '..', 'packs');
+// A edicao 26 vive nos packs hierarquicos desde a reorganizacao por publicacao;
+// os packs legados Ameacas_T20/Itens_T20 nao recebem mais conteudo novo.
+const PACK_AMEACAS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas';
+const PACK_ITENS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-poderes';
 const SRC_PACKS_DIR = path.join(__dirname, '..', 'src', 'packs');
 
 const FOLDER_AMEACAS = 'n591wfGB7keSNe7I'; // Pasta "Fullgor dos Deuses" existente
@@ -77,7 +81,7 @@ async function ensureFolder(packName, folderDoc) {
 // ============================================================================
 async function injectThreats() {
   console.log('\n--- Injetando Ameaças da Edição 26 em Ameacas_T20 ---');
-  const db = new ClassicLevel(path.join(PACKS_DIR, 'Ameacas_T20'), { valueEncoding: 'json' });
+  const db = new ClassicLevel(path.join(PACKS_DIR, PACK_AMEACAS), { valueEncoding: 'json' });
   await db.open();
 
   const threats = [];
@@ -777,7 +781,7 @@ async function injectThreats() {
     for (const ed of built.embeddedDocs) {
       await db.put(ed.key, ed.doc);
     }
-    saveToSourcePacks('Ameacas_T20', built.actorDoc, built.embeddedDocs);
+    saveToSourcePacks(PACK_AMEACAS, built.actorDoc, built.embeddedDocs);
     console.log(`✓ Ator "${t.name} (ND ${t.nd})" salvo e espelhado com ${built.embeddedDocs.length} subdocumentos.`);
   }
 
@@ -789,7 +793,7 @@ async function injectThreats() {
 // ============================================================================
 async function injectItems() {
   console.log('\n--- Injetando Itens da Edição 26 em Itens_T20 ---');
-  await ensureFolder('Itens_T20', {
+  await ensureFolder(PACK_ITENS, {
     name: 'Fullgor dos Deuses',
     type: 'Item',
     folder: null,
@@ -801,7 +805,7 @@ async function injectItems() {
     _stats: statsHeader
   });
 
-  const db = new ClassicLevel(path.join(PACKS_DIR, 'Itens_T20'), { valueEncoding: 'json' });
+  const db = new ClassicLevel(path.join(PACKS_DIR, PACK_ITENS), { valueEncoding: 'json' });
   await db.open();
 
   const items = [
@@ -1214,7 +1218,7 @@ async function injectItems() {
       typePath: '!items.effects!',
       doc: e
     }));
-    saveToSourcePacks('Itens_T20', itemDoc, embeddedForSource);
+    saveToSourcePacks(PACK_ITENS, itemDoc, embeddedForSource);
     console.log(`✓ Item "${item.name}" salvo com ${embeddedEffects.length} efeitos.`);
   }
 
