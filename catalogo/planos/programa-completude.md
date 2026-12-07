@@ -122,6 +122,11 @@ registrar → extrair → digerir → autorar → validar → publicar
 2. Conferir os 27 de `T20_valido` (22 livros + 5 cenários) contra a definição de completo — hoje o foco foi diário + magia.
 
 ### F5 — Fechamento e release
+
+Gate de completude: `npm run vereditos -- --check` (falha enquanto houver tipo `PENDENTE`). A fila
+com o tamanho de cada pendência está em `catalogo/vereditos.md` (coluna **marcadores** = páginas com
+a assinatura do tipo na triagem), ordenada por material.
+
 1. Regenerar `catalogo/CATALOGO.md` e `catalogo/fila-processamento.md` a partir do estado real (a fila atual é de 2026-12-05, 134 pendentes, e não reflete as 15 RT20 já processadas).
 2. Relatório de completude: 195 materiais × 5 tipos, com veredito e prova.
 3. `npm run ci:quality`, release, update no mundo de teste, gate de tela `--all`.

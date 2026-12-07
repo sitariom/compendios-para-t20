@@ -557,3 +557,20 @@ O `digest-runner` gerou os 26 diários verbatim, com gate de era (93 e 67 págin
 **Learned.** Material `PUBLICADO` por injeção manual não tem digesto, então o diário fica de fora
 sem ninguém notar: o veredito por tipo pegou o buraco que o status agregado escondia. `packs/` =
 `module.json` = 310.
+
+## 2026-12-07 (12) — Fila com tamanho: os 89 que faltam, medidos
+
+**O que.** `catalogo/vereditos.md` passou a trazer, por material pendente, **quantas páginas** têm
+a assinatura do tipo (triagem). Ex.: `DB-0115` falta só tabela e há **1 página** com instrução de
+rolagem; `PUB-BESTIARIO-FOLCLORE` falta ator com **59 páginas** de ficha.
+
+**Por que não ataquei automático.** Medi duas táticas antes de escrever código: aceitar entradas em
+faixa (`1-2`, `3-4`) renderia **1 material**; exigir `T$` em vez de `Preço` moveria **4** de 82.
+Ambas mexem no critério sem ganho — e a segunda criaria falso `AUSENTE_NA_FONTE` (item sem dado de
+dano, como ração, não tem `1d8`). O gargalo de itens/atores é autoria, não regra.
+
+**Estado.** 93/182 completos; pendências: atores 54, itens 82, tabelas 58, diários 0, macros 0.
+Gate de fechamento documentado: `npm run vereditos -- --check`.
+
+**Learned.** Antes de construir extrator, medir o teto dele com dados reais: duas extensões
+plausíveis valiam 1 e 4 materiais — a decisão de não fazer foi mais valiosa que a de fazer.

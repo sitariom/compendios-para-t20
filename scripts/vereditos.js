@@ -112,7 +112,7 @@ function resumir(linhas) {
   return { materiais: linhas.length, completos, pendentes: linhas.length - completos, porTipo };
 }
 
-function markdown(resumo, linhas) {
+function markdown(resumo, linhas, triagem = {}) {
   const md = [
     '# Vereditos por tipo — acervo T20',
     '',
@@ -125,10 +125,28 @@ function markdown(resumo, linhas) {
     const c = resumo.porTipo[tipo];
     md.push(`| ${ROTULO_TIPO[tipo]} | ${c.CRIADO} | ${c.AUSENTE_NA_FONTE} | ${c.FORA_DE_ESCOPO} | ${c.PENDENTE} |`);
   }
-  md.push('', '## Materiais com pendência (fila real)', '', '| material | série | ed. | pendentes | tipos pendentes |', '| --- | --- | ---: | --- | --- |');
+  md.push(
+    '',
+    '## Materiais com pendência (fila real)',
+    '',
+    'Coluna **marcadores** = páginas com a assinatura estrutural do tipo (triagem). É o tamanho do',
+    'trabalho, não uma estimativa.',
+    '',
+    '| material | série | ed. | pendentes | tipos pendentes | marcadores |',
+    '| --- | --- | ---: | --- | --- | --- |'
+  );
   for (const l of linhas.filter((x) => x.pendentes > 0)) {
     const tipos = TIPOS.filter((t) => l.tipos[t].veredito === 'PENDENTE').join(', ');
-    md.push(`| \`${l.id}\` | ${l.serie || '—'} | ${l.edicao ?? '—'} | ${l.pendentes} | ${tipos} |`);
+    const tri = triagem[l.id] || {};
+    const marcadores = TIPOS.filter((t) => l.tipos[t].veredito === 'PENDENTE')
+      .map((t) => {
+        const d = tri[t];
+        if (!d) return `${t}: —`;
+        if (d.sem_extracao) return `${t}: sem extração`;
+        return `${t}: ${d.paginas_marcadas}p`;
+      })
+      .join(' · ');
+    md.push(`| \`${l.id}\` | ${l.serie || '—'} | ${l.edicao ?? '—'} | ${l.pendentes} | ${tipos} | ${marcadores} |`);
   }
   return md.join('\n') + '\n';
 }
@@ -147,7 +165,7 @@ function main() {
     path.join(ROOT, 'catalogo/vereditos.json'),
     JSON.stringify({ gerado_em: new Date().toISOString(), resumo, materiais: linhas }, null, 1) + '\n'
   );
-  fs.writeFileSync(path.join(ROOT, 'catalogo/vereditos.md'), markdown(resumo, linhas));
+  fs.writeFileSync(path.join(ROOT, 'catalogo/vereditos.md'), markdown(resumo, linhas, triagem));
 
   console.log(`materiais no escopo: ${resumo.materiais} | completos: ${resumo.completos} | pendentes: ${resumo.pendentes}`);
   for (const tipo of TIPOS) {
