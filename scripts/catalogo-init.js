@@ -363,6 +363,7 @@ async function scanAllPacks() {
         documentType: packDef.type,
         subtype: v.type || 'doc',
         pack: packDef.name,
+        packPath: packDef.path,
         packLabel: packDef.label,
         folderPath: chain.join(' / ') || '(raiz)',
         topFolder: chain[0] || '(raiz)',
@@ -599,7 +600,13 @@ async function main() {
     // Digesto concluído sem conteúdo T20 é estado terminal — inclusive para material que já
     // estava publicado com uma versão anterior, mais permissiva, do gate de era.
     else if (digestVazios.has(matId)) initialStatus = 'SEM_CONTEUDO_T20';
-    else if (digestConcluidos.has(matId) && ['EM_DIGESTAO', 'REGISTRADO'].includes(prev?.status))
+    else if (
+      digestConcluidos.has(matId) &&
+      ['EM_DIGESTAO', 'REGISTRADO', 'SEM_CONTEUDO_T20'].includes(prev?.status)
+    )
+      // Digesto concluído COM diários promove material que estava esperando ou marcado como sem
+      // conteúdo: foi o caso de RT20 #1–#4 e #15, que ganharam diários quando a era passou a ser
+      // decidida pela série, mas seguiam travadas em `SEM_CONTEUDO_T20`.
       initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     else if (prev?.status && prev.status !== 'REGISTRADO') initialStatus = prev.status;
 
@@ -658,6 +665,16 @@ async function main() {
     // Se está na pasta Fullgor dos Deuses e não foi atribuído a 25..28, pertence ao legado RT20 #21-#24
     if (!matId && doc.topFolder === 'Fullgor dos Deuses') {
       matId = 'LEGADO-RT20-FULLGOR-PRE25';
+    }
+
+    // Acervo legado reorganizado por publicação (v2.7.23): o pack vive em
+    // `packs/legado/<material>/<material>-{ameacas,itens}` e o documento perdeu a pasta
+    // (`folder: null`). Sem esta regra o init colapsa 4.560 documentos em `LEGADO-(raiz)` e
+    // apaga 49 materiais do catálogo.
+    if (!matId) {
+      const caminhoPack = String(doc.packPath || '').split(String.fromCharCode(92)).join('/');
+      const doLegado = caminhoPack.startsWith('packs/legado/') ? caminhoPack.split('/')[2] : null;
+      if (doLegado) matId = doLegado.toUpperCase();
     }
 
     if (!matId) {

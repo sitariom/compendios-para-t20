@@ -26,7 +26,7 @@ const path = require('path');
 const crypto = require('crypto');
 const zlib = require('zlib');
 const { spawnSync } = require('child_process');
-const { classificarEra } = require('./era-classifier');
+const { classificarEra, classificarEraDoMaterial } = require('./era-classifier');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOGO_DIR = path.join(ROOT, 'catalogo');
@@ -100,11 +100,33 @@ function normDoc(value) {
 const EXTRACAO_JSON = 'extracao.json';
 const EXTRACAO_GZ = 'extracao.json.gz';
 
-/** Lê a extração do material aceitando a forma comprimida (padrão do intake) ou plana (legado). */
+/** Lê a extração do material aceitando a forma comprimida (padrão do intake) ou plana (legado).
+ *
+ * Fallback para `extracao-layout.json.gz` (ordem de leitura por coordenadas, gerada por
+ * `extract-layout.py`): é o único arquivo com texto que alguns materiais têm — sem ele o remap
+ * de era tratava RT20 #1–#4 e #15 como "sem evidência" e deixava a era INDEFINIDO.
+ */
 function lerExtracao(dir) {
   const plano = path.join(dir, EXTRACAO_JSON);
   const gz = path.join(dir, EXTRACAO_GZ);
+  const layout = path.join(dir, 'extracao-layout.json.gz');
   if (fs.existsSync(gz)) return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8'));
+  if (fs.existsSync(plano)) {
+    const dados = JSON.parse(fs.readFileSync(plano, 'utf8'));
+    if (Array.isArray(dados.paginas) && dados.paginas.length) return dados;
+  }
+  if (fs.existsSync(layout)) {
+    const dados = JSON.parse(zlib.gunzipSync(fs.readFileSync(layout)).toString('utf8'));
+    return {
+      ...dados,
+      paginas: (dados.paginas || []).map((pg) => ({
+        pagina: pg.pagina,
+        texto: pg.texto_layout || pg.texto || '',
+        texto_cru: pg.texto || '',
+        colunas: pg.colunas || 1
+      }))
+    };
+  }
   if (fs.existsSync(plano)) return JSON.parse(fs.readFileSync(plano, 'utf8'));
   return null;
 }
@@ -379,7 +401,7 @@ function intakeMaterial(catalogo, material, opts, spellIndex) {
   };
   gravarExtracao(dir, extracaoJson, opts.gzip);
 
-  const era = classificarEra(extracao.paginas);
+  const era = classificarEraDoMaterial(extracao.paginas, material);
   const secoes = detectarSecoes(extracao.paginas);
   const candidatos = dedupe([
     ...detectarAtores(extracao.paginas),
@@ -530,7 +552,7 @@ function remapearEra(materiais, opts = {}) {
       resumo.sem_evidencia_ids.push(material.id);
       continue;
     }
-    const { era } = classificarEra(extracao.paginas);
+    const { era } = classificarEraDoMaterial(extracao.paginas, material);
     resumo.eras[era]++;
     if (material.sistema_era === era) {
       resumo.inalterados++;

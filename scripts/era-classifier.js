@@ -53,4 +53,37 @@ function classificarEra(paginas) {
   return { era, evidencias: cont };
 }
 
-module.exports = { classificarEra };
+/**
+ * Séries que são Tormenta 20 **por definição do catálogo**, não por contagem de marcador.
+ *
+ * A Revista Tormenta 20 tem no sumário matérias de lore, publicidade e uma ficha de criatura
+ * por edição; as edições #1–#4 e #15 ficaram com evidência textual abaixo do limite (4–16 pontos,
+ * ratio 2:1) e eram tratadas como "revista de sistema misturado", herdando a régua da Dragão
+ * Brasil. Mas o statblock dessas edições é Tormenta 20 puro: `ND`, `Defesa`, `Fort/Ref/Von`,
+ * `Pontos de Vida`, `Deslocamento 9m (6q)` — zero `CA`, `Teste de Resistência`, `3D&T`.
+ *
+ * A pasta `T20_valido` é o canon da edição; a série é o canon da revista.
+ */
+const SERIES_T20_POR_DEFINICAO = [/^revista tormenta\s*20$/i];
+
+function materialT20PorDefinicao(material) {
+  if (!material) return false;
+  const serie = String(material.serie || '').trim();
+  if (SERIES_T20_POR_DEFINICAO.some((re) => re.test(serie))) return true;
+  return String(material.arquivo_fonte || '').replace(/\\/g, '/').includes('T20_valido');
+}
+
+/**
+ * Era do material, com o prior de catálogo aplicado sobre a evidência textual.
+ *
+ * @param {Array<{texto?: string}>} paginas
+ * @param {{serie?: string, arquivo_fonte?: string}} [material]
+ * @returns {{era: 'T20'|'TORMENTA_RPG_3.5'|'INDEFINIDO', evidencias: object, origem: 'texto'|'serie'}}
+ */
+function classificarEraDoMaterial(paginas, material) {
+  const resultado = classificarEra(paginas);
+  if (materialT20PorDefinicao(material)) return { ...resultado, era: 'T20', origem: 'serie' };
+  return { ...resultado, origem: 'texto' };
+}
+
+module.exports = { classificarEra, classificarEraDoMaterial, materialT20PorDefinicao, SERIES_T20_POR_DEFINICAO };

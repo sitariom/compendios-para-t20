@@ -430,3 +430,41 @@ A unidade de medida tem de ser o **tipo de artefato por material**, com veredito
 28 packs ilegíveis e invisíveis ao módulo repete o incidente de churn da v2.7.15.
 (3) Régua de era é por **série + capítulo**, não só capítulo: generalizar a regra da Dragão Brasil
 para toda revista custou 5 edições da RT20 sem diário.
+
+## 2026-12-07 (7) — F1: era por série e as cinco edições que faltavam
+
+**O que.** Revista Tormenta 20 #1–#4 e #15 ganharam digesto verbatim (14 diários, 5 packs) e a era
+passou a ser decidida por **série de catálogo + texto**, não só por marcador. Catálogo: 250
+materiais, 20 `PROCESSADO_VALIDACAO_PENDENTE` e 67 `SEM_CONTEUDO_T20` (eram 72).
+
+**Por que.** O `digest-runner` aplicava a régua de *revista de sistema misturado* (Dragão Brasil) a
+toda revista. Nas edições #1–#4/#15 a evidência textual ficou em 4–16 pontos e o ratio `t20 > 2×
+legado` falhou por igualdade (16 vs 8 → INDEFINIDO). Mas o statblock é Tormenta 20 puro: `ND`,
+`Defesa 16, Fort +11, Ref +5, Von +0`, `Pontos de Vida 36`, `Deslocamento 9m (6q)` — zero `CA`,
+`Teste de Resistência`, `3D&T`.
+
+**Como.** `era-classifier` ganhou `classificarEraDoMaterial(paginas, material)`: séries listadas em
+`SERIES_T20_POR_DEFINICAO` (Revista Tormenta 20) e a pasta `T20_valido` são T20 por definição do
+catálogo; a Dragão Brasil continua na régua por capítulo. `catalogo-intake --remap` passou a usar a
+mesma função e a ler `extracao-layout.json.gz` (sem isso as 5 edições eram "sem evidência").
+Resultado do remap: 39 eras corrigidas — RT20 #1–#20, #22–#33 e 9 publicações de `T20_valido`.
+
+**Dois defeitos de init corrigidos.**
+1. `catalogo:init` apagava 49 materiais legado (250 → 201) porque mapeava o acervo pelos packs
+   `Ameacas_T20`/`Itens_T20`, esvaziados pela reorganização da F0. Agora o material vem do caminho
+   `packs/legado/<material>/…`.
+2. Material com digesto concluído e diários seguia travado em `SEM_CONTEUDO_T20`: a promoção só
+   valia para `EM_DIGESTAO`/`REGISTRADO`. Agora vale também para `SEM_CONTEUDO_T20`.
+
+**Título de diário.** "ND 13 — Duelo de Dragões — Edição 15" era linha de ficha virando nome de
+artigo. `ND` numa página de ficha (que tem `Defesa`/`Pontos de Vida`) passou a ser recusado; sem
+cabeçalho legível o diário fica com a faixa de páginas.
+
+**Evidência.** `npm run audit` 429 (418 avisos de imagem + 11 IDs antigos, inalterado);
+`validate:conformance` 11.360 checagens / 432 erros — os mesmos de antes, todos em RT20 por falta de
+`Fonte:`; `test:era` 6/6, `test:intake` 6/6, `test:biography` 8/8; `openspec validate --strict` 12/12.
+
+**Learned.** (1) Era é decisão de **catálogo + texto**: generalizar a régua de uma revista para
+todas custou 5 edições sem diário. (2) `> 2×` com igualdade exata é armadilha de limiar: 16 vs 8 é
+"duas vezes", não "mais que duas vezes". (3) Init que reconstrói o catálogo a partir de packs
+precisa conhecer **todo** layout de pack — a reorganização da F0 cegou o init para o legado.

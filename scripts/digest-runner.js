@@ -24,7 +24,7 @@ const zlib = require('zlib');
 const { ClassicLevel } = require('classic-level');
 
 const { buildJournalEntry } = require('./create-entry');
-const { classificarEra } = require('./era-classifier');
+const { classificarEra, classificarEraDoMaterial } = require('./era-classifier');
 const { resolveTargetPack, PACK_PREFIX_ALIASES } = require('./catalogo-init');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -227,6 +227,8 @@ function agruparCapitulos(paginas, eraMaterial) {
 function tituloDoCapitulo(capitulo) {
   for (const pg of capitulo.paginas) {
     const linhas = String(pg.texto || '').split(/\r?\n/);
+    // Página de ficha: o ND que aparece nela é estatística, não nome de artigo.
+    const paginaDeFicha = /Defesa\s*\d|Pontos de Vida/i.test(String(pg.texto || ''));
     for (const linha of linhas.slice(0, 6)) {
       const t = normaliza(linha);
       if (t.length < 4 || t.length > 60) continue;
@@ -242,6 +244,10 @@ function tituloDoCapitulo(capitulo) {
       // estatística e o diário saía nomeado "PONTOS DE VIDA 280 — ...".
       // Espaço duplo do PDF ("PONTOS DE  VIDA 280") tem de ser colapsado antes do teste.
       if (/^(iniciativa|defesa|pontos de (vida|mana)|deslocamento|tesouro|per[ií]cias|corpo a corpo|equipamento|ataque)( |$)/i.test(t)) continue;
+      // "ND 13" sozinho numa página de ficha é a linha de ND do statblock (Duelo de Dragões #15
+      // saía como "ND 13 — Duelo de Dragões…"). Sem cabeçalho legível, o diário fica com a faixa
+      // de páginas, que é verdadeira.
+      if (paginaDeFicha && /^nd\s*[\d/]+$/i.test(t)) continue;
       return t.replace(/[.!?]+$/, '');
     }
   }
@@ -364,12 +370,10 @@ function planejar(material, opcoes = {}) {
   const ext = lerExtracao(material.id);
   if (!ext) return { material, erro: 'SEM_EXTRACAO', diarios: [], rejeitadas: [] };
 
-  // Prior de catálogo: material que veio de `T20_valido` é publicação Tormenta20 por definição
-  // (a pasta é o canon da edição). O gate por marcador existe para as REVISTAS, que misturam
-  // 3D&T, Tormenta RPG e D20 na mesma edição.
-  const daPastaT20 = String(material.arquivo_fonte || '').replace(/\\/g, '/').includes('T20_valido');
-  const eraDetectada = classificarEra(ext.paginas || []).era;
-  const eraMaterial = daPastaT20 || eraDetectada === 'T20' ? 'T20' : eraDetectada;
+  // Prior de catálogo (`classificarEraDoMaterial`): `T20_valido` é o canon da edição e a série
+  // Revista Tormenta 20 é Tormenta 20 por definição do catálogo. O gate por marcador continua
+  // valendo para a Dragão Brasil, que realmente mistura 3D&T, Tormenta RPG e D20 na mesma edição.
+  const eraMaterial = classificarEraDoMaterial(ext.paginas || [], material).era;
   const paginas = (ext.paginas || []).map((pg) => {
     const cls = paginaAproveitavel(pg.texto);
     const m = cls.entra ? marcadores(pg.texto) : { t20: 0, legado: 0 };
