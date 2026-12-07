@@ -95,9 +95,28 @@ function escapeHtml(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
+/**
+ * Extração do material, com preferência para a versão com ORDEM DE LEITURA
+ * (`extracao-layout.json.gz`, gerada por `scripts/extract-layout.py`).
+ *
+ * O texto cru do PDF intercala as colunas; o layout reconstrói a ordem visual, o que muda a
+ * qualidade do diário (parágrafo inteiro em vez de frase cortada) e é pré-requisito do parser
+ * de ficha de ameaça.
+ */
 function lerExtracao(materialId) {
+  const layout = path.join(MATERIAIS_DIR, materialId, 'extracao-layout.json.gz');
   const gz = path.join(MATERIAIS_DIR, materialId, 'extracao.json.gz');
   const plano = path.join(MATERIAIS_DIR, materialId, 'extracao.json');
+  if (fs.existsSync(layout)) {
+    const dados = JSON.parse(zlib.gunzipSync(fs.readFileSync(layout)).toString('utf8'));
+    const paginas = (dados.paginas || []).map((pg) => ({
+      pagina: pg.pagina,
+      texto: pg.texto_layout || pg.texto || '',
+      texto_cru: pg.texto || '',
+      colunas: pg.colunas || 1
+    }));
+    return { ...dados, paginas };
+  }
   if (fs.existsSync(gz)) return JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8'));
   if (fs.existsSync(plano)) return JSON.parse(fs.readFileSync(plano, 'utf8'));
   return null;
