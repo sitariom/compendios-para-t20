@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.7.21 — 2026-12-07
+
+- **Digesto das 20 edições da Revista Tormenta 20**: extração com ordem de leitura e digesto
+  verbatim geraram **50 diários** em 15 packs `rt20-00N-diarios`. As edições 1–4 e 15 ficam sem
+  digesto porque a era do material é INDEFINIDO e nenhum capítulo assina Tormenta20 — o gate foi
+  preservado, nada foi forçado.
+- **Caminho de pack**: `digest-runner` passou a incluir a campanha no path
+  (`revista-tormenta-20/duelo-de-dragoes/edicao-N/...`), igual ao layout das edições 21+.
+
+
 ## v2.7.20 — 2026-12-07
 
 - **Duelo de Dragões organizado por edição**: 179 atores que estavam todos na pasta

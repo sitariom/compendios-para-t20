@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.20",
+  "version": "2.7.21",
   "authors": [
     {
       "name": "sitariom",
@@ -1020,6 +1020,251 @@
       "system": "tormenta20"
     },
     {
+      "name": "rt20-001-ameacas",
+      "label": "Ameaças & Perigos (RT20-001)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-002-ameacas",
+      "label": "Ameaças & Perigos (RT20-002)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-003-ameacas",
+      "label": "Ameaças & Perigos (RT20-003)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-004-ameacas",
+      "label": "Ameaças & Perigos (RT20-004)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-005-ameacas",
+      "label": "Ameaças & Perigos (RT20-005)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-005-diarios",
+      "label": "Diários (RT20-005)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-006-ameacas",
+      "label": "Ameaças & Perigos (RT20-006)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-006-diarios",
+      "label": "Diários (RT20-006)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-007-ameacas",
+      "label": "Ameaças & Perigos (RT20-007)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-007-diarios",
+      "label": "Diários (RT20-007)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-008-ameacas",
+      "label": "Ameaças & Perigos (RT20-008)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-008-diarios",
+      "label": "Diários (RT20-008)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-009-ameacas",
+      "label": "Ameaças & Perigos (RT20-009)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-009-diarios",
+      "label": "Diários (RT20-009)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-010-ameacas",
+      "label": "Ameaças & Perigos (RT20-010)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-010-diarios",
+      "label": "Diários (RT20-010)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-011-ameacas",
+      "label": "Ameaças & Perigos (RT20-011)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-011-diarios",
+      "label": "Diários (RT20-011)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-012-ameacas",
+      "label": "Ameaças & Perigos (RT20-012)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-012-diarios",
+      "label": "Diários (RT20-012)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-013-ameacas",
+      "label": "Ameaças & Perigos (RT20-013)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-013-diarios",
+      "label": "Diários (RT20-013)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-014-ameacas",
+      "label": "Ameaças & Perigos (RT20-014)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-014-diarios",
+      "label": "Diários (RT20-014)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-015-ameacas",
+      "label": "Ameaças & Perigos (RT20-015)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-016-ameacas",
+      "label": "Ameaças & Perigos (RT20-016)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-016-diarios",
+      "label": "Diários (RT20-016)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-017-ameacas",
+      "label": "Ameaças & Perigos (RT20-017)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-017-diarios",
+      "label": "Diários (RT20-017)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-018-ameacas",
+      "label": "Ameaças & Perigos (RT20-018)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-018-diarios",
+      "label": "Diários (RT20-018)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-019-ameacas",
+      "label": "Ameaças & Perigos (RT20-019)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-019-diarios",
+      "label": "Diários (RT20-019)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-020-ameacas",
+      "label": "Ameaças & Perigos (RT20-020)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-020-diarios",
+      "label": "Diários (RT20-020)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "rt20-021-ameacas",
       "label": "Ameaças & Perigos (RT20-021)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
@@ -1472,146 +1717,6 @@
       "label": "Tabelas (RT20-033)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-tabelas",
       "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-001-ameacas",
-      "label": "Ameaças & Perigos (RT20-001)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-002-ameacas",
-      "label": "Ameaças & Perigos (RT20-002)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-003-ameacas",
-      "label": "Ameaças & Perigos (RT20-003)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-004-ameacas",
-      "label": "Ameaças & Perigos (RT20-004)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-005-ameacas",
-      "label": "Ameaças & Perigos (RT20-005)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-006-ameacas",
-      "label": "Ameaças & Perigos (RT20-006)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-007-ameacas",
-      "label": "Ameaças & Perigos (RT20-007)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-008-ameacas",
-      "label": "Ameaças & Perigos (RT20-008)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-009-ameacas",
-      "label": "Ameaças & Perigos (RT20-009)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-010-ameacas",
-      "label": "Ameaças & Perigos (RT20-010)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-011-ameacas",
-      "label": "Ameaças & Perigos (RT20-011)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-012-ameacas",
-      "label": "Ameaças & Perigos (RT20-012)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-013-ameacas",
-      "label": "Ameaças & Perigos (RT20-013)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-014-ameacas",
-      "label": "Ameaças & Perigos (RT20-014)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-015-ameacas",
-      "label": "Ameaças & Perigos (RT20-015)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-016-ameacas",
-      "label": "Ameaças & Perigos (RT20-016)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-017-ameacas",
-      "label": "Ameaças & Perigos (RT20-017)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-018-ameacas",
-      "label": "Ameaças & Perigos (RT20-018)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-019-ameacas",
-      "label": "Ameaças & Perigos (RT20-019)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-020-ameacas",
-      "label": "Ameaças & Perigos (RT20-020)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
-      "type": "Actor",
       "system": "tormenta20"
     }
   ],
@@ -2289,6 +2394,118 @@
           "sorting": "m",
           "packs": [
             "pub-skyfall-diarios"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Revista Tormenta 20",
+      "sorting": "a",
+      "packs": [],
+      "folders": [
+        {
+          "name": "Edição 10",
+          "sorting": "m",
+          "packs": [
+            "rt20-010-diarios"
+          ]
+        },
+        {
+          "name": "Edição 11",
+          "sorting": "m",
+          "packs": [
+            "rt20-011-diarios"
+          ]
+        },
+        {
+          "name": "Edição 12",
+          "sorting": "m",
+          "packs": [
+            "rt20-012-diarios"
+          ]
+        },
+        {
+          "name": "Edição 13",
+          "sorting": "m",
+          "packs": [
+            "rt20-013-diarios"
+          ]
+        },
+        {
+          "name": "Edição 14",
+          "sorting": "m",
+          "packs": [
+            "rt20-014-diarios"
+          ]
+        },
+        {
+          "name": "Edição 16",
+          "sorting": "m",
+          "packs": [
+            "rt20-016-diarios"
+          ]
+        },
+        {
+          "name": "Edição 17",
+          "sorting": "m",
+          "packs": [
+            "rt20-017-diarios"
+          ]
+        },
+        {
+          "name": "Edição 18",
+          "sorting": "m",
+          "packs": [
+            "rt20-018-diarios"
+          ]
+        },
+        {
+          "name": "Edição 19",
+          "sorting": "m",
+          "packs": [
+            "rt20-019-diarios"
+          ]
+        },
+        {
+          "name": "Edição 20",
+          "sorting": "m",
+          "packs": [
+            "rt20-020-diarios"
+          ]
+        },
+        {
+          "name": "Edição 5",
+          "sorting": "m",
+          "packs": [
+            "rt20-005-diarios"
+          ]
+        },
+        {
+          "name": "Edição 6",
+          "sorting": "m",
+          "packs": [
+            "rt20-006-diarios"
+          ]
+        },
+        {
+          "name": "Edição 7",
+          "sorting": "m",
+          "packs": [
+            "rt20-007-diarios"
+          ]
+        },
+        {
+          "name": "Edição 8",
+          "sorting": "m",
+          "packs": [
+            "rt20-008-diarios"
+          ]
+        },
+        {
+          "name": "Edição 9",
+          "sorting": "m",
+          "packs": [
+            "rt20-009-diarios"
           ]
         }
       ]

@@ -262,7 +262,9 @@ function packDoMaterial(material) {
     const edicao = Number(material.id.replace('RT20-', ''));
     return {
       packName,
-      packPath: `packs/revistas/revista-tormenta-20/edicao-${edicao}/${packName}`,
+      // A campanha entra no caminho: é o layout que as edições 21+ já usam
+      // (`revista-tormenta-20/fulgor-dos-deuses/edicao-21/...`).
+      packPath: `packs/revistas/revista-tormenta-20/${slugify(material.campanha || 'avulsa')}/edicao-${edicao}/${packName}`,
       folderRaiz: 'Revista Tormenta 20',
       folderNome: `Edição ${edicao}`
     };
