@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:25:17.195Z",
+  "executado_em": "2026-12-07T04:39:42.624Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0213:6qjJ39DpoPpGKFOq",
-      "nome": "ESPADA CAÓTICA — Dragão Brasil #213, p. 62–69",
+      "id": "journalentry:db-0213:2hl0qUkFXMLNnDRF",
+      "nome": "Dragão Brasil #213 — p. 71–74",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_6qjJ39DpoPpGKFOq.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_2hl0qUkFXMLNnDRF.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,43 +78,23 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 62",
-          "chars": 1792,
+          "nome": "p. 71",
+          "chars": 3333,
           "temFonte": true
         },
         {
-          "nome": "p. 63",
-          "chars": 2878,
+          "nome": "p. 72",
+          "chars": 3512,
           "temFonte": true
         },
         {
-          "nome": "p. 64",
-          "chars": 975,
+          "nome": "p. 73",
+          "chars": 3714,
           "temFonte": true
         },
         {
-          "nome": "p. 65",
-          "chars": 2976,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 66",
-          "chars": 3000,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 67",
-          "chars": 3060,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 68",
-          "chars": 3160,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 69",
-          "chars": 1561,
+          "nome": "p. 74",
+          "chars": 3303,
           "temFonte": true
         }
       ],
@@ -124,11 +104,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0213:Bgx8pR0xpDh6iun7",
-      "nome": "RESENHA — Dragão Brasil #213, p. 8–17",
+      "id": "journalentry:db-0213:8bzfVYGm9FRKvLyR",
+      "nome": "AÇÕES DE AFINIDADE — Dragão Brasil #213, p. 27–35",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_Bgx8pR0xpDh6iun7.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0213\\playwright-evidencias\\JournalEntry_8bzfVYGm9FRKvLyR.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -153,53 +133,48 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 8",
-          "chars": 2098,
+          "nome": "p. 27",
+          "chars": 2706,
           "temFonte": true
         },
         {
-          "nome": "p. 9",
-          "chars": 1700,
+          "nome": "p. 28",
+          "chars": 2484,
           "temFonte": true
         },
         {
-          "nome": "p. 10",
-          "chars": 1987,
+          "nome": "p. 29",
+          "chars": 1835,
           "temFonte": true
         },
         {
-          "nome": "p. 11",
-          "chars": 1415,
+          "nome": "p. 30",
+          "chars": 2353,
           "temFonte": true
         },
         {
-          "nome": "p. 12",
-          "chars": 2187,
+          "nome": "p. 31",
+          "chars": 3336,
           "temFonte": true
         },
         {
-          "nome": "p. 13",
-          "chars": 1532,
+          "nome": "p. 32",
+          "chars": 2221,
           "temFonte": true
         },
         {
-          "nome": "p. 14",
-          "chars": 3083,
+          "nome": "p. 33",
+          "chars": 3148,
           "temFonte": true
         },
         {
-          "nome": "p. 15",
-          "chars": 3171,
+          "nome": "p. 34",
+          "chars": 2768,
           "temFonte": true
         },
         {
-          "nome": "p. 16",
-          "chars": 2886,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 17",
-          "chars": 1669,
+          "nome": "p. 35",
+          "chars": 1539,
           "temFonte": true
         }
       ],

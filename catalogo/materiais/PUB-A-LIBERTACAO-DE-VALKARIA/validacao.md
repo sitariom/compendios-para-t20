@@ -1,13 +1,13 @@
 # Validação — A Libertação de Valkária (PUB-A-LIBERTACAO-DE-VALKARIA)
 
-- **Status:** `VALIDADO`
+- **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `sha256:a263158f8219257bb183f8a8ba56de350a77740480e712d874ee240954dd4d46`
 - **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
 - **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
 - **Total de Artefatos:** 27
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `APROVADO`
 
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |

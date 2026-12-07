@@ -1,13 +1,13 @@
 # Validação — Dragão Brasil #209 (DB-0209)
 
-- **Status:** `VALIDADO`
+- **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `sha256:d68e561464cf00555b787b479f95a644435b5ffb978c09b8d79821256fd671c1`
 - **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
 - **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
 - **Total de Artefatos:** 15
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `APROVADO`
 
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |

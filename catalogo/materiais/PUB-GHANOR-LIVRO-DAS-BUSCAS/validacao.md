@@ -1,13 +1,13 @@
 # Validação — A Lenda de Ghanor — O Livro das Buscas (PUB-GHANOR-LIVRO-DAS-BUSCAS)
 
-- **Status:** `VALIDADO`
+- **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `sha256:eb60f8856eab1d33632cc1a679d384ac0fc4abc6a0e157b9bd0fa9d8c260bb5e`
 - **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
 - **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
 - **Total de Artefatos:** 12
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `APROVADO`
 
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |

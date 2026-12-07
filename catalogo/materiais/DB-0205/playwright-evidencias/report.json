@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:24:04.746Z",
+  "executado_em": "2026-12-07T04:38:27.481Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0205:3HE53VyOyKxEeIey",
-      "nome": "SEJA UM APOIADOR — Dragão Brasil #205, p. 110–119",
+      "id": "journalentry:db-0205:08vxt2CYJpEcTArZ",
+      "nome": "DRAGAO — Dragão Brasil #205, p. 1–6",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_3HE53VyOyKxEeIey.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_08vxt2CYJpEcTArZ.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 110",
-          "chars": 2072,
+          "nome": "p. 1",
+          "chars": 437,
           "temFonte": true
         },
         {
-          "nome": "p. 111",
-          "chars": 2901,
+          "nome": "p. 2",
+          "chars": 3252,
           "temFonte": true
         },
         {
-          "nome": "p. 112",
-          "chars": 2580,
+          "nome": "p. 3",
+          "chars": 1515,
           "temFonte": true
         },
         {
-          "nome": "p. 113",
-          "chars": 2917,
+          "nome": "p. 4",
+          "chars": 848,
           "temFonte": true
         },
         {
-          "nome": "p. 114",
-          "chars": 2803,
+          "nome": "p. 5",
+          "chars": 2795,
           "temFonte": true
         },
         {
-          "nome": "p. 115",
-          "chars": 3048,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 116",
-          "chars": 2838,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 117",
-          "chars": 2845,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 118",
-          "chars": 2826,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 119",
-          "chars": 2657,
+          "nome": "p. 6",
+          "chars": 2124,
           "temFonte": true
         }
       ],
@@ -134,11 +114,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0205:4SOWjvG8qw86cPN4",
-      "nome": "PODERES DE — Dragão Brasil #205, p. 54–60",
+      "id": "journalentry:db-0205:27prVd92yNRMovvn",
+      "nome": "RESENHA — Dragão Brasil #205, p. 8–17",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_4SOWjvG8qw86cPN4.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0205\\playwright-evidencias\\JournalEntry_27prVd92yNRMovvn.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,38 +143,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 54",
-          "chars": 474,
+          "nome": "p. 8",
+          "chars": 2142,
           "temFonte": true
         },
         {
-          "nome": "p. 55",
-          "chars": 3219,
+          "nome": "p. 9",
+          "chars": 2977,
           "temFonte": true
         },
         {
-          "nome": "p. 56",
-          "chars": 2168,
+          "nome": "p. 10",
+          "chars": 1880,
           "temFonte": true
         },
         {
-          "nome": "p. 57",
-          "chars": 1663,
+          "nome": "p. 11",
+          "chars": 2028,
           "temFonte": true
         },
         {
-          "nome": "p. 58",
-          "chars": 2836,
+          "nome": "p. 12",
+          "chars": 1755,
           "temFonte": true
         },
         {
-          "nome": "p. 59",
-          "chars": 1810,
+          "nome": "p. 13",
+          "chars": 2390,
           "temFonte": true
         },
         {
-          "nome": "p. 60",
-          "chars": 1817,
+          "nome": "p. 14",
+          "chars": 3147,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 2915,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 2831,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 1418,
           "temFonte": true
         }
       ],

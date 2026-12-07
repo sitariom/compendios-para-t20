@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:25:51.631Z",
+  "executado_em": "2026-12-07T04:40:17.388Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,56 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0222:H92Oyhc3S3ikRCAl",
+      "id": "journalentry:db-0222:8HPmKdJNvqhvXoYB",
+      "nome": "COMPLEMENTOS DE — Dragão Brasil #222, p. 5–6",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_8HPmKdJNvqhvXoYB.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 5",
+          "chars": 1827,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 2624,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0222:BSpg6FYGmVR3G3k9",
       "nome": "ATLETA — Dragão Brasil #222, p. 32–33",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_H92Oyhc3S3ikRCAl.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_BSpg6FYGmVR3G3k9.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -85,91 +130,6 @@
         {
           "nome": "p. 33",
           "chars": 2662,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0222:I5W4XcIRlLZCXypJ",
-      "nome": "TOOLBOX — Dragão Brasil #222, p. 45–54",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0222\\playwright-evidencias\\JournalEntry_I5W4XcIRlLZCXypJ.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 45",
-          "chars": 2244,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 46",
-          "chars": 700,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 47",
-          "chars": 3468,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 48",
-          "chars": 3465,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 49",
-          "chars": 2710,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 50",
-          "chars": 3425,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 51",
-          "chars": 2600,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 52",
-          "chars": 3435,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 53",
-          "chars": 2961,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 54",
-          "chars": 2178,
           "temFonte": true
         }
       ],

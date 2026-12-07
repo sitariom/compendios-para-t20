@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:22:47.768Z",
+  "executado_em": "2026-12-07T04:37:05.045Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0180:0d1UhY1DrfKIsT92",
+      "id": "journalentry:db-0180:BGg0MLEFmnOJfOzH",
       "nome": "Dragão Brasil #180 — p. 21–24",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0180\\playwright-evidencias\\JournalEntry_0d1UhY1DrfKIsT92.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0180\\playwright-evidencias\\JournalEntry_BGg0MLEFmnOJfOzH.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -104,11 +104,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0180:ftidPhtBG41kjhCB",
-      "nome": "A D A P T A Ç Ã O — Dragão Brasil #180, p. 11–20",
+      "id": "journalentry:db-0180:lLs03Mmi5kmDNxpK",
+      "nome": "ENCONTRO ALEATÓRIO — Dragão Brasil #180, p. 1–8",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0180\\playwright-evidencias\\JournalEntry_ftidPhtBG41kjhCB.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0180\\playwright-evidencias\\JournalEntry_lLs03Mmi5kmDNxpK.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -133,53 +133,43 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 11",
-          "chars": 6883,
+          "nome": "p. 1",
+          "chars": 995,
           "temFonte": true
         },
         {
-          "nome": "p. 12",
-          "chars": 7735,
+          "nome": "p. 2",
+          "chars": 1023,
           "temFonte": true
         },
         {
-          "nome": "p. 13",
-          "chars": 3759,
+          "nome": "p. 3",
+          "chars": 5146,
           "temFonte": true
         },
         {
-          "nome": "p. 14",
-          "chars": 2705,
+          "nome": "p. 4",
+          "chars": 4093,
           "temFonte": true
         },
         {
-          "nome": "p. 15",
-          "chars": 8117,
+          "nome": "p. 5",
+          "chars": 6373,
           "temFonte": true
         },
         {
-          "nome": "p. 16",
-          "chars": 7472,
+          "nome": "p. 6",
+          "chars": 2939,
           "temFonte": true
         },
         {
-          "nome": "p. 17",
-          "chars": 3302,
+          "nome": "p. 7",
+          "chars": 6919,
           "temFonte": true
         },
         {
-          "nome": "p. 18",
-          "chars": 4440,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 19",
-          "chars": 4819,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 20",
-          "chars": 6808,
+          "nome": "p. 8",
+          "chars": 6527,
           "temFonte": true
         }
       ],

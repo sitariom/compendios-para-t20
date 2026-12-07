@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:33:44.727Z",
+  "executado_em": "2026-12-07T04:48:22.179Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-ghanor-livro-das-buscas:48vwWNbLGH73HhAe",
-      "nome": "EM PELE DE LOBO — A Lenda de Ghanor — O Livro das Buscas, p. 51–60",
+      "id": "journalentry:pub-ghanor-livro-das-buscas:368PIdxS5YuXXrQO",
+      "nome": "ENCONTROS — A Lenda de Ghanor — O Livro das Buscas, p. 51–60",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_48vwWNbLGH73HhAe.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_368PIdxS5YuXXrQO.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -79,52 +79,52 @@
       "paginas": [
         {
           "nome": "p. 51",
-          "chars": 3450,
+          "chars": 3448,
           "temFonte": true
         },
         {
           "nome": "p. 52",
-          "chars": 4060,
+          "chars": 4048,
           "temFonte": true
         },
         {
           "nome": "p. 53",
-          "chars": 4771,
+          "chars": 4769,
           "temFonte": true
         },
         {
           "nome": "p. 54",
-          "chars": 4838,
+          "chars": 4836,
           "temFonte": true
         },
         {
           "nome": "p. 55",
-          "chars": 4458,
+          "chars": 4447,
           "temFonte": true
         },
         {
           "nome": "p. 56",
-          "chars": 4900,
+          "chars": 4897,
           "temFonte": true
         },
         {
           "nome": "p. 57",
-          "chars": 4288,
+          "chars": 4286,
           "temFonte": true
         },
         {
           "nome": "p. 58",
-          "chars": 4291,
+          "chars": 4288,
           "temFonte": true
         },
         {
           "nome": "p. 59",
-          "chars": 4452,
+          "chars": 4450,
           "temFonte": true
         },
         {
           "nome": "p. 60",
-          "chars": 4010,
+          "chars": 4007,
           "temFonte": true
         }
       ],
@@ -134,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-ghanor-livro-das-buscas:A468Q2Kv6mDe5TLc",
-      "nome": "SEMENTES DE AVENTURAS — A Lenda de Ghanor — O Livro das Buscas, p. 97–99",
+      "id": "journalentry:pub-ghanor-livro-das-buscas:3P6BFU06i6WTaSa0",
+      "nome": "SANTA SICÁRIA — A Lenda de Ghanor — O Livro das Buscas, p. 27–36",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_A468Q2Kv6mDe5TLc.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-LIVRO-DAS-BUSCAS\\playwright-evidencias\\JournalEntry_3P6BFU06i6WTaSa0.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,18 +163,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 97",
-          "chars": 2773,
+          "nome": "p. 27",
+          "chars": 3789,
           "temFonte": true
         },
         {
-          "nome": "p. 98",
-          "chars": 4721,
+          "nome": "p. 28",
+          "chars": 358,
           "temFonte": true
         },
         {
-          "nome": "p. 99",
-          "chars": 1134,
+          "nome": "p. 29",
+          "chars": 4527,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 4251,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 3581,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 32",
+          "chars": 2400,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 33",
+          "chars": 4030,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 34",
+          "chars": 3914,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 3706,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 3250,
           "temFonte": true
         }
       ],

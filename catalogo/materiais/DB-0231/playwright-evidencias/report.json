@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:30:25.681Z",
+  "executado_em": "2026-12-07T04:44:58.633Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -892,9 +892,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de encontros sob o sol escaldante das dunas de Halak-Tûr, o Deserto da Perdição. 1d6 1d6 2 2 2 Caravana Nômade Encontro social e comércio com tribos do deserto.",
+          "texto": "Tabela de encontros sob o sol escaldante das dunas de Halak-Tûr, o Deserto da Perdição. 1d6 1d6 6 6 6 Tempestade de Areia Solar Perigo climático extremo sob o sol de Azgher.",
           "resultado": [
-            "Caravana Nômade"
+            "Tempestade de Areia Solar"
           ]
         }
       },
@@ -940,9 +940,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de perigos e horrores mortos-vivos sob a noite gélida de Tenebra em Halak-Tûr. 1d6 1d6 2 2 2 Horda do Ressecado Líder Encontro de alto risco contra comandante de 280 PV.",
+          "texto": "Tabela de perigos e horrores mortos-vivos sob a noite gélida de Tenebra em Halak-Tûr. 1d6 1d6 4 4 4 Frio Sobrenatural Condição climática hostil das noites do deserto.",
           "resultado": [
-            "Horda do Ressecado Líder"
+            "Frio Sobrenatural"
           ]
         }
       },

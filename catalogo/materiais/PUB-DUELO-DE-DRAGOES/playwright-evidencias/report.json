@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:33:04.395Z",
+  "executado_em": "2026-12-07T04:47:39.687Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-duelo-de-dragoes:1lFfCsznyYbUMNtR",
-      "nome": "Duelo de Dragões — p. 420–425",
+      "id": "journalentry:pub-duelo-de-dragoes:0sZRokmf1gsSOTLp",
+      "nome": "Duelo de Dragões — p. 541–546",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-DUELO-DE-DRAGOES\\playwright-evidencias\\JournalEntry_1lFfCsznyYbUMNtR.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-DUELO-DE-DRAGOES\\playwright-evidencias\\JournalEntry_0sZRokmf1gsSOTLp.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,33 +78,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 420",
-          "chars": 5415,
+          "nome": "p. 541",
+          "chars": 5203,
           "temFonte": true
         },
         {
-          "nome": "p. 421",
-          "chars": 5338,
+          "nome": "p. 542",
+          "chars": 5203,
           "temFonte": true
         },
         {
-          "nome": "p. 422",
-          "chars": 2784,
+          "nome": "p. 543",
+          "chars": 4354,
           "temFonte": true
         },
         {
-          "nome": "p. 423",
-          "chars": 4470,
+          "nome": "p. 544",
+          "chars": 7268,
           "temFonte": true
         },
         {
-          "nome": "p. 424",
-          "chars": 7477,
+          "nome": "p. 545",
+          "chars": 7184,
           "temFonte": true
         },
         {
-          "nome": "p. 425",
-          "chars": 6895,
+          "nome": "p. 546",
+          "chars": 6728,
           "temFonte": true
         }
       ],
@@ -114,11 +114,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-duelo-de-dragoes:1OuQ2PdregfcXw27",
-      "nome": "Duelo de Dragões — p. 469–478",
+      "id": "journalentry:pub-duelo-de-dragoes:28hV1VFbG1T7S3nP",
+      "nome": "ND 14 — Duelo de Dragões, p. 479–487",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-DUELO-DE-DRAGOES\\playwright-evidencias\\JournalEntry_1OuQ2PdregfcXw27.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-DUELO-DE-DRAGOES\\playwright-evidencias\\JournalEntry_28hV1VFbG1T7S3nP.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -143,53 +143,48 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 469",
-          "chars": 3777,
+          "nome": "p. 479",
+          "chars": 3286,
           "temFonte": true
         },
         {
-          "nome": "p. 470",
-          "chars": 4104,
+          "nome": "p. 480",
+          "chars": 4788,
           "temFonte": true
         },
         {
-          "nome": "p. 471",
-          "chars": 3690,
+          "nome": "p. 481",
+          "chars": 4917,
           "temFonte": true
         },
         {
-          "nome": "p. 472",
-          "chars": 4018,
+          "nome": "p. 482",
+          "chars": 4952,
           "temFonte": true
         },
         {
-          "nome": "p. 473",
-          "chars": 1677,
+          "nome": "p. 483",
+          "chars": 4789,
           "temFonte": true
         },
         {
-          "nome": "p. 474",
-          "chars": 4710,
+          "nome": "p. 484",
+          "chars": 4392,
           "temFonte": true
         },
         {
-          "nome": "p. 475",
-          "chars": 3722,
+          "nome": "p. 485",
+          "chars": 3399,
           "temFonte": true
         },
         {
-          "nome": "p. 476",
-          "chars": 4840,
+          "nome": "p. 486",
+          "chars": 5678,
           "temFonte": true
         },
         {
-          "nome": "p. 477",
-          "chars": 5351,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 478",
-          "chars": 5669,
+          "nome": "p. 487",
+          "chars": 3809,
           "temFonte": true
         }
       ],

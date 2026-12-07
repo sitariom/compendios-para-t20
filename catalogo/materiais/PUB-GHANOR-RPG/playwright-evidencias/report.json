@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:33:50.961Z",
+  "executado_em": "2026-12-07T04:48:28.756Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-ghanor-rpg:0QZlj7libLJWK2h3",
-      "nome": "CAPÍTULO TRÊS — A Lenda de Ghanor RPG, p. 124–131",
+      "id": "journalentry:pub-ghanor-rpg:0epEXrIFq9oqoFir",
+      "nome": "A Lenda de Ghanor RPG — p. 27–36",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0QZlj7libLJWK2h3.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0epEXrIFq9oqoFir.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,43 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 124",
-          "chars": 3899,
+          "nome": "p. 27",
+          "chars": 2775,
           "temFonte": true
         },
         {
-          "nome": "p. 125",
-          "chars": 1853,
+          "nome": "p. 28",
+          "chars": 2819,
           "temFonte": true
         },
         {
-          "nome": "p. 126",
-          "chars": 3198,
+          "nome": "p. 29",
+          "chars": 3592,
           "temFonte": true
         },
         {
-          "nome": "p. 127",
-          "chars": 3737,
+          "nome": "p. 30",
+          "chars": 1194,
           "temFonte": true
         },
         {
-          "nome": "p. 128",
-          "chars": 4682,
+          "nome": "p. 31",
+          "chars": 3525,
           "temFonte": true
         },
         {
-          "nome": "p. 129",
-          "chars": 3647,
+          "nome": "p. 32",
+          "chars": 3912,
           "temFonte": true
         },
         {
-          "nome": "p. 130",
-          "chars": 3548,
+          "nome": "p. 33",
+          "chars": 2973,
           "temFonte": true
         },
         {
-          "nome": "p. 131",
-          "chars": 3637,
+          "nome": "p. 34",
+          "chars": 3792,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 3938,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 2742,
           "temFonte": true
         }
       ],
@@ -124,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-ghanor-rpg:0vrWdCcjIzipJg2V",
-      "nome": "BESTIÁRIO DE GHANOR — A Lenda de Ghanor RPG, p. 253–262",
+      "id": "journalentry:pub-ghanor-rpg:0zrgsJEZ5uqu4FqG",
+      "nome": "A Lenda de Ghanor RPG — p. 187–196",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0vrWdCcjIzipJg2V.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0zrgsJEZ5uqu4FqG.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -153,53 +163,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 253",
-          "chars": 3104,
+          "nome": "p. 187",
+          "chars": 2446,
           "temFonte": true
         },
         {
-          "nome": "p. 254",
-          "chars": 5053,
+          "nome": "p. 188",
+          "chars": 4661,
           "temFonte": true
         },
         {
-          "nome": "p. 255",
-          "chars": 4184,
+          "nome": "p. 189",
+          "chars": 4337,
           "temFonte": true
         },
         {
-          "nome": "p. 256",
-          "chars": 4843,
+          "nome": "p. 190",
+          "chars": 4882,
           "temFonte": true
         },
         {
-          "nome": "p. 257",
-          "chars": 3178,
+          "nome": "p. 191",
+          "chars": 2974,
           "temFonte": true
         },
         {
-          "nome": "p. 258",
-          "chars": 2832,
+          "nome": "p. 192",
+          "chars": 2298,
           "temFonte": true
         },
         {
-          "nome": "p. 259",
-          "chars": 4141,
+          "nome": "p. 193",
+          "chars": 1884,
           "temFonte": true
         },
         {
-          "nome": "p. 260",
-          "chars": 3088,
+          "nome": "p. 194",
+          "chars": 4542,
           "temFonte": true
         },
         {
-          "nome": "p. 261",
-          "chars": 4554,
+          "nome": "p. 195",
+          "chars": 4091,
           "temFonte": true
         },
         {
-          "nome": "p. 262",
-          "chars": 4508,
+          "nome": "p. 196",
+          "chars": 4036,
           "temFonte": true
         }
       ],

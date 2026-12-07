@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:29:29.663Z",
+  "executado_em": "2026-12-07T04:44:00.339Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -1134,9 +1134,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de obstáculos e encontros durante as manobras e perseguições veiculares da Corrida Brutal nas Ruínas de Tyrondir. 1d6 1d6 4 4 4 4) Aranha-Golem a Vapor 4) Aranha-Golem a Vapor: Dok aciona as caldeiras de sua aranha mecânica liberando vapor escaldante (Reflexos CD 20 ou –5 na visão por 1 rodada).",
+          "texto": "Tabela de obstáculos e encontros durante as manobras e perseguições veiculares da Corrida Brutal nas Ruínas de Tyrondir. 1d6 1d6 2 2 2 2) Salva de Bombas dos Goblins 2) Salva de Bombas dos Goblins: Três Goblins em um Gorlogg disparam bombas na pista (12d6 de impacto, Ref CD 22 reduz à metade).",
           "resultado": [
-            "4) Aranha-Golem a Vapor"
+            "2) Salva de Bombas dos Goblins"
           ]
         }
       },
@@ -1182,9 +1182,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Ideias e ganchos oficiais para envolver os aventureiros nas tramas do Arquilich Ferren Asloth e do Reino dos Pesadelos. 1d6 1d6 2 2 2 2) A Corrida pela Relíquia 2) A Corrida pela Relíquia: Os heróis são enviados para resgatar um tomo arcano ancestral sobre energias planares, disputando cada passo contra mercenários oníricos enviados pelo Arquilich.",
+          "texto": "Ideias e ganchos oficiais para envolver os aventureiros nas tramas do Arquilich Ferren Asloth e do Reino dos Pesadelos. 1d6 1d6 6 6 6 6) O Resgate do Estudioso 6) O Resgate do Estudioso: Um erudito que descobriu a existência dos Mestres do Pesadelo é sequestrado pela rede de espiões da Sislach Vissanzi e deve ser resgatado antes de ser silenciado.",
           "resultado": [
-            "2) A Corrida pela Relíquia"
+            "6) O Resgate do Estudioso"
           ]
         }
       },

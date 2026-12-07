@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:41:54.059Z",
+  "executado_em": "2026-12-07T04:56:46.425Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -859,9 +859,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de eventos, armadilhas e perigos nos túneis fétidos sob o Rio da Fortitude. 1d6 1d6 5 5 5 Cadáver de Mercador de Baldonn Despojos de uma vítima dos trogs contendo 2d6x10 Tibares e uma poção de cura.",
+          "texto": "Tabela de eventos, armadilhas e perigos nos túneis fétidos sob o Rio da Fortitude. 1d6 1d6 2 2 2 Estalagmites Untadas de Piche Chão escorregadio coberto de piche e escamas antigas. Teste de Acrobacia CD 18 para não cair.",
           "resultado": [
-            "Cadáver de Mercador de Baldonn"
+            "Estalagmites Untadas de Piche"
           ]
         }
       },
@@ -907,9 +907,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Determinação de desfechos narrativos e bênçãos cósmicas para a escolha dos personagens sobre a relíquia. 1d6 1d6 3 3 3 Relíquia Preservada A Orbe de Azgher é mantida intacta e confiada ao herói devoto do grupo, fornecendo iluminação perpétua.",
+          "texto": "Determinação de desfechos narrativos e bênçãos cósmicas para a escolha dos personagens sobre a relíquia. 1d6 1d6 1 1 1 Purificação Compassiva A Orbe é sacrificada para curar Cassiella. A guerreira sobrevive livre do Fullgor e torna-se campeã leal do grupo.",
           "resultado": [
-            "Relíquia Preservada"
+            "Purificação Compassiva"
           ]
         }
       },

@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:33:32.961Z",
+  "executado_em": "2026-12-07T04:48:08.886Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-fim-dos-tempos-2:04P6l91tRTvHoTvI",
-      "nome": "ND 1 — Fim dos Tempos — Arco 2, p. 161–165",
+      "id": "journalentry:pub-fim-dos-tempos-2:16TCjARSDMnQvGLX",
+      "nome": "Fim dos Tempos — Arco 2 — p. 115–117",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FIM-DOS-TEMPOS-2\\playwright-evidencias\\JournalEntry_04P6l91tRTvHoTvI.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FIM-DOS-TEMPOS-2\\playwright-evidencias\\JournalEntry_16TCjARSDMnQvGLX.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,28 +78,18 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 161",
-          "chars": 3578,
+          "nome": "p. 115",
+          "chars": 4794,
           "temFonte": true
         },
         {
-          "nome": "p. 162",
-          "chars": 2862,
+          "nome": "p. 116",
+          "chars": 4741,
           "temFonte": true
         },
         {
-          "nome": "p. 163",
-          "chars": 4256,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 164",
-          "chars": 4206,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 165",
-          "chars": 4839,
+          "nome": "p. 117",
+          "chars": 4486,
           "temFonte": true
         }
       ],
@@ -109,11 +99,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-fim-dos-tempos-2:0oOI1E5srA9CBDri",
-      "nome": "Fim dos Tempos — Arco 2 — p. 233–242",
+      "id": "journalentry:pub-fim-dos-tempos-2:1EaSxUhHCw9f9uB1",
+      "nome": "Fim dos Tempos — Arco 2 — p. 9–18",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FIM-DOS-TEMPOS-2\\playwright-evidencias\\JournalEntry_0oOI1E5srA9CBDri.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FIM-DOS-TEMPOS-2\\playwright-evidencias\\JournalEntry_1EaSxUhHCw9f9uB1.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -138,53 +128,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 233",
-          "chars": 2166,
+          "nome": "p. 9",
+          "chars": 4346,
           "temFonte": true
         },
         {
-          "nome": "p. 234",
-          "chars": 4502,
+          "nome": "p. 10",
+          "chars": 4450,
           "temFonte": true
         },
         {
-          "nome": "p. 235",
-          "chars": 3837,
+          "nome": "p. 11",
+          "chars": 3705,
           "temFonte": true
         },
         {
-          "nome": "p. 236",
-          "chars": 4213,
+          "nome": "p. 12",
+          "chars": 4613,
           "temFonte": true
         },
         {
-          "nome": "p. 237",
-          "chars": 4642,
+          "nome": "p. 13",
+          "chars": 4863,
           "temFonte": true
         },
         {
-          "nome": "p. 238",
-          "chars": 3729,
+          "nome": "p. 14",
+          "chars": 3069,
           "temFonte": true
         },
         {
-          "nome": "p. 239",
-          "chars": 2729,
+          "nome": "p. 15",
+          "chars": 4019,
           "temFonte": true
         },
         {
-          "nome": "p. 240",
-          "chars": 3951,
+          "nome": "p. 16",
+          "chars": 4817,
           "temFonte": true
         },
         {
-          "nome": "p. 241",
-          "chars": 4497,
+          "nome": "p. 17",
+          "chars": 3135,
           "temFonte": true
         },
         {
-          "nome": "p. 242",
-          "chars": 4626,
+          "nome": "p. 18",
+          "chars": 2033,
           "temFonte": true
         }
       ],

@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:25:32.898Z",
+  "executado_em": "2026-12-07T04:39:58.739Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0217:24yIEsNeuH567bQf",
-      "nome": "DRAGAO — Dragão Brasil #217, p. 1–6",
+      "id": "journalentry:db-0217:BezZPpT2kGxlLnb8",
+      "nome": "TORRE INVERTIDA — Dragão Brasil #217, p. 42–51",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_24yIEsNeuH567bQf.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_BezZPpT2kGxlLnb8.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,33 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 1",
-          "chars": 507,
+          "nome": "p. 42",
+          "chars": 2022,
           "temFonte": true
         },
         {
-          "nome": "p. 2",
-          "chars": 3015,
+          "nome": "p. 43",
+          "chars": 3050,
           "temFonte": true
         },
         {
-          "nome": "p. 3",
-          "chars": 1589,
+          "nome": "p. 44",
+          "chars": 1045,
           "temFonte": true
         },
         {
-          "nome": "p. 4",
-          "chars": 583,
+          "nome": "p. 45",
+          "chars": 2772,
           "temFonte": true
         },
         {
-          "nome": "p. 5",
-          "chars": 1303,
+          "nome": "p. 46",
+          "chars": 3033,
           "temFonte": true
         },
         {
-          "nome": "p. 6",
-          "chars": 1249,
+          "nome": "p. 47",
+          "chars": 2037,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 3044,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 3380,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 2495,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 51",
+          "chars": 3380,
           "temFonte": true
         }
       ],
@@ -114,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0217:3Ev8shNmj03SCWa7",
+      "id": "journalentry:db-0217:D9Kj4G65do8NO0iK",
       "nome": "AÇÕES — Dragão Brasil #217, p. 35–40",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_3Ev8shNmj03SCWa7.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0217\\playwright-evidencias\\JournalEntry_D9Kj4G65do8NO0iK.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,

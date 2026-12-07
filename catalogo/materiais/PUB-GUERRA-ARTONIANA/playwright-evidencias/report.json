@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:34:50.863Z",
+  "executado_em": "2026-12-07T04:49:30.701Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-guerra-artoniana:0HkuFgCVLOVSvmtR",
-      "nome": "Guerra Artoniana — p. 369–378",
+      "id": "journalentry:pub-guerra-artoniana:1lWMry1G0Je6BSZN",
+      "nome": "Guerra Artoniana — p. 68–77",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_0HkuFgCVLOVSvmtR.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_1lWMry1G0Je6BSZN.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 369",
-          "chars": 3022,
+          "nome": "p. 68",
+          "chars": 4556,
           "temFonte": true
         },
         {
-          "nome": "p. 370",
-          "chars": 3328,
+          "nome": "p. 69",
+          "chars": 1864,
           "temFonte": true
         },
         {
-          "nome": "p. 371",
-          "chars": 4265,
+          "nome": "p. 70",
+          "chars": 4394,
           "temFonte": true
         },
         {
-          "nome": "p. 372",
-          "chars": 4901,
+          "nome": "p. 71",
+          "chars": 4043,
           "temFonte": true
         },
         {
-          "nome": "p. 373",
-          "chars": 3398,
+          "nome": "p. 72",
+          "chars": 3646,
           "temFonte": true
         },
         {
-          "nome": "p. 374",
-          "chars": 3968,
+          "nome": "p. 73",
+          "chars": 4649,
           "temFonte": true
         },
         {
-          "nome": "p. 375",
-          "chars": 1242,
+          "nome": "p. 74",
+          "chars": 4353,
           "temFonte": true
         },
         {
-          "nome": "p. 376",
-          "chars": 4419,
+          "nome": "p. 75",
+          "chars": 2681,
           "temFonte": true
         },
         {
-          "nome": "p. 377",
-          "chars": 3828,
+          "nome": "p. 76",
+          "chars": 549,
           "temFonte": true
         },
         {
-          "nome": "p. 378",
-          "chars": 4464,
+          "nome": "p. 77",
+          "chars": 4185,
           "temFonte": true
         }
       ],
@@ -134,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-guerra-artoniana:4FjHhhK1SExCsc4I",
-      "nome": "PRÓLOGO — Guerra Artoniana, p. 157–166",
+      "id": "journalentry:pub-guerra-artoniana:3HRquUkjELedffB2",
+      "nome": "A TRINCA — Guerra Artoniana, p. 130–139",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_4FjHhhK1SExCsc4I.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_3HRquUkjELedffB2.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,53 +163,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 157",
-          "chars": 3981,
+          "nome": "p. 130",
+          "chars": 1800,
           "temFonte": true
         },
         {
-          "nome": "p. 158",
-          "chars": 4166,
+          "nome": "p. 131",
+          "chars": 4161,
           "temFonte": true
         },
         {
-          "nome": "p. 159",
-          "chars": 4334,
+          "nome": "p. 132",
+          "chars": 2202,
           "temFonte": true
         },
         {
-          "nome": "p. 160",
-          "chars": 4015,
+          "nome": "p. 133",
+          "chars": 4370,
           "temFonte": true
         },
         {
-          "nome": "p. 161",
-          "chars": 2981,
+          "nome": "p. 134",
+          "chars": 4524,
           "temFonte": true
         },
         {
-          "nome": "p. 162",
-          "chars": 563,
+          "nome": "p. 135",
+          "chars": 2863,
           "temFonte": true
         },
         {
-          "nome": "p. 163",
-          "chars": 4233,
+          "nome": "p. 136",
+          "chars": 3319,
           "temFonte": true
         },
         {
-          "nome": "p. 164",
-          "chars": 4803,
+          "nome": "p. 137",
+          "chars": 4835,
           "temFonte": true
         },
         {
-          "nome": "p. 165",
-          "chars": 4415,
+          "nome": "p. 138",
+          "chars": 4149,
           "temFonte": true
         },
         {
-          "nome": "p. 166",
-          "chars": 2922,
+          "nome": "p. 139",
+          "chars": 3954,
           "temFonte": true
         }
       ],

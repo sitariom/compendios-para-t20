@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:23:04.448Z",
+  "executado_em": "2026-12-07T04:37:23.078Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,96 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0184:fGF5XLIribBFCIzF",
-      "nome": "DRAGAO — Dragão Brasil #184, p. 1–10",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0184\\playwright-evidencias\\JournalEntry_fGF5XLIribBFCIzF.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 1",
-          "chars": 1085,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 2",
-          "chars": 1044,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 3",
-          "chars": 4827,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 4",
-          "chars": 3311,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 5",
-          "chars": 6092,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 6",
-          "chars": 3097,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 7",
-          "chars": 6508,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 8",
-          "chars": 953,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 9",
-          "chars": 4376,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 10",
-          "chars": 6464,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0184:iDJLhSW7deMjuYGR",
+      "id": "journalentry:db-0184:4J8oGQFZvxqwCS9b",
       "nome": "A ÚLTIMA LIÇÃO — Dragão Brasil #184, p. 32–41",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0184\\playwright-evidencias\\JournalEntry_iDJLhSW7deMjuYGR.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0184\\playwright-evidencias\\JournalEntry_4J8oGQFZvxqwCS9b.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -210,6 +125,86 @@
         {
           "nome": "p. 41",
           "chars": 5515,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0184:GvDTxLeErnTl0nS2",
+      "nome": "C H E F E D E F A S E — Dragão Brasil #184, p. 42–50",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0184\\playwright-evidencias\\JournalEntry_GvDTxLeErnTl0nS2.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 42",
+          "chars": 3360,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 43",
+          "chars": 4530,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 44",
+          "chars": 5702,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 45",
+          "chars": 3150,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 46",
+          "chars": 7237,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 47",
+          "chars": 8245,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 8753,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 9327,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 4648,
           "temFonte": true
         }
       ],

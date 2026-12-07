@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:35:58.995Z",
+  "executado_em": "2026-12-07T04:50:43.527Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -697,9 +697,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "As duas rolagens de 1d4 da aventura, reunidas. Use o resultado conforme o momento: início de combate (fantasma de Judara) ou incubação (zangão emergindo dos casulos, a partir da segunda rodada no térreo e no subsolo, se restarem casulos). Fonte: Tormenta 20 — JdA: Torre dos Pesadelos, p. 6, 9 e 11. 1d4 1d4 4 4 4 Fantasma de Judara Fantasma de Judara: ela se manifesta acompanhando o personagem com ",
+          "texto": "As duas rolagens de 1d4 da aventura, reunidas. Use o resultado conforme o momento: início de combate (fantasma de Judara) ou incubação (zangão emergindo dos casulos, a partir da segunda rodada no térreo e no subsolo, se restarem casulos). Fonte: Tormenta 20 — JdA: Torre dos Pesadelos, p. 6, 9 e 11. 1d4 1d4 3 3 3 Nada Nada. O silêncio úmido da torre continua; nenhuma criatura nova aparece e Judara ",
           "resultado": [
-            "Fantasma de Judara"
+            "Nada"
           ]
         }
       },

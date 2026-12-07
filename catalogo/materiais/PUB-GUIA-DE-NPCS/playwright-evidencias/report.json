@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:35:02.829Z",
+  "executado_em": "2026-12-07T04:49:42.498Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-guia-de-npcs:4LaokoEeZ3NTCvNh",
-      "nome": "ND 1/4 — Guia de NPCs, p. 75–83",
+      "id": "journalentry:pub-guia-de-npcs:BLXRrjndX7dPrwKW",
+      "nome": "ND 18 — Guia de NPCs, p. 15–24",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUIA-DE-NPCS\\playwright-evidencias\\JournalEntry_4LaokoEeZ3NTCvNh.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUIA-DE-NPCS\\playwright-evidencias\\JournalEntry_BLXRrjndX7dPrwKW.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,48 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 75",
-          "chars": 4478,
+          "nome": "p. 15",
+          "chars": 4138,
           "temFonte": true
         },
         {
-          "nome": "p. 76",
-          "chars": 4563,
+          "nome": "p. 16",
+          "chars": 3506,
           "temFonte": true
         },
         {
-          "nome": "p. 77",
-          "chars": 3736,
+          "nome": "p. 17",
+          "chars": 4397,
           "temFonte": true
         },
         {
-          "nome": "p. 78",
-          "chars": 4931,
+          "nome": "p. 18",
+          "chars": 3621,
           "temFonte": true
         },
         {
-          "nome": "p. 79",
-          "chars": 5156,
+          "nome": "p. 19",
+          "chars": 4869,
           "temFonte": true
         },
         {
-          "nome": "p. 80",
-          "chars": 4270,
+          "nome": "p. 20",
+          "chars": 3971,
           "temFonte": true
         },
         {
-          "nome": "p. 81",
-          "chars": 4628,
+          "nome": "p. 21",
+          "chars": 3242,
           "temFonte": true
         },
         {
-          "nome": "p. 82",
-          "chars": 4572,
+          "nome": "p. 22",
+          "chars": 3390,
           "temFonte": true
         },
         {
-          "nome": "p. 83",
-          "chars": 1148,
+          "nome": "p. 23",
+          "chars": 4446,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 4598,
           "temFonte": true
         }
       ],
@@ -129,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-guia-de-npcs:6iIeHsVilF3oig2w",
-      "nome": "Guia de NPCs — p. 5–14",
+      "id": "journalentry:pub-guia-de-npcs:cFGtjBViqUNhH8Hy",
+      "nome": "ND 17 — Guia de NPCs, p. 45–54",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUIA-DE-NPCS\\playwright-evidencias\\JournalEntry_6iIeHsVilF3oig2w.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUIA-DE-NPCS\\playwright-evidencias\\JournalEntry_cFGtjBViqUNhH8Hy.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -158,53 +163,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 5",
-          "chars": 3981,
+          "nome": "p. 45",
+          "chars": 3325,
           "temFonte": true
         },
         {
-          "nome": "p. 6",
-          "chars": 2933,
+          "nome": "p. 46",
+          "chars": 3393,
           "temFonte": true
         },
         {
-          "nome": "p. 7",
-          "chars": 4852,
+          "nome": "p. 47",
+          "chars": 5001,
           "temFonte": true
         },
         {
-          "nome": "p. 8",
-          "chars": 4119,
+          "nome": "p. 48",
+          "chars": 3949,
           "temFonte": true
         },
         {
-          "nome": "p. 9",
-          "chars": 3781,
+          "nome": "p. 49",
+          "chars": 4376,
           "temFonte": true
         },
         {
-          "nome": "p. 10",
-          "chars": 3766,
+          "nome": "p. 50",
+          "chars": 3690,
           "temFonte": true
         },
         {
-          "nome": "p. 11",
-          "chars": 4772,
+          "nome": "p. 51",
+          "chars": 4431,
           "temFonte": true
         },
         {
-          "nome": "p. 12",
-          "chars": 3553,
+          "nome": "p. 52",
+          "chars": 3986,
           "temFonte": true
         },
         {
-          "nome": "p. 13",
-          "chars": 4292,
+          "nome": "p. 53",
+          "chars": 3736,
           "temFonte": true
         },
         {
-          "nome": "p. 14",
-          "chars": 3925,
+          "nome": "p. 54",
+          "chars": 4061,
           "temFonte": true
         }
       ],

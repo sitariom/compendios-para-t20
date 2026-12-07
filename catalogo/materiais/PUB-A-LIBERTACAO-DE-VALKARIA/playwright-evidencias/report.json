@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:31:50.959Z",
+  "executado_em": "2026-12-07T04:46:27.031Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-a-libertacao-de-valkaria:Bg1baOe6igVtpH5e",
-      "nome": "DESAFIO DE — A Libertação de Valkária, p. 53–58",
+      "id": "journalentry:pub-a-libertacao-de-valkaria:36hxNX2IGLQur8Gu",
+      "nome": "DESAFIO DE — A Libertação de Valkária, p. 71–76",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-A-LIBERTACAO-DE-VALKARIA\\playwright-evidencias\\JournalEntry_Bg1baOe6igVtpH5e.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-A-LIBERTACAO-DE-VALKARIA\\playwright-evidencias\\JournalEntry_36hxNX2IGLQur8Gu.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,33 +78,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 53",
-          "chars": 4338,
+          "nome": "p. 71",
+          "chars": 3990,
           "temFonte": true
         },
         {
-          "nome": "p. 54",
-          "chars": 4551,
+          "nome": "p. 72",
+          "chars": 2807,
           "temFonte": true
         },
         {
-          "nome": "p. 55",
-          "chars": 4358,
+          "nome": "p. 73",
+          "chars": 4728,
           "temFonte": true
         },
         {
-          "nome": "p. 56",
-          "chars": 4185,
+          "nome": "p. 74",
+          "chars": 3240,
           "temFonte": true
         },
         {
-          "nome": "p. 57",
-          "chars": 3356,
+          "nome": "p. 75",
+          "chars": 3428,
           "temFonte": true
         },
         {
-          "nome": "p. 58",
-          "chars": 4110,
+          "nome": "p. 76",
+          "chars": 3861,
           "temFonte": true
         }
       ],
@@ -114,11 +114,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-a-libertacao-de-valkaria:blE3STBamrlOPH9i",
-      "nome": "DESAFIO DE — A Libertação de Valkária, p. 78–81",
+      "id": "journalentry:pub-a-libertacao-de-valkaria:3tsQk1ZUzGEzyisy",
+      "nome": "DESAFIO DE — A Libertação de Valkária, p. 172–176",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-A-LIBERTACAO-DE-VALKARIA\\playwright-evidencias\\JournalEntry_blE3STBamrlOPH9i.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-A-LIBERTACAO-DE-VALKARIA\\playwright-evidencias\\JournalEntry_3tsQk1ZUzGEzyisy.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -143,23 +143,28 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 78",
-          "chars": 3443,
+          "nome": "p. 172",
+          "chars": 4507,
           "temFonte": true
         },
         {
-          "nome": "p. 79",
-          "chars": 4916,
+          "nome": "p. 173",
+          "chars": 2912,
           "temFonte": true
         },
         {
-          "nome": "p. 80",
-          "chars": 3336,
+          "nome": "p. 174",
+          "chars": 5868,
           "temFonte": true
         },
         {
-          "nome": "p. 81",
-          "chars": 3930,
+          "nome": "p. 175",
+          "chars": 3617,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 176",
+          "chars": 4608,
           "temFonte": true
         }
       ],

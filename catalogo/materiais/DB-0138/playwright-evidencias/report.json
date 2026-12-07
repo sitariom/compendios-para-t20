@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:22:03.701Z",
+  "executado_em": "2026-12-07T04:36:21.399Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,51 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0138:gNqjEc0QCGT4aqVr",
-      "nome": "Dragão Brasil #138 — p. 34",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_gNqjEc0QCGT4aqVr.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 34",
-          "chars": 2004,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0138:LiRBNvjYFPqmllTa",
+      "id": "journalentry:db-0138:8v2oovd45qaA9FQB",
       "nome": "ANTERIORMENTE, — Dragão Brasil #138, p. 54–62",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_LiRBNvjYFPqmllTa.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_8v2oovd45qaA9FQB.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -160,6 +120,46 @@
         {
           "nome": "p. 62",
           "chars": 5856,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0138:LM6Li5PQeM23bWfF",
+      "nome": "Dragão Brasil #138 — p. 34",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0138\\playwright-evidencias\\JournalEntry_LM6Li5PQeM23bWfF.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 34",
+          "chars": 2004,
           "temFonte": true
         }
       ],

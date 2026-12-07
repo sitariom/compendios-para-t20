@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:23:13.000Z",
+  "executado_em": "2026-12-07T04:37:33.786Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0187:BpP5f9c4FrhIF3l6",
-      "nome": "A D A P T A Ç Ã O — Dragão Brasil #187, p. 54–56",
+      "id": "journalentry:db-0187:1x1u2fsDU8IXhdSa",
+      "nome": "Dragão Brasil #187 — p. 97–100",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0187\\playwright-evidencias\\JournalEntry_BpP5f9c4FrhIF3l6.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0187\\playwright-evidencias\\JournalEntry_1x1u2fsDU8IXhdSa.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,18 +78,23 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 54",
-          "chars": 3260,
+          "nome": "p. 97",
+          "chars": 4743,
           "temFonte": true
         },
         {
-          "nome": "p. 55",
-          "chars": 3226,
+          "nome": "p. 98",
+          "chars": 2463,
           "temFonte": true
         },
         {
-          "nome": "p. 56",
-          "chars": 280,
+          "nome": "p. 99",
+          "chars": 2294,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 100",
+          "chars": 4166,
           "temFonte": true
         }
       ],
@@ -99,11 +104,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0187:fcwUJCJY0EhuBZ82",
-      "nome": "ND 4 — Dragão Brasil #187, p. 91–93",
+      "id": "journalentry:db-0187:4KXlpDCqSJiliEXQ",
+      "nome": "Dragão Brasil #187 — p. 24–30",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0187\\playwright-evidencias\\JournalEntry_fcwUJCJY0EhuBZ82.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0187\\playwright-evidencias\\JournalEntry_4KXlpDCqSJiliEXQ.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -128,18 +133,38 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 91",
-          "chars": 324,
+          "nome": "p. 24",
+          "chars": 3729,
           "temFonte": true
         },
         {
-          "nome": "p. 92",
-          "chars": 2697,
+          "nome": "p. 25",
+          "chars": 1670,
           "temFonte": true
         },
         {
-          "nome": "p. 93",
-          "chars": 433,
+          "nome": "p. 26",
+          "chars": 2455,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 2030,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 2151,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 1845,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 1974,
           "temFonte": true
         }
       ],

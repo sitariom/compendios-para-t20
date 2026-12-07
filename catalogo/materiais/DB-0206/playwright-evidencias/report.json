@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:24:09.765Z",
+  "executado_em": "2026-12-07T04:38:33.401Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0206:7ysdLgGNuXpl33nB",
-      "nome": "Dragão Brasil #206 — p. 5–6",
+      "id": "journalentry:db-0206:0v98gYH8VYogHP9n",
+      "nome": "Dragão Brasil #206 — p. 73–80",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0206\\playwright-evidencias\\JournalEntry_7ysdLgGNuXpl33nB.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0206\\playwright-evidencias\\JournalEntry_0v98gYH8VYogHP9n.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,13 +78,43 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 5",
-          "chars": 2301,
+          "nome": "p. 73",
+          "chars": 2918,
           "temFonte": true
         },
         {
-          "nome": "p. 6",
-          "chars": 1825,
+          "nome": "p. 74",
+          "chars": 2894,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 75",
+          "chars": 741,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 76",
+          "chars": 1775,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 77",
+          "chars": 1862,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 78",
+          "chars": 2270,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 79",
+          "chars": 1685,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 80",
+          "chars": 2855,
           "temFonte": true
         }
       ],
@@ -94,11 +124,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0206:Ag5eCReeadpskAJt",
+      "id": "journalentry:db-0206:3iF2typf5QxMj3Tu",
       "nome": "RESENHA — Dragão Brasil #206, p. 8–17",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0206\\playwright-evidencias\\JournalEntry_Ag5eCReeadpskAJt.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0206\\playwright-evidencias\\JournalEntry_3iF2typf5QxMj3Tu.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,

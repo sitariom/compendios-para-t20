@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:24:20.162Z",
+  "executado_em": "2026-12-07T04:38:44.078Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0208:1qpxEG3fw81tEMqg",
-      "nome": "DEAD SPACE — Dragão Brasil #208, p. 27–31",
+      "id": "journalentry:db-0208:2urcfFWdJxVk25k5",
+      "nome": "TOTEM ESPIRITUAL: TEXUGO — Dragão Brasil #208, p. 52–56",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0208\\playwright-evidencias\\JournalEntry_1qpxEG3fw81tEMqg.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0208\\playwright-evidencias\\JournalEntry_2urcfFWdJxVk25k5.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,28 +78,28 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 27",
-          "chars": 3086,
+          "nome": "p. 52",
+          "chars": 2843,
           "temFonte": true
         },
         {
-          "nome": "p. 28",
-          "chars": 2552,
+          "nome": "p. 53",
+          "chars": 2825,
           "temFonte": true
         },
         {
-          "nome": "p. 29",
-          "chars": 2355,
+          "nome": "p. 54",
+          "chars": 1952,
           "temFonte": true
         },
         {
-          "nome": "p. 30",
-          "chars": 2098,
+          "nome": "p. 55",
+          "chars": 2524,
           "temFonte": true
         },
         {
-          "nome": "p. 31",
-          "chars": 2456,
+          "nome": "p. 56",
+          "chars": 1955,
           "temFonte": true
         }
       ],
@@ -109,11 +109,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0208:98ltZ3lOoBiPRo9O",
-      "nome": "O INÍCIO DO COMEÇO — Dragão Brasil #208, p. 42–51",
+      "id": "journalentry:db-0208:ATxq7tNx39HZdr6n",
+      "nome": "A OUTRA ILHA — Dragão Brasil #208, p. 92–97",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0208\\playwright-evidencias\\JournalEntry_98ltZ3lOoBiPRo9O.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0208\\playwright-evidencias\\JournalEntry_ATxq7tNx39HZdr6n.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -138,53 +138,33 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 42",
-          "chars": 1211,
+          "nome": "p. 92",
+          "chars": 2082,
           "temFonte": true
         },
         {
-          "nome": "p. 43",
-          "chars": 3256,
+          "nome": "p. 93",
+          "chars": 3364,
           "temFonte": true
         },
         {
-          "nome": "p. 44",
-          "chars": 2311,
+          "nome": "p. 94",
+          "chars": 531,
           "temFonte": true
         },
         {
-          "nome": "p. 45",
-          "chars": 2776,
+          "nome": "p. 95",
+          "chars": 3102,
           "temFonte": true
         },
         {
-          "nome": "p. 46",
-          "chars": 3316,
+          "nome": "p. 96",
+          "chars": 3178,
           "temFonte": true
         },
         {
-          "nome": "p. 47",
-          "chars": 2009,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 48",
-          "chars": 1704,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 49",
-          "chars": 2984,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 50",
-          "chars": 1249,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 51",
-          "chars": 2916,
+          "nome": "p. 97",
+          "chars": 2800,
           "temFonte": true
         }
       ],

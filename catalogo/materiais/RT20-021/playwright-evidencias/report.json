@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:37:41.029Z",
+  "executado_em": "2026-12-07T04:52:27.469Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -699,9 +699,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Enunciado verbatim do PDF (p. 10): “Mestre, role 1d6:”. 1d6 1d6 5 5 5 Guardião das cinzas Guardião das cinzas, com maça e escudo pesado, que se ergue e ataca.",
+          "texto": "Enunciado verbatim do PDF (p. 10): “Mestre, role 1d6:”. 1d6 1d6 6 6 6 Soterrado vagante Soterrado vagante (Ameaças de Arton, p. 353; se não tiver este acessório, 5 e 6 resultam em um guardião das cinzas).",
           "resultado": [
-            "Guardião das cinzas"
+            "Soterrado vagante"
           ]
         }
       },
@@ -747,9 +747,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Cada tentativa no teste estendido de Sobrevivência (CD 15, 3 sucessos) da Cena 2 da Parte 1 — “Aço e Cinzas” — resulta em um encontro aleatório: “role 1d6 no quadro” (p. 8). Resultados verbatim da tabela da p. 9. 1d6 1d6 1 1 1 Bárbaro Solitário Bárbaro Solitário",
+          "texto": "Cada tentativa no teste estendido de Sobrevivência (CD 15, 3 sucessos) da Cena 2 da Parte 1 — “Aço e Cinzas” — resulta em um encontro aleatório: “role 1d6 no quadro” (p. 8). Resultados verbatim da tabela da p. 9. 1d6 1d6 6 6 6 Ruína da Guerra Ruína da Guerra",
           "resultado": [
-            "Bárbaro Solitário"
+            "Ruína da Guerra"
           ]
         }
       },

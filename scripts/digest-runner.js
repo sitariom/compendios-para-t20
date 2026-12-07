@@ -233,6 +233,11 @@ function tituloDoCapitulo(capitulo) {
       if (!RE_HEADING.test(t) || /^\d+$/.test(t)) continue;
       // Cabeçalho de revista, expediente e créditos não nomeiam artigo.
       if (/drag[aã]o brasil|revista|expediente|edi[cç][aã]o\s*\d+/i.test(t)) continue;
+      // "p. 42" e número solto são rodapé/folio, não título. "ND 10" NÃO entra aqui:
+      // no bestiário é o rótulo de faixa de ND e é o único nome legível do artigo.
+      if (/^p\.\s*\d+$/.test(t) || /^\d+$/.test(t)) continue;
+      // Título de verdade tem pelo menos duas palavras ("ND 10" conta como duas).
+      if (t.split(/\s+/).length < 2) continue;
       return t.replace(/[.!?]+$/, '');
     }
   }

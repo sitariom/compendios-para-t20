@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:36:05.457Z",
+  "executado_em": "2026-12-07T04:50:49.979Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,96 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-uma-visita-a-vectora:90soiH9axcmB9EKN",
+      "id": "journalentry:pub-uma-visita-a-vectora:CKjVwEjuSiG1H8l8",
+      "nome": "CD 30 — Uma Visita a Vectora, p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-UMA-VISITA-A-VECTORA\\playwright-evidencias\\JournalEntry_CKjVwEjuSiG1H8l8.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 3",
+          "chars": 1061,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 4",
+          "chars": 3431,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 5",
+          "chars": 4278,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 2526,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 3945,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 2382,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 2273,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 3660,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 3641,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 4608,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-uma-visita-a-vectora:DpjRP5uKZjG9mRYw",
       "nome": "Uma Visita a Vectora — p. 13–22",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-UMA-VISITA-A-VECTORA\\playwright-evidencias\\JournalEntry_90soiH9axcmB9EKN.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-UMA-VISITA-A-VECTORA\\playwright-evidencias\\JournalEntry_DpjRP5uKZjG9mRYw.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -79,137 +164,52 @@
       "paginas": [
         {
           "nome": "p. 13",
-          "chars": 1795,
+          "chars": 1792,
           "temFonte": true
         },
         {
           "nome": "p. 14",
-          "chars": 3119,
+          "chars": 3116,
           "temFonte": true
         },
         {
           "nome": "p. 15",
-          "chars": 4610,
+          "chars": 4607,
           "temFonte": true
         },
         {
           "nome": "p. 16",
-          "chars": 3788,
+          "chars": 3785,
           "temFonte": true
         },
         {
           "nome": "p. 17",
-          "chars": 3290,
+          "chars": 3287,
           "temFonte": true
         },
         {
           "nome": "p. 18",
-          "chars": 4735,
+          "chars": 4732,
           "temFonte": true
         },
         {
           "nome": "p. 19",
-          "chars": 3346,
+          "chars": 3343,
           "temFonte": true
         },
         {
           "nome": "p. 20",
-          "chars": 2444,
+          "chars": 2441,
           "temFonte": true
         },
         {
           "nome": "p. 21",
-          "chars": 4650,
+          "chars": 4647,
           "temFonte": true
         },
         {
           "nome": "p. 22",
-          "chars": 4636,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:pub-uma-visita-a-vectora:bqFJrP9b8BaJv3cb",
-      "nome": "Uma Visita a Vectora — p. 23–32",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-UMA-VISITA-A-VECTORA\\playwright-evidencias\\JournalEntry_bqFJrP9b8BaJv3cb.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 23",
-          "chars": 1618,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 24",
-          "chars": 1771,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 25",
-          "chars": 4870,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 26",
-          "chars": 5138,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 27",
-          "chars": 3094,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 28",
-          "chars": 4262,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 29",
-          "chars": 4291,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 30",
-          "chars": 4384,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 31",
-          "chars": 4247,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 32",
-          "chars": 2093,
+          "chars": 4633,
           "temFonte": true
         }
       ],

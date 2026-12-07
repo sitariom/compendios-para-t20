@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:33:39.175Z",
+  "executado_em": "2026-12-07T04:48:15.531Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-fullgor-dos-deuses:8yekQfXjsRixJo2g",
-      "nome": "Fúlgor dos Deuses (Compilado) — p. 54–60",
+      "id": "journalentry:pub-fullgor-dos-deuses:ctu5e9xF73UOnqTG",
+      "nome": "Fúlgor dos Deuses (Compilado) — p. 3–12",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FULLGOR-DOS-DEUSES\\playwright-evidencias\\JournalEntry_8yekQfXjsRixJo2g.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FULLGOR-DOS-DEUSES\\playwright-evidencias\\JournalEntry_ctu5e9xF73UOnqTG.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,38 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 54",
-          "chars": 2846,
+          "nome": "p. 3",
+          "chars": 3695,
           "temFonte": true
         },
         {
-          "nome": "p. 55",
-          "chars": 3856,
+          "nome": "p. 4",
+          "chars": 2933,
           "temFonte": true
         },
         {
-          "nome": "p. 56",
-          "chars": 3764,
+          "nome": "p. 5",
+          "chars": 1813,
           "temFonte": true
         },
         {
-          "nome": "p. 57",
-          "chars": 4310,
+          "nome": "p. 6",
+          "chars": 3387,
           "temFonte": true
         },
         {
-          "nome": "p. 58",
-          "chars": 7390,
+          "nome": "p. 7",
+          "chars": 3293,
           "temFonte": true
         },
         {
-          "nome": "p. 59",
-          "chars": 6905,
+          "nome": "p. 8",
+          "chars": 4053,
           "temFonte": true
         },
         {
-          "nome": "p. 60",
-          "chars": 2847,
+          "nome": "p. 9",
+          "chars": 2416,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 3923,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 3468,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 3496,
           "temFonte": true
         }
       ],
@@ -119,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-fullgor-dos-deuses:anUd3rrj1BlIRQlI",
-      "nome": "Fúlgor dos Deuses (Compilado) — p. 99–108",
+      "id": "journalentry:pub-fullgor-dos-deuses:gKTd8eBovtEinS7u",
+      "nome": "Fúlgor dos Deuses (Compilado) — p. 64–73",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FULLGOR-DOS-DEUSES\\playwright-evidencias\\JournalEntry_anUd3rrj1BlIRQlI.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-FULLGOR-DOS-DEUSES\\playwright-evidencias\\JournalEntry_gKTd8eBovtEinS7u.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -148,53 +163,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 99",
-          "chars": 2947,
+          "nome": "p. 64",
+          "chars": 3276,
           "temFonte": true
         },
         {
-          "nome": "p. 100",
-          "chars": 2857,
+          "nome": "p. 65",
+          "chars": 2431,
           "temFonte": true
         },
         {
-          "nome": "p. 101",
-          "chars": 4055,
+          "nome": "p. 66",
+          "chars": 3440,
           "temFonte": true
         },
         {
-          "nome": "p. 102",
-          "chars": 4312,
+          "nome": "p. 67",
+          "chars": 3660,
           "temFonte": true
         },
         {
-          "nome": "p. 103",
-          "chars": 3424,
+          "nome": "p. 68",
+          "chars": 4515,
           "temFonte": true
         },
         {
-          "nome": "p. 104",
-          "chars": 3952,
+          "nome": "p. 69",
+          "chars": 4097,
           "temFonte": true
         },
         {
-          "nome": "p. 105",
-          "chars": 4388,
+          "nome": "p. 70",
+          "chars": 1759,
           "temFonte": true
         },
         {
-          "nome": "p. 106",
-          "chars": 2102,
+          "nome": "p. 71",
+          "chars": 3680,
           "temFonte": true
         },
         {
-          "nome": "p. 107",
-          "chars": 3464,
+          "nome": "p. 72",
+          "chars": 3486,
           "temFonte": true
         },
         {
-          "nome": "p. 108",
-          "chars": 4299,
+          "nome": "p. 73",
+          "chars": 4139,
           "temFonte": true
         }
       ],

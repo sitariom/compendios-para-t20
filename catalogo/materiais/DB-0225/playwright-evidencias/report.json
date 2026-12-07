@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:26:01.180Z",
+  "executado_em": "2026-12-07T04:40:28.308Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,86 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0225:0Qhmvh8RyLgRHZfp",
+      "id": "journalentry:db-0225:3YVqXI6zuE2MtWLH",
+      "nome": "Dragão Brasil #225 — p. 108–115",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_3YVqXI6zuE2MtWLH.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 108",
+          "chars": 2245,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 109",
+          "chars": 2095,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 110",
+          "chars": 2147,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 111",
+          "chars": 2228,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 112",
+          "chars": 2147,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 113",
+          "chars": 1980,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 114",
+          "chars": 1869,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 115",
+          "chars": 1652,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0225:4URXDbnzyLPsSnQh",
       "nome": "ABRIGO COBRA — Dragão Brasil #225, p. 52–61",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_0Qhmvh8RyLgRHZfp.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_4URXDbnzyLPsSnQh.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -125,76 +200,6 @@
         {
           "nome": "p. 61",
           "chars": 1553,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0225:1JYNxPOfciV85eYG",
-      "nome": "VARIAÇÕES DE AGÊNCIA — Dragão Brasil #225, p. 18–24",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0225\\playwright-evidencias\\JournalEntry_1JYNxPOfciV85eYG.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 18",
-          "chars": 2752,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 19",
-          "chars": 1539,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 20",
-          "chars": 865,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 21",
-          "chars": 3456,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 22",
-          "chars": 2236,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 23",
-          "chars": 3508,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 24",
-          "chars": 1851,
           "temFonte": true
         }
       ],

@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:22:52.999Z",
+  "executado_em": "2026-12-07T04:37:11.269Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,61 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0182:6x4R2Up7cbOigHCx",
-      "nome": "Dragão Brasil #182 — p. 87–89",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0182\\playwright-evidencias\\JournalEntry_6x4R2Up7cbOigHCx.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 87",
-          "chars": 1732,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 88",
-          "chars": 4628,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 89",
-          "chars": 2579,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:db-0182:94SR8ToAzHOUaUMZ",
+      "id": "journalentry:db-0182:1ngydgZ2EYEZkQgx",
       "nome": "CONSELHEIROS — Dragão Brasil #182, p. 109–116",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0182\\playwright-evidencias\\JournalEntry_94SR8ToAzHOUaUMZ.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0182\\playwright-evidencias\\JournalEntry_1ngydgZ2EYEZkQgx.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -165,6 +115,91 @@
         {
           "nome": "p. 116",
           "chars": 4561,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0182:7fhDuejl7ESiTR3t",
+      "nome": "Dragão Brasil #182 — p. 42–51",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0182\\playwright-evidencias\\JournalEntry_7fhDuejl7ESiTR3t.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 42",
+          "chars": 2406,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 43",
+          "chars": 2021,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 44",
+          "chars": 2144,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 45",
+          "chars": 1906,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 46",
+          "chars": 2244,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 47",
+          "chars": 2164,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 2566,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 2857,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 4353,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 51",
+          "chars": 4490,
           "temFonte": true
         }
       ],

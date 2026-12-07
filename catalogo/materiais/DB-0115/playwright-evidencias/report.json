@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:21:38.733Z",
+  "executado_em": "2026-12-07T04:35:56.489Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0115:uGtByVrRJVe84tpM",
+      "id": "journalentry:db-0115:wrFz0FstYwydOtkO",
       "nome": "AMIGOS DE KLUNC — Dragão Brasil #115, p. 69–72",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0115\\playwright-evidencias\\JournalEntry_uGtByVrRJVe84tpM.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0115\\playwright-evidencias\\JournalEntry_wrFz0FstYwydOtkO.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -94,7 +94,7 @@
         },
         {
           "nome": "p. 72",
-          "chars": 1546,
+          "chars": 1540,
           "temFonte": true
         }
       ],

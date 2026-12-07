@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:35:20.709Z",
+  "executado_em": "2026-12-07T04:50:05.851Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,96 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-skyfall-rpg:Bk8yfZoOHyCe4Uc0",
+      "id": "journalentry:pub-skyfall-rpg:6oZD9xv6ZRlF4Od9",
+      "nome": "Skyfall RPG — p. 33–42",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SKYFALL-RPG\\playwright-evidencias\\JournalEntry_6oZD9xv6ZRlF4Od9.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 33",
+          "chars": 4213,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 34",
+          "chars": 3591,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 3812,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 3203,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 37",
+          "chars": 3263,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 38",
+          "chars": 3878,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 39",
+          "chars": 1574,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 40",
+          "chars": 2836,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 41",
+          "chars": 2566,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 42",
+          "chars": 1674,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-skyfall-rpg:BCo4atdO94pnml8Y",
       "nome": "Skyfall RPG — p. 3–12",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SKYFALL-RPG\\playwright-evidencias\\JournalEntry_Bk8yfZoOHyCe4Uc0.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SKYFALL-RPG\\playwright-evidencias\\JournalEntry_BCo4atdO94pnml8Y.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -79,7 +164,7 @@
       "paginas": [
         {
           "nome": "p. 3",
-          "chars": 1209,
+          "chars": 1078,
           "temFonte": true
         },
         {
@@ -104,7 +189,7 @@
         },
         {
           "nome": "p. 8",
-          "chars": 4054,
+          "chars": 4046,
           "temFonte": true
         },
         {
@@ -125,91 +210,6 @@
         {
           "nome": "p. 12",
           "chars": 2183,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:pub-skyfall-rpg:bNBCPvXX7baVWyDd",
-      "nome": "Skyfall RPG — p. 13–22",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SKYFALL-RPG\\playwright-evidencias\\JournalEntry_bNBCPvXX7baVWyDd.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 13",
-          "chars": 2606,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 14",
-          "chars": 1682,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 15",
-          "chars": 4200,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 16",
-          "chars": 2352,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 17",
-          "chars": 2901,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 18",
-          "chars": 1713,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 19",
-          "chars": 2616,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 20",
-          "chars": 2470,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 21",
-          "chars": 2575,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 22",
-          "chars": 2682,
           "temFonte": true
         }
       ],

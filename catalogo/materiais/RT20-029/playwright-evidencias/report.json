@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:43:52.442Z",
+  "executado_em": "2026-12-07T04:58:50.887Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -1056,9 +1056,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Os quatro elementos interativos do templo submerso controlados pelo Guardião do Lamento Abissal (p. 20). 1d4 1d4 2 2 2 Fonte Curativa Fornece cura acelerada 10 para o guardião. Desativar: 2 ações completas + Religião CD 24 (gera pulso que cura 10 PV em todos).",
+          "texto": "Os quatro elementos interativos do templo submerso controlados pelo Guardião do Lamento Abissal (p. 20). 1d4 1d4 1 1 1 Armadilha Oculta Concha escondida no chão (Movimento, alcance médio): 2d6 perfuração e imóvel (Ref CD 24; soltar Padrão Atletismo/Ladinagem CD 24).",
           "resultado": [
-            "Fonte Curativa"
+            "Armadilha Oculta"
           ]
         }
       },
@@ -1104,9 +1104,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Falas oficiais do Guardião do Lamento Abissal durante o combate no templo submerso (p. 14). 1d10 1d10 7 7 7 Última Esperança \"A concha guarda a última esperança. Não a tocarão!\"",
+          "texto": "Falas oficiais do Guardião do Lamento Abissal durante o combate no templo submerso (p. 14). 1d10 1d10 1 1 1 O Silêncio Dói \"Ele não responde… e o silêncio dói!\"",
           "resultado": [
-            "Última Esperança"
+            "O Silêncio Dói"
           ]
         }
       },

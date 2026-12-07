@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:23:33.733Z",
+  "executado_em": "2026-12-07T04:37:55.280Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:db-0198:0UGGjLVpWVOaWvUC",
-      "nome": "D I C A S D E M E S T R E — Dragão Brasil #198, p. 18–22",
+      "id": "journalentry:db-0198:2B31wz1E4yhYj3lp",
+      "nome": "DE E — Dragão Brasil #198, p. 54–58",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0198\\playwright-evidencias\\JournalEntry_0UGGjLVpWVOaWvUC.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0198\\playwright-evidencias\\JournalEntry_2B31wz1E4yhYj3lp.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,28 +78,28 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 18",
-          "chars": 3943,
+          "nome": "p. 54",
+          "chars": 1309,
           "temFonte": true
         },
         {
-          "nome": "p. 19",
-          "chars": 3469,
+          "nome": "p. 55",
+          "chars": 2451,
           "temFonte": true
         },
         {
-          "nome": "p. 20",
-          "chars": 3765,
+          "nome": "p. 56",
+          "chars": 1966,
           "temFonte": true
         },
         {
-          "nome": "p. 21",
-          "chars": 2460,
+          "nome": "p. 57",
+          "chars": 2246,
           "temFonte": true
         },
         {
-          "nome": "p. 22",
-          "chars": 4002,
+          "nome": "p. 58",
+          "chars": 2121,
           "temFonte": true
         }
       ],
@@ -109,11 +109,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:db-0198:4xZWfW1zy56K34i5",
-      "nome": "CONSELHEIROS — Dragão Brasil #198, p. 103–110",
+      "id": "journalentry:db-0198:B7P4YYiI0ClxXQmT",
+      "nome": "A CAPA — Dragão Brasil #198, p. 5–11",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0198\\playwright-evidencias\\JournalEntry_4xZWfW1zy56K34i5.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0198\\playwright-evidencias\\JournalEntry_B7P4YYiI0ClxXQmT.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -138,43 +138,38 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 103",
-          "chars": 2924,
+          "nome": "p. 5",
+          "chars": 2890,
           "temFonte": true
         },
         {
-          "nome": "p. 104",
-          "chars": 3298,
+          "nome": "p. 6",
+          "chars": 1364,
           "temFonte": true
         },
         {
-          "nome": "p. 105",
-          "chars": 3652,
+          "nome": "p. 7",
+          "chars": 1250,
           "temFonte": true
         },
         {
-          "nome": "p. 106",
-          "chars": 3542,
+          "nome": "p. 8",
+          "chars": 1721,
           "temFonte": true
         },
         {
-          "nome": "p. 107",
-          "chars": 4024,
+          "nome": "p. 9",
+          "chars": 2910,
           "temFonte": true
         },
         {
-          "nome": "p. 108",
-          "chars": 4577,
+          "nome": "p. 10",
+          "chars": 3265,
           "temFonte": true
         },
         {
-          "nome": "p. 109",
-          "chars": 4565,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 110",
-          "chars": 4215,
+          "nome": "p. 11",
+          "chars": 2803,
           "temFonte": true
         }
       ],

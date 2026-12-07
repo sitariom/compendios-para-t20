@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:31:56.261Z",
+  "executado_em": "2026-12-07T04:46:33.657Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-ameacas-de-arton:0jsoOjK81bNUyw1Y",
-      "nome": "Ameaças de Arton — p. 283–292",
+      "id": "journalentry:pub-ameacas-de-arton:1iHeHDEkAqYbt45K",
+      "nome": "ND 10 — Ameaças de Arton, p. 353–362",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_0jsoOjK81bNUyw1Y.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_1iHeHDEkAqYbt45K.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 283",
-          "chars": 4272,
+          "nome": "p. 353",
+          "chars": 3157,
           "temFonte": true
         },
         {
-          "nome": "p. 284",
-          "chars": 2734,
+          "nome": "p. 354",
+          "chars": 3037,
           "temFonte": true
         },
         {
-          "nome": "p. 285",
-          "chars": 1641,
+          "nome": "p. 355",
+          "chars": 4436,
           "temFonte": true
         },
         {
-          "nome": "p. 286",
-          "chars": 4385,
+          "nome": "p. 356",
+          "chars": 3217,
           "temFonte": true
         },
         {
-          "nome": "p. 287",
-          "chars": 3139,
+          "nome": "p. 357",
+          "chars": 1245,
           "temFonte": true
         },
         {
-          "nome": "p. 288",
-          "chars": 2889,
+          "nome": "p. 358",
+          "chars": 1852,
           "temFonte": true
         },
         {
-          "nome": "p. 289",
-          "chars": 2190,
+          "nome": "p. 359",
+          "chars": 3133,
           "temFonte": true
         },
         {
-          "nome": "p. 290",
-          "chars": 2719,
+          "nome": "p. 360",
+          "chars": 4363,
           "temFonte": true
         },
         {
-          "nome": "p. 291",
-          "chars": 3449,
+          "nome": "p. 361",
+          "chars": 5784,
           "temFonte": true
         },
         {
-          "nome": "p. 292",
-          "chars": 2201,
+          "nome": "p. 362",
+          "chars": 4376,
           "temFonte": true
         }
       ],
@@ -134,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-ameacas-de-arton:3YbAtauRAlVjCGeL",
-      "nome": "Ameaças de Arton — p. 176–177",
+      "id": "journalentry:pub-ameacas-de-arton:1Q845v27DOy26NTm",
+      "nome": "POVOS-TROVÃO — Ameaças de Arton, p. 263–272",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_3YbAtauRAlVjCGeL.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_1Q845v27DOy26NTm.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,13 +163,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 176",
-          "chars": 2905,
+          "nome": "p. 263",
+          "chars": 3383,
           "temFonte": true
         },
         {
-          "nome": "p. 177",
-          "chars": 4195,
+          "nome": "p. 264",
+          "chars": 3341,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 265",
+          "chars": 3137,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 266",
+          "chars": 4235,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 267",
+          "chars": 2535,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 268",
+          "chars": 3581,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 269",
+          "chars": 4180,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 270",
+          "chars": 2669,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 271",
+          "chars": 4975,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 272",
+          "chars": 2858,
           "temFonte": true
         }
       ],

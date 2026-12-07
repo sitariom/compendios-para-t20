@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.16",
-    "packsCount": 207,
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
     "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-06T06:32:07.977Z",
+  "executado_em": "2026-12-07T04:46:43.749Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -49,11 +49,11 @@
   },
   "checks": [
     {
-      "id": "journalentry:pub-bestiario-de-arton:0PGudgMcGH9zpcHi",
-      "nome": "Bestiário de Arton — p. 153–162",
+      "id": "journalentry:pub-bestiario-de-arton:1k31CWRUAroPw5uh",
+      "nome": "ARCANA 2 (CONVOCAÇÃO) — Bestiário de Arton, p. 126–135",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-BESTIARIO-DE-ARTON\\playwright-evidencias\\JournalEntry_0PGudgMcGH9zpcHi.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-BESTIARIO-DE-ARTON\\playwright-evidencias\\JournalEntry_1k31CWRUAroPw5uh.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -78,53 +78,53 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 153",
-          "chars": 2529,
+          "nome": "p. 126",
+          "chars": 404,
           "temFonte": true
         },
         {
-          "nome": "p. 154",
-          "chars": 3064,
+          "nome": "p. 127",
+          "chars": 4450,
           "temFonte": true
         },
         {
-          "nome": "p. 155",
-          "chars": 4137,
+          "nome": "p. 128",
+          "chars": 2554,
           "temFonte": true
         },
         {
-          "nome": "p. 156",
-          "chars": 3439,
+          "nome": "p. 129",
+          "chars": 2494,
           "temFonte": true
         },
         {
-          "nome": "p. 157",
-          "chars": 3523,
+          "nome": "p. 130",
+          "chars": 2511,
           "temFonte": true
         },
         {
-          "nome": "p. 158",
-          "chars": 3616,
+          "nome": "p. 131",
+          "chars": 4343,
           "temFonte": true
         },
         {
-          "nome": "p. 159",
-          "chars": 2162,
+          "nome": "p. 132",
+          "chars": 3972,
           "temFonte": true
         },
         {
-          "nome": "p. 160",
-          "chars": 2350,
+          "nome": "p. 133",
+          "chars": 4133,
           "temFonte": true
         },
         {
-          "nome": "p. 161",
-          "chars": 5296,
+          "nome": "p. 134",
+          "chars": 3813,
           "temFonte": true
         },
         {
-          "nome": "p. 162",
-          "chars": 1404,
+          "nome": "p. 135",
+          "chars": 2115,
           "temFonte": true
         }
       ],
@@ -134,11 +134,11 @@
       "deep_erro": null
     },
     {
-      "id": "journalentry:pub-bestiario-de-arton:36CGL6FVxtdwxRoh",
-      "nome": "Bestiário de Arton — p. 21",
+      "id": "journalentry:pub-bestiario-de-arton:32gmP5iFiFKgrVFK",
+      "nome": "Bestiário de Arton — p. 6–9",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-BESTIARIO-DE-ARTON\\playwright-evidencias\\JournalEntry_36CGL6FVxtdwxRoh.png",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-BESTIARIO-DE-ARTON\\playwright-evidencias\\JournalEntry_32gmP5iFiFKgrVFK.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
@@ -163,8 +163,23 @@
       "efeitos": null,
       "paginas": [
         {
-          "nome": "p. 21",
-          "chars": 4322,
+          "nome": "p. 6",
+          "chars": 2331,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 6619,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 3300,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 3405,
           "temFonte": true
         }
       ],
