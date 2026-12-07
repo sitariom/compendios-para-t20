@@ -95,9 +95,9 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 **Saída:** `packs/` = `module.json`, nenhum pack ilegível, `git status` sem churn de LevelDB.
 
-### F1 — Fechar a Revista Tormenta 20 (33 materiais, 1 série)
-1. Era **por série**: `Revista Tormenta 20` é T20 por definição (mesma regra de `T20_valido`); remover a heurística de "sistema misturado" dessa série.
-2. Digerir #1–#4 e #15 → diários verbatim (39 atores já posicionados esperam os diários da mesma edição).
+### F1 — Fechar a Revista Tormenta 20 (33 materiais, 1 série) — 🔄 em andamento (passos 1–2 feitos em `875f9b5`)
+1. ✅ Era **por série** (`classificarEraDoMaterial`), com teste próprio; 39 eras corrigidas no remap.
+2. ✅ #1–#4 e #15 digeridas: 14 diários verbatim em 5 packs; catálogo em 20 `PROCESSADO` e 67 `SEM_CONTEUDO`.
 3. #5–#20: auditoria cega + Playwright → `PUBLICADO`; depois autorar **itens, tabelas e macros** com o extrator novo.
 4. #21–#33: já publicadas; conferir se falta algum dos cinco tipos e registrar veredito.
 
