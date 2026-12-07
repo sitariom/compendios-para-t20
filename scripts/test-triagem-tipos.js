@@ -20,6 +20,13 @@ test('item exige preço e vocabulário de item na mesma página', () => {
   });
 });
 
+test('tabela exige instrução de rolagem na página', () => {
+  assert.deepEqual(contarPaginasComMarcador([{ texto: 'Role 1d6 e consulte a tabela.' }, { texto: 'Tabela de preços' }], 'tabelas'), {
+    paginas_lidas: 2,
+    paginas_marcadas: 1
+  });
+});
+
 test('macro nunca tem marcador impresso', () => {
   assert.deepEqual(contarPaginasComMarcador([{ texto: 'macro de rolagem' }], 'macros'), {
     paginas_lidas: 1,

@@ -10,6 +10,7 @@
  * Marcadores (conservadores, todos estruturais):
  *   atores — `ND <n>` + `Defesa <n>` + (`Pontos de Vida` | `PV <n>`) na MESMA página;
  *   itens  — (`Preço` | `T$ <n>`) + (`Dano` | `Arma` | `Armadura` | `Consumível` | `Item`) na mesma página;
+ *   tabelas — instrução de rolagem (`role 1dN`, `1dN para determinar`) na página;
  *   macros — nenhum: macro é automação de Foundry, não existe macro impressa (regra estrutural).
  *
  * Uso:
@@ -28,6 +29,7 @@ const RE_DEFESA = /\bDefesa\s*\d/i;
 const RE_PV = /Pontos de Vida|\bPV\s*\d/i;
 const RE_PRECO = /\bPre[çc]o\b|\bT\$\s*\d/;
 const RE_ITEM = /\bDano\b|\bArma\b|\bArmadura\b|\bConsum[íi]vel\b|\bItem\b/i;
+const RE_ROLAGEM = /\brol(?:e|ar|em)\s*1d\d|\b1d\d+\s*(?:para|na tabela)/i;
 
 function lerExtracao(materialId) {
   const dir = path.join(MATERIAIS_DIR, materialId);
@@ -58,6 +60,7 @@ function contarPaginasComMarcador(paginas, tipo) {
     const t = String(pg.texto || '');
     if (tipo === 'atores' && RE_ND.test(t) && RE_DEFESA.test(t) && RE_PV.test(t)) marcadas++;
     if (tipo === 'itens' && RE_PRECO.test(t) && RE_ITEM.test(t)) marcadas++;
+    if (tipo === 'tabelas' && RE_ROLAGEM.test(t)) marcadas++;
   }
   return { paginas_lidas: lidas, paginas_marcadas: marcadas };
 }
@@ -66,15 +69,19 @@ function main() {
   const catalogo = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/catalogo.json'), 'utf8'));
   const vereditos = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/vereditos.json'), 'utf8'));
   const materiais = {};
-  const resumo = { atores: { ausente: 0, presente: 0, sem_extracao: 0 }, itens: { ausente: 0, presente: 0, sem_extracao: 0 } };
+  const TIPOS_TRIAGEM = ['atores', 'itens', 'tabelas'];
+  const resumo = Object.fromEntries(TIPOS_TRIAGEM.map((t) => [t, { ausente: 0, presente: 0, sem_extracao: 0 }]));
 
   for (const v of vereditos.materiais) {
     const material = catalogo.materiais[v.id];
     if (!material) continue;
     const paginas = lerExtracao(v.id);
     const linha = {};
-    for (const tipo of ['atores', 'itens']) {
-      if (v.tipos[tipo].veredito !== 'PENDENTE') continue;
+    for (const tipo of TIPOS_TRIAGEM) {
+      // Calcula para todo tipo que ainda depende de triagem — inclusive os que já foram marcados
+      // AUSENTE por uma execução anterior. Se dependesse de `PENDENTE`, a segunda execução
+      // apagaria a prova (o veredito já não era PENDENTE) e o material voltaria à fila.
+      if (['CRIADO', 'FORA_DE_ESCOPO'].includes(v.tipos[tipo].veredito)) continue;
       if (!paginas) {
         linha[tipo] = { sem_extracao: true };
         resumo[tipo].sem_extracao++;
@@ -92,8 +99,10 @@ function main() {
     path.join(ROOT, 'catalogo/triagem.json'),
     JSON.stringify({ gerado_em: new Date().toISOString(), resumo, materiais }, null, 1) + '\n'
   );
-  console.log(`atores: ausente=${resumo.atores.ausente} presente=${resumo.atores.presente} sem_extracao=${resumo.atores.sem_extracao}`);
-  console.log(`itens : ausente=${resumo.itens.ausente} presente=${resumo.itens.presente} sem_extracao=${resumo.itens.sem_extracao}`);
+  for (const tipo of TIPOS_TRIAGEM) {
+    const r = resumo[tipo];
+    console.log(`${tipo.padEnd(8)} ausente=${r.ausente} presente=${r.presente} sem_extracao=${r.sem_extracao}`);
+  }
 }
 
 if (require.main === module) main();

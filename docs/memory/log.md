@@ -527,3 +527,19 @@ regravam `catalogo/triagem.json` e `catalogo/vereditos.{json,md}`.
 fila nunca fecha. (2) Ausência estrutural (macro) é veredito, não pendência. (3) Quando a ausência
 não é estrutural, o número de páginas com marcador é o que transforma `PENDENTE` em trabalho
 dimensionado.
+
+## 2026-12-07 (10) — Triagem de tabela e o laço que apagava a prova
+
+**O que.** A triagem de marcador passou a cobrir **tabelas** (página com instrução de rolagem) e
+ganhou estabilidade: 91/182 materiais com os cinco tipos resolvidos, pendências 94 → 91.
+Tabelas pendentes 83 → **58**, atores 54, itens 82, diários 3, macros 0.
+
+**O laço que apagava a prova.** A primeira versão da triagem só calculava para tipo em `PENDENTE`.
+Como o veredito virou `AUSENTE_NA_FONTE` na primeira execução, a segunda **não recalculava** e o
+material voltava para a fila — o número oscilava entre 88 e 85 materiais completos a cada rodada.
+Agora a triagem calcula para todo tipo que não é `CRIADO` nem `FORA_DE_ESCOPO`, e isso vale como
+prova persistente. Conferido: duas execuções seguidas produzem assinatura idêntica de vereditos.
+
+**Learned.** (1) Etapa de prova não pode depender do estado que ela mesma produz — senão o
+resultado oscila e o número deixa de ser confiável. (2) Triagem de tabela mede "manda rolar dado",
+não "tem tabela": é o denominador honesto para saber quantas páginas ainda exigem extrator.
