@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T23:13:45.379Z",
+ "gerado_em": "2026-12-07T23:44:01.251Z",
  "resumo": {
   "materiais": 182,
   "completos": 93,
@@ -12,10 +12,10 @@
     "PENDENTE": 54
    },
    "itens": {
-    "CRIADO": 19,
+    "CRIADO": 20,
     "AUSENTE_NA_FONTE": 77,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 82
+    "PENDENTE": 81
    },
    "diarios": {
     "CRIADO": 115,
@@ -5684,8 +5684,8 @@
      "prova": "triagem: 0 de 332 página(s) com marcador de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "41 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "51 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5700,7 +5700,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "PUB-LIVRO-BASICO",

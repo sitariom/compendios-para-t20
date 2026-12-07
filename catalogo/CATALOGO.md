@@ -1,9 +1,9 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-07T23:12:38.272Z`
+> Atualizado em: `2026-12-07T23:43:18.937Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 7509 (**1908** processados pelo agente em compêndios hierárquicos; **5601** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 7560 (**1959** processados pelo agente em compêndios hierárquicos; **5601** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 20
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
@@ -95,7 +95,7 @@
 | `PUB-GUERRA-ARTONIANA` | Guerra Artoniana | Tormenta 20 — Livros & Aventuras → Guerra Artoniana | 0 | 0 | 0 | 42 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GUIA-DE-DEUSES-MENORES` | Guia de Deuses Menores | Tormenta 20 — Livros & Aventuras → Guia de Deuses Menores | 0 | 0 | 0 | 8 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GUIA-DE-NPCS` | Guia de NPCs | Tormenta 20 — Livros & Aventuras → Guia de NPCs | 0 | 0 | 0 | 8 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-HEROIS-DE-ARTON` | Heróis de Arton | Tormenta 20 — Livros & Aventuras → Heróis de Arton | 0 | 0 | 0 | 35 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-HEROIS-DE-ARTON` | Heróis de Arton | Tormenta 20 — Livros & Aventuras → Heróis de Arton | 0 | 51 | 0 | 35 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | 0 | 0 | 154 | 49 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-SKYFALL-RPG` | Skyfall RPG | Cenários Compatíveis (T20 JdA) → Skyfall RPG | 0 | 0 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-SO-AVENTURAS-T20` | Só Aventuras T20 | Tormenta 20 — Livros & Aventuras → Só Aventuras T20 | 0 | 0 | 0 | 21 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |

@@ -5,7 +5,7 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **93** · ainda c
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 47 | 77 | 4 | 54 |
-| Itens | 19 | 77 | 4 | 82 |
+| Itens | 20 | 77 | 4 | 81 |
 | Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 36 | 88 | 4 | 54 |
 | Macros | 15 | 163 | 4 | 0 |
@@ -102,7 +102,7 @@ trabalho, não uma estimativa.
 | `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 51p · itens: 39p |
 | `PUB-GUIA-DE-DEUSES-MENORES` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 5p |
 | `PUB-GUIA-DE-NPCS` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 60p · itens: 12p |
-| `PUB-HEROIS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 2 | itens, tabelas | itens: 41p · tabelas: 31p |
+| `PUB-HEROIS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | tabelas | tabelas: 31p |
 | `PUB-LIVRO-BASICO` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 30p · itens: 73p · tabelas: 28p |
 | `PUB-SO-AVENTURAS-T20` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens | atores: 31p · itens: 14p |
 | `PUB-UMA-VISITA-A-VECTORA` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas | atores: 3p · itens: 11p · tabelas: 5p |

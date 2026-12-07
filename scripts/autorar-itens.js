@@ -1,0 +1,240 @@
+#!/usr/bin/env node
+/**
+ * Autora DOCUMENTOS de item a partir das linhas extraídas da tabela de equipamento.
+ *
+ * Entrada: o JSON de `scripts/extract-geometria.py` (palavras com x/y) + o material no catálogo.
+ * O reconhecimento da linha é de `scripts/extrair-itens.js`; aqui cada item vira documento do
+ * sistema Tormenta20, com rodapé `Fonte:` e sem inventar campo que a tabela não dá:
+ *
+ *   arma        → `buildWeaponItem` (dano, crítico, alcance, tipo de dano, espaços, preço)
+ *   armadura /  → `buildArmorItem`  (defesa, penalidade, espaços, preço)
+ *   escudo
+ *
+ * O pack do material é resolvido por `resolveTargetPack` (`-armas`, `-equipamentos`) e registrado
+ * no `module.json` se ainda não existir. Reexecutar é seguro: item com o mesmo nome no pack é
+ * pulado, e nada de outro autor é tocado.
+ *
+ * Uso:
+ *   python scripts/extract-geometria.py <pdf> --paginas 220-226 > /tmp/geo.json
+ *   node scripts/autorar-itens.js --material PUB-HEROIS-DE-ARTON --geometria /tmp/geo.json [--apply]
+ */
+
+const fs = require('fs');
+const path = require('path');
+const { ClassicLevel } = require('classic-level');
+
+const { itensDoArquivo } = require('./extrair-itens');
+const { buildWeaponItem, buildArmorItem, normalizeDamageType, saveToSourcePacks, generateId } = require('./create-entry');
+const { resolveTargetPack } = require('./catalogo-init');
+const { registrarPack } = require('./lib/packs');
+
+const ROOT = path.resolve(__dirname, '..');
+const MODULE_PATH = path.join(ROOT, 'module.json');
+const CATALOGO_PATH = path.join(ROOT, 'catalogo/catalogo.json');
+
+/** `x2` / `19` / `19/x2` → margem e multiplicador canônicos (padrão T20: 20 e x2). */
+function lerCritico(texto) {
+  const t = String(texto || '');
+  const margem = /(?:^|\D)(\d{2})(?:\D|$)/.exec(t);
+  const mult = /x\s*(\d+)/i.exec(t);
+  const margemNum = margem ? Number(margem[1]) : 20;
+  const multNum = mult ? Number(mult[1]) : 2;
+  return {
+    criticoMargem: margemNum >= 2 && margemNum <= 20 ? margemNum : 20,
+    criticoMultiplicador: multNum >= 2 && multNum <= 6 ? multNum : 2
+  };
+}
+
+function numeroEspacos(texto) {
+  const m = String(texto || '').replace(',', '.').match(/(\d+(?:\.\d+)?)/);
+  return m ? Number(m[1]) : 1;
+}
+
+/** Rodapé de origem: sem ele o item não entra (regra do projeto). */
+function descricaoComFonte(item, material) {
+  const partes = [];
+  partes.push(`<p><strong>${item.nome}</strong>${item.categoria ? ` — ${item.categoria}` : ''}.</p>`);
+  const ficha = [];
+  ficha.push(`Preço T$ ${item.preco}`);
+  if (item.dano) ficha.push(`Dano ${item.dano}`);
+  if (item.critico) ficha.push(`Crítico ${item.critico}`);
+  if (item.alcance && item.alcance !== '—') ficha.push(`Alcance ${item.alcance}`);
+  if (item.tipoDano) ficha.push(item.tipoDano);
+  if (item.espacos) ficha.push(`${item.espacos} espaço(s)`);
+  if (item.protecao) ficha.push(`Defesa ${item.protecao}`);
+  if (item.penalidade) ficha.push(`Penalidade ${item.penalidade}`);
+  partes.push(`<p>${ficha.join(' · ')}.</p>`);
+  partes.push(`<p style="font-size:0.85em;color:#555"><strong>Fonte:</strong> <em>${material.titulo}</em>, p. ${item.pagina}.</p>`);
+  return partes.join('');
+}
+
+function ehEscudo(item) {
+  return /escudo|broquel/i.test(item.nome) || /escudo/i.test(item.categoria || '');
+}
+
+/**
+ * Argumentos do construtor para um item extraído. Puro — testável sem tocar em pack.
+ * @returns {{arma: boolean, args: object}}
+ */
+function argumentosDeItem(item, material) {
+  const description = descricaoComFonte(item, material);
+  if (item.dano) {
+    const { criticoMargem, criticoMultiplicador } = lerCritico(item.critico);
+    return {
+      arma: true,
+      args: {
+        name: item.nome,
+        description,
+        dano: item.dano,
+        tipoDano: normalizeDamageType(item.tipoDano),
+        criticoMargem,
+        criticoMultiplicador,
+        alcance: item.alcance && item.alcance !== '—' ? item.alcance : '',
+        preco: item.preco,
+        espacos: numeroEspacos(item.espacos)
+      }
+    };
+  }
+  return {
+    arma: false,
+    args: {
+      name: item.nome,
+      isShield: ehEscudo(item),
+      description,
+      defesa: Number(String(item.protecao || '0').replace('+', '')) || 0,
+      penalidade: Number(item.penalidade || 0),
+      espacos: numeroEspacos(item.espacos),
+      preco: item.preco
+    }
+  };
+}
+
+function rotuloDoPack(tipo) {
+  return tipo === 'armas' ? 'Armas' : 'Equipamentos';
+}
+
+function destinoDoPack(material, mod, tipo) {
+  const packName = resolveTargetPack(material.id, 'Item', tipo === 'armas' ? 'arma' : 'equipamento');
+  const irmao = (mod.packs || []).find((p) => p.name.startsWith(`${packName.replace(/-(armas|equipamentos)$/, '')}-`));
+  const dir = irmao ? path.posix.dirname(irmao.path) : `packs/livros/${material.id.toLowerCase()}`;
+  let folderRaiz = material.serie || 'Publicações';
+  let folderNome = material.titulo;
+  for (const raiz of mod.packFolders || []) {
+    const sub = (raiz.folders || []).find((f) => irmao && (f.packs || []).includes(irmao.name));
+    if (sub) {
+      folderRaiz = raiz.name;
+      folderNome = sub.name;
+      break;
+    }
+    if (irmao && (raiz.packs || []).includes(irmao.name)) {
+      folderRaiz = raiz.name;
+      break;
+    }
+  }
+  return {
+    packName,
+    packPath: `${dir}/${packName}`,
+    label: `${rotuloDoPack(tipo)} (${material.id})`,
+    type: 'Item',
+    folderRaiz,
+    folderNome
+  };
+}
+
+async function nomesNoPack(abs) {
+  if (!fs.existsSync(abs)) return new Set();
+  const db = new ClassicLevel(abs, { valueEncoding: 'json' });
+  await db.open();
+  try {
+    const nomes = new Set();
+    for await (const [chave, valor] of db.iterator({ gte: '!items!', lte: '!items!\uffff' })) {
+      if (String(chave).slice('!items!'.length).includes('.')) continue;
+      if (valor && valor.name) nomes.add(valor.name);
+    }
+    return nomes;
+  } finally {
+    await db.close();
+  }
+}
+
+async function gravarItens(destino, docs) {
+  const abs = path.join(ROOT, destino.packPath);
+  fs.mkdirSync(abs, { recursive: true });
+  const db = new ClassicLevel(abs, { valueEncoding: 'json' });
+  await db.open();
+  try {
+    for (const doc of docs) {
+      await db.put(`!items!${doc._id}`, doc);
+      for (const eff of doc._effectsDocs || []) await db.put(eff.key, eff.doc);
+      saveToSourcePacks(destino.packName, doc, []);
+    }
+  } finally {
+    await db.close();
+  }
+}
+
+async function main() {
+  const argv = process.argv.slice(2);
+  const arg = (nome) => (argv.indexOf(nome) > -1 ? argv[argv.indexOf(nome) + 1] : null);
+  const aplicar = argv.includes('--apply');
+  const materialId = arg('--material');
+  const geometriaPath = arg('--geometria');
+  if (!materialId || !geometriaPath) {
+    console.error('uso: node scripts/autorar-itens.js --material <ID> --geometria <arquivo.json> [--apply]');
+    process.exit(1);
+  }
+
+  const catalogo = JSON.parse(fs.readFileSync(CATALOGO_PATH, 'utf8'));
+  const material = catalogo.materiais[materialId];
+  if (!material) throw new Error(`material ${materialId} não está no catálogo`);
+
+  const geometria = JSON.parse(fs.readFileSync(path.resolve(geometriaPath), 'utf8'));
+  const { itens } = itensDoArquivo(geometria);
+  if (!itens.length) {
+    console.log(`${materialId}: nenhum item com prova na geometria informada`);
+    return;
+  }
+
+  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
+  let modMudou = false;
+  const porTipo = { armas: [], equipamentos: [] };
+  for (const item of itens) {
+    const alvo = argumentosDeItem(item, material);
+    porTipo[alvo.arma ? 'armas' : 'equipamentos'].push({ item, alvo });
+  }
+
+  let gravados = 0;
+  for (const [tipo, lista] of Object.entries(porTipo)) {
+    if (!lista.length) continue;
+    const destino = destinoDoPack(material, mod, tipo);
+    const abs = path.join(ROOT, destino.packPath);
+    const existentes = await nomesNoPack(abs);
+    const novos = lista.filter(({ alvo }) => !existentes.has(alvo.args.name));
+    const pulados = lista.length - novos.length;
+
+    console.log(
+      `${materialId} · ${tipo}: ${lista.length} extraído(s), ${novos.length} novo(s), ${pulados} já no pack (${destino.packName})`
+    );
+    if (!aplicar) {
+      novos.slice(0, 5).forEach(({ alvo }) => console.log(`  · ${alvo.args.name} — ${alvo.arma ? alvo.args.dano : `Defesa +${alvo.args.defesa}`}`));
+      continue;
+    }
+    if (!novos.length) continue;
+
+    const docs = novos.map(({ alvo }) =>
+      alvo.arma ? buildWeaponItem({ ...alvo.args, id: generateId() }) : buildArmorItem({ ...alvo.args, id: generateId() })
+    );
+    await gravarItens(destino, docs);
+    gravados += docs.length;
+    modMudou = registrarPack(mod, destino) || modMudou;
+  }
+
+  if (aplicar && modMudou) {
+    fs.writeFileSync(MODULE_PATH, JSON.stringify(mod, null, 2) + '\n');
+  }
+  console.log(aplicar ? `itens gravados: ${gravados}` : 'dry-run: nada gravado (use --apply)');
+}
+
+if (require.main === module) main();
+
+module.exports = { argumentosDeItem, lerCritico, numeroEspacos, descricaoComFonte, destinoDoPack };

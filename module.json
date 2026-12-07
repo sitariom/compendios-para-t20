@@ -1321,10 +1321,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-herois-art-armas",
+      "label": "Armas (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-herois-art-diarios",
       "label": "Diários (PUB-HEROIS-DE-ARTON)",
       "path": "packs/livros/pub-herois-de-arton/pub-herois-art-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-equipamentos",
+      "label": "Equipamentos (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-equipamentos",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -2809,7 +2823,9 @@
           "name": "Heróis de Arton",
           "sorting": "m",
           "packs": [
-            "pub-herois-art-diarios"
+            "pub-herois-art-diarios",
+            "pub-herois-art-armas",
+            "pub-herois-art-equipamentos"
           ]
         },
         {

@@ -79,6 +79,8 @@
     "test:medir-fila": "node --test scripts/test-medir-fila.js",
     "test:itens": "node --test scripts/test-extrair-itens.js",
     "extrair:itens": "node scripts/extrair-itens.js",
+    "autorar:itens": "node scripts/autorar-itens.js",
+    "test:autorar": "node --test scripts/test-autorar-itens.js",
     "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {

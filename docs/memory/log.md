@@ -755,3 +755,26 @@ Testes: 4 novos (`test:itens`), suíte **13/13** verde.
 
 **Learned.** A geometria estava disponível desde a F0 — o que faltava era usá-la. Texto achatado não
 é limite do PDF, é limite do extrator que só lê texto.
+
+## 2026-12-07 (21) — 51 itens autorados em Heróis de Arton: primeiro material que sai de "itens pendente"
+
+**O que.** `scripts/autorar-itens.js` fecha a ponte entre a tabela e o pack: lê a geometria,
+reaproveita `extrair-itens.js`, decide arma × equipamento e constrói o documento pelo contrato do
+projeto (`buildWeaponItem` / `buildArmorItem`), com rodapé `Fonte: <livro>, p. N`. O pack é resolvido
+por `resolveTargetPack` (`-armas`, `-equipamentos`), criado no disco **e registrado** no
+`module.json` por `registrarPack`, que subiu para `scripts/lib/packs.js` e passou a ser usado também
+pelo extrator de tabelas (uma implementação, dois scripts).
+
+**Resultado em Heróis de Arton (17 páginas com tabela).** 51 documentos gravados: **38 armas**
+(`Bastão lúdico 1d6, T$ 5`; `Besta dupla 1d8, T$ 125`) e **13 equipamentos** (`Armadura de hussardo
+alado Defesa +10, penalidade −6, T$ 4.500`; `Escudo de vime +2, −2, T$ 15`). `catalogo:init` +
+`vereditos`: itens `CRIADO 19 → 20`, `PENDENTE 82 → 81` — primeiro material da fila de itens que fecha.
+
+**Gates.** Suíte **14/14** verde (5 testes novos de `argumentosDeItem`: arma, escudo, crítico
+`x2`/`19`/`19x2`, espaços `0,5`, rodapé de fonte). `validate:conformance`: 11.360 checagens, 432
+erros — **zero** em Heróis de Arton (item não passa pelo Gate B de biografia). Coerência de packs:
+declarados = disco depois da criação.
+
+**Learned.** O documento de item não precisa de decisão editorial; precisa de campo com prova. Separar
+"extrair" (geometria) de "autorar" (construtor canônico) deixou cada metade testável — e a autoria
+pôde reusar o construtor que os injetores históricos já usavam.

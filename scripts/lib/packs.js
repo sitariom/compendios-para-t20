@@ -103,4 +103,50 @@ async function abrirDoMaterial(materialId, tipo, sufixo) {
   };
 }
 
-module.exports = { packDoMaterial, nomeDoPack, pertenceAoMaterial, abrirDoMaterial };
+/**
+ * Registra o pack no `module.json` (lista de packs + pasta do módulo).
+ *
+ * Gravar pack é operação de duas partes: diretório no disco **e** declaração. Faltar a declaração
+ * deixa o conteúdo invisível no Foundry — foi o defeito do commit das tabelas, hoje coberto por
+ * `scripts/test-packs-coerencia.js`.
+ *
+ * @param {object} mod conteúdo do module.json (mutado)
+ * @param {{packName:string, label:string, packPath:string, type:string, folderRaiz:string, folderNome:string}} destino
+ * @returns {boolean} true quando algo mudou
+ */
+function registrarPack(mod, destino) {
+  let mudou = false;
+  mod.packs = mod.packs || [];
+  if (!mod.packs.some((p) => p.name === destino.packName)) {
+    mod.packs.push({
+      name: destino.packName,
+      label: destino.label,
+      path: destino.packPath,
+      type: destino.type,
+      system: 'tormenta20'
+    });
+    mod.packs.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+    mudou = true;
+  }
+  mod.packFolders = mod.packFolders || [];
+  let raiz = mod.packFolders.find((f) => f.name === destino.folderRaiz);
+  if (!raiz) {
+    raiz = { name: destino.folderRaiz, sorting: 'a', packs: [], folders: [] };
+    mod.packFolders.push(raiz);
+    mudou = true;
+  }
+  raiz.folders = raiz.folders || [];
+  let pasta = raiz.folders.find((f) => f.name === destino.folderNome);
+  if (!pasta) {
+    pasta = { name: destino.folderNome, sorting: 'm', packs: [] };
+    raiz.folders.push(pasta);
+    mudou = true;
+  }
+  if (!pasta.packs.includes(destino.packName)) {
+    pasta.packs.push(destino.packName);
+    mudou = true;
+  }
+  return mudou;
+}
+
+module.exports = { packDoMaterial, nomeDoPack, pertenceAoMaterial, abrirDoMaterial, registrarPack };

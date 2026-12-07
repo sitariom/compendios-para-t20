@@ -20,6 +20,7 @@ const zlib = require('zlib');
 const { ClassicLevel } = require('classic-level');
 const { generateId } = require('./create-entry');
 const { resolveTargetPack } = require('./catalogo-init');
+const { registrarPack: registrarPackDoModulo } = require('./lib/packs');
 
 const ROOT = path.resolve(__dirname, '..');
 const MATERIAIS_DIR = path.join(ROOT, 'catalogo/materiais');
@@ -277,39 +278,14 @@ async function gravar(material, destino, tabelas) {
 }
 
 function registrarPack(mod, destino, material) {
-  let mudou = false;
-  if (!mod.packs.some((p) => p.name === destino.packName)) {
-    mod.packs.push({
-      name: destino.packName,
-      label: `Tabelas (${material.id})`,
-      path: destino.packPath,
-      type: 'RollTable',
-      system: 'tormenta20'
-    });
-    mod.packs.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
-    mudou = true;
-  }
-  // Pasta do módulo (mesma estrutura de `registrarPack` do digest-runner): root = série,
-  // subpasta = publicação/edição.
-  mod.packFolders = mod.packFolders || [];
-  let raiz = mod.packFolders.find((f) => f.name === destino.folderRaiz);
-  if (!raiz) {
-    raiz = { name: destino.folderRaiz, sorting: 'a', packs: [], folders: [] };
-    mod.packFolders.push(raiz);
-    mudou = true;
-  }
-  raiz.folders = raiz.folders || [];
-  let pasta = raiz.folders.find((f) => f.name === destino.folderNome);
-  if (!pasta) {
-    pasta = { name: destino.folderNome, sorting: 'm', packs: [] };
-    raiz.folders.push(pasta);
-    mudou = true;
-  }
-  if (!pasta.packs.includes(destino.packName)) {
-    pasta.packs.push(destino.packName);
-    mudou = true;
-  }
-  return mudou;
+  return registrarPackDoModulo(mod, {
+    packName: destino.packName,
+    label: `Tabelas (${material.id})`,
+    packPath: destino.packPath,
+    type: 'RollTable',
+    folderRaiz: destino.folderRaiz,
+    folderNome: destino.folderNome
+  });
 }
 
 async function main() {
