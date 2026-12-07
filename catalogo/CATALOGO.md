@@ -1,9 +1,9 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-07T16:29:36.414Z`
+> Atualizado em: `2026-12-07T16:37:41.767Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 7466 (**1811** processados pelo agente em compêndios hierárquicos; **5655** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 7466 (**1850** processados pelo agente em compêndios hierárquicos; **5616** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 15
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
@@ -102,16 +102,21 @@
 | `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` | Tormenta_20_JdA_Torre-dos-Pesadelos | Tormenta 20 — Livros & Aventuras → Tormenta_20_JdA_Torre-dos-Pesadelos | 2 | 2 | 0 | 1 | 1 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-UMA-VISITA-A-VECTORA` | Uma Visita a Vectora | Tormenta 20 — Livros & Aventuras → Uma Visita a Vectora | 0 | 0 | 0 | 4 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 15 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-001` | Duelo de Dragões — Edição 1 | Revista Tormenta 20 → Duelo de Dragões → Edição 1 | 5 | 0 | 0 | 0 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `SEM_CONTEUDO_T20` |
+| `RT20-002` | Duelo de Dragões — Edição 2 | Revista Tormenta 20 → Duelo de Dragões → Edição 2 | 9 | 0 | 0 | 0 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `SEM_CONTEUDO_T20` |
+| `RT20-003` | Duelo de Dragões — Edição 3 | Revista Tormenta 20 → Duelo de Dragões → Edição 3 | 8 | 0 | 0 | 0 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `SEM_CONTEUDO_T20` |
+| `RT20-004` | Duelo de Dragões — Edição 4 | Revista Tormenta 20 → Duelo de Dragões → Edição 4 | 7 | 0 | 0 | 0 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `SEM_CONTEUDO_T20` |
 | `RT20-005` | Duelo de Dragões — Edição 5 | Revista Tormenta 20 → Duelo de Dragões → Edição 5 | 9 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-006` | Duelo de Dragões — Edição 6 | Revista Tormenta 20 → Duelo de Dragões → Edição 6 | 15 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-007` | Duelo de Dragões — Edição 7 | Revista Tormenta 20 → Duelo de Dragões → Edição 7 | 9 | 0 | 0 | 4 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-008` | Duelo de Dragões — Edição 8 | Revista Tormenta 20 → Duelo de Dragões → Edição 8 | 11 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-009` | Duelo de Dragões — Edição 9 | Revista Tormenta 20 → Duelo de Dragões → Edição 9 | 7 | 0 | 0 | 4 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-010` | Duelo de Dragões — Edição 10 | Revista Tormenta 20 → Duelo de Dragões → Edição 10 | 14 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-011` | Duelo de Dragões — Edição 11 | Revista Tormenta 20 → Duelo de Dragões → Edição 11 | 13 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `RT20-011` | Duelo de Dragões — Edição 11 | Revista Tormenta 20 → Duelo de Dragões → Edição 11 | 13 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `REPROVADO` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-012` | Duelo de Dragões — Edição 12 | Revista Tormenta 20 → Duelo de Dragões → Edição 12 | 5 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-013` | Duelo de Dragões — Edição 13 | Revista Tormenta 20 → Duelo de Dragões → Edição 13 | 7 | 0 | 0 | 4 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-014` | Duelo de Dragões — Edição 14 | Revista Tormenta 20 → Duelo de Dragões → Edição 14 | 10 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `RT20-015` | Duelo de Dragões — Edição 15 | Revista Tormenta 20 → Duelo de Dragões → Edição 15 | 10 | 0 | 0 | 0 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `SEM_CONTEUDO_T20` |
 | `RT20-016` | Duelo de Dragões — Edição 16 | Revista Tormenta 20 → Duelo de Dragões → Edição 16 | 6 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-017` | Duelo de Dragões — Edição 17 | Revista Tormenta 20 → Duelo de Dragões → Edição 17 | 10 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `RT20-018` | Duelo de Dragões — Edição 18 | Revista Tormenta 20 → Duelo de Dragões → Edição 18 | 11 | 0 | 0 | 3 | 0 | 0 | `NAO_APLICAVEL_LEGADO` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
@@ -194,7 +199,7 @@
 | `LEGADO-PODERES-AMEACAS` | Legado Manual — Poderes ameaças | 0 | 86 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-PODERES-IDADE` | Legado Manual — Poderes idade | 0 | 1 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-RACAS` | Legado Manual — Raças | 0 | 33 | 1 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
-| `LEGADO-RAIZ` | Legado Manual — (raiz) | 39 | 0 | 0 | 1 | 1 | 0 | 4 | `LEGADO_MANUAL` |
+| `LEGADO-RAIZ` | Legado Manual — (raiz) | 0 | 0 | 0 | 1 | 1 | 0 | 4 | `LEGADO_MANUAL` |
 | `LEGADO-SO-AVENTURAS-T20` | Legado Manual — Só Aventuras T20 | 80 | 0 | 0 | 0 | 0 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-TABELAS-DE-TESOUROS` | Legado Manual — Tabelas de Tesouros | 0 | 0 | 0 | 0 | 68 | 0 | 0 | `LEGADO_MANUAL` |
 | `LEGADO-TABELAS-T20` | Legado Manual — Tabelas T20 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | `LEGADO_MANUAL` |

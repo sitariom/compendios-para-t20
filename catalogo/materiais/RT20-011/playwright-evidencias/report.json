@@ -6,37 +6,27 @@
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.19",
+    "versionBefore": "2.7.21",
     "confirmedDialog": false,
-    "versionAfter": "2.7.19",
+    "versionAfter": "2.7.21",
     "notifications": [
       {
-        "msg": "SETUP.InstallSuccess",
+        "msg": "PACKAGE.AlreadyUpdated",
         "type": "info"
       }
     ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
+    "notifText": "Compêndios para T20 is already up to date.\n\nAdmin authentication successful"
   },
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.20",
-    "packsCount": 228,
-    "packFoldersCount": 114
+    "moduleVersion": "2.7.21",
+    "packsCount": 243,
+    "packFoldersCount": 129
   },
   "status": "REPROVADO",
-  "executado_em": "2026-12-07T08:32:58.938Z",
+  "executado_em": "2026-12-07T16:32:07.807Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -100,19 +90,21 @@
   "modo": "deep",
   "cobertura": {
     "tipos_cobertos": [
-      "Actor:npc"
+      "Actor:npc",
+      "JournalEntry:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:npc": 3
+      "Actor:npc": 3,
+      "JournalEntry:doc": 3
     },
-    "total_amostras": 3,
-    "aprovadas": 0,
+    "total_amostras": 6,
+    "aprovadas": 3,
     "reprovadas": 3,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "actor:legado-duelo-de-dragoes:0oQzDFeiEh5fMQpY",
+      "id": "actor:rt20-011:0oQzDFeiEh5fMQpY",
       "nome": "Trishantyr",
       "tipo": "Actor",
       "subtipo": "npc",
@@ -287,7 +279,7 @@
       "deep_erro": null
     },
     {
-      "id": "actor:legado-duelo-de-dragoes:3iihWA3IdAPkD0pY",
+      "id": "actor:rt20-011:3iihWA3IdAPkD0pY",
       "nome": "Rebelde da Bruma",
       "tipo": "Actor",
       "subtipo": "npc",
@@ -443,7 +435,7 @@
       "deep_erro": null
     },
     {
-      "id": "actor:legado-duelo-de-dragoes:A1TPF2wxQrRLin5V",
+      "id": "actor:rt20-011:A1TPF2wxQrRLin5V",
       "nome": "Ginete de Serpe",
       "tipo": "Actor",
       "subtipo": "npc",
@@ -593,6 +585,256 @@
       ],
       "efeitos": null,
       "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-011:cxfDcZ05sdbHq2gA",
+      "nome": "PONTOS DE VIDA 280 — Duelo de Dragões — Edição 11, p. 23–31",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\JournalEntry_cxfDcZ05sdbHq2gA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 23",
+          "chars": 5341,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 5093,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 5379,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 3716,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 3883,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 4362,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 7252,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 7192,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 6736,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-011:Rbq8JLt03wliCUcM",
+      "nome": "Duelo de Dragões — Edição 11 — p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\JournalEntry_Rbq8JLt03wliCUcM.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 3",
+          "chars": 4208,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 4",
+          "chars": 2960,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 5",
+          "chars": 2406,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 4492,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 4264,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 4557,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 4456,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 4455,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 4483,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 4063,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-011:xlEgJIszr4F6R1RM",
+      "nome": "Duelo de Dragões — Edição 11 — p. 13–22",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\JournalEntry_xlEgJIszr4F6R1RM.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 13",
+          "chars": 3274,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 4382,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 3880,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 4068,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 3592,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 18",
+          "chars": 4455,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 19",
+          "chars": 4161,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 20",
+          "chars": 4532,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 3000,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 4486,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,

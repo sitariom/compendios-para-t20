@@ -544,7 +544,10 @@ async function main() {
   // Material já criado por script de injeção (`CRIADO_AGENTE`) segue sendo do agente mesmo
   // que não esteja em `T20_VALIDO_CATALOG` — sem isso o init perde o vínculo pack -> material.
   for (const [id, prev] of Object.entries(existingCatalogo.materiais || {})) {
-    if (prev?.origem_tipo !== 'CRIADO_AGENTE' || activePublications.has(id)) continue;
+    // Material legado que foi reorganizado ou reparado também é conteúdo do agente: sem isso o
+    // init apagou RT20-001..004/015 (sem digesto) e mandou 39 atores para LEGADO-RAIZ.
+    const preservado = ['CRIADO_AGENTE', 'LEGADO_REORGANIZADO'].includes(prev?.origem_tipo);
+    if (!preservado || activePublications.has(id)) continue;
     activePublications.set(id, {
       serie: prev.serie,
       campanha: prev.campanha || null,

@@ -14,4 +14,4 @@
 
 - Duelo de Dragões — Edição 11 — p. 3–12 — 10 página(s)
 - Duelo de Dragões — Edição 11 — p. 13–22 — 10 página(s)
-- PONTOS DE VIDA 280 — Duelo de Dragões — Edição 11, p. 23–31 — 9 página(s)
+- Duelo de Dragões — Edição 11 — p. 23–31 — 9 página(s)

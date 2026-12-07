@@ -238,6 +238,10 @@ function tituloDoCapitulo(capitulo) {
       if (/^p\.\s*\d+$/.test(t) || /^\d+$/.test(t)) continue;
       // Título de verdade tem pelo menos duas palavras ("ND 10" conta como duas).
       if (t.split(/\s+/).length < 2) continue;
+      // Linha de ficha não é título: em revista o primeiro bloco da página é a própria
+      // estatística e o diário saía nomeado "PONTOS DE VIDA 280 — ...".
+      // Espaço duplo do PDF ("PONTOS DE  VIDA 280") tem de ser colapsado antes do teste.
+      if (/^(iniciativa|defesa|pontos de (vida|mana)|deslocamento|tesouro|per[ií]cias|corpo a corpo|equipamento|ataque)( |$)/i.test(t)) continue;
       return t.replace(/[.!?]+$/, '');
     }
   }
@@ -592,4 +596,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { planejar, classificarPagina, marcadores, paginaAproveitavel, textoParaHtml, packDoMaterial, agruparCapitulos };
+module.exports = { planejar, classificarPagina, marcadores, paginaAproveitavel, textoParaHtml, packDoMaterial, agruparCapitulos, tituloDoCapitulo };

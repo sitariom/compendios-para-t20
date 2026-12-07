@@ -164,7 +164,7 @@ async function main() {
       campanha: CAMPANHA,
       edicao: grupo.edicao,
       tipo_publicacao: 'revista',
-      origem_tipo: existente ? existente.origem_tipo : 'LEGADO_REORGANIZADO',
+      origem_tipo: existente ? existente.origem_tipo : 'CRIADO_AGENTE',
       hierarquia: [SERIE, CAMPANHA, `Edição ${grupo.edicao}`],
       arquivo_fonte: pdfDaEdicao(grupo.edicao),
       hash_fonte: existente ? existente.hash_fonte : null,

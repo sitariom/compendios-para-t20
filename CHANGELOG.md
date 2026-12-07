@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.22 — 2026-12-07
+
+- **Título de diário não é linha de ficha**: o heurístico de capítulo passou a recusar
+  "INICIATIVA", "DEFESA", "PONTOS DE VIDA/MANA", "DESLOCAMENTO", "TESOURO", "PERÍCIAS",
+  "CORPO A CORPO", "EQUIPAMENTO" e "ATAQUE". Antes, revista saía com diário chamado
+  "PONTOS DE VIDA 280 — Duelo de Dragões — Edição 11".
+- **Reparo do catálogo RT20-001..020**: o `catalogo-init` apagava material sem digesto e
+  mandava 39 atores para `LEGADO-RAIZ`. `scripts/reparar-materiais-rt20.js` refaz o vínculo
+  pelo pack declarado, e o init passou a preservar `LEGADO_REORGANIZADO`.
+- **28 materiais RT20** no catálogo com 20 packs de atores e 15 de diários; 50 diários com
+  nome limpo e reindexados.
+
+
 ## v2.7.21 — 2026-12-07
 
 - **Digesto das 20 edições da Revista Tormenta 20**: extração com ordem de leitura e digesto
