@@ -730,3 +730,28 @@ colunas, não casar regex.
 **Learned.** Antes de relaxar marcador para reduzir fila, medir se o conteúdo existe: apertar a
 regra de item para "preço com valor + dano" levaria 81 materiais a `AUSENTE_NA_FONTE` — e é falso,
 porque 530 páginas têm tabela de item. Fila menor por regra frouxa seria mentira registrada.
+
+## 2026-12-07 (20) — Extrator de item por geometria: 51 itens em 17 páginas de Heróis de Arton
+
+**O que.** O texto do layout achata a tabela de equipamento em uma célula por linha (`Arma`, `Dano`,
+`Preço`…), então regex não recupera a linha do item. Criei `scripts/extract-geometria.py` (PyMuPDF:
+cada palavra com `x`, agrupada por linha visual) e `scripts/extrair-itens.js`, que reconstrói as
+colunas pelo cabeçalho (`Preço`, `Dano`, `Crítico`, `Alcance`, `Tipo`, `Espaços`, `Defesa`,
+`Penalidade`) e joga cada célula na coluna de `x` mais próximo.
+
+**Prova.** Heróis de Arton, 17 páginas com tabela: **51 itens** com nome, preço, dano e tipo
+(`Bastão lúdico T$ 5 1d6`, `Broquel T$ 25 +0`, `Escudo de vime T$ 15 +2`). Páginas 252 e 261 têm
+cabeçalho mas nenhum item — foram rejeitadas, não inventadas.
+
+**Dois defeitos corrigidos no caminho.** (a) A comparação de cabeçalho era por prefixo e a palavra
+`e` de "Armaduras e Escudos" casava com "Espaços", movendo a âncora para x=125 e truncando nomes
+(`Escudo de vime` virava `Escudo de`); passou a ser exata. (b) A coluna "Proteção" aceitava qualquer
+célula com dígito, e um parágrafo alinhado por acaso ("em +3. Preço") virava item; agora só célula
+curta (`+2`, `5`). Também corrigi o `stdout` do Python no Windows (cp1252 corrompia `Preço`).
+
+**Ainda não grava pack.** O extrator está em modo relatório (`--geometria <json>`); falta o passo de
+autoria (documento de item com `Fonte:` e pasta) e a decisão de `tipo` para armadura/escudo.
+Testes: 4 novos (`test:itens`), suíte **13/13** verde.
+
+**Learned.** A geometria estava disponível desde a F0 — o que faltava era usá-la. Texto achatado não
+é limite do PDF, é limite do extrator que só lê texto.

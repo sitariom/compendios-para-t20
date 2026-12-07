@@ -77,6 +77,8 @@
     "test:triagem": "node --test scripts/test-triagem-tipos.js",
     "test:packs": "node --test scripts/test-packs-coerencia.js",
     "test:medir-fila": "node --test scripts/test-medir-fila.js",
+    "test:itens": "node --test scripts/test-extrair-itens.js",
+    "extrair:itens": "node scripts/extrair-itens.js",
     "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {
