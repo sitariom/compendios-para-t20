@@ -75,7 +75,9 @@
     "test:tabelas": "node --test scripts/test-extrair-tabelas.js",
     "triagem": "node scripts/triagem-tipos.js",
     "test:triagem": "node --test scripts/test-triagem-tipos.js",
-    "test:packs": "node --test scripts/test-packs-coerencia.js"
+    "test:packs": "node --test scripts/test-packs-coerencia.js",
+    "test:medir-fila": "node --test scripts/test-medir-fila.js",
+    "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {
     "type": "git",

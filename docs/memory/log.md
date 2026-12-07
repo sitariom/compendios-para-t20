@@ -708,3 +708,25 @@ declarados = 314 no disco**, zero órfão.
 **Learned.** A invariante "packs/ igual ao module.json" não é inspeção manual: é teste. Gravar pack
 é operação de duas partes (diretório + declaração) e o commit pode levar só uma delas — o teste é o
 único jeito barato de perceber.
+
+## 2026-12-07 (19) — A fila deixou de ser "89 pendentes" e virou número por material
+
+**O que.** `scripts/medir-fila.js` (npm `medir:fila`) grava `catalogo/fila-medida.{json,md}`: para
+cada um dos 89 materiais pendentes, quantas **fichas de ator** o parser fecha (nome, tipo, Defesa
+com Fort/Ref/Von, PV, atributos e ND) e quantas **páginas com tabela de item** existem (cabeçalho de
+coluna `Preço`/`Dano`/`Arma`/`Armadura`, ou preço com valor). Nenhum veredito é tocado.
+
+**Números.** 343 fichas de ator em 33 materiais (Duelo 53, Ameaças de Arton 50, Bestiário de Arton
+40, Guia de NPCs 38) e **530 páginas** com tabela de item. Ou seja: as 54 pendências de ator e as 82
+de item **não são ruído de triagem** — o conteúdo está lá.
+
+**O que isso muda.** (a) Atores não são automatizáveis com honestidade: o Gate B exige biografia de
+duas vozes (fala do personagem + reporte de Grunk, mínimo 80 caracteres) e a fala precisa ser
+verbatim do PDF ou registrada em `scripts/data/biografias-voz-e-reporte.json` — nenhuma das duas
+coisas sai de um bloco de ficha. (b) Itens ficam bloqueados por leitura de colunas: a tabela vem
+achatada no texto do layout (`Arma`/`Dano`/`Preço` em linhas próprias), então extrair exige alinhar
+colunas, não casar regex.
+
+**Learned.** Antes de relaxar marcador para reduzir fila, medir se o conteúdo existe: apertar a
+regra de item para "preço com valor + dano" levaria 81 materiais a `AUSENTE_NA_FONTE` — e é falso,
+porque 530 páginas têm tabela de item. Fila menor por regra frouxa seria mentira registrada.
