@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.19 — 2026-12-07
+
+- **Auditoria de fidelidade de fichas**: `scripts/audit-fichas-lote.js` cruzou 523 fichas
+  recortadas de 11 PDFs com os atores já existentes (valor lido do pack por `_id`, nunca por
+  nome) — 389 casadas, PV 99%, Defesa 92%, ND 90%.
+- **Defesa corrigida em 30 atores legado**: divergência sempre para baixo (delta +1 a +9, moda
+  +2) por ator importado sem bônus de armadura/escudo. Ajuste em
+  `system.attributes.defesa.outros` + `value`, com página e valor impresso como prova.
+- **Limites declarados**: 29 casos ficaram fora por nome duplicado na publicação ou delta
+  acima de 10; 53 divergências seguem em `catalogo/relatorios/fichas-legado-auditoria.md`
+  para revisão manual (a maioria em ND).
+
+
 ## v2.7.18 — 2026-12-06
 
 - **Reextração com ordem de leitura**: 31 materiais regerados por `scripts/extract-layout.py`
