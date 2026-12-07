@@ -278,3 +278,29 @@ porque o init preservava o status anterior.
 **Learned:** em acervo de revista, o artefato confiável é o **texto com lastro**, não a ficha
 inferida — o gate de tela compara texto renderizado com o documento, então o que passa é o que foi
 transcrito.
+
+## 2026-12-07 — Loop Playwright completo e auditoria das fichas de Ameaças
+
+**O que.** Duas frentes fechadas: (1) os **95 materiais publicados** foram revalidados em tela de
+uma vez (`--all --por-tipo 2`: 461 amostras, todas APROVADO), e (2) as **fichas de criatura** de
+Ameaças de Arton ganharam um extrator por blocos e uma auditoria cruzada contra o acervo legado.
+
+**Por quê.** O parser antigo (`scripts/lib/statblock-parser.js`) media 19 fichas em 275 páginas
+porque a extração linear embaralha coluna e caixa. E não havia prova de que os 1.851 atores do pack
+`Ameacas_T20` batessem com o livro — só existência, não valor.
+
+**Como.** `scripts/extract-statblocks.py` recorta a ficha por **blocos com coordenadas**: acha o
+bloco da `Defesa`, sobe até 8 blocos pelo par nome + linha de tipo, desce até `Equipamento/Tesouro`
+e resolve o `ND` por distância em Y até a Defesa (o rótulo fica no alto da caixa, fora do fluxo
+vertical). Resultado: **363 recortes / 182 completas** contra 19 antes. `scripts/audit-statblocks-ameacas.js`
+cruza nome normalizado com `scripts/data/legado-atores.json`.
+
+**Achado.** Das 175 criaturas casadas por nome: **PV 98%**, **Defesa 94%**, **ND 91%** e
+**85% com os três campos corretos**. 26 divergências listadas em
+`catalogo/relatorios/ameacas-fichas-auditoria.md` para revisão manual.
+
+**Learned.** (1) Criar atores a partir do PDF **duplicaria** o compêndio: o bestiário já está no
+acervo legado — o trabalho que falta é de *verificação*, não de criação. (2) Em PDF de caixa, o
+`ND` não está no fim do fluxo de texto: qualquer parser que "desça até o ND" herda o ND da ficha
+vizinha. (3) `ND 1/4` é dado, `p. 42` é folio: o título do diário deve aceitar o primeiro e
+rejeitar o segundo.

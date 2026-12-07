@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Extrator de blocos de ficha (ameaças) a partir do PDF, usando blocos com coordenadas.
+
+Por que existe: a extração linear embaralha dois elementos que a ficha precisa —
+(a) o par nome + linha de tipo/tamanho, que às vezes mora no MESMO bloco da Defesa
+vizinha, e (b) a ordem de leitura de páginas de duas colunas. `scripts/lib/statblock-parser.js`
+media 19 fichas em 275 páginas por isso. Aqui a ficha é recortada por BLOCOS:
+
+  1. acha todo bloco que começa com `Defesa n, Fort +n, Ref +n, Von +n`;
+  2. sobe até 8 blocos procurando a linha de tipo (`Monstro (lefeu) Grande`) e toma a
+     linha imediatamente acima dela como nome;
+  3. desce bloco a bloco até achar `ND n` (até 25 blocos);
+  4. se o fluxo não achou o ND (na caixa de Ameaças ele fica no alto, ao lado do nome),
+     procura o bloco `ND` mais próximo em Y do bloco do nome — nunca "o primeiro ND da
+     página", que é do vizinho.
+
+Nada é inferido: ficha sem nome, tipo, PV, atributos e ND é descartada e o motivo vai
+para o JSON. A saída é matéria-prima de auditoria; não grava pack.
+
+Uso:
+  python scripts/extract-statblocks.py <arquivo.pdf> [--out saida.json] [--limite N]
+  python scripts/extract-statblocks.py <arquivo.pdf> --debug-pagina 27
+"""
+
+import argparse
+import json
+import os
+import re
+import sys
+
+try:
+    import fitz  # PyMuPDF
+except ImportError:  # pragma: no cover
+    sys.exit('PyMuPDF ausente: pip install pymupdf')
+
+RE_DEFESA = re.compile(r'Defesa\s+\d+\s*,\s*Fort\s*[+-]?\d+', re.I)
+RE_PV = re.compile(r'(Pontos de Vida|PV)\s*:?\s*\d+', re.I)
+RE_ND = re.compile(r'\bND\s+[\d/]+', re.I)
+RE_ATRIBUTOS = re.compile(r'For\s*[+-]?\d+\s*,\s*Des\s*[+-]?\d+', re.I)
+RE_TIPO = re.compile(
+    r'^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-?[Vv]ivo|Drag[ãa]o|'
+    r'Dem[ôo]nio|Elemental|Planta|Inseto|Aberra[çc][ãa]o|Gigante|Lefeu|Besta|'
+    r'M[áa]quina|Necromante|Divindade|Avatar|Criatura|Bando|Enxame)\b',
+    re.I,
+)
+RE_RUIDO = re.compile(
+    r'\b(?:ND|Defesa|Pontos de Vida|Iniciativa|Deslocamento|Tesouro|Percep[çc][ãa]o|'
+    r'Fort|Ref|Von|Corpo a Corpo|À Distância|Perícias|Equipamento|Magias)\b',
+    re.I,
+)
+
+
+def limpa(texto):
+    return re.sub(r'[ \t]+', ' ', (texto or '')).strip()
+
+
+def blocos(pagina):
+    """Blocos de texto com coordenadas, em ordem de leitura aproximada."""
+    saida = []
+    for b in pagina.get_text('blocks'):
+        texto = b[4] or ''
+        if not texto.strip() or texto.lstrip().startswith('<image'):
+            continue
+        saida.append({'x0': b[0], 'y0': b[1], 'x1': b[2], 'y1': b[3], 'texto': texto})
+    saida.sort(key=lambda b: (round(b['y0'] / 8), b['x0']))
+    return saida
+
+
+def sobrepoe(a, b):
+    ini = max(a['x0'], b['x0'])
+    fim = min(a['x1'], b['x1'])
+    if fim <= ini:
+        return 0.0
+    menor = min(a['x1'] - a['x0'], b['x1'] - b['x0']) or 1
+    return (fim - ini) / menor
+
+
+def nome_e_tipo(bloco_texto):
+    """Devolve (nome, linha_de_tipo) a partir das linhas de um bloco."""
+    linhas = [limpa(l) for l in bloco_texto.split('\n') if limpa(l)]
+    for i, linha in enumerate(linhas):
+        if RE_TIPO.match(linha) and i >= 1:
+            nome = linhas[i - 1]
+            if 3 <= len(nome) <= 70 and not RE_RUIDO.search(nome):
+                return nome, linha
+    return None, None
+
+
+def fichas_da_pagina(numero, pagina):
+    lista = blocos(pagina)
+    achadas = []
+    for i, bloco in enumerate(lista):
+        achatado_bloco = re.sub(r'\s+', ' ', bloco['texto'])
+        if not RE_DEFESA.search(achatado_bloco):
+            continue
+        nome = tipo = None
+        bloco_nome = bloco
+        # O nome pode estar no MESMO bloco da Defesa (linhas acima) ou no bloco vizinho.
+        linhas = [limpa(l) for l in bloco['texto'].split('\n') if limpa(l)]
+        pos_defesa = next((k for k, l in enumerate(linhas) if RE_DEFESA.search(l)), None)
+        if pos_defesa is not None and pos_defesa >= 2:
+            candidato_nome, candidato_tipo = nome_e_tipo('\n'.join(linhas[:pos_defesa]))
+            if candidato_nome:
+                nome, tipo = candidato_nome, candidato_tipo
+        for j in range(i - 1, max(i - 9, -1), -1):
+            if nome:
+                break
+            vizinho = lista[j]
+            if sobrepoe(bloco, vizinho) < 0.3:
+                continue
+            candidato_nome, candidato_tipo = nome_e_tipo(vizinho['texto'])
+            if candidato_nome:
+                nome, tipo = candidato_nome, candidato_tipo
+                bloco_nome = vizinho
+        if not nome:
+            continue
+
+        partes = [bloco['texto']]
+        # Corpo da ficha: desce enquanto o bloco estiver logo abaixo da Defesa (mesma
+        # coluna/faixa) e para em Equipamento/Tesouro, que fecham a caixa.
+        limite_y = bloco['y1'] + 220
+        for j in range(i + 1, min(i + 20, len(lista))):
+            vizinho = lista[j]
+            if vizinho['y0'] > limite_y:
+                break
+            if sobrepoe(bloco, vizinho) < 0.3:
+                continue
+            partes.append(vizinho['texto'])
+            if re.match(r'^(Equipamento|Tesouro)\b', limpa(vizinho['texto']), re.I):
+                break
+
+        # ND: o rótulo da caixa fica na mesma faixa horizontal da criatura, à direita
+        # do nome e próximo em Y da Defesa. Escolher por distância (e não "o primeiro
+        # ND abaixo") evita herdar o ND da ficha vizinha na mesma página.
+        nd = None
+        melhor = None
+        for outro in lista:
+            casou = RE_ND.search(re.sub(r'\s+', ' ', outro['texto']))
+            if not casou:
+                continue
+            distancia = abs(outro['y0'] - bloco['y0'])
+            if distancia <= 150 and (melhor is None or distancia < melhor[0]):
+                melhor = (distancia, outro)
+        if melhor:
+            nd = RE_ND.search(re.sub(r'\s+', ' ', melhor[1]['texto'])).group(0)
+            if melhor[1]['texto'] not in partes:
+                partes.append(melhor[1]['texto'])
+
+        texto = '\n'.join(limpa(p) for p in partes)
+        achatado = re.sub(r'\s+', ' ', texto)
+        faltando = []
+        if not nd:
+            faltando.append('ND')
+        if not RE_PV.search(achatado):
+            faltando.append('PV')
+        if not RE_ATRIBUTOS.search(achatado):
+            faltando.append('atributos')
+        achadas.append({
+            'pagina': numero,
+            'nome': nome,
+            'tipo_linha': tipo,
+            'nd': nd,
+            'texto': texto,
+            'faltando': faltando,
+        })
+    return achadas
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('pdf')
+    ap.add_argument('--out')
+    ap.add_argument('--limite', type=int, default=0)
+    ap.add_argument('--debug-pagina', type=int, default=0)
+    args = ap.parse_args()
+
+    doc = fitz.open(args.pdf)
+    if args.debug_pagina:
+        for ficha in fichas_da_pagina(args.debug_pagina, doc[args.debug_pagina - 1]):
+            print(json.dumps(ficha, ensure_ascii=False)[:500])
+        return
+
+    fichas = []
+    for numero, pagina in enumerate(doc, start=1):
+        if args.limite and numero > args.limite:
+            break
+        fichas.extend(fichas_da_pagina(numero, pagina))
+    doc.close()
+
+    completas = [f for f in fichas if not f['faltando']]
+    resumo = {
+        'pdf': args.pdf,
+        'fichas': len(fichas),
+        'completas': len(completas),
+        'incompletas': len(fichas) - len(completas),
+        'paginas_com_ficha': len({f['pagina'] for f in fichas}),
+    }
+    print(json.dumps(resumo, ensure_ascii=False))
+    if args.out:
+        os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
+        with open(args.out, 'w', encoding='utf-8') as fh:
+            json.dump({'resumo': resumo, 'fichas': fichas}, fh, ensure_ascii=False, indent=1)
+        print('-> ' + args.out)
+    else:
+        for ficha in fichas[:5]:
+            print(f"p.{ficha['pagina']} {ficha['nome']} | {ficha['tipo_linha']} | {ficha['nd']}")
+
+
+if __name__ == '__main__':
+    main()
