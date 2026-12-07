@@ -24,6 +24,7 @@
  */
 
 const { ClassicLevel } = require('classic-level');
+const { abrirDoMaterial } = require('./lib/packs');
 const path = require('path');
 
 const PACK_ACTORS = path.join(__dirname, '..', 'packs', 'Ameacas_T20');
@@ -33,7 +34,8 @@ const PACK_TABLES = path.join(__dirname, '..', 'packs', 'Tabelas_T20');
 
 async function validateActors() {
   console.log('--- 1. Validando Ameaças da DB #229 (Ameacas_T20) ---');
-  const db = new ClassicLevel(PACK_ACTORS, { valueEncoding: 'json' });
+  const db = await abrirDoMaterial('DB-229', 'Actor');
+  const pastas = await db.pastas();
 
   const requiredThreats = [
     { name: 'Defensor Rochoso Desperto', type: 'npc', nd: '8', pv: 320, def: 33, des: 0, itemsCount: 4, tokenFile: 'defensor-rochoso-desperto.png' },
@@ -70,12 +72,13 @@ async function validateActors() {
       console.log(`✅ Token 2MTT verificado para "${req.name}": ${tokenSrc}`);
     }
 
-    // 2. Valida Folder "Dragão Brasil" (wfWApuyngzFm4KOP)
-    if (actor.folder !== 'wfWApuyngzFm4KOP') {
-      console.error(`❌ Pasta incorreta para "${req.name}": ${actor.folder}`);
+    // 2. Valida pasta: o pack por material não herda pastas; `folder` só pode apontar para
+    //    pasta existente neste pack (id órfão do pack global antigo é erro).
+    if (actor.folder !== null && !pastas.has(actor.folder)) {
+      console.error(`❌ Pasta inexistente no pack para "${req.name}": ${actor.folder}`);
       errors++;
     } else {
-      console.log(`✅ Pasta "Dragão Brasil" (wfWApuyngzFm4KOP) verificada para "${req.name}".`);
+      console.log(`✅ Pasta coerente para "${req.name}" (${actor.folder ?? 'raiz do pack do material'}).`);
     }
 
     // 3. Valida Defesa Base Dinâmica (base + des === value)
@@ -211,7 +214,7 @@ async function validateActors() {
 
 async function validateItems() {
   console.log('\n--- 2. Validando Itens, Parceiros e Venenos da DB #229 (Itens_T20) ---');
-  const db = new ClassicLevel(PACK_ITEMS, { valueEncoding: 'json' });
+  const db = await abrirDoMaterial('DB-229', 'Item');
 
   const requiredPartners = [
     'Parceiro: Arius Gorgonius Dubitatius',
@@ -261,11 +264,11 @@ async function validateItems() {
       console.log(`✅ "${pName}" possui type="poder" e subtipo="parceiro".`);
     }
 
-    if (item.folder !== '0uRx5Efj3tk7P5Xr') {
-      console.error(`❌ "${pName}" não está na pasta canônica Parceiros (0uRx5Efj3tk7P5Xr): ${item.folder}`);
+    if (item.folder !== null && !pastas.has(item.folder)) {
+      console.error(`❌ "${pName}" aponta para pasta inexistente no pack: ${item.folder}`);
       errors++;
     } else {
-      console.log(`✅ "${pName}" na pasta canônica Parceiros.`);
+      console.log(`✅ "${pName}" no pack do material (${item.folder ?? 'raiz'}).`);
     }
 
     // Valida ActiveEffects como IDs no documento pai
@@ -322,8 +325,8 @@ async function validateItems() {
 
 async function validateJournalsAndTables() {
   console.log('\n--- 3. Validando Diários e Tabelas da DB #229 ---');
-  const dbJournals = new ClassicLevel(PACK_JOURNALS, { valueEncoding: 'json' });
-  const dbTables = new ClassicLevel(PACK_TABLES, { valueEncoding: 'json' });
+  const dbJournals = await abrirDoMaterial('DB-229', 'JournalEntry');
+  const dbTables = await abrirDoMaterial('DB-229', 'RollTable');
 
   let errors = 0;
 

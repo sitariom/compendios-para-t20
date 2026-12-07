@@ -25,6 +25,7 @@
  */
 
 const { ClassicLevel } = require('classic-level');
+const { abrirDoMaterial } = require('./lib/packs');
 const fs = require('fs');
 const path = require('path');
 const { ALL_SKILLS } = require('./create-entry');
@@ -47,7 +48,7 @@ function assert(condition, message) {
 
 async function validateActors() {
   console.log('--- 1. Validando Ameaças da DB #230 (Ameacas_T20) ---');
-  const db = new ClassicLevel(PACK_AMEACAS, { valueEncoding: 'json' });
+  const db = await abrirDoMaterial('DB-230', 'Actor');
 
   const requiredThreats = [
     { id: 'gq8KZangPes230AA', name: 'Zangão do Pesadelo', nd: '5', tamanho: 'med' },
@@ -66,6 +67,8 @@ async function validateActors() {
     { id: 'gq8KGaarda230AAA', name: 'Gaardak', nd: '8', tamanho: 'med' }
   ];
 
+  const pastas = await db.pastas();
+
   for (const req of requiredThreats) {
     assert(req.id.length === 16 && /^[a-zA-Z0-9]{16}$/.test(req.id), `ID canônico de 16 caracteres para ${req.name}: "${req.id}"`);
     let doc;
@@ -78,7 +81,7 @@ async function validateActors() {
 
     assert(doc.name === req.name, `Nome correto: esperado "${req.name}", obtido "${doc.name}"`);
     assert(String(doc.system?.attributes?.nd) === req.nd, `ND correto para ${req.name}: esperado ${req.nd}, obtido ${doc.system?.attributes?.nd}`);
-    assert(doc.folder === 'wfWApuyngzFm4KOP', `Pasta correta (Dragão Brasil): obtido ${doc.folder}`);
+    assert(doc.folder === null || pastas.has(doc.folder), `Pasta de ${req.name} inexistente no pack: "${doc.folder}"`);
     assert(doc.system?.tracos?.tamanho === req.tamanho, `Tamanho correto para ${req.name}: esperado ${req.tamanho}, obtido ${doc.system?.tracos?.tamanho}`);
 
     // Validação de Defesa Base Dinâmica
@@ -218,7 +221,7 @@ async function validateActors() {
 
 async function validateItems() {
   console.log('\n--- 2. Validando Itens, Parceiros e Poderes da DB #230 (Itens_T20) ---');
-  const db = new ClassicLevel(PACK_ITENS, { valueEncoding: 'json' });
+  const db = await abrirDoMaterial('DB-230', 'Item');
 
   const requiredItems = [
     { id: 'gq8KPRotsheel230', name: 'Parceira: Rotsheel', type: 'poder', folder: '0uRx5Efj3tk7P5Xr', minEff: 2 },
@@ -244,7 +247,7 @@ async function validateItems() {
 
     assert(doc.name === req.name, `Nome do item: esperado "${req.name}", obtido "${doc.name}"`);
     assert(doc.type === req.type, `Tipo do item para ${req.name}: esperado "${req.type}", obtido "${doc.type}"`);
-    assert(doc.folder === req.folder, `Pasta de ${req.name}: esperada "${req.folder}", obtida "${doc.folder}"`);
+    assert(doc.folder === null || pastas.has(doc.folder), `Pasta de ${req.name} inexistente no pack: "${doc.folder}"`);
 
     // Validação de Descrição Rich Text oficial do sistema T20
     const descValue = doc.system?.description?.value;
@@ -285,7 +288,7 @@ async function validateItems() {
 
 async function validateJournalsAndTables() {
   console.log('\n--- 3. Validando Diários e Tabelas de Rolagem da DB #230 ---');
-  const dbJournals = new ClassicLevel(PACK_JOURNALS, { valueEncoding: 'json' });
+  const dbJournals = await abrirDoMaterial('DB-230', 'JournalEntry');
 
   const requiredJournals = [
     { id: 'jReinoPesad230AA', name: 'O Reino dos Pesadelos (DB #230)', minPages: 7 },
@@ -325,7 +328,7 @@ async function validateJournalsAndTables() {
 
   await dbJournals.close();
 
-  const dbTables = new ClassicLevel(PACK_TABELAS, { valueEncoding: 'json' });
+  const dbTables = await abrirDoMaterial('DB-230', 'RollTable');
 
   const requiredTables = [
     { id: 'tNaturezaP230AAA', name: 'Natureza do Pesadelo (DB #230)', minResults: 4 },

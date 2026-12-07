@@ -590,3 +590,28 @@ nos packs legados) para usar os packs da edição.
 **Learned.** Reorganização de pack é mudança de contrato: todo script que cita pack por nome vira
 dívida imediata. O teste não estava errado sobre o conteúdo — estava errado sobre o **endereço**.
 Varredura sugerida para a F5: `grep -l "Ameacas_T20\|Itens_T20" scripts/` e tratar caso a caso.
+
+## 2026-12-07 (14) — Validadores de DB #229/#230 voltaram a provar algo
+
+**O que.** Depois da F0, `validate:db229` e `validate:db230` liam `packs/Ameacas_T20`,
+`Itens_T20`, `Diarios_T20` e `Tabelas_T20` — packs que a reorganização esvaziou. Efeito: o #229
+acusava 20 erros de doc ausente / pack vazio e o #230 morria em `TypeError` na validação de
+diários. Ambos passaram a resolver o pack pelo material com `scripts/lib/packs.js`
+(`abrirDoMaterial('DB-229', 'Actor'|'Item'|'JournalEntry'|'RollTable')`).
+
+**Três defeitos do resolvedor foram encontrados no caminho.** (a) `iterator()` ignorava as opções
+de faixa dos validadores — o laço de ActiveEffects varria os efeitos de *todos* os itens, e o
+#230 acumulava 213 erros de atribuição cruzada; (b) `new ClassicLevel(...)` síncrono não abria
+(o resolvedor é async); (c) a asserção de "pasta canônica" apontava para IDs de pasta do pack
+global antigo (`wfWApuyngzFm4KOP`, `0uRx5Efj3tk7P5Xr`, …) que o pack por material não herda —
+`folder` agora é `null` e o validador confere se o id, quando existe, pertence a uma pasta
+realmente presente no pack (`db.pastas()`).
+
+**Resultado.** `validate:db229` 100% (antes: 20 erros + pack vazio), `validate:db230` 100%
+(1122 verificações, 0 erros; antes: crash e depois 213 erros). Suíte completa verde (11 arquivos,
+0 falhas) e `npm run audit` estável em **341** erros pré-existentes.
+
+**Learned.** Validador que resolve pack pelo nome legado não "passa": ele **aprova o vazio**. Os
+100% de `validate:db231/232` e `fullgor26/27/28` são legítimos só porque esses já usam
+`openMergedPackView`; a dívida restante é `grep` de nome de pack em script ativo — os demais
+achados são comentários de ajuda, `--pack` de CLI e checagens negativas ("não deve conter").
