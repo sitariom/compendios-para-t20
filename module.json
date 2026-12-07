@@ -138,6 +138,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0174-tabelas",
+      "label": "Tabelas (DB-0174)",
+      "path": "packs/revistas/dragao-brasil/edicao-174/db-0174-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0175-diarios",
       "label": "Diários (DB-0175)",
       "path": "packs/revistas/dragao-brasil/edicao-175/db-0175-diarios",
@@ -345,6 +352,13 @@
       "label": "Diários (DB-0212)",
       "path": "packs/revistas/dragao-brasil/edicao-212/db-0212-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0212-tabelas",
+      "label": "Tabelas (DB-0212)",
+      "path": "packs/revistas/dragao-brasil/edicao-212/db-0212-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1090,6 +1104,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-best-art-tabelas",
+      "label": "Tabelas (PUB-BESTIARIO-DE-ARTON)",
+      "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-col-arton-ameacas",
       "label": "Ameaças (Coleção Arton — Encartes)",
       "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
@@ -1185,6 +1206,13 @@
       "label": "Diários (PUB-FIM-DOS-TEMPOS-1)",
       "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco1-tabelas",
+      "label": "Tabelas (PUB-FIM-DOS-TEMPOS-1)",
+      "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -2289,7 +2317,8 @@
           "name": "Edição 174",
           "sorting": "m",
           "packs": [
-            "db-0174-diarios"
+            "db-0174-diarios",
+            "db-0174-tabelas"
           ]
         },
         {
@@ -2475,7 +2504,8 @@
           "name": "Edição 212",
           "sorting": "m",
           "packs": [
-            "db-0212-diarios"
+            "db-0212-diarios",
+            "db-0212-tabelas"
           ]
         },
         {
@@ -2686,7 +2716,8 @@
           "name": "Bestiário de Arton",
           "sorting": "m",
           "packs": [
-            "pub-best-art-diarios"
+            "pub-best-art-diarios",
+            "pub-best-art-tabelas"
           ]
         },
         {
@@ -2733,7 +2764,8 @@
           "name": "Fim dos Tempos — Arco 1",
           "sorting": "m",
           "packs": [
-            "pub-fdt-arco1-diarios"
+            "pub-fdt-arco1-diarios",
+            "pub-fdt-arco1-tabelas"
           ]
         },
         {

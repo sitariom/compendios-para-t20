@@ -686,3 +686,25 @@ vira veredito: continua `PENDENTE` até alguém provar que não há tabela.
 regra e a diagramação. Antes de relaxar o critério, medir o formato real das entradas: aqui a
 prova (face do dado == N entradas contíguas) ficou intacta e só a forma de reconhecer a entrada
 mudou.
+
+## 2026-12-07 (18) — 4 packs gravados e não declarados: o `module.json` ficou fora do commit
+
+**O que.** O extrator de tabelas registra o pack no `module.json` (`registrarPack`), mas o commit
+das 5 tabelas levou os diretórios e **não** levou o `module.json`: 4 packs (`db-0174-tabelas`,
+`db-0212-tabelas`, `pub-best-art-tabelas`, `pub-fdt-arco1-tabelas`) existiam no disco e não eram
+declarados — no Foundry esses packs simplesmente não aparecem. Declarei os 4 (packs + `packFolders`
+das edições 174/212, Bestiário de Arton e Fim dos Tempos 1).
+
+**Guarda nova.** `scripts/test-packs-coerencia.js` (npm `test:packs`) fecha a classe do defeito:
+todo pack declarado precisa de diretório, todo LevelDB sob `packs/` precisa de declaração, nome não
+pode repetir e todo pack precisa de `name`/`path`/`type`/`system`. A suíte entrou no laço normal de
+testes (11 arquivos verdes).
+
+**Órfão.** Sobrou um diretório vazio em `packs/revistas/revista-tormenta-20/edicao-026/`
+(`rt20-026-poderes`, 0 chaves, sem `module.json`, fora do git) — resíduo da movimentação da F0.
+Saiu de `packs/` por `mv` para `.tmp/packs-orfaos/` (sem apagar nada). Coerência agora: **314
+declarados = 314 no disco**, zero órfão.
+
+**Learned.** A invariante "packs/ igual ao module.json" não é inspeção manual: é teste. Gravar pack
+é operação de duas partes (diretório + declaração) e o commit pode levar só uma delas — o teste é o
+único jeito barato de perceber.
