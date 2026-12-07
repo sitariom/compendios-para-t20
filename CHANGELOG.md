@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.7.18 — 2026-12-06
+
+- **Reextração com ordem de leitura**: 31 materiais regerados por `scripts/extract-layout.py`
+  (bandas + colunas a partir das caixas do PyMuPDF). O diário passa a sair em parágrafo inteiro,
+  não em frase cortada pela coluna.
+- **988 diários** regravados; 1.142 artefatos revalidados no loop micro (0 bloqueados) e as 154
+  magias do Livro Básico reconferidas contra o índice canônico com o texto novo.
+- **Higiene**: pack de autoria manual (`inject-*`) continua intocado; material que perde todo o
+  conteúdo tem pack removido e sai do `module.json`.
+
+
 ## v2.7.17 — 2026-12-06
 
 - **Itens (magias) a partir do PDF**: `scripts/lib/spell-parser.js` lê o bloco de magia do texto

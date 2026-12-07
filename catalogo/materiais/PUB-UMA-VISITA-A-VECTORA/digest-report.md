@@ -12,7 +12,7 @@
 
 ## Diários
 
-- Uma Visita a Vectora — p. 3–12 — 10 página(s)
+- CD 30 — Uma Visita a Vectora, p. 3–12 — 10 página(s)
 - Uma Visita a Vectora — p. 13–22 — 10 página(s)
 - Uma Visita a Vectora — p. 23–32 — 10 página(s)
 - Uma Visita a Vectora — p. 33–41 — 9 página(s)

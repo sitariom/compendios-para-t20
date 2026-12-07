@@ -45,5 +45,5 @@
 - Heróis de Arton — p. 292–301 — 10 página(s)
 - Heróis de Arton — p. 302–311 — 10 página(s)
 - Heróis de Arton — p. 312–321 — 10 página(s)
-- Heróis de Arton — p. 322–330 — 9 página(s)
+- 01-02 — Heróis de Arton, p. 322–330 — 9 página(s)
 - Heróis de Arton — p. 332 — 1 página(s)

@@ -12,11 +12,11 @@
 
 ## Diários
 
-- Guia de NPCs — p. 5–14 — 10 página(s)
-- Guia de NPCs — p. 15–24 — 10 página(s)
+- ND 20 — Guia de NPCs, p. 5–14 — 10 página(s)
+- ND 18 — Guia de NPCs, p. 15–24 — 10 página(s)
 - Guia de NPCs — p. 25–34 — 10 página(s)
-- Guia de NPCs — p. 35–44 — 10 página(s)
-- Guia de NPCs — p. 45–54 — 10 página(s)
-- Guia de NPCs — p. 55–64 — 10 página(s)
-- Guia de NPCs — p. 65–74 — 10 página(s)
-- ND 1/4 — Guia de NPCs, p. 75–83 — 9 página(s)
+- ND 17 — Guia de NPCs, p. 35–44 — 10 página(s)
+- ND 17 — Guia de NPCs, p. 45–54 — 10 página(s)
+- ND S — Guia de NPCs, p. 55–64 — 10 página(s)
+- ND 20 — Guia de NPCs, p. 65–74 — 10 página(s)
+- ND 1 — Guia de NPCs, p. 75–83 — 9 página(s)

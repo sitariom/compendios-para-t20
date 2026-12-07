@@ -27,4 +27,4 @@
 - ARQUEMIS-B — Coração de Rubi, p. 96–104 — 9 página(s)
 - Coração de Rubi — p. 106–115 — 10 página(s)
 - Coração de Rubi — p. 116–125 — 10 página(s)
-- Coração de Rubi — p. 126–130 — 5 página(s)
+- ND 20 — Coração de Rubi, p. 126–130 — 5 página(s)

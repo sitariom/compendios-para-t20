@@ -1,26 +1,27 @@
 # Digesto — Tormenta 20 — Livro Básico (JdA) (PUB-LIVRO-BASICO)
 
 - **Fonte:** `C:\Users\simoe\OneDrive\Documentos\t20\T20\T20_valido\Tormenta_20-JdA_livro_basico.pdf`
-- **Páginas T20 aproveitadas:** 381
-- **Diários gerados:** 48
-- **Páginas descartadas:** 26
+- **Páginas T20 aproveitadas:** 376
+- **Diários gerados:** 49
+- **Páginas descartadas:** 31
 
 ## Motivos de descarte
 
-- `SEM_TEXTO_UTIL`: 25
+- `SEM_TEXTO_UTIL`: 30
 - `EXPEDIENTE`: 1
 
 ## Diários
 
 - Tormenta 20 — Livro Básico (JdA) — p. 2 — 1 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 6–7 — 2 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 6 — 1 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 9–10 — 2 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 14–19 — 6 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 14–15 — 2 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 17–19 — 3 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 22–31 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 32–41 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 42–51 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 52–61 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 62–64 — 3 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 32–39 — 8 página(s)
+- SUBINDO DE NÍVEL — Tormenta 20 — Livro Básico (JdA), p. 41–50 — 10 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 51–60 — 10 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 61–64 — 4 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 66–75 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 76–85 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 86–95 — 10 página(s)
@@ -39,24 +40,24 @@
 - Tormenta 20 — Livro Básico (JdA) — p. 206–215 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 216–217 — 2 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 220–229 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 230–239 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 240–242 — 3 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 230–237 — 8 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 239–242 — 4 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 244–245 — 2 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 248–257 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 258–267 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 268–277 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 278–285 — 8 página(s)
-- ND 1/4 — Tormenta 20 — Livro Básico (JdA), p. 287–296 — 10 página(s)
-- ND 2 — Tormenta 20 — Livro Básico (JdA), p. 297–306 — 10 página(s)
-- ND 5 — Tormenta 20 — Livro Básico (JdA), p. 307–316 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 317–326 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 327–329 — 3 página(s)
+- ND 1/4 — Tormenta 20 — Livro Básico (JdA), p. 288–297 — 10 página(s)
+- ND 4 — Tormenta 20 — Livro Básico (JdA), p. 298–307 — 10 página(s)
+- ND 5 — Tormenta 20 — Livro Básico (JdA), p. 308–317 — 10 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 318–327 — 10 página(s)
+- Tormenta 20 — Livro Básico (JdA) — p. 328–329 — 2 página(s)
 - 01-02 — Tormenta 20 — Livro Básico (JdA), p. 332–341 — 10 página(s)
-- Tormenta 20 — Livro Básico (JdA) — p. 342–351 — 10 página(s)
+- 01-05 — Tormenta 20 — Livro Básico (JdA), p. 342–351 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 352–355 — 4 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 357–366 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 367–376 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 377–386 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 387–396 — 10 página(s)
 - Tormenta 20 — Livro Básico (JdA) — p. 397–398 — 2 página(s)
-- DEFESA — Tormenta 20 — Livro Básico (JdA), p. 400–407 — 8 página(s)
+- JOGADOR(A) — Tormenta 20 — Livro Básico (JdA), p. 400–407 — 8 página(s)
