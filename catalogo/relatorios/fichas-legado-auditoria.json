@@ -1,6 +1,6 @@
 {
  "resumo": {
-  "gerado_em": "2026-12-07T06:51:51.496Z",
+  "gerado_em": "2026-12-07T07:21:17.490Z",
   "publicacoes": [
    {
     "material": "LEGADO-GUIA-DE-NPCS",
@@ -10,12 +10,12 @@
     "fichas_completas": 47,
     "atores_no_compendio": 99,
     "casaram": 43,
-    "pv_ok": 39,
+    "pv_ok": 43,
     "defesa_ok": 43,
     "nd_ok": 38,
     "nd_nao_aplicavel": 5,
-    "tudo_ok": 39,
-    "divergencias": 4
+    "tudo_ok": 43,
+    "divergencias": 0
    },
    {
     "material": "LEGADO-DUELO-DE-DRAGOES",
@@ -25,12 +25,12 @@
     "fichas_completas": 160,
     "atores_no_compendio": 191,
     "casaram": 117,
-    "pv_ok": 107,
-    "defesa_ok": 68,
+    "pv_ok": 117,
+    "defesa_ok": 88,
     "nd_ok": 106,
     "nd_nao_aplicavel": 1,
-    "tudo_ok": 60,
-    "divergencias": 57
+    "tudo_ok": 81,
+    "divergencias": 36
    },
    {
     "material": "LEGADO-GUERRA-ARTONIANA",
@@ -40,12 +40,12 @@
     "fichas_completas": 107,
     "atores_no_compendio": 117,
     "casaram": 70,
-    "pv_ok": 68,
-    "defesa_ok": 64,
+    "pv_ok": 69,
+    "defesa_ok": 69,
     "nd_ok": 62,
     "nd_nao_aplicavel": 0,
-    "tudo_ok": 57,
-    "divergencias": 13
+    "tudo_ok": 61,
+    "divergencias": 9
    },
    {
     "material": "LEGADO-A-LIBERTACAO-DE-VALKARIA",
@@ -85,12 +85,12 @@
     "fichas_completas": 72,
     "atores_no_compendio": 79,
     "casaram": 62,
-    "pv_ok": 46,
+    "pv_ok": 62,
     "defesa_ok": 62,
     "nd_ok": 55,
     "nd_nao_aplicavel": 7,
-    "tudo_ok": 46,
-    "divergencias": 16
+    "tudo_ok": 62,
+    "divergencias": 0
    },
    {
     "material": "LEGADO-SO-AVENTURAS-T20",
@@ -116,11 +116,11 @@
     "atores_no_compendio": 68,
     "casaram": 6,
     "pv_ok": 6,
-    "defesa_ok": 0,
+    "defesa_ok": 6,
     "nd_ok": 6,
     "nd_nao_aplicavel": 0,
-    "tudo_ok": 0,
-    "divergencias": 6
+    "tudo_ok": 6,
+    "divergencias": 0
    },
    {
     "material": "LEGADO-FIM-DOS-TEMPOS-ARCO-1",
@@ -173,122 +173,14 @@
    "fichas_extraidas": 523,
    "fichas_completas": 512,
    "casaram": 389,
-   "pv_ok": 356,
-   "defesa_ok": 328,
+   "pv_ok": 387,
+   "defesa_ok": 359,
    "nd_ok": 351,
-   "tudo_ok": 285,
-   "divergencias": 104
+   "tudo_ok": 336,
+   "divergencias": 53
   }
  },
  "divergencias": [
-  {
-   "material": "LEGADO-GUIA-DE-NPCS",
-   "pagina": 8,
-   "nome": "Benthos",
-   "pdf": {
-    "pv": 3,
-    "defesa": 66,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 3200,
-    "defesa": 66,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-GUIA-DE-NPCS",
-   "pagina": 33,
-   "nome": "Lisandra,",
-   "pdf": {
-    "pv": 1,
-    "defesa": 61,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 1650,
-    "defesa": 61,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-GUIA-DE-NPCS",
-   "pagina": 61,
-   "nome": "Thantalla-Dhaedelin",
-   "pdf": {
-    "pv": 1,
-    "defesa": 70,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 1999,
-    "defesa": 70,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-GUIA-DE-NPCS",
-   "pagina": 62,
-   "nome": "Urazyel",
-   "pdf": {
-    "pv": 6,
-    "defesa": 68,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 6000,
-    "defesa": 68,
-    "nd": "S+"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 48,
-   "nome": "thalassa",
-   "pdf": {
-    "pv": 200,
-    "defesa": 24,
-    "nd": "5"
-   },
-   "legado": {
-    "pv": 200,
-    "defesa": 21,
-    "nd": "5"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 69,
-   "nome": "cerise",
-   "pdf": {
-    "pv": 60,
-    "defesa": 19,
-    "nd": "3"
-   },
-   "legado": {
-    "pv": 60,
-    "defesa": 18,
-    "nd": "3"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
   {
    "material": "LEGADO-DUELO-DE-DRAGOES",
    "pagina": 72,
@@ -327,24 +219,6 @@
   },
   {
    "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 119,
-   "nome": "corcel de comando",
-   "pdf": {
-    "pv": 82,
-    "defesa": 19,
-    "nd": "3"
-   },
-   "legado": {
-    "pv": 82,
-    "defesa": 17,
-    "nd": "3"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
    "pagina": 122,
    "nome": "dame Lia",
    "pdf": {
@@ -356,24 +230,6 @@
     "pv": 244,
     "defesa": 25,
     "nd": "6"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 123,
-   "nome": "sargento-mor purista",
-   "pdf": {
-    "pv": 105,
-    "defesa": 24,
-    "nd": "3"
-   },
-   "legado": {
-    "pv": 105,
-    "defesa": 23,
-    "nd": "3"
    },
    "diverge": [
     "Defesa"
@@ -409,11 +265,10 @@
    },
    "legado": {
     "pv": 10,
-    "defesa": 15,
+    "defesa": 16,
     "nd": "2"
    },
    "diverge": [
-    "Defesa",
     "ND"
    ]
   },
@@ -463,45 +318,8 @@
     "nd": "6"
    },
    "legado": {
-    "pv": 244,
+    "pv": 240,
     "defesa": 25,
-    "nd": "6"
-   },
-   "diverge": [
-    "PV",
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 149,
-   "nome": "Dennis stramm",
-   "pdf": {
-    "pv": 280,
-    "defesa": 31,
-    "nd": "7"
-   },
-   "legado": {
-    "pv": 280,
-    "defesa": 30,
-    "nd": "7"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 151,
-   "nome": "Sir Jann Marlinor",
-   "pdf": {
-    "pv": 240,
-    "defesa": 27,
-    "nd": "6"
-   },
-   "legado": {
-    "pv": 240,
-    "defesa": 26,
     "nd": "6"
    },
    "diverge": [
@@ -591,12 +409,11 @@
     "nd": "6"
    },
    "legado": {
-    "pv": 244,
+    "pv": 240,
     "defesa": 25,
     "nd": "6"
    },
    "diverge": [
-    "PV",
     "Defesa"
    ]
   },
@@ -605,7 +422,7 @@
    "pagina": 180,
    "nome": "Hanalendariana",
    "pdf": {
-    "pv": 1,
+    "pv": 1000,
     "defesa": 55,
     "nd": "17"
    },
@@ -615,7 +432,6 @@
     "nd": "17"
    },
    "diverge": [
-    "PV",
     "Defesa"
    ]
   },
@@ -658,24 +474,6 @@
   {
    "material": "LEGADO-DUELO-DE-DRAGOES",
    "pagina": 182,
-   "nome": "patrulha kobold",
-   "pdf": {
-    "pv": 30,
-    "defesa": 23,
-    "nd": "4"
-   },
-   "legado": {
-    "pv": 30,
-    "defesa": 21,
-    "nd": "4"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 182,
    "nome": "serpe jovem",
    "pdf": {
     "pv": 120,
@@ -686,24 +484,6 @@
     "pv": 120,
     "defesa": 18,
     "nd": "3"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 182,
-   "nome": "uriel D’ohr Vousharr",
-   "pdf": {
-    "pv": 250,
-    "defesa": 23,
-    "nd": "6"
-   },
-   "legado": {
-    "pv": 250,
-    "defesa": 21,
-    "nd": "6"
    },
    "diverge": [
     "Defesa"
@@ -791,45 +571,8 @@
     "nd": "6"
    },
    "legado": {
-    "pv": 244,
+    "pv": 240,
     "defesa": 25,
-    "nd": "6"
-   },
-   "diverge": [
-    "PV",
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 215,
-   "nome": "homem-piranha",
-   "pdf": {
-    "pv": 68,
-    "defesa": 17,
-    "nd": "2"
-   },
-   "legado": {
-    "pv": 68,
-    "defesa": 15,
-    "nd": "2"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 216,
-   "nome": "veskaranda",
-   "pdf": {
-    "pv": 250,
-    "defesa": 26,
-    "nd": "6"
-   },
-   "legado": {
-    "pv": 250,
-    "defesa": 24,
     "nd": "6"
    },
    "diverge": [
@@ -920,48 +663,11 @@
    },
    "legado": {
     "pv": 24,
-    "defesa": 11,
-    "nd": "2"
-   },
-   "diverge": [
-    "Defesa",
-    "ND"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 244,
-   "nome": "Sacerdote de hyninn",
-   "pdf": {
-    "pv": 49,
-    "defesa": 17,
-    "nd": "2"
-   },
-   "legado": {
-    "pv": 49,
     "defesa": 14,
     "nd": "2"
    },
    "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 244,
-   "nome": "Jagunço",
-   "pdf": {
-    "pv": 21,
-    "defesa": 18,
-    "nd": "2"
-   },
-   "legado": {
-    "pv": 21,
-    "defesa": 15,
-    "nd": "2"
-   },
-   "diverge": [
-    "Defesa"
+    "ND"
    ]
   },
   {
@@ -975,11 +681,10 @@
    },
    "legado": {
     "pv": 68,
-    "defesa": 15,
+    "defesa": 19,
     "nd": "4"
    },
    "diverge": [
-    "Defesa",
     "ND"
    ]
   },
@@ -1011,64 +716,9 @@
     "nd": "6"
    },
    "legado": {
-    "pv": 244,
+    "pv": 240,
     "defesa": 25,
     "nd": "6"
-   },
-   "diverge": [
-    "PV",
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 247,
-   "nome": "Moggo Navalha",
-   "pdf": {
-    "pv": 200,
-    "defesa": 29,
-    "nd": "7"
-   },
-   "legado": {
-    "pv": 200,
-    "defesa": 24,
-    "nd": "7"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 248,
-   "nome": "Trina",
-   "pdf": {
-    "pv": 195,
-    "defesa": 29,
-    "nd": "7"
-   },
-   "legado": {
-    "pv": 195,
-    "defesa": 25,
-    "nd": "7"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 249,
-   "nome": "Zakkrad",
-   "pdf": {
-    "pv": 285,
-    "defesa": 31,
-    "nd": "7"
-   },
-   "legado": {
-    "pv": 285,
-    "defesa": 25,
-    "nd": "7"
    },
    "diverge": [
     "Defesa"
@@ -1084,28 +734,9 @@
     "nd": "6"
    },
    "legado": {
-    "pv": 244,
+    "pv": 240,
     "defesa": 25,
     "nd": "6"
-   },
-   "diverge": [
-    "PV",
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 276,
-   "nome": "dracomante",
-   "pdf": {
-    "pv": 112,
-    "defesa": 18,
-    "nd": "5"
-   },
-   "legado": {
-    "pv": 112,
-    "defesa": 14,
-    "nd": "5"
    },
    "diverge": [
     "Defesa"
@@ -1149,24 +780,6 @@
   },
   {
    "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 305,
-   "nome": "revoada de serpes",
-   "pdf": {
-    "pv": 1,
-    "defesa": 34,
-    "nd": "9"
-   },
-   "legado": {
-    "pv": 1000,
-    "defesa": 34,
-    "nd": "9"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
    "pagina": 360,
    "nome": "Khirollandra",
    "pdf": {
@@ -1181,24 +794,6 @@
    },
    "diverge": [
     "ND"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 478,
-   "nome": "Simulacro de Edauros",
-   "pdf": {
-    "pv": 1,
-    "defesa": 54,
-    "nd": "17"
-   },
-   "legado": {
-    "pv": 1020,
-    "defesa": 54,
-    "nd": "17"
-   },
-   "diverge": [
-    "PV"
    ]
   },
   {
@@ -1221,42 +816,6 @@
   },
   {
    "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 483,
-   "nome": "Thalassa",
-   "pdf": {
-    "pv": 200,
-    "defesa": 24,
-    "nd": "5"
-   },
-   "legado": {
-    "pv": 200,
-    "defesa": 21,
-    "nd": "5"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 507,
-   "nome": "Benthos,",
-   "pdf": {
-    "pv": 3,
-    "defesa": 66,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 3200,
-    "defesa": 66,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
    "pagina": 512,
    "nome": "Colosso Supremo",
    "pdf": {
@@ -1271,24 +830,6 @@
    },
    "diverge": [
     "ND"
-   ]
-  },
-  {
-   "material": "LEGADO-DUELO-DE-DRAGOES",
-   "pagina": 539,
-   "nome": "Razza’kham",
-   "pdf": {
-    "pv": 1,
-    "defesa": 54,
-    "nd": "17"
-   },
-   "legado": {
-    "pv": 1010,
-    "defesa": 54,
-    "nd": "17"
-   },
-   "diverge": [
-    "PV"
    ]
   },
   {
@@ -1307,6 +848,24 @@
    },
    "diverge": [
     "ND"
+   ]
+  },
+  {
+   "material": "LEGADO-GUERRA-ARTONIANA",
+   "pagina": 45,
+   "nome": "lady alyssa",
+   "pdf": {
+    "pv": 95,
+    "defesa": 23,
+    "nd": "3"
+   },
+   "legado": {
+    "pv": 95,
+    "defesa": 29,
+    "nd": "3"
+   },
+   "diverge": [
+    "Defesa"
    ]
   },
   {
@@ -1338,12 +897,11 @@
    },
    "legado": {
     "pv": 95,
-    "defesa": 23,
+    "defesa": 29,
     "nd": "3"
    },
    "diverge": [
     "PV",
-    "Defesa",
     "ND"
    ]
   },
@@ -1403,60 +961,6 @@
   },
   {
    "material": "LEGADO-GUERRA-ARTONIANA",
-   "pagina": 249,
-   "nome": "Mantícora de Estimação",
-   "pdf": {
-    "pv": 585,
-    "defesa": 41,
-    "nd": "12"
-   },
-   "legado": {
-    "pv": 585,
-    "defesa": 39,
-    "nd": "12"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-GUERRA-ARTONIANA",
-   "pagina": 249,
-   "nome": "Assassino do Graath",
-   "pdf": {
-    "pv": 550,
-    "defesa": 41,
-    "nd": "12"
-   },
-   "legado": {
-    "pv": 550,
-    "defesa": 34,
-    "nd": "12"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-GUERRA-ARTONIANA",
-   "pagina": 265,
-   "nome": "Thuvalinn Letra Fria",
-   "pdf": {
-    "pv": 470,
-    "defesa": 42,
-    "nd": "13"
-   },
-   "legado": {
-    "pv": 470,
-    "defesa": 39,
-    "nd": "13"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-GUERRA-ARTONIANA",
    "pagina": 265,
    "nome": "Escolta de Elite",
    "pdf": {
@@ -1466,48 +970,11 @@
    },
    "legado": {
     "pv": 160,
-    "defesa": 38,
+    "defesa": 41,
     "nd": "12"
    },
    "diverge": [
-    "Defesa",
     "ND"
-   ]
-  },
-  {
-   "material": "LEGADO-GUERRA-ARTONIANA",
-   "pagina": 285,
-   "nome": "Coronel Dietrich Kranz",
-   "pdf": {
-    "pv": 360,
-    "defesa": 36,
-    "nd": "10"
-   },
-   "legado": {
-    "pv": 360,
-    "defesa": 34,
-    "nd": "10"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-GUERRA-ARTONIANA",
-   "pagina": 317,
-   "nome": "Optix",
-   "pdf": {
-    "pv": 1,
-    "defesa": 54,
-    "nd": "17"
-   },
-   "legado": {
-    "pv": 1000,
-    "defesa": 54,
-    "nd": "17"
-   },
-   "diverge": [
-    "PV"
    ]
   },
   {
@@ -1670,402 +1137,6 @@
    },
    "diverge": [
     "ND"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 153,
-   "nome": "Avatar de Aharadak",
-   "pdf": {
-    "pv": 2,
-    "defesa": 73,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 2477,
-    "defesa": 73,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 157,
-   "nome": "Avatar de allihanna",
-   "pdf": {
-    "pv": 1,
-    "defesa": 61,
-    "nd": "20"
-   },
-   "legado": {
-    "pv": 1200,
-    "defesa": 61,
-    "nd": "20"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 161,
-   "nome": "Avatar de arsenal",
-   "pdf": {
-    "pv": 1,
-    "defesa": 60,
-    "nd": "18"
-   },
-   "legado": {
-    "pv": 1080,
-    "defesa": 60,
-    "nd": "18"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 165,
-   "nome": "Avatar de Azgher",
-   "pdf": {
-    "pv": 2,
-    "defesa": 58,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 2752,
-    "defesa": 58,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 173,
-   "nome": "Avatar de Kallyadranoch",
-   "pdf": {
-    "pv": 1,
-    "defesa": 50,
-    "nd": "20"
-   },
-   "legado": {
-    "pv": 1405,
-    "defesa": 50,
-    "nd": "20"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 177,
-   "nome": "Avatar de Khalmyr",
-   "pdf": {
-    "pv": 2,
-    "defesa": 66,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 2500,
-    "defesa": 66,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 185,
-   "nome": "Avatar de Lin-Wu",
-   "pdf": {
-    "pv": 1,
-    "defesa": 56,
-    "nd": "19"
-   },
-   "legado": {
-    "pv": 1284,
-    "defesa": 56,
-    "nd": "19"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 193,
-   "nome": "Avatar de Megalokk",
-   "pdf": {
-    "pv": 1,
-    "defesa": 57,
-    "nd": "20"
-   },
-   "legado": {
-    "pv": 1800,
-    "defesa": 57,
-    "nd": "20"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 201,
-   "nome": "Avatar do Oceano",
-   "pdf": {
-    "pv": 2,
-    "defesa": 65,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 2500,
-    "defesa": 65,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 205,
-   "nome": "Avatar de Sszzaas",
-   "pdf": {
-    "pv": 1,
-    "defesa": 59,
-    "nd": "19"
-   },
-   "legado": {
-    "pv": 1007,
-    "defesa": 59,
-    "nd": "19"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 213,
-   "nome": "Avatar de Tenebra",
-   "pdf": {
-    "pv": 1,
-    "defesa": 63,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 1750,
-    "defesa": 63,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 217,
-   "nome": "Avatar de Thwor",
-   "pdf": {
-    "pv": 1,
-    "defesa": 56,
-    "nd": "18"
-   },
-   "legado": {
-    "pv": 1100,
-    "defesa": 56,
-    "nd": "18"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 221,
-   "nome": "Avatar de Thyatis",
-   "pdf": {
-    "pv": 1,
-    "defesa": 59,
-    "nd": "19"
-   },
-   "legado": {
-    "pv": 1140,
-    "defesa": 59,
-    "nd": "19"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 225,
-   "nome": "Avatar de Valkaria",
-   "pdf": {
-    "pv": 3,
-    "defesa": 68,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 3800,
-    "defesa": 68,
-    "nd": "S+"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 229,
-   "nome": "Avatar de Wynna",
-   "pdf": {
-    "pv": 1,
-    "defesa": 63,
-    "nd": ""
-   },
-   "legado": {
-    "pv": 1800,
-    "defesa": 63,
-    "nd": "S"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-DEUSES-DE-ARTON",
-   "pagina": 315,
-   "nome": "Gigante Real",
-   "pdf": {
-    "pv": 1,
-    "defesa": 59,
-    "nd": "19"
-   },
-   "legado": {
-    "pv": 1140,
-    "defesa": 59,
-    "nd": "19"
-   },
-   "diverge": [
-    "PV"
-   ]
-  },
-  {
-   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
-   "pagina": 9,
-   "nome": "Abati Caçador",
-   "pdf": {
-    "pv": 9,
-    "defesa": 15,
-    "nd": "1/2"
-   },
-   "legado": {
-    "pv": 9,
-    "defesa": 12,
-    "nd": "1/2"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
-   "pagina": 10,
-   "nome": "Abati Sacerdotisa",
-   "pdf": {
-    "pv": 9,
-    "defesa": 15,
-    "nd": "1"
-   },
-   "legado": {
-    "pv": 9,
-    "defesa": 13,
-    "nd": "1"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
-   "pagina": 11,
-   "nome": "Abati Sentinela",
-   "pdf": {
-    "pv": 4,
-    "defesa": 10,
-    "nd": "1/4"
-   },
-   "legado": {
-    "pv": 4,
-    "defesa": 7,
-    "nd": "1/4"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
-   "pagina": 12,
-   "nome": "Aboiguaçu",
-   "pdf": {
-    "pv": 1250,
-    "defesa": 60,
-    "nd": "20"
-   },
-   "legado": {
-    "pv": 1250,
-    "defesa": 57,
-    "nd": "20"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
-   "pagina": 14,
-   "nome": "Alamoa",
-   "pdf": {
-    "pv": 35,
-    "defesa": 20,
-    "nd": "2"
-   },
-   "legado": {
-    "pv": 35,
-    "defesa": 15,
-    "nd": "2"
-   },
-   "diverge": [
-    "Defesa"
-   ]
-  },
-  {
-   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
-   "pagina": 16,
-   "nome": "Anhangá",
-   "pdf": {
-    "pv": 630,
-    "defesa": 42,
-    "nd": "13"
-   },
-   "legado": {
-    "pv": 630,
-    "defesa": 33,
-    "nd": "13"
-   },
-   "diverge": [
-    "Defesa"
    ]
   }
  ]

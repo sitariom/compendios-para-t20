@@ -39,6 +39,13 @@ function normaliza(s) {
     .trim();
 }
 
+function parseNumero(texto, re) {
+  const m = String(texto || '').match(re);
+  if (!m) return null;
+  // "2.477" no livro é dois mil quatrocentos e setenta e sete.
+  return Number(String(m[1]).replace(/\./g, ''));
+}
+
 function inteiro(texto, re) {
   const m = String(texto || '').match(re);
   return m ? Number(m[1]) : null;
@@ -81,10 +88,15 @@ function auditar(materialId, pdf, artefatos, packs) {
   const atores = artefatos.filter(
     (a) => a.tipo === 'Actor' && a.material_id === materialId && packs.has(a._id)
   );
+  // O acervo legado tem ator DUPLICADO com o mesmo nome e valores diferentes
+  // (Kobold Patrulheiro 12 e 14, Thalassa 21 e 24). Guardar só o primeiro fazia a
+  // auditoria acusar divergência que não existe: o valor do PDF estava no outro ator.
   const porNome = new Map();
   for (const a of atores) {
     const chave = normaliza(a.nome);
-    if (!porNome.has(chave)) porNome.set(chave, { ...packs.get(a._id), _id: a._id });
+    const lista = porNome.get(chave) || [];
+    lista.push({ ...packs.get(a._id), _id: a._id });
+    porNome.set(chave, lista);
   }
 
   const vistas = new Set();
@@ -111,17 +123,19 @@ function auditar(materialId, pdf, artefatos, packs) {
   let ndNaoAplicavel = 0;
 
   for (const ficha of completas) {
-    const alvo = porNome.get(normaliza(ficha.nome));
-    if (!alvo) continue;
+    const candidatos = porNome.get(normaliza(ficha.nome));
+    if (!candidatos || !candidatos.length) continue;
     casaram += 1;
-    const pv = inteiro(ficha.texto, /Pontos de Vida\s+(\d+)/i);
+    const pv = parseNumero(ficha.texto, /Pontos de Vida\s+([\d.]+)/i);
     const defesa = inteiro(ficha.texto, /Defesa\s+(\d+)/i);
     const nd = String(ficha.nd || '').replace(/[^\d/]/g, '');
-    const okPv = pv === alvo.pv;
-    const okDefesa = defesa === alvo.defesa;
-    // Sem ND na ficha, o campo nao entra na conta (nem como acerto, nem como erro).
     const temNd = Boolean(nd);
-    const okNd = !temNd || String(alvo.nd) === nd;
+    // Acerta quem reproduz o PDF: qualquer ator com o mesmo nome e o mesmo valor.
+    const okPv = candidatos.some((c) => c.pv === pv);
+    const okDefesa = candidatos.some((c) => c.defesa === defesa);
+    const okNd = !temNd || candidatos.some((c) => String(c.nd) === nd);
+    // Para o relatório, mostra o candidato mais próximo (o de PV igual, senão o primeiro).
+    const alvo = candidatos.find((c) => c.pv === pv) || candidatos[0];
     if (okPv) pvOk += 1;
     if (okDefesa) defesaOk += 1;
     if (temNd && okNd) ndOk += 1;

@@ -330,3 +330,26 @@ layout que derrubam o recorte inteiro do livro — a cobertura do extrator é me
 (2) Em So Aventuras e Fim dos Tempos o PDF **não tem ficha**: NPC descrito em prosa, 0 recorte é o
 resultado correto, não falha. (3) Duelo de Dragões tem Defesa 58%: divergência sistemática a
 investigar (provável Defesa calculada, não impressa).
+
+## 2026-12-07 (3) — Correção de Defesa nos atores legado (30 atores)
+
+**O que.** A auditoria acusou 59 atores com Defesa do compêndio MENOR que a do livro — sempre
+para baixo, delta +1 a +9 (moda +2). `scripts/planejar-correcao-defesa.js` transformou a evidência
+em plano e aplicou: **30 atores corrigidos** em `packs/Ameacas_T20`, somando o delta em
+`system.attributes.defesa.outros` e em `value`.
+
+**Por quê.** Ator importado do acervo antigo ficou sem o bônus de armadura/escudo: a ficha abria com
+Defesa abaixo do livro. Não é preferência de design, é divergência medida contra a página.
+
+**Onde.** `packs/Ameacas_T20` (30 docs), `catalogo/planos/correcao-defesa-legado.{json,md}`,
+`scripts/planejar-correcao-defesa.js`.
+
+**Resultado medido.** Defesa conferindo subiu de 330 para **359 de 389** fichas casadas;
+divergências totais caíram de 77 para **53**. Conferido no pack: Anhangá 42, Cerise 19,
+Assassino do Graath 41.
+
+**Learned.** (1) Duplicata de nome no acervo (6 "Dame Lia", 2 "Kobold Patrulheiro") impede correção
+automática: 29 casos ficaram para revisão manual — não se escolhe no escuro qual dos dois o livro
+descreve. (2) Delta acima de 10 é ficha errada, não bônus de armadura: limite de segurança impede
+gravar número inventado. (3) Corrigir `outros` em vez de sobrescrever `value` mantém a ficha
+recalculando base + atributo.
