@@ -631,3 +631,29 @@ isolado em 221 s e passou com 727 verificações, 0 erros. `npm run audit` está
 **Learned.** A busca de duplicata precisa ser por `_id` **entre** packs, não por nome dentro de
 um pack: `audit` não pega esse caso e o catálogo "acertava" só porque deduplica por id. Rodar a
 mesma varredura para os outros materiais divididos em vários packs ficou como tarefa da F5.
+
+## 2026-12-07 (16) — O injetor da edição 26 era a fonte da duplicação e do repovoamento legado
+
+**O que.** `scripts/inject-fullgor26.js` escrevia **todo** item da edição em `rt20-026-poderes`
+(inclusive os `type: equipamento`) e escrevia diários/tabelas/macros nos packs **legados**
+(`Diarios_T20`, `Tabelas_T20`, `Macros_T20`). Consequência: a cada execução do teste AVRL
+retroativo, os itens físicos voltavam duplicados em dois packs e os packs legados ganhavam uma
+segunda cópia dos documentos da edição 26.
+
+**Correção.** O injetor passou a rotear por tipo (`equipamento|arma|consumivel|magia` →
+`rt20-026-equipamentos`; `poder` → `rt20-026-poderes`), a gravar diários/tabelas/macros nos packs
+`rt20-026-*` e a **podar** a cópia irmã antes de gravar (idempotente). A pasta `fldItensFolder26`
+passou a ser criada nos dois packs de item, porque pasta é escopo de pack.
+
+**Limpeza.** Varredura por `_id` **entre** packs removeu 36 chaves residuais dos packs legados
+(8 Diários, 1 Macro, 27 Tabelas, com subdocumentos) — todas cópias de documentos que já vivem nos
+packs da edição 26.
+
+**Prova.** Varredura de duplicatas: **0 ids repetidos** nos 310 packs antes e depois de rodar o
+teste AVRL completo (727 verificações, 0 erros, 111 s). `validate:fullgor26` 100%; os outros
+10 arquivos de teste verdes. Contagem da edição 26: itens 2 + 15, diário 1 (7 páginas),
+macros 1, tabelas 3 (24 resultados).
+
+**Learned.** Script de injeção canônica é parte do contrato de endereço: enquanto ele escrevia no
+pack "genérico", todo teste que o chamava **recriava** a duplicata que a limpeza tinha removido.
+Corrigir a limpeza sem corrigir o injetor seria trabalho descartável na execução seguinte.

@@ -29,6 +29,12 @@ const PACKS_DIR = path.join(__dirname, '..', 'packs');
 // os packs legados Ameacas_T20/Itens_T20 nao recebem mais conteudo novo.
 const PACK_AMEACAS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas';
 const PACK_ITENS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-poderes';
+// Cada tipo de documento tem o próprio pack na edição 26; escrever tudo em "poderes" gravava o
+// mesmo _id em dois packs (item físico no pack de poder) e o pack legado repovoava por engano.
+const PACK_EQUIPAMENTOS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-equipamentos';
+const PACK_DIARIOS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-diarios';
+const PACK_TABELAS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-tabelas';
+const PACK_MACROS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-macros';
 const SRC_PACKS_DIR = path.join(__dirname, '..', 'src', 'packs');
 
 const FOLDER_AMEACAS = 'n591wfGB7keSNe7I'; // Pasta "Fullgor dos Deuses" existente
@@ -805,8 +811,23 @@ async function injectItems() {
     _stats: statsHeader
   });
 
-  const db = new ClassicLevel(path.join(PACKS_DIR, PACK_ITENS), { valueEncoding: 'json' });
-  await db.open();
+  // Um item físico (equipamento/arma/consumível/mágia) não pertence ao pack de poderes.
+  const PACK_POR_TIPO = {
+    equipamento: PACK_EQUIPAMENTOS,
+    arma: PACK_EQUIPAMENTOS,
+    consumivel: PACK_EQUIPAMENTOS,
+    magia: PACK_EQUIPAMENTOS,
+    poder: PACK_ITENS
+  };
+  const abertos = new Map();
+  const abrir = async (nome) => {
+    if (!abertos.has(nome)) {
+      const handle = new ClassicLevel(path.join(PACKS_DIR, nome), { valueEncoding: 'json' });
+      await handle.open();
+      abertos.set(nome, handle);
+    }
+    return abertos.get(nome);
+  };
 
   const items = [
     // 1. Aço Sillariano (Material Especial)
@@ -1176,15 +1197,34 @@ async function injectItems() {
     }
   ];
 
-  // Limpar IDs legados fora do padrão de 16 chars
-  for (const legacyId of ['fld26MagiaAntidiv', 'fld26MenteAntidiv', 'fld26Perseguidora', 'fld26ResistenciaA', 'fld26ParcForjad']) {
-    await db.del(`!items!${legacyId}`).catch(() => {});
-    for await (const [oldKey] of db.iterator({ gte: `!items.effects!${legacyId}.`, lte: `!items.effects!${legacyId}.\uffff` })) {
-      await db.del(oldKey);
+  // Limpar IDs legados fora do padrão de 16 chars (os dois packs do material podem conter)
+  for (const nomePackLimpeza of [PACK_ITENS, PACK_EQUIPAMENTOS]) {
+    const dbLimpeza = await abrir(nomePackLimpeza);
+    for (const legacyId of ['fld26MagiaAntidiv', 'fld26MenteAntidiv', 'fld26Perseguidora', 'fld26ResistenciaA', 'fld26ParcForjad']) {
+      await dbLimpeza.del(`!items!${legacyId}`).catch(() => {});
+      for await (const [oldKey] of dbLimpeza.iterator({ gte: `!items.effects!${legacyId}.`, lte: `!items.effects!${legacyId}.\uffff` })) {
+        await dbLimpeza.del(oldKey);
+      }
     }
   }
 
   for (const item of items) {
+    const nomePack = PACK_POR_TIPO[item.type] || PACK_ITENS;
+    const db = await abrir(nomePack);
+
+    // Versão anterior gravava todo item em "poderes": se a cópia está no pack irmão, sai.
+    for (const irmao of [PACK_ITENS, PACK_EQUIPAMENTOS]) {
+      if (irmao === nomePack) continue;
+      const dbIrmao = await abrir(irmao);
+      const existente = await dbIrmao.get(`!items!${item._id}`).catch(() => null);
+      if (!existente) continue;
+      await dbIrmao.del(`!items!${item._id}`);
+      for await (const [chaveEfeito] of dbIrmao.iterator({ gte: `!items.effects!${item._id}.`, lte: `!items.effects!${item._id}.\uffff` })) {
+        await dbIrmao.del(chaveEfeito);
+      }
+      console.log(`  · cópia de "${item.name}" removida de ${irmao}`);
+    }
+
     const rawEffects = item.rawEffects || [];
     const effectIds = rawEffects.map(e => e._id);
     const embeddedEffects = [];
@@ -1218,11 +1258,11 @@ async function injectItems() {
       typePath: '!items.effects!',
       doc: e
     }));
-    saveToSourcePacks(PACK_ITENS, itemDoc, embeddedForSource);
-    console.log(`✓ Item "${item.name}" salvo com ${embeddedEffects.length} efeitos.`);
+    saveToSourcePacks(nomePack, itemDoc, embeddedForSource);
+    console.log(`✓ Item "${item.name}" salvo em ${nomePack} com ${embeddedEffects.length} efeitos.`);
   }
 
-  await db.close();
+  for (const handle of abertos.values()) await handle.close();
 }
 
 // ============================================================================
@@ -1230,7 +1270,7 @@ async function injectItems() {
 // ============================================================================
 async function injectJournals() {
   console.log('\n--- Injetando Diários da Edição 26 em Diarios_T20 ---');
-  await ensureFolder('Diarios_T20', {
+  await ensureFolder(PACK_DIARIOS, {
     name: 'Fullgor dos Deuses',
     type: 'JournalEntry',
     folder: null,
@@ -1242,7 +1282,7 @@ async function injectJournals() {
     _stats: statsHeader
   });
 
-  const db = new ClassicLevel(path.join(PACKS_DIR, 'Diarios_T20'), { valueEncoding: 'json' });
+  const db = new ClassicLevel(path.join(PACKS_DIR, PACK_DIARIOS), { valueEncoding: 'json' });
   await db.open();
 
   const journalId = 'fld26DiarioForja';
@@ -1462,7 +1502,7 @@ async function injectJournals() {
     embeddedPages.push({ key: `!journal.pages!${journalId}.${p._id}`, doc: pageDoc });
   }
 
-  saveToSourcePacks('Diarios_T20', journalDoc, embeddedPages);
+  saveToSourcePacks(PACK_DIARIOS, journalDoc, embeddedPages);
   console.log(`✓ Diário "${journalDoc.name}" salvo com ${pages.length} páginas.`);
   await db.close();
 }
@@ -1472,7 +1512,7 @@ async function injectJournals() {
 // ============================================================================
 async function injectTables() {
   console.log('\n--- Injetando Tabelas de Rolagem da Edição 26 em Tabelas_T20 ---');
-  await ensureFolder('Tabelas_T20', {
+  await ensureFolder(PACK_TABELAS, {
     name: 'Fullgor dos Deuses',
     type: 'RollTable',
     folder: null,
@@ -1484,7 +1524,7 @@ async function injectTables() {
     _stats: statsHeader
   });
 
-  const db = new ClassicLevel(path.join(PACKS_DIR, 'Tabelas_T20'), { valueEncoding: 'json' });
+  const db = new ClassicLevel(path.join(PACKS_DIR, PACK_TABELAS), { valueEncoding: 'json' });
   await db.open();
 
   const tables = [
@@ -1622,7 +1662,7 @@ async function injectTables() {
       embeddedResults.push({ key: `!tables.results!${t.id}.${r.id}`, doc: resDoc });
     }
 
-    saveToSourcePacks('Tabelas_T20', tableDoc, embeddedResults);
+    saveToSourcePacks(PACK_TABELAS, tableDoc, embeddedResults);
     console.log(`✓ Tabela "${t.name}" salva com ${t.results.length} resultados.`);
   }
 
@@ -1634,7 +1674,7 @@ async function injectTables() {
 // ============================================================================
 async function injectMacros() {
   console.log('\n--- Injetando Macro da Edição 26 em Macros_T20 ---');
-  await ensureFolder('Macros_T20', {
+  await ensureFolder(PACK_MACROS, {
     name: 'Fullgor dos Deuses',
     type: 'Macro',
     folder: null,
@@ -1646,7 +1686,7 @@ async function injectMacros() {
     _stats: statsHeader
   });
 
-  const db = new ClassicLevel(path.join(PACKS_DIR, 'Macros_T20'), { valueEncoding: 'json' });
+  const db = new ClassicLevel(path.join(PACKS_DIR, PACK_MACROS), { valueEncoding: 'json' });
   await db.open();
 
   const macroId = 'fld26MacroForjaS';
@@ -1789,7 +1829,7 @@ if (foundry?.applications?.api?.DialogV2) {
   };
 
   await db.put(`!macros!${macroId}`, macroDoc);
-  saveToSourcePacks('Macros_T20', macroDoc, []);
+  saveToSourcePacks(PACK_MACROS, macroDoc, []);
   console.log(`✓ Macro "${macroDoc.name}" salva e espelhada.`);
   await db.close();
 }
