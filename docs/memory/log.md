@@ -615,3 +615,19 @@ realmente presente no pack (`db.pastas()`).
 100% de `validate:db231/232` e `fullgor26/27/28` são legítimos só porque esses já usam
 `openMergedPackView`; a dívida restante é `grep` de nome de pack em script ativo — os demais
 achados são comentários de ajuda, `--pack` de CLI e checagens negativas ("não deve conter").
+
+## 2026-12-07 (15) — Mesmo `_id` em dois packs da edição 26
+
+**O que.** A conferência "pack vs catálogo" acusou 19 itens na edição 26 onde o catálogo registra
+17. Dois documentos (`Aço Sillariano`, `Alma da Bigorna`, ambos `type: equipamento`) estavam
+gravados com o **mesmo `_id`** em `rt20-026-equipamentos` e `rt20-026-poderes`, mais o efeito de
+`Alma da Bigorna` duplicado. Removi as cópias do pack de poderes (3 chaves, incluindo o
+`!items.effects!`), deixando cada documento no pack do próprio tipo.
+
+**Prova.** Itens da edição somam 17 (2 equipamentos + 15 poderes), zero nome repetido entre os
+packs, `validate:fullgor26` 100% (727 verificações), suíte 10/10 fora o teste AVRL — que roda
+isolado em 221 s e passou com 727 verificações, 0 erros. `npm run audit` estável em 341.
+
+**Learned.** A busca de duplicata precisa ser por `_id` **entre** packs, não por nome dentro de
+um pack: `audit` não pega esse caso e o catálogo "acertava" só porque deduplica por id. Rodar a
+mesma varredura para os outros materiais divididos em vários packs ficou como tarefa da F5.
