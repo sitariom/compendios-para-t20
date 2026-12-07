@@ -353,3 +353,25 @@ automática: 29 casos ficaram para revisão manual — não se escolhe no escuro
 descreve. (2) Delta acima de 10 é ficha errada, não bônus de armadura: limite de segurança impede
 gravar número inventado. (3) Corrigir `outros` em vez de sobrescrever `value` mantém a ficha
 recalculando base + atributo.
+
+## 2026-12-07 (4) — Release v2.7.19 e conferência na tela
+
+**O que.** Release v2.7.19 publicada (zip 83,3 MB, 1.706 arquivos) e instalada no mundo de teste
+pelo próprio validador. A correção de Defesa foi conferida **na tela**, lendo o compêndio montado:
+Anhangá 42 (`outros` 9), Cerise 19 (`outros` 1), Assassino do Graath 41 (`outros` 7).
+
+**Achado novo (bloqueia o gate profundo do legado).** `--material LEGADO-DUELO-DE-DRAGOES` saiu
+**REPROVADO** com 3 de 3 atores por um único motivo: *"rodapé 'Fonte:' ausente na aba de biografia"*.
+Não é falha de ficha — é regra de autoria que o acervo legado nunca cumpriu. Fica registrado como
+dívida real em `catalogo/catalogo.json` (`playwright_status: REPROVADO`), sem maquiar para APROVADO.
+
+**Achado 2 (duplicata).** O pack `Ameacas_T20` tem ator repetido com valores diferentes — Thalassa
+aparece duas vezes (Defesa 21 e 24), Kobold Patrulheiro duas (12 e 14), "Dame Lia" seis. Foi o que
+travou 29 correções automáticas.
+
+**Ferramenta nova.** `scripts/check-actor-sheet-online.js` lê PV/Defesa/ND do compêndio **no mundo
+real** por nome — é a prova de que pack → zip → instalação → tela não perdeu valor.
+
+**Learned.** O gate profundo não serve para o legado como está: ele cobra rodapé de fonte e token,
+não número de ficha. Para o legado, a prova tem de ser a auditoria de fidelidade + leitura de
+compêndio; para o conteúdo novo, o gate profundo continua valendo.
