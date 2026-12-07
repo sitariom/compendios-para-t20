@@ -1,0 +1,101 @@
+#!/usr/bin/env node
+/**
+ * Triagem de presença por tipo: diz se a FONTE tem marcador do tipo, sem tentar extrair.
+ *
+ * Existe porque "não criei" e "a fonte não tem" são coisas diferentes. Para atores, itens e
+ * macros o programa não tem extrator/autor; a triagem procura as assinaturas que o tipo deixa no
+ * texto e grava `catalogo/triagem.json`. Zero marcador em N páginas é prova de ausência; marcador
+ * presentes é prova de que falta trabalho (segue `PENDENTE`, agora com número).
+ *
+ * Marcadores (conservadores, todos estruturais):
+ *   atores — `ND <n>` + `Defesa <n>` + (`Pontos de Vida` | `PV <n>`) na MESMA página;
+ *   itens  — (`Preço` | `T$ <n>`) + (`Dano` | `Arma` | `Armadura` | `Consumível` | `Item`) na mesma página;
+ *   macros — nenhum: macro é automação de Foundry, não existe macro impressa (regra estrutural).
+ *
+ * Uso:
+ *   node scripts/triagem-tipos.js            # grava catalogo/triagem.json
+ */
+
+const fs = require('fs');
+const path = require('path');
+const zlib = require('zlib');
+
+const ROOT = path.resolve(__dirname, '..');
+const MATERIAIS_DIR = path.join(ROOT, 'catalogo/materiais');
+
+const RE_ND = /\bND\s*\d/;
+const RE_DEFESA = /\bDefesa\s*\d/i;
+const RE_PV = /Pontos de Vida|\bPV\s*\d/i;
+const RE_PRECO = /\bPre[çc]o\b|\bT\$\s*\d/;
+const RE_ITEM = /\bDano\b|\bArma\b|\bArmadura\b|\bConsum[íi]vel\b|\bItem\b/i;
+
+function lerExtracao(materialId) {
+  const dir = path.join(MATERIAIS_DIR, materialId);
+  const layout = path.join(dir, 'extracao-layout.json.gz');
+  const gz = path.join(dir, 'extracao.json.gz');
+  const plano = path.join(dir, 'extracao.json');
+  const paginas = (dados) => (dados.paginas || []).map((pg) => ({ pagina: pg.pagina, texto: pg.texto_layout || pg.texto || '' }));
+  if (fs.existsSync(layout)) return paginas(JSON.parse(zlib.gunzipSync(fs.readFileSync(layout)).toString('utf8')));
+  if (fs.existsSync(gz)) return paginas(JSON.parse(zlib.gunzipSync(fs.readFileSync(gz)).toString('utf8')));
+  if (fs.existsSync(plano)) {
+    const dados = JSON.parse(fs.readFileSync(plano, 'utf8'));
+    if (Array.isArray(dados.paginas) && dados.paginas.length) return paginas(dados);
+  }
+  return null;
+}
+
+/**
+ * Conta páginas com marcador do tipo.
+ * @param {Array<{texto: string}>} paginas
+ * @param {'atores'|'itens'|'macros'} tipo
+ * @returns {{paginas_lidas: number, paginas_marcadas: number}}
+ */
+function contarPaginasComMarcador(paginas, tipo) {
+  const lidas = (paginas || []).length;
+  if (tipo === 'macros') return { paginas_lidas: lidas, paginas_marcadas: 0 };
+  let marcadas = 0;
+  for (const pg of paginas || []) {
+    const t = String(pg.texto || '');
+    if (tipo === 'atores' && RE_ND.test(t) && RE_DEFESA.test(t) && RE_PV.test(t)) marcadas++;
+    if (tipo === 'itens' && RE_PRECO.test(t) && RE_ITEM.test(t)) marcadas++;
+  }
+  return { paginas_lidas: lidas, paginas_marcadas: marcadas };
+}
+
+function main() {
+  const catalogo = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/catalogo.json'), 'utf8'));
+  const vereditos = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/vereditos.json'), 'utf8'));
+  const materiais = {};
+  const resumo = { atores: { ausente: 0, presente: 0, sem_extracao: 0 }, itens: { ausente: 0, presente: 0, sem_extracao: 0 } };
+
+  for (const v of vereditos.materiais) {
+    const material = catalogo.materiais[v.id];
+    if (!material) continue;
+    const paginas = lerExtracao(v.id);
+    const linha = {};
+    for (const tipo of ['atores', 'itens']) {
+      if (v.tipos[tipo].veredito !== 'PENDENTE') continue;
+      if (!paginas) {
+        linha[tipo] = { sem_extracao: true };
+        resumo[tipo].sem_extracao++;
+        continue;
+      }
+      const contagem = contarPaginasComMarcador(paginas, tipo);
+      linha[tipo] = contagem;
+      if (contagem.paginas_marcadas === 0) resumo[tipo].ausente++;
+      else resumo[tipo].presente++;
+    }
+    if (Object.keys(linha).length) materiais[v.id] = linha;
+  }
+
+  fs.writeFileSync(
+    path.join(ROOT, 'catalogo/triagem.json'),
+    JSON.stringify({ gerado_em: new Date().toISOString(), resumo, materiais }, null, 1) + '\n'
+  );
+  console.log(`atores: ausente=${resumo.atores.ausente} presente=${resumo.atores.presente} sem_extracao=${resumo.atores.sem_extracao}`);
+  console.log(`itens : ausente=${resumo.itens.ausente} presente=${resumo.itens.presente} sem_extracao=${resumo.itens.sem_extracao}`);
+}
+
+if (require.main === module) main();
+
+module.exports = { contarPaginasComMarcador, lerExtracao };

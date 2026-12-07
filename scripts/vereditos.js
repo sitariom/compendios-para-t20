@@ -34,19 +34,36 @@ const ROTULO_TIPO = { atores: 'Atores', itens: 'Itens', diarios: 'Diários', tab
  * @param {{paginas_t20?: number, diarios?: number, concluido?: boolean} | null} digest
  * @returns {{veredito: 'CRIADO'|'AUSENTE_NA_FONTE'|'FORA_DE_ESCOPO'|'PENDENTE', prova: string}}
  */
-function veredictoDoTipo(material, tipo, digest) {
+function veredictoDoTipo(material, tipo, digest, triagem) {
   const quantidade = Number((material.contagem || {})[tipo] || 0);
   if (quantidade > 0) return { veredito: 'CRIADO', prova: `${quantidade} documento(s) no pack` };
 
   if (material.sistema_era === 'TORMENTA_RPG_3.5') {
     return { veredito: 'FORA_DE_ESCOPO', prova: 'era Tormenta RPG 3.5 (D2)' };
   }
-  if (!digest) return { veredito: 'PENDENTE', prova: 'sem digesto nem extrator do tipo' };
-  if (Number(digest.paginas_t20 || 0) === 0) {
+  // Macro é automação de Foundry: não existe macro impressa numa revista ou livro. Quem não tem
+  // macro autorada não tem macro na fonte — a ausência é estrutural, não trabalho pendente.
+  if (tipo === 'macros') {
+    return { veredito: 'AUSENTE_NA_FONTE', prova: 'macro é automação de Foundry; não há macro impressa na fonte' };
+  }
+  if (digest && Number(digest.paginas_t20 || 0) === 0) {
     return { veredito: 'AUSENTE_NA_FONTE', prova: 'digesto: 0 página Tormenta 20' };
   }
-  if (tipo === 'diarios' && digest.concluido && Number(digest.diarios || 0) === 0) {
+  if (tipo === 'diarios' && digest && digest.concluido && Number(digest.diarios || 0) === 0) {
     return { veredito: 'AUSENTE_NA_FONTE', prova: 'digesto: 0 artigo nas páginas T20' };
+  }
+  // Triagem: varredura de marcador estrutural do tipo. Zero marcador em páginas lidas é prova de
+  // ausência; marcador presente é prova de que falta trabalho (segue PENDENTE, com o número).
+  const tri = triagem && triagem[tipo];
+  if (tri && !tri.sem_extracao && Number(tri.paginas_lidas || 0) > 0 && Number(tri.paginas_marcadas || 0) === 0) {
+    return {
+      veredito: 'AUSENTE_NA_FONTE',
+      prova: `triagem: 0 de ${tri.paginas_lidas} página(s) com marcador de ${ROTULO_TIPO[tipo].toLowerCase()}`
+    };
+  }
+  if (!digest) return { veredito: 'PENDENTE', prova: 'sem digesto nem extrator do tipo' };
+  if (tri && Number(tri.paginas_marcadas || 0) > 0) {
+    return { veredito: 'PENDENTE', prova: `${tri.paginas_marcadas} página(s) com marcador — falta extrator de ${ROTULO_TIPO[tipo].toLowerCase()}` };
   }
   return { veredito: 'PENDENTE', prova: `sem extrator de ${ROTULO_TIPO[tipo].toLowerCase()}` };
 }
@@ -63,13 +80,13 @@ function lerDigesto(materiaisDir, id) {
 }
 
 /** Calcula os vereditos dos materiais no escopo (o legado manual fica de fora: não tem PDF). */
-function calcularVereditos(materiais, materiaisDir) {
+function calcularVereditos(materiais, materiaisDir, triagem = {}) {
   const linhas = [];
   for (const material of materiais) {
     if (material.status === 'LEGADO_MANUAL') continue;
     const digest = lerDigesto(materiaisDir, material.id);
     const tipos = {};
-    for (const tipo of TIPOS) tipos[tipo] = veredictoDoTipo(material, tipo, digest);
+    for (const tipo of TIPOS) tipos[tipo] = veredictoDoTipo(material, tipo, digest, triagem[material.id] || null);
     linhas.push({
       id: material.id,
       titulo: material.titulo,
@@ -119,7 +136,11 @@ function markdown(resumo, linhas) {
 function main() {
   const catalogo = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/catalogo.json'), 'utf8'));
   const materiaisDir = path.join(ROOT, 'catalogo/materiais');
-  const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir);
+  const caminhoTriagem = path.join(ROOT, 'catalogo/triagem.json');
+  const triagem = fs.existsSync(caminhoTriagem)
+    ? JSON.parse(fs.readFileSync(caminhoTriagem, 'utf8')).materiais || {}
+    : {};
+  const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir, triagem);
   const resumo = resumir(linhas);
 
   fs.writeFileSync(

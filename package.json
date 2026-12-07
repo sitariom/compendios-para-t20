@@ -72,7 +72,9 @@
     "vereditos": "node scripts/vereditos.js",
     "test:vereditos": "node --test scripts/test-vereditos.js",
     "extrair:tabelas": "node scripts/extrair-tabelas.js",
-    "test:tabelas": "node --test scripts/test-extrair-tabelas.js"
+    "test:tabelas": "node --test scripts/test-extrair-tabelas.js",
+    "triagem": "node scripts/triagem-tipos.js",
+    "test:triagem": "node --test scripts/test-triagem-tipos.js"
   },
   "repository": {
     "type": "git",

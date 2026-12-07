@@ -497,3 +497,33 @@ Conferido no pack: 13 tabelas geradas, 76 resultados, zero resultado órfão.
 de rolagem casando com o número de entradas. (2) Ferramenta de limpeza que varre diretório precisa
 ser confrontada com a fonte autoritativa (`module.json`), senão fica cega para metade da árvore.
 (3) `\b` dentro de template literal é backspace — regex montada como string tem de usar `\b`.
+
+## 2026-12-07 (9) — Triagem de marcador e a regra da macro
+
+**O que.** `scripts/triagem-tipos.js` varre as páginas e conta marcador estrutural por tipo
+(ator: `ND` + `Defesa` + `PV` na mesma página; item: `Preço`/`T$` + vocabulário de item). Zero
+marcador em N páginas vira prova de ausência no veredito. Junto com a regra da macro, os vereditos
+fecharam mais dez materiais: **88/182 completos** (eram 78) e pendências 104 → 94.
+
+| tipo | antes | agora |
+| --- | ---: | ---: |
+| Atores pendentes | 68 | **54** |
+| Itens pendentes | 96 | **82** |
+| Macros pendentes | 100 | **0** |
+
+**A regra da macro.** Macro é automação de Foundry: não existe macro impressa numa revista ou
+livro. Material sem macro autorada recebe `AUSENTE_NA_FONTE` com essa prova, em vez de ficar
+eternamente `PENDENTE` esperando um extrator que não pode existir. Quem tem macro autorada (15
+materiais) continua `CRIADO` — a regra só vale para ausência.
+
+**Triagem com número.** Quando há marcador, o material segue `PENDENTE`, mas agora com a medida:
+"7 página(s) com marcador — falta extrator de atores". É a diferença entre "não sei" e "sei que
+falta".
+
+**Evidência.** `test:vereditos` 9/9; `test:triagem` 3/3; `npm run triagem` + `npm run vereditos`
+regravam `catalogo/triagem.json` e `catalogo/vereditos.{json,md}`.
+
+**Learned.** (1) "Não criei" e "a fonte não tem" precisam de caminhos distintos no dado, senão a
+fila nunca fecha. (2) Ausência estrutural (macro) é veredito, não pendência. (3) Quando a ausência
+não é estrutural, o número de páginas com marcador é o que transforma `PENDENTE` em trabalho
+dimensionado.

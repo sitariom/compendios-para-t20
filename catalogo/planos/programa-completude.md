@@ -54,7 +54,7 @@ Um material só fecha quando os **cinco tipos** têm veredito explícito, com pr
 | Veredito | Significado | Prova exigida |
 |---|---|---|
 | `CRIADO` | artefato existe no pack | documento no pack por `_id` |
-| `AUSENTE_NA_FONTE` | a fonte não tem esse tipo | varredura do PDF + motivo no `digest-report.json` |
+| `AUSENTE_NA_FONTE` | a fonte não tem esse tipo | varredura do PDF + motivo no `digest-report.json`; ou triagem de marcador (`catalogo/triagem.json`); macros: ausência estrutural (não há macro impressa) |
 | `FORA_DE_ESCOPO` | existe, mas é de outro sistema | classificação de era com contagem de marcadores |
 
 E o material precisa de: `cobertura_pdf` medida, `auditoria_cega` concluída, `playwright_status` APROVADO (conteúdo novo) **ou** auditoria de fidelidade + leitura de compêndio (legado), e `Fonte:` no rodapé quando houver diário.
@@ -148,8 +148,8 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 | Métrica | Hoje (2026-12-07, `catalogo/vereditos.md`) | Meta F5 |
 |---|---:|---:|
-| Materiais no escopo com cinco vereditos | **78 de 182** | 182 |
-| Pendência por tipo (`PENDENTE`) | atores 68 · itens 96 · diários 3 · tabelas **83** · macros 100 | 0 |
+| Materiais no escopo com cinco vereditos | **88 de 182** | 182 |
+| Pendência por tipo (`PENDENTE`) | atores 54 · itens 82 · diários 3 · tabelas 83 · macros **0** | 0 |
 | Materiais `SEM_CONTEUDO_T20` sem parecer | **0** (67 com veredito `AUSENTE_NA_FONTE`) | 0 |
 | Artefatos novos (agente) | **1.877** | ~4.500 (estimativa a medir, não a prometer) |
 | Packs declarados × no disco | **298 × 298** | iguais |
