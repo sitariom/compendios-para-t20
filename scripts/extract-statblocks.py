@@ -33,7 +33,9 @@ try:
 except ImportError:  # pragma: no cover
     sys.exit('PyMuPDF ausente: pip install pymupdf')
 
-RE_DEFESA = re.compile(r'Defesa\s+\d+\s*,\s*Fort\s*[+-]?\d+', re.I)
+# 'For' aparece no lugar de 'Fort' em alguns livros (Bestiario do Folclore):
+# sem aceitar as duas formas, a ficha inteira do livro e ignorada.
+RE_DEFESA = re.compile(r'Defesa\s+\d+\s*,\s*(?:Fort|For)\s*[+-]?\d+', re.I)
 RE_PV = re.compile(r'(Pontos de Vida|PV)\s*:?\s*\d+', re.I)
 RE_ND = re.compile(r'\bND\s+[\d/]+', re.I)
 RE_ATRIBUTOS = re.compile(r'For\s*[+-]?\d+\s*,\s*Des\s*[+-]?\d+', re.I)
@@ -77,10 +79,13 @@ def sobrepoe(a, b):
 
 def nome_e_tipo(bloco_texto):
     """Devolve (nome, linha_de_tipo) a partir das linhas de um bloco."""
-    linhas = [limpa(l) for l in bloco_texto.split('\n') if limpa(l)]
+    linhas = [limpa(l) for l in bloco_texto.splitlines() if limpa(l)]
     for i, linha in enumerate(linhas):
         if RE_TIPO.match(linha) and i >= 1:
             nome = linhas[i - 1]
+            # "(ND 1/2)" é rótulo, não nome de criatura.
+            if re.match(r'^\(?\s*ND', nome, re.I):
+                continue
             if 3 <= len(nome) <= 70 and not RE_RUIDO.search(nome):
                 return nome, linha
     return None, None
@@ -94,24 +99,31 @@ def fichas_da_pagina(numero, pagina):
         if not RE_DEFESA.search(achatado_bloco):
             continue
         nome = tipo = None
-        bloco_nome = bloco
-        # O nome pode estar no MESMO bloco da Defesa (linhas acima) ou no bloco vizinho.
-        linhas = [limpa(l) for l in bloco['texto'].split('\n') if limpa(l)]
-        pos_defesa = next((k for k, l in enumerate(linhas) if RE_DEFESA.search(l)), None)
-        if pos_defesa is not None and pos_defesa >= 2:
-            candidato_nome, candidato_tipo = nome_e_tipo('\n'.join(linhas[:pos_defesa]))
-            if candidato_nome:
-                nome, tipo = candidato_nome, candidato_tipo
-        for j in range(i - 1, max(i - 9, -1), -1):
-            if nome:
-                break
-            vizinho = lista[j]
-            if sobrepoe(bloco, vizinho) < 0.3:
+        # Monta o prefixo da ficha com as linhas dos blocos vizinhos acima da Defesa:
+        # em alguns livros o nome, o "(ND x)" e a linha de tipo ficam em blocos
+        # separados, então olhar um único bloco perde a ficha.
+        prefixo = []
+        for j in range(max(i - 3, 0), i):
+            if sobrepoe(bloco, lista[j]) < 0.3:
                 continue
-            candidato_nome, candidato_tipo = nome_e_tipo(vizinho['texto'])
-            if candidato_nome:
-                nome, tipo = candidato_nome, candidato_tipo
-                bloco_nome = vizinho
+            prefixo.extend([limpa(l) for l in lista[j]['texto'].splitlines() if limpa(l)])
+        linhas = [limpa(l) for l in bloco['texto'].splitlines() if limpa(l)]
+        pos_defesa = next((k for k, l in enumerate(linhas) if RE_DEFESA.search(l)), None)
+        if pos_defesa is not None:
+            prefixo.extend(linhas[:pos_defesa])
+        for k, linha in enumerate(prefixo):
+            if not RE_TIPO.match(linha) or k == 0:
+                continue
+            # Volta sobre rótulos "(ND 1/2)" até achar o nome de verdade.
+            pos = k - 1
+            while pos >= 0 and re.match(r'[(]? *ND', prefixo[pos], re.I):
+                pos -= 1
+            if pos < 0:
+                continue
+            candidato = prefixo[pos]
+            if 3 <= len(candidato) <= 70 and not RE_RUIDO.search(candidato):
+                nome, tipo = candidato, linha
+                break
         if not nome:
             continue
 

@@ -304,3 +304,29 @@ acervo legado — o trabalho que falta é de *verificação*, não de criação.
 `ND` não está no fim do fluxo de texto: qualquer parser que "desça até o ND" herda o ND da ficha
 vizinha. (3) `ND 1/4` é dado, `p. 42` é folio: o título do diário deve aceitar o primeiro e
 rejeitar o segundo.
+
+## 2026-12-07 (2) — Auditoria de fidelidade em lote nas publicações com PDF
+
+**O que.** `scripts/audit-fichas-lote.js` cruzou as fichas recortadas dos PDFs com os atores que
+**já existem** no compêndio, publicação por publicação. Valor de referência lido do **pack por
+`_id`** (`system.attributes.pv/defesa/nd`), nunca por nome — 131 nomes de ator repetem entre
+publicações e casariam a ficha com o ator errado.
+
+**Cobertura.** 11 publicações, 523 fichas recortadas, 389 casadas por nome.
+
+| publicação | atores | fichas | casadas | PV | Defesa | ND | tudo |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GUIA-DE-NPCS | 99 | 47 | 43 | 91% | 100% | 88% | 91% |
+| DUELO-DE-DRAGOES | 191 | 167 | 117 | 91% | 58% | 91% | 51% |
+| GUERRA-ARTONIANA | 117 | 110 | 70 | 97% | 91% | 89% | 81% |
+| A-LIBERTACAO-DE-VALKARIA | 88 | 57 | 42 | 98% | 100% | 93% | 90% |
+| CORACAO-DE-RUBI | 65 | 59 | 49 | 100% | 100% | 92% | 92% |
+| DEUSES-DE-ARTON | 79 | 73 | 62 | 74% | 100% | 89% | 74% |
+| BESTIARIO-DO-FOLCLORE | 68 | 6 | 6 | 100% | 0% | 100% | 0% |
+| SO-AVENTURAS / FIM-DOS-TEMPOS 1-2 / LIVRO-DAS-BUSCAS | 215 | 4 | 0 | — | — | — | — |
+
+**Learned.** (1) `ND` fora do fluxo vertical e `For` no lugar de `Fort` (Folclore) são variantes de
+layout que derrubam o recorte inteiro do livro — a cobertura do extrator é medida, não presumida.
+(2) Em So Aventuras e Fim dos Tempos o PDF **não tem ficha**: NPC descrito em prosa, 0 recorte é o
+resultado correto, não falha. (3) Duelo de Dragões tem Defesa 58%: divergência sistemática a
+investigar (provável Defesa calculada, não impressa).
