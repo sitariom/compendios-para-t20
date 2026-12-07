@@ -375,3 +375,26 @@ real** por nome — é a prova de que pack → zip → instalação → tela nã
 **Learned.** O gate profundo não serve para o legado como está: ele cobra rodapé de fonte e token,
 não número de ficha. Para o legado, a prova tem de ser a auditoria de fidelidade + leitura de
 compêndio; para o conteúdo novo, o gate profundo continua valendo.
+
+## 2026-12-07 (5) — Duelo de Dragões reorganizado por edição da Revista Tormenta 20
+
+**O que.** Os 191 atores que estavam todos na pasta "Duelo de Dragões" do pack `Ameacas_T20` foram
+distribuídos por **20 packs `rt20-00N-ameacas`**, um por edição da Revista Tormenta 20 (materiais
+`RT20-001..020` criados no catálogo). **179 atores movidos; 12 ficaram** por não terem edição
+comprovada.
+
+**Como a edição é decidida.** `scripts/mapa-duelo-edicoes.py` procura o nome do ator nas páginas
+que trazem "Pontos de Vida" e exige que o **PV impresso bata com o PV do ator** (`forte`). Dragão
+reimpresso em várias edições fica na **primeira aparição** e guarda todas em
+`flags.compendios.edicoes_duelo`.
+
+**Pegadinha que custou uma rodada.** O livro imprime "Pontos De vIDa" em versalete: buscar a string
+literal `Pontos de Vida` descarta a página inteira e 18 atores ficaram sem edição na primeira
+passada — inclusive Trishantyr, que é da edição 11 (p. 27).
+
+**Conferido na tela** (`check-actor-sheet-online.js`): `rt20-011-ameacas` tem Trishantyr (PV 365,
+Defesa 34, ND 9) e `rt20-010-ameacas` tem Kallyagrai do Fogo Superior (PV 280, Defesa 31).
+
+**Dívidas que a reorganização expôs.** (1) **32 duplicatas idênticas** (mesmo nome + PV + Defesa) nos
+novos packs — o acervo tem o ator repetido. (2) O gate profundo segue REPROVADO por falta do rodapé
+"Fonte:" — não é falha da organização.
