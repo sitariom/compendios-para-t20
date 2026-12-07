@@ -439,6 +439,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0227-diarios",
+      "label": "Diários (DB-0227)",
+      "path": "packs/revistas/dragao-brasil/edicao-227/db-0227-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0228-ameacas",
       "label": "Ameaças (DB-0228)",
       "path": "packs/revistas/dragao-brasil/edicao-228/db-0228-ameacas",
@@ -457,6 +464,13 @@
       "label": "Consumíveis (DB-0228)",
       "path": "packs/revistas/dragao-brasil/edicao-228/db-0228-consumiveis",
       "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0228-diarios",
+      "label": "Diários (DB-0228)",
+      "path": "packs/revistas/dragao-brasil/edicao-228/db-0228-diarios",
+      "type": "JournalEntry",
       "system": "tormenta20"
     },
     {
@@ -1839,6 +1853,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "rt20-025-diarios",
+      "label": "Diários (RT20-025)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "rt20-025-tabelas",
       "label": "Tabelas (RT20-025)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-25/rt20-025-tabelas",
@@ -2539,7 +2560,8 @@
           "name": "Edição 227",
           "sorting": "m",
           "packs": [
-            "db-0227-ameacas"
+            "db-0227-ameacas",
+            "db-0227-diarios"
           ]
         },
         {
@@ -2549,6 +2571,7 @@
             "db-0228-ameacas",
             "db-0228-armas",
             "db-0228-consumiveis",
+            "db-0228-diarios",
             "db-0228-equipamentos",
             "db-0228-magias",
             "db-0228-poderes",
@@ -2951,6 +2974,14 @@
           ]
         },
         {
+          "name": "Edição 25",
+          "sorting": "m",
+          "packs": [
+            "rt20-025-diarios",
+            "rt20-025-tabelas"
+          ]
+        },
+        {
           "name": "Edição 3",
           "sorting": "m",
           "packs": [
@@ -2997,13 +3028,6 @@
           "sorting": "m",
           "packs": [
             "rt20-009-diarios"
-          ]
-        },
-        {
-          "name": "Edição 25",
-          "sorting": "m",
-          "packs": [
-            "rt20-025-tabelas"
           ]
         }
       ]

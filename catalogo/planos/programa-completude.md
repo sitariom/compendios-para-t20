@@ -148,8 +148,8 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 | Métrica | Hoje (2026-12-07, `catalogo/vereditos.md`) | Meta F5 |
 |---|---:|---:|
-| Materiais no escopo com cinco vereditos | **91 de 182** | 182 |
-| Pendência por tipo (`PENDENTE`) | atores 54 · itens 82 · diários 3 · tabelas **58** · macros 0 | 0 |
+| Materiais no escopo com cinco vereditos | **93 de 182** | 182 |
+| Pendência por tipo (`PENDENTE`) | atores 54 · itens 82 · diários **0** · tabelas 58 · macros 0 | 0 |
 | Materiais `SEM_CONTEUDO_T20` sem parecer | **0** (67 com veredito `AUSENTE_NA_FONTE`) | 0 |
 | Artefatos novos (agente) | **1.877** | ~4.500 (estimativa a medir, não a prometer) |
 | Packs declarados × no disco | **298 × 298** | iguais |

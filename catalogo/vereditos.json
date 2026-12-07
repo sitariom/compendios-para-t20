@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-07T21:58:05.597Z",
+ "gerado_em": "2026-12-07T22:01:10.171Z",
  "resumo": {
   "materiais": 182,
-  "completos": 91,
-  "pendentes": 91,
+  "completos": 93,
+  "pendentes": 89,
   "porTipo": {
    "atores": {
     "CRIADO": 47,
@@ -18,10 +18,10 @@
     "PENDENTE": 82
    },
    "diarios": {
-    "CRIADO": 112,
+    "CRIADO": 115,
     "AUSENTE_NA_FONTE": 63,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 3
+    "PENDENTE": 0
    },
    "tabelas": {
     "CRIADO": 32,
@@ -3885,7 +3885,7 @@
    "edicao": 227,
    "status": "PUBLICADO",
    "sistema_era": "T20",
-   "digesto": false,
+   "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
@@ -3893,22 +3893,22 @@
     },
     "itens": {
      "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "prova": "3 página(s) com marcador — falta extrator de itens"
     },
     "diarios": {
-     "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "prova": "1 página(s) com marcador — falta extrator de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0228",
@@ -3917,7 +3917,7 @@
    "edicao": 228,
    "status": "PUBLICADO",
    "sistema_era": "T20",
-   "digesto": false,
+   "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
@@ -3928,8 +3928,8 @@
      "prova": "19 documento(s) no pack"
     },
     "diarios": {
-     "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "CRIADO",
@@ -3940,7 +3940,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0229",
@@ -4877,7 +4877,7 @@
    "edicao": 25,
    "status": "PUBLICADO",
    "sistema_era": "T20",
-   "digesto": false,
+   "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
@@ -4888,8 +4888,8 @@
      "prova": "triagem: 0 de 31 página(s) com marcador de itens"
     },
     "diarios": {
-     "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "CRIADO",
@@ -4900,7 +4900,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-026",

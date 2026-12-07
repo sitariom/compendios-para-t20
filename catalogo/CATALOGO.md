@@ -1,9 +1,9 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-07T21:47:14.398Z`
+> Atualizado em: `2026-12-07T22:00:24.745Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 7478 (**1877** processados pelo agente em compêndios hierárquicos; **5601** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 7504 (**1903** processados pelo agente em compêndios hierárquicos; **5601** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 20
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
@@ -68,8 +68,8 @@
 | `DB-0224` | Dragão Brasil #224 | Dragão Brasil → Edição 224 | 0 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `SEM_CONTEUDO_T20` |
 | `DB-0225` | Dragão Brasil #225 | Dragão Brasil → Edição 225 | 0 | 0 | 0 | 14 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0226` | Dragão Brasil #226 | Dragão Brasil → Edição 226 | 3 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0227` | Dragão Brasil #227 | Dragão Brasil → Edição 227 | 5 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0228` | Dragão Brasil #228 | Dragão Brasil → Edição 228 | 4 | 19 | 1 | 0 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0227` | Dragão Brasil #227 | Dragão Brasil → Edição 227 | 5 | 0 | 0 | 13 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0228` | Dragão Brasil #228 | Dragão Brasil → Edição 228 | 4 | 19 | 1 | 10 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0229` | Dragão Brasil #229 | Dragão Brasil → Edição 229 | 4 | 13 | 0 | 2 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0230` | Dragão Brasil #230 | Dragão Brasil → Edição 230 | 14 | 9 | 0 | 2 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0231` | Dragão Brasil #231 | Dragão Brasil → Edição 231 | 10 | 18 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -126,7 +126,7 @@
 | `RT20-022` | Fúlgor dos Deuses — Edição 22 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 22 | 5 | 1 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-023` | Fúlgor dos Deuses — Edição 23 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 23 | 8 | 0 | 0 | 1 | 2 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-024` | Fúlgor dos Deuses — Edição 24 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 24 | 9 | 6 | 0 | 1 | 4 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 7 | 0 | 0 | 0 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 7 | 0 | 0 | 3 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-026` | Fúlgor dos Deuses — Edição 26: Forja da Vingança | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 26 | 6 | 17 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-027` | Fúlgor dos Deuses — Edição 27: Dia e Noite | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 27 | 6 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-028` | Fúlgor dos Deuses — Edição 28: Aço e Arcano | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 28 | 3 | 6 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |

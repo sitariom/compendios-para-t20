@@ -543,3 +543,17 @@ prova persistente. Conferido: duas execuções seguidas produzem assinatura idê
 **Learned.** (1) Etapa de prova não pode depender do estado que ela mesma produz — senão o
 resultado oscila e o número deixa de ser confiável. (2) Triagem de tabela mede "manda rolar dado",
 não "tem tabela": é o denominador honesto para saber quantas páginas ainda exigem extrator.
+
+## 2026-12-07 (11) — Diários fechados: 0 pendências
+
+**O que.** DB #227 (13 diários), DB #228 (10) e RT20 #25 (3) estavam `PUBLICADO` sem pack de
+diários: o conteúdo foi autorado por `inject-*`, que cria ator/item/tabela/macro mas não diário.
+O `digest-runner` gerou os 26 diários verbatim, com gate de era (93 e 67 páginas T20 reconhecidas).
+`catalogo:init`: 250 materiais / 7.504 artefatos.
+
+**Estado dos vereditos.** 93/182 materiais com os cinco tipos resolvidos; **diários: 0 pendentes**
+(115 criados). Restam atores 54, itens 82 e tabelas 58 — todos com marcador medido pela triagem.
+
+**Learned.** Material `PUBLICADO` por injeção manual não tem digesto, então o diário fica de fora
+sem ninguém notar: o veredito por tipo pegou o buraco que o status agregado escondia. `packs/` =
+`module.json` = 310.

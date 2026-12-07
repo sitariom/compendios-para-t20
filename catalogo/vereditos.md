@@ -1,12 +1,12 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **91** · ainda com pendência: **91**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **93** · ainda com pendência: **89**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 47 | 77 | 4 | 54 |
 | Itens | 19 | 77 | 4 | 82 |
-| Diários | 112 | 63 | 4 | 3 |
+| Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 32 | 88 | 4 | 58 |
 | Macros | 15 | 163 | 4 | 0 |
 
@@ -64,8 +64,7 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **91** · ainda c
 | `DB-0223` | Dragão Brasil | 223 | 3 | atores, itens, tabelas |
 | `DB-0225` | Dragão Brasil | 225 | 3 | atores, itens, tabelas |
 | `DB-0226` | Dragão Brasil | 226 | 2 | itens, tabelas |
-| `DB-0227` | Dragão Brasil | 227 | 3 | itens, diarios, tabelas |
-| `DB-0228` | Dragão Brasil | 228 | 1 | diarios |
+| `DB-0227` | Dragão Brasil | 227 | 2 | itens, tabelas |
 | `RT20-001` | Revista Tormenta 20 | 1 | 1 | itens |
 | `RT20-002` | Revista Tormenta 20 | 2 | 2 | itens, tabelas |
 | `RT20-003` | Revista Tormenta 20 | 3 | 1 | itens |
@@ -86,7 +85,6 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **91** · ainda c
 | `RT20-019` | Revista Tormenta 20 | 19 | 2 | itens, tabelas |
 | `RT20-020` | Revista Tormenta 20 | 20 | 2 | itens, tabelas |
 | `RT20-023` | Revista Tormenta 20 | 23 | 1 | itens |
-| `RT20-025` | Revista Tormenta 20 | 25 | 1 | diarios |
 | `PUB-A-LIBERTACAO-DE-VALKARIA` | Tormenta 20 — Livros & Aventuras | — | 3 | atores, itens, tabelas |
 | `PUB-AMEACAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 2 | atores, itens |
 | `PUB-ATLAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | itens |
