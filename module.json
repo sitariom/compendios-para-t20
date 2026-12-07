@@ -1718,6 +1718,356 @@
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-tabelas",
       "type": "RollTable",
       "system": "tormenta20"
+    },
+    {
+      "name": "legado-a-libertacao-de-valkaria-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — A Libertação de Valkária)",
+      "path": "packs/legado/legado-a-libertacao-de-valkaria/legado-a-libertacao-de-valkaria-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-adaptado-para-t20-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Adaptado para T20)",
+      "path": "packs/legado/legado-adaptado-para-t20/legado-adaptado-para-t20-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-ameacas-de-arton-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Ameaças de Arton)",
+      "path": "packs/legado/legado-ameacas-de-arton/legado-ameacas-de-arton-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-animais-itens",
+      "label": "Itens & Poderes (Legado Manual — Animais)",
+      "path": "packs/legado/legado-animais/legado-animais-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-armadilhas-itens",
+      "label": "Itens & Poderes (Legado Manual — Armadilhas)",
+      "path": "packs/legado/legado-armadilhas/legado-armadilhas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-armas-itens",
+      "label": "Itens & Poderes (Legado Manual — Armas)",
+      "path": "packs/legado/legado-armas/legado-armas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-artefatos-itens",
+      "label": "Itens & Poderes (Legado Manual — Artefatos)",
+      "path": "packs/legado/legado-artefatos/legado-artefatos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-bestiario-de-ghanor-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Bestiário de Ghanor)",
+      "path": "packs/legado/legado-bestiario-de-ghanor/legado-bestiario-de-ghanor-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-bestiario-do-folclore-brasileiro-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Bestiário do Folclore Brasileiro)",
+      "path": "packs/legado/legado-bestiario-do-folclore-brasileiro/legado-bestiario-do-folclore-brasileiro-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-classe-itens",
+      "label": "Itens & Poderes (Legado Manual — Classe)",
+      "path": "packs/legado/legado-classe/legado-classe-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-comodo-itens",
+      "label": "Itens & Poderes (Legado Manual — Comodo)",
+      "path": "packs/legado/legado-comodo/legado-comodo-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-complicacoes-itens",
+      "label": "Itens & Poderes (Legado Manual — Complicações)",
+      "path": "packs/legado/legado-complicacoes/legado-complicacoes-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-complicacoes-idade-itens",
+      "label": "Itens & Poderes (Legado Manual — Complicações idade)",
+      "path": "packs/legado/legado-complicacoes-idade/legado-complicacoes-idade-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-consumivel-itens",
+      "label": "Itens & Poderes (Legado Manual — Consumível)",
+      "path": "packs/legado/legado-consumivel/legado-consumivel-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-coracao-de-rubi-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Coração de Rubi)",
+      "path": "packs/legado/legado-coracao-de-rubi/legado-coracao-de-rubi-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-deuses-de-arton-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Deuses de Arton)",
+      "path": "packs/legado/legado-deuses-de-arton/legado-deuses-de-arton-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-doencas-itens",
+      "label": "Itens & Poderes (Legado Manual — Doenças)",
+      "path": "packs/legado/legado-doencas/legado-doencas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-dragao-brasil-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Dragão Brasil)",
+      "path": "packs/legado/legado-dragao-brasil/legado-dragao-brasil-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-duelo-de-dragoes-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Duelo de Dragões)",
+      "path": "packs/legado/legado-duelo-de-dragoes/legado-duelo-de-dragoes-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-equipamento-de-aventura-itens",
+      "label": "Itens & Poderes (Legado Manual — Equipamento de Aventura)",
+      "path": "packs/legado/legado-equipamento-de-aventura/legado-equipamento-de-aventura-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-equipamentos-itens",
+      "label": "Itens & Poderes (Legado Manual — Equipamentos)",
+      "path": "packs/legado/legado-equipamentos/legado-equipamentos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-esoterico-itens",
+      "label": "Itens & Poderes (Legado Manual — Esotérico)",
+      "path": "packs/legado/legado-esoterico/legado-esoterico-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-familiares-itens",
+      "label": "Itens & Poderes (Legado Manual — Familiares)",
+      "path": "packs/legado/legado-familiares/legado-familiares-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fenomenos-rubros-itens",
+      "label": "Itens & Poderes (Legado Manual — Fenômenos Rubros)",
+      "path": "packs/legado/legado-fenomenos-rubros/legado-fenomenos-rubros-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fim-dos-tempos-arco-1-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Fim dos Tempos Arco 1)",
+      "path": "packs/legado/legado-fim-dos-tempos-arco-1/legado-fim-dos-tempos-arco-1-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fim-dos-tempos-arco-2-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Fim dos Tempos Arco 2)",
+      "path": "packs/legado/legado-fim-dos-tempos-arco-2/legado-fim-dos-tempos-arco-2-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fundamentalistas-itens",
+      "label": "Itens & Poderes (Legado Manual — Fundamentalistas)",
+      "path": "packs/legado/legado-fundamentalistas/legado-fundamentalistas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-guerra-artoniana-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Guerra Artoniana)",
+      "path": "packs/legado/legado-guerra-artoniana/legado-guerra-artoniana-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-guia-de-npcs-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Guia de NPCS)",
+      "path": "packs/legado/legado-guia-de-npcs/legado-guia-de-npcs-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-indumentarias-itens",
+      "label": "Itens & Poderes (Legado Manual — Indumentárias)",
+      "path": "packs/legado/legado-indumentarias/legado-indumentarias-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-itens-ghanor-itens",
+      "label": "Itens & Poderes (Legado Manual — Itens Ghanor)",
+      "path": "packs/legado/legado-itens-ghanor/legado-itens-ghanor-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-itens-magicos-itens",
+      "label": "Itens & Poderes (Legado Manual — Itens  Mágicos)",
+      "path": "packs/legado/legado-itens-magicos/legado-itens-magicos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-itens-superiores-itens",
+      "label": "Itens & Poderes (Legado Manual — Itens Superiores)",
+      "path": "packs/legado/legado-itens-superiores/legado-itens-superiores-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-livro-base-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Livro Base)",
+      "path": "packs/legado/legado-livro-base/legado-livro-base-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-magias-itens",
+      "label": "Itens & Poderes (Legado Manual — Magias)",
+      "path": "packs/legado/legado-magias/legado-magias-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-maldicoes-itens",
+      "label": "Itens & Poderes (Legado Manual — Maldições)",
+      "path": "packs/legado/legado-maldicoes/legado-maldicoes-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-materiais-especiais-itens",
+      "label": "Itens & Poderes (Legado Manual — Materiais Especiais)",
+      "path": "packs/legado/legado-materiais-especiais/legado-materiais-especiais-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-meus-personagens-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Meus Personagens)",
+      "path": "packs/legado/legado-meus-personagens/legado-meus-personagens-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-mobilia-itens",
+      "label": "Itens & Poderes (Legado Manual — Mobilia)",
+      "path": "packs/legado/legado-mobilia/legado-mobilia-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-npcs-de-outras-racas-itens",
+      "label": "Itens & Poderes (Legado Manual — NPCs de Outras Raças)",
+      "path": "packs/legado/legado-npcs-de-outras-racas/legado-npcs-de-outras-racas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-o-livro-das-buscas-ghanor-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — O Livro das Buscas Ghanor)",
+      "path": "packs/legado/legado-o-livro-das-buscas-ghanor/legado-o-livro-das-buscas-ghanor-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-parceiros-itens",
+      "label": "Itens & Poderes (Legado Manual — Parceiros)",
+      "path": "packs/legado/legado-parceiros/legado-parceiros-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-perigos-complexos-itens",
+      "label": "Itens & Poderes (Legado Manual — Perigos complexos)",
+      "path": "packs/legado/legado-perigos-complexos/legado-perigos-complexos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-poderes-itens",
+      "label": "Itens & Poderes (Legado Manual — Poderes)",
+      "path": "packs/legado/legado-poderes/legado-poderes-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-poderes-ameacas-itens",
+      "label": "Itens & Poderes (Legado Manual — Poderes ameaças)",
+      "path": "packs/legado/legado-poderes-ameacas/legado-poderes-ameacas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-poderes-idade-itens",
+      "label": "Itens & Poderes (Legado Manual — Poderes idade)",
+      "path": "packs/legado/legado-poderes-idade/legado-poderes-idade-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-racas-itens",
+      "label": "Itens & Poderes (Legado Manual — Raças)",
+      "path": "packs/legado/legado-racas/legado-racas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-so-aventuras-t20-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Só Aventuras T20)",
+      "path": "packs/legado/legado-so-aventuras-t20/legado-so-aventuras-t20-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-tesouro-itens",
+      "label": "Itens & Poderes (Legado Manual — Tesouro)",
+      "path": "packs/legado/legado-tesouro/legado-tesouro-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-truques-mercenarios-itens",
+      "label": "Itens & Poderes (Legado Manual — Truques Mercenários)",
+      "path": "packs/legado/legado-truques-mercenarios/legado-truques-mercenarios-itens",
+      "type": "Item",
+      "system": "tormenta20"
     }
   ],
   "url": "https://github.com/sitariom/compendios-para-t20",

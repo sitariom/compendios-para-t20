@@ -398,3 +398,35 @@ Defesa 34, ND 9) e `rt20-010-ameacas` tem Kallyagrai do Fogo Superior (PV 280, D
 **Dívidas que a reorganização expôs.** (1) **32 duplicatas idênticas** (mesmo nome + PV + Defesa) nos
 novos packs — o acervo tem o ator repetido. (2) O gate profundo segue REPROVADO por falta do rodapé
 "Fonte:" — não é falha da organização.
+
+## 2026-12-07 (6) — Restauração de contexto e programa de completude
+
+**O que.** Restauração completa (Engram L1, Hindsight L2, catálogo, git, disco) e consolidação do
+plano de direção em `catalogo/planos/programa-completude.md`. Estado medido: 250 materiais,
+7.466 artefatos, 195 publicações T20; `module.json` declara 243 packs e o disco tem 267.
+
+**Achados que mudam o diagnóstico.**
+1. A reorganização do legado em packs por publicação (`packs/legado/`) ficou **incompleta e não
+   commitada**: 28 dos 50 packs, 2.082 dos 4.559 documentos, 4 packs ilegíveis e **zero** registros
+   no `module.json`. `Ameacas_T20`/`Itens_T20` seguem intactos — a operação copiou, não moveu.
+2. **RT20 #1–#4 e #15 não são `SEM_CONTEUDO_T20`**: o PDF assina `Defesa` (8×) e `Pontos de Vida`
+   (8×), zero `CA`/`Teste de Resistência`/`3D&T`. O `digest-runner` aplicou a régua de *revista de
+   sistema misturado* (Dragão Brasil) a uma série que é Tormenta 20 por definição do catálogo e
+   rejeitou 25–26 capítulos por edição.
+3. **45 das 55 revistas Dragão Brasil publicadas só têm diários**; as #210–#233 foram autoradas à
+   mão. O gargalo do programa não é catalogar, é **autorar item/tabela/macro** — não existe
+   extrator para esses três tipos, só 41 `inject-*` por material.
+
+**Decisões do dono.** (D1) legado é **base híbrida**: auditar e completar, não re-adaptar nem
+depreciar. (D2) escopo = **T20 + compatíveis** (195 publicações); os ~3.269 PDFs restantes ficam
+registrados como fora de escopo. (D3) **concluir e registrar** a migração do legado.
+
+**Onde.** `catalogo/planos/programa-completude.md` (ondas F0–F5, definição de completo por tipo,
+guardas, métricas, próximas cinco ações).
+
+**Learned.** (1) Status agregado mente sobre completude: `PUBLICADO` pode significar "só diário".
+A unidade de medida tem de ser o **tipo de artefato por material**, com veredito e prova.
+(2) Antes de qualquer nova onda, a árvore precisa fechar (`packs/` = `module.json`): publicar com
+28 packs ilegíveis e invisíveis ao módulo repete o incidente de churn da v2.7.15.
+(3) Régua de era é por **série + capítulo**, não só capítulo: generalizar a regra da Dragão Brasil
+para toda revista custou 5 edições da RT20 sem diário.
