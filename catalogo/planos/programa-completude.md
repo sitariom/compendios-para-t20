@@ -87,7 +87,7 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 ## 5. Ondas
 
-### F0 — Estabilizar a árvore (bloqueia tudo)
+### F0 — Estabilizar a árvore (bloqueia tudo) — ✅ concluída em 2026-12-07 (commit `ec8c6ba`)
 1. `node scripts/dedupe-organizar-legado.js --apply` idempotente: completar os 50 packs, provar 4.559 documentos, corrigir os 4 packs ilegíveis.
 2. Registrar os 50 packs no `module.json`; alinhar `packs/` (267) com o declarado (243 + 50).
 3. Baseline verde: `npm run audit`, `validate:conformance`, `test:biography`, `openspec validate --specs --strict`.
@@ -130,6 +130,10 @@ registrar → extrair → digerir → autorar → validar → publicar
 
 ## 6. Guardas (aprendidas nas sessões anteriores)
 
+- **Nunca** mover documento de pack sem levar os **subdocumentos embutidos**: o LevelDB guarda
+  `!actors.items!<id>.<sub>`, `!actors.items.effects!<id>.<sub>.<sub>` e `!items.effects!<id>.<sub>`
+  em chaves próprias. Mover só o principal deixou 1.818 órfãos na reorganização do Duelo e 28.965
+  na primeira migração do legado. `scripts/limpar-subdocumentos-orfaos.js` audita e limpa.
 - **Nunca** `git ls-files --others packs/ | xargs rm -f` antes do commit: apagou `MANIFEST` referenciados pelo `CURRENT` e deixou 207 packs ilegíveis (v2.7.15).
 - **Nunca** casar ficha por nome: 131 nomes de ator repetem entre publicações; valor de referência só por `_id` do pack.
 - **Nunca** `Defesa` como marcador exclusivo de T20 — Tormenta RPG também usa. Prova forte é mana.
