@@ -643,6 +643,19 @@ async function runSmokeValidation(page, contextInfo) {
   const localPacksCount = Array.isArray(localMod?.packs) ? localMod.packs.length : null;
   const packSyncMatch = localPacksCount === null || runtime.packsCount === localPacksCount;
 
+  // Compêndio travado recusa escrita por design; o smoke sonda e a recusa não é defeito de conteúdo
+  // (mesma separação do gate profundo). Sem separar, o smoke reprovava por artefato do próprio teste.
+  const textoDoErro = (e) => (typeof e === 'string' ? e : e?.text || e?.url || '');
+  const ehTravaDePack = (e) => /locked compendium/i.test(textoDoErro(e));
+  const separarErros = (lista) => ({
+    relevantes: lista.filter((e) => !ehTravaDePack(e)),
+    avisos: lista.filter((e) => ehTravaDePack(e))
+  });
+  const consoleSepSmoke = separarErros(consoleErrors);
+  const pageSepSmoke = separarErros(pageErrors);
+  const uiSepSmoke = separarErros(uiErrors);
+  const avisosAcesso = [...consoleSepSmoke.avisos, ...pageSepSmoke.avisos, ...uiSepSmoke.avisos];
+
   const report = {
     modo: 'SMOKE',
     executado_em: new Date().toISOString(),
@@ -659,7 +672,7 @@ async function runSmokeValidation(page, contextInfo) {
     ui_errors: uiErrors,
     avisos_acesso: avisosAcesso,
     screenshot: shotPath,
-    status: (consoleErrors.length === 0 && pageErrors.length === 0 && networkErrors.length === 0 && uiErrors.length === 0 && (!sampleDocCheck || sampleDocCheck.ok))
+    status: (consoleSepSmoke.relevantes.length === 0 && pageSepSmoke.relevantes.length === 0 && networkErrors.length === 0 && uiSepSmoke.relevantes.length === 0 && (!sampleDocCheck || sampleDocCheck.ok))
       ? 'APROVADO'
       : 'REPROVADO'
   };

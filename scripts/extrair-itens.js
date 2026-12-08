@@ -68,6 +68,13 @@ function valorDePreco(texto) {
   return m ? Number(m[1].replace(/\./g, '')) : null;
 }
 
+function extrairPenalidade(texto) {
+  const m = String(texto || '').match(/[-–−]?\s*(\d+)/);
+  if (!m) return 0;
+  const sinal = /[-–−]/.test(String(texto)) ? -1 : 1;
+  return sinal * Number(m[1]);
+}
+
 function valorDeDano(texto) {
   const m = String(texto || '').match(/(\d+)\s*d\s*(\d+)/i);
   return m ? `${m[1]}d${m[2]}` : null;
@@ -139,6 +146,7 @@ function itensDePagina(pagina) {
       tipoDano: (porColuna.tipo || '').trim() || null,
       espacos: (porColuna.espacos || '').trim() || null,
       protecao,
+      penalidade: extrairPenalidade(porColuna.penalidade),
       tipo: dano ? 'arma' : 'equipamento'
     });
   }
