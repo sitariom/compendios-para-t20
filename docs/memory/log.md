@@ -1074,3 +1074,36 @@ tabelas 10** · diários e macros zero. Atores `CRIADO` **73** (eram 47). Suíte
 página seguinte ao recorte; (2) `habilidades_impressas` precisa virar item/efeito com contrato (é o
 que separa "ator com números" de "ator jogável"); (3) itens pendentes: separar tabela de prosa com o
 mesmo método da varredura de tabelas.
+
+## 2026-12-08 (36) — varredura de itens: 51 materiais com ausência provada, completos 101 → 126
+
+**O que.** `scripts/varrer-itens.js` (`npm run varrer:itens`) fecha o buraco que separava "não criei"
+de "a fonte não tem" para **itens**. Ele lê **todas** as páginas de cada material pendente e
+classifica a página pelo que a diagramação imprime — `FICHA` (preço com valor + `Dano`/`Proteção`/
+`Defesa`), `ITEM_SIMPLES` (preço + `Peso`), `TABELA_PRECOS` (≥3 valores em TO/T$), e ignora preço em
+prosa. Só o material cujas páginas foram lidas por inteiro e que não tem **nenhuma** linha de preço de
+item recebe `AUSENTE_NA_FONTE`, e essa regra mora em `vereditos.js`, não no relatório.
+
+**Resultado no acervo.** 77 materiais varridos: **26 com item na fonte** (264 páginas com sinal — 240
+`TABELA_PRECOS`, 24 `FICHA`) e **51 sem item**. Itens pendentes **77 → 26**; completos **101 → 126**;
+pendentes totais **81 → 56** (atores 31, itens 26, tabelas 10).
+
+**A calibração que importa.** O detector foi validado contra uma caixa de item real: DB-0114 p. 49,
+"O Sabre de Luz" (`Arma Exótica de Uma Mão • Preço 3.000 TO` + `• Dano 2d6 … Peso 0,5kg`). A primeira
+versão **não** a encontrava porque exigia preço e dano na **mesma linha** — e a diagramação quebra a
+caixa em duas. A janela de duas linhas em volta do preço corrigiu, e a varredura de DB-0114 inteiro
+(que já tinha item) também confirma: `TEM_ITEM`, p. 49 `FICHA`. Corroboração independente da ausência:
+entre os 51 `SEM_ITEM`, **zero** páginas têm qualquer linha `Peso <num>` — não há sequer bloco de
+equipamento sem preço.
+
+**Prova que não basta sozinha.** O marcador da triagem (`Preço` + `Arma|Item`) casa com prosa ("cobrar
+um preço elevado") e foi exatamente isso que manteve 77 materiais em `PENDENTE` sem prova. Preço em
+prosa é registrado e **não** conta como item: `PRECO_EM_PROSA` fica fora dos achados por decisão
+explícita, com teste.
+
+**Gates.** Suíte **130 → 141** (`test:varrer-itens` 7/7, +4 casos em `test:vereditos`), `test:packs`
+4/4, `npm run audit` inalterado (nenhum pack tocado por esta varredura).
+
+**Aberto.** Os 26 `TEM_ITEM` precisam do extrator de item em caixa, que depende de **coordenadas**
+(`extract-geometria.py`): no texto de layout o título do box fica a ~2.500 caracteres do bloco de
+atributos, então a associação nome↔ficha só sai por faixa vertical/coluna, não por proximidade.

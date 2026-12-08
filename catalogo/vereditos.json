@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T04:18:36.684Z",
+ "gerado_em": "2026-12-08T04:47:49.162Z",
  "resumo": {
   "materiais": 182,
-  "completos": 101,
-  "pendentes": 81,
+  "completos": 126,
+  "pendentes": 56,
   "porTipo": {
    "atores": {
     "CRIADO": 73,
@@ -13,9 +13,9 @@
    },
    "itens": {
     "CRIADO": 24,
-    "AUSENTE_NA_FONTE": 77,
+    "AUSENTE_NA_FONTE": 128,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 77
+    "PENDENTE": 26
    },
    "diarios": {
     "CRIADO": 115,
@@ -52,8 +52,8 @@
      "prova": "59 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 122 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -68,7 +68,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
@@ -84,8 +84,8 @@
      "prova": "2 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 99 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -100,7 +100,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-GHANOR-RPG",
@@ -1652,8 +1652,8 @@
      "prova": "2 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -1668,7 +1668,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0158",
@@ -2164,8 +2164,8 @@
      "prova": "4 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2180,7 +2180,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0174",
@@ -2228,8 +2228,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2244,7 +2244,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0176",
@@ -2356,8 +2356,8 @@
      "prova": "7 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 52 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2372,7 +2372,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0180",
@@ -2388,8 +2388,8 @@
      "prova": "7 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 51 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2404,7 +2404,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0181",
@@ -2452,8 +2452,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 132 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2468,7 +2468,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0183",
@@ -2548,8 +2548,8 @@
      "prova": "3 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 148 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2564,7 +2564,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0186",
@@ -2612,8 +2612,8 @@
      "prova": "4 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 134 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2628,7 +2628,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0188",
@@ -2900,8 +2900,8 @@
      "prova": "4 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "6 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 126 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2916,7 +2916,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0197",
@@ -2964,8 +2964,8 @@
      "prova": "7 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 120 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2980,7 +2980,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0199",
@@ -2996,8 +2996,8 @@
      "prova": "7 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 128 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3012,7 +3012,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0200",
@@ -3060,8 +3060,8 @@
      "prova": "5 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 123 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3076,7 +3076,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0202",
@@ -3092,8 +3092,8 @@
      "prova": "1 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 147 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3108,7 +3108,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0203",
@@ -3156,8 +3156,8 @@
      "prova": "2 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3172,7 +3172,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0205",
@@ -3188,8 +3188,8 @@
      "prova": "8 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 147 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3204,7 +3204,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0206",
@@ -3220,8 +3220,8 @@
      "prova": "3 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 133 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3236,7 +3236,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0207",
@@ -3252,8 +3252,8 @@
      "prova": "10 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 127 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3268,7 +3268,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0208",
@@ -3284,8 +3284,8 @@
      "prova": "2 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 145 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3300,7 +3300,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0209",
@@ -3316,8 +3316,8 @@
      "prova": "3 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 135 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3332,7 +3332,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0210",
@@ -3348,8 +3348,8 @@
      "prova": "2 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 141 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3364,7 +3364,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0211",
@@ -3412,8 +3412,8 @@
      "prova": "3 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 137 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3428,7 +3428,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0213",
@@ -3444,8 +3444,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3460,7 +3460,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0214",
@@ -3476,8 +3476,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 117 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3492,7 +3492,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0215",
@@ -3508,8 +3508,8 @@
      "prova": "2 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3524,7 +3524,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0216",
@@ -3572,8 +3572,8 @@
      "prova": "1 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "4 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3588,7 +3588,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0218",
@@ -3604,8 +3604,8 @@
      "prova": "1 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 129 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3620,7 +3620,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0219",
@@ -3668,8 +3668,8 @@
      "prova": "3 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 116 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3684,7 +3684,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0221",
@@ -3700,8 +3700,8 @@
      "prova": "2 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 117 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3716,7 +3716,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0222",
@@ -3732,8 +3732,8 @@
      "prova": "1 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 117 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3748,7 +3748,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0223",
@@ -3764,8 +3764,8 @@
      "prova": "2 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 129 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3780,7 +3780,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0224",
@@ -3828,8 +3828,8 @@
      "prova": "3 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 125 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3844,7 +3844,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0226",
@@ -3860,8 +3860,8 @@
      "prova": "3 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 127 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3876,7 +3876,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0227",
@@ -4148,8 +4148,8 @@
      "prova": "9 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 24 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4164,7 +4164,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-003",
@@ -4180,8 +4180,8 @@
      "prova": "8 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 25 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4196,7 +4196,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-004",
@@ -4276,8 +4276,8 @@
      "prova": "15 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4292,7 +4292,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-007",
@@ -4308,8 +4308,8 @@
      "prova": "9 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 31 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4324,7 +4324,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-008",
@@ -4372,8 +4372,8 @@
      "prova": "7 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "6 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 34 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4388,7 +4388,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-010",
@@ -4404,8 +4404,8 @@
      "prova": "14 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 30 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4420,7 +4420,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-011",
@@ -4468,8 +4468,8 @@
      "prova": "5 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 24 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4484,7 +4484,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-013",
@@ -4532,8 +4532,8 @@
      "prova": "10 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4548,7 +4548,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-015",
@@ -4564,8 +4564,8 @@
      "prova": "10 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4580,7 +4580,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-016",
@@ -4628,8 +4628,8 @@
      "prova": "10 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 32 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4644,7 +4644,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-018",
@@ -4692,8 +4692,8 @@
      "prova": "9 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4708,7 +4708,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-020",
@@ -4724,8 +4724,8 @@
      "prova": "4 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 34 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4740,7 +4740,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-021",
@@ -4820,8 +4820,8 @@
      "prova": "8 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 35 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4836,7 +4836,7 @@
      "prova": "1 documento(s) no pack"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-024",
@@ -5268,8 +5268,8 @@
      "prova": "36 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "17 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 190 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5284,7 +5284,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-COLECAO-ARTON-ENCARTES",
@@ -5492,8 +5492,8 @@
      "prova": "3 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 229 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5508,7 +5508,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-FIM-DOS-TEMPOS-2",
@@ -5556,8 +5556,8 @@
      "prova": "6 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 128 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5572,7 +5572,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "PUB-GUERRA-ARTONIANA",
@@ -5620,8 +5620,8 @@
      "prova": "triagem: 0 de 68 página(s) com marcador de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "5 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 68 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5636,7 +5636,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-GUIA-DE-NPCS",

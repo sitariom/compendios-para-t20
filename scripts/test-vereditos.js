@@ -80,3 +80,25 @@ test('calcularVereditos ignora LEGADO_MANUAL e conta pendências por material', 
   assert.equal(resumo.porTipo.diarios.CRIADO, 1);
   assert.equal(resumo.pendentes, 2);
 });
+
+test('varredura de itens sem sinal em todas as páginas prova ausência', () => {
+  const varredura = { material_id: 'RT20-999', conclusao: 'SEM_ITEM', paginas_lidas: 40, paginas_totais: 40 };
+  const r = veredictoDoTipo(material({}), 'itens', null, null, null, varredura);
+  assert.equal(r.veredito, 'AUSENTE_NA_FONTE');
+  assert.match(r.prova, /40 página\(s\) lidas, nenhuma linha com preço de item/);
+});
+
+test('varredura de itens com páginas faltando não prova ausência', () => {
+  const parcial = { material_id: 'RT20-999', conclusao: 'SEM_ITEM', paginas_lidas: 12, paginas_totais: 40 };
+  assert.equal(veredictoDoTipo(material({}), 'itens', null, null, null, parcial).veredito, 'PENDENTE');
+});
+
+test('varredura com item na fonte mantém pendente: falta extrator, não ausência', () => {
+  const comItem = { material_id: 'RT20-999', conclusao: 'TEM_ITEM', paginas_lidas: 40, paginas_totais: 40 };
+  assert.equal(veredictoDoTipo(material({}), 'itens', null, null, null, comItem).veredito, 'PENDENTE');
+});
+
+test('varredura de itens não decide outro tipo', () => {
+  const varredura = { material_id: 'RT20-999', conclusao: 'SEM_ITEM', paginas_lidas: 40, paginas_totais: 40 };
+  assert.equal(veredictoDoTipo(material({}), 'atores', null, null, null, varredura).veredito, 'PENDENTE');
+});

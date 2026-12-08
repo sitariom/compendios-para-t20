@@ -34,8 +34,7 @@ const ROTULO_TIPO = { atores: 'Atores', itens: 'Itens', diarios: 'Diários', tab
  * @param {{paginas_t20?: number, diarios?: number, concluido?: boolean} | null} digest
  * @returns {{veredito: 'CRIADO'|'AUSENTE_NA_FONTE'|'FORA_DE_ESCOPO'|'PENDENTE', prova: string}}
  */
-function veredictoDoTipo(material, tipo, digest, triagem, varredura = null) {
-  const quantidade = Number((material.contagem || {})[tipo] || 0);
+function veredictoDoTipo(material, tipo, digest, triagem, varredura = null, varreduraItens = null) {  const quantidade = Number((material.contagem || {})[tipo] || 0);
   if (quantidade > 0) return { veredito: 'CRIADO', prova: `${quantidade} documento(s) no pack` };
 
   if (material.sistema_era === 'TORMENTA_RPG_3.5') {
@@ -68,6 +67,20 @@ function veredictoDoTipo(material, tipo, digest, triagem, varredura = null) {
     }
   }
 
+  // Varredura dirigida de itens (`npm run varrer:itens`): todas as páginas lidas e nenhuma com linha
+  // de preço de item (`Preço <valor>` com dano/proteção/peso ao lado) nem tabela de valores em TO.
+  // A calibração é o DB-0114 p. 49 — a caixa "O Sabre de Luz" tem `Preço 3.000 TO` e é encontrada;
+  // material que a varredura não achou nada não tem item impresso, e o preço em prosa não é item.
+  if (tipo === 'itens' && varreduraItens && varreduraItens.conclusao === 'SEM_ITEM') {
+    const lidas = Number(varreduraItens.paginas_lidas || 0);
+    const totais = Number(varreduraItens.paginas_totais || 0);
+    if (lidas > 0 && lidas === totais) {
+      return {
+        veredito: 'AUSENTE_NA_FONTE',
+        prova: `varredura: ${lidas} página(s) lidas, nenhuma linha com preço de item`
+      };
+    }
+  }
   // Triagem: varredura de marcador estrutural do tipo. Zero marcador em páginas lidas é prova de
   // ausência; marcador presente é prova de que falta trabalho (segue PENDENTE, com o número).
   const tri = triagem && triagem[tipo];
@@ -96,13 +109,21 @@ function lerDigesto(materiaisDir, id) {
 }
 
 /** Calcula os vereditos dos materiais no escopo (o legado manual fica de fora: não tem PDF). */
-function calcularVereditos(materiais, materiaisDir, triagem = {}, varredura = {}) {
+function calcularVereditos(materiais, materiaisDir, triagem = {}, varredura = {}, varreduraItens = {}) {
   const linhas = [];
   for (const material of materiais) {
     if (material.status === 'LEGADO_MANUAL') continue;
     const digest = lerDigesto(materiaisDir, material.id);
     const tipos = {};
-    for (const tipo of TIPOS) tipos[tipo] = veredictoDoTipo(material, tipo, digest, triagem[material.id] || null, (varredura.materiais || {})[material.id] || null);
+    for (const tipo of TIPOS)
+      tipos[tipo] = veredictoDoTipo(
+        material,
+        tipo,
+        digest,
+        triagem[material.id] || null,
+        (varredura.materiais || {})[material.id] || null,
+        (varreduraItens.materiais || {})[material.id] || null
+      );
     linhas.push({
       id: material.id,
       titulo: material.titulo,
@@ -219,6 +240,15 @@ async function main() {
         )
       }
     : {};
+  // Varredura dirigida de itens (`npm run varrer:itens`): prova de ausência de item impresso.
+  const caminhoVarreduraItens = path.join(ROOT, 'catalogo/varrer-itens.json');
+  const varreduraItens = fs.existsSync(caminhoVarreduraItens)
+    ? {
+        materiais: Object.fromEntries(
+          (JSON.parse(fs.readFileSync(caminhoVarreduraItens, 'utf8')).materiais || []).map((m) => [m.material_id, m])
+        )
+      }
+    : {};
   // A prova de `CRIADO` vem do pack. Recontar antes de calcular evita o falso `PENDENTE` de material
   // que ganhou documento depois do último `catalogo:init`.
   for (const material of Object.values(catalogo.materiais)) {
@@ -232,7 +262,7 @@ async function main() {
     for (const [tipo, n] of Object.entries(doPack)) material.contagem[tipo] = Math.max(Number(anterior[tipo] || 0), n);
   }
 
-  const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir, triagem, varredura);
+  const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir, triagem, varredura, varreduraItens);
   const resumo = resumir(linhas);
 
   fs.writeFileSync(

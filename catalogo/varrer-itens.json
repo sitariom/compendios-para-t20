@@ -1,0 +1,1283 @@
+{
+  "gerado_em": "2026-12-08T04:46:09.039Z",
+  "materiais": [
+    {
+      "material_id": "PUB-BESTIARIO-FOLCLORE",
+      "paginas_totais": 122,
+      "paginas_lidas": 122,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
+      "paginas_totais": 99,
+      "paginas_lidas": 99,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0123",
+      "paginas_totais": 58,
+      "paginas_lidas": 58,
+      "paginas_com_item": 1,
+      "classes": {
+        "ITEM_SIMPLES": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 49,
+          "classe": "ITEM_SIMPLES",
+          "linhas_de_ficha": [
+            "clava. Arma Exótica • Preço 5 TO • Peso 2kg old Dragon: dependendo de como estiver sendo",
+            "Tamanho M • Preço 5 PO  • Peso 2kg DRAGÃO – 94"
+          ],
+          "prova": "clava. Arma Exótica • Preço 5 TO • Peso 2kg old Dragon: dependendo de como estiver sendo"
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0157",
+      "paginas_totais": 61,
+      "paginas_lidas": 61,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0173",
+      "paginas_totais": 61,
+      "paginas_lidas": 61,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0174",
+      "paginas_totais": 58,
+      "paginas_lidas": 58,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 24,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "Recompensa pequena (em torno de T$3.000). ⏎ Recompensa moderada (em torno de T$20.000). ⏎ Recompensa grande (acima de T$150.000)."
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0175",
+      "paginas_totais": 61,
+      "paginas_lidas": 61,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0178",
+      "paginas_totais": 53,
+      "paginas_lidas": 53,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 24,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "um cavalo de guerra veterano custa T$ 4.000, enquanto um ⏎ cavalo de guerra mestre chega a custar T$ 40.000. ⏎ aumenta o preço da montaria em T$ 300. Substituir o bônus de ⏎ veterano acrescenta T$ 3.000 ao preço, e substituir o bônus de ⏎ mestra aumenta o valor em T$9.000. Os aumentos são cumulativos."
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0179",
+      "paginas_totais": 52,
+      "paginas_lidas": 52,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0180",
+      "paginas_totais": 51,
+      "paginas_lidas": 51,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0182",
+      "paginas_totais": 132,
+      "paginas_lidas": 132,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0183",
+      "paginas_totais": 136,
+      "paginas_lidas": 136,
+      "paginas_com_item": 3,
+      "classes": {
+        "TABELA_PRECOS": 3
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 49,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "crítico aumentado em 1. Preço: +T$ 9.000. ⏎ acerto crítico da arma fique sangrando. Preço: +T$ 1.800. ⏎ ArmA exóTicA De umA mão • T$ 180 • DAno 1D8 • ⏎ em seu limite de aliados. Preço: T$ 60.000."
+        },
+        {
+          "pagina": 50,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "na espada sem que ela seja perdida. Preço: T$ 135.000 ⏎ pode assumir suas propriedades. Preço: T$ 270.000. ⏎ ferramentas. Preço: T$ 150."
+        },
+        {
+          "pagina": 51,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "podem alcançar preços bem mais elevados. Preço: T$ 30 (semente ⏎ de espada curta) e T$ 50 (semente de espada longa). ⏎ enquanto empunhar a espada. Preço: T$ 150.000. ⏎ portador lance a magia Círculo da Justiça. Preço: T$ 210.000. ⏎ não pode receber modificações ou encantos. Preço: T$ 6.000."
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0184",
+      "paginas_totais": 54,
+      "paginas_lidas": 54,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 20,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 7,
+          "prova": "modificação. Preço: +T$ 250. ⏎ ARMA exóTICA De uMA MÃO • T$ 150 • DAnO ⏎ e Salto Dimensional. Preço: T$120.000. ⏎ que ela seja considerada luz solar. Preço: T$25.000. ⏎ ou For) do oponente. Preço: T$170.000. ⏎ leves podem ser feitas com esse material. Preço: +T$ 300."
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0185",
+      "paginas_totais": 148,
+      "paginas_lidas": 148,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0187",
+      "paginas_totais": 134,
+      "paginas_lidas": 134,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0188",
+      "paginas_totais": 122,
+      "paginas_lidas": 122,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 68,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "Aqueles que desejarem jogar devem apostar T$ 5, e ⏎ alguém ganhe T$ 50, Josephine estará inebriada demais ⏎ oferecerá T$ 50 como pagamento. ⏎ ouro, em uma recompensa equivalente a T$ 100 para cada ⏎ enfrentar os bandidos, reduza T$ 50 desta oferta.)"
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0196",
+      "paginas_totais": 126,
+      "paginas_lidas": 126,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0198",
+      "paginas_totais": 120,
+      "paginas_lidas": 120,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0199",
+      "paginas_totais": 128,
+      "paginas_lidas": 128,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0200",
+      "paginas_totais": 145,
+      "paginas_lidas": 145,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 73,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "parceiro. Preparado, T$2.000. ⏎ Preparado, T$ 6.000. ⏎ seu mestre. Acessório menor, T$ 3.000. ⏎ menor, T$ 9.000. ⏎ uma ação livre. Acessório menor, T$ 9.000."
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0201",
+      "paginas_totais": 123,
+      "paginas_lidas": 123,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0202",
+      "paginas_totais": 147,
+      "paginas_lidas": 147,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0204",
+      "paginas_totais": 139,
+      "paginas_lidas": 139,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0205",
+      "paginas_totais": 147,
+      "paginas_lidas": 147,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0206",
+      "paginas_totais": 133,
+      "paginas_lidas": 133,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0207",
+      "paginas_totais": 127,
+      "paginas_lidas": 127,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0208",
+      "paginas_totais": 145,
+      "paginas_lidas": 145,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0209",
+      "paginas_totais": 135,
+      "paginas_lidas": 135,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0210",
+      "paginas_totais": 141,
+      "paginas_lidas": 141,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0211",
+      "paginas_totais": 119,
+      "paginas_lidas": 119,
+      "paginas_com_item": 3,
+      "classes": {
+        "TABELA_PRECOS": 3
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 70,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 7,
+          "prova": "T$ 100 ⏎ T$ 200 ⏎ T$ 400 ⏎ T$ 800 ⏎ T$ 1.600 ⏎ T$ 3.200"
+        },
+        {
+          "pagina": 71,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 23,
+          "prova": "T$ 750 ⏎ T$ 750 ⏎ T$ 1.200 ⏎ T$ 1.000 ⏎ T$ 1.000 ⏎ T$ 750"
+        },
+        {
+          "pagina": 75,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 10,
+          "prova": "Fornece +1 na Defesa. T$ 5.000. ⏎ +1 PV por dado. T$ 2.000. ⏎ espaços. T$ 300. ⏎ bônus de PV em +1. T$ 1.000. ⏎ contra monstros). T$ 600 (o grupo precisa ⏎ +1 em segurança. T$ 1.000."
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0212",
+      "paginas_totais": 137,
+      "paginas_lidas": 137,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0213",
+      "paginas_totais": 139,
+      "paginas_lidas": 139,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0214",
+      "paginas_totais": 117,
+      "paginas_lidas": 117,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0215",
+      "paginas_totais": 139,
+      "paginas_lidas": 139,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0217",
+      "paginas_totais": 139,
+      "paginas_lidas": 139,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0218",
+      "paginas_totais": 129,
+      "paginas_lidas": 129,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0220",
+      "paginas_totais": 116,
+      "paginas_lidas": 116,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0221",
+      "paginas_totais": 117,
+      "paginas_lidas": 117,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0222",
+      "paginas_totais": 117,
+      "paginas_lidas": 117,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0223",
+      "paginas_totais": 129,
+      "paginas_lidas": 129,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0225",
+      "paginas_totais": 125,
+      "paginas_lidas": 125,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0226",
+      "paginas_totais": 127,
+      "paginas_lidas": 127,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "DB-0227",
+      "paginas_totais": 119,
+      "paginas_lidas": 119,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 18,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "poção de 1 PM custa T$ 30, então o custo ⏎ para fabricá-la deveria ser T$ 10. Porém, a ⏎ de T$ 30! Qual é o valor correto? ⏎ Itens de Uso Único: T$ 30 x o custo em PM da ⏎ você gasta T$ 10 em matéria-prima.  ■"
+        }
+      ]
+    },
+    {
+      "material_id": "RT20-001",
+      "paginas_totais": 29,
+      "paginas_lidas": 29,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 8,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "de poucos dias e pagarei T$ 100 para cada um!” ⏎ pagamento para T$ 150 por pessoa. ⏎ os heróis, ele oferece os T$ 150 adiantados e promete ⏎ mais T$ 150 no final da missão. Essa é sua oferta final,"
+        }
+      ]
+    },
+    {
+      "material_id": "RT20-002",
+      "paginas_totais": 24,
+      "paginas_lidas": 24,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-003",
+      "paginas_totais": 25,
+      "paginas_lidas": 25,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-005",
+      "paginas_totais": 26,
+      "paginas_lidas": 26,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 14,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "a seguir: T$ 300 em moedas e dois quadros de arte ⏎ tado; cada um pode ser vendido por T$ 100. Também ⏎ galinn), receberão T$ 300 como recompensa."
+        }
+      ]
+    },
+    {
+      "material_id": "RT20-006",
+      "paginas_totais": 29,
+      "paginas_lidas": 29,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-007",
+      "paginas_totais": 31,
+      "paginas_lidas": 31,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-009",
+      "paginas_totais": 34,
+      "paginas_lidas": 34,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-010",
+      "paginas_totais": 30,
+      "paginas_lidas": 30,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-011",
+      "paginas_totais": 32,
+      "paginas_lidas": 32,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 9,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "20 reduz para 1 rodada). T$12, apresentado ⏎ recido até o efeito do prato acabar. T$ 8. ⏎ +2. T$ 10."
+        }
+      ]
+    },
+    {
+      "material_id": "RT20-012",
+      "paginas_totais": 24,
+      "paginas_lidas": 24,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-013",
+      "paginas_totais": 28,
+      "paginas_lidas": 28,
+      "paginas_com_item": 3,
+      "classes": {
+        "TABELA_PRECOS": 3
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 5,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "ela fica aborrecida e concede T$ 6.000 como recompensa. ⏎ fica insatisfeita e concede T$ 8.000 como recompensa. ⏎ T$ 9.000 como recompensa. ⏎ rid, ela fica muito satisfeita e concede T$ 13.000 como"
+        },
+        {
+          "pagina": 16,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "um baú — que vale T$ 2.000 por si só — dentro dele, ⏎ estão T$ 60.000. ⏎ um baú — que também vale T$ 2.000 —, mas os tibares ⏎ dentro dele somam apenas T$ 20.000."
+        },
+        {
+          "pagina": 17,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "de T$ 1, para mesas casuais, a T$ 10.000, ⏎ T$ 10 — Hassaram e Kazirim exigem uma ⏎ aposta de pelo menos T$5.000 ⏎ cavillan? Aposta inicial de T$ 10.000.” ⏎ aposta de T$ 5.000?”"
+        }
+      ]
+    },
+    {
+      "material_id": "RT20-014",
+      "paginas_totais": 29,
+      "paginas_lidas": 29,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-015",
+      "paginas_totais": 29,
+      "paginas_lidas": 29,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-016",
+      "paginas_totais": 30,
+      "paginas_lidas": 30,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 11,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "de 4º circulo (T$ 4.200) dos clérigos. ⏎ ratas estão na faixa de T$ 300 a T$ 900, mas aquelas ⏎ T$ 10.000. Obras baratas não afetam o prestígio do ⏎ x T$ 2.000 para descobrir seu valor. O herói ainda"
+        }
+      ]
+    },
+    {
+      "material_id": "RT20-017",
+      "paginas_totais": 32,
+      "paginas_lidas": 32,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-018",
+      "paginas_totais": 30,
+      "paginas_lidas": 30,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 25,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "grenagem conta como T$ 1.000 em matéria-prima para ⏎ couro vale T$ 30 para fabricar um traje selako) e dentes ⏎ T$ 300 para fabricar uma arma superior)."
+        }
+      ]
+    },
+    {
+      "material_id": "RT20-019",
+      "paginas_totais": 29,
+      "paginas_lidas": 29,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-020",
+      "paginas_totais": 34,
+      "paginas_lidas": 34,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "RT20-023",
+      "paginas_totais": 35,
+      "paginas_lidas": 35,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "PUB-A-LIBERTACAO-DE-VALKARIA",
+      "paginas_totais": 198,
+      "paginas_lidas": 198,
+      "paginas_com_item": 1,
+      "classes": {
+        "TABELA_PRECOS": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 46,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "do nível da próxima masmorra (por exemplo, T$ 200 ⏎ deh’ssa, você ganha o equivalente a 2d4 x T$ 10 em ⏎ Leal (4 a 6 PA). Aumenta para 2d6 x T$ 10 e"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-ATLAS-DE-ARTON",
+      "paginas_totais": 484,
+      "paginas_lidas": 484,
+      "paginas_com_item": 4,
+      "classes": {
+        "TABELA_PRECOS": 4
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 169,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 7,
+          "prova": "T$ 2 por pessoa, sendo o meio de acesso mais barato, ⏎ veículos rivais. Custa T$ 10 (negociáveis) por pessoa, ⏎ e transporte, variam entre T$ 100 e T$ 400. ⏎ residentes pagam uma taxa de T$ 10 por dia ⏎ além de uma multa de T$ 300. Durante ⏎ cara (T$ 100 por dia) e a fiscalização, mais"
+        },
+        {
+          "pagina": 322,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "T$ 0,1 e ocupa 1 espaço. O preço baixo ⏎ custa T$ 7, ocupa 1 espaço e precisa de ⏎ cargas de óleo. Cada carga custa T$ 0,1 e"
+        },
+        {
+          "pagina": 466,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "complexo jornada pelos ermos. Preço: T$ 5. ⏎ ficar com o segundo resultado. Preço: T$ 10. ⏎ 1 PM a mais. Preço: T$ 150."
+        },
+        {
+          "pagina": 474,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "resgatadas do mar (2 espaços, valor de venda T$ 100). ⏎ Itens. Arma marcial, T$ 100 (suas economias ⏎ espaço, T$ 100). ⏎ T$ 100 do seu mundo natal."
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-BESTIARIO-DE-ARTON",
+      "paginas_totais": 190,
+      "paginas_lidas": 190,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "PUB-CORACAO-DE-RUBI",
+      "paginas_totais": 130,
+      "paginas_lidas": 130,
+      "paginas_com_item": 5,
+      "classes": {
+        "TABELA_PRECOS": 5
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 19,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "recomPensa: T$ 100+ ⏎ Sr. P paga adiantado T$ 150, e diz que pagará mais ⏎ T$ 150 depois que concluírem a entrega. Ele insiste ⏎ vale T$ 500), junto com uma carta de declaração de ⏎ recomPensa: T$ 400"
+        },
+        {
+          "pagina": 21,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "recomPensa: T$ 500 ⏎ recomPensa: T$ 50/pessoa ⏎ portão sul. Lá, o sargento paga T$ 100 por personagem"
+        },
+        {
+          "pagina": 51,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 8,
+          "prova": "sonagem precisa apostar T$ 100. Prinkster e seus dois ⏎ partida com um orçamento de T$ 300. ⏎ personagem na partida gasta T$ 20 ou T$ 50 dos seus ⏎ T$ 100 iniciais, à sua escolha. O outro personagem, ⏎ o triplo (T$ 60 ou T$ 150). ⏎ 20 e um deles vence, recebe T$ 100 (os T$ 20 que ele"
+        },
+        {
+          "pagina": 61,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 7,
+          "prova": "em alcance curto. Acessório menor; preço T$ 3.000. ⏎ médio; preço T$ 7.500. ⏎ específica; preço T$ 70.000. ⏎ em –1 PM. Acessório médio; preço T$ 21.000. ⏎ papa-dim, perde T$ 1 por ponto de dano. Se um persona- ⏎ gem jogar moedas ou objetos no valor de T$ 100 ou mais"
+        },
+        {
+          "pagina": 70,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 6,
+          "prova": "T$ 15 ⏎ T$ 450 ⏎ T$ 210 ⏎ T$ 600 ⏎ T$ 750 ⏎ T$ 60"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-DEUSES-DE-ARTON",
+      "paginas_totais": 324,
+      "paginas_lidas": 324,
+      "paginas_com_item": 8,
+      "classes": {
+        "TABELA_PRECOS": 8
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 45,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "bônus no teste. Para criaturas que gastarem T$ 25 em ⏎ que exige 1 dia e T$ 100 em oferendas. ⏎ uma cerimônia que exige 1 dia e T$ 100 em oferendas."
+        },
+        {
+          "pagina": 52,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 70,
+          "prova": "T$ 60 ⏎ T$ 30 ⏎ T$ 30 ⏎ T$ 40 ⏎ T$ 50 ⏎ T$ 12"
+        },
+        {
+          "pagina": 57,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "nível. Acessório maior, preço T$ 37.000. ⏎ necessário. Acessório maior, T$ 45.000. ⏎ 4d8+8 PV). Acessório menor, preço T$ 9.000. ⏎ Arma específica menor, preço T$ 27.000. ⏎ requer as duas mãos. Acessório maior, preço T$ 35.000."
+        },
+        {
+          "pagina": 58,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 8,
+          "prova": "específica menor, preço T$ 25.000. ⏎ +2 para T$ 10, +3 para T$ 100, +4 para T$ 500 e +5 ⏎ para T$ 1.000. Arma específica média, preço T$ 36.000. ⏎ específica média, preço T$ 54.000. ⏎ adaga magnífica. Arma específica menor, preço T$ 22.500. ⏎ dona! Acessório médio, preço T$ 25.000."
+        },
+        {
+          "pagina": 59,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 9,
+          "prova": "média, preço T$ 54.000. ⏎ pecífica média, preço T$ 54.000. ⏎ Para isso, você precisa gastar 1 hora, T$ 5 e fazer um ⏎ comida do caldeirão. Acessório médio, preço T$ 25.000. ⏎ cena. Arma específica média, preço T$ 36.000. ⏎ pungente magnífica. Arma específica média, preço T$ 54.000."
+        },
+        {
+          "pagina": 60,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 8,
+          "prova": "de quatro). Arma específica menor, preço T$ 27.000. ⏎ resultado ímpar. Arma específica média, preço T$ 54.000. ⏎ fim da cena. Acessório menor, preço T$ 9.000. ⏎ até o fim da cena. Arma específica média, preço T$ 54.000. ⏎ Arma específica média, preço T$ 36.000. ⏎ ao teste. Arma específica maior, preço T$ 72.000."
+        },
+        {
+          "pagina": 61,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 7,
+          "prova": "preço T$ 22.500. ⏎ média, preço T$ 45.000. ⏎ Acessório médio, preço T$ 15.000. ⏎ Acessório médio, preço T$ 15.000. ⏎ Arma específica média, preço T$ 40.000. ⏎ tempo inteiro. Acessório médio, preço T$ 25.500."
+        },
+        {
+          "pagina": 140,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "deve gastar T$ 100 por número desejado no dado ⏎ (um 18, por exemplo, custa T$ 1.800). Contudo, um ⏎ ter gastado pelo menos T$ 100.000 ao longo de sua"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-DUELO-DE-DRAGOES",
+      "paginas_totais": 581,
+      "paginas_lidas": 581,
+      "paginas_com_item": 9,
+      "classes": {
+        "TABELA_PRECOS": 9
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 8,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "de poucos dias e pagarei T$ 100 para cada um!” ⏎ pagamento para T$ 150 por pessoa. ⏎ os heróis, ele oferece os T$ 150 adiantados e promete ⏎ mais T$ 150 no final da missão. Essa é sua oferta final,"
+        },
+        {
+          "pagina": 87,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "linho (T$ 25 e 1 espaço cada), uma ⏎ pérola branca (T$ 140, ½ espaço), ⏎ (T$ 700, 1 espaço) e TO 4d6."
+        },
+        {
+          "pagina": 116,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "a seguir: T$ 300 em moedas e dois quadros de arte ⏎ tado; cada um pode ser vendido por T$ 100. Também ⏎ galinn), receberão T$ 300 como recompensa."
+        },
+        {
+          "pagina": 293,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "20 reduz para 1 rodada). T$12, apresentado ⏎ recido até o efeito do prato acabar. T$ 8. ⏎ +2. T$ 10."
+        },
+        {
+          "pagina": 345,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "ela fica aborrecida e concede T$ 6.000 como recompensa. ⏎ fica insatisfeita e concede T$ 8.000 como recompensa. ⏎ T$ 9.000 como recompensa. ⏎ rid, ela fica muito satisfeita e concede T$ 13.000 como"
+        },
+        {
+          "pagina": 356,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "um baú — que vale T$ 2.000 por si só — dentro dele, ⏎ estão T$ 60.000. ⏎ um baú — que também vale T$ 2.000 —, mas os tibares ⏎ dentro dele somam apenas T$ 20.000."
+        },
+        {
+          "pagina": 357,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "de T$ 1, para mesas casuais, a T$ 10.000, ⏎ T$ 10 — Hassaram e Kazirim exigem uma ⏎ aposta de pelo menos T$5.000 ⏎ cavillan? Aposta inicial de T$ 10.000.” ⏎ aposta de T$ 5.000?”"
+        },
+        {
+          "pagina": 437,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "de 4º circulo (T$ 4.200) dos clérigos. ⏎ ratas estão na faixa de T$ 300 a T$ 900, mas aquelas ⏎ T$ 10.000. Obras baratas não afetam o prestígio do ⏎ x T$ 2.000 para descobrir seu valor. O herói ainda"
+        },
+        {
+          "pagina": 513,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "grenagem conta como T$ 1.000 em matéria-prima para ⏎ couro vale T$ 30 para fabricar um traje selako) e dentes ⏎ T$ 300 para fabricar uma arma superior)."
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-FAQ-123",
+      "paginas_totais": 68,
+      "paginas_lidas": 68,
+      "paginas_com_item": 2,
+      "classes": {
+        "TABELA_PRECOS": 2
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 24,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 6,
+          "prova": "até T$ 2.000 e uma arma de adamante tem seu ⏎ preço aumentado em T$ 4.800. ⏎ até T$ 2.000? ⏎ Não. O valor de T$ 2.000 é apenas uma referência ⏎ item de preço até T$ 4.000? ⏎ possível receber dois itens de até T$ 2.000 cada."
+        },
+        {
+          "pagina": 27,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "até T$ 2.000. ⏎ somado de T$ 1.000 com o poder Herança? ⏎ Se escolher um item de menos de T$ 1.000 ⏎ valor de até T$ 1.000. ⏎ Os T$ 100 das mercadorias iniciais recebidas"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-FIM-DOS-TEMPOS-1",
+      "paginas_totais": 229,
+      "paginas_lidas": 229,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "PUB-FIM-DOS-TEMPOS-2",
+      "paginas_totais": 326,
+      "paginas_lidas": 326,
+      "paginas_com_item": 7,
+      "classes": {
+        "TABELA_PRECOS": 7
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 80,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 29,
+          "prova": "custo variável de T$ 50, 100 ou 150 (que representa ⏎ +5 em Furtividade se ficar parado. T$ 100. ⏎ Inteligência à escolha do personagem. T$ 100. ⏎ magia arcana adicional de 1° círculo. T$ 100. ⏎ Misticismo. T$ 50. ⏎ Nobreza. T$ 50."
+        },
+        {
+          "pagina": 81,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 37,
+          "prova": "Carisma, +2 em Conhecimento. T$ 100. ⏎ Fortitude, +2 em Vontade. T$ 100. ⏎ Misticismo, resistência a magia arcana +1. T$ 50. ⏎ Investigação. T$ 50. ⏎ Enganação, +2 em Percepção. T$ 50. ⏎ Conhecimento, +2 em Ofício. T$ 50."
+        },
+        {
+          "pagina": 82,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 10,
+          "prova": "tempo. T$ 5.000. ⏎ ganho real de 1 ponto) (T$ 1.000). ⏎ fica com o atual. T$ 1.000. ⏎ aprovado pelo mestre. T$ 200. ⏎ luxuosa (triplo do normal). T$ 250. ⏎ preço normal. T$ 500."
+        },
+        {
+          "pagina": 137,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 8,
+          "prova": "12m. T$ 20 por pessoa. ⏎ veterano (veja Tormenta20, p. 262). T$ 5.000. ⏎ do alcance das catapultas. T$ 15 por disparo. ⏎ após a perseguição. T$ 250. ⏎ transportado. T$ 360 por pessoa. ⏎ goblin. T$ 20 por pessoa."
+        },
+        {
+          "pagina": 173,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 8,
+          "prova": "T$ 20 ⏎ T$ 45 ⏎ T$ 36 ⏎ T$ 60 ⏎ T$ 20 ⏎ T$ 36"
+        },
+        {
+          "pagina": 277,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "do Labirinto Liberto) por T$ 90 (iniciante), T$ 450 ⏎ (veterano) ou T$ 900 (mestre). Normalmente, não se ⏎ metade do preço (T$ 45, 225 e 450, respectivamente)."
+        },
+        {
+          "pagina": 313,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "de trabalho, T$ 1.000 e fazer um teste de Ofício ou ⏎ gastando mais um mês de trabalho e T$ 1.000. ⏎ T$ 1.000 x o próximo nível. Por exemplo, subir um ⏎ Ofício ou Nobreza contra CD 28, o gasto de T$ 4.000"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-FULLGOR-DOS-DEUSES",
+      "paginas_totais": 128,
+      "paginas_lidas": 128,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "PUB-GUERRA-ARTONIANA",
+      "paginas_totais": 401,
+      "paginas_lidas": 401,
+      "paginas_com_item": 7,
+      "classes": {
+        "TABELA_PRECOS": 6,
+        "FICHA": 1
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 26,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 7,
+          "prova": "T$ 1 é possível conseguir ensopado ⏎ alimentação de até T$ 50 (1d4 exemplares de cada). ⏎ barão é de T$ 1.000 para o ⏎ T$ 200 adicionais devido ao ⏎ um adiantamento de T$ 500 para comprar ⏎ cofre contém T$ 5.000 em tibares de prata, mais T$"
+        },
+        {
+          "pagina": 39,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "recompensa total é T$ 1.200, mas esse valor pode ser ⏎ aumentado para T$ 1.500 com um sucesso em um ⏎ cobrado T$ 5 de cada personagem, “uma taxa especial"
+        },
+        {
+          "pagina": 83,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "Por T$ 1 é possível conseguir saquê e macarrão ⏎ aqui por T$ 1, mas em quantidade limitada ⏎ Oficina de Escrita. Pela quantia de T$ 500 é"
+        },
+        {
+          "pagina": 139,
+          "classe": "FICHA",
+          "linhas_de_ficha": [
+            "preço: T$ 12.000. Caronte. O famoso navio de Draco Mandíbula.",
+            "em alto mar), Defesa 14, 350 PV, RD 10, preço: T$ 25.000. Navio Que Nós Compramos Barato. Esta",
+            "preço: T$ 1.500. Para navegação use as re-"
+          ],
+          "prova": "preço: T$ 12.000. Caronte. O famoso navio de Draco Mandíbula."
+        },
+        {
+          "pagina": 198,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "no mínimo T$ 10) recebem um bônus de +5 em ⏎ escolher quanto quer apostar: T$ 10, T$ 100 ou ⏎ T$ 1.000. Cada corrida é disputada entre oito"
+        },
+        {
+          "pagina": 255,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "Um personagem é furtado e perde T$ 10d10 ou um item de valor equivalente (Percepção CD 25 evita). ⏎ perde T$ 2d20. ⏎ Se passar, um lorde urbano paga T$ 500. ⏎ Se passar em um teste de Investigação (CD 25), consegue o prato e recebe T$ 1.000."
+        },
+        {
+          "pagina": 360,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "domínio (veja a seguir), T$ 5.000 e fazer um teste ⏎ domínio e T$ 5.000. ⏎ lingotes de ouro (LO). Cada LO equivale a T$ 1000."
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-GUIA-DE-DEUSES-MENORES",
+      "paginas_totais": 68,
+      "paginas_lidas": 68,
+      "paginas_com_item": 0,
+      "classes": {},
+      "conclusao": "SEM_ITEM",
+      "achados": []
+    },
+    {
+      "material_id": "PUB-GUIA-DE-NPCS",
+      "paginas_totais": 83,
+      "paginas_lidas": 83,
+      "paginas_com_item": 3,
+      "classes": {
+        "TABELA_PRECOS": 3
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 28,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "média, preço T$ 41.000. ⏎ médio, preço T$ 21.000. ⏎ de prata. Acessório médio, preço T$ 25.000."
+        },
+        {
+          "pagina": 71,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "T$ 15 • Dano 1d6 • Crítico x3 ⏎ específica maior, T$ 45.000. ⏎ T$ 80.000."
+        },
+        {
+          "pagina": 75,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "mundano superior de até T$ 1.000 em seu estoque. ⏎ seu benefício até o fim da cena. Após ajudá-lo, o brucutu irá embora. Um brucutu iniciante custa T$ 30, enquanto ⏎ um veterano custa T$ 150. De acordo com o mestre, pode ser possível contratar um brucutu para uma aventura"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-SO-AVENTURAS-T20",
+      "paginas_totais": 163,
+      "paginas_lidas": 163,
+      "paginas_com_item": 4,
+      "classes": {
+        "TABELA_PRECOS": 4
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 19,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "um pequeno albergue nada glamoroso (diária de T$ 5 ⏎ T$ 3d6 por dia (em bebidas, subornos, bugigangas ⏎ derrotarem, podem entregá-los à Guarda, que paga uma recompensa de T$ 10 por bandido capturado."
+        },
+        {
+          "pagina": 58,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 6,
+          "prova": "• CD 10, T$ 1d4. Hessanbluff vive de agricultura, ⏎ • CD 12, T$ 1d6. A aldeia não ⏎ • CD 14, T$ 1d8. O lugar ⏎ • CD 16, T$ 1d10. Kobolds são um ⏎ • CD 18, T$ 1d12. A aldeia não tem ⏎ • CD 20, T$ 3d6. Anos atrás, a região era do-"
+        },
+        {
+          "pagina": 97,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "T$ 1d10 ⏎ T$ 3d6 ⏎ T$ 3d10 ⏎ famílias. Isso exige o gasto de T$ 3d10 e um sucesso"
+        },
+        {
+          "pagina": 142,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 7,
+          "prova": "T$3.000 ⏎ T$ 20 ⏎ T$ 100 ⏎ T$ 250 ⏎ T$ 50 ⏎ T$ 250"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-UMA-VISITA-A-VECTORA",
+      "paginas_totais": 42,
+      "paginas_lidas": 42,
+      "paginas_com_item": 11,
+      "classes": {
+        "TABELA_PRECOS": 11
+      },
+      "conclusao": "TEM_ITEM",
+      "achados": [
+        {
+          "pagina": 7,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "precisam voltar para a fila! T$ 10 por pessoa. ⏎ T$ 100 por pessoa. ⏎ fatigados por um dia. T$ 300 por pessoa."
+        },
+        {
+          "pagina": 11,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "aleatórios. T$ 30/dia. ⏎ Sobrevivência em Vectora. Equipamento de aventura, T$ 30. ⏎ Serviço, T$ 150."
+        },
+        {
+          "pagina": 15,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "à sua escolha. Serviço, T$ 200. ⏎ T$ 6.000, 20 espaços. ⏎ pessoal para a mesma pessoa. T$ 20.000, 20 espaços."
+        },
+        {
+          "pagina": 22,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 4,
+          "prova": "p. 260 (incluindo o limite de parceiros). T$ 600 (par- ⏎ ceiro iniciante), T$ 3.000 (veterano) e T$ 15.000 (mestre). ⏎ pode ser treinada uma vez por Tibbo. Serviço. T$ 3.000. ⏎ um mês). T$ 1.500."
+        },
+        {
+          "pagina": 23,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "Equipamento de aventura, T$ 150, 1 espaço. ⏎ Equipamento de aventura, T$ 300, 1 espaço. ⏎ do. Equipamento de aventura, T$ 90, 0,5 espaço."
+        },
+        {
+          "pagina": 25,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "escolhida (não cumulativo). Serviço. T$ 300. ⏎ seguinte. Equipamento de aventura, T$ 1.200. ⏎ o dano da magia…). Equipamento de aventura, T$ 900."
+        },
+        {
+          "pagina": 26,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 5,
+          "prova": "se esvai para sempre. Equipamento de aventura, T$ 600. ⏎ que nem sempre funciona. Serviço, T$ 150. ⏎ pode ser usado por cena. Equipamento de aventura, T$ 350. ⏎ ou além de esquinas. Equipamento de aventura, T$ 150. ⏎ T$ 600, 0,5 espaço."
+        },
+        {
+          "pagina": 27,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 6,
+          "prova": "T$ 1.000, 0,5 espaço. ⏎ +1 por dado. Catalisador, T$ 300, 0,5 espaço. ⏎ que não esteja protegido por magia. Serviço, T$ 800. ⏎ você não cumpre os pré-requisitos. Catalisador, T$ 600. ⏎ magia como uma ação livre. Catalisador, T$ 600. ⏎ o seu limite. Catalisador, T$ 900."
+        },
+        {
+          "pagina": 30,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "perícias diferentes. Serviço, T$ 1.000. ⏎ limite de parceiros). T$ 600 (parceiro iniciante), T$ 3.000 ⏎ (veterano) e T$ 15.000 (mestre)."
+        },
+        {
+          "pagina": 31,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "Equipamento de aventura, T$ 120, 0,5 espaço. ⏎ para ser consertada. Serviço, T$ 1/10 do preço do item. ⏎ Serviço, T$ 200."
+        },
+        {
+          "pagina": 33,
+          "classe": "TABELA_PRECOS",
+          "valores_em_to": 3,
+          "prova": "Equipamento de aventura, T$ 300, 0,5 espaço. ⏎ aventura, T$ 360, 0,5 espaço. ⏎ rodadas). Equipamento de aventura, T$ 360, 0,5 espaço."
+        }
+      ]
+    }
+  ],
+  "totais": {
+    "TEM_ITEM": 26,
+    "SEM_ITEM": 51,
+    "ITEM_SIMPLES": 1,
+    "TABELA_PRECOS": 80,
+    "FICHA": 1
+  }
+}

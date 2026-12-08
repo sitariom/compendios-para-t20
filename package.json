@@ -87,11 +87,13 @@
     "test:icones": "node --test scripts/test-reparar-icones.js",
     "test:normalizar": "node --test scripts/test-normalizar-atores.js",
     "test:varrer-tabelas": "node --test scripts/test-varrer-tabelas.js",
+    "test:varrer-itens": "node --test scripts/test-varrer-itens.js",
     "test:rodar-itens": "node --test scripts/test-rodar-itens.js",
     "test:rodar-atores": "node --test scripts/test-rodar-atores.js",
     "rodar:atores": "node scripts/rodar-atores.js --all",
     "rodar:itens": "node scripts/rodar-itens.js --all",
     "varrer:tabelas": "node scripts/varrer-tabelas.js",
+    "varrer:itens": "node scripts/varrer-itens.js",
     "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {
