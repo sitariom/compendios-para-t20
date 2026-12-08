@@ -1,5 +1,22 @@
 # Changelog
 
+## v2.7.36 — 2026-12-08
+
+- **Ficha de revista (Dragon Brasil) passa a ser recortada**: o título é diagramado em versalete no
+  FIM do bloco de prosa anterior (`...grupo de mercenários. Soldado / Mercenário / ND 1`) e a linha
+  de tipo abre o bloco da `Defesa` no formato `raça nível, tamanho` (`Humano 4, Médio`). Nenhuma das
+  duas formas era reconhecida: a `Defesa` era achada e a ficha inteira descartada por falta de nome.
+- **Título na página anterior** (Capitão Mercenário, ND 8: título no pé da p. 43, caixa na p. 44) e
+  **corpo na página seguinte** (Javaporco Gigante: ataque e atributos no topo da página seguinte)
+  agora são costurados — só para a primeira caixa da página, nunca para a caixa do vizinho.
+- **`nome_valido()` único**: linha de prosa nunca mais vira nome de ator (`ainda não foi
+  corroborada.`), rótulo de sistema (`Tormenta20 ND 7`) é recusado e `ND18` é ruído.
+- **Completude exige os seis atributos na mesma linha** — `For 2, Des 2` dentro de prosa alheia
+  fazia ficha truncada passar por completa.
+- Atores `CRIADO` **90 → 94** (15 fichas novas: 7 mercenários de DB-0157, 3 de DB-0183, Galadriel,
+  4 de DB-0205); atores pendentes **18 → 14**. Materiais completos **154 → 158**, pendentes **24**.
+  Packs **377 → 381**. Suíte **160/160**, `test:packs` 4/4, audit **261**.
+
 ## v2.7.35 — 2026-12-08
 
 - **19 itens mágicos de Deuses de Arton**: a caixa imprime nome, divindade, descrição e fecha com

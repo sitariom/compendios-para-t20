@@ -201,7 +201,12 @@ async function main() {
       // O recorte do Python começa na `Defesa`; nome, linha de tipo e ND vêm dele em campos próprios.
       // Recompõe o cabeçalho E o ND antes de entregar ao parser canônico: sem o ND ele recusa o bloco,
       // e em livro que imprime o ND só no fim da ficha (Bestiário do Folclore) o texto não o traz.
-      const textoComCabecalho = [ficha.nome, ficha.tipo_linha, ficha.texto, ficha.nd].filter(Boolean).join('\n');
+      // O recorte já pode abrir com a linha de tipo; repeti-la faria `escolherNome` eleger o próprio
+      // tipo como nome (o nome é a linha logo acima do tipo).
+      const tipoJaNoTexto = String(ficha.texto || '').startsWith(String(ficha.tipo_linha || '\u0000'));
+      const textoComCabecalho = [ficha.nome, tipoJaNoTexto ? null : ficha.tipo_linha, ficha.texto, ficha.nd]
+        .filter(Boolean)
+        .join('\n');
       const bloco = extrairBloco(textoComCabecalho, ficha.pagina);
       if (!bloco) {
         rejeitadas.push({ pagina: ficha.pagina, nome: ficha.nome, motivo: 'parser canônico não fechou o bloco' });

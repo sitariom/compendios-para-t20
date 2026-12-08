@@ -1,21 +1,37 @@
 {
-  "gerado_em": "2026-12-08T05:48:15.659Z",
+  "gerado_em": "2026-12-08T08:12:55.208Z",
   "aplicado": true,
   "totais": {
     "materiais": 1,
-    "fichas": 0,
-    "aceitas": 0,
-    "criadas": 0
+    "fichas": 7,
+    "aceitas": 4,
+    "criadas": 4
   },
   "materiais": [
     {
-      "material_id": "DB-0218",
-      "pack": "db-0218-ameacas",
-      "fichas": 0,
-      "completas": 0,
-      "aceitas": 0,
-      "criadas": 0,
-      "rejeitadas": []
+      "material_id": "DB-0205",
+      "pack": "db-0205-ameacas",
+      "fichas": 7,
+      "completas": 4,
+      "aceitas": 4,
+      "criadas": 4,
+      "rejeitadas": [
+        {
+          "pagina": 37,
+          "nome": "AOGAMI",
+          "motivo": "parser canônico não fechou o bloco"
+        },
+        {
+          "pagina": 41,
+          "nome": "ISHTAR",
+          "motivo": "parser canônico não fechou o bloco"
+        },
+        {
+          "pagina": 71,
+          "nome": "Bandido Atormentado",
+          "motivo": "parser canônico não fechou o bloco"
+        }
+      ]
     }
   ]
 }

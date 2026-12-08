@@ -124,6 +124,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0157-ameacas",
+      "label": "Ameaças (DB-0157)",
+      "path": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0157-diarios",
       "label": "Diários (DB-0157)",
       "path": "packs/revistas/dragao-brasil/edicao-157/db-0157-diarios",
@@ -222,6 +229,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0183-ameacas",
+      "label": "Ameaças (DB-0183)",
+      "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0183-armas",
       "label": "Armas (DB-0183)",
       "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-armas",
@@ -261,6 +275,13 @@
       "label": "Diários (DB-0184)",
       "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0185-ameacas",
+      "label": "Ameaças (DB-0185)",
+      "path": "packs/revistas/dragao-brasil/edicao-185/db-0185-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -401,6 +422,13 @@
       "label": "Diários (DB-0204)",
       "path": "packs/revistas/dragao-brasil/edicao-204/db-0204-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0205-ameacas",
+      "label": "Ameaças (DB-0205)",
+      "path": "packs/revistas/dragao-brasil/edicao-205/db-0205-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -3288,6 +3316,34 @@
           "sorting": "m",
           "packs": [
             "db-0187-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #157",
+          "sorting": "m",
+          "packs": [
+            "db-0157-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #183",
+          "sorting": "m",
+          "packs": [
+            "db-0183-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #185",
+          "sorting": "m",
+          "packs": [
+            "db-0185-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #205",
+          "sorting": "m",
+          "packs": [
+            "db-0205-ameacas"
           ]
         }
       ]

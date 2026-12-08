@@ -42,17 +42,46 @@ RE_ND = re.compile(r'\bND\s+[\d/]+', re.I)
 # 453 fichas de Ameaças/Bestiário/Duelo/Guia/Deuses eram descartadas só por causa do sinal.
 SINAL = r'[+\-−–—]?'
 RE_ATRIBUTOS = re.compile(r'For\s*' + SINAL + r'\d+\s*,\s*Des\s*' + SINAL + r'\d+', re.I)
+# Ficha completa imprime os SEIS atributos na mesma linha. A checagem frouxa (só `For n, Des n`)
+# aceitava prosa que cita atributos de outra criatura — "Os mortos-vivos têm For 2, Des 2 ..." —
+# como ficha completa, e o ator nascia sem atributo nenhum.
+RE_ATRIBUTOS_LINHA = re.compile(
+    r'For\s*' + SINAL + r'\d+\s*,\s*Des\s*' + SINAL + r'\d+\s*,\s*Con\s*' + SINAL +
+    r'\d+\s*,\s*Int\s*' + SINAL + r'\d+\s*,\s*Sab\s*' + SINAL + r'\d+\s*,\s*Car\s*' +
+    SINAL + r'\d+',
+    re.I,
+)
 RE_TIPO = re.compile(
     r'^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-?[Vv]ivo|Drag[ãa]o|'
     r'Dem[ôo]nio|Elemental|Planta|Inseto|Aberra[çc][ãa]o|Gigante|Lefeu|Besta|'
     r'M[áa]quina|Necromante|Divindade|Avatar|Criatura|Bando|Enxame)\b',
     re.I,
 )
+# A ficha de revista (Dragon Brasil) imprime a linha de tipo no formato `raça nível, tamanho`
+# — "Humano 4, Médio", "Anão 10, Médio" — que não é nenhuma das palavras de RE_TIPO. Sem aceitar
+# essa forma, o recorte acha a `Defesa` mas nunca o tipo, e a ficha inteira é descartada.
+RE_TIPO_AMPLO = re.compile(
+    r'^[A-ZÀ-Ú][\wÀ-ú\'’-]+(?:\s*\([^)]{2,40}\))?\s+\d{1,2}\s*,\s*'
+    r'(?:Min[úu]sculo|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\b'
+)
 RE_RUIDO = re.compile(
-    r'\b(?:ND|Defesa|Pontos de Vida|Iniciativa|Deslocamento|Tesouro|Percep[çc][ãa]o|'
-    r'Fort|Ref|Von|Corpo a Corpo|À Distância|Perícias|Equipamento|Magias)\b',
+    r'(?:\bND\s*[\d/]|\b(?:ND|Defesa|Pontos de Vida|Iniciativa|Deslocamento|Tesouro|'
+    r'Percep[çc][ãa]o|Fort|Ref|Von|Corpo a Corpo|À Distância|Perícias|Equipamento|Magias)\b)',
     re.I,
 )
+# Rótulo de sistema impresso como título da caixa (`Tormenta20    ND 7`): o nome da criatura
+# está no título do artigo, não no bloco — aceitar o rótulo criaria ator chamado "Tormenta20".
+RE_SISTEMA = re.compile(
+    r'^(?:Tormenta\s*20|T20|TRPG|3D&T|Savage Worlds|Mutantes\s*&?\s*Malfeitores|M&M|'
+    r'Dragon Age|D&D|D20|Pathfinder|Starfinder|The Expanse|Ordem Paranormal|'
+    r'Dungeons\s*&\s*Dragons|Call of Cthulhu|GURPS)\b',
+    re.I,
+)
+
+
+def eh_linha_de_tipo(linha):
+    """Linha de tipo/tamanho da ficha, nas duas formas que os livros usam."""
+    return bool(RE_TIPO.match(linha) or RE_TIPO_AMPLO.match(linha))
 
 
 def limpa(texto):
@@ -74,6 +103,26 @@ def nome_sem_nd(linha):
     if m:
         return limpa(m.group('nome'))
     return texto
+
+
+def nome_valido(nome):
+    """Um nome de criatura aceito por todos os caminhos do recorte.
+
+    Antes cada caminho repetia `3 <= len <= 70 and not RE_RUIDO`, e uma linha de PROSA que
+    terminava em `ND 2` (ou que estava logo acima da linha de tipo) entrava como nome — o ator
+    nascia chamado "ainda não foi corroborada.". Nome de ficha é título: curto, começa em
+    maiúscula, não termina em pontuação de frase e não é rótulo de sistema.
+    """
+    nome = limpa(nome)
+    if not (3 <= len(nome) <= 70) or len(nome.split()) > 6:
+        return False
+    if nome[-1] in '.,;:!?':
+        return False
+    if RE_RUIDO.search(nome) or RE_SISTEMA.match(nome):
+        return False
+    if not (nome[0].isupper() or nome[0].isdigit()):
+        return False
+    return True
 
 
 def blocos(pagina):
@@ -106,7 +155,7 @@ def nome_e_tipo(bloco_texto):
             # "(ND 1/2)" é rótulo, não nome de criatura.
             if re.match(r'^\(?\s*ND', nome, re.I):
                 continue
-            if 3 <= len(nome) <= 70 and not RE_RUIDO.search(nome):
+            if nome_valido(nome):
                 return nome, linha
     return None, None
 
@@ -156,7 +205,65 @@ def bloco_de_atributos(bloco, ordem, usados):
     return None
 
 
-def fichas_da_pagina(numero, pagina):
+RE_ROTULO_ND = re.compile(r'^\s*ND\s+[\d/]+\s*$', re.I)
+
+
+def cabecalho_com_nd(texto):
+    """Título de ficha de revista: 1–2 linhas curtas com o nome e a última linha só `ND n`.
+
+    Em Dragon Brasil o título é diagramado em versalete e o extrator o cola no FIM do bloco de
+    prosa anterior:
+
+        '...grupo de mercenários.\\nSoldado \\nMercenário \\nND 1'
+
+    Devolve `(nome, rótulo_nd)` ou `None`. O nome só é aceito se cada linha for um pedaço de
+    título (curta, sem pontuação de fim de frase): prosa que termina sem ponto não vira nome.
+    """
+    linhas = [limpa(l) for l in (texto or '').splitlines() if limpa(l)]
+    if len(linhas) < 2 or not RE_ROTULO_ND.match(linhas[-1]):
+        return None
+    nomes = []
+    for linha in reversed(linhas[:-1]):
+        if len(linha) > 34 or len(linha.split()) > 3 or linha[-1] in '.,;:!?':
+            break
+        nomes.insert(0, linha)
+        if len(nomes) == 2:
+            break
+    if not nomes:
+        return None
+    nome = nome_sem_nd(' '.join(nomes))
+    if not nome_valido(nome):
+        return None
+    return nome, limpa(linhas[-1])
+
+
+def cabecalho_pendente(pagina):
+    """Título impresso no pé da página cuja caixa (`Defesa`…) continua na página seguinte.
+
+    Em Dragon Brasil a ficha do Capitão Mercenário (ND 8) tem o título no fim da p. 43 e a caixa
+    inteira na p. 44. Perder o título era perder a ficha: sem nome ela não entra no recorte.
+    Só é pendente o título que está ABAIXO de toda `Defesa` da página — título com caixa na
+    própria página não vaza para a seguinte.
+    """
+    lista = blocos(pagina)
+    defesas = [b for b in lista if RE_DEFESA.search(re.sub(r'\s+', ' ', b['texto']))]
+    if not defesas:
+        return None
+    ultima_defesa = max(b['y1'] for b in defesas)
+    candidatos = []
+    for b in lista:
+        if b['y0'] <= ultima_defesa:
+            continue
+        titulo = cabecalho_com_nd(b['texto'])
+        if titulo:
+            candidatos.append((b['y0'], titulo))
+    if not candidatos:
+        return None
+    candidatos.sort(key=lambda c: c[0])
+    return candidatos[-1][1]
+
+
+def fichas_da_pagina(numero, pagina, pendente=None):
     lista = blocos(pagina)
     ordem = ordem_de_leitura(lista)
     achadas = []
@@ -188,7 +295,7 @@ def fichas_da_pagina(numero, pagina):
             if pos < 0:
                 continue
             candidato = nome_sem_nd(prefixo[pos])
-            if 3 <= len(candidato) <= 70 and not RE_RUIDO.search(candidato):
+            if nome_valido(candidato):
                 nome, tipo = candidato, linha
                 break
         if not nome:
@@ -199,9 +306,41 @@ def fichas_da_pagina(numero, pagina):
                     if not RE_NOME_COM_ND.match(limpa(item)):
                         continue
                     candidato = nome_sem_nd(item)
-                    if 3 <= len(candidato) <= 70 and not RE_RUIDO.search(candidato):
+                    if nome_valido(candidato):
                         nome, tipo = candidato, linha_tipo
                         break
+        nd = None
+        cabecalho = None
+        if not nome:
+            # Título de ficha de revista: nome + `ND n` no fim do bloco de prosa acima, e a linha
+            # de tipo abrindo o bloco da `Defesa`. Só vale o título mais próximo ACIMA na mesma
+            # coluna — herdar o título de outra coluna criaria ficha com nome do vizinho.
+            candidatos = []
+            for vizinho in lista:
+                if vizinho is bloco or vizinho['y0'] >= bloco['y0']:
+                    continue
+                if sobrepoe(bloco, vizinho) < 0.3:
+                    continue
+                titulo = cabecalho_com_nd(vizinho['texto'])
+                if titulo:
+                    candidatos.append((vizinho['y0'], titulo, vizinho))
+            if candidatos:
+                candidatos.sort(key=lambda c: c[0])
+                _, (nome_titulo, rotulo_nd), bloco_titulo = candidatos[-1]
+                linha_tipo = next((l for l in linhas if eh_linha_de_tipo(l)), None)
+                if linha_tipo:
+                    nome, tipo = nome_titulo, linha_tipo
+                    nd = rotulo_nd
+                    cabecalho = bloco_titulo['texto']
+        if not nome and pendente:
+            # Título da página anterior: só vale para a PRIMEIRA caixa da página, que é a
+            # continuação dele. Qualquer outra caixa herdaria o nome do vizinho de cima.
+            defesas = [b for b in lista if RE_DEFESA.search(re.sub(r'\s+', ' ', b['texto']))]
+            if defesas and min(defesas, key=lambda b: b['y0']) is bloco:
+                linha_tipo = next((l for l in linhas if eh_linha_de_tipo(l)), None)
+                if linha_tipo:
+                    nome, tipo = pendente[0], linha_tipo
+                    nd = pendente[1]
         if not nome:
             continue
 
@@ -221,8 +360,8 @@ def fichas_da_pagina(numero, pagina):
 
         # ND: o rótulo da caixa fica na mesma faixa horizontal da criatura, à direita
         # do nome e próximo em Y da Defesa. Escolher por distância (e não "o primeiro
-        # ND abaixo") evita herdar o ND da ficha vizinha na mesma página.
-        nd = None
+        # ND abaixo") evita herdar o ND da ficha vizinha na mesma página. Quando o ND já veio
+        # do título (ficha de revista), a busca por proximidade é o vizinho de coluna: não roda.
         melhor = None
         for outro in lista:
             casou = RE_ND.search(re.sub(r'\s+', ' ', outro['texto']))
@@ -231,7 +370,7 @@ def fichas_da_pagina(numero, pagina):
             distancia = abs(outro['y0'] - bloco['y0'])
             if distancia <= 150 and (melhor is None or distancia < melhor[0]):
                 melhor = (distancia, outro)
-        if melhor:
+        if melhor and nd is None:
             nd = RE_ND.search(re.sub(r'\s+', ' ', melhor[1]['texto'])).group(0)
             if melhor[1]['texto'] not in partes:
                 partes.append(melhor[1]['texto'])
@@ -249,7 +388,7 @@ def fichas_da_pagina(numero, pagina):
             faltando.append('ND')
         if not RE_PV.search(achatado):
             faltando.append('PV')
-        if not RE_ATRIBUTOS.search(achatado):
+        if not RE_ATRIBUTOS_LINHA.search(achatado):
             faltando.append('atributos')
         achadas.append({
             'pagina': numero,
@@ -258,8 +397,58 @@ def fichas_da_pagina(numero, pagina):
             'nd': nd,
             'texto': texto,
             'faltando': faltando,
+            'cabecalho': cabecalho,
+            'y1': bloco['y1'],
+            'pagina_altura': pagina.rect.height,
         })
     return achadas
+
+
+RE_FIM_DE_CORPO = re.compile(r'Per[íi]cias|Equipamento|Tesouro', re.I)
+
+
+def _faltando(texto, nd):
+    achatado = re.sub(r'\s+', ' ', texto)
+    faltando = []
+    if not nd:
+        faltando.append('ND')
+    if not RE_PV.search(achatado):
+        faltando.append('PV')
+    if not RE_ATRIBUTOS.search(achatado):
+        faltando.append('atributos')
+    return faltando
+
+
+def continuacao_de_corpo(ficha, proxima):
+    """Corpo da ficha que estourou a página: ataque, atributos e perícias no topo da seguinte.
+
+    Em Dragon Brasil a caixa do Javaporco Gigante (ND 1, p. 62) termina em `Deslocamento` no pé
+    da coluna e continua na p. 63 com `Corpo a Corpo ...` e `for 16, Des 10, ...`. Sem juntar as
+    duas metades a ficha fica sem atributos e o ator não nasce — e a fonte TEM a ficha.
+
+    Só vale quando: a `Defesa` encosta no pé da página (> 140pt do rodapé), a página seguinte
+    começa com corpo de ficha e os atributos aparecem ANTES da próxima `Defesa`. Depois de uma
+    `Defesa` começa outra criatura, e juntar ali seria colar atributo do vizinho.
+    """
+    if 'atributos' not in ficha.get('faltando', []):
+        return None
+    # Ficha completa imprime Perícias/Equipamento/Tesouro DEPOIS dos atributos. Se algum deles
+    # já aparece, o corpo não está truncado: a página seguinte é de outro assunto.
+    if RE_FIM_DE_CORPO.search(ficha.get('texto', '')):
+        return None
+    partes = []
+    for indice, bloco in enumerate(blocos(proxima)):
+        if indice == 0 and bloco['y0'] > 130:
+            return None  # a página seguinte não abre com corpo de ficha
+        achatado = re.sub(r'\s+', ' ', bloco['texto'])
+        if RE_DEFESA.search(achatado) or cabecalho_com_nd(bloco['texto']):
+            return None  # começou outra criatura
+        partes.append(bloco['texto'])
+        if RE_ATRIBUTOS_LINHA.search(achatado):
+            return chr(10).join(limpa(p) for p in partes)
+        if bloco['y0'] > 320:
+            return None
+    return None
 
 
 def main():
@@ -277,10 +466,22 @@ def main():
         return
 
     fichas = []
-    for numero, pagina in enumerate(doc, start=1):
+    pendente = None
+    for numero in range(1, doc.page_count + 1):
         if args.limite and numero > args.limite:
             break
-        fichas.extend(fichas_da_pagina(numero, pagina))
+        pagina = doc[numero - 1]
+        novas = fichas_da_pagina(numero, pagina, pendente)
+        if numero < doc.page_count:
+            proxima = doc[numero]
+            for ficha in novas:
+                extra = continuacao_de_corpo(ficha, proxima)
+                if extra:
+                    ficha['texto'] = ficha['texto'] + chr(10) + extra
+                    ficha['continuacao_pagina'] = numero + 1
+                    ficha['faltando'] = _faltando(ficha['texto'], ficha['nd'])
+        fichas.extend(novas)
+        pendente = cabecalho_pendente(pagina)
     doc.close()
 
     completas = [f for f in fichas if not f['faltando']]

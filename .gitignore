@@ -27,3 +27,6 @@ yarn-error.log*
 # Evidências de tela: o PNG pesa (8-12 MB por material) e só prova o que o
 # `report.json` já descreve em texto; o repositório guarda o relatório, não o bitmap.
 catalogo/materiais/*/playwright-evidencias/*.png
+
+# rascunho de sessao (nunca versionar)
+.tmp/

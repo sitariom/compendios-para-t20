@@ -1327,3 +1327,56 @@ Maça Monstruosa (Megalokk), Machado Lamnoriano (Thwor) e mais. Itens `CRIADO` *
 
 **Gates.** Suíte **158 → 160** (`itensDeCatalogoMagico` 19 itens + mapeamento de categoria);
 `test:packs` 4/4; `npm run audit` **261** (inalterado).
+
+## 2026-12-08 (43) — ficha de revista: título em versalete e corpo que estoura a página
+
+**O que.** 18 materiais de Dragon Brasil estavam `PENDENTE` em atores com a prova "N página(s) com
+marcador". O marcador de triagem (`ND n` + `Defesa n` + `PV n` na mesma página) estava CERTO: as
+fichas existem, no formato de revista. O `extract-statblocks.py` encontrava a `Defesa` e perdia a
+ficha por não achar o nome.
+
+**Diagramação (medida nas páginas).** O título é versalete e o extrator o cola no **fim do bloco de
+prosa anterior**:
+
+```
+...um grupo de mercenários.
+Soldado
+Mercenário
+ND 1
+```
+
+e a linha de tipo abre o bloco seguinte: `Humano 4, Médio`, `Anão 10, Médio`, `Osteon 11, Médio`
+(formato `raça nível, tamanho`, que não é nenhuma palavra de `RE_TIPO`). Duas consequências: o nome
+nunca estava acima da linha de tipo DENTRO do bloco, e a linha de tipo nem casava.
+
+**Extração.** `cabecalho_com_nd()` lê o título (1–2 linhas curtas + `ND n` na última linha) e
+`fichas_da_pagina()` aceita o título mais próximo ACIMA na mesma coluna. `RE_TIPO_AMPLO` aceita
+`raça nível, tamanho`. `cabecalho_pendente()`/`continuacao_de_corpo()` costuram as duas quebras de
+página: título no pé de uma página com a caixa na seguinte (Capitão Mercenário, ND 8) e corpo
+(ataque, atributos, perícias) no topo da seguinte (Javaporco Gigante). As duas só valem para a
+PRIMEIRA caixa da página — herdar do vizinho criaria ator com nome alheio.
+
+**Fidelidade.** `nome_valido()` centraliza o crivo: título curto, primeira letra maiúscula, sem
+pontuação de frase, sem rótulo de sistema (`Tormenta20 ND 7`, `3D&T`, `M&M`) e sem `ND` colado em
+dígito. Antes cada caminho repetia `3 <= len <= 70 and not RE_RUIDO` e uma linha de prosa virava
+nome (`ainda não foi corroborada.`, `Animal 7, Grande`). A completude passou a exigir a **linha dos
+seis atributos** — `Os mortos-vivos têm For 2, Des 2` em prosa fazia ficha truncada passar por
+completa.
+
+**Parser canônico.** `RE_TIPO_RACA` (mesma forma `raça nível, tamanho`), `ND x` nunca é nome
+(`escolherNome`) e o runner não repete a linha de tipo que o recorte já traz — repetida, o parser
+elegia o próprio tipo como nome.
+
+**Resultado.** Atores `CRIADO` **90 → 94**; pendentes **18 → 14**. 15 fichas novas: Soldado,
+Sargento, Carcereiro, Vidente, Espião, Gorlogg de Estimação e Capitão (DB-0157), Javaporco Gigante,
+Mithanar e Dracnídea (DB-0183), Galadriel (DB-0185), Nahobino, Yoko Hiromine, Lilith e Leanan Sidhe
+(DB-0205). Packs **377 → 381**. Materiais completos **154 → 158**, pendentes **24**.
+
+**Gates.** Suíte **160/160**; `test:packs` 4/4; `npm run audit` **261** (inalterado).
+
+**Aberto (14 atores).** `DB-0169`, `DB-0173`, `DB-0178`, `DB-0191`, `DB-0218`, `DB-0225` não rendem
+ficha nenhuma: o marcador de triagem veio de blocos **3D&T / Savage Worlds / M&M / Dragon Age** de
+artigos de adaptação — a ficha T20 não existe ali. `DB-0174` e `DB-0179` têm ficha T20 real sob o
+título `Tormenta20 ND 7` (o nome da criatura é o do artigo, "Jinx"): exige autoria com o título do
+artigo, não extração por bloco. `DB-0188`, `DB-0196`, `DB-0198`, `DB-0202`, `DB-0208`, `DB-0217`
+ainda têm ficha truncada (atributos em coluna que o recorte não alcança).

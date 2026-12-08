@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-08T06:46:41.545Z",
+ "gerado_em": "2026-12-08T08:14:30.399Z",
  "resumo": {
   "materiais": 182,
-  "completos": 154,
-  "pendentes": 28,
+  "completos": 158,
+  "pendentes": 24,
   "porTipo": {
    "atores": {
-    "CRIADO": 86,
+    "CRIADO": 90,
     "AUSENTE_NA_FONTE": 74,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 18
+    "PENDENTE": 14
    },
    "itens": {
     "CRIADO": 28,
@@ -1648,8 +1648,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1668,7 +1668,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0158",
@@ -2480,8 +2480,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "7 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
@@ -2500,7 +2500,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0184",
@@ -2544,8 +2544,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -2564,7 +2564,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0186",
@@ -3184,8 +3184,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "8 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3204,7 +3204,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0206",

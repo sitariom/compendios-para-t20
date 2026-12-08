@@ -38,6 +38,15 @@ const RE_ATRIBUTOS = new RegExp(
   'i'
 );
 const RE_TIPO_LINHA = /^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-Vivo|Drag[ãa]o|Dem[ôo]nio|Elemental|Planta|Inseto|Aberra[çc][ãa]o|Gigante|Lefeu|Besta)\b/i;
+// A ficha de revista (Dragon Brasil) imprime o tipo como `raça nível, tamanho` — "Humano 4, Médio",
+// "Anão 10, Médio", "Osteon 11, Médio" —, forma que não é nenhuma palavra da lista acima. Sem
+// aceitá-la, as fichas da edição eram recusadas com "parser canônico não fechou o bloco".
+const RE_TIPO_RACA = /^([A-ZÀ-Ú][\wÀ-ú'’-]+(?:\s*\([^)]{2,40}\))?)\s+\d{1,2}\s*,\s*(?:Mi[úu]do|Pequeno|M[ée]dio|Grande|Enorme|Colossal)\b/i;
+
+/** Casa a linha de tipo nas duas formas e devolve o `match` (grupo 1 = palavra do tipo). */
+function casarLinhaTipo(linha) {
+  return RE_TIPO_LINHA.exec(linha) || RE_TIPO_RACA.exec(linha);
+}
 
 const TAMANHOS = {
   miúdo: 'min',
@@ -102,6 +111,7 @@ function escolherNome(antes, idxTipo) {
     if (/^[a-záéíóúâêôãõç]/.test(linha)) continue;
     if (/\d{2,}/.test(linha)) continue;
     if (/^(Corpo a Corpo|À Distância|Perícias|Tesouro|Deslocamento|Iniciativa)\b/i.test(linha)) continue;
+    if (/^ND\s*\d/i.test(linha)) continue;
     return linha;
   }
   return null;
@@ -123,14 +133,14 @@ function extrairBloco(texto, pagina) {
   if (!atributos) return null;
 
   const antes = t.slice(0, defesa.index).split(/\n/).map((l) => l.trim()).filter(Boolean);
-  const linhaTipoIdx = [...antes].reverse().findIndex((l) => RE_TIPO_LINHA.test(l));
+  const linhaTipoIdx = [...antes].reverse().findIndex((l) => casarLinhaTipo(l));
   if (linhaTipoIdx === -1) return null;
   const idxTipo = antes.length - 1 - linhaTipoIdx;
   const linhaTipo = antes[idxTipo];
   const nome = escolherNome(antes, idxTipo);
   if (!nome) return null;
 
-  const tipoPalavra = linhaTipo.match(RE_TIPO_LINHA)[1].toLowerCase();
+  const tipoPalavra = casarLinhaTipo(linhaTipo)[1].toLowerCase();
   const subtipo = (linhaTipo.match(/\(([^)]+)\)/) || [])[1] || '';
   const tamanhoPalavra =
     (linhaTipo.match(/\b(Miúdo|Miudo|Pequeno|Médio|Medio|Grande|Enorme|Colossal)\b/i) || [])[1] || '';
