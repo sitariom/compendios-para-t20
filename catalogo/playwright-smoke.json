@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-08T02:55:11.472Z",
+  "executado_em": "2026-12-08T03:22:09.792Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.26",
+    "versionBefore": "2.7.27",
     "confirmedDialog": false,
-    "versionAfter": "2.7.27",
+    "versionAfter": "2.7.28",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.7.27",
+      "version": "2.7.28",
       "active": true
     },
-    "packsCount": 321,
+    "packsCount": 327,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -1269,12 +1269,28 @@
         "indexSize": 6
       },
       {
+        "collection": "compendios-para-t20.pub-ameacas-art-armas",
+        "name": "pub-ameacas-art-armas",
+        "label": "Armas (PUB-AMEACAS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 14
+      },
+      {
         "collection": "compendios-para-t20.pub-ameacas-art-diarios",
         "name": "pub-ameacas-art-diarios",
         "label": "Diários (PUB-AMEACAS-DE-ARTON)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 49
+      },
+      {
+        "collection": "compendios-para-t20.pub-ameacas-art-equipamentos",
+        "name": "pub-ameacas-art-equipamentos",
+        "label": "Equipamentos (PUB-AMEACAS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.pub-ameacas-art-tabelas",
@@ -1517,6 +1533,14 @@
         "indexSize": 12
       },
       {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-armas",
+        "name": "pub-ghanor-rpg-armas",
+        "label": "Armas (PUB-GHANOR-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 45
+      },
+      {
         "collection": "compendios-para-t20.pub-ghanor-rpg-diarios",
         "name": "pub-ghanor-rpg-diarios",
         "label": "Diários (PUB-GHANOR-RPG)",
@@ -1597,6 +1621,14 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.pub-livro-base-armas",
+        "name": "pub-livro-base-armas",
+        "label": "Armas (PUB-LIVRO-BASICO)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 35
+      },
+      {
         "collection": "compendios-para-t20.pub-livro-base-diarios",
         "name": "pub-livro-base-diarios",
         "label": "Diários (PUB-LIVRO-BASICO)",
@@ -1605,12 +1637,28 @@
         "indexSize": 49
       },
       {
+        "collection": "compendios-para-t20.pub-livro-base-equipamentos",
+        "name": "pub-livro-base-equipamentos",
+        "label": "Equipamentos (PUB-LIVRO-BASICO)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 12
+      },
+      {
         "collection": "compendios-para-t20.pub-livro-base-magias",
         "name": "pub-livro-base-magias",
         "label": "Magias (PUB-LIVRO-BASICO)",
         "type": "Item",
         "locked": true,
         "indexSize": 154
+      },
+      {
+        "collection": "compendios-para-t20.pub-skyfall-armas",
+        "name": "pub-skyfall-armas",
+        "label": "Armas (PUB-SKYFALL-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 12
       },
       {
         "collection": "compendios-para-t20.pub-skyfall-diarios",
@@ -2608,8 +2656,8 @@
     "packFoldersCount": 137
   },
   "local_manifest": {
-    "version": "2.7.27",
-    "packsCount": 321
+    "version": "2.7.28",
+    "packsCount": 327
   },
   "pack_sync_match": true,
   "sample_doc_check": {

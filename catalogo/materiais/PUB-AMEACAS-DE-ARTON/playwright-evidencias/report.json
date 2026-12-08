@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.18",
-    "packsCount": 208,
-    "packFoldersCount": 114
+    "moduleVersion": "2.7.28",
+    "packsCount": 327,
+    "packFoldersCount": 137
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-07T04:46:33.657Z",
+  "executado_em": "2026-12-08T03:26:06.573Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -37,13 +37,15 @@
   "modo": "deep",
   "cobertura": {
     "tipos_cobertos": [
-      "JournalEntry:doc"
+      "JournalEntry:doc",
+      "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "JournalEntry:doc": 2
+      "JournalEntry:doc": 3,
+      "RollTable:doc": 3
     },
-    "total_amostras": 2,
-    "aprovadas": 2,
+    "total_amostras": 6,
+    "aprovadas": 6,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -214,6 +216,235 @@
         }
       ],
       "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-ameacas-de-arton:1ybuHhj973Dp9sgl",
+      "nome": "ND 17 — Ameaças de Arton, p. 283–292",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_1ybuHhj973Dp9sgl.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 283",
+          "chars": 4224,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 284",
+          "chars": 2685,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 285",
+          "chars": 1593,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 286",
+          "chars": 4336,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 287",
+          "chars": 3090,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 288",
+          "chars": 2840,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 289",
+          "chars": 2141,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 290",
+          "chars": 2670,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 291",
+          "chars": 3400,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 292",
+          "chars": 2152,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-ameacas-de-arton:3uMFgEIGP9ZwIjDN",
+      "nome": "Tabela — Ameaças de Arton, p. 64 (Ameaças de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\RollTable_3uMFgEIGP9ZwIjDN.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 64. Role 1d6. 1d6 1d6 1 1 1 Definhamento. Criaturas na áre Definhamento. Criaturas na área perdem 10d8 pontos de vida e ficam debilitadas (Fort CD 52 evita).",
+          "resultado": [
+            "Definhamento. Criaturas na áre"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-ameacas-de-arton:gH8j4hgStfjGKqf3",
+      "nome": "Tabela — Ameaças de Arton, p. 84 (Ameaças de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\RollTable_gH8j4hgStfjGKqf3.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 4,
+        "sorteados": 4,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 84. Role 1d4. 1d4 1d4 4 4 4 Gera um efeito semelhante ao d Gera um efeito semelhante ao da magia Névoa, centrada no alvo, com o aprimoramento de cheiro horrível (Fort CD 18 evita). Grand Finale (Reação) Quando o goblin-bomba chegar a 0 PV, role 1d6: um resultado 1 ou 2 significa que todas as granadas explodem; o goblin e seu equipamento são des",
+          "resultado": [
+            "Gera um efeito semelhante ao d"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-ameacas-de-arton:gJP2S73yerYaiq7g",
+      "nome": "Tabela — Ameaças de Arton, p. 342 (Ameaças de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\RollTable_gJP2S73yerYaiq7g.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 342. Role 1d6. 1d6 1d6 5 5 5 Pólipos (Movimento). Uma vez p Pólipos (Movimento). Uma vez por cena, o defeituoso expele uma nuvem de pólipos venenosos. Criaturas em um raio de 9m ao redor dele perdem 4d12 PV e ficam enjoadas por veneno por 1 rodada (Fort CD 22 reduz a perda de vida à metade e evita a condição). Cada enxerto adicional permite usa",
+          "resultado": [
+            "Pólipos (Movimento). Uma vez p"
+          ]
+        }
+      },
       "macro": null,
       "playlist": null,
       "deep_erro": null

@@ -1014,3 +1014,19 @@ proximidade de coluna), não uma regex nova.
 **Learned.** Quando um campo falta em massa, o defeito costuma ser de **caractere**, não de layout:
 medir o histograma de `faltando` antes de reescrever o parser é o que separa um dia de trabalho de
 uma linha.
+
+## 2026-12-08 (33) — v2.7.28 no mundo e gate de tela nas quatro obras de item
+
+**O que.** Release **v2.7.28** (327 packs) publicada e sincronizada: `--update-module --smoke`
+APROVADO com **327 packs ativos = 327 locais**. O gate de tela rodou nas quatro obras que receberam
+item e aprovou todas: Livro Básico (6 amostras), Ameaças de Arton (6), Ghanor RPG (3), Skyfall (3).
+Item novo renderiza com preço, dano/proteção e `Fonte:`.
+
+**Estado do acervo (medido).** 99 de 182 completos · pendentes: **atores 54, itens 77, tabelas 10**
+· diários e macros zero. Catálogo segue 115 `PUBLICADO`, 67 `SEM_CONTEUDO_T20`, 68 `LEGADO_MANUAL`.
+Suíte **125/125**; `npm run audit` **245**; `test:packs` 4/4.
+
+**Por que atores não fecharam nesta onda.** A extração existe e melhorou (+52 fichas só corrigindo o
+sinal U+2212), mas 138 fichas de Ameaças ainda falham por `atributos`, porque a linha mora em bloco
+separado fora do corte vertical por `Defesa`. Criar ator sem atributo seria inventar ficha — a fila
+segue honesta até o passe por caixa existir.

@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.18",
-    "packsCount": 208,
-    "packFoldersCount": 114
+    "moduleVersion": "2.7.28",
+    "packsCount": 327,
+    "packFoldersCount": 137
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-07T04:50:05.851Z",
+  "executado_em": "2026-12-08T03:27:03.951Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -40,10 +40,10 @@
       "JournalEntry:doc"
     ],
     "amostras_por_tipo": {
-      "JournalEntry:doc": 2
+      "JournalEntry:doc": 3
     },
-    "total_amostras": 2,
-    "aprovadas": 2,
+    "total_amostras": 3,
+    "aprovadas": 3,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -210,6 +210,91 @@
         {
           "nome": "p. 12",
           "chars": 2183,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-skyfall-rpg:ghPdpDjgTWQSIg0p",
+      "nome": "Skyfall RPG — p. 23–32",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-SKYFALL-RPG\\playwright-evidencias\\JournalEntry_ghPdpDjgTWQSIg0p.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 23",
+          "chars": 3901,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 1656,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 2934,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 3470,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 2231,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 2457,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 2925,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 4099,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 3954,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 32",
+          "chars": 3436,
           "temFonte": true
         }
       ],
