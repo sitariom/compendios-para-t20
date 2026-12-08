@@ -1173,3 +1173,8 @@ projeto é não deixar documento com número errado só porque o pack já existi
 **Aberto.** 20 materiais seguem pendentes em atores: o Python acha ficha neles mas 1 ou 2 por edição,
 e o parser canônico recusa as demais (layout de revista em duas colunas com a ficha cortada). A
 diferença entre "completa" no Python e "aceita" no parser é a próxima dívida a medir.
+
+**Mundo sincronizado.** Release **v2.7.31** publicada (assets pelo workflow) e mundo
+`teste-compendios-para-t20` atualizado: `2.7.29 -> 2.7.31`, smoke **APROVADO** com **365 packs ativos
+= 365 locais**. O gate de tela das 11 obras novas (23 atores + 15 itens) fica declarado como dívida:
+o smoke prova carregamento e contagem, não a ficha aberta em cada uma.
