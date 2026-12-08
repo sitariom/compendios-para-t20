@@ -77,3 +77,26 @@ test('tamanhos além de Médio: Miúdo continua `min` e Imenso vira `enor`', () 
   assert.ok(imenso, 'Imenso aceito');
   assert.equal(imenso.tamanho, 'enor');
 });
+
+// Calibração real: o colosso não tem Inteligência e a ficha imprime `Int —`. Exigir dígito
+// derrubava a linha dos seis atributos — 35 fichas de Ameaças de Arton nasciam incompletas.
+const SEM_INTELIGENCIA = `Colosso Supremo
+Construto 20, Colossal
+Defesa 46, Fort +31, Ref +19, Von +20
+Pontos de Vida 675
+For 40, Des 8, Con 30, Int —, Sab 10, Car 1
+ND 14`;
+
+test('atributo impresso como travessão (`Int —`) vale 0 e fica declarado', () => {
+  const bloco = extrairBloco(SEM_INTELIGENCIA, 39);
+  assert.ok(bloco, 'bloco fechado');
+  assert.equal(bloco.atributos.int, 0);
+  assert.deepStrictEqual(bloco.atributosTravessao, ['int'], 'o zero é impresso, não medido');
+  assert.equal(bloco.tamanho, 'col');
+});
+
+test('ficha sem travessão não declara travessão', () => {
+  const bloco = extrairBloco(SEM_INTELIGENCIA.replace('Int —', 'Int 2'), 39);
+  assert.deepStrictEqual(bloco.atributosTravessao, []);
+  assert.equal(bloco.atributos.int, 2);
+});

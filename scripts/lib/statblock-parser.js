@@ -33,8 +33,11 @@ const RE_TESOURO = /Tesouro\s+([^\n]+)/i;
 // O sinal negativo muda de glifo conforme a diagramação: `-` (hífen), `−` (menos U+2212) e `–`
 // (travessão U+2013, que a Dragon Brasil usa em "Int –4"). Aceitar os três é ler o que está impresso.
 const SINAL = '[+\\-\\u2212\\u2013\\u2014]?';
+// `Int —` é o valor IMPRESSO de quem não tem o atributo (construto, colosso). Exigir dígito
+// derrubava a linha dos seis atributos: 35 fichas de Ameaças de Arton ficavam "incompletas".
+const VALOR = `(?:${SINAL}\\d+|\\u2014|\\u2013|-)`;
 const RE_ATRIBUTOS = new RegExp(
-  `For\\s*(${SINAL}\\d+)\\s*,\\s*Des\\s*(${SINAL}\\d+)\\s*,\\s*Con\\s*(${SINAL}\\d+)\\s*,\\s*Int\\s*(${SINAL}\\d+)\\s*,\\s*Sab\\s*(${SINAL}\\d+)\\s*,\\s*Car\\s*(${SINAL}\\d+)`,
+  `For\\s*(${VALOR})\\s*,\\s*Des\\s*(${VALOR})\\s*,\\s*Con\\s*(${VALOR})\\s*,\\s*Int\\s*(${VALOR})\\s*,\\s*Sab\\s*(${VALOR})\\s*,\\s*Car\\s*(${VALOR})`,
   'i'
 );
 const RE_TIPO_LINHA = /^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-Vivo|Drag[ãa]o|Dem[ôo]nio|Elemental|Planta|Inseto|Aberra[çc][ãa]o|Gigante|Lefeu|Besta)\b/i;
@@ -207,6 +210,11 @@ function extrairBloco(texto, pagina) {
       sab: numero(atributos[5]),
       car: numero(atributos[6])
     },
+    // Lista o atributo cujo valor impresso é travessão (`Int —`): vale 0 na ficha, mas quem lê o
+    // ator precisa saber que o zero não foi medido — foi impresso como ausência.
+    atributosTravessao: ['for', 'des', 'con', 'int', 'sab', 'car'].filter((_, i) =>
+      /^[\u2014\u2013-]$/.test(String(atributos[i + 1] || '').trim())
+    ),
     ataquescac: normalizaTexto(cac),
     ataquesad: normalizaTexto(ad),
     pericias,

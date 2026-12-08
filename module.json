@@ -159,6 +159,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0174-ameacas",
+      "label": "Ameaças (DB-0174)",
+      "path": "packs/revistas/dragao-brasil/edicao-174/db-0174-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0174-diarios",
       "label": "Diários (DB-0174)",
       "path": "packs/revistas/dragao-brasil/edicao-174/db-0174-diarios",
@@ -502,6 +509,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0208-ameacas",
+      "label": "Ameaças (DB-0208)",
+      "path": "packs/revistas/dragao-brasil/edicao-208/db-0208-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0208-diarios",
       "label": "Diários (DB-0208)",
       "path": "packs/revistas/dragao-brasil/edicao-208/db-0208-diarios",
@@ -618,6 +632,13 @@
       "label": "Diários (DB-0215)",
       "path": "packs/revistas/dragao-brasil/edicao-215/db-0215-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0217-ameacas",
+      "label": "Ameaças (DB-0217)",
+      "path": "packs/revistas/dragao-brasil/edicao-217/db-0217-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -3414,6 +3435,27 @@
           "sorting": "m",
           "packs": [
             "db-0196-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #174",
+          "sorting": "m",
+          "packs": [
+            "db-0174-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #208",
+          "sorting": "m",
+          "packs": [
+            "db-0208-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #217",
+          "sorting": "m",
+          "packs": [
+            "db-0217-ameacas"
           ]
         }
       ]

@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-01",
-  "total": 330,
+  "total": 333,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -2747,6 +2747,27 @@
       "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
       "citacao": "Já enterrei metade desta vila. Você acha mesmo que eu vou ter medo de você no meu quintal?",
       "reporte": "O velho abriu a porta com a espada curta já na mão e o arco pendurado nas costas. Andava devagar até a metade do quintal, e depois não andava mais: ficava parado, esperando que eu chegasse perto."
+    },
+    {
+      "id": "U2ibvFIskNYHUcpu",
+      "nome": "Colosso Supremo",
+      "pack": "packs/revistas/dragao-brasil/edicao-174/db-0174-ameacas",
+      "citacao": "Eu fui feito para durar mais que a cidade que me encomendou. Não tenho pressa, e vocês têm pouca.",
+      "reporte": "O colosso não se mexeu quando entrei no pátio, e isso foi pior do que se tivesse avançado. Contei duas balistas nos ombros e um cheiro de óleo velho no ar. Anotei a espada titânica: quando ela sobe, não há escudo que resolva."
+    },
+    {
+      "id": "HiRimBREeuXXtGCp",
+      "nome": "Texugo",
+      "pack": "packs/revistas/dragao-brasil/edicao-208/db-0208-ameacas",
+      "citacao": "Passa longe do buraco. Eu cavo aqui, durmo aqui, e não divido o que é meu com ninguém.",
+      "reporte": "O texugo saiu da toca de lado, com a pelagem eriçada e sem nenhum aviso. Acertei uma flecha e ele ficou mais bravo, não mais lento. Anotei: quando ele sangra, ataca melhor, então não vale provocar de longe."
+    },
+    {
+      "id": "TxkGELijPtkMCewl",
+      "nome": "Bandoleiro Sátiro",
+      "pack": "packs/revistas/dragao-brasil/edicao-217/db-0217-ameacas",
+      "citacao": "Guardem o ouro e escutem a flauta. Se a música pegar vocês, nem vão lembrar por que estavam com pressa.",
+      "reporte": "Os sátiros cercaram a estrada sem pressa nenhuma, como quem já sabe o resultado. Um deles tocou a flauta antes de qualquer flecha, e o nosso guia sentou no chão sorrindo. Registro que a música vem primeiro e o arco depois."
     }
   ]
 }

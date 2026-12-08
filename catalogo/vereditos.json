@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-08T18:29:54.401Z",
+ "gerado_em": "2026-12-08T18:43:06.000Z",
  "resumo": {
   "materiais": 182,
-  "completos": 163,
-  "pendentes": 19,
+  "completos": 166,
+  "pendentes": 16,
   "porTipo": {
    "atores": {
-    "CRIADO": 95,
+    "CRIADO": 98,
     "AUSENTE_NA_FONTE": 74,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 9
+    "PENDENTE": 6
    },
    "itens": {
     "CRIADO": 28,
@@ -2192,8 +2192,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "7 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -2212,7 +2212,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0175",
@@ -3280,8 +3280,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3300,7 +3300,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0209",
@@ -3568,8 +3568,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3588,7 +3588,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0218",

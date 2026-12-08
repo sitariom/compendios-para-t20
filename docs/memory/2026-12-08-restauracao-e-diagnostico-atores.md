@@ -179,3 +179,36 @@ Enriquecer a descrição com a prosa da revista fica para uma onda de revisão, 
 | pendências totais | 24 | **19** (atores 9 · itens 7 · tabelas 3) |
 
 Suíte **165/165** medida depois do último edit (não inferida).
+
+## 8. Lote 2 — o travessão do atributo valia 35 fichas
+
+Duas correções no recorte, ambas de um caractere:
+
+1. **`Int —`** (criatura sem Inteligência) derrubava a linha dos seis atributos: `RE_ATRIBUTOS`
+   exigia dígito. Aceitar o travessão vale 0 na ficha, e o parser agora **declara**
+   `atributosTravessao: ['int']` — o zero é impresso, não medido.
+2. **`ND ½` achado por proximidade** não passava pelo normalizador (só o do título passava), e o
+   parser exige `ND <dígito>`.
+
+**Efeito medido no recorte:** Ameaças de Arton **248 → 283** fichas completas; DB-0174, DB-0202,
+DB-0208 e DB-0217 passaram a fechar ficha completa.
+
+**Aplicados (lote 2):** Colosso Supremo (DB-0174 p. 39), Texugo (DB-0208 p. 56) e
+Bandoleiro Sátiro (DB-0217 p. 76) — bio de duas vozes em
+`scripts/data/biografias-autorais-lote2.json`.
+
+### Placar (medido por `npm run vereditos`)
+
+| métrica | retomada | lote 1 | agora |
+|---|---:|---:|---:|
+| materiais completos | 158/182 | 163/182 | **166/182** |
+| atores `CRIADO` | 90 | 95 | **98** |
+| atores `PENDENTE` | 14 | 9 | **6** |
+| pendências totais | 24 | 19 | **16** (atores 6 · itens 7 · tabelas 3) |
+
+Gates: suíte **167/167**, `test:packs` 4/4, `test:biography` 8/8, `audit` **261**,
+conformance com **14 atores novos / 84 checagens / 0 erros**.
+
+**Ainda sem ficha (6 materiais de ator):** DB-0173, DB-0178, DB-0198, DB-0202, DB-0218, DB-0225.
+DB-0202 (Garra-Zumbi) tem a ficha certa mas o recorte arrasta o bloco do vizinho ("Tudere ND ¼")
+para dentro do texto; DB-0218/0225 têm o nome na última linha do bloco de seção e o ND solto.

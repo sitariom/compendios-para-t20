@@ -1,37 +1,21 @@
 {
-  "gerado_em": "2026-12-08T18:25:30.937Z",
+  "gerado_em": "2026-12-08T18:40:26.858Z",
   "aplicado": true,
   "totais": {
     "materiais": 1,
-    "fichas": 9,
-    "aceitas": 6,
-    "criadas": 6
+    "fichas": 1,
+    "aceitas": 1,
+    "criadas": 1
   },
   "materiais": [
     {
-      "material_id": "DB-0196",
-      "pack": "db-0196-ameacas",
-      "fichas": 9,
-      "completas": 6,
-      "aceitas": 6,
-      "criadas": 6,
-      "rejeitadas": [
-        {
-          "pagina": 71,
-          "nome": "Danim Venerável",
-          "motivo": "parser canônico não fechou o bloco"
-        },
-        {
-          "pagina": 72,
-          "nome": "Danim Adulto",
-          "motivo": "parser canônico não fechou o bloco"
-        },
-        {
-          "pagina": 72,
-          "nome": "Danim Jovem",
-          "motivo": "parser canônico não fechou o bloco"
-        }
-      ]
+      "material_id": "DB-0217",
+      "pack": "db-0217-ameacas",
+      "fichas": 1,
+      "completas": 1,
+      "aceitas": 1,
+      "criadas": 1,
+      "rejeitadas": []
     }
   ]
 }

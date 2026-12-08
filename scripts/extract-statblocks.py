@@ -40,18 +40,20 @@ except ImportError:  # pragma: no cover
 # inteira daquele formato: nenhuma página casava e o material ficava "sem ator" sem prova.
 RE_DEFESA = re.compile(r'Defesa\s+\d+\s*[;,]?\s*(?:Fort|For)\s*[+-]?\d+', re.I)
 RE_PV = re.compile(r'(Pontos de Vida|PV)\s*:?\s*\d+', re.I)
-RE_ND = re.compile(r'\bND\s+[\d/]+', re.I)
+RE_ND = re.compile(r'\bND\s+[\d/\u00bd\u2153\u2154]+', re.I)
 # O PDF imprime sinal negativo como U+2212 (−1), não como hífen. Sem aceitar os três traços,
 # 453 fichas de Ameaças/Bestiário/Duelo/Guia/Deuses eram descartadas só por causa do sinal.
 SINAL = r'[+\-−–—]?'
-RE_ATRIBUTOS = re.compile(r'For\s*' + SINAL + r'\d+\s*,\s*Des\s*' + SINAL + r'\d+', re.I)
+# `Int —` é o valor IMPRESSO de quem não tem o atributo (construto, colosso). Exigir dígito
+# derrubava a linha dos seis atributos e a ficha nascia incompleta mesmo com tudo impresso.
+VALOR = r'(?:' + SINAL + r'\d+|—|–|-)'
+RE_ATRIBUTOS = re.compile(r'For\s*' + VALOR + r'\s*,\s*Des\s*' + VALOR, re.I)
 # Ficha completa imprime os SEIS atributos na mesma linha. A checagem frouxa (só `For n, Des n`)
 # aceitava prosa que cita atributos de outra criatura — "Os mortos-vivos têm For 2, Des 2 ..." —
 # como ficha completa, e o ator nascia sem atributo nenhum.
 RE_ATRIBUTOS_LINHA = re.compile(
-    r'For\s*' + SINAL + r'\d+\s*,\s*Des\s*' + SINAL + r'\d+\s*,\s*Con\s*' + SINAL +
-    r'\d+\s*,\s*Int\s*' + SINAL + r'\d+\s*,\s*Sab\s*' + SINAL + r'\d+\s*,\s*Car\s*' +
-    SINAL + r'\d+',
+    r'For\s*' + VALOR + r'\s*,\s*Des\s*' + VALOR + r'\s*,\s*Con\s*' + VALOR +
+    r'\s*,\s*Int\s*' + VALOR + r'\s*,\s*Sab\s*' + VALOR + r'\s*,\s*Car\s*' + VALOR,
     re.I,
 )
 RE_TIPO = re.compile(
@@ -423,7 +425,7 @@ def fichas_da_pagina(numero, pagina, pendente=None):
             if distancia <= 150 and (melhor is None or distancia < melhor[0]):
                 melhor = (distancia, outro)
         if melhor and nd is None:
-            nd = RE_ND.search(re.sub(r'\s+', ' ', melhor[1]['texto'])).group(0)
+            nd = nd_normalizado(RE_ND.search(re.sub(r'\s+', ' ', melhor[1]['texto'])).group(0))
             if melhor[1]['texto'] not in partes:
                 partes.append(melhor[1]['texto'])
 
