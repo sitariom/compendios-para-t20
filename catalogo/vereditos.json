@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T06:37:32.756Z",
+ "gerado_em": "2026-12-08T06:46:41.545Z",
  "resumo": {
   "materiais": 182,
-  "completos": 153,
-  "pendentes": 29,
+  "completos": 154,
+  "pendentes": 28,
   "porTipo": {
    "atores": {
     "CRIADO": 86,
@@ -12,10 +12,10 @@
     "PENDENTE": 18
    },
    "itens": {
-    "CRIADO": 27,
+    "CRIADO": 28,
     "AUSENTE_NA_FONTE": 143,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 8
+    "PENDENTE": 7
    },
    "diarios": {
     "CRIADO": 115,
@@ -5364,8 +5364,8 @@
      "prova": "28 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "25 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "19 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5380,7 +5380,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-DUELO-DE-DRAGOES",

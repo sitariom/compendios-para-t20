@@ -1304,3 +1304,26 @@ totais **32 → 29**. Packs **369 → 376**.
 **Aberto (3).** `DB-0138` e `DB-0209` têm listas numeradas **sem marcador de rolagem** em página
 nenhuma (índice, legendas, tabelas de referência) — declarar tabela ali seria inventar a fórmula.
 `DB-0207` imprime 6 encontros para um `1d8`: a fonte não fecha a tabela, então ela não entra.
+
+## 2026-12-08 (42) — catálogo de item mágico: 19 itens de Deuses de Arton
+
+**O que.** `PUB-DEUSES-DE-ARTON` imprime item mágico no formato de caixa: **nome**, **divindade**,
+descrição, e fecha com a ficha em prosa — `Acessório maior, preço T$ 37.000.`. O extrator de prosa de
+loja exigia `Categoria, T$ N` (sem a palavra `preço`) e recusava os 35 fechamentos do livro.
+
+**Extração.** `itensDeCatalogoMagico()` fecha o trecho na cauda `categoria, preço T$ valor` e valida o
+nome por duas condições impressas: linha curta **sem ponto final** e a **linha seguinte sendo uma
+palavra só** (a divindade). Nome, divindade, categoria, preço e descrição saem verbatim. Sem essa
+segunda condição o nome virava a prosa anterior (era "Lágrimas de luto do Lauss").
+
+**19 itens.** Coração Corrompido (Aharadak, Acessório menor, T$ 9.000), Cajado das Matas (Allihanna),
+Tapeçaria da Guerra (Arsenal), Cimitarra Solar (Azgher), Cubo Armadilha, Véu Diáfano, Colar de Presas,
+Maça Monstruosa (Megalokk), Machado Lamnoriano (Thwor) e mais. Itens `CRIADO` **27 → 28**; pendentes
+**8 → 7**; completos **153 → 154**; pendentes totais **29 → 28**. Packs **376 → 377**.
+
+**Fidelidade.** Arma mágica **sem dano impresso** não vira `arma` — viraria `1d8` inventado. Vai como
+`equipamento` com a categoria e a divindade na descrição; `Acessório menor/médio/maior` mapeia para
+`acessorio`. Nenhum número de defesa ou dano foi criado nesta onda.
+
+**Gates.** Suíte **158 → 160** (`itensDeCatalogoMagico` 19 itens + mapeamento de categoria);
+`test:packs` 4/4; `npm run audit` **261** (inalterado).

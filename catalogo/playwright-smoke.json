@@ -1,12 +1,12 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-08T06:18:10.311Z",
+  "executado_em": "2026-12-08T06:41:42.837Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.32",
+    "versionBefore": "2.7.33",
     "confirmedDialog": false,
     "versionAfter": "2.7.33",
     "notifications": [
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.7.33",
+      "version": "2.7.34",
       "active": true
     },
-    "packsCount": 369,
+    "packsCount": 376,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -573,6 +573,14 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0211-tabelas",
+        "name": "db-0211-tabelas",
+        "label": "Tabelas (DB-0211)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0212-ameacas",
         "name": "db-0212-ameacas",
         "label": "Ameaças (DB-0212)",
@@ -741,6 +749,14 @@
         "indexSize": 14
       },
       {
+        "collection": "compendios-para-t20.db-0225-tabelas",
+        "name": "db-0225-tabelas",
+        "label": "Tabelas (DB-0225)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0226-ameacas",
         "name": "db-0226-ameacas",
         "label": "Ameaças (DB-0226)",
@@ -753,6 +769,14 @@
         "name": "db-0226-diarios",
         "label": "Diários (DB-0226)",
         "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0226-tabelas",
+        "name": "db-0226-tabelas",
+        "label": "Tabelas (DB-0226)",
+        "type": "RollTable",
         "locked": true,
         "indexSize": 1
       },
@@ -1597,6 +1621,14 @@
         "indexSize": 16
       },
       {
+        "collection": "compendios-para-t20.pub-cor-rubi-tabelas",
+        "name": "pub-cor-rubi-tabelas",
+        "label": "Tabelas (PUB-CORACAO-DE-RUBI)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-deuses-art-ameacas",
         "name": "pub-deuses-art-ameacas",
         "label": "Ameaças (PUB-DEUSES-DE-ARTON)",
@@ -1717,6 +1749,14 @@
         "indexSize": 39
       },
       {
+        "collection": "compendios-para-t20.pub-fdt-arco2-tabelas",
+        "name": "pub-fdt-arco2-tabelas",
+        "label": "Tabelas (PUB-FIM-DOS-TEMPOS-2)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
         "collection": "compendios-para-t20.pub-folclore-ameacas",
         "name": "pub-folclore-ameacas",
         "label": "Ameaças (PUB-BESTIARIO-FOLCLORE)",
@@ -1747,6 +1787,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.pub-fullgor-tabelas",
+        "name": "pub-fullgor-tabelas",
+        "label": "Tabelas (PUB-FULLGOR-DOS-DEUSES)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-gha-av-ameacas",
@@ -1899,6 +1947,14 @@
         "type": "Item",
         "locked": true,
         "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-tabelas",
+        "name": "pub-herois-art-tabelas",
+        "label": "Tabelas (PUB-HEROIS-DE-ARTON)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-lib-valk-ameacas",
@@ -2992,8 +3048,8 @@
     "packFoldersCount": 160
   },
   "local_manifest": {
-    "version": "2.7.33",
-    "packsCount": 369
+    "version": "2.7.34",
+    "packsCount": 376
   },
   "pack_sync_match": true,
   "sample_doc_check": {

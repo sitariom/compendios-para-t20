@@ -101,6 +101,64 @@ function itensDeFichaEmLinha(materialId) {
   return itens;
 }
 
+/**
+ * Catálogo de item mágico: a caixa imprime NOME, a DIVINDADE, a descrição e fecha com a ficha
+ * em prosa — `Acessório maior, preço T$ 37.000.` (Deuses de Arton p. 57-61).
+ *
+ * O nome não leva ponto final e a linha seguinte é uma palavra só (a divindade): é essa
+ * validação que impede a prosa anterior de virar nome. Nada de dano ou defesa é inferido — a
+ * ficha impressa traz só categoria e preço, e é isso que o documento carrega.
+ */
+const CATEGORIA_MAGICA = '(?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)';
+const RE_CAUDA_MAGICA = /((?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)[a-zà-ú ]{0,25}?),?\s*pre[çc]o\s*T\$\s*([\d.,]+)\s*\.?/i;
+const RE_DIVINDADE = /^[A-ZÀ-Ú][a-zà-ú]{2,18}$/;
+
+function nomeDoCatalogoMagico(buffer) {
+  for (let i = 0; i < Math.min(buffer.length - 1, 6); i++) {
+    const linha = buffer[i].trim();
+    const seguinte = (buffer[i + 1] || '').trim();
+    if (linha.length >= 3 && linha.length <= 45 && !/[\.。]$/.test(linha) && !/\d/.test(linha) && RE_DIVINDADE.test(seguinte)) {
+      return { nome: linha, divindade: seguinte, indice: i };
+    }
+  }
+  return null;
+}
+
+function itensDeCatalogoMagico(materialId) {
+  const paginas = lerExtracao(materialId) || [];
+  const itens = [];
+  for (const pg of paginas) {
+    const linhas = String(pg.texto || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+    let buffer = [];
+    for (const linha of linhas) {
+      const m = RE_CAUDA_MAGICA.exec(linha);
+      if (!m) {
+        buffer.push(linha);
+        continue;
+      }
+      const antes = linha.slice(0, m.index).trim();
+      if (antes) buffer.push(antes);
+      const achado = nomeDoCatalogoMagico(buffer);
+      if (achado) {
+        const descricao = buffer.slice(achado.indice + 2).join(' ');
+        itens.push({
+          nome: achado.nome,
+          divindade: achado.divindade,
+          categoria: m[1].trim(),
+          preco: Number(String(m[2]).replace(/\./g, '').replace(',', '.')) || 0,
+          preco_texto: m[2],
+          descricao_verbatim: descricao.slice(0, 1200),
+          pagina: pg.pagina,
+          prova: m[0].trim(),
+          forma: 'catalogo_magico'
+        });
+      }
+      buffer = [linha.slice(m.index + m[0].length).trim()].filter(Boolean);
+    }
+  }
+  return itens;
+}
+
 /** Itens de prosa de um material, deduplicados por nome (a mesma entrada pode repetir na página). */
 function itensDeProsa(materialId) {
   const paginas = lerExtracao(materialId) || [];
@@ -115,8 +173,9 @@ function itensDeProsa(materialId) {
       itens.push(normalizar(entrada, pg.pagina));
     }
   }
-  // Fichas de arma em uma linha (coluna de equipamento de revista): mesma lista, forma diferente.
-  for (const item of itensDeFichaEmLinha(materialId)) {
+  // Catálogo de item mágico (`Acessório maior, preço T$ 37.000.`) e ficha de arma em uma linha:
+  // mesma lista, formas diferentes.
+  for (const item of [...itensDeCatalogoMagico(materialId), ...itensDeFichaEmLinha(materialId)]) {
     const chave = item.nome.toLowerCase();
     if (vistos.has(chave)) continue;
     vistos.add(chave);
@@ -200,4 +259,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { itensDeProsa, itensDeFichaEmLinha, normalizar };
+module.exports = { itensDeProsa, itensDeFichaEmLinha, itensDeCatalogoMagico, normalizar };

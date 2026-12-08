@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.7.35 — 2026-12-08
+
+- **19 itens mágicos de Deuses de Arton**: a caixa imprime nome, divindade, descrição e fecha com
+  `Acessório maior, preço T$ 37.000.` — o extrator de prosa exigia `Categoria, T$ N` e recusava os 35
+  fechamentos do livro. `itensDeCatalogoMagico()` valida o nome por duas condições impressas: linha
+  curta sem ponto final e a linha seguinte sendo uma palavra só (a divindade).
+- **Arma mágica sem dano impresso não vira `arma`** — viraria `1d8` inventado; entra como
+  `equipamento` com categoria e divindade na descrição. `Acessório menor/médio/maior` → `acessorio`.
+- Itens `CRIADO` **27 → 28**, pendentes **8 → 7**. Materiais completos **153 → 154**, pendentes **28**
+  (atores 18, itens 7, tabelas 3). Packs **376 → 377**. Suíte **160/160**, `test:packs` 4/4,
+  audit **261**.
+
 ## v2.7.34 — 2026-12-08
 
 - **Três diagramações de tabela que o extrator não lia**: lista corrida

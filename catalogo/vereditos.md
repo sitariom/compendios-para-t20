@@ -1,11 +1,11 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **153** · ainda com pendência: **29**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **154** · ainda com pendência: **28**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 86 | 74 | 4 | 18 |
-| Itens | 27 | 143 | 4 | 8 |
+| Itens | 28 | 143 | 4 | 7 |
 | Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 48 | 127 | 4 | 3 |
 | Macros | 15 | 163 | 4 | 0 |
@@ -42,7 +42,6 @@ trabalho, não uma estimativa.
 | `DB-0225` | Dragão Brasil | 225 | 1 | atores | atores: 3p |
 | `DB-0227` | Dragão Brasil | 227 | 1 | itens | itens: 3p |
 | `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 17p |
-| `PUB-DEUSES-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 25p |
 | `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 39p |
 | `PUB-GUIA-DE-NPCS` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 12p |
 | `PUB-SO-AVENTURAS-T20` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 14p |

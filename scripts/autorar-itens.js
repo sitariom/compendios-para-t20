@@ -133,12 +133,19 @@ const TIPO_DE_MERCADORIA = {
 };
 
 function tipoDeMercadoria(categoria) {
-  return TIPO_DE_MERCADORIA[String(categoria || '').toLowerCase().trim()] || 'equipamento';
+  const chave = String(categoria || '').toLowerCase().trim();
+  if (TIPO_DE_MERCADORIA[chave]) return TIPO_DE_MERCADORIA[chave];
+  // `Acessório menor/médio/maior` e `Arma específica menor` são a mesma família da categoria base.
+  if (chave.startsWith('acess')) return 'acessorio';
+  if (chave.startsWith('catalisador')) return 'esoterico';
+  // Arma mágica cujo dano NÃO está impresso não vira `arma`: viraria 1d8 inventado.
+  return 'equipamento';
 }
 
 /** Descrição de mercadoria: nome, categoria, texto verbatim da fonte, ficha e rodapé. */
 function descricaoDeMercadoria(item, material) {
-  const partes = [`<p><strong>${item.nome}</strong>${item.categoria ? ` — ${item.categoria}` : ''}.</p>`];
+  const devocao = item.divindade ? ` (${item.divindade})` : '';
+  const partes = [`<p><strong>${item.nome}</strong>${item.categoria ? ` — ${item.categoria}${devocao}` : ''}.</p>`];
   if (item.descricao) partes.push(`<p>${item.descricao}</p>`);
   const ficha = [`Preço T$ ${item.preco}`];
   if (item.espacos) ficha.push(`${item.espacos} espaço(s)`);

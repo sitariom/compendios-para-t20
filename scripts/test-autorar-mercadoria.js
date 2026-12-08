@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 const { argumentosDeMercadoria, argumentosDeItem, tipoDeMercadoria, construirDocumento } = require('./autorar-itens');
-const { itensDeProsa, itensDeFichaEmLinha } = require('./extrair-itens-prosa');
+const { itensDeProsa, itensDeFichaEmLinha, itensDeCatalogoMagico } = require('./extrair-itens-prosa');
 
 const MATERIAL = { id: 'PUB-UMA-VISITA-A-VECTORA', titulo: 'Uma Visita a Vectora' };
 
@@ -76,4 +76,24 @@ test('arma vinda de prosa continua sendo arma, não mercadoria', () => {
   assert.equal(doc.system.dano, '1d8');
   assert.equal(doc.system.critico.margem, 19);
   assert.equal(doc.system.critico.multiplicador, 2);
+});
+
+test('catálogo mágico: Deuses de Arton rende 19 itens com nome, divindade e preço', { skip: !fs.existsSync(path.resolve(__dirname, '../catalogo/materiais/PUB-DEUSES-DE-ARTON')) }, () => {
+  const itens = itensDeCatalogoMagico('PUB-DEUSES-DE-ARTON');
+  assert.equal(itens.length, 19);
+  const coracao = itens.find((i) => i.nome === 'Coração Corrompido');
+  assert.ok(coracao);
+  assert.equal(coracao.divindade, 'Aharadak');
+  assert.equal(coracao.categoria, 'Acessório menor');
+  assert.equal(coracao.preco, 9000);
+  assert.equal(coracao.pagina, 57);
+  assert.match(coracao.descricao_verbatim, /pequeno baú de madeira/);
+  // o nome nunca pode ser a prosa anterior (era "Lágrimas de luto do Lauss")
+  for (const it of itens) assert.ok(it.nome.length <= 45 && !/\.$/.test(it.nome), `nome limpo: ${it.nome}`);
+});
+
+test('categoria mágica vira tipo canônico, e arma sem dano não vira arma', () => {
+  assert.equal(tipoDeMercadoria('Acessório menor'), 'acessorio');
+  assert.equal(tipoDeMercadoria('Acessório maior'), 'acessorio');
+  assert.equal(tipoDeMercadoria('Arma específica menor'), 'equipamento');
 });

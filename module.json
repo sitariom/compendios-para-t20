@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.34",
+  "version": "2.7.35",
   "authors": [
     {
       "name": "sitariom",
@@ -1423,6 +1423,13 @@
       "label": "Diários (PUB-DEUSES-DE-ARTON)",
       "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-equipamentos",
+      "label": "Equipamentos (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-equipamentos",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -3367,7 +3374,8 @@
           "packs": [
             "pub-deuses-art-diarios",
             "pub-deuses-art-tabelas",
-            "pub-deuses-art-ameacas"
+            "pub-deuses-art-ameacas",
+            "pub-deuses-art-equipamentos"
           ]
         },
         {
