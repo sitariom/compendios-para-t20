@@ -1,6 +1,18 @@
 # Itens em prosa de loja — extração com prova
 
-Materiais com item: **1** · itens: **15**
+Materiais com item: **3** · itens: **17**
+
+## `DB-0183` — 1 item(ns) em 136 página(s)
+
+| item | categoria | preço | espaços | p. |
+| --- | --- | ---: | ---: | ---: |
+| AT’mokheT | ArmA exóTicA | T$ 180 | — | 49 |
+
+## `DB-0184` — 1 item(ns) em 54 página(s)
+
+| item | categoria | preço | espaços | p. |
+| --- | --- | ---: | ---: | ---: |
+| ATIGILI | ARMA exóTICA | T$ 150 | — | 20 |
 
 ## `PUB-UMA-VISITA-A-VECTORA` — 15 item(ns) em 42 página(s)
 

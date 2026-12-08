@@ -1,9 +1,49 @@
 {
-  "gerado_em": "2026-12-08T05:04:03.173Z",
+  "gerado_em": "2026-12-08T06:04:06.643Z",
   "totais": {
-    "itens": 15
+    "itens": 17
   },
   "materiais": [
+    {
+      "material_id": "DB-0183",
+      "paginas_lidas": 136,
+      "itens": [
+        {
+          "nome": "AT’mokheT",
+          "categoria": "ArmA exóTicA",
+          "preco": 180,
+          "preco_texto": "180",
+          "dano": "1d8",
+          "critico": "19/x3",
+          "tipoDano": "corte",
+          "peso_texto": "4 kg",
+          "descricao_verbatim": "Esta arma pode ser usada para atacar alvos a até 4,5m de distância, e capaz de se enroscar nas mãos, pernas ou armas de seus adversários. A at’mokhet é uma arma ágil e versátil, que fornece +2 em testes para derrubar ou desarmar. Entretanto, devido ao movimento errático de sua lâmina segmentada, falhar por 5 ou mais em um teste de ataque com essa arma causa 1d4 pontos de dano de corte em seu usuár",
+          "pagina": 49,
+          "prova": "T$ 180 • DAno 1D8",
+          "forma": "ficha_em_linha"
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0184",
+      "paginas_lidas": 54,
+      "itens": [
+        {
+          "nome": "ATIGILI",
+          "categoria": "ARMA exóTICA",
+          "preco": 150,
+          "preco_texto": "150",
+          "dano": "1d8",
+          "critico": "19/x2",
+          "tipoDano": "corte",
+          "peso_texto": "3kG",
+          "descricao_verbatim": "O atigili é uma concha afiada que pode ser empunhada de forma ofensiva ou defensiva, apontando a borda ou a parte chata para o oponente. Em sua forma defensiva, não pode ser usada para realizar ataques mas concede um bônus de +1 na Defesa, cumulativo com armaduras e escudos. Trocar de empunhadura é uma ação de movimento, ou uma ação livre se o usuário tiver o poder Saque Rápido. ARMA exóTICA De uM",
+          "pagina": 20,
+          "prova": "T$ 150 • DAnO 1D8",
+          "forma": "ficha_em_linha"
+        }
+      ]
+    },
     {
       "material_id": "PUB-UMA-VISITA-A-VECTORA",
       "paginas_lidas": 42,

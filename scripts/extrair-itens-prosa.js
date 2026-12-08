@@ -15,9 +15,9 @@
  * categoria do vocabulário do livro, preço com valor e a página de origem. O que não casa fica fora.
  *
  * Uso:
- *   node scripts/extrair-itens-prosa.js                       # só materiais com ENTRADA_DE_LOJA
+ *   node scripts/extrair-itens-prosa.js                       # varre o escopo D2 inteiro
  *   node scripts/extrair-itens-prosa.js --material PUB-UMA-VISITA-A-VECTORA
- *   node scripts/extrair-itens-prosa.js --todos               # varre o escopo inteiro
+ *   node scripts/extrair-itens-prosa.js --pendentes           # recorte: só quem tem ENTRADA_DE_LOJA
  */
 
 const fs = require('fs');
@@ -46,6 +46,61 @@ function normalizar(entrada, pagina) {
   };
 }
 
+/**
+ * Ficha de arma em UMA linha, como a coluna de equipamento de revista imprime:
+ *
+ *   `ATIGILI (ARMA exoTICA). O atigili e uma concha afiada ...`
+ *   `ARMA exoTICA De uMA MAO - T$ 150 - DAnO 1D8 - CRiTICO 19/x2 - 3kG - CORTe`
+ *
+ * O nome vem do rotulo `NOME (CATEGORIA).` - o mesmo formato da prosa de loja -, mas aqui a
+ * ficha traz preco, dano, critico e tipo de dano na propria linha. So `ARMA` entra: armadura e
+ * escudo precisariam de defesa e a linha nao a imprime. Material especial e melhoria ficam de
+ * fora por decisao: sao modificacao de item, nao item com ficha propria.
+ */
+const RE_ROTULO = /([A-ZÀ-Ú][A-Za-zÀ-ú0-9' ’\-]{2,40})\s*\(([^)]{3,40})\)\s*\.\s/g;
+const RE_LINHA_FICHA = /T\$\s*([\d.,]+)[^]*?dano\s*[:]*?\s*(\d+\s*d\s*\d+)/i;
+const RE_CRITICO = /cr[íi]tico\s*[:]*?\s*(\d{2}(?:\/x\d+)?|x\d+)/i;
+const RE_PESO_TXT = /([\d,.]+)\s*kg/i;
+const RE_TIPO_DANO = /[^A-Za-zÀ-ú]+(corte|perfura\w*|impacto|fogo|frio|elétrico|ácido|trevas|luz|psíquico|veneno)\b/i;
+
+function itensDeFichaEmLinha(materialId) {
+  const paginas = lerExtracao(materialId) || [];
+  const itens = [];
+  for (const pg of paginas) {
+    const texto = achatarLinhas(String(pg.texto || '').split(/\r?\n/));
+    const marcas = [...texto.matchAll(RE_ROTULO)].map((m) => ({ nome: m[1].trim(), categoria: m[2].trim(), inicio: m.index, fim: m.index + m[0].length }));
+    for (let i = 0; i < marcas.length; i++) {
+      const marca = marcas[i];
+      if (!/^arma\b/i.test(marca.categoria)) continue;
+      const corpo = texto.slice(marca.fim, i + 1 < marcas.length ? marcas[i + 1].inicio : texto.length);
+      const linha = RE_LINHA_FICHA.exec(corpo);
+      if (!linha) continue;
+      // O que vem depois do dado de dano na MESMA linha de ficha: critico, peso e tipo de dano.
+      const inicioResto = linha.index + linha[0].length;
+      const resto = corpo.slice(inicioResto, inicioResto + 160);
+      const critico = RE_CRITICO.exec(resto);
+      const peso = RE_PESO_TXT.exec(resto);
+      const tipoDano = RE_TIPO_DANO.exec(resto);
+      const preco = Number(String(linha[1]).replace(/\./g, '').replace(',', '.')) || 0;
+      itens.push({
+        nome: marca.nome,
+        categoria: marca.categoria,
+        preco,
+        preco_texto: linha[1],
+        dano: linha[2].toLowerCase().replace(/\s+/g, ''),
+        critico: critico ? critico[1] : '',
+        tipoDano: tipoDano ? tipoDano[1].toLowerCase() : '',
+        peso_texto: peso ? peso[0] : '',
+        descricao_verbatim: corpo.slice(0, 400).trim(),
+        pagina: pg.pagina,
+        prova: linha[0].slice(0, 200).trim(),
+        forma: 'ficha_em_linha'
+      });
+    }
+  }
+  return itens;
+}
+
 /** Itens de prosa de um material, deduplicados por nome (a mesma entrada pode repetir na página). */
 function itensDeProsa(materialId) {
   const paginas = lerExtracao(materialId) || [];
@@ -59,6 +114,13 @@ function itensDeProsa(materialId) {
       vistos.add(chave);
       itens.push(normalizar(entrada, pg.pagina));
     }
+  }
+  // Fichas de arma em uma linha (coluna de equipamento de revista): mesma lista, forma diferente.
+  for (const item of itensDeFichaEmLinha(materialId)) {
+    const chave = item.nome.toLowerCase();
+    if (vistos.has(chave)) continue;
+    vistos.add(chave);
+    itens.push(item);
   }
   return { material_id: materialId, paginas_lidas: paginas.length, itens };
 }
@@ -96,14 +158,14 @@ function parseArgs(argv) {
   const o = { todos: false };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--material' && argv[i + 1]) o.material = argv[++i];
-    else if (argv[i] === '--todos') o.todos = true;
+    else if (argv[i] === '--pendentes') o.pendentes = true;
   }
   return o;
 }
 
 function main() {
   const opcoes = parseArgs(process.argv.slice(2));
-  let alvos = opcoes.todos ? materiaisDoEscopo() : materiaisComEntradaDeLoja();
+  let alvos = opcoes.pendentes ? materiaisComEntradaDeLoja() : materiaisDoEscopo();
   if (opcoes.material) alvos = [opcoes.material];
   if (!alvos.length) {
     console.log('nenhum material com item em prosa de loja');
@@ -138,4 +200,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { itensDeProsa, normalizar };
+module.exports = { itensDeProsa, itensDeFichaEmLinha, normalizar };

@@ -1231,3 +1231,29 @@ YASIDI (ARMA MáGICA eSpeCÍFICA)`, `FIO-De-AÇO (MATeRIAL eSpeCIAL)`). Mas fich
 dano só sai em **2**: `AT'mokheT` (DB-0183, T$ 180, 1d8) e `ATIGILI` (DB-0184, T$ 150, 1d8). Os
 demais blocos são material, melhoria ou arma mágica sem dano impresso — não viram item.
 
+
+## 2026-12-08 (40) — ficha de arma em uma linha: 2 itens exóticos, 149 completos
+
+**O que.** A coluna de equipamento de revista imprime a ficha inteira numa linha só:
+`ATIGILI (ARMA exóTICA). <descrição> ARMA exóTICA De uMA MÃO • T$ 150 • DAnO 1D8 • CRíTICO 19/x2 •
+3kG • CORTe`. O detector de `FICHA` exigia a palavra `Preço`, então essa forma passava batida e o
+material ficava `PENDENTE` sem prova.
+
+**Extração.** `itensDeFichaEmLinha()` (em `extrair-itens-prosa.js`) usa o mesmo rótulo
+`NOME (CATEGORIA).` da prosa de loja, mas exige `T$` + `Dano` na linha e aceita só `ARMA` — armadura
+e escudo precisariam de defesa, que a linha não imprime; material especial e melhoria são modificação
+de item, não item. Nome, preço, dano, crítico, tipo de dano e descrição saem verbatim.
+
+**Dois itens.** `ATIGILI` (DB-0184 p. 20, T$ 150, 1d8 19/x2 corte) e `AT'mokheT` (DB-0183 p. 49,
+T$ 180, 1d8 19/x3 corte). Itens `CRIADO` **25 → 27**; pendentes **10 → 8**; completos **148 → 149**;
+pendentes totais **34 → 33**. Packs **367 → 369**.
+
+**Dois defeitos apanhados antes de commitar.** (1) `construirDocumento` decidia pela **origem**
+(prosa → `buildItem`), e a arma virou `type: 'poder'` sem dano; agora decide pela **forma**
+(`alvo.arma` manda). (2) a descrição do item era só a ficha — perdi a regra de uso impressa
+("fornece +2 em testes para…"); `descricaoComFonte` passou a incluir o texto da fonte quando existe.
+O pack órfão do primeiro tiro (`packs/livros/pub-dragao-brasil/...`) foi apagado: `packs/` tem de
+ser igual ao `module.json`, e o `test:packs` pegou.
+
+**Gates.** Suíte **152 → 154** (ficha em linha + arma vinda de prosa continua arma); `test:packs` 4/4;
+`npm run audit` **261**.

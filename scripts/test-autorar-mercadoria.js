@@ -3,8 +3,8 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
 
-const { argumentosDeMercadoria, tipoDeMercadoria, construirDocumento } = require('./autorar-itens');
-const { itensDeProsa } = require('./extrair-itens-prosa');
+const { argumentosDeMercadoria, argumentosDeItem, tipoDeMercadoria, construirDocumento } = require('./autorar-itens');
+const { itensDeProsa, itensDeFichaEmLinha } = require('./extrair-itens-prosa');
 
 const MATERIAL = { id: 'PUB-UMA-VISITA-A-VECTORA', titulo: 'Uma Visita a Vectora' };
 
@@ -55,4 +55,25 @@ test('extração de prosa real: 15 itens de Uma Visita a Vectora com nome, preç
     assert.ok(it.preco > 0, `preço de ${it.nome}`);
     assert.ok(it.pagina > 0, `página de ${it.nome}`);
   }
+});
+
+test('ficha de arma em uma linha: ATIGILI com preço, dano, crítico e tipo', { skip: !fs.existsSync(path.resolve(__dirname, '../catalogo/materiais/DB-0184')) }, () => {
+  const itens = itensDeFichaEmLinha('DB-0184');
+  const atigili = itens.find((i) => i.nome === 'ATIGILI');
+  assert.ok(atigili, 'a ficha do atigili é encontrada');
+  assert.equal(atigili.preco, 150);
+  assert.equal(atigili.dano, '1d8');
+  assert.equal(atigili.critico, '19/x2');
+  assert.equal(atigili.tipoDano, 'corte');
+  assert.equal(atigili.forma, 'ficha_em_linha');
+});
+
+test('arma vinda de prosa continua sendo arma, não mercadoria', () => {
+  const item = { nome: 'ATIGILI', categoria: 'ARMA exóTICA', preco: 150, dano: '1d8', critico: '19/x2', tipoDano: 'corte', pagina: 20, descricao: 'Concha afiada.' };
+  const alvo = { arma: true, args: argumentosDeItem(item, MATERIAL).args };
+  const doc = construirDocumento(alvo, true);
+  assert.equal(doc.type, 'arma');
+  assert.equal(doc.system.dano, '1d8');
+  assert.equal(doc.system.critico.margem, 19);
+  assert.equal(doc.system.critico.multiplicador, 2);
 });

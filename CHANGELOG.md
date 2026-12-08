@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.33 — 2026-12-08
+
+- **Ficha de arma em uma linha**: a coluna de equipamento imprime
+  `ATIGILI (ARMA exóTICA). … ARMA exóTICA De uMA MÃO • T$ 150 • DAnO 1D8 • CRíTICO 19/x2 • 3kG • CORTe`
+  e o detector exigia a palavra `Preço`. `itensDeFichaEmLinha()` extrai nome, preço, dano, crítico,
+  tipo de dano e descrição verbatim, só para `ARMA`.
+- **2 itens**: `ATIGILI` (DB-0184 p. 20, T$ 150, 19/x2 corte) e `AT'mokheT` (DB-0183 p. 49, T$ 180,
+  19/x3 corte). Itens `CRIADO` **25 → 27**, pendentes **10 → 8**.
+- **Forma manda, não a origem**: item de prosa com `Dano` é arma (`buildWeaponItem`), o resto vai por
+  `buildItem` — antes a arma virava `type: poder` sem dano.
+- Materiais completos **148 → 149**, pendentes **33** (atores 18, itens 8, tabelas 10).
+  Packs **367 → 369**. Suíte **154/154**, `test:packs` 4/4, audit **261**.
+
 ## v2.7.32 — 2026-12-08
 
 - **Nome da ficha com ND na mesma linha**: a caixa de revista imprime `Varu Amaldiçoada    ND 7` e o

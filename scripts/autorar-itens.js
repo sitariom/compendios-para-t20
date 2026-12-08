@@ -54,6 +54,10 @@ function numeroEspacos(texto) {
 function descricaoComFonte(item, material) {
   const partes = [];
   partes.push(`<p><strong>${item.nome}</strong>${item.categoria ? ` — ${item.categoria}` : ''}.</p>`);
+  // O que a fonte imprime sobre o item vai junto: ficha sem a descrição perde a regra de uso
+  // ("concede +1 na Defesa", "pode ser comida como ação de movimento"). Se a fonte não traz
+  // descrição, nada é inventado.
+  if (item.descricao) partes.push(`<p>${item.descricao}</p>`);
   const ficha = [];
   ficha.push(`Preço T$ ${item.preco}`);
   if (item.dano) ficha.push(`Dano ${item.dano}`);
@@ -225,8 +229,10 @@ async function gravarItens(destino, docs) {
  * mercadoria (só nome, categoria, preço e espaços — nunca defesa inventada).
  */
 function construirDocumento(alvo, deProsa) {
-  if (deProsa) return buildItem({ ...alvo.args, id: generateId() });
+  // A FORMA manda, não a origem: item com `dano` é arma mesmo vindo de prosa (a ficha em linha de
+  // revista imprime dano, crítico e tipo), e mercadoria sem dano vai por `buildItem`.
   if (alvo.arma) return buildWeaponItem({ ...alvo.args, id: generateId() });
+  if (deProsa) return buildItem({ ...alvo.args, id: generateId() });
   return buildArmorItem({ ...alvo.args, id: generateId() });
 }
 
@@ -269,7 +275,11 @@ async function main() {
   let modMudou = false;
   const porTipo = { armas: [], equipamentos: [] };
   for (const item of itens) {
-    const alvo = deProsa ? { arma: false, args: argumentosDeMercadoria(item, material) } : argumentosDeItem(item, material);
+    // Item de prosa pode ser mercadoria (catalisador, serviço) ou arma com ficha em linha:
+    // quem imprime `Dano` vai pela via de arma, e o resto por `buildItem`.
+    const alvo = deProsa && !item.dano
+      ? { arma: false, args: argumentosDeMercadoria(item, material) }
+      : argumentosDeItem(item, material);
     porTipo[alvo.arma ? 'armas' : 'equipamentos'].push({ item, alvo });
   }
 
