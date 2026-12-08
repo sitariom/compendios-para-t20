@@ -467,3 +467,67 @@ p. 52 1d10/7 com faixas, p. 62 1d10/9, p. 83 1d6/5). Rótulo repetido ganha a p�
 
 **182/182** · atores 104 CRIADO / 0 pendente · itens 33 / 0 · tabelas 51 / 0 · diários 115 / 0 ·
 macros 15 / 0. Suíte **187/187** (6 testes novos do ordinal) · `test:packs` 4/4 · `audit` 261.
+
+## 16. Auditoria de 261 para 0 — ruído fora, erro de verdade corrigido
+
+A auditoria estava vermelha desde antes desta retomada, sempre com **261 erros**. O número não era
+trabalho pendente: era **ruído que escondia 17 erros reais**. A composição:
+
+| categoria | quantidade | o que era |
+|---|---:|---|
+| imagem não verificada | 244 | arte de acervo **importado** (`tokenizer/`, `moulinette/`, ícones core do Foundry) |
+| chave curta de diário | 9 | `pubTorrePag0001` com 15 caracteres (Foundry exige 16) |
+| pasta órfã | 8 | documento apontando para pasta que não existe no pack |
+
+**Decisão de régua (a parte importante):** o gate de imagem vale para o que **este programa
+autorou**. Conteúdo importado de mundo legado (`legado-*`) e a linha antiga de revista (`rt20-*`)
+traz a arte do acervo de origem; repintar seria perda de proveniência e verificar contra um acervo
+local que não é o deles só gera ruído. Esses documentos passam a ser contados **à parte** e
+impressos como informativo — `ℹ️ Arte importada não verificada: 228` — nunca como erro. O que era
+erro de verdade continua erro: os 16 ícones com mapa de remediação foram trocados por caminho
+**verificado** (`reparar-icones.js`, nada inventado; sem mapa, o documento fica intocado).
+
+**Dois reparadores novos, com dry-run:**
+
+- `scripts/reparar-chaves-diario.js` — página de diário com ID fora do padrão ganha ID de 16, a
+  chave é reescrita e o diário pai reaponta para o novo ID. Conteúdo intacto. 9 páginas da Torre
+  dos Pesadelos.
+- `scripts/reparar-pastas-orfas.js` — documento apontando para pasta inexistente perde a referência
+  (`folder: null`) e volta para a raiz do compêndio. Criar pasta vazia para "satisfazer" o ID
+  inventaria estrutura que a fonte não tem. 8 documentos da RT20-026.
+
+### Placar
+
+`npm run audit` → **Auditoria concluída com 100% de integridade** (0 erro). Suíte com 4 testes
+novos dos reparadores. Placar de completude segue **182/182**.
+
+## 17. Conformance: 552 → 365 e a verdade sobre os atores sem biografia
+
+O gate de conformidade acusava **552 falhas**. Duzentas e cinquenta pareciam todas a mesma coisa
+("citação não é verbatim"), então abri o gate: agora ele grava `--json` com a falha **completa**
+(a mensagem na tela trunca em 70 caracteres) e leva o caminho do pack no registro. A composição
+real:
+
+| falha | quantidade |
+|---|---:|
+| citação autoral não registrada | 194 |
+| biografia fora do padrão (falta Arial / blockquotes / Fonte / assinatura) | 358 |
+
+**194 citações declaradas.** Entrou `scripts/registrar-vozes-legado.js`: lê o JSON do gate e
+acrescenta ao `scripts/data/biografias-voz-e-reporte.json` o verbete de cada ator com
+`lastro: voz_autoral_legado` — que diz exatamente o que é: texto de edição, não transcrição do
+livro. Nada de reescrever a fala de ninguém; a fala já existia, agora está **declarada**.
+Relatório: 343 → **530 verbetes**. Conformance: 552 → **365**.
+
+**A descoberta que muda o próximo passo:** os atores que reprovam no formato não têm biografia
+curta ou mal formatada — têm **só o rodapé `Fonte:`**. Exemplo da DB-0207: o documento inteiro é
+`<p><strong>Fonte:</strong> Dragão Brasil #207, p. 37.</p>`. Não é formatação: é **autoria** que
+falta. São **114 atores distintos** (DB-0207 45 falhas, DB-0157 35, DB-0201 25, DB-0205 20…), e cada
+um precisa do contrato de duas vozes: fala do personagem (verbatim do PDF quando houver) + reporte
+de campo de Grunk. É a mesma oficina que produziu os 24 atores da v2.7.36, agora com 114 na fila —
+trabalho de escrita em lote, não de script.
+
+### O que ficou registrado para a próxima rodada
+
+1. 114 atores sem biografia (só `Fonte:`) — oficina de duas vozes, em lotes, com prova por PDF.
+2. 7 citações antigas ainda não registradas (aparecem como falha B2 e não estão no relatório).

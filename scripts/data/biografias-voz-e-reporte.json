@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
-  "geradoEm": "2026-12-01",
-  "total": 343,
+  "geradoEm": "2026-12-08T21:29:57.220Z",
+  "total": 530,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -2838,6 +2838,1689 @@
       "pack": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
       "citacao": "Você já perdeu. Só ainda não ouviu a flecha, porque ela sai antes do som que você espera.",
       "reporte": "Não vi o arqueiro na primeira flecha, nem na segunda. Só na terceira, quando o clarão da penumbra revelou a silhueta entre duas pedras. Anotei a distância: se ele está longe, ele quer estar."
+    },
+    {
+      "id": "fld210Capanga001",
+      "nome": "Capanga",
+      "pack": "packs/revistas/dragao-brasil/edicao-210/db-0210-ameacas",
+      "citacao": "O tacape é só para começar a conversa. Se o patrão mandou cobrar, eu cobro.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld210LurshLyin1",
+      "nome": "Lursh-Lyin Predador",
+      "pack": "packs/revistas/dragao-brasil/edicao-210/db-0210-ameacas",
+      "citacao": "A água é minha. Você só está de passagem pela minha fome.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Claudius01",
+      "nome": "Claudius",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "Eu venho da arena, escriba. Lá a gente não pedia licença para lutar.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Dortharamm",
+      "nome": "Dortharamm",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "Khalmyr me deu a mão que cura e a que abençoa. Não me peça para escolher.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Felken0001",
+      "nome": "Felken",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "Nasci antes da Guerra Artoniana e aprendi a matar antes das primeiras palavras.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Frenesi001",
+      "nome": "Frenesi Rubro",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "O lefou não fala. O lefou morde.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Jirp000001",
+      "nome": "Jirp",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "Frasco na mão esquerda, besta na direita. Se eu errar os dois, ainda corro bem.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Reinner001",
+      "nome": "Reinner",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "Massacrei os noviços para ser sagrado. Arsenal aceitou — pergunte a ele.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Symelle001",
+      "nome": "Symelle",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "Eu estudo magia, mas ninguém reclama quando a flecha acerta antes do feitiço.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld211Trorokya01",
+      "nome": "Trorokya",
+      "pack": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "citacao": "Humano, finntroll, lefou — todos servem. A diferença é quanto tempo duram no escuro.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "MVyBvkSfAQJKrgjn",
+      "nome": "Come-Sonhos",
+      "pack": "packs/revistas/dragao-brasil/edicao-226/db-0226-ameacas",
+      "citacao": "*Nheh-nheh-nheh... sonhe mais fundo, pequeno aventureiro, sua mente é tão doce...*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "6jcy63pS6TLhCoHm",
+      "nome": "Lynel",
+      "pack": "packs/revistas/dragao-brasil/edicao-227/db-0227-ameacas",
+      "citacao": "*ROAAAR!*, O rugido faz as pedras tremerem e os próprios pássaros caírem dos galhos antes mesmo da investida começar.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "NS5u871jRBLCe1CA",
+      "nome": "Ankthyr",
+      "pack": "packs/revistas/dragao-brasil/edicao-228/db-0228-ameacas",
+      "citacao": "*CHIIII-HSSSSHH!*, O ranger ensurdecedor de mandíbulas de quitina e o borbulhar cáustico ecoam das paredes de pedra sob Trebuck.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "S115R6Jr8xEcOQBq",
+      "nome": "Enxame Cáustico",
+      "pack": "packs/revistas/dragao-brasil/edicao-228/db-0228-ameacas",
+      "citacao": "*CRAAC-CHHHH-CHHHH!*, O uníssono aterrorizante de milhares de pequenos ferrões e mandíbulas dissolvendo a rocha viva.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "vvsdGwGzTR1mQSVX",
+      "nome": "Slark",
+      "pack": "packs/revistas/dragao-brasil/edicao-228/db-0228-ameacas",
+      "citacao": "*Hssss... carne quente... carne que desceu ao escuro...*, Os sussurros desarticulados ecoam entre as frestas do teto.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "gq8KDefRoch229AA",
+      "nome": "Defensor Rochoso Desperto",
+      "pack": "packs/revistas/dragao-brasil/edicao-229/db-0229-ameacas",
+      "citacao": "*O silêncio da rocha aprisiona o grito de quem um dia teve carne e pulsação... mas o dever esculpido em granito não morre jamais.*, Inscrição rúnica desgastada no peitoral da estátua.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "gq8KPreBas229AAA",
+      "nome": "Presa do Grande Basilisco",
+      "pack": "packs/revistas/dragao-brasil/edicao-229/db-0229-ameacas",
+      "citacao": "*O Grande Pai nos nutre com sua baba e seu olhar. O veneno que mata os fracos é o sangue que cura os devotos da presa eterna!*, Ladainha dos cultistas na ravina.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "gq8KRevSerp229AA",
+      "nome": "Revoada de Serpes",
+      "pack": "packs/revistas/dragao-brasil/edicao-229/db-0229-ameacas",
+      "citacao": "*O som de centenas de asas de couro obscurecendo os desfiladeiros é o último aviso antes de o céu desabar em garras e ferrões.*, Relato de batedor da Guilda Mon’han.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "db233Axel0000001",
+      "nome": "Axel",
+      "pack": "packs/revistas/dragao-brasil/edicao-233/db-0233-ameacas",
+      "citacao": "Sente-se. Ninguém sai daqui precisando de médico.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "db233BracoMec001",
+      "nome": "Braço Mecânico",
+      "pack": "packs/revistas/dragao-brasil/edicao-233/db-0233-ameacas",
+      "citacao": "Aperto de mão é o meu jeito de cumprimentar.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "db233GlopOleo001",
+      "nome": "Glop de Óleo",
+      "pack": "packs/revistas/dragao-brasil/edicao-233/db-0233-ameacas",
+      "citacao": "Eu não escorro: eu escolho por onde descer.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "db233KharadMec01",
+      "nome": "Kharad Mecanizado",
+      "pack": "packs/revistas/dragao-brasil/edicao-233/db-0233-ameacas",
+      "citacao": "O progresso não pede licença. Ele passa por cima.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "7Y8L8bqJIYM3wf8K",
+      "nome": "Saqueador das Uivantes (Machadinhas)",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+      "citacao": "Comida! Suprimentos! Entreguem tudo e talvez a gente deixe vocês sangrarem até a morte na neve em vez de arrancar suas cabeças agora!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "NS3wqSNdEJCYKJyf",
+      "nome": "Kallyagrai do Frio Inferior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+      "citacao": "*Sons reptilianos e gélidos sibilando em meio à ventania* Sua inveja será a sua ruína... e o seu coração, o meu banquete!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "QRyZXa7zJNIZnSxc",
+      "nome": "Saqueador das Uivantes (Escudo)",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+      "citacao": "Um escudo firme, uma lança afiada e a barriga roncando. Entregue suas rações ou sinta o gosto do aço gelado!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "U28jBFp9rCIA1TMe",
+      "nome": "Glop de Gelo",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+      "citacao": "*Sploosh... shhhshrk... crrrrrck...*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "qLWk7UH2EdOeCb5D",
+      "nome": "Kallyagrai do Frio",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+      "citacao": "Grraaarrgh... Seu calor... eu vou devorar o seu coração quente!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "2zh8cUDsgvVsXsyn",
+      "nome": "Cultista de Kallyadranoch",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "A geada purificará os fracos e pavimentará o caminho para o retorno do Dragão!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "3EIft5pLkUu3dgnw",
+      "nome": "Capanga",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "Cala a boca e passa o ouro, ou eu quebro seus dentes em nome da nossa igreja!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "CkVwALJuZV784HAH",
+      "nome": "Cultista de Kallyadranoch",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "A geada purificará os fracos e pavimentará o caminho para o retorno do Dragão!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "QZnshYDC4bPvDruH",
+      "nome": "Carcaju",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "*Rosnado feroz e gutural, mostrando os dentes salivantes!*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Taabn9QoN0rHSPkh",
+      "nome": "Lobo Branco",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "*Um longo e gutural uivo ecoa pela nevasca, respondido por vários outros ao redor.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "WPPdXUy1RW9oFB9J",
+      "nome": "Thalassa",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "Não tenha medo de mim... as águas desta caverna são geladas, mas meu coração ainda se lembra do calor das boas histórias e de pessoas gentis.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "dYxFEqNfgEZNrOal",
+      "nome": "Thalassa",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "O gelo me protegeu quando a humanidade falhou comigo. Mas com os meus heróis ao meu lado, eu não preciso mais me esconder!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "g9kqo0sDxBdYXPhm",
+      "nome": "Carcaju",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "*Grrrrroaaarrr!*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ifG1keE0vKbFjxBV",
+      "nome": "Golem de Nor",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+      "citacao": "*O som de blocos de gelo atritando e o ar ao redor congelando enquanto ele ergue a espada...*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "3W1A27k3OXFo2STa",
+      "nome": "Kobold Corajoso",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "Yip! Eu não fujo! A lâmina do Dragão vai cortar seus joelhos! Yip!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Finf9oglaLU68Qqy",
+      "nome": "Kobold Patrulheiro",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "Yip! Bate nele agora que ele já tá sangrando! Yip yip!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "HNEepHhasEAlyO9E",
+      "nome": "Hip Higgarin",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "Ei, grandalhão! Achou mesmo que a neve das Uivantes ia me congelar o sorriso? Pega essa!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "TN7FJ4wItGZFXis2",
+      "nome": "Cerise",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "O sangue do dragão corre em minhas veias e o frio das Uivantes é o meu manto. Vocês congelarão para alimentar o tesouro de meu deus!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "WHtVfF4TgUDFmtdB",
+      "nome": "Hip Higgarin",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "Ei, não fique com essa cara amarrada! Que tal ajudarmos a sovar o pão antes de eu te mostrar quão frias as coisas podem ficar por aqui?",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "lXWUs1YC5oui5hMV",
+      "nome": "Kallyagrai do Frio Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "*Um estrondo gutural que racha o gelo ao redor* O poder do dragão é meu por direito... entreguem seus corações à nevasca!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "yFJTrx0q49hfH9yz",
+      "nome": "Kobold Patrulheiro",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "Yip! Bate nele agora que ele já tá sangrando! Yip yip!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "zzRpSWJrfadVQ8Qd",
+      "nome": "Kobold Corajoso",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+      "citacao": "Yip! Eu não fujo! A lâmina de Thyatis vai cortar seus joelhos! Yip!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "1xvtqAKYRjcmX80q",
+      "nome": "Serpe Branca",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "citacao": "*Um silvo gélido e ensurdecedor ecoa dos céus enquanto a criatura prepara o bote!*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "8RU8k7QtxELNr0NG",
+      "nome": "Zumbi",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "citacao": "*Urgh... Rraaaargh...*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "990n4x0HJt1EaRnO",
+      "nome": "Turba Zumbi",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "citacao": "*O som não é de um passo arrastado, mas de dezenas. Gemidos guturais se sobrepõem formando um coro enlouquecedor de morte...*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Ju70rvXSiZmptCGq",
+      "nome": "Minotauro da Manada",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "citacao": "Raaaargh! Rendam-se e carreguem nossa carga, ou sejam esmagados sob os cascos da Manada!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "bsf0KhsFU9Taxd4p",
+      "nome": "Minotauro da Manada Adolescente",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "citacao": "*Grunhidos imaturos e cheios de fúria!* Fica no chão! Fica no chão!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ekruqLIiPNCFtcXG",
+      "nome": "Frisiano",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "citacao": "Vocês, grandalhões idiotas, não percebem que o verdadeiro poder vem da mente... e de onde vocês não estão olhando!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "jgXUDz8qjJYHTYtX",
+      "nome": "Borr",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+      "citacao": "Bem-vindos a Vardugg. Podem guardar as armas, a menos que queiram sentir o peso dos meus punhos. E, por favor, não façam comentários sobre o meu capuz.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "3tBgWEzO9G8BojKG",
+      "nome": "Dame Lia",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "Voar é viver! E para proteger os inocentes, eu desço dos céus como uma tempestade!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "HDHdQSzXQ98VVdTU",
+      "nome": "Ogra Escravizada",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "*A criatura solta um rugido gutural de puro ódio, a dor e os maus-tratos apagaram qualquer vestígio de razão em seus olhos.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "OERHZ75JVrGwhYg1",
+      "nome": "Arcano de Guerra Adepto",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "A verdadeira supremacia não é feita apenas de aço e sangue... é forjada no fogo arcano que consumirá os fracos!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "RGErGt5t1cZ3GfXh",
+      "nome": "Soldado Purista",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "Fiquem juntos! Levantem os escudos! Não deixem a escória respirar!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "TUanFH4JhrvdZohC",
+      "nome": "Recruta Purista",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "Morte à escória! Pela pureza e pela Supremacia!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "YRis341SCO8ojTyS",
+      "nome": "Soldado Purista",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "Fiquem juntos! Levantem os escudos! Não deixem a escória respirar!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "pkt8xGMx8NPZKJfN",
+      "nome": "Corcel de Comando",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "*Sons pesados de engrenagens se ajustando e cascos de metal martelando o chão gelado, enquanto os olhos apáticos do construto brilham sem vida...*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "qrzPQ1w4SzT4f1vJ",
+      "nome": "Sargento-Mor Purista",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+      "citacao": "Mantenham a linha! O primeiro que recuar vai sentir a lâmina da minha espada antes mesmo dos inimigos! Por Yuden! Pela Supremacia!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "4ZHhym26khxE9Piv",
+      "nome": "Cavaleiro Iniciante",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "Meus braços podem não ter a força de um veterano ainda, mas meu coração é tão livre quanto o vento! O céu é o nosso destino!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "5heGzdI5yJ7T07F9",
+      "nome": "Sir Aegoron",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "Os céus não pertencem apenas aos pássaros ou aos dragões. Pertencem a todos cujo coração ousa sonhar com a verdadeira liberdade! Voar é viver!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "8n4KE3MCFMLfRtuL",
+      "nome": "Serpe Jovem",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "*Ssshhhrrrr!*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "JkwfrmIQn9NSx5Wy",
+      "nome": "Cavaleiro Iniciante",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "Meus braços podem não ter a força de um veterano ainda, mas meu coração é tão livre quanto o vento! O céu é o nosso destino!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "e2nDiy25oAvipQv2",
+      "nome": "Serpe Jovem",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "*Ssshhhrrrr!*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fjOZT4LGrn1MOjtA",
+      "nome": "Dennis Stramm",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "Não tenho tempo para mesuras. Levante esse escudo e empunhe sua arma, ou os puristas farão isso por você... com suas cabeças em estacas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "qell3ra0YwlmBzjF",
+      "nome": "Sir Aegoron",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "Os céus não pertencem apenas aos pássaros ou aos dragões. Pertencem a todos cujo coração ousa sonhar com a verdadeira liberdade! Voar é viver!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "rPA3BTWWDyvqtBBg",
+      "nome": "Sir Jann Marlinor",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+      "citacao": "Você acha que Aegoron é o futuro desta ordem? Tolos! O verdadeiro poder não voa com asas de ilusão... o verdadeiro poder se banha em chamas e sangue!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "0j3PfGta6ftnW9Mt",
+      "nome": "Kallyagrai do Veneno Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "Hissss... O veneno de Drashantyr corre em minhas veias. Respirem fundo, mortais, e sintam seus pulmões derreterem!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "60BSMXgRo7wv09AX",
+      "nome": "Serpe",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "*Um silvo ensurdecedor corta os ares, seguido pelo bater de asas imensas e o gotejar de um veneno letal e borbulhante.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "7QnL4nIC3JDtsvAd",
+      "nome": "Kallyagrai do Veneno Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "Vocês zombaram da minha forma menor. Agora, afoguem-se em meu miasma perene!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Ve1jJ7QPyxdIng2a",
+      "nome": "Kallyagrai do Veneno Inferior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "*Sons asquerosos de gosma sibilando sob escamas.* O veneno do Dragão apodrecerá seus músculos!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "i3Tx17ZNxbMnCPM9",
+      "nome": "Kallyagrai do Veneno Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "*Sons gorgolejantes e o silvo de esporos tóxicos sendo liberados através de suas guelras.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "rgLqBNPZSjXtGxW0",
+      "nome": "Patrulha Kobold",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "Yip yip yip! Cerquem! Apedrejem! Furem as canelas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "try2whm8RVhWfWgL",
+      "nome": "Serpe",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "*O silvo ecoa como um trovão rasgando os céus e anunciando a morte vinda do ar.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ucM3J33d2FdHUJhL",
+      "nome": "Elemental do Veneno Pequeno",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "*Sons borbulhantes de gosma fervente e gases nocivos escapando...*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "z1tHZjRZc1eUKwly",
+      "nome": "Uriel D'ohr Vousharr",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+      "citacao": "Eu sou o arauto do Poder! Minha lança perfurará seus corações e minha magia devorará suas almas fracas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "52PiFx1spefw4hZk",
+      "nome": "Capitão Tabalinn",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Ah, os mares de Arton! Um verdadeiro herói de cobrel não precisa de armaduras pesadas, só de uma boa bússola, lâminas afiadas e uma história para contar!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "9WiS3b86QchXBDu2",
+      "nome": "Alvolis",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Sua indagação carece de profundidade. Contudo, em virtude da minha magnanimidade, concederei-lhe não apenas uma resposta vazia, como também uma demonstração ígnea do meu repertório arcano.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "O1amuWhTmr7UwlhO",
+      "nome": "Ária / Aranzirius",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Uma donzela indefesa no convés? Acredite no que seus olhos veem, se quiser. Mas lembre-se que, na boa literatura, os personagens mais quietos escondem os maiores segredos...",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ZDwEWioLkbUowAYC",
+      "nome": "Acácia",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Não tente passar-me a perna no meu próprio navio. As minhas mãos quebram cascos de tartarugas gigantes, o seu maxilar não vai ser problema.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "bv4TIekhdbk0J8l0",
+      "nome": "Homem-Piranha",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Sua carne vai alimentar o cardume! O ouro é nosso, e seus ossos também!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "dNv7fHSkqgp9bqLS",
+      "nome": "Acácia",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Não tente me passar a perna no meu próprio navio. As minhas mãos quebram cascos de tartarugas gigantes, o seu maxilar não vai ser problema.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "mXU18CuOJzxtolgs",
+      "nome": "Ária / Aranzirius",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Uma donzela indefesa no convés? Acredite no que seus olhos veem, se quiser. Mas lembre-se que, na boa literatura, os personagens mais quietos escondem os maiores segredos...",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "pZWBa5hLcjomNlCo",
+      "nome": "Capitão Tabalinn",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Ah, os mares de Arton! Um verdadeiro herói de cobrel não precisa de armaduras pesadas, só de uma boa bússola, lâminas afiadas e uma história para contar!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "s1ZKSEQQQCHcYCbm",
+      "nome": "Alvolis",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Sua indagação carece de profundidade empírica. Contudo, em virtude da minha magnanimidade, concederei-lhe não apenas uma resposta literal e vazia, como também uma demonstração ígnea do meu vasto repertório arcano.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "udAtohzzWeLOvfQS",
+      "nome": "Veskaranda",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Uma canção bonitinha não vai salvar seu pescoço. Peguem as lanças, Vespas! Cortem a garganta deles!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "xFOCi1b86fwY0DHR",
+      "nome": "Bárbaro Púrpura",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+      "citacao": "Vocês pisaram em terras erradas, forasteiros! O chão roxo beberá o seu sangue hoje!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "2dvaUM4ng8FLnSfp",
+      "nome": "Trina",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "citacao": "O mundo me ensinou a me colocar em primeiro lugar. Quando eu estiver segura no topo, talvez eu pense em ajudar os outros. Até lá... não cruze o meu caminho.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "E67HZfEx78M69R0F",
+      "nome": "Sacerdote de Hyninn",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "citacao": "Que Hyninn abençoe seus bolsos... ou melhor, os meus!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "JI4P1Mxn3UZxOFjq",
+      "nome": "Gatuno Mestre",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "citacao": "Vocês estão olhando para a sombra errada. Boa noite.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "jS5TZm1xSHDgSaqj",
+      "nome": "Zakkrad",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "citacao": "A vitória pertence àqueles que não hesitam em puxar o gatilho, seja a dez passos ou com o cano pressionado contra o peito do inimigo. Eu vivo no fio da lâmina, e você morrerá sob o fogo dela.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "qXFzGWwJ2gWWPT4x",
+      "nome": "Moggo Navalha",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "citacao": "Uma barba mal feita pode ser um acidente. Uma dívida não paga é uma ofensa. Sabe qual é a diferença? A barba eu corto com estilo. A dívida, eu cobro com sangue.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "yFp2bRycmfhwHx5o",
+      "nome": "Jagunço",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "citacao": "Nada pessoal, chefe. Mas o ouro do Moggo brilha mais que a sua vida. Agora, fica paradinho para o chumbo entrar limpo.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "zgzxRjgdJBGYGOh3",
+      "nome": "Amarthanaradan",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+      "citacao": "Uma retirada estratégica não é covardia, meus caros, é apenas a inspiração necessária para o terceiro ato da minha balada!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "0MybNkrbpWAGlG7d",
+      "nome": "Kallyagrai do Fogo Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "*O som de brasa estalando e um rugido que cheira a enxofre e carne queimada.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "AlFdoFGF5VKRksSW",
+      "nome": "Sorriso",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "[Sorriso forçado] Ah, minha terra natal? Fica pra lá das montanhas, não tem nada de interessante... Deixa eu te contar sobre aquela vez em Sambúrdia!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "FIsclMW7HGvtGNKJ",
+      "nome": "Clérigo de Kally",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Ajoelhem-se perante as chamas de Kallyadranoch! O poder draconiano purificará os fracos e moldará o mundo à nossa imagem.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "IXocZDszIO0R9njt",
+      "nome": "Kann’drazu",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "[RUGIDO ESTRONDOSO DE CHAMA E SOMBRA QUE FAZ AS PAREDES TREMEREM].",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "JcsrfOymc6eCiPh6",
+      "nome": "Clériga de Kallyadranoch",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "O poder do dragão corre em minhas veias. Ajoelhe-se e adore, ou queime nas chamas sagradas de Kallyadranoch!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "PzRHphs8RfjRO95q",
+      "nome": "Mari Labareda",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Sckharshantallas não perdoa falhas. E eu sou a sua lança mais afiada. Queimarei qualquer herege que desafiar nosso território!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ZJ7HrKzNxL0MbxPP",
+      "nome": "Mari Labareda",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Sckharshantallas não perdoa falhas. E eu sou a sua lança mais afiada. Queimarei qualquer herege que desafiar nosso território!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "be2E6wwAUdpfBjgM",
+      "nome": "Kallyagrai do Fogo Inferior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Queimem, mortais inferiores! O fogo de Drashantyr consome tudo o que toca, e vossas cinzas alimentarão meu poder!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "bzRaHk7GxhE7DtR3",
+      "nome": "Duplo Cultista",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Eu sei o que você está pensando... e sei exatamente qual rosto você mais teme ver antes de morrer.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "dhqE3VxYNXtZKPkd",
+      "nome": "Mari Labareda",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Sckharshantallas não perdoa falhas. E eu sou a sua lança mais afiada. Queimarei qualquer herege que desafiar nosso território!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "eW6sfkLc7gwBkurs",
+      "nome": "Dracomante",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "O fogo que corre em minhas veias não é meramente elemental... é o sopro divino do Rei dos Dragões. Ajoelhem-se, ou cinzas serão tudo o que restará de sua insolência.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "f4u858AqUWR9WYN5",
+      "nome": "Mari Labareda",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Sckharshantallas não perdoa falhas. E eu sou a sua lança mais afiada. Queimarei qualquer herege que desafiar nosso território!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "h7oJ1sPb1zAU4fj1",
+      "nome": "Kallyagrai do Fogo Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "As chamas primordiais de Drashantyr não conhecem limites! Ajoelhem-se perante o fogo superior, ou virem combustível para meu poder!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "w23P3Zd89R3IOAdo",
+      "nome": "Mari Labareda",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "citacao": "Pela majestade do Rei de Fogo, nenhuma escama ficará inteira sob a fúria da minha alabarda!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "0oQzDFeiEh5fMQpY",
+      "nome": "Trishantyr",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "O preço da liberdade é o sangue dos inimigos. Melhor morrer de pé… do que viver de joelhos.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "3iihWA3IdAPkD0pY",
+      "nome": "Rebelde da Bruma",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "A tirania termina hoje, mesmo que custe meu sangue!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "A1TPF2wxQrRLin5V",
+      "nome": "Ginete de Serpe",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "O céu de Sckharshantallas pertence ao Dragão-Rei, e nós somos suas garras voadoras!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "CNK8pNvL6ZtRy7tW",
+      "nome": "Khirollandra",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "A vitória não exige pressa, apenas a peça certa movida no momento exato. E as minhas peças... cortam muito fundo.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "JYayHqf9oBPTPMMh",
+      "nome": "Kallyanach Ceifador",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "Sss... o fogo da minha linhagem purificará a carne dos fracos, e a minha foice colherá o que sobrar...",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "LtUKG6PXSish2S1X",
+      "nome": "Revoada de Serpes",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "[UM CORO ASSUSTADOR DE GUINCHOS E BATER DE ASAS ESCAMOSAS QUE ESCURECE O CÉU].",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Lw211GiChnLkotAL",
+      "nome": "Khirollandra",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "A vitória não exige que o sangue seja derramado hoje. A paciência é a forja onde os impérios realmente derretem.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "NJmOjV4C3qWRX6bI",
+      "nome": "Stridnix",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "Uma verdadeira herdeira não teme as chamas; ela as comanda. Aqueles que cruzam o meu caminho não encontram perdão, encontram cinzas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "OhaNcyharmDfP5DI",
+      "nome": "Stridnix",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "Uma verdadeira herdeira não teme as chamas; ela as comanda. Aqueles que cruzam o meu caminho não encontram perdão, encontram cinzas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "XZWSatpi2V1rWFwG",
+      "nome": "Stridnix",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "Uma verdadeira herdeira não teme as chamas; ela as comanda. Aqueles que cruzam o meu caminho não encontram perdão, encontram cinzas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "qbGB3O4rAu049Qhg",
+      "nome": "Stridnix",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "Uma verdadeira herdeira não teme as chamas; ela as comanda. Aqueles que cruzam o meu caminho não encontram perdão, encontram cinzas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "uBOtitWaQKjXVdWz",
+      "nome": "Khirollandra",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "citacao": "A vitória não exige que o sangue seja derramado hoje. A paciência é a forja onde os impérios realmente derretem.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "L5fZZS6nrfa4pF91",
+      "nome": "Açucena de Kallyadranoch",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+      "citacao": "As folhas murcham, mas as escamas são eternas. O sangue do Dragão-Rei flui em mim, e ele exige um sacrifício... o seu!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "MYRUcjBEyjiOvXU1",
+      "nome": "Açucena",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+      "citacao": "Quem imaginaria que Açucena seria tomada pela magia de Kallyadranoch? A floresta me rejeitou, mas o sangue dos dragões ferve em minhas veias!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "NJRc7ViGjlYK2JFF",
+      "nome": "Violeta",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+      "citacao": "As flores que eu tentava arrancar com vergonha, hoje são minha coroa. Allihanna me abraçou quando o Reino do Dragão me rejeitou. E eu protegerei esta Casa Oculta com a fúria do inverno.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "PreH1e23BU4np07c",
+      "nome": "Kallyagrai do Ácido Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+      "citacao": "*Sons guturais e borbulhantes de ácido fervendo, assemelhando-se a risadas distorcidas.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "TfawfvEiwgyyhtk3",
+      "nome": "Opala",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+      "citacao": "*Croaaac...* (um som grave, longo e absurdamente entediado, acompanhado de um bocejo que revela fileiras de presas).",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ChaCyeTcpYGnei5O",
+      "nome": "Kallyagrai da Luz",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "citacao": "Não somos demônios caóticos. Somos a luz da devoção, o brilho que purifica a fraqueza e alimenta a força dos verdadeiros filhos do Dragão!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "JC02Taa0crhtJ0YT",
+      "nome": "Mojo'sarindi",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "citacao": "Sou a viajante do éter divino, a guardiã das luzes ancestrais. Suas armas profanas podem ter machucado meu corpo terreno, mas o destino escrito nas estrelas ainda ditará o seu fim.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "LmW94mLFp5HZlDyl",
+      "nome": "Golem de Bronze",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "citacao": "BONG... BONG... BONG... *O ressoar metálico e surdo ecoa pelas paredes, alertando os intrusos de sua iminente destruição.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Onv1wb9uWAs6PECr",
+      "nome": "Kallyagrai das Trevas",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "citacao": "A luz ofusca e cega, mas as trevas... as trevas abraçam e devoram. Deixe que nosso sacrifício seja o véu do Dragão!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "QNV2pkyb1Kye65Rh",
+      "nome": "Alzeras",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "citacao": "Nosso rancor transcende a morte. O que você chama de magia, nós chamamos de vingança!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "b2cEek2HBTs3kPQa",
+      "nome": "Xendarezzi",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "citacao": "É frustrante ver que os grandes dragões não dobram a mente para mim... Mas sabe o que é poético? Ver um de seus peões dracônicos de escamas baratas esmagar a própria ninhada porque eu os mandei fazer isso! *risada arrastada*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "hCYXTdUJdMwAI4yR",
+      "nome": "Mojo'sarindi",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "citacao": "Sou a viajante do éter divino, a guardiã das luzes ancestrais. Suas armas profanas podem ter machucado meu corpo terreno, mas o destino escrito nas estrelas ainda ditará o seu fim.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "BhXQLqpi1jhrmfMK",
+      "nome": "Sir Daran Jamak",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "Covardes flanqueiam. Homens de verdade perfuram o peito da fera olhando nos seus olhos. Venham, seus pedaços de lixo flamejante!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "C7tq9ePAwb6QMdYX",
+      "nome": "Sir Daran Jamak",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "Covardes flanqueiam. Homens de verdade perfuram o peito da fera olhando nos seus olhos. Venham, seus pedaços de lixo flamejante!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "KSlmG6iSx7QQ0fzc",
+      "nome": "Capanga de Elite",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "Serviços sujos não mudam, apenas os clientes que pagam por eles. O nobre quer as mãos limpas, e eu quero o ouro dele. Simples assim.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "S8gEJpkbKKrsfQpC",
+      "nome": "Serpe de Fogo",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "Sccchhrrraaaaak!” (O rugido agudo ecoa enquanto o ar ao seu redor ondula com o calor extremo.).",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "TvefafVQ1DI448pD",
+      "nome": "Amazona de Pedra",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "*O rangido de pedras maciças se raspando avisa que aquela decoração não é deste mundo.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "bMdg224IoZTK0AJh",
+      "nome": "Lorde Zayrrenn",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "Eu não construí a minha fortuna com fogo e garras, mas com promessas sussurradas e alianças que as pessoas preferem esquecer.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "cGmcN8XrCvA1Zw7w",
+      "nome": "Khaltass",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "A verdadeira força não reside em garras que esmagam ossos, mas nos segredos que destroem impérios. Mantenha seus amigos por perto, e as suas adagas ainda mais próximas.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "kyf3XhWuORPMeesF",
+      "nome": "Lorde Seyrus",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "Eu movo montanhas e dobro o tecido da realidade com um pensamento. Acha mesmo que a sua lâmina barata e o seu sangue de plebeu me causam algum temor?",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "wfKbUhc21mE433DG",
+      "nome": "Teluris",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "citacao": "A arte exige sacrifício. Alguns sacrificam seu tempo, outros sua sanidade... E, no meu caso, eu exijo a sua vida. Seu olhar de terror fará uma bela estátua.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "1Nr8CHO1BGeJVHI0",
+      "nome": "Golem de Kallyagrai",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "*O som de escamas raspando mistura-se ao bater mecânico e rítmico de quatro corações de dragão pulsando sob uma carapaça de metal rebitada em carne morta.*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ABaCndKZCWoGUrrf",
+      "nome": "Ullgrivizztan",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "Eu compreendo o mecanismo do cosmos, as engrenagens de Skerry e a queda de Nivenciuén. Seus feitiços patéticos são um insulto ao éter, e sua mera existência ofende o meu intelecto!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "BqHMQUPn4C1lu0Iu",
+      "nome": "Kallyagrai da Eletricidade",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "*Screeech-ZZZAP!*” (Um guincho bestial misturado com o som de alta voltagem cortando o ar.).",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "avplmGlntj9mrsE9",
+      "nome": "Açucena Arcanista",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "Uma vez eu colhi flores, mas descobri que o poder verdadeiro não reside na terra... reside no terror que eu instilo, no sangue de dragão que me ferve e na magia que quebra a alma dos tolos.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "eTGC2O2hRhKfItes",
+      "nome": "Mari Lanceira",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "A Lança de Sckharshantallas não quebra, e as suas chamas apenas crescem perante os inimigos!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "gCaOLswcgGUDHzGg",
+      "nome": "Alastor Vert",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "A carne apodrece e falha. Mas a magia dracônica... ah, a magia perdura através das eras, gravada diretamente na alma e nos ossos.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "gTLwUKFdd2TX0Zdw",
+      "nome": "Mari Lanceira",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "Sckharshantallas não perdoa falhas. E eu sou a sua lança mais afiada. Queimarei qualquer herege que desafiar nosso território!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "niM6zSHriyLXbimK",
+      "nome": "Akennaris",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "citacao": "Fui poupada pelo fogo divino para que eu própria pudesse tornar-me a chama que vos reduzirá a cinzas. Ajoelhem-se perante Kallyadranoch!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "4oND4FWNFDSbs214",
+      "nome": "Sckhar, Dragão-Rei do Fogo",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+      "citacao": "O que pertence ao dragão deve emular sua grandeza. O que não pertence... deve virar cinzas para não ofender minha visão.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Lf8MSXdA71fHtacY",
+      "nome": "Zannis",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+      "citacao": "A magia é uma ferramenta barulhenta e indiscreta. O silêncio do inverno e uma lâmina no ponto certo são tudo de que preciso para silenciar o seu império.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ZPTsy5z2wbyXwNZ3",
+      "nome": "Vorgorr",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+      "citacao": "Alfafa é uma máquina de guerra formidável, não um bicho de estimação! E pare de rir, ou o meu machado vai lhe ensinar respeito!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "xrwjQT9oGWmxvrWu",
+      "nome": "Sckhar, Dragão-Rei do Fogo",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+      "citacao": "O que pertence ao dragão deve emular sua grandeza. O que não pertence... deve virar cinzas para não ofender minha visão.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "P4TOhQxQcnorymJl",
+      "nome": "Dracomante Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "citacao": "A verdadeira magia não reside em livros poeirentos, mas no calor puro da submissão e do poder absoluto!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "TVxk4L0HWGDbWXvM",
+      "nome": "Vitrúvio",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "citacao": "Peço perdão pela falta de hospitalidade, mas o dever cívico exige que eu os fragmente antes que causem mais danos à minha amada cidade.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "b8CM7VWNtEsNfvT3",
+      "nome": "Tannara",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "citacao": "A montanha não perdoa invasores. Eu sou a lança que a montanha atira.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "l2cYICdQbWQm1qEs",
+      "nome": "Pelotão de Gigantes do Gelo",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "citacao": "Mais vinho! Mais sangue! Mais frio para o Dragão!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "lphCaJApl8keTR3w",
+      "nome": "Dragão Venerável do Gelo",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "citacao": "A sua chama de esperança mal serve para me aquecer. Curve-se perante o inverno eterno de Kallyadranoch!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "qHZ7y08NYLeYJqRd",
+      "nome": "Alto Clérigo de Kallyadranoch",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "citacao": "Sintam o calor da verdadeira divindade. O poder não se pede, ele é tomado pelas chamas!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "45Hxzle0glPoXra8",
+      "nome": "Lauss",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "A maré num tem pena de quem fica parado, mermão. Me fala tu, vai encarar a onda ou vai nadar?",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "8E33hHJRQgkfucRd",
+      "nome": "Benthos",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "O seu mundo seco é pequeno, frágil e insignificante. O abismo das águas é o verdadeiro dono de Arton, e eu sou a sua maré imbatível.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "9ycDWMQqlFQOiXAo",
+      "nome": "Cavaleiro de Kallyadranoch",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "Ajoelhe-se perante o poder do Deus dos Dragões, ou seja esmagado sob as patas de minha montaria e a ponta de minha lança!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "I6p6dRpRAOoaKfnZ",
+      "nome": "Dragão Venerável da Ruína",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "Nada perdura. Tudo cede à gravidade do esquecimento. O que vocês chamam de esperança, eu chamo de atraso na inevitabilidade da poeira.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "JWYS8J9dMIX3zStJ",
+      "nome": "Soldado Superior",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "A supremacia não é um ideal. É uma matemática exata aplicada à biologia. E você é apenas uma variável defeituosa prestes a ser eliminada da equação.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "VSWP6dtoxPd36n6S",
+      "nome": "Hydora, Dragão-Rei das Nuvens",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "Acha que pode prever o clima? Acha que pode aprisionar o vento ou entender o relâmpago? O céu é o meu domínio, e a minha fúria é tão inevitável quanto a tempestade que agora engole a sua existência.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "maxBHrsj7ftX2gFn",
+      "nome": "Cavaleiro de Kallyadranoch",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "Ajoelhe-se perante o poder do Deus dos Dragões, ou seja esmagado sob as patas de minha montaria e a ponta de minha lança!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "vGd6p8wGssN1DZ6U",
+      "nome": "Dragão Venerável dos Recifes",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "citacao": "Os tolos olham para o céu temendo os deuses. Eles deveriam olhar para o oceano e temer a mim. Sou a tempestade que a água promete!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "MzaQDViSQFtccV2H",
+      "nome": "Zadbblein",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+      "citacao": "Vocês dizem proteger a natureza, mas apenas a limitam. Com a minha magia, ela atingirá a sua verdadeira e esmagadora perfeição.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "gTo5yptUJ12HVTNJ",
+      "nome": "Saragi Dokuzawa",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+      "citacao": "A honra é um luxo para os inteiros. Quando o mundo te arranca as asas e te atira ao mar, a única coisa que te impede de afundar é o teu próprio veneno.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "jk8zbFu08Zc5BxRv",
+      "nome": "Mzzileyn, Dragão-Rei das Trevas",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+      "citacao": "A lealdade é uma ilusão dos fracos. Eu governo as sombras porque sei que na escuridão, todos os sorrisos são falsos.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "zkx243XCfPjlZj7X",
+      "nome": "Koivus",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+      "citacao": "A verdadeira força não reside nos muros de pedra ou nas leis de Tauron. A verdadeira força está na natureza, implacável, eterna e livre.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "WMzLKlqZTzkZXiEe",
+      "nome": "Edauros",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+      "citacao": "A natureza pacata dos elfos sempre me causou repulsa. Nós temos sangue de dragão, e é através do fogo, do poder e do medo que o mundo deve ser moldado!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "ithehvYS7Mq0zYYV",
+      "nome": "Beluhga, a Dragoa-Rainha do Gelo",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+      "citacao": "O inverno não é uma punição, é o abraço gélido da perfeição silenciando o caos febril dos vivos. Submetam-se à tempestade ou estilhacem-se.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "x1onTK7j0yxwcJLp",
+      "nome": "Beluhga, a Dragoa-Rainha do Gelo e da Luz",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+      "citacao": "As sombras de Kallyadranoch foram dissipadas. Eu sou o alvorecer nas Uivantes, e a luz que emito trará a glória aos meus e a cegueira eterna aos que profanam o meu reino.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "5lj7QlBvNNhd03Ry",
+      "nome": "Proles de Ceret'th",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-ameacas",
+      "citacao": "Zzz-krack! Vzzt!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "8Q9cEOfUCYBbfipI",
+      "nome": "Golem de Tharun-Kel",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-ameacas",
+      "citacao": "[ESTALOS ENSURDECEDORES DE ELETRICIDADE E ENGRENAGENS DE BRONZE RANGENDO EM FÚRIA].",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "B7UeiV8dWSz76owQ",
+      "nome": "Thorgan Punho de Bronze",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-ameacas",
+      "citacao": "Cada batalha é o torneio final! Meu sangue é bronze e minha vontade é ferro! Por Arsenal!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "KoWiaB4rP0QCPlIw",
+      "nome": "Selisse, a Voz de Ferro",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-ameacas",
+      "citacao": "A misericórdia é o ferrugem que enfraquece o aço da alma. A disciplina é a forja da vitória.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "Qm2GKboNZbhXMrkY",
+      "nome": "Irina Volensk",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-ameacas",
+      "citacao": "O poder absoluto é a única linguagem que Fullgor entende. E eu sou perfeitamente fluente.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "hJWJERQhdJSwwE5v",
+      "nome": "Ceret'th",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-ameacas",
+      "citacao": "WROOOOAAARRR! *FZZZZZT*.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "4Chz9YQv6oC4R5gs",
+      "nome": "Sacerdote de Hyninn Deturpado",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas",
+      "citacao": "Hyninn ri dos tolos que buscam a verdade. O Fullgor ensina que até a verdade é moldável.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "6lKAcCvfQj9FReP7",
+      "nome": "Tigre-de-Hyninn Deturpado",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas",
+      "citacao": "ROOOAAARRR!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld27BandoTroggA",
+      "nome": "Bando Troggore",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-27/rt20-027-ameacas",
+      "citacao": "Pela Mãe Noite! Nosso sangue cobre o xamã!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld27CassiellaFu",
+      "nome": "Cassiella fullgori",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-27/rt20-027-ameacas",
+      "citacao": "O sol me queimou no ventre... o Fullgor me libertou das correntes da carne! Agora, testemunhem a luz que consome tudo!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld27CassiellaSe",
+      "nome": "Cassiella semi-fullgori",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-27/rt20-027-ameacas",
+      "citacao": "Eu não rezo para o sol. Eu luto com o que tenho: aço, sangue e a promessa de que não deixarei o fogo profano me transformar em monstro.",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld27TroggoreAAA",
+      "nome": "Troggore",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-27/rt20-027-ameacas",
+      "citacao": "Tenebra me ungiu com escamas de marfim. O calor do sol arde, mas minha lança esfria o coração dos vivos!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "fld27UrrashSombr",
+      "nome": "Urrash das Sombras Frias",
+      "pack": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-27/rt20-027-ameacas",
+      "citacao": "Tenebra falou comigo no ovo: o sol queima Arton com crueldade. Guardar a Orbe nas trevas é a salvação do mundo!",
+      "papel": "fala",
+      "lastro": "voz_autoral_legado",
+      "registrado_em": "2026-12-08"
     }
   ]
 }

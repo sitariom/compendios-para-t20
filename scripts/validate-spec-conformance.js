@@ -39,9 +39,9 @@ let debtCount = 0;
 const failures = [];
 const debts = [];
 
-function fail(material, where, message) {
+function fail(material, where, message, extra = null) {
   errors++;
-  failures.push({ material, where, message });
+  failures.push({ material, where, message, ...(extra || {}) });
 }
 
 function ok() {
@@ -115,7 +115,7 @@ async function validateActorPack(pack, extraction) {
   for (const { doc } of docs) {
     if (doc.type !== 'npc') continue;
     atores++;
-    checkBiography(pack.materialId, doc, extraction, { mode });
+    checkBiography(pack.materialId, doc, extraction, { mode, packDir: pack.dir });
   }
   return { atores, sinal: legado ? 'divida' : 'gate' };
 }
@@ -327,10 +327,25 @@ function checkBiography(material, actor, extraction = null, options = {}) {
   const autoral = vozesAutorais.get(actor._id);
   ok();
   if (!autoral?.citacao && fala.corpo && !pdf.includes(normDoc(fala.corpo))) {
-    registrar(
-      `ator ${actor.name}`,
-      `citação de biografia não é verbatim do PDF e não está registrada em scripts/data/biografias-voz-e-reporte.json: "${fala.corpo.slice(0, 70)}…"`
-    );
+    if (modo === 'debt') {
+      registrar(
+        `ator ${actor.name}`,
+        `citação de biografia não é verbatim do PDF e não está registrada em scripts/data/biografias-voz-e-reporte.json: "${fala.corpo.slice(0, 70)}…"`
+      );
+    } else {
+      fail(
+        material,
+        `ator ${actor.name}`,
+        `citação de biografia não é verbatim do PDF e não está registrada em scripts/data/biografias-voz-e-reporte.json: "${fala.corpo.slice(0, 70)}…"`,
+        {
+          tipo: 'biografia_citacao',
+          actorId: actor._id,
+          ator: actor.name,
+          citacao: fala.corpo,
+          pack: options.packDir ? path.relative(ROOT_DIR, options.packDir).split(path.sep).join('/') : null
+        }
+      );
+    }
   }
 }
 
@@ -539,7 +554,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
       if (doc.type && ['poder', 'magia', 'arma', 'equipamento', 'consumivel', 'tesouro'].includes(doc.type)) items++;
       checkItemClassification(materialId, packName, doc);
       if (doc.type === 'npc') {
-        checkBiography(materialId, doc, extraction);
+        checkBiography(materialId, doc, extraction, { packDir: path.join(pubDir, packName) });
         if (extraction) {
           checkStatblockFidelity(materialId, doc, extraction);
           checkCastingDc(materialId, doc);
@@ -639,6 +654,16 @@ async function main() {
         `   Sem extração (verbatim não verificado, contabilizado como pendência): ${[...semExtracao].sort().join(', ')}`
       );
     }
+  }
+
+  const argJson = process.argv.indexOf('--json');
+  if (argJson > -1 && process.argv[argJson + 1]) {
+    fs.writeFileSync(
+      path.resolve(process.argv[argJson + 1]),
+      JSON.stringify({ gerado_em: new Date().toISOString(), checks, errors, debtCount, failures }, null, 2) + '\n',
+      'utf8'
+    );
+    console.log(`relatório JSON: ${process.argv[argJson + 1]}`);
   }
 
   console.log('-'.repeat(80));
