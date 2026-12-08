@@ -4,10 +4,10 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 
 | classe | páginas | significado |
 | --- | ---: | --- |
-| TABELA | 7 | regra completa casa — se o pack não tem, o defeito é do extrator |
-| LISTA_PARCIAL | 10 | entradas 1..N contíguas, mas N ≠ face (tabela partida entre páginas) |
-| LISTA_QUEBRADA | 11 | entradas numeradas fora de 1..N |
-| PROSA | 284 | rolagem em texto corrido, sem tabela impressa |
+| TABELA | 13 | regra completa casa — se o pack não tem, o defeito é do extrator |
+| LISTA_PARCIAL | 7 | entradas 1..N contíguas, mas N ≠ face (tabela partida entre páginas) |
+| LISTA_QUEBRADA | 10 | entradas numeradas fora de 1..N |
+| PROSA | 282 | rolagem em texto corrido, sem tabela impressa |
 
 ## Materiais com algo além de prosa
 
@@ -48,7 +48,7 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
   > Para cada dia investigando a floresta, ⏎ role 1d8 para um dos eventos abaixo. Cada ⏎ evento conta como uma cena para efeitos ⏎ que dependem dessa medida. ⏎ 1) Gorlogg Raivoso ⏎ O barulho de patas rapidamente batendo
 
 ### `DB-0211`
-- **p. 28** — LISTA_PARCIAL · face 4 · entradas [1, 2, 3, 4]
+- **p. 28** — TABELA · face 4 · entradas [1, 4]
   > exterminar uma horda de criaturas em pouco ⏎ tempo. Role 1d4 para determinar o elemento ⏎ das criaturas: ⏎ 1. Sangue ⏎ 2. Morte ⏎ 3. Conhecimento
 
 ### `DB-0212`
@@ -64,13 +64,13 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
   > do que um ataque repentino. ⏎ Role 1d4 ou escolha uma armadilha (veja ⏎ Tormenta20, p. 317) entre: 1 – arame farpado; ⏎ 2 – fosso camuflado; 3 – rede; 4 – virote. ⏎ Após definir uma delas, peça a todos um teste ⏎ de Investigação ou Sobrevivência contra
 
 ### `DB-0226`
-- **p. 70** — LISTA_PARCIAL · face 8 · entradas [1, 2, 3, 4, 5, 6]
+- **p. 70** — TABELA · face 8 · entradas [1, 6]
   > do caminho, infelizmente, ainda possui seus ⏎ próprios perigos. Role 1d8, se o resultado for 1, ocorre um encontro aleatório. Se tiver ⏎ acesso ao livro Ameaças de Arton , use a ⏎ coluna de encontros aleatórios em estradas ⏎ do Reinado (p. 429). ⏎ Caso não tenha acesso, role 1d6. Os
 
 ### `PUB-A-LIBERTACAO-DE-VALKARIA`
-- **p. 85** — LISTA_PARCIAL · face 20 · entradas [1, 2, 3]
+- **p. 85** — TABELA · face 20 · entradas [1, 4]
   > Cada vez que um personagem se move pelo ⏎ aposento, role 1d20. Se o resultado for menor que o ⏎ número de quadrados percorrido pelo personagem, ⏎ uma armadilha surge ao final de seu movimento e ⏎ é acionada automaticamente. Para determinar qual ⏎ armadilha é ativada, role 1d4 na lista abaixo. Cada
-- **p. 163** — LISTA_QUEBRADA · face 6 · entradas [1, 2, 3, 1]
+- **p. 163** — TABELA · face 6 · entradas [1, 6]
   > Efeitos não instantâneos se encerram quando o per- ⏎ sonagem sai. Role 1d6 para definir o efeito: ⏎ 1) Sussurros Insanos. Os personagens ficam ⏎ confusos (Von CD 38 evita). e ⏎ 2) Teletransporte. Os heróis são transportados ⏎ para um ponto aleatório da masmorra, escolhido pelo
 - **p. 183** — LISTA_QUEBRADA · face 20 · entradas [19, 20]
   > Realidade Alternativa Quando Hit ataca com seu genkotsu, ⏎ role 1d20 e use o resultado como o valor de ⏎ . ⏎ 19) Réplica de Thomar (Khalmyr) ⏎ Corpo a Corpo Espada bastarda x3 +54 (4d8+27, 19/x3, ⏎ mais 2d8 trevas).
@@ -92,6 +92,10 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 ### `PUB-FIM-DOS-TEMPOS-2`
 - **p. 161** — LISTA_PARCIAL · face 6 · entradas [1, 2]
   > Para determinar a perícia a ser usada, a cada rodada ⏎ role 1d6 e consulte a lista de eventos a seguir. ⏎ Você pode permitir que os jogadores sugiram ⏎ perícias alternativas para cada evento, principalmente ⏎ caso tenham boas ideias e/ou tenham feito prepara- ⏎ tivos inteligentes. Entretanto, cada perícia que não
+- **p. 181** — TABELA · face 12 · entradas [1, 4]
+  > de forma diferente e imprevisível. No início de ⏎ cada rodada, role 1d12 na tabela de Efeitos de ⏎ Loucura a seguir. Aplique os efeitos a todos os ⏎ testes durante a rodada, ou aos personagens, como for ⏎ apropriado. Uma vez que a rodada termine, os efeitos ⏎ cessam e um novo d12 deve ser rolado. Alguns efeitos
+- **p. 262** — TABELA · face 12 · entradas [1, 8]
+  > combate. Em média, um a cada cinco aventureiros- ⏎ -capangas terá um destes itens. Role 1d12 na lista ⏎ a seguir para definir o item. Caso o item rolado não ⏎ faça sentido para a classe do aventureiro-capanga (por ⏎ exemplo, um tomo fumegante para um guerreiro), ⏎ role de novo ou decida o item.
 
 ### `PUB-FULLGOR-DOS-DEUSES`
 - **p. 10** — LISTA_QUEBRADA · face 6 · entradas [5, 6, 6]

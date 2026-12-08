@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.34 — 2026-12-08
+
+- **Três diagramações de tabela que o extrator não lia**: lista corrida
+  (`Role 1d6: 1) …; 2) …`), segundo marcador de rolagem na mesma página
+  (`Role 1d8 … , role 1d6.`) e número solto no meio da sequência (rodapé `20)`). Tabelas `CRIADO`
+  **42 → 48**, pendentes **9 → 3**.
+- **Entrada de uma palavra** (`1. Sangue`) deixou de derrubar a tabela; **rótulo de campo** com
+  espaçamento largo (`Objetivo  Exterminar…`) encerra a última entrada em vez de ser engolido.
+- **Nome de tabela** quebrado em duas linhas é remontado (`PRÉDIO OCUPADO POR CRIATURAS`); `VD 180` e
+  título terminando em número são recusados; junção de páginas deduplica tabela remontada.
+- Materiais completos **150 → 153**, pendentes **29** (atores 18, itens 8, tabelas 3).
+  Packs **369 → 376**. Suíte **158/158**, `test:packs` 4/4, audit **261**.
+
 ## v2.7.33 — 2026-12-08
 
 - **Ficha de arma em uma linha**: a coluna de equipamento imprime

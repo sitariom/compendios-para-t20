@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-const { detectarTabelasNaPagina, detectarTabelasEmPaginas, normalizarNome } = require('./extrair-tabelas');
+const { detectarTabelasNaPagina, detectarListaCorrida, detectarTabelasEmPaginas, normalizarNome } = require('./extrair-tabelas');
 
 const PAGINA_DB230 = {
   pagina: 17,
@@ -155,4 +155,51 @@ test('junção não duplica tabela que já fecha numa página só', () => {
   const t = detectarTabelasEmPaginas([pagina, { pagina: 2, texto: 'Texto solto da página seguinte, sem tabela.' }]);
   assert.equal(t.length, 1);
   assert.deepEqual(t[0].paginas, [1]);
+});
+
+test('lista corrida: seis entradas inline depois de `Role 1d6:` viram tabela', () => {
+  const pg = {
+    pagina: 188,
+    texto: [
+      'No início de cada rodada, você recebe um dos benefícios a seguir, que dura por 1 rodada. Role 1d6:',
+      '1) +2 em testes de ataque; 2) +2 em rolagens de dano; 3) +3m de deslocamento; 4) +2 na Defesa; 5)',
+      '+2 na margem de ameaça com ataques desarmados;',
+      '6) +2 em testes de resistência. Para cada dois outros poderes da distinção, esses bônus aumentam.'
+    ].join('\n')
+  };
+  const [tabela] = detectarListaCorrida(pg);
+  assert.ok(tabela, 'tabela detectada');
+  assert.equal(tabela.formula, '1d6');
+  assert.equal(tabela.itens.length, 6);
+  assert.equal(tabela.itens[0].texto, '+2 em testes de ataque');
+  assert.equal(tabela.itens[5].texto, '+2 em testes de resistência.');
+});
+
+test('lista corrida aceita o separador com travessão (`1 – texto`)', () => {
+  const pg = {
+    pagina: 69,
+    texto: ['Role 1d4 ou escolha uma armadilha entre: 1 – arame farpado;', '2 – fosso camuflado; 3 – rede; 4 – virote.'].join('\n')
+  };
+  const [tabela] = detectarListaCorrida(pg);
+  assert.ok(tabela);
+  assert.equal(tabela.formula, '1d4');
+  assert.deepEqual(tabela.itens.map((i) => i.texto), ['arame farpado', 'fosso camuflado', 'rede', 'virote.']);
+});
+
+test('lista corrida não inventa entrada faltando', () => {
+  const pg = { pagina: 1, texto: 'Role 1d6: 1) um; 2) dois; 4) quatro.' };
+  assert.deepEqual(detectarListaCorrida(pg), []);
+});
+
+test('página com dois marcadores usa a face que fecha a lista', () => {
+  const paginas = [
+    {
+      pagina: 70,
+      texto: ['Role 1d8, se o resultado for 1, ocorre um encontro aleatório. Caso não tenha acesso, role 1d6.', '1) um mercador;', '2) dois gorloggs;', '3) outro grupo;', '4) três gnolls;', '5) goblins;', '6) uma estalagem.'].join('\n')
+    }
+  ];
+  const [tabela] = detectarTabelasEmPaginas(paginas);
+  assert.ok(tabela, 'tabela detectada no segundo marcador');
+  assert.equal(tabela.formula, '1d6');
+  assert.equal(tabela.itens.length, 6);
 });

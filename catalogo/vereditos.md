@@ -1,13 +1,13 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **149** · ainda com pendência: **33**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **153** · ainda com pendência: **29**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 86 | 74 | 4 | 18 |
 | Itens | 27 | 143 | 4 | 8 |
 | Diários | 115 | 63 | 4 | 0 |
-| Tabelas | 41 | 127 | 4 | 10 |
+| Tabelas | 48 | 127 | 4 | 3 |
 | Macros | 15 | 163 | 4 | 0 |
 
 ## Materiais com pendência (fila real)
@@ -36,17 +36,13 @@ trabalho, não uma estimativa.
 | `DB-0207` | Dragão Brasil | 207 | 1 | tabelas | tabelas: 2p |
 | `DB-0208` | Dragão Brasil | 208 | 1 | atores | atores: 2p |
 | `DB-0209` | Dragão Brasil | 209 | 1 | tabelas | tabelas: 1p |
-| `DB-0211` | Dragão Brasil | 211 | 2 | itens, tabelas | itens: 3p · tabelas: 2p |
+| `DB-0211` | Dragão Brasil | 211 | 1 | itens | itens: 3p |
 | `DB-0217` | Dragão Brasil | 217 | 1 | atores | atores: 1p |
 | `DB-0218` | Dragão Brasil | 218 | 1 | atores | atores: 1p |
-| `DB-0225` | Dragão Brasil | 225 | 2 | atores, tabelas | atores: 3p · tabelas: 9p |
-| `DB-0226` | Dragão Brasil | 226 | 1 | tabelas | tabelas: 2p |
+| `DB-0225` | Dragão Brasil | 225 | 1 | atores | atores: 3p |
 | `DB-0227` | Dragão Brasil | 227 | 1 | itens | itens: 3p |
-| `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 2 | itens, tabelas | itens: 17p · tabelas: 11p |
+| `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 17p |
 | `PUB-DEUSES-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 25p |
-| `PUB-FIM-DOS-TEMPOS-2` | Tormenta 20 — Livros & Aventuras | — | 1 | tabelas | tabelas: 22p |
-| `PUB-FULLGOR-DOS-DEUSES` | Tormenta 20 — Livros & Aventuras | — | 1 | tabelas | tabelas: 10p |
 | `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 39p |
 | `PUB-GUIA-DE-NPCS` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 12p |
-| `PUB-HEROIS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | tabelas | tabelas: 31p |
 | `PUB-SO-AVENTURAS-T20` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 14p |

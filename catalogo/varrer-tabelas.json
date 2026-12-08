@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T02:33:32.280Z",
+  "gerado_em": "2026-12-08T06:33:20.215Z",
   "materiais": [
     {
       "material_id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
@@ -1365,18 +1365,16 @@
       "paginas_lidas": 119,
       "paginas_marcadas": 2,
       "classes": {
-        "LISTA_PARCIAL": 1,
+        "TABELA": 1,
         "PROSA": 1
       },
       "achados": [
         {
           "pagina": 28,
-          "classe": "LISTA_PARCIAL",
+          "classe": "TABELA",
           "face": 4,
           "entradas": [
             1,
-            2,
-            3,
             4
           ],
           "prova": "exterminar uma horda de criaturas em pouco ⏎ tempo. Role 1d4 para determinar o elemento ⏎ das criaturas: ⏎ 1. Sangue ⏎ 2. Morte ⏎ 3. Conhecimento"
@@ -1668,20 +1666,16 @@
       "paginas_lidas": 127,
       "paginas_marcadas": 2,
       "classes": {
-        "LISTA_PARCIAL": 1,
+        "TABELA": 1,
         "PROSA": 1
       },
       "achados": [
         {
           "pagina": 70,
-          "classe": "LISTA_PARCIAL",
+          "classe": "TABELA",
           "face": 8,
           "entradas": [
             1,
-            2,
-            3,
-            4,
-            5,
             6
           ],
           "prova": "do caminho, infelizmente, ainda possui seus ⏎ próprios perigos. Role 1d8, se o resultado for 1, ocorre um encontro aleatório. Se tiver ⏎ acesso ao livro Ameaças de Arton , use a ⏎ coluna de encontros aleatórios em estradas ⏎ do Reinado (p. 429). ⏎ Caso não tenha acesso, role 1d6. Os"
@@ -1987,8 +1981,8 @@
       "paginas_marcadas": 31,
       "classes": {
         "PROSA": 28,
-        "LISTA_PARCIAL": 1,
-        "LISTA_QUEBRADA": 2
+        "TABELA": 2,
+        "LISTA_QUEBRADA": 1
       },
       "achados": [
         {
@@ -2063,12 +2057,11 @@
         },
         {
           "pagina": 85,
-          "classe": "LISTA_PARCIAL",
+          "classe": "TABELA",
           "face": 20,
           "entradas": [
             1,
-            2,
-            3
+            4
           ],
           "prova": "Cada vez que um personagem se move pelo ⏎ aposento, role 1d20. Se o resultado for menor que o ⏎ número de quadrados percorrido pelo personagem, ⏎ uma armadilha surge ao final de seu movimento e ⏎ é acionada automaticamente. Para determinar qual ⏎ armadilha é ativada, role 1d4 na lista abaixo. Cada"
         },
@@ -2172,13 +2165,11 @@
         },
         {
           "pagina": 163,
-          "classe": "LISTA_QUEBRADA",
+          "classe": "TABELA",
           "face": 6,
           "entradas": [
             1,
-            2,
-            3,
-            1
+            6
           ],
           "prova": "Efeitos não instantâneos se encerram quando o per- ⏎ sonagem sai. Role 1d6 para definir o efeito: ⏎ 1) Sussurros Insanos. Os personagens ficam ⏎ confusos (Von CD 38 evita). e ⏎ 2) Teletransporte. Os heróis são transportados ⏎ para um ponto aleatório da masmorra, escolhido pelo"
         },
@@ -2570,8 +2561,9 @@
       "paginas_lidas": 326,
       "paginas_marcadas": 20,
       "classes": {
-        "PROSA": 19,
-        "LISTA_PARCIAL": 1
+        "PROSA": 17,
+        "LISTA_PARCIAL": 1,
+        "TABELA": 2
       },
       "achados": [
         {
@@ -2614,9 +2606,12 @@
         },
         {
           "pagina": 181,
-          "classe": "PROSA",
+          "classe": "TABELA",
           "face": 12,
-          "entradas": [],
+          "entradas": [
+            1,
+            4
+          ],
           "prova": "de forma diferente e imprevisível. No início de ⏎ cada rodada, role 1d12 na tabela de Efeitos de ⏎ Loucura a seguir. Aplique os efeitos a todos os ⏎ testes durante a rodada, ou aos personagens, como for ⏎ apropriado. Uma vez que a rodada termine, os efeitos ⏎ cessam e um novo d12 deve ser rolado. Alguns efeitos"
         },
         {
@@ -2695,10 +2690,11 @@
         },
         {
           "pagina": 262,
-          "classe": "PROSA",
+          "classe": "TABELA",
           "face": 12,
           "entradas": [
-            1
+            1,
+            8
           ],
           "prova": "combate. Em média, um a cada cinco aventureiros- ⏎ -capangas terá um destes itens. Role 1d12 na lista ⏎ a seguir para definir o item. Caso o item rolado não ⏎ faça sentido para a classe do aventureiro-capanga (por ⏎ exemplo, um tomo fumegante para um guerreiro), ⏎ role de novo ou decida o item."
         },
@@ -3254,10 +3250,10 @@
     }
   ],
   "totais": {
-    "PROSA": 284,
-    "TABELA": 7,
-    "LISTA_QUEBRADA": 11,
-    "LISTA_PARCIAL": 10,
+    "PROSA": 282,
+    "TABELA": 13,
+    "LISTA_QUEBRADA": 10,
+    "LISTA_PARCIAL": 7,
     "paginas": 312
   }
 }

@@ -56,6 +56,11 @@ const RE_ROLAGEM = /rol(?:e|em)\s*1d(\d+)|1d(\d+)\s*(?:para|na tabela)/i;
 const RE_PARADA = /^(for|des|con|int|sab|car)\s*[−–-]?\s*\d|^(per[ií]cias|equipamento|tesouro|magias|iniciativa|defesa|pontos de vida|deslocamento|corpo a corpo|nd)\s*[:.]?\s*\d/i;
 const RE_TITULO = /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9][A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\s'’\-–:,.!?]{5,}$/;
 
+// Rótulo de campo da caixa de perigo vem separado do texto por espaçamento largo
+// (`Objetivo  Exterminar a horda`, `Efeito  No início de seu turno`). Sem cortar aqui, a última
+// entrada da tabela engole a caixa inteira.
+const RE_ROTULO_CAMPO = /^[A-ZÀ-Ú][A-Za-zÀ-ú]{2,15}\s{2,}\S/;
+
 /** Junta o texto de uma entrada até a próxima entrada/cabeçalho. */
 function textoDaEntrada(linhas, inicio) {
   const partes = [linhas[inicio].replace(RE_ENTRADA, '$2').trim()];
@@ -65,6 +70,7 @@ function textoDaEntrada(linhas, inicio) {
     if (RE_ENTRADA.test(l)) break;
     if (RE_TITULO.test(l)) break;
     if (RE_PARADA.test(l)) break;
+    if (RE_ROTULO_CAMPO.test(l)) break;
     // Título do artigo seguinte entra na mesma coluna do texto: linha curta, sem pontuação
     // final, logo depois de uma frase fechada. Sem isso, a última entrada da tabela engole o
     // cabeçalho alheio ("Mordida Descendente (Movimento)", "Vampirismo Oportuno").
@@ -100,17 +106,12 @@ function cortarAntesDeHabilidade(texto) {
  * @param {{pagina: number, texto: string}} pg
  * @returns {Array<{nome: string, formula: string, itens: Array<{range:[number,number], texto:string}>, pagina: number}>}
  */
-function detectarTabelasNaPagina(pg) {
+function tabelaDeUmaRolagem(pg, linhaRolagem, face) {
   const texto = String(pg.texto || '');
-  const m = RE_ROLAGEM.exec(texto);
-  if (!m) return [];
-  const face = Number(m[1] || m[2]);
-  if (!Number.isInteger(face) || face < 2) return [];
-
   const linhas = texto.split(/\r?\n/);
   const indices = [];
   for (let i = 0; i < linhas.length; i++) if (RE_ENTRADA.test(linhas[i].trim())) indices.push(i);
-  if (indices.length < 2) return [];
+  if (indices.length < 2) return null;
 
   // A instrução de rolagem tem de estar colada na ENTRADA 1 (até 8 linhas antes dela: o texto
   // costuma explicar o efeito em 3-5 linhas antes de numerar).
@@ -118,38 +119,149 @@ function detectarTabelasNaPagina(pg) {
   // "tabela" — foi o caso da DB #196 p. 68 (Granada de Chamas com 3d6+8).
   // A entrada 1 é procurada, não presumida: parágrafo quebrado pode começar com `25).` (DB #174
   // p. 26) e seria tomado como primeira entrada, escondendo a tabela de verdade.
-  const linhaRolagem = linhas.findIndex((l) => RE_ROLAGEM.test(l));
-  if (linhaRolagem < 0) return [];
+  if (linhaRolagem < 0) return null;
   const primeiraEntrada = indices.find((idx) => {
     const numero = Number(RE_ENTRADA.exec(linhas[idx].trim())[1]);
     return numero === 1 && idx > linhaRolagem && idx - linhaRolagem <= 8;
   });
-  if (primeiraEntrada === undefined) return [];
+  if (primeiraEntrada === undefined) return null;
 
   // Só a primeira sequência contígua 1..N da página (tabelas vizinhas viram outra página/entrada).
   const itens = [];
   const inicio = primeiraEntrada;
+  let ultimoAceito = inicio;
   for (const idx of indices.filter((i) => i >= inicio)) {
     const numero = Number(RE_ENTRADA.exec(linhas[idx].trim())[1]);
-    if (numero !== itens.length + 1) break;
+    if (numero !== itens.length + 1) {
+      // Número solto no meio da tabela (rodapé `20)`, número de página) não pode descartar as
+      // entradas seguintes. Só continua pulando enquanto o salto for curto: entrada de outra
+      // tabela/coluna distante encerra a busca.
+      if (idx - ultimoAceito > 8) break;
+      continue;
+    }
+    ultimoAceito = idx;
     const corpo = textoDaEntrada(linhas, idx);
-    if (corpo.length < 10) {
+    // Entrada de tabela pode ser UMA palavra (`1. Sangue` na tabela de elemento): exigir 10
+    // caracteres recusava a tabela inteira, e a página ficava `LISTA_PARCIAL` para sempre.
+    // O que não pode entrar é entrada vazia ou só pontuação.
+    if (corpo.replace(/[^A-Za-zÀ-ÿ0-9]/g, '').length < 2) {
       itens.length = 0;
       break;
     }
     itens.push({ range: [numero, numero], texto: corpo });
   }
-  if (itens.length !== face) return [];
+  if (itens.length !== face) return null;
 
   let nome = null;
   for (let i = inicio - 1; i >= 0 && i >= inicio - 15; i--) {
+    const l = linhas[i].trim();
+    if (RE_TITULO.test(l) && l.length >= 6) {
+      const candidato = l.replace(/\s{2,}/g, ' ').trim();
+      // `VD 180` é rótulo de ficha, não título de tabela; título de tabela não termina em número.
+      if (!/\b(VD|ND|CD|PV|PM|PE)\b/i.test(candidato) && !/\d\s*$/.test(candidato)) {
+        // Título quebrado em duas linhas: `PRÉDIO OCUPADO` / `POR CRIATURAS`. A segunda começa com
+        // conectivo, então o nome da tabela é a junção das duas — sozinha ela não significa nada.
+        const anterior = i > 0 ? linhas[i - 1].trim() : '';
+        if (/^(POR|DE|DO|DA|DOS|DAS|E|OU|COM|PARA|EM)\b/i.test(candidato) && RE_TITULO.test(anterior)) {
+          nome = `${anterior.replace(/\s{2,}/g, ' ').trim()} ${candidato}`;
+        } else {
+          nome = candidato;
+        }
+        break;
+      }
+    }
+  }
+  return { nome, formula: `1d${face}`, itens, pagina: pg.pagina, textoPagina: texto };
+}
+
+/**
+ * Procura tabela em CADA marcador de rolagem da página, não só no primeiro.
+ *
+ * DB #226 p. 70 imprime `Role 1d8 ... Caso não tenha acesso, role 1d6.` antes da lista de 6
+ * encontros: olhando só o primeiro marcador a tabela era recusada por face errada, e a página ficava
+ * `LISTA_PARCIAL` para sempre. A aceitação continua dura (1..N contíguos e N = face).
+ */
+function detectarTabelasNaPagina(pg) {
+  const linhas = String(pg.texto || '').split(/\r?\n/);
+  for (let i = 0; i < linhas.length; i++) {
+    const re = new RegExp(RE_ROLAGEM.source, 'gi');
+    let m;
+    while ((m = re.exec(linhas[i]))) {
+      const face = Number(m[1] || m[2]);
+      if (!Number.isInteger(face) || face < 2) continue;
+      const tabela = tabelaDeUmaRolagem(pg, i, face);
+      if (tabela) return [tabela];
+    }
+  }
+  return [];
+}
+
+/**
+ * Tabela impressa como LISTA CORRIDA: `Role 1d6: 1) +2 em testes de ataque; 2) +2 em rolagens
+ * de dano; 3) ...` — as entradas não começam linha, então a regra de entrada numerada no
+ * começo da linha nunca as vê e a tabela vira `LISTA_QUEBRADA` para sempre (HEROIS p. 188:
+ * as seis entradas estão lá, cinco delas no meio da linha).
+ *
+ * A aceitação é a mesma das outras formas: entradas numeradas 1..N **contíguas** e N = face.
+ * O texto de cada entrada é verbatim até o próximo número; o que sobrar de prosa depois do
+ * último ponto final fica fora, porque é o parágrafo que continua a matéria.
+ */
+function listaCorridaDeUmaRolagem(pg, linhaRolagem, face) {
+  const texto = String(pg.texto || '');
+  const linhasTodas = texto.split(/\r?\n/);
+  const deslocamento = linhasTodas.slice(0, linhaRolagem).join('\n').length + (linhaRolagem > 0 ? 1 : 0);
+  const m = RE_ROLAGEM.exec(texto.slice(deslocamento));
+  if (!m) return null;
+  const inicio = deslocamento + m.index + m[0].length;
+  const trecho = texto.slice(inicio, inicio + 1500);
+  const plano = trecho.replace(/-\s*\n\s*/g, '').replace(/\s*\n\s*/g, ' ').replace(/\s{2,}/g, ' ');
+
+  const marcas = [];
+  // `1) texto` e `1 - texto` são a mesma coisa impressa de duas formas; `–` é travessão.
+  const re = /(?:^|[\s;:])(\d{1,2})(?:\)|\s*[-–—])\s+/g;
+  let achado;
+  while ((achado = re.exec(plano))) marcas.push({ numero: Number(achado[1]), inicio: achado.index, fim: re.lastIndex });
+  if (!marcas.length || marcas[0].numero !== 1) return null;
+
+  const itens = [];
+  for (let i = 0; i < marcas.length; i++) {
+    if (marcas[i].numero !== itens.length + 1) break;
+    const fim = i + 1 < marcas.length ? marcas[i + 1].inicio : plano.length;
+    let corpo = plano.slice(marcas[i].fim, fim).trim();
+    corpo = corpo.replace(/[;,]$/g, '').trim();
+    // Prosa da matéria retoma depois de um ponto final seguido de maiúscula: corta aí.
+    const prosa = /\.\s+[A-ZÀ-Ú]/.exec(corpo);
+    if (prosa) corpo = corpo.slice(0, prosa.index + 1).trim();
+    if (corpo.length < 3) return null;
+    itens.push({ range: [marcas[i].numero, marcas[i].numero], texto: corpo.slice(0, 600) });
+  }
+  if (itens.length !== face) return null;
+
+  const linhas = texto.split(/\r?\n/);
+  let nome = null;
+  for (let i = linhaRolagem - 1; i >= 0 && i >= linhaRolagem - 15; i--) {
     const l = linhas[i].trim();
     if (RE_TITULO.test(l) && l.length >= 6) {
       nome = l.replace(/\s{2,}/g, ' ').trim();
       break;
     }
   }
-  return [{ nome, formula: `1d${face}`, itens, pagina: pg.pagina, textoPagina: texto }];
+  return { nome, formula: `1d${face}`, itens, pagina: pg.pagina, textoPagina: texto };
+}
+
+function detectarListaCorrida(pg) {
+  const linhas = String(pg.texto || '').split(/\r?\n/);
+  for (let i = 0; i < linhas.length; i++) {
+    const re = new RegExp(RE_ROLAGEM.source, 'gi');
+    let m;
+    while ((m = re.exec(linhas[i]))) {
+      const face = Number(m[1] || m[2]);
+      if (!Number.isInteger(face) || face < 2) continue;
+      const tabela = listaCorridaDeUmaRolagem(pg, i, face);
+      if (tabela) return [tabela];
+    }
+  }
+  return [];
 }
 
 /**
@@ -164,7 +276,12 @@ function detectarTabelasNaPagina(pg) {
  */
 function detectarTabelasEmPaginas(paginas = []) {
   const achadas = [];
-  const sozinhas = paginas.map((pg) => detectarTabelasNaPagina(pg));
+  // A lista corrida é a ÚLTIMA tentativa: página que já fechou tabela com entrada numerada no
+  // começo da linha não pode render uma segunda tabela pelo mesmo texto.
+  const sozinhas = paginas.map((pg) => {
+    const normais = detectarTabelasNaPagina(pg);
+    return normais.length ? normais : detectarListaCorrida(pg);
+  });
   for (let i = 0; i < paginas.length; i++) {
     for (const t of sozinhas[i]) achadas.push({ ...t, paginas: [paginas[i].pagina] });
     if (i + 1 >= paginas.length) continue;
@@ -191,7 +308,15 @@ ${paginas[i + 2].texto || ''}`
       }
     }
   }
-  return achadas;
+  // A junção de páginas pode remontar exatamente a tabela que uma das páginas já fechava
+  // (CORAÇÃO DE RUBI p. 70/71): duas cópias com os mesmos itens entram como se fossem duas tabelas.
+  const vistos = new Set();
+  return achadas.filter((t) => {
+    const chave = `${t.formula}|${t.itens.map((i) => i.texto).join('|')}`;
+    if (vistos.has(chave)) return false;
+    vistos.add(chave);
+    return true;
+  });
 }
 
 /** Nome legível quando o PDF imprime o cabeçalho com letras espaçadas ("NA TUREZA DO PESADELO").
@@ -398,4 +523,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { detectarTabelasNaPagina, detectarTabelasEmPaginas, normalizarNome, destinoDoMaterial, lerExtracao };
+module.exports = { detectarTabelasNaPagina, detectarListaCorrida, detectarTabelasEmPaginas, normalizarNome, destinoDoMaterial, lerExtracao };

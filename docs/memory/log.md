@@ -1271,3 +1271,36 @@ nome-sem-ponto + linha seguinte sendo uma palavra capitalizada (a divindade). (b
 Espaços) com 6 itens: nome numa linha, preço na seguinte, categoria depois — coluna de preço puro,
 sem dano, que o extrator de tabela por geometria ainda não fecha.
 
+
+## 2026-12-08 (41) — três formas de tabela que o extrator não lia: 42 → 48 tabelas
+
+**O que.** Nove materiais seguiam `PENDENTE` em tabelas. Olhando as páginas, as tabelas **estão
+impressas** — o extrator é que não sabia ler três diagramações:
+
+1. **Lista corrida** (`PUB-HEROIS-DE-ARTON` p. 188): `Role 1d6: 1) +2 em testes de ataque; 2) +2 em
+   rolagens de dano; …` — as entradas não começam linha, então a regra de entrada numerada no começo
+   da linha nunca as via. `detectarListaCorrida()` lê as seis entradas inline, exige 1..N contíguos e
+   N = face, e corta o parágrafo da matéria depois do último ponto final.
+2. **Segundo marcador na mesma página** (`DB-0226` p. 70): `Role 1d8 … Caso não tenha acesso, role
+   1d6.` antes da lista de 6 encontros. O extrator olhava só o primeiro marcador e recusava a tabela
+   por face errada. Agora percorre **todos** os marcadores da página.
+3. **Número solto no meio da lista** (`PUB-CORACAO-DE-RUBI` p. 71): um `20)` de rodapé quebrava a
+   sequência e descartava 6..12. Agora número fora da sequência é pulado (só enquanto o salto for
+   curto), e a junção de páginas deduplica a tabela remontada.
+
+**Duas correções menores, com prova.** A entrada pode ser **uma palavra** (`1. Sangue` na tabela de
+elemento de `DB-0211` p. 28) — exigir 10 caracteres recusava a tabela inteira; e a última entrada
+engolia a caixa de perigo seguinte porque o rótulo `Objetivo  Exterminar…` vem separado por
+espaçamento largo, que agora encerra a entrada. Nome de tabela quebrado em duas linhas
+(`PRÉDIO OCUPADO` / `POR CRIATURAS`) é remontado; `VD 180` e título terminando em número são recusados
+como nome.
+
+**Resultado.** Tabelas `CRIADO` **42 → 48**; pendentes **9 → 3**; completos **150 → 153**; pendentes
+totais **32 → 29**. Packs **369 → 376**.
+
+**Gates.** Suíte **154 → 158** (`detectarListaCorrida`, travessão, entrada faltando, dois marcadores);
+`test:packs` 4/4; `npm run audit` **261** (inalterado).
+
+**Aberto (3).** `DB-0138` e `DB-0209` têm listas numeradas **sem marcador de rolagem** em página
+nenhuma (índice, legendas, tabelas de referência) — declarar tabela ali seria inventar a fórmula.
+`DB-0207` imprime 6 encontros para um `1d8`: a fonte não fecha a tabela, então ela não entra.
