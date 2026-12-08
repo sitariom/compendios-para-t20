@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.7.29 — 2026-12-08
+
+- **238 atores autorados a partir da ficha impressa** (Ameaças de Arton 43, Bestiário 36, Guerra
+  Artoniana 31, Deuses 28, Duelo 24, Guia de NPCs 24, Fim dos Tempos 2 13, Coração de Rubi 10,
+  Valkária 8, Fúlgor 6, Vectora 5, Livro Básico 4, Só Aventuras 4, FDT1 3, Livro das Buscas 2):
+  ND, Defesa, PV, atributos, ataques, deslocamento, sentidos, tesouro e `Fonte:` com a página.
+- **`extract-statblocks.py` com ordem de leitura em colunas**: a linha de atributos pode estar na
+  coluna ao lado, acima da `Defesa` da criatura seguinte (Ameaças p. 22). A busca passou a ser
+  "primeiro bloco de atributos depois desta `Defesa` e antes da próxima". Fichas completas:
+  Ameaças 182 → 264 de 320; Bestiário 132/152; Duelo 97/130; Guerra 81/93; Deuses 48/71.
+- **Sem arte específica não vira arte errada**: ator sem correspondência 2MTT fica com placeholder
+  neutro e `flags.compendios.arte_pendente`; habilidades impressas ficam registradas em
+  `flags.compendios.habilidades_impressas` em vez de virarem efeito sem contrato.
+- Atores `CRIADO` 47 → 73; pendentes 54 → 31; packs **327 → 353**. Suíte **130/130**, audit **245**.
+
 ## v2.7.28 — 2026-12-08
 
 - **121 itens autorados com prova de geometria**: Livro Básico 47, Ghanor RPG 45, Ameaças de Arton 17
