@@ -159,6 +159,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0175-ameacas",
+      "label": "Ameaças (DB-0175)",
+      "path": "packs/revistas/dragao-brasil/edicao-175/db-0175-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0175-diarios",
       "label": "Diários (DB-0175)",
       "path": "packs/revistas/dragao-brasil/edicao-175/db-0175-diarios",
@@ -184,6 +191,20 @@
       "label": "Diários (DB-0180)",
       "path": "packs/revistas/dragao-brasil/edicao-180/db-0180-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0181-ameacas",
+      "label": "Ameaças (DB-0181)",
+      "path": "packs/livros/db-0181/db-0181-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0182-ameacas",
+      "label": "Ameaças (DB-0182)",
+      "path": "packs/revistas/dragao-brasil/edicao-182/db-0182-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -257,6 +278,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0197-ameacas",
+      "label": "Ameaças (DB-0197)",
+      "path": "packs/livros/db-0197/db-0197-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0198-diarios",
       "label": "Diários (DB-0198)",
       "path": "packs/revistas/dragao-brasil/edicao-198/db-0198-diarios",
@@ -285,6 +313,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0201-ameacas",
+      "label": "Ameaças (DB-0201)",
+      "path": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0201-diarios",
       "label": "Diários (DB-0201)",
       "path": "packs/revistas/dragao-brasil/edicao-201/db-0201-diarios",
@@ -296,6 +331,13 @@
       "label": "Diários (DB-0202)",
       "path": "packs/revistas/dragao-brasil/edicao-202/db-0202-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0203-ameacas",
+      "label": "Ameaças (DB-0203)",
+      "path": "packs/livros/db-0203/db-0203-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -331,6 +373,13 @@
       "label": "Diários (DB-0208)",
       "path": "packs/revistas/dragao-brasil/edicao-208/db-0208-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0209-ameacas",
+      "label": "Ameaças (DB-0209)",
+      "path": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -383,6 +432,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0213-ameacas",
+      "label": "Ameaças (DB-0213)",
+      "path": "packs/revistas/dragao-brasil/edicao-213/db-0213-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0213-diarios",
       "label": "Diários (DB-0213)",
       "path": "packs/revistas/dragao-brasil/edicao-213/db-0213-diarios",
@@ -390,10 +446,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0214-ameacas",
+      "label": "Ameaças (DB-0214)",
+      "path": "packs/revistas/dragao-brasil/edicao-214/db-0214-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0214-diarios",
       "label": "Diários (DB-0214)",
       "path": "packs/revistas/dragao-brasil/edicao-214/db-0214-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0215-ameacas",
+      "label": "Ameaças (DB-0215)",
+      "path": "packs/revistas/dragao-brasil/edicao-215/db-0215-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -422,6 +492,13 @@
       "label": "Tabelas (DB-0218)",
       "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-tabelas",
       "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0220-ameacas",
+      "label": "Ameaças (DB-0220)",
+      "path": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1097,6 +1174,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ameacas-art-ameacas",
+      "label": "Ameaças (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ameacas-art-armas",
       "label": "Armas (PUB-AMEACAS-DE-ARTON)",
       "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-armas",
@@ -1136,6 +1220,13 @@
       "label": "Tabelas (PUB-ATLAS-DE-ARTON)",
       "path": "packs/livros/pub-atlas-de-arton/pub-atlas-art-tabelas",
       "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-ameacas",
+      "label": "Ameaças (PUB-BESTIARIO-DE-ARTON)",
+      "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1181,10 +1272,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-cor-rubi-ameacas",
+      "label": "Ameaças (PUB-CORACAO-DE-RUBI)",
+      "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-cor-rubi-diarios",
       "label": "Diários (PUB-CORACAO-DE-RUBI)",
       "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-ameacas",
+      "label": "Ameaças (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1206,6 +1311,13 @@
       "label": "Diários (PUB-GUIA-DE-DEUSES-MENORES)",
       "path": "packs/livros/pub-guia-de-deuses-menores/pub-deuses-men-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-duelo-drag-ameacas",
+      "label": "Ameaças (PUB-DUELO-DE-DRAGOES)",
+      "path": "packs/livros/pub-duelo-de-dragoes/pub-duelo-drag-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1244,6 +1356,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-fdt-arco1-ameacas",
+      "label": "Ameaças (PUB-FIM-DOS-TEMPOS-1)",
+      "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-fdt-arco1-diarios",
       "label": "Diários (PUB-FIM-DOS-TEMPOS-1)",
       "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-diarios",
@@ -1258,6 +1377,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-fdt-arco2-ameacas",
+      "label": "Ameaças (PUB-FIM-DOS-TEMPOS-2)",
+      "path": "packs/livros/pub-fim-dos-tempos-2/pub-fdt-arco2-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-fdt-arco2-diarios",
       "label": "Diários (PUB-FIM-DOS-TEMPOS-2)",
       "path": "packs/livros/pub-fim-dos-tempos-2/pub-fdt-arco2-diarios",
@@ -1269,6 +1395,13 @@
       "label": "Diários (PUB-BESTIARIO-FOLCLORE)",
       "path": "packs/livros/pub-bestiario-folclore/pub-folclore-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fullgor-ameacas",
+      "label": "Ameaças (PUB-FULLGOR-DOS-DEUSES)",
+      "path": "packs/livros/pub-fullgor-dos-deuses/pub-fullgor-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1321,6 +1454,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-gha-buscas-ameacas",
+      "label": "Ameaças (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
+      "path": "packs/livros/pub-ghanor-livro-das-buscas/pub-gha-buscas-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-gha-buscas-diarios",
       "label": "Diários (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
       "path": "packs/livros/pub-ghanor-livro-das-buscas/pub-gha-buscas-diarios",
@@ -1342,6 +1482,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-guerra-art-ameacas",
+      "label": "Ameaças (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-guerra-art-diarios",
       "label": "Diários (PUB-GUERRA-ARTONIANA)",
       "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-diarios",
@@ -1353,6 +1500,13 @@
       "label": "Tabelas (PUB-GUERRA-ARTONIANA)",
       "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-tabelas",
       "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-ameacas",
+      "label": "Ameaças (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1391,6 +1545,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-lib-valk-ameacas",
+      "label": "Ameaças (PUB-A-LIBERTACAO-DE-VALKARIA)",
+      "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-lib-valk-diarios",
       "label": "Diários (PUB-A-LIBERTACAO-DE-VALKARIA)",
       "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-diarios",
@@ -1402,6 +1563,13 @@
       "label": "Tabelas (PUB-A-LIBERTACAO-DE-VALKARIA)",
       "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-tabelas",
       "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-ameacas",
+      "label": "Ameaças (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1444,6 +1612,13 @@
       "label": "Diários (PUB-SKYFALL-RPG)",
       "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-so-av-ameacas",
+      "label": "Ameaças (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1493,6 +1668,13 @@
       "label": "Tabelas (Torre dos Pesadelos)",
       "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-tabelas",
       "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-vis-vectora-ameacas",
+      "label": "Ameaças (PUB-UMA-VISITA-A-VECTORA)",
+      "path": "packs/livros/pub-uma-visita-a-vectora/pub-vis-vectora-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -2773,6 +2955,83 @@
           "packs": [
             "db-0154-tabelas"
           ]
+        },
+        {
+          "name": "Dragão Brasil #175",
+          "sorting": "m",
+          "packs": [
+            "db-0175-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #181",
+          "sorting": "m",
+          "packs": [
+            "db-0181-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #182",
+          "sorting": "m",
+          "packs": [
+            "db-0182-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #197",
+          "sorting": "m",
+          "packs": [
+            "db-0197-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #201",
+          "sorting": "m",
+          "packs": [
+            "db-0201-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #203",
+          "sorting": "m",
+          "packs": [
+            "db-0203-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #209",
+          "sorting": "m",
+          "packs": [
+            "db-0209-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #213",
+          "sorting": "m",
+          "packs": [
+            "db-0213-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #214",
+          "sorting": "m",
+          "packs": [
+            "db-0214-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #215",
+          "sorting": "m",
+          "packs": [
+            "db-0215-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #220",
+          "sorting": "m",
+          "packs": [
+            "db-0220-ameacas"
+          ]
         }
       ]
     },
@@ -2787,7 +3046,8 @@
           "sorting": "m",
           "packs": [
             "pub-lib-valk-diarios",
-            "pub-lib-valk-tabelas"
+            "pub-lib-valk-tabelas",
+            "pub-lib-valk-ameacas"
           ]
         },
         {
@@ -2811,7 +3071,8 @@
             "pub-ameacas-art-diarios",
             "pub-ameacas-art-tabelas",
             "pub-ameacas-art-armas",
-            "pub-ameacas-art-equipamentos"
+            "pub-ameacas-art-equipamentos",
+            "pub-ameacas-art-ameacas"
           ]
         },
         {
@@ -2827,7 +3088,8 @@
           "sorting": "m",
           "packs": [
             "pub-best-art-diarios",
-            "pub-best-art-tabelas"
+            "pub-best-art-tabelas",
+            "pub-best-art-ameacas"
           ]
         },
         {
@@ -2844,7 +3106,8 @@
           "name": "Coração de Rubi",
           "sorting": "m",
           "packs": [
-            "pub-cor-rubi-diarios"
+            "pub-cor-rubi-diarios",
+            "pub-cor-rubi-ameacas"
           ]
         },
         {
@@ -2852,14 +3115,16 @@
           "sorting": "m",
           "packs": [
             "pub-deuses-art-diarios",
-            "pub-deuses-art-tabelas"
+            "pub-deuses-art-tabelas",
+            "pub-deuses-art-ameacas"
           ]
         },
         {
           "name": "Duelo de Dragões",
           "sorting": "m",
           "packs": [
-            "pub-duelo-drag-diarios"
+            "pub-duelo-drag-diarios",
+            "pub-duelo-drag-ameacas"
           ]
         },
         {
@@ -2875,21 +3140,24 @@
           "sorting": "m",
           "packs": [
             "pub-fdt-arco1-diarios",
-            "pub-fdt-arco1-tabelas"
+            "pub-fdt-arco1-tabelas",
+            "pub-fdt-arco1-ameacas"
           ]
         },
         {
           "name": "Fim dos Tempos — Arco 2",
           "sorting": "m",
           "packs": [
-            "pub-fdt-arco2-diarios"
+            "pub-fdt-arco2-diarios",
+            "pub-fdt-arco2-ameacas"
           ]
         },
         {
           "name": "Fúlgor dos Deuses (Compilado)",
           "sorting": "m",
           "packs": [
-            "pub-fullgor-diarios"
+            "pub-fullgor-diarios",
+            "pub-fullgor-ameacas"
           ]
         },
         {
@@ -2897,7 +3165,8 @@
           "sorting": "m",
           "packs": [
             "pub-guerra-art-diarios",
-            "pub-guerra-art-tabelas"
+            "pub-guerra-art-tabelas",
+            "pub-guerra-art-ameacas"
           ]
         },
         {
@@ -2912,7 +3181,8 @@
           "sorting": "m",
           "packs": [
             "pub-guia-npcs-diarios",
-            "pub-guia-npcs-tabelas"
+            "pub-guia-npcs-tabelas",
+            "pub-guia-npcs-ameacas"
           ]
         },
         {
@@ -2929,7 +3199,8 @@
           "sorting": "m",
           "packs": [
             "pub-so-av-diarios",
-            "pub-so-av-tabelas"
+            "pub-so-av-tabelas",
+            "pub-so-av-ameacas"
           ]
         },
         {
@@ -2939,7 +3210,8 @@
             "pub-livro-base-diarios",
             "pub-livro-base-magias",
             "pub-livro-base-armas",
-            "pub-livro-base-equipamentos"
+            "pub-livro-base-equipamentos",
+            "pub-livro-base-ameacas"
           ]
         },
         {
@@ -2970,7 +3242,8 @@
           "name": "Uma Visita a Vectora",
           "sorting": "m",
           "packs": [
-            "pub-vis-vectora-diarios"
+            "pub-vis-vectora-diarios",
+            "pub-vis-vectora-ameacas"
           ]
         }
       ]
@@ -2985,7 +3258,8 @@
           "name": "A Lenda de Ghanor — O Livro das Buscas",
           "sorting": "m",
           "packs": [
-            "pub-gha-buscas-diarios"
+            "pub-gha-buscas-diarios",
+            "pub-gha-buscas-ameacas"
           ]
         },
         {

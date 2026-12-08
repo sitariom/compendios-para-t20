@@ -94,9 +94,56 @@ def nome_e_tipo(bloco_texto):
     return None, None
 
 
+def ordem_de_leitura(lista):
+    """Blocos na ordem em que o leitor vê a página: coluna por coluna, de cima para baixo.
+
+    `blocos()` ordena por faixa de Y e depois por X, o que serve para recortar a ficha mas NÃO é
+    ordem de leitura em página de duas colunas. A diferença importa: em Ameaças de Arton p. 22 a
+    linha de atributos do Bruxo (ND 6) fica na coluna da direita, ACIMA da `Defesa` do Arquibruxo
+    (ND 14) — por proximidade ela iria para a criatura errada. Aqui as colunas são agrupadas por X
+    e ordenadas da esquerda para a direita, cada uma de cima para baixo.
+    """
+    colunas = []
+    for bloco in sorted(lista, key=lambda b: b['x0']):
+        if colunas and bloco['x0'] - colunas[-1][0] <= 60:
+            colunas[-1][1].append(bloco)
+        else:
+            colunas.append([bloco['x0'], [bloco]])
+    ordem = []
+    for _, blocos_da_coluna in colunas:
+        ordem.extend(sorted(blocos_da_coluna, key=lambda b: b['y0']))
+    return ordem
+
+
+def bloco_de_atributos(bloco, ordem, usados):
+    """Bloco de atributos da ficha, buscado na ordem de leitura em colunas.
+
+    A linha `For 2, Des 3, ...` vive num bloco próprio e pode estar em outra coluna — sempre DEPOIS
+    da `Defesa` da criatura e ANTES da `Defesa` da próxima. A busca respeita essa janela e consome
+    cada bloco de atributos uma vez só.
+    """
+    try:
+        inicio = next(i for i, b in enumerate(ordem) if b is bloco)
+    except StopIteration:
+        return None
+    for outro in ordem[inicio + 1:]:
+        achatado = re.sub(r'\s+', ' ', outro['texto'])
+        if RE_DEFESA.search(achatado):
+            return None
+        if not RE_ATRIBUTOS.search(achatado):
+            continue
+        if id(outro) in usados:
+            return None
+        usados.add(id(outro))
+        return outro['texto']
+    return None
+
+
 def fichas_da_pagina(numero, pagina):
     lista = blocos(pagina)
+    ordem = ordem_de_leitura(lista)
     achadas = []
+    usados_atributos = set()
     for i, bloco in enumerate(lista):
         achatado_bloco = re.sub(r'\s+', ' ', bloco['texto'])
         if not RE_DEFESA.search(achatado_bloco):
@@ -163,6 +210,12 @@ def fichas_da_pagina(numero, pagina):
 
         texto = '\n'.join(limpa(p) for p in partes)
         achatado = re.sub(r'\s+', ' ', texto)
+        if not RE_ATRIBUTOS.search(achatado):
+            por_caixa = bloco_de_atributos(bloco, ordem, usados_atributos)
+            if por_caixa:
+                partes.append(por_caixa)
+                texto = '\n'.join(limpa(p) for p in partes)
+                achatado = re.sub(r'\s+', ' ', texto)
         faltando = []
         if not nd:
             faltando.append('ND')

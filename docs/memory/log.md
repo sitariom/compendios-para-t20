@@ -1030,3 +1030,30 @@ Suíte **125/125**; `npm run audit` **245**; `test:packs` 4/4.
 sinal U+2212), mas 138 fichas de Ameaças ainda falham por `atributos`, porque a linha mora em bloco
 separado fora do corte vertical por `Defesa`. Criar ator sem atributo seria inventar ficha — a fila
 segue honesta até o passe por caixa existir.
+
+## 2026-12-08 (34) — Onda de atores: 262 fichas aceitas, 238 atores criados
+
+**O que.** `extract-statblocks.py` ganhou **ordem de leitura em colunas** e o runner novo
+`scripts/rodar-atores.js` (`npm run rodar:atores`) fecha a cadeia ficha → ator canônico. O defeito de
+layout era real: em Ameaças p. 22 a linha `For −1…` do Bruxo (ND 6) fica na coluna da direita **acima**
+da `Defesa` do Arquibruxo (ND 14) — por proximidade ela ia para a criatura errada. A busca agora é
+"primeiro bloco de atributos depois desta `Defesa` e antes da próxima", e o PDF foi conferido imagem
+por imagem (`.tmp/pagina-22.png`): Bruxo recebe, Arquibruxo não.
+
+**Resultado da extração (completas).** Ameaças **182 → 264** de 320; Bestiário 132/152; Duelo 97/130;
+Guerra 81/93; Guia de NPCs 46/55; Deuses 48/71; Soma 12/17; Ghanor 28/33; FDT2 26/36; Coração 25/26.
+Nas 79 fontes com marcador: **1.155 fichas recortadas, 262 aceitas pelo parser canônico**.
+
+**Resultado no módulo.** **238 atores criados** em 26 packs (Guia já tinha os 24 da amostra).
+Atores `CRIADO` **47 → 73**; pendentes **54 → 31**; completos **99 → 101**. Packs **327 → 353**.
+`npm run audit` **245** (sem regressão), `test:packs` 4/4, suíte **130/130**.
+
+**Dois defeitos de contrato apanhados pelo próprio teste.** (1) `buildNpcActor` devolve
+`{ actorDoc, embeddedDocs }`; tratar como documento simples gravou tudo em `!actors!undefined` — um
+ator sobrescrevendo o outro. (2) `buildNpcActor` aponta por padrão para a pasta "Dragão Brasil" de
+`Ameacas_T20`; no pack novo isso vira "24 documentos com pasta órfã" no audit. Agora `folder: null`.
+
+**Fidelidade declarada.** Ator sem arte 2MTT específica fica com placeholder neutro e
+`flags.compendios.arte_pendente` — nunca com o fallback genérico (Hippion virou colosso na primeira
+tentativa e foi corrigido). Habilidades impressas ficam em `flags.compendios.habilidades_impressas`
+(texto verbatim) em vez de virarem efeito sem contrato.
