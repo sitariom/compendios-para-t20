@@ -34,7 +34,7 @@ const ROTULO_TIPO = { atores: 'Atores', itens: 'Itens', diarios: 'Diários', tab
  * @param {{paginas_t20?: number, diarios?: number, concluido?: boolean} | null} digest
  * @returns {{veredito: 'CRIADO'|'AUSENTE_NA_FONTE'|'FORA_DE_ESCOPO'|'PENDENTE', prova: string}}
  */
-function veredictoDoTipo(material, tipo, digest, triagem) {
+function veredictoDoTipo(material, tipo, digest, triagem, varredura = null) {
   const quantidade = Number((material.contagem || {})[tipo] || 0);
   if (quantidade > 0) return { veredito: 'CRIADO', prova: `${quantidade} documento(s) no pack` };
 
@@ -52,6 +52,22 @@ function veredictoDoTipo(material, tipo, digest, triagem) {
   if (tipo === 'diarios' && digest && digest.concluido && Number(digest.diarios || 0) === 0) {
     return { veredito: 'AUSENTE_NA_FONTE', prova: 'digesto: 0 artigo nas páginas T20' };
   }
+  // Varredura dirigida (catalogo/varrer-tabelas.json): quando TODAS as páginas marcadas foram lidas e
+  // nenhuma tem lista numerada — a rolagem é prosa, sem tabela impressa —, a ausência está provada
+  // com o trecho verbatim de cada página. Só vale para tabelas: é o único tipo com varredura linha a
+  // linha. Material com LISTA_PARCIAL/QUEBRADA segue PENDENTE: ali há tabela partida entre páginas e
+  // o trabalho é juntar a sequência, não declarar ausência.
+  if (tipo === 'tabelas' && varredura && Number(varredura.paginas_marcadas || 0) > 0) {
+    const classes = varredura.classes || {};
+    const temLista = Number(classes.TABELA || 0) + Number(classes.LISTA_PARCIAL || 0) + Number(classes.LISTA_QUEBRADA || 0);
+    if (temLista === 0) {
+      return {
+        veredito: 'AUSENTE_NA_FONTE',
+        prova: `varredura: ${varredura.paginas_marcadas} página(s) com rolagem em prosa, nenhuma tabela impressa`
+      };
+    }
+  }
+
   // Triagem: varredura de marcador estrutural do tipo. Zero marcador em páginas lidas é prova de
   // ausência; marcador presente é prova de que falta trabalho (segue PENDENTE, com o número).
   const tri = triagem && triagem[tipo];
@@ -80,13 +96,13 @@ function lerDigesto(materiaisDir, id) {
 }
 
 /** Calcula os vereditos dos materiais no escopo (o legado manual fica de fora: não tem PDF). */
-function calcularVereditos(materiais, materiaisDir, triagem = {}) {
+function calcularVereditos(materiais, materiaisDir, triagem = {}, varredura = {}) {
   const linhas = [];
   for (const material of materiais) {
     if (material.status === 'LEGADO_MANUAL') continue;
     const digest = lerDigesto(materiaisDir, material.id);
     const tipos = {};
-    for (const tipo of TIPOS) tipos[tipo] = veredictoDoTipo(material, tipo, digest, triagem[material.id] || null);
+    for (const tipo of TIPOS) tipos[tipo] = veredictoDoTipo(material, tipo, digest, triagem[material.id] || null, (varredura.materiais || {})[material.id] || null);
     linhas.push({
       id: material.id,
       titulo: material.titulo,
@@ -194,6 +210,15 @@ async function main() {
   const triagem = fs.existsSync(caminhoTriagem)
     ? JSON.parse(fs.readFileSync(caminhoTriagem, 'utf8')).materiais || {}
     : {};
+  // Varredura dirigida de tabelas (`npm run varrer:tabelas`): lista por material → índice por id.
+  const caminhoVarredura = path.join(ROOT, 'catalogo/varrer-tabelas.json');
+  const varredura = fs.existsSync(caminhoVarredura)
+    ? {
+        materiais: Object.fromEntries(
+          (JSON.parse(fs.readFileSync(caminhoVarredura, 'utf8')).materiais || []).map((m) => [m.material_id, m])
+        )
+      }
+    : {};
   // A prova de `CRIADO` vem do pack. Recontar antes de calcular evita o falso `PENDENTE` de material
   // que ganhou documento depois do último `catalogo:init`.
   for (const material of Object.values(catalogo.materiais)) {
@@ -207,7 +232,7 @@ async function main() {
     for (const [tipo, n] of Object.entries(doPack)) material.contagem[tipo] = Math.max(Number(anterior[tipo] || 0), n);
   }
 
-  const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir, triagem);
+  const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir, triagem, varredura);
   const resumo = resumir(linhas);
 
   fs.writeFileSync(

@@ -950,3 +950,24 @@ pack)` — união, não substituição, porque o catálogo conta documento que m
 `PENDENTE`; somar revelou as 2 tabelas novas. Tabelas `CRIADO` 36 → **38**.
 
 **Suíte.** 117/117 (`test:varrer-tabelas` novo, 6 casos).
+
+## 2026-12-08 (30) — Decisão do dono aplicada: prosa sem lista vira `AUSENTE_NA_FONTE`
+
+**Decisão.** "AUSENTE só onde não há lista nenhuma": material cujas páginas marcadas são **todas**
+`PROSA` (sem entrada numerada) recebe `AUSENTE_NA_FONTE` com prova de varredura; material com
+`LISTA_PARCIAL`/`LISTA_QUEBRADA` continua `PENDENTE` e a tabela é remontada juntando as páginas.
+
+**O que entrou.**
+- `vereditos.js` aceita a varredura como prova e só declara ausência quando
+  `TABELA + LISTA_PARCIAL + LISTA_QUEBRADA = 0`. Tabelas: `pendente 54 → 13`, `ausente 86 → 127`;
+  **completos 93 → 97**.
+- `extrair-tabelas.js` ganhou `detectarTabelasEmPaginas`: tenta a concatenação de duas páginas
+  consecutivas **só quando nenhuma delas fecha sozinha**, então remonta tabela partida sem duplicar a
+  que já cabe numa página. A regra de aceitação não mudou (dado + 1..N + N = face).
+- 3 tabelas reais recuperadas pela junção: DB-0183 p. 60+61 (`1d6`, encontros da floresta),
+  DB-0218 p. 65+66 (`1d6`, ruínas) e A Libertação de Valkária p. 23+24 (`1d4`, armadilhas).
+  `CRIADO` de tabelas **38 → 40**, pendentes **13 → 11**. Packs **318 → 321**.
+- 2 testes novos em `test-extrair-tabelas.js` (remontagem e não-duplicação): 10/10.
+
+**Estado do acervo.** 97 de 182 completos · pendentes: atores 54, itens 81, tabelas 11 ·
+diários e macros zero. Suíte total **119/119**.

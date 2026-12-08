@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 
-const { detectarTabelasNaPagina, normalizarNome } = require('./extrair-tabelas');
+const { detectarTabelasNaPagina, detectarTabelasEmPaginas, normalizarNome } = require('./extrair-tabelas');
 
 const PAGINA_DB230 = {
   pagina: 17,
@@ -113,4 +113,46 @@ test('não engole o cabeçalho da habilidade seguinte na última entrada', () =>
   assert.equal(t.length, 1);
   assert.doesNotMatch(t[0].itens[5].texto, /Mordida Descendente/);
   assert.match(t[0].itens[5].texto, /paralisada por 1 rodada\.$/);
+});
+
+// Tabela partida na virada de página: a p. 1 imprime 1..2 e a p. 2 imprime 3..4. Sozinha, cada
+// página falha (N ≠ face); juntas, fecham 1..4 para 1d4. Foi assim que DB-0183, DB-0218 e A
+// Libertação de Valkária entregaram tabela de verdade que o extrator recusava.
+test('tabela que atravessa a página é remontada pela junção', () => {
+  const paginas = [
+    {
+      pagina: 1,
+      texto: [
+        'Role 1d4 para determinar o encontro.',
+        '1) Dríade moribunda. Uma mulher cambaleia entre as árvores.',
+        '2) Ervas curativas. O ambiente esconde tesouros incríveis.'
+      ].join('\n')
+    },
+    {
+      pagina: 2,
+      texto: [
+        '3) Centauro brigão. Um centauro cruza seu caminho.',
+        '4) Ataque do javaporco. Tudo parece calmo, porém é ilusão.'
+      ].join('\n')
+    }
+  ];
+  const t = detectarTabelasEmPaginas(paginas);
+  assert.equal(t.length, 1);
+  assert.equal(t[0].formula, '1d4');
+  assert.equal(t[0].itens.length, 4);
+  assert.deepEqual(t[0].paginas, [1, 2]);
+});
+
+test('junção não duplica tabela que já fecha numa página só', () => {
+  const pagina = {
+    pagina: 1,
+    texto: [
+      'Role 1d2 para determinar o clima.',
+      '1) Sol. O dia amanhece limpo e quente.',
+      '2) Chuva. Uma tempestade desaba sobre a estrada.'
+    ].join('\n')
+  };
+  const t = detectarTabelasEmPaginas([pagina, { pagina: 2, texto: 'Texto solto da página seguinte, sem tabela.' }]);
+  assert.equal(t.length, 1);
+  assert.deepEqual(t[0].paginas, [1]);
 });

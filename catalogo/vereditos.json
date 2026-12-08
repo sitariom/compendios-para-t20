@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T02:39:23.649Z",
+ "gerado_em": "2026-12-08T02:47:33.288Z",
  "resumo": {
   "materiais": 182,
-  "completos": 93,
-  "pendentes": 89,
+  "completos": 97,
+  "pendentes": 85,
   "porTipo": {
    "atores": {
     "CRIADO": 47,
@@ -24,10 +24,10 @@
     "PENDENTE": 0
    },
    "tabelas": {
-    "CRIADO": 38,
-    "AUSENTE_NA_FONTE": 86,
+    "CRIADO": 40,
+    "AUSENTE_NA_FONTE": 127,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 54
+    "PENDENTE": 11
    },
    "macros": {
     "CRIADO": 15,
@@ -92,15 +92,15 @@
      "prova": "12 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "16 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 5 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "PUB-GHANOR-RPG",
@@ -124,15 +124,15 @@
      "prova": "40 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "25 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 20 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "PUB-GHANOR-SO-AVENTURAS",
@@ -188,15 +188,15 @@
      "prova": "5 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0112",
@@ -316,15 +316,15 @@
      "prova": "1 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0116",
@@ -444,15 +444,15 @@
      "prova": "2 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0120",
@@ -572,15 +572,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0124",
@@ -828,15 +828,15 @@
      "prova": "2 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0132",
@@ -1660,15 +1660,15 @@
      "prova": "2 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0158",
@@ -2236,15 +2236,15 @@
      "prova": "1 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0176",
@@ -2332,15 +2332,15 @@
      "prova": "2 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0179",
@@ -2396,15 +2396,15 @@
      "prova": "5 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0181",
@@ -2492,15 +2492,15 @@
      "prova": "15 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "4 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0184",
@@ -2524,15 +2524,15 @@
      "prova": "5 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0185",
@@ -2556,15 +2556,15 @@
      "prova": "12 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0186",
@@ -2620,15 +2620,15 @@
      "prova": "17 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0188",
@@ -2652,15 +2652,15 @@
      "prova": "9 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0189",
@@ -2748,15 +2748,15 @@
      "prova": "16 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0192",
@@ -3164,15 +3164,15 @@
      "prova": "10 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0205",
@@ -3196,15 +3196,15 @@
      "prova": "14 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0206",
@@ -3228,15 +3228,15 @@
      "prova": "12 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "5 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 4 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0207",
@@ -3452,15 +3452,15 @@
      "prova": "12 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0214",
@@ -3484,15 +3484,15 @@
      "prova": "6 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0215",
@@ -3612,15 +3612,15 @@
      "prova": "1 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0219",
@@ -3708,15 +3708,15 @@
      "prova": "11 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0222",
@@ -3740,15 +3740,15 @@
      "prova": "13 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "4 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 4 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0223",
@@ -3772,15 +3772,15 @@
      "prova": "17 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "DB-0224",
@@ -3900,15 +3900,15 @@
      "prova": "13 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "DB-0228",
@@ -4156,15 +4156,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-003",
@@ -4252,15 +4252,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-006",
@@ -4284,15 +4284,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-007",
@@ -4316,15 +4316,15 @@
      "prova": "4 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-008",
@@ -4348,15 +4348,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "RT20-009",
@@ -4380,15 +4380,15 @@
      "prova": "4 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-010",
@@ -4476,15 +4476,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-013",
@@ -4540,15 +4540,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-015",
@@ -4572,15 +4572,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-016",
@@ -4604,15 +4604,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 3 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-017",
@@ -4668,15 +4668,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-019",
@@ -4700,15 +4700,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-020",
@@ -4732,15 +4732,15 @@
      "prova": "5 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "RT20-021",
@@ -5404,15 +5404,15 @@
      "prova": "64 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "20 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 19 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "PUB-ENCARTES-MUNDOS-DOS-DEUSES",
@@ -5724,15 +5724,15 @@
      "prova": "49 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "28 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 24 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "PUB-SO-AVENTURAS-T20",
@@ -5820,15 +5820,15 @@
      "prova": "4 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "5 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 4 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "PUB-VOZ-DAS-MARES",

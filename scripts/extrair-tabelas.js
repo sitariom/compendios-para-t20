@@ -152,6 +152,33 @@ function detectarTabelasNaPagina(pg) {
   return [{ nome, formula: `1d${face}`, itens, pagina: pg.pagina, textoPagina: texto }];
 }
 
+/**
+ * Tabela que atravessa a virada de página: a página p imprime 1..k e a p+1 imprime k+1..N.
+ *
+ * A regra de aceitação continua a mesma (dado + 1..N + N = face); o que muda é o texto de entrada,
+ * que passa a ser a concatenação de duas páginas consecutivas. Só tenta a junção quando **nenhuma**
+ * das duas páginas tem tabela sozinha — senão a mesma tabela entraria duas vezes.
+ *
+ * @param {Array<{pagina:number, texto:string}>} paginas
+ * @returns {Array<{nome:string|null, formula:string, itens:Array, pagina:number, paginas:number[], textoPagina:string}>}
+ */
+function detectarTabelasEmPaginas(paginas = []) {
+  const achadas = [];
+  const sozinhas = paginas.map((pg) => detectarTabelasNaPagina(pg));
+  for (let i = 0; i < paginas.length; i++) {
+    for (const t of sozinhas[i]) achadas.push({ ...t, paginas: [paginas[i].pagina] });
+    if (i + 1 >= paginas.length) continue;
+    if (sozinhas[i].length || sozinhas[i + 1].length) continue;
+    const juntada = detectarTabelasNaPagina({
+      pagina: paginas[i].pagina,
+      texto: `${paginas[i].texto || ''}
+${paginas[i + 1].texto || ''}`
+    });
+    for (const t of juntada) achadas.push({ ...t, paginas: [paginas[i].pagina, paginas[i + 1].pagina] });
+  }
+  return achadas;
+}
+
 /** Nome legível quando o PDF imprime o cabeçalho com letras espaçadas ("NA TUREZA DO PESADELO").
  *
  * Só junta duas partes quando a junção existe de fato no texto da página (`natureza` no corpo do
@@ -333,7 +360,7 @@ async function main() {
       console.log(`⏭️  ${material.id}: ${estado.motivo} — intocado`);
       continue;
     }
-    const tabelas = paginas.flatMap((pg) => detectarTabelasNaPagina(pg));
+    const tabelas = detectarTabelasEmPaginas(paginas);
     if (!tabelas.length) continue;
     totalTabelas += tabelas.length;
     if (!aplicar) {
@@ -356,4 +383,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { detectarTabelasNaPagina, normalizarNome, destinoDoMaterial, lerExtracao };
+module.exports = { detectarTabelasNaPagina, detectarTabelasEmPaginas, normalizarNome, destinoDoMaterial, lerExtracao };

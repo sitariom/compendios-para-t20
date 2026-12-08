@@ -201,6 +201,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0183-tabelas",
+      "label": "Tabelas (DB-0183)",
+      "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0184-diarios",
       "label": "Diários (DB-0184)",
       "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-diarios",
@@ -408,6 +415,13 @@
       "label": "Diários (DB-0218)",
       "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0218-tabelas",
+      "label": "Tabelas (DB-0218)",
+      "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1360,6 +1374,13 @@
       "label": "Diários (PUB-A-LIBERTACAO-DE-VALKARIA)",
       "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-lib-valk-tabelas",
+      "label": "Tabelas (PUB-A-LIBERTACAO-DE-VALKARIA)",
+      "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -2388,7 +2409,8 @@
           "name": "Edição 183",
           "sorting": "m",
           "packs": [
-            "db-0183-diarios"
+            "db-0183-diarios",
+            "db-0183-tabelas"
           ]
         },
         {
@@ -2568,7 +2590,8 @@
           "name": "Edição 218",
           "sorting": "m",
           "packs": [
-            "db-0218-diarios"
+            "db-0218-diarios",
+            "db-0218-tabelas"
           ]
         },
         {
@@ -2721,7 +2744,8 @@
           "name": "A Libertação de Valkária",
           "sorting": "m",
           "packs": [
-            "pub-lib-valk-diarios"
+            "pub-lib-valk-diarios",
+            "pub-lib-valk-tabelas"
           ]
         },
         {
