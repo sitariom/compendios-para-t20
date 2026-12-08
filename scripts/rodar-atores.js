@@ -198,11 +198,10 @@ async function main() {
     const aceitas = [];
     const rejeitadas = [];
     for (const ficha of dados.fichas || []) {
-      // O recorte do Python começa na `Defesa`; nome e linha de tipo vêm dele em campos próprios.
-      // Recompõe o cabeçalho antes de entregar ao parser canônico, senão ele recusa bloco sem nome.
-      const textoComCabecalho = `${ficha.nome}
-${ficha.tipo_linha}
-${ficha.texto}`;
+      // O recorte do Python começa na `Defesa`; nome, linha de tipo e ND vêm dele em campos próprios.
+      // Recompõe o cabeçalho E o ND antes de entregar ao parser canônico: sem o ND ele recusa o bloco,
+      // e em livro que imprime o ND só no fim da ficha (Bestiário do Folclore) o texto não o traz.
+      const textoComCabecalho = [ficha.nome, ficha.tipo_linha, ficha.texto, ficha.nd].filter(Boolean).join('\n');
       const bloco = extrairBloco(textoComCabecalho, ficha.pagina);
       if (!bloco) {
         rejeitadas.push({ pagina: ficha.pagina, nome: ficha.nome, motivo: 'parser canônico não fechou o bloco' });

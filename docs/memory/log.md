@@ -1143,3 +1143,33 @@ subiram estão em `rt20-026-*` e nos packs `legado-*`, que esta rodada não toco
 **Aberto (10 itens).** Os `TABELA_DE_ARMAS` (DB-0183, DB-0184, DB-0227, Coração de Rubi, Deuses de
 Arton, Guerra Artoniana, Guia de NPCs, Só Aventuras) e `ITEM_SIMPLES` (DB-0123) têm tabela com
 cabeçalho, mas o extrator por geometria não fechou a linha — é defeito de extrator, não ausência.
+
+## 2026-12-08 (38) — duas letras custavam 23 atores: `For` vs `Fort` e travessão no atributo
+
+**O que.** 31 materiais ainda estavam `PENDENTE` em atores, 30 deles edições da Dragon Brasil. Rodar
+o extrator neles devolvia **0 aceitas** — e o motivo não era a ficha estar incompleta: eram duas
+convenções de diagramação que o parser canônico não lia.
+
+1. **`For` em vez de `Fort`.** O Bestiário do Folclore imprime `Defesa 15, For +3, Ref +5, Von +0`;
+   `RE_DEFESA` exigia `Fort` e recusava as 6 fichas do livro por causa de uma letra.
+2. **Travessão no atributo negativo.** A Dragon Brasil imprime `Int –4` (U+2013), não hífen nem o
+   menos U+2212 que já estava tratado — e `numero()` devolvia **0**, não `-4`. Aceitar o glifo sem
+   converter teria gravado atributo errado: as duas pontas foram corrigidas juntas.
+3. **ND fora do texto.** Em livro que imprime o ND só no fim da ficha, o recorte do Python não o traz
+   no `texto`; `rodar-atores.js` passou a recompor `nome + tipo + texto + nd` antes de entregar ao
+   parser (antes recusava por falta de ND).
+
+**Resultado.** **23 atores criados em 11 materiais** (Dragon Brasil 184, 199, 200, 204, 206, 207, 212,
+221, 222, 223 e Bestiário do Folclore — 9 só no DB-0207). Atores `CRIADO` **73 → 84**; pendentes
+**31 → 20**; completos **137 → 146**; pendentes totais **45 → 36**. Packs **354 → 365**.
+
+**Descartado de propósito.** A primeira rodada gravou com o parser velho (23 atores com `int: 0` onde
+o PDF diz `-4`). Os 11 packs novos foram apagados e reescritos com o parser corrigido — a regra do
+projeto é não deixar documento com número errado só porque o pack já existia.
+
+**Gates.** Suíte **149 → 152** (`test-statblock-parser`: `For`, travessão e bloco sem ND recusado);
+`test:packs` 4/4; `npm run audit` **261**, igual a antes da onda — os packs novos auditam limpos.
+
+**Aberto.** 20 materiais seguem pendentes em atores: o Python acha ficha neles mas 1 ou 2 por edição,
+e o parser canônico recusa as demais (layout de revista em duas colunas com a ficha cortada). A
+diferença entre "completa" no Python e "aceita" no parser é a próxima dívida a medir.

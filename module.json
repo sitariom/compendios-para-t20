@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.30",
+  "version": "2.7.31",
   "authors": [
     {
       "name": "sitariom",
@@ -229,6 +229,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0184-ameacas",
+      "label": "Ameaças (DB-0184)",
+      "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0184-diarios",
       "label": "Diários (DB-0184)",
       "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-diarios",
@@ -292,10 +299,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0199-ameacas",
+      "label": "Ameaças (DB-0199)",
+      "path": "packs/revistas/dragao-brasil/edicao-199/db-0199-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0199-diarios",
       "label": "Diários (DB-0199)",
       "path": "packs/revistas/dragao-brasil/edicao-199/db-0199-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0200-ameacas",
+      "label": "Ameaças (DB-0200)",
+      "path": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -341,6 +362,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0204-ameacas",
+      "label": "Ameaças (DB-0204)",
+      "path": "packs/revistas/dragao-brasil/edicao-204/db-0204-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0204-diarios",
       "label": "Diários (DB-0204)",
       "path": "packs/revistas/dragao-brasil/edicao-204/db-0204-diarios",
@@ -355,10 +383,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0206-ameacas",
+      "label": "Ameaças (DB-0206)",
+      "path": "packs/revistas/dragao-brasil/edicao-206/db-0206-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0206-diarios",
       "label": "Diários (DB-0206)",
       "path": "packs/revistas/dragao-brasil/edicao-206/db-0206-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0207-ameacas",
+      "label": "Ameaças (DB-0207)",
+      "path": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -415,6 +457,13 @@
       "label": "Diários (DB-0211)",
       "path": "packs/revistas/dragao-brasil/edicao-211/db-0211-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0212-ameacas",
+      "label": "Ameaças (DB-0212)",
+      "path": "packs/revistas/dragao-brasil/edicao-212/db-0212-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -509,6 +558,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0221-ameacas",
+      "label": "Ameaças (DB-0221)",
+      "path": "packs/revistas/dragao-brasil/edicao-221/db-0221-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0221-diarios",
       "label": "Diários (DB-0221)",
       "path": "packs/revistas/dragao-brasil/edicao-221/db-0221-diarios",
@@ -516,10 +572,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0222-ameacas",
+      "label": "Ameaças (DB-0222)",
+      "path": "packs/revistas/dragao-brasil/edicao-222/db-0222-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0222-diarios",
       "label": "Diários (DB-0222)",
       "path": "packs/revistas/dragao-brasil/edicao-222/db-0222-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0223-ameacas",
+      "label": "Ameaças (DB-0223)",
+      "path": "packs/revistas/dragao-brasil/edicao-223/db-0223-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -1388,6 +1458,13 @@
       "label": "Diários (PUB-FIM-DOS-TEMPOS-2)",
       "path": "packs/livros/pub-fim-dos-tempos-2/pub-fdt-arco2-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-folclore-ameacas",
+      "label": "Ameaças (PUB-BESTIARIO-FOLCLORE)",
+      "path": "packs/livros/pub-bestiario-folclore/pub-folclore-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -3039,6 +3116,76 @@
           "packs": [
             "db-0220-ameacas"
           ]
+        },
+        {
+          "name": "Dragão Brasil #184",
+          "sorting": "m",
+          "packs": [
+            "db-0184-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #199",
+          "sorting": "m",
+          "packs": [
+            "db-0199-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #200",
+          "sorting": "m",
+          "packs": [
+            "db-0200-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #204",
+          "sorting": "m",
+          "packs": [
+            "db-0204-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #206",
+          "sorting": "m",
+          "packs": [
+            "db-0206-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #207",
+          "sorting": "m",
+          "packs": [
+            "db-0207-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #212",
+          "sorting": "m",
+          "packs": [
+            "db-0212-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #221",
+          "sorting": "m",
+          "packs": [
+            "db-0221-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #222",
+          "sorting": "m",
+          "packs": [
+            "db-0222-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #223",
+          "sorting": "m",
+          "packs": [
+            "db-0223-ameacas"
+          ]
         }
       ]
     },
@@ -3294,7 +3441,8 @@
           "name": "Bestiário do Folclore Brasileiro",
           "sorting": "m",
           "packs": [
-            "pub-folclore-diarios"
+            "pub-folclore-diarios",
+            "pub-folclore-ameacas"
           ]
         },
         {

@@ -1,64 +1,8 @@
 # Onda de atores — ficha do PDF → ator canônico
 
-Materiais: **79** · fichas recortadas: **1155** · aceitas pelo parser: **262** · criadas: **238**
+Materiais: **1** · fichas recortadas: **1** · aceitas pelo parser: **1** · criadas: **1**
 
 | material | fichas | aceitas | criadas |
 | --- | ---: | ---: | ---: |
-| `PUB-AMEACAS-DE-ARTON` | 320 | 43 | 43 |
-| `PUB-BESTIARIO-DE-ARTON` | 152 | 36 | 36 |
-| `PUB-GUERRA-ARTONIANA` | 93 | 31 | 31 |
-| `PUB-DEUSES-DE-ARTON` | 71 | 28 | 28 |
-| `PUB-DUELO-DE-DRAGOES` | 130 | 24 | 24 |
-| `PUB-GUIA-DE-NPCS` | 55 | 24 | 0 |
-| `PUB-FIM-DOS-TEMPOS-2` | 36 | 13 | 13 |
-| `PUB-CORACAO-DE-RUBI` | 26 | 10 | 10 |
-| `PUB-A-LIBERTACAO-DE-VALKARIA` | 43 | 8 | 8 |
-| `PUB-FULLGOR-DOS-DEUSES` | 12 | 6 | 6 |
-| `DB-0201` | 8 | 5 | 5 |
-| `PUB-UMA-VISITA-A-VECTORA` | 5 | 5 | 5 |
-| `PUB-LIVRO-BASICO` | 38 | 4 | 4 |
-| `PUB-SO-AVENTURAS-T20` | 17 | 4 | 4 |
-| `DB-0209` | 8 | 3 | 3 |
-| `DB-0220` | 6 | 3 | 3 |
-| `PUB-FIM-DOS-TEMPOS-1` | 13 | 3 | 3 |
-| `DB-0181` | 2 | 2 | 2 |
-| `DB-0215` | 4 | 2 | 2 |
-| `PUB-GHANOR-LIVRO-DAS-BUSCAS` | 22 | 2 | 2 |
-| `DB-0175` | 2 | 1 | 1 |
-| `DB-0182` | 2 | 1 | 1 |
-| `DB-0197` | 10 | 1 | 1 |
-| `DB-0203` | 2 | 1 | 1 |
-| `DB-0213` | 1 | 1 | 1 |
-| `DB-0214` | 4 | 1 | 1 |
-| `DB-0160` | 1 | 0 | 0 |
-| `DB-0162` | 1 | 0 | 0 |
-| `DB-0174` | 1 | 0 | 0 |
-| `DB-0176` | 1 | 0 | 0 |
-| `DB-0177` | 1 | 0 | 0 |
-| `DB-0180` | 1 | 0 | 0 |
-| `DB-0183` | 2 | 0 | 0 |
-| `DB-0184` | 3 | 0 | 0 |
-| `DB-0185` | 1 | 0 | 0 |
-| `DB-0187` | 3 | 0 | 0 |
-| `DB-0188` | 3 | 0 | 0 |
-| `DB-0190` | 1 | 0 | 0 |
-| `DB-0193` | 5 | 0 | 0 |
-| `DB-0194` | 3 | 0 | 0 |
-| `DB-0195` | 1 | 0 | 0 |
-| `DB-0196` | 1 | 0 | 0 |
-| `DB-0198` | 1 | 0 | 0 |
-| `DB-0199` | 2 | 0 | 0 |
-| `DB-0200` | 4 | 0 | 0 |
-| `DB-0202` | 2 | 0 | 0 |
-| `DB-0204` | 3 | 0 | 0 |
-| `DB-0205` | 3 | 0 | 0 |
-| `DB-0206` | 2 | 0 | 0 |
-| `DB-0207` | 13 | 0 | 0 |
-| `DB-0208` | 3 | 0 | 0 |
-| `DB-0212` | 1 | 0 | 0 |
-| `DB-0217` | 1 | 0 | 0 |
-| `DB-0221` | 1 | 0 | 0 |
-| `DB-0222` | 1 | 0 | 0 |
-| `DB-0223` | 1 | 0 | 0 |
-| `PUB-BESTIARIO-FOLCLORE` | 6 | 0 | 0 |
+| `DB-0223` | 1 | 1 | 1 |
 

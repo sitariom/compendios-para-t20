@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.31 — 2026-12-08
+
+- **23 atores novos em 11 materiais** (Dragon Brasil 184, 199, 200, 204, 206, 207, 212, 221, 222, 223
+  e Bestiário do Folclore — 9 só no DB-0207). Atores `CRIADO` **73 → 84**.
+- **`For` e `Fort` são a mesma linha de resistência**: o Bestiário do Folclore abrevia a resistência
+  como `For` e o parser exigia `Fort` — as 6 fichas do livro eram recusadas por uma letra.
+- **Atributo negativo com travessão**: a Dragon Brasil imprime `Int –4` (U+2013) e `numero()` devolvia
+  `0`. O glifo passou a ser aceito **e convertido** — aceitar sem converter gravaria atributo errado.
+- **ND recomposto na ficha**: em livro que imprime o ND no fim, o recorte não o traz no texto e o
+  parser recusava o bloco.
+- Materiais completos **137 → 146**, pendentes **36** (atores 20, itens 10, tabelas 10).
+  Packs **354 → 365**. Suíte **152/152**, `test:packs` 4/4, audit **261** (packs novos limpos).
+
 ## v2.7.30 — 2026-12-08
 
 - **Varredura de itens no escopo inteiro (178 materiais)**: 28 com item na fonte, 150 sem. A prova de

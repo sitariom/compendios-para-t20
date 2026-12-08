@@ -21,15 +21,22 @@
  * motivo — nada é inferido.
  */
 
-const RE_DEFESA = /Defesa\s+(\d+)\s*,\s*Fort\s*([+-]\d+)\s*,\s*Ref\s*([+-]\d+)\s*,\s*Von\s*([+-]\d+)([^\n]*)/i;
+// `For` e `Fort` são a mesma linha de resistência: o Bestiário do Folclore imprime "Defesa 15, For
+// +3, Ref +5, Von +0" e o parser exigia `Fort` — 6 fichas recusadas por causa de uma letra.
+const RE_DEFESA = /Defesa\s+(\d+)\s*,\s*For(?:t|titude)?\s*([+-]\d+)\s*,\s*Ref\s*([+-]\d+)\s*,\s*Von\s*([+-]\d+)([^\n]*)/i;
 const RE_PV = /Pontos de Vida\s+(\d+)/i;
 const RE_PM = /\b(\d+)\s*PM\b/i;
 const RE_ND = /\bND\s+(\d+)/;
 const RE_INICIATIVA = /Iniciativa\s*([+-]\d+)\s*,\s*Percep[cç][ãa]o\s*([+-]\d+)([^\n]*)/i;
 const RE_DESLOC = /Deslocamento\s+([^\n]+)/i;
 const RE_TESOURO = /Tesouro\s+([^\n]+)/i;
-const RE_ATRIBUTOS =
-  /For\s*([+-]?\d+)\s*,\s*Des\s*([+-]?\d+)\s*,\s*Con\s*([+-]?\d+)\s*,\s*Int\s*([+-]?\d+)\s*,\s*Sab\s*([+-]?\d+)\s*,\s*Car\s*([+-]?\d+)/i;
+// O sinal negativo muda de glifo conforme a diagramação: `-` (hífen), `−` (menos U+2212) e `–`
+// (travessão U+2013, que a Dragon Brasil usa em "Int –4"). Aceitar os três é ler o que está impresso.
+const SINAL = '[+\\-\\u2212\\u2013\\u2014]?';
+const RE_ATRIBUTOS = new RegExp(
+  `For\\s*(${SINAL}\\d+)\\s*,\\s*Des\\s*(${SINAL}\\d+)\\s*,\\s*Con\\s*(${SINAL}\\d+)\\s*,\\s*Int\\s*(${SINAL}\\d+)\\s*,\\s*Sab\\s*(${SINAL}\\d+)\\s*,\\s*Car\\s*(${SINAL}\\d+)`,
+  'i'
+);
 const RE_TIPO_LINHA = /^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-Vivo|Drag[ãa]o|Dem[ôo]nio|Elemental|Planta|Inseto|Aberra[çc][ãa]o|Gigante|Lefeu|Besta)\b/i;
 
 const TAMANHOS = {
@@ -81,7 +88,8 @@ function juntarHifenizacao(s) {
 
 function numero(v) {
   if (v === undefined || v === null) return 0;
-  const n = Number(String(v).replace('−', '-').replace('+', ''));
+  // Os três glifos de sinal que a diagramação usa: hífen, menos (U+2212) e travessão (U+2013/U+2014).
+  const n = Number(String(v).replace(/[\u2212\u2013\u2014]/g, '-').replace('+', ''));
   return Number.isFinite(n) ? n : 0;
 }
 
