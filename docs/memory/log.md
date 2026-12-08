@@ -842,3 +842,26 @@ do `icon-resolver` conhece o caminho **e** o destino é verificado.
 e estrutura — e o relatório por material (`playwright-evidencias/report.json`) traz `brokenImgs`,
 `biography` e `checks` separados. Ler o relatório antes de "consertar conteúdo" evitou reescrever 4
 edições que estavam corretas.
+
+## 2026-12-08 (25) — Gate de tela: 16/16 aprovadas; o bloqueio agora é estrutural (imagem/token/perícias)
+
+**O que.** Com os ícones reparados (v2.7.25), o gate por material voltou a rodar nos 5 que faltavam:
+**007, 016, 018, 020 aprovadas** e **015 aprovada na repetição** — a única falha era `Timeout after
+8000ms` na rolagem (oscilação de UI, não conteúdo). As 16 edições RT20 #5–#20 estão com
+`playwright_status = APROVADO` (29 de 33 na série).
+
+**O bloqueio seguinte apareceu no micro-loop.** `npm run catalogo:run -- --material RT20-005` recusou
+a promoção a `PUBLICADO` com três divergências por ator: imagem placeholder, token que não é PNG
+2-Minute Tabletop e `SKILLS_INCOMPLETE` (12/34 perícias). Medição nos 33 packs RT20: **232 atores**,
+sendo **108** com imagem placeholder, **178** com token fora do padrão 2MTT e **179** com menos de
+34 perícias.
+
+**Próximo passo técnico (medido, não estimado).** Um normalizador de ator que use o que já existe:
+`resolveIcon`/`resolveToken` (acervo verificado) para imagem e token, e `buildSkills(nd, atributos,
+treinadas)` para as 34 perícias — mantendo treinadas as que o documento já marca. Nada de reescrever
+ficha: só preencher o que o construtor canônico calcula.
+
+**Learned.** O gate de tela e o micro-loop checam coisas diferentes: tela aprova o que renderiza;
+micro-loop exige contrato (token 2MTT, 34 perícias, imagem não-placeholder). Aprovar na tela não
+promove sozinho — e o motivo da recusa vem com código (`ACTOR_PLACEHOLDER_IMG`, `ACTOR_NON_2MTT_TOKEN`,
+`SKILLS_INCOMPLETE`), o que torna o conserto dirigido.

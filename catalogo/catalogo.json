@@ -9059,7 +9059,7 @@
       ],
       "arquivo_fonte": "C:/Users/simoe/OneDrive/Documentos/t20/T20/Duelo_de_dragoes/Revista-Tormenta20-5.pdf",
       "hash_fonte": null,
-      "status": "PROCESSADO_VALIDACAO_PENDENTE",
+      "status": "REPROVADO",
       "auditoria_cega": "NAO_APLICAVEL_LEGADO",
       "playwright_status": "APROVADO",
       "cobertura_pdf": "atores + digesto verbatim",
@@ -9131,7 +9131,7 @@
       "hash_fonte": null,
       "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "NAO_APLICAVEL_LEGADO",
-      "playwright_status": "PENDENTE",
+      "playwright_status": "APROVADO",
       "cobertura_pdf": "atores + digesto verbatim",
       "iteracoes_loop": 0,
       "atualizado_em": "2026-12-07T23:43:18.937Z",
@@ -9411,7 +9411,7 @@
       "hash_fonte": null,
       "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "NAO_APLICAVEL_LEGADO",
-      "playwright_status": "REPROVADO",
+      "playwright_status": "APROVADO",
       "cobertura_pdf": "atores reorganizados (sem digesto)",
       "iteracoes_loop": 0,
       "atualizado_em": "2026-12-07T23:43:18.937Z",
@@ -9446,7 +9446,7 @@
       "hash_fonte": null,
       "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "NAO_APLICAVEL_LEGADO",
-      "playwright_status": "REPROVADO",
+      "playwright_status": "APROVADO",
       "cobertura_pdf": "atores + digesto verbatim",
       "iteracoes_loop": 0,
       "atualizado_em": "2026-12-07T23:43:18.937Z",
@@ -9516,7 +9516,7 @@
       "hash_fonte": null,
       "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "NAO_APLICAVEL_LEGADO",
-      "playwright_status": "REPROVADO",
+      "playwright_status": "APROVADO",
       "cobertura_pdf": "atores + digesto verbatim",
       "iteracoes_loop": 0,
       "atualizado_em": "2026-12-07T23:43:18.937Z",
@@ -9586,7 +9586,7 @@
       "hash_fonte": null,
       "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "NAO_APLICAVEL_LEGADO",
-      "playwright_status": "REPROVADO",
+      "playwright_status": "APROVADO",
       "cobertura_pdf": "atores + digesto verbatim",
       "iteracoes_loop": 0,
       "atualizado_em": "2026-12-07T23:43:18.937Z",
@@ -10059,5 +10059,10 @@
       "motivo_desatualizacao": "Alteração detectada em specs/create-entry.js",
       "sistema_era": "T20"
     }
+  },
+  "baseline_fingerprint": "sha256:3b681d82a286438b86075bba11707167d91c452ac46c652c8490dabd3b41f409",
+  "tormenta20_versions": {
+    "v14": "1.6.7",
+    "v13": "1.5.015"
   }
 }
