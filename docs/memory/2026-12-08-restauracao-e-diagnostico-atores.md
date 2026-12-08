@@ -168,3 +168,14 @@ declarados no `module.json` **no mesmo commit** — a lição do F5 virou rotina
 vão para `biografias-voz-e-reporte.json`, que é o registro que o gate B2 consulta. Sem esse
 registro, o gate exige verbatim do PDF — e é isso que impede lore inventada entrar calada.
 Enriquecer a descrição com a prosa da revista fica para uma onda de revisão, não para a criação.
+
+### Placar depois do lote 1 (medido por `npm run vereditos`)
+
+| métrica | antes da retomada | agora |
+|---|---:|---:|
+| materiais com os cinco tipos resolvidos | 158 / 182 | **163 / 182** |
+| atores `CRIADO` (materiais) | 90 | **95** |
+| atores `PENDENTE` | 14 | **9** |
+| pendências totais | 24 | **19** (atores 9 · itens 7 · tabelas 3) |
+
+Suíte **165/165** medida depois do último edit (não inferida).
