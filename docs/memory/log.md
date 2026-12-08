@@ -1220,3 +1220,14 @@ veredito, então nada foi declarado ausente por engano.
 no meio (`face 6` com entradas `[1, 6]` na página: os itens 2–5 estão na página anterior). A junção
 de 2 e 3 páginas já existe e não fecha esses casos porque a instrução de rolagem e as entradas
 faltantes ficam em lados opostos da quebra. Seguem `PENDENTE` — declarar ausência aqui seria mentira.
+
+**Mundo sincronizado.** Release **v2.7.32** publicada e mundo `teste-compendios-para-t20` atualizado
+(`2.7.31 -> 2.7.32`): smoke **APROVADO**, **367 packs ativos = 367 locais**.
+
+**Itens, sonda das exóticas.** O padrão `NOME (CATEGORIA).` + linha `... • T$ 150 • DAnO 1D8 •` existe
+e é reconhecível (só em DB-0184 p. 20 aparecem sete blocos: `GORáDIO (MATeRIAL eSpeCIAL)`, `ATIGILI
+(ARMA exóTICA)`, `eSTAMpADA (MeLhORIA pARA ARMAS e eSCuDOS)`, `FLOReTe FLORAL / TALhO De AzGheR /
+YASIDI (ARMA MáGICA eSpeCÍFICA)`, `FIO-De-AÇO (MATeRIAL eSpeCIAL)`). Mas ficha completa com preço **e**
+dano só sai em **2**: `AT'mokheT` (DB-0183, T$ 180, 1d8) e `ATIGILI` (DB-0184, T$ 150, 1d8). Os
+demais blocos são material, melhoria ou arma mágica sem dano impresso — não viram item.
+

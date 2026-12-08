@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-08T05:43:47.744Z",
+  "executado_em": "2026-12-08T05:58:25.623Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.29",
+    "versionBefore": "2.7.31",
     "confirmedDialog": false,
-    "versionAfter": "2.7.31",
+    "versionAfter": "2.7.32",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.7.31",
+      "version": "2.7.32",
       "active": true
     },
-    "packsCount": 365,
+    "packsCount": 367,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -229,6 +229,14 @@
         "indexSize": 2
       },
       {
+        "collection": "compendios-para-t20.db-0180-ameacas",
+        "name": "db-0180-ameacas",
+        "label": "Ameaças (DB-0180)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
         "collection": "compendios-para-t20.db-0180-diarios",
         "name": "db-0180-diarios",
         "label": "Diários (DB-0180)",
@@ -299,6 +307,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 12
+      },
+      {
+        "collection": "compendios-para-t20.db-0187-ameacas",
+        "name": "db-0187-ameacas",
+        "label": "Ameaças (DB-0187)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0187-diarios",
@@ -2957,11 +2973,11 @@
         "indexSize": 1
       }
     ],
-    "packFoldersCount": 158
+    "packFoldersCount": 160
   },
   "local_manifest": {
-    "version": "2.7.31",
-    "packsCount": 365
+    "version": "2.7.32",
+    "packsCount": 367
   },
   "pack_sync_match": true,
   "sample_doc_check": {
