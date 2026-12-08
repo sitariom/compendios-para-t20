@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.7.32 — 2026-12-08
+
+- **Nome da ficha com ND na mesma linha**: a caixa de revista imprime `Varu Amaldiçoada    ND 7` e o
+  extrator rejeitava qualquer candidato a nome que contivesse `ND` — o nome virava a prosa de cima
+  ("Lágrimas de luto do Lauss"). `nome_sem_nd()` separa o rótulo antes de validar; o ND continua
+  vindo do bloco.
+- **+2 atores** (Sanguinárias, Varu Amaldiçoada) e DB-0187 p. 88 aceita "Decúria de Legionários
+  Inexperientes". Atores `CRIADO` **84 → 86**, pendentes **20 → 18**.
+- Materiais completos **146 → 148**, pendentes **34** (atores 18, itens 10, tabelas 10).
+  Packs **365 → 367**. Suíte **152/152**, `test:packs` 4/4, audit **261**.
+
 ## v2.7.31 — 2026-12-08
 
 - **23 atores novos em 11 materiais** (Dragon Brasil 184, 199, 200, 204, 206, 207, 212, 221, 222, 223

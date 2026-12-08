@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.7.31",
+  "version": "2.7.32",
   "authors": [
     {
       "name": "sitariom",
@@ -187,6 +187,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0180-ameacas",
+      "label": "Ameaças (DB-0180)",
+      "path": "packs/revistas/dragao-brasil/edicao-180/db-0180-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0180-diarios",
       "label": "Diários (DB-0180)",
       "path": "packs/revistas/dragao-brasil/edicao-180/db-0180-diarios",
@@ -247,6 +254,13 @@
       "label": "Diários (DB-0185)",
       "path": "packs/revistas/dragao-brasil/edicao-185/db-0185-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0187-ameacas",
+      "label": "Ameaças (DB-0187)",
+      "path": "packs/revistas/dragao-brasil/edicao-187/db-0187-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -3185,6 +3199,20 @@
           "sorting": "m",
           "packs": [
             "db-0223-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #180",
+          "sorting": "m",
+          "packs": [
+            "db-0180-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #187",
+          "sorting": "m",
+          "packs": [
+            "db-0187-ameacas"
           ]
         }
       ]

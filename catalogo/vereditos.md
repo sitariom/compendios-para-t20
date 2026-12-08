@@ -1,10 +1,10 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **146** · ainda com pendência: **36**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **148** · ainda com pendência: **34**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
-| Atores | 84 | 74 | 4 | 20 |
+| Atores | 86 | 74 | 4 | 18 |
 | Itens | 25 | 143 | 4 | 10 |
 | Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 41 | 127 | 4 | 10 |
@@ -25,11 +25,9 @@ trabalho, não uma estimativa.
 | `DB-0174` | Dragão Brasil | 174 | 1 | atores | atores: 7p |
 | `DB-0178` | Dragão Brasil | 178 | 1 | atores | atores: 3p |
 | `DB-0179` | Dragão Brasil | 179 | 1 | atores | atores: 7p |
-| `DB-0180` | Dragão Brasil | 180 | 1 | atores | atores: 7p |
 | `DB-0183` | Dragão Brasil | 183 | 2 | atores, itens | atores: 7p · itens: 6p |
 | `DB-0184` | Dragão Brasil | 184 | 1 | itens | itens: 3p |
 | `DB-0185` | Dragão Brasil | 185 | 1 | atores | atores: 3p |
-| `DB-0187` | Dragão Brasil | 187 | 1 | atores | atores: 4p |
 | `DB-0188` | Dragão Brasil | 188 | 1 | atores | atores: 5p |
 | `DB-0191` | Dragão Brasil | 191 | 1 | atores | atores: 1p |
 | `DB-0196` | Dragão Brasil | 196 | 1 | atores | atores: 4p |

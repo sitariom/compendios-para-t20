@@ -1178,3 +1178,45 @@ diferença entre "completa" no Python e "aceita" no parser é a próxima dívida
 `teste-compendios-para-t20` atualizado: `2.7.29 -> 2.7.31`, smoke **APROVADO** com **365 packs ativos
 = 365 locais**. O gate de tela das 11 obras novas (23 atores + 15 itens) fica declarado como dívida:
 o smoke prova carregamento e contagem, não a ficha aberta em cada uma.
+
+## 2026-12-08 (39) — o ND colado no nome: +2 atores e 148 completos
+
+**O que.** Os 18 materiais que sobraram pendentes em atores têm uma coisa em comum: o nome sai como
+frase de prosa ("agredindo qualquer um próximo... exceto sua irmã") ou como rodapé ("Tormenta20").
+Causa medida: a caixa de ficha de revista imprime o ND **na mesma linha do nome** —
+
+```
+Secundus Enfurecido                                  ND 1
+Varu Amaldiçoada                                     ND 7
+```
+
+— e o extrator Python rejeitava qualquer candidato a nome que contivesse `ND` (`RE_RUIDO`). Sem
+nome, a linha de prosa acima virava nome e o parser canônico recusava o bloco inteiro.
+
+**Correção.** `nome_sem_nd()` separa o rótulo antes de validar (`Nome    ND 7` → `Nome`), aplicado
+nos três pontos que escolhem nome, mais um fallback que varre o prefixo atrás do rótulo. O ND
+continua vindo do bloco — o rótulo é descartado, não interpretado.
+
+**Resultado.** **+2 atores** (Sanguinárias DB-0180 p. 37, Varu Amaldiçoada DB-0180 p. 46 — esta com
+nome errado antes: "Lágrimas de luto do Lauss"); DB-0187 p. 88 passou a aceitar "Decúria de
+Legionários Inexperientes". Atores `CRIADO` **84 → 86**; pendentes **20 → 18**; completos
+**146 → 148**; pendentes totais **36 → 34**. Packs **365 → 367**.
+
+**Gates.** Suíte **152/152**, `test:packs` 4/4, `npm run audit` **261** (inalterado).
+
+**Por que só 2.** Das 6 fichas de DB-0187, 4 continuam recusadas por falta de **atributos** impressos
+— não é defeito de nome, é ficha que a revista corta entre colunas. Sem o bloco de atributos o
+parser recusa, e é o comportamento correto: melhor ausente do que com For/Des inventados.
+
+**Itens: diagnóstico das 10 pendências.** As páginas classificadas como `TABELA_DE_ARMAS` são prosa
+sobre **materiais especiais e melhorias** (`Chifre de monstro ... Preço: +T$ 9.000`, `Gorádio ...
+Preço: +T$ 250`) — modificador de preço, não item com ficha. A única ficha real do lote é a
+`ATIGILI (ARMA exóTICA)` de DB-0184 p. 20, impressa como `ARMA exóTICA De uMA MÃO • T$ 150 • DAnO 1D8
+• CRíTICO 19/x2 • 3kG • CORTe`: forma com `T$` no lugar de `Preço`, que o detector de `FICHA` não
+aceita. Fica registrado como o próximo passo — aceitar essa forma muda a classificação, não o
+veredito, então nada foi declarado ausente por engano.
+
+**Tabelas: as 10 pendências são reconstrução, não decisão.** As varreduras mostram tabelas partidas
+no meio (`face 6` com entradas `[1, 6]` na página: os itens 2–5 estão na página anterior). A junção
+de 2 e 3 páginas já existe e não fecha esses casos porque a instrução de rolagem e as entradas
+faltantes ficam em lados opostos da quebra. Seguem `PENDENTE` — declarar ausência aqui seria mentira.

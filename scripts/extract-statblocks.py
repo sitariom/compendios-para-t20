@@ -59,6 +59,23 @@ def limpa(texto):
     return re.sub(r'[ \t]+', ' ', (texto or '')).strip()
 
 
+# A caixa de ficha de revista imprime o ND na MESMA linha do nome ("Varu Amaldicoada    ND 7").
+# RE_RUIDO rejeita qualquer linha que contenha "ND", entao o nome era perdido e a linha de prosa
+# acima dele acabava virando nome ("agredindo qualquer um proximo..."). Separar o rotulo antes
+# de validar devolve o nome impresso - e o ND continua vindo do bloco, nao do palpite.
+RE_NOME_COM_ND = re.compile(r'^(?P<nome>\S.*?)\s{2,}(?P<nd>ND\s+[\d/]+)\s*$', re.I)
+RE_ND_NO_FIM = re.compile(r'^(?P<nome>.*?)\s*\bND\s+[\d/]+\s*$', re.I)
+
+
+def nome_sem_nd(linha):
+    """Devolve o nome sem o rotulo `ND x` que a diagramacao cola nele."""
+    texto = limpa(linha)
+    m = RE_NOME_COM_ND.match(texto) or RE_ND_NO_FIM.match(texto)
+    if m:
+        return limpa(m.group('nome'))
+    return texto
+
+
 def blocos(pagina):
     """Blocos de texto com coordenadas, em ordem de leitura aproximada."""
     saida = []
@@ -85,7 +102,7 @@ def nome_e_tipo(bloco_texto):
     linhas = [limpa(l) for l in bloco_texto.splitlines() if limpa(l)]
     for i, linha in enumerate(linhas):
         if RE_TIPO.match(linha) and i >= 1:
-            nome = linhas[i - 1]
+            nome = nome_sem_nd(linhas[i - 1])
             # "(ND 1/2)" é rótulo, não nome de criatura.
             if re.match(r'^\(?\s*ND', nome, re.I):
                 continue
@@ -170,10 +187,21 @@ def fichas_da_pagina(numero, pagina):
                 pos -= 1
             if pos < 0:
                 continue
-            candidato = prefixo[pos]
+            candidato = nome_sem_nd(prefixo[pos])
             if 3 <= len(candidato) <= 70 and not RE_RUIDO.search(candidato):
                 nome, tipo = candidato, linha
                 break
+        if not nome:
+            # Fallback: o nome estava no rotulo "Nome    ND x" e a linha acima era prosa.
+            linha_tipo = next((l for l in prefixo if RE_TIPO.match(l)), None)
+            if linha_tipo:
+                for item in reversed(prefixo):
+                    if not RE_NOME_COM_ND.match(limpa(item)):
+                        continue
+                    candidato = nome_sem_nd(item)
+                    if 3 <= len(candidato) <= 70 and not RE_RUIDO.search(candidato):
+                        nome, tipo = candidato, linha_tipo
+                        break
         if not nome:
             continue
 
