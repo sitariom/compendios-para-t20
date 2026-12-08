@@ -82,6 +82,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0123-equipamentos",
+      "label": "Equipamentos (DB-0123)",
+      "path": "packs/revistas/dragao-brasil/edicao-123/db-0123-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0128-diarios",
       "label": "Diários (DB-0128)",
       "path": "packs/revistas/dragao-brasil/edicao-128/db-0128-diarios",
@@ -2828,7 +2835,8 @@
           "name": "Edição 123",
           "sorting": "m",
           "packs": [
-            "db-0123-diarios"
+            "db-0123-diarios",
+            "db-0123-equipamentos"
           ]
         },
         {

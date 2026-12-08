@@ -38,7 +38,7 @@ function normalizar(entrada, pagina) {
     nome: entrada.nome,
     categoria: entrada.categoria,
     preco: Number(String(entrada.preco).replace(/\./g, '').replace(',', '.')) || 0,
-    preco_texto: entrada.preco,
+    preco_texto: entrada.preco_texto || entrada.preco,
     espacos: entrada.espaco ? Number(String(entrada.espaco).replace(',', '.')) : 0,
     descricao_verbatim: entrada.descricao,
     pagina,
@@ -124,6 +124,64 @@ function nomeDoCatalogoMagico(buffer) {
   return null;
 }
 
+// Caixa de arma de revista (DB-0123 p. 49): o título vem em VERSALETE e o extrator entrega
+// "aRma: hooPaK" — a primeira letra é caixa alta e o resto é versalete. Devolver "hoopaK" ao pack
+// seria gravar nome torto; a leitura fiel é Title Case ("Hoopak"), que é como o nome se escreve.
+// Só é aplicado a palavra que mistura caixa alta DEPOIS de minúscula na primeira letra — prosa
+// normal e nome já bem grafado não entram aqui.
+const RE_VERSALETE = /^[a-zà-ú][A-Za-zÀ-ú'’-]*[A-ZÀ-Ú]/;
+function desversalete(texto) {
+  return String(texto)
+    .split(/\s+/)
+    .map((palavra) => {
+      if (!RE_VERSALETE.test(palavra)) return palavra;
+      return palavra.charAt(0).toUpperCase() + palavra.slice(1).toLowerCase();
+    })
+    .join(' ')
+    .trim();
+}
+
+// O rótulo pode vir no MEIO da linha (a coluna quebra a prosa antes dele):
+// "...ainda man- / nova aRma: hooPaK". Ancorar no início da linha perdia o item.
+const RE_CABECA_ITEM = /(?:^|\b)(?:arma|item|equipamento)\s*:\s*([^\n]{3,60})/i;
+// `Arma Exótica • Preço 5 TO • Peso 2kg` — categoria, preço e peso na mesma cauda.
+const RE_CAUDA_CAIXA =
+  /(Arma[^•\n]{0,30}|Armadura[^•\n]{0,30}|Escudo[^•\n]{0,30}|Item[^•\n]{0,30})\s*[•·]\s*pre[çc]o\s*([\d.,]+)\s*([A-Za-z$]{1,4})?\s*(?:[•·]\s*peso\s*([\d.,]+)\s*kg)?/i;
+
+/**
+ * Item impresso como caixa de revista: cabeçalho `ARMA: <nome>` em versalete, descrição em prosa e
+ * cauda `Categoria • Preço N MOEDA • Peso Nkg`. É a quarta forma de item do acervo.
+ */
+function itensDeCaixaDeArma(materialId) {
+  const paginas = lerExtracao(materialId) || [];
+  const itens = [];
+  for (const pg of paginas) {
+    const texto = String(pg.texto_layout || pg.texto || '');
+    const cabeca = RE_CABECA_ITEM.exec(texto);
+    if (!cabeca) continue;
+    const nome = desversalete(cabeca[1]);
+    if (!nome || nome.length < 3) continue;
+    const cauda = RE_CAUDA_CAIXA.exec(texto.slice(cabeca.index));
+    if (!cauda) continue;
+    const descricao = texto.slice(cabeca.index + cabeca[0].length, cabeca.index + cauda.index).replace(/\s+/g, ' ').trim();
+    itens.push(
+      normalizar(
+        {
+          nome,
+          categoria: /arma/i.test(cauda[1]) ? 'arma' : 'equipamento',
+          preco: cauda[2],
+          preco_texto: `${cauda[2]} ${(cauda[3] || '').trim()}`.trim(),
+          espaco: null,
+          descricao,
+          prova: `${cabeca[0].trim()} … ${cauda[0].trim()}`
+        },
+        pg.pagina
+      )
+    );
+  }
+  return itens;
+}
+
 function itensDeCatalogoMagico(materialId) {
   const paginas = lerExtracao(materialId) || [];
   const itens = [];
@@ -175,7 +233,7 @@ function itensDeProsa(materialId) {
   }
   // Catálogo de item mágico (`Acessório maior, preço T$ 37.000.`) e ficha de arma em uma linha:
   // mesma lista, formas diferentes.
-  for (const item of [...itensDeCatalogoMagico(materialId), ...itensDeFichaEmLinha(materialId)]) {
+  for (const item of [...itensDeCatalogoMagico(materialId), ...itensDeFichaEmLinha(materialId), ...itensDeCaixaDeArma(materialId)]) {
     const chave = item.nome.toLowerCase();
     if (vistos.has(chave)) continue;
     vistos.add(chave);
@@ -259,4 +317,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { itensDeProsa, itensDeFichaEmLinha, itensDeCatalogoMagico, normalizar };
+module.exports = { itensDeProsa, itensDeFichaEmLinha, itensDeCatalogoMagico, itensDeCaixaDeArma, desversalete, normalizar };

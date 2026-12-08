@@ -303,3 +303,31 @@ O único item de ficha impressa é o **Hoopak**, e ele exige uma quarta forma de
 
 **Estado:** itens seguem 7 pendentes; 1 tem item extraível (DB-0123), 6 não têm ficha na fonte.
 Não declarei ausência nos 6 porque a fonte imprime preço — só não imprime ficha.
+
+## 12. Hoopak no catálogo e o `pack.js` que trocava o namespace
+
+O único item de ficha impressa dos 7 pendentes entrou: **Hoopak** (DB-0123 p. 49), extraído pela
+quarta forma — cabeçalho `ARMA: <nome>` + cauda `Categoria • Preço N MOEDA • Peso Nkg`.
+
+Dois detalhes que a execução cobrou:
+
+1. **O rótulo vinha no meio da linha** (`...ainda man- / nova aRma: hooPaK`). Ancorar o padrão no
+   início da linha perdia o item — a coluna quebra a prosa antes do rótulo.
+2. **Versalete mangled**: o extrator entrega `hooPaK`. `desversalete()` converte para Title Case
+   só quando a palavra mistura caixa alta depois de minúscula na primeira letra — `hooPaK` →
+   `Hoopak`, `Cajado das Matas` intacto.
+
+**Fidelidade:** o hoopak usa as estatísticas de lança, funda ou clava; não tem dano próprio
+impresso. Então entra como `equipamento` (nunca `arma` com `1d8` inventado), com a descrição
+verbatim e o preço `5 TO`.
+
+**O bug que o audit pegou:** `pack.js` mapeava o namespace por um dicionário de packs legados
+(`Ameacas_T20 → actors`). Pack hierárquico novo caía no default `documents` e a chave saía
+`!documents!<id>` num pack declarado como `Item` — audit 261 → **262** e o Foundry não abriria o
+documento. Corrigido: o namespace agora sai do `type` declarado no `module.json`
+(`colecaoDoPack`), e a chave órfã foi apagada. Audit de volta a **261**.
+
+### Placar
+
+**173/182 completos** · atores 0 pendentes · **itens 6** · tabelas 3.
+Suíte **170/170** (2 testes novos do versalete) · `test:packs` 4/4 · `audit` **261**.

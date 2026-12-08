@@ -1,11 +1,11 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **172** · ainda com pendência: **10**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **173** · ainda com pendência: **9**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 104 | 74 | 4 | 0 |
-| Itens | 28 | 143 | 4 | 7 |
+| Itens | 29 | 143 | 4 | 6 |
 | Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 48 | 127 | 4 | 3 |
 | Macros | 15 | 163 | 4 | 0 |
@@ -17,7 +17,6 @@ trabalho, não uma estimativa.
 
 | material | série | ed. | pendentes | tipos pendentes | marcadores |
 | --- | --- | ---: | --- | --- | --- |
-| `DB-0123` | Dragão Brasil | 123 | 1 | itens | itens: 1p |
 | `DB-0138` | Dragão Brasil | 138 | 1 | tabelas | tabelas: 2p |
 | `DB-0207` | Dragão Brasil | 207 | 1 | tabelas | tabelas: 2p |
 | `DB-0209` | Dragão Brasil | 209 | 1 | tabelas | tabelas: 1p |
