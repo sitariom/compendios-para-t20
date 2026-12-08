@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-01",
-  "total": 340,
+  "total": 343,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -2817,6 +2817,27 @@
       "pack": "packs/revistas/dragao-brasil/edicao-202/db-0202-ameacas",
       "citacao": "Não tenho carne para cortar, nem sangue para derramar. Você vai gastar a lâmina até entender isso.",
       "reporte": "A ossada estava de pé no meio do corredor, sem nada prendendo os ossos uns aos outros. Um golpe bem dado a desmontou em pilha, e foi aí que ela ficou perigosa. Registro que derrubar não é vencer."
+    },
+    {
+      "id": "DioO9eWxIkG1jc0v",
+      "nome": "Tropa de Soldados Minotauros",
+      "pack": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "citacao": "Um de nós é pouco. Nós somos a parede que anda, e parede não recua porque você gritou.",
+      "reporte": "Eles não correram para o combate, avançaram em passo de marcha, ombro a ombro. Quando o primeiro errou o golpe, o segundo acertou em dobro. Anotei: contra tropa de minotauros, errar a defesa é pior que errar o ataque."
+    },
+    {
+      "id": "mCua3blOkIsR9DFL",
+      "nome": "Soldado Minotauro",
+      "pack": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "citacao": "Eu subo a montanha se me mandarem. Só não me peça para olhar para baixo no caminho.",
+      "reporte": "O soldado marchava com a espada curta na mão e os chifres baixos, e parou de avançar quando o caminho estreitou sobre o desfiladeiro. Não é covardia: é altura. Anotei a fraqueza antes de qualquer golpe."
+    },
+    {
+      "id": "BLvdS02yjNfmoHjv",
+      "nome": "Arqueiro Élfico",
+      "pack": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "citacao": "Você já perdeu. Só ainda não ouviu a flecha, porque ela sai antes do som que você espera.",
+      "reporte": "Não vi o arqueiro na primeira flecha, nem na segunda. Só na terceira, quando o clarão da penumbra revelou a silhueta entre duas pedras. Anotei a distância: se ele está longe, ele quer estar."
     }
   ]
 }

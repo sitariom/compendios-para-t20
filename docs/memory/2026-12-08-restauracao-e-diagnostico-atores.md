@@ -244,3 +244,36 @@ conformance com **21 atores novos / 126 checagens / 0 erros**.
 **Aberto:** DB-0178 (0 ficha) e o `Garra-Zumbi` de DB-0202, cujo recorte ainda arrasta o verbete
 do vizinho ("Tudere ND ¼"). O ator criado em DB-0202 foi a `Ossada` — valores conferidos com o
 impresso (ND 1/2, Defesa 14, PV 6), não o Garra-Zumbi.
+
+## 10. Lote 4 — atores zerados (104 materiais criados, 0 pendentes)
+
+DB-0178 era o último material de ator. Três formas que o recorte não lia:
+
+1. **ND colado no nome, na mesma linha do bloco de seção** — `NPCs & Criaturas` /
+   `Soldado Minotauro        ND 1/3`. `cabecalho_com_nd` exigia a última linha só com o ND. E o
+   separador é **espaçamento largo**: como `limpa()` colapsa para um espaço, a checagem tem de ser
+   feita na linha **crua** — foi o que me custou duas voltas.
+2. **Tipo `raça tamanho` sem nível e sem vírgula** — `Minotauro Médio`, `Elfo Médio`. Aceito dos
+   dois lados (recorte e parser), exigindo a **linha inteira** e o tamanho no fim, para prosa e
+   nome de perícia não virarem tipo.
+3. O ND ¼ (U+00BC) entrou no rótulo da ficha; o `nd_normalizado` já o convertia.
+
+**Aplicados:** Tropa de Soldados Minotauros, Soldado Minotauro e Arqueiro Élfico (DB-0178 p. 31) —
+bio em `scripts/data/biografias-autorais-lote4.json`.
+
+### Placar final dos atores
+
+| métrica | retomada | lote 1 | lote 2 | lote 3 | agora |
+|---|---:|---:|---:|---:|---:|
+| materiais completos | 158/182 | 163/182 | 166/182 | 171/182 | **172/182** |
+| atores `CRIADO` | 90 | 95 | 98 | 103 | **104** |
+| atores `PENDENTE` | 14 | 9 | 6 | 1 | **0** |
+| pendências totais | 24 | 19 | 16 | 11 | **10** (itens 7 · tabelas 3) |
+
+Gates: suíte **168/168**, `test:packs` 4/4, `test:biography` 8/8, `audit` **261**,
+conformance com **24 atores novos / 144 checagens / 0 erros**.
+
+**Próximo:** itens (7 materiais: DB-0123, DB-0211, DB-0227, PUB-CORACAO-DE-RUBI,
+PUB-GUERRA-ARTONIANA, PUB-GUIA-DE-NPCS, PUB-SO-AVENTURAS-T20) e tabelas (3: DB-0138, DB-0207,
+DB-0209). Ameaças de Arton passou de 248 a **359** fichas completas no recorte — é o próximo
+lote grande de atores já destravado, fora dos 182 do escopo do catálogo.

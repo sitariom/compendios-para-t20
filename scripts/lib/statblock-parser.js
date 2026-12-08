@@ -46,9 +46,13 @@ const RE_TIPO_LINHA = /^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-V
 // aceitá-la, as fichas da edição eram recusadas com "parser canônico não fechou o bloco".
 const RE_TIPO_RACA = /^([A-ZÀ-Ú][\wÀ-ú'’-]+(?:\s*\([^)]{2,40}\))?)\s+\d{1,2}\s*,\s*(?:Min[úu]sculo|Mi[úu]do|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\b/i;
 
-/** Casa a linha de tipo nas duas formas e devolve o `match` (grupo 1 = palavra do tipo). */
+// Terceira forma, de DB-0178: `raca tamanho` sem nivel e sem virgula — "Minotauro Medio".
+// A linha inteira precisa ser so isso, com o tamanho no fim.
+const RE_TIPO_TAMANHO = /^([A-ZÀ-Ú][\wÀ-ú'’-]+(?:\s*\([^)]{2,40}\))?)\s+(Min[úu]sculo|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)$/i;
+
+/** Casa a linha de tipo nas tres formas e devolve o `match` (grupo 1 = palavra do tipo). */
 function casarLinhaTipo(linha) {
-  return RE_TIPO_LINHA.exec(linha) || RE_TIPO_RACA.exec(linha);
+  return RE_TIPO_LINHA.exec(linha) || RE_TIPO_RACA.exec(linha) || RE_TIPO_TAMANHO.exec(linha);
 }
 
 const TAMANHOS = {

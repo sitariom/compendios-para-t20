@@ -69,6 +69,14 @@ RE_TIPO_AMPLO = re.compile(
     r'^[A-ZÀ-Ú][\wÀ-ú\'’-]+(?:\s*\([^)]{2,40}\))?\s+\d{1,2}\s*,\s*'
     r'(?:Min[úu]sculo|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\b'
 )
+# Terceira forma, de DB-0178: `raça tamanho` sem nível e sem vírgula — "Minotauro Médio",
+# "Elfo Médio". Exigir a LINHA INTEIRA (e o tamanho no fim) é o que impede prosa e nome de
+# perícia ("Escudo Leve") de virarem tipo.
+RE_TIPO_RACA_SIMPLES = re.compile(
+    r"^[A-ZÀ-Ú][\wÀ-ú'’-]+(?:\s*\([^)]{2,40}\))?\s+"
+    r'(?:Min[úu]sculo|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\s*$',
+    re.I,
+)
 RE_RUIDO = re.compile(
     r'(?:\bND\s*[\d/]|\b(?:ND|Defesa|Pontos de Vida|Iniciativa|Deslocamento|Tesouro|'
     r'Percep[çc][ãa]o|Fort|Ref|Von|Corpo a Corpo|À Distância|Perícias|Equipamento|Magias)\b)',
@@ -85,8 +93,8 @@ RE_SISTEMA = re.compile(
 
 
 def eh_linha_de_tipo(linha):
-    """Linha de tipo/tamanho da ficha, nas duas formas que os livros usam."""
-    return bool(RE_TIPO.match(linha) or RE_TIPO_AMPLO.match(linha))
+    """Linha de tipo/tamanho da ficha, nas três formas que os livros usam."""
+    return bool(RE_TIPO.match(linha) or RE_TIPO_AMPLO.match(linha) or RE_TIPO_RACA_SIMPLES.match(linha))
 
 
 RE_TAMANHO = re.compile(r'\b(?:Min[úu]sculo|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\b', re.I)
@@ -261,6 +269,19 @@ def cabecalho_com_nd(texto):
     título (curta, sem pontuação de fim de frase): prosa que termina sem ponto não vira nome.
     """
     linhas = [limpa(l) for l in (texto or '').splitlines() if limpa(l)]
+    if not linhas:
+        return None
+    # Forma de DB-0178: o nome e o ND vêm na MESMA linha, colados no bloco de seção —
+    # `'NPCs & Criaturas\nSoldado Minotauro        ND 1/3'`. O separador é ESPAÇAMENTO LARGO, e
+    # `limpa()` o colapsa para um espaço: a checagem tem de ser na linha crua, senão o padrão
+    # `\s{2,}` nunca casa e 3 páginas com marcador de ator ficam sem ficha.
+    bruta = next((l for l in reversed((texto or '').splitlines()) if l.strip()), '')
+    m_colado = RE_NOME_COM_ND.match(bruta.strip('\n')) or RE_NOME_COM_ND.match(limpa(bruta))
+    if m_colado:
+        candidato = nome_sem_nd(bruta)
+        if nome_valido(candidato):
+            return candidato, nd_normalizado(m_colado.group('nd'))
+        return None
     if len(linhas) < 2 or not RE_ROTULO_ND.match(linhas[-1]):
         return None
     nomes = []

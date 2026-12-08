@@ -100,3 +100,21 @@ test('ficha sem travessão não declara travessão', () => {
   assert.deepStrictEqual(bloco.atributosTravessao, []);
   assert.equal(bloco.atributos.int, 2);
 });
+
+// Calibração real: DB-0178 imprime o tipo como `raça tamanho`, sem nível e sem vírgula
+// ("Minotauro Médio", "Elfo Médio"). Sem essa terceira forma, 3 páginas com marcador de ator
+// ficavam sem nenhuma ficha.
+const RACA_TAMANHO = `Soldado Minotauro
+Minotauro Médio
+Defesa 16, Fort +5, Ref +2, Von +0
+Pontos de Vida 8
+For 17, Des 12, Con 14, Int 9, Sab 8, Car 9
+ND 1/3`;
+
+test('tipo `raça tamanho` (sem nível, sem vírgula) é aceito', () => {
+  const bloco = extrairBloco(RACA_TAMANHO, 31);
+  assert.ok(bloco, 'bloco fechado');
+  assert.equal(bloco.nome, 'Soldado Minotauro');
+  assert.equal(bloco.tamanho, 'med');
+  assert.equal(bloco.defesa, 16);
+});

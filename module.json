@@ -201,6 +201,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0178-ameacas",
+      "label": "Ameaças (DB-0178)",
+      "path": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0178-diarios",
       "label": "Diários (DB-0178)",
       "path": "packs/revistas/dragao-brasil/edicao-178/db-0178-diarios",
@@ -3526,6 +3533,13 @@
           "sorting": "m",
           "packs": [
             "db-0225-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #178",
+          "sorting": "m",
+          "packs": [
+            "db-0178-ameacas"
           ]
         }
       ]

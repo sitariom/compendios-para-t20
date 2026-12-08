@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-08T18:52:34.198Z",
+ "gerado_em": "2026-12-08T19:01:55.759Z",
  "resumo": {
   "materiais": 182,
-  "completos": 171,
-  "pendentes": 11,
+  "completos": 172,
+  "pendentes": 10,
   "porTipo": {
    "atores": {
-    "CRIADO": 103,
+    "CRIADO": 104,
     "AUSENTE_NA_FONTE": 74,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 1
+    "PENDENTE": 0
    },
    "itens": {
     "CRIADO": 28,
@@ -2320,8 +2320,8 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de atores"
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -2340,7 +2340,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0179",
