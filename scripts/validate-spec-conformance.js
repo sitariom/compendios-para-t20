@@ -226,7 +226,9 @@ function checkItemClassification(material, packName, item) {
 const BIO_MARKERS = [
   { needle: 'border-left:5px solid #800000', label: 'blockquote da fala do personagem (#800000)' },
   { needle: 'border-left:5px solid #006400', label: 'blockquote do reporte de campo (#006400)' },
-  { needle: 'font-family:Arial', label: 'parágrafo descritivo Arial' },
+  // O estilo pode vir como `font-family:Arial` ou `font-family: Arial` (com espaco, e ate
+  // com aspas). Comparar a string literal reprovava 49 atores que ESTAO no padrao.
+  { padrao: /font-family\s*:\s*['"]?Arial/i, label: 'parágrafo descritivo Arial' },
   { needle: 'Fonte:', label: 'rodapé Fonte:' }
 ];
 
@@ -309,7 +311,8 @@ function checkBiography(material, actor, extraction = null, options = {}) {
   const bio = String(actor.system?.detalhes?.biography?.value || '');
   for (const marker of BIO_MARKERS) {
     ok();
-    if (!bio.includes(marker.needle)) {
+    const achou = marker.padrao ? marker.padrao.test(bio) : bio.includes(marker.needle);
+    if (!achou) {
       registrar(`ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
     }
   }
@@ -690,4 +693,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { validateMaterial, parseStatblock, findStatblock, blocosDeBiografia, errosDeVozes, SIGN_OBSERVADOR };
+module.exports = { validateMaterial, parseStatblock, findStatblock, blocosDeBiografia, errosDeVozes, SIGN_OBSERVADOR, BIO_MARKERS };

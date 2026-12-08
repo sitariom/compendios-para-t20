@@ -690,3 +690,25 @@ verdade nos PDFs (pula, nunca aprova, quando o acervo não está na máquina).
 **Dívida restante:** Ozai, o Senhor do Fogo (ND 20) continua sem a linha de atributos no recorte; e
 Verminthor ainda sai com `tesouro: Nenhum` (o bloco do tesouro dele fica na coluna vizinha mas fora
 da janela vertical).
+
+---
+
+## 22. O gate reprovava biografia que estava no padrão
+
+Depois da costura, 49 atores continuavam reprovando com **"falta parágrafo descritivo Arial"** — e a
+mensagem era falsa. O HTML deles tinha:
+
+```html
+<p style="font-family: Arial, sans-serif; line-height: 1.6;">
+```
+
+O gate comparava com `bio.includes('font-family:Arial')`, **string literal sem espaço** depois dos
+dois-pontos. Quem escreveu com espaço (a forma natural em CSS) era reprovado, e a mensagem mandava
+reescrever uma biografia correta.
+
+O marcador virou regex: `/font-family\s*:\s*['"]?Arial/i`. Regra do gate preservada (tem de ser
+Arial), forma de escrita tolerada (com ou sem espaço, com ou sem aspas). Teste em
+`scripts/test-conformance-marcadores.js`, incluindo o caso que RECUSA (Georgia) e o caso que recusa
+biografia só com rodapé `Fonte:`.
+
+**Conformance: 260 → 206**, sem tocar em um único documento.
