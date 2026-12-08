@@ -73,7 +73,14 @@ function textoDaEntrada(linhas, inicio) {
     partes.push(l);
     if (partes.join(' ').length > 1200) break;
   }
-  return cortarAntesDeHabilidade(partes.join(' ').replace(/\s+/g, ' ').trim());
+  // Hifenização de fim de linha do PDF (`sau- dável`, `dei- xando`) não é hífen da palavra: juntar
+  // é transcrever fielmente. Traço seguido de espaço em fim de coluna é sempre quebra tipográfica.
+  const juntado = partes
+    .join(' ')
+    .replace(/([A-Za-zÀ-ÿ])-\s+([a-zà-ÿ])/g, '$1$2')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return cortarAntesDeHabilidade(juntado);
 }
 
 // A última entrada da tabela pode vir na mesma linha do cabeçalho da habilidade seguinte

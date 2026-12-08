@@ -151,13 +151,62 @@ function markdown(resumo, linhas, triagem = {}) {
   return md.join('\n') + '\n';
 }
 
-function main() {
+/**
+ * Reconta os documentos de cada tipo **no pack** do material.
+ *
+ * O veredito `CRIADO` significa "existe documento no compêndio" — então a prova tem de vir do pack,
+ * não de uma contagem que o `catalogo:init` congelou meses atrás. Foi essa contagem velha que deixou
+ * duas tabelas recém-extraídas invisíveis para o relatório: o pack tinha 6 resultados e o catálogo
+ * ainda dizia `tabelas: 0`.
+ */
+const TIPO_PACK = {
+  atores: ['Actor', '!actors!'],
+  itens: ['Item', '!items!'],
+  diarios: ['JournalEntry', '!journal!'],
+  tabelas: ['RollTable', '!tables!'],
+  macros: ['Macro', '!macros!']
+};
+
+async function contagensDoPack(materialId) {
+  const { abrirDoMaterial } = require('./lib/packs');
+  const contagem = {};
+  for (const [tipo, [packTipo, prefixo]] of Object.entries(TIPO_PACK)) {
+    try {
+      const db = await abrirDoMaterial(materialId, packTipo);
+      let n = 0;
+      for await (const [chave] of db.iterator({ gte: prefixo, lte: `${prefixo}￿` })) {
+        if (String(chave).slice(prefixo.length).includes('.')) continue;
+        n++;
+      }
+      await db.close();
+      contagem[tipo] = n;
+    } catch {
+      // Material sem pack desse tipo: mantém a contagem que o catálogo já tinha.
+    }
+  }
+  return contagem;
+}
+
+async function main() {
   const catalogo = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo/catalogo.json'), 'utf8'));
   const materiaisDir = path.join(ROOT, 'catalogo/materiais');
   const caminhoTriagem = path.join(ROOT, 'catalogo/triagem.json');
   const triagem = fs.existsSync(caminhoTriagem)
     ? JSON.parse(fs.readFileSync(caminhoTriagem, 'utf8')).materiais || {}
     : {};
+  // A prova de `CRIADO` vem do pack. Recontar antes de calcular evita o falso `PENDENTE` de material
+  // que ganhou documento depois do último `catalogo:init`.
+  for (const material of Object.values(catalogo.materiais)) {
+    if (material.status === 'LEGADO_MANUAL') continue;
+    const doPack = await contagensDoPack(material.id);
+    // União, não substituição: o catálogo conta documento de material que mora em pack compartilhado
+    // (`Tabelas_T20`, `Diarios_T20`), e o pack do material não os enxerga. Trocar o número pelo do
+    // pack rebaixaria 25 tabelas e 24 diários já existentes para `PENDENTE` — mentira ao contrário.
+    const anterior = material.contagem || {};
+    material.contagem = { ...anterior };
+    for (const [tipo, n] of Object.entries(doPack)) material.contagem[tipo] = Math.max(Number(anterior[tipo] || 0), n);
+  }
+
   const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir, triagem);
   const resumo = resumir(linhas);
 
@@ -178,6 +227,11 @@ function main() {
   }
 }
 
-if (require.main === module) main();
+if (require.main === module) {
+  main().catch((erro) => {
+    console.error('❌ vereditos:', erro.message);
+    process.exit(1);
+  });
+}
 
 module.exports = { veredictoDoTipo, calcularVereditos, resumir, TIPOS };

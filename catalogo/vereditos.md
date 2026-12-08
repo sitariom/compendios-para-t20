@@ -7,7 +7,7 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **93** · ainda c
 | Atores | 47 | 77 | 4 | 54 |
 | Itens | 20 | 77 | 4 | 81 |
 | Diários | 115 | 63 | 4 | 0 |
-| Tabelas | 36 | 88 | 4 | 54 |
+| Tabelas | 38 | 86 | 4 | 54 |
 | Macros | 15 | 163 | 4 | 0 |
 
 ## Materiais com pendência (fila real)

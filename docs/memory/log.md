@@ -926,3 +926,27 @@ Os cinco tipos fecham em 93 de 182 materiais. Pendências: **atores 54 · itens 
 **Consequência.** O bucket de tabelas não se resolve com código: ou o dono aceita `AUSENTE_NA_FONTE`
 para "marcador em prosa, sem tabela impressa" (o teste `test-vereditos.js` hoje diz o contrário:
 "com marcador mantém pendente"), ou essas 54 ficam pendentes por decisão, não por falta de trabalho.
+
+## 2026-12-08 (29) — Varredura das 65 decide com prova: 284 páginas em prosa, 21 listas
+
+**O que.** `scripts/varrer-tabelas.js` (`npm run varrer:tabelas`) lê as páginas marcadas pela triagem
+e classifica cada uma em `TABELA` / `LISTA_PARCIAL` / `LISTA_QUEBRADA` / `PROSA`, guardando o recorte
+verbatim em volta da instrução de rolagem. Resultado em `catalogo/varrer-tabelas.{json,md}`:
+**88 materiais, 312 páginas** → `PROSA 284` · `LISTA_QUEBRADA 11` · `LISTA_PARCIAL 10` · `TABELA 7`.
+
+**Consequência imediata.** As 7 páginas `TABELA` foram conferidas: 5 já tinham tabela no pack
+(Heróis de Arton, Bestiário, Fim dos Tempos 1, DB-0174, DB-0212) e **2 eram tabela de verdade que o
+extrator recusava por falta de título** — DB-0141 p. 10 (`1d6`, humor do camponês) e DB-0154 p. 51
+(`1d8`, tesouros insuspeitos). Foram extraídas com nome honesto (`Tabela — <material>, p. N`, porque
+o PDF não imprime cabeçalho) e 6/8 resultados cada. Packs `db-0141-tabelas` e `db-0154-tabelas`
+declarados: **316 → 318 packs**.
+
+**Bônus de fidelidade.** `textoDaEntrada` passou a desfazer a hifenização de fim de linha do PDF
+(`sau- dável` → `saudável`): traço seguido de espaço em quebra de coluna não é hífen da palavra.
+
+**Bônus de veredito.** `vereditos.js` agora recontá os documentos **no pack** e usa `max(catálogo,
+pack)` — união, não substituição, porque o catálogo conta documento que mora em pack compartilhado
+(`Tabelas_T20`, `Diarios_T20`). Substituir rebaixaria 25 tabelas e 24 diários existentes para
+`PENDENTE`; somar revelou as 2 tabelas novas. Tabelas `CRIADO` 36 → **38**.
+
+**Suíte.** 117/117 (`test:varrer-tabelas` novo, 6 casos).

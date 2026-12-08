@@ -86,6 +86,8 @@
     "icones:reparar": "node scripts/reparar-icones.js",
     "test:icones": "node --test scripts/test-reparar-icones.js",
     "test:normalizar": "node --test scripts/test-normalizar-atores.js",
+    "test:varrer-tabelas": "node --test scripts/test-varrer-tabelas.js",
+    "varrer:tabelas": "node scripts/varrer-tabelas.js",
     "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {

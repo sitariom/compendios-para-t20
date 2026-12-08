@@ -110,6 +110,20 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0141-tabelas",
+      "label": "Tabelas (DB-0141)",
+      "path": "packs/revistas/dragao-brasil/edicao-141/db-0141-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0154-tabelas",
+      "label": "Tabelas (DB-0154)",
+      "path": "packs/revistas/dragao-brasil/edicao-154/db-0154-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0157-diarios",
       "label": "Diários (DB-0157)",
       "path": "packs/revistas/dragao-brasil/edicao-157/db-0157-diarios",
@@ -2679,6 +2693,20 @@
             "db-0233-poderes",
             "db-0233-racas",
             "db-0233-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 141",
+          "sorting": "m",
+          "packs": [
+            "db-0141-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 154",
+          "sorting": "m",
+          "packs": [
+            "db-0154-tabelas"
           ]
         }
       ]
