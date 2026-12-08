@@ -152,6 +152,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0173-ameacas",
+      "label": "Ameaças (DB-0173)",
+      "path": "packs/revistas/dragao-brasil/edicao-173/db-0173-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0173-diarios",
       "label": "Diários (DB-0173)",
       "path": "packs/revistas/dragao-brasil/edicao-173/db-0173-diarios",
@@ -383,6 +390,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0198-ameacas",
+      "label": "Ameaças (DB-0198)",
+      "path": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0198-diarios",
       "label": "Diários (DB-0198)",
       "path": "packs/revistas/dragao-brasil/edicao-198/db-0198-diarios",
@@ -436,6 +450,13 @@
       "label": "Diários (DB-0201)",
       "path": "packs/revistas/dragao-brasil/edicao-201/db-0201-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0202-ameacas",
+      "label": "Ameaças (DB-0202)",
+      "path": "packs/revistas/dragao-brasil/edicao-202/db-0202-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -649,6 +670,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0218-ameacas",
+      "label": "Ameaças (DB-0218)",
+      "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0218-diarios",
       "label": "Diários (DB-0218)",
       "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-diarios",
@@ -716,6 +744,13 @@
       "label": "Diários (DB-0223)",
       "path": "packs/revistas/dragao-brasil/edicao-223/db-0223-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0225-ameacas",
+      "label": "Ameaças (DB-0225)",
+      "path": "packs/revistas/dragao-brasil/edicao-225/db-0225-ameacas",
+      "type": "Actor",
       "system": "tormenta20"
     },
     {
@@ -3456,6 +3491,41 @@
           "sorting": "m",
           "packs": [
             "db-0217-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #173",
+          "sorting": "m",
+          "packs": [
+            "db-0173-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #198",
+          "sorting": "m",
+          "packs": [
+            "db-0198-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #202",
+          "sorting": "m",
+          "packs": [
+            "db-0202-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #218",
+          "sorting": "m",
+          "packs": [
+            "db-0218-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #225",
+          "sorting": "m",
+          "packs": [
+            "db-0225-ameacas"
           ]
         }
       ]

@@ -1,10 +1,10 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **166** · ainda com pendência: **16**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **171** · ainda com pendência: **11**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
-| Atores | 98 | 74 | 4 | 6 |
+| Atores | 103 | 74 | 4 | 1 |
 | Itens | 28 | 143 | 4 | 7 |
 | Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 48 | 127 | 4 | 3 |
@@ -19,15 +19,10 @@ trabalho, não uma estimativa.
 | --- | --- | ---: | --- | --- | --- |
 | `DB-0123` | Dragão Brasil | 123 | 1 | itens | itens: 1p |
 | `DB-0138` | Dragão Brasil | 138 | 1 | tabelas | tabelas: 2p |
-| `DB-0173` | Dragão Brasil | 173 | 1 | atores | atores: 4p |
 | `DB-0178` | Dragão Brasil | 178 | 1 | atores | atores: 3p |
-| `DB-0198` | Dragão Brasil | 198 | 1 | atores | atores: 7p |
-| `DB-0202` | Dragão Brasil | 202 | 1 | atores | atores: 1p |
 | `DB-0207` | Dragão Brasil | 207 | 1 | tabelas | tabelas: 2p |
 | `DB-0209` | Dragão Brasil | 209 | 1 | tabelas | tabelas: 1p |
 | `DB-0211` | Dragão Brasil | 211 | 1 | itens | itens: 3p |
-| `DB-0218` | Dragão Brasil | 218 | 1 | atores | atores: 1p |
-| `DB-0225` | Dragão Brasil | 225 | 1 | atores | atores: 3p |
 | `DB-0227` | Dragão Brasil | 227 | 1 | itens | itens: 3p |
 | `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 17p |
 | `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 39p |

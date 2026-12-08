@@ -318,10 +318,14 @@ def fichas_da_pagina(numero, pagina, pendente=None):
         # em alguns livros o nome, o "(ND x)" e a linha de tipo ficam em blocos
         # separados, então olhar um único bloco perde a ficha.
         prefixo = []
-        for j in range(max(i - 3, 0), i):
-            if sobrepoe(bloco, lista[j]) < 0.3:
-                continue
-            prefixo.extend([limpa(l) for l in lista[j]['texto'].splitlines() if limpa(l)])
+        # Os três blocos mais próximos ACIMA **na mesma coluna**. A janela por índice (i-3..i-1)
+        # pegava blocos de colunas vizinhas quando elas se intercalavam na ordem de `blocos()` e
+        # deixava de fora o título que estava logo acima: em DB-0218 p. 67 o nome ("Pirata") fica
+        # no fim do bloco de seção e o tipo abre o bloco seguinte, e a janela trazia a coluna 2.
+        acima = [b for b in lista if b['y0'] < bloco['y0'] and sobrepoe(bloco, b) >= 0.3]
+        acima.sort(key=lambda b: b['y0'])
+        for vizinho in acima[-3:]:
+            prefixo.extend([limpa(l) for l in vizinho['texto'].splitlines() if limpa(l)])
         linhas = [limpa(l) for l in bloco['texto'].splitlines() if limpa(l)]
         pos_defesa = next((k for k, l in enumerate(linhas) if RE_DEFESA.search(l)), None)
         if pos_defesa is not None:

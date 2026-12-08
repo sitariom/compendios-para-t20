@@ -4,5 +4,5 @@ Materiais: **1** · fichas recortadas: **1** · aceitas pelo parser: **1** · cr
 
 | material | fichas | aceitas | criadas |
 | --- | ---: | ---: | ---: |
-| `DB-0217` | 1 | 1 | 1 |
+| `DB-0225` | 1 | 1 | 1 |
 

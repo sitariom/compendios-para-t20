@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-01",
-  "total": 333,
+  "total": 340,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -2768,6 +2768,55 @@
       "pack": "packs/revistas/dragao-brasil/edicao-217/db-0217-ameacas",
       "citacao": "Guardem o ouro e escutem a flauta. Se a música pegar vocês, nem vão lembrar por que estavam com pressa.",
       "reporte": "Os sátiros cercaram a estrada sem pressa nenhuma, como quem já sabe o resultado. Um deles tocou a flauta antes de qualquer flecha, e o nosso guia sentou no chão sorrindo. Registro que a música vem primeiro e o arco depois."
+    },
+    {
+      "id": "lkoo3MN2387k91eD",
+      "nome": "Efígie Animada",
+      "pack": "packs/revistas/dragao-brasil/edicao-173/db-0173-ameacas",
+      "citacao": "Eu fico onde me deixaram. Anos, séculos, o que for. Só não me peça para assistir calado.",
+      "reporte": "Passei três vezes pela estátua antes de notar que ela respirava em pedra. Não se moveu enquanto eu estava de frente; o barulho veio quando virei as costas. Registro que a paciência aqui é maior que a minha."
+    },
+    {
+      "id": "2yD6L4PrilzwlcyS",
+      "nome": "Capitão Corrompido",
+      "pack": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "citacao": "A tropa me obedece porque ainda reconhece o posto, não porque ainda reconhece o homem.",
+      "reporte": "O capitão ainda usava a insígnia e ainda dava ordens com a voz firme. A alabarda, porém, cresceu da carne dele, e o que escorria da lâmina não era sangue. Anotei o que importa: quem já foi oficial não pede licença para atacar."
+    },
+    {
+      "id": "RLfBUo628JOyC5ij",
+      "nome": "Soldado vampírico",
+      "pack": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "citacao": "Não sinto fome como vocês imaginam. Sinto ordem. E a minha ordem é a última que me deram.",
+      "reporte": "O soldado marchava em linha reta, sozinho, com a espada longa na mão e o passo de quem ainda está em formatura. Atacou antes de me ver. Anotei a cura acelerada e a fraqueza à luz: é o único intervalo que ele respeita."
+    },
+    {
+      "id": "dOSLaXgeJTesihOl",
+      "nome": "Taverneiro Traiçoeiro",
+      "pack": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "citacao": "Senta, bebe, paga. A casa é minha e a última palavra sobre o que você leva daqui também.",
+      "reporte": "A taverna estava limpa demais para um lugar de estrada. O taverneiro sorria com os olhos errados e servia todo mundo antes de perguntar o nome. Registro que a cauda fica escondida sob o avental até o primeiro que reclama."
+    },
+    {
+      "id": "yMiswgoMHWjnG6ZX",
+      "nome": "Pirata",
+      "pack": "packs/revistas/dragao-brasil/edicao-218/db-0218-ameacas",
+      "citacao": "Pode ficar com o baú. O que eu quero é ver você abrir.",
+      "reporte": "O pirata não atacou primeiro, o que já é informação. Ficou encostado na amurada olhando o baú como quem espera a explosão. Anotei: a cimitarra é a segunda arma dessa gente, a primeira é a paciência."
+    },
+    {
+      "id": "2snX4AUzvrlilyW4",
+      "nome": "Iniciado Ceifeiro",
+      "pack": "packs/revistas/dragao-brasil/edicao-225/db-0225-ameacas",
+      "citacao": "Cada corvo que eu carrego já foi alguém que pediu para não morrer sozinho. Eu atendo pedidos.",
+      "reporte": "Ele andava com os corvos empalhados nas costas como quem carrega ferramenta. Não gritou, não correu: escolheu um dos nossos e esperou o primeiro corte. Anotei a gadanha e o gosto por dividir dor."
+    },
+    {
+      "id": "wysUnXuLVkg4n7LE",
+      "nome": "Ossada",
+      "pack": "packs/revistas/dragao-brasil/edicao-202/db-0202-ameacas",
+      "citacao": "Não tenho carne para cortar, nem sangue para derramar. Você vai gastar a lâmina até entender isso.",
+      "reporte": "A ossada estava de pé no meio do corredor, sem nada prendendo os ossos uns aos outros. Um golpe bem dado a desmontou em pilha, e foi aí que ela ficou perigosa. Registro que derrubar não é vencer."
     }
   ]
 }

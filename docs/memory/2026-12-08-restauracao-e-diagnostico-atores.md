@@ -212,3 +212,35 @@ conformance com **14 atores novos / 84 checagens / 0 erros**.
 **Ainda sem ficha (6 materiais de ator):** DB-0173, DB-0178, DB-0198, DB-0202, DB-0218, DB-0225.
 DB-0202 (Garra-Zumbi) tem a ficha certa mas o recorte arrasta o bloco do vizinho ("Tudere ND ¼")
 para dentro do texto; DB-0218/0225 têm o nome na última linha do bloco de seção e o ND solto.
+
+## 9. Lote 3 — a janela por coluna valia 7 materiais e 76 fichas em Ameaças
+
+O `prefixo` (blocos acima da `Defesa`) era montado por **índice** (`i-3..i-1`). Quando colunas
+vizinhas se intercalam na ordem de `blocos()`, a janela trazia bloco de OUTRA coluna e perdia o
+título que estava logo acima — em DB-0218 p. 67 o nome ("Pirata") fecha o bloco de seção
+(`NPCs & Criaturas / Pirata`) e o tipo abre o bloco seguinte. Agora a janela é **por coluna**:
+os três blocos mais próximos acima com sobreposição horizontal ≥ 0,3.
+
+**Efeito medido no recorte:** Ameaças de Arton **248 → 359** fichas completas (+76 sobre o lote 2),
+RT20-010 1 → 2, e fecharam DB-0173 (1), DB-0198 (3), DB-0202 (1), DB-0218 (1) e DB-0225 (1).
+Sem regressão: DB-0157 8/7, DB-0183 4/3, DB-0205 7/4 e os materiais já aplicados.
+
+**Aplicados (lote 3):** Efígie Animada (DB-0173 p. 37), Capitão Corrompido, Soldado vampírico e
+Taverneiro Traiçoeiro (DB-0198 p. 75/85/87), Ossada (DB-0202 p. 80), Pirata (DB-0218 p. 67),
+Iniciado Ceifeiro (DB-0225 p. 72) — bio em `scripts/data/biografias-autorais-lote3.json`.
+
+### Placar
+
+| métrica | retomada | lote 1 | lote 2 | agora |
+|---|---:|---:|---:|---:|
+| materiais completos | 158/182 | 163/182 | 166/182 | **171/182** |
+| atores `CRIADO` | 90 | 95 | 98 | **103** |
+| atores `PENDENTE` | 14 | 9 | 6 | **1** |
+| pendências totais | 24 | 19 | 16 | **11** (atores 1 · itens 7 · tabelas 3) |
+
+Gates: suíte **167/167**, `test:packs` 4/4, `test:biography` 8/8, `audit` **261**,
+conformance com **21 atores novos / 126 checagens / 0 erros**.
+
+**Aberto:** DB-0178 (0 ficha) e o `Garra-Zumbi` de DB-0202, cujo recorte ainda arrasta o verbete
+do vizinho ("Tudere ND ¼"). O ator criado em DB-0202 foi a `Ossada` — valores conferidos com o
+impresso (ND 1/2, Defesa 14, PV 6), não o Garra-Zumbi.
