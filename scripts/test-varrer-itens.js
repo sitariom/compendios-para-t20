@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
 
-const { classificarPagina, varrerMaterial } = require('./varrer-itens');
+const { classificarPagina, varrerMaterial, entradasDeLoja, nomeDeItemValido } = require('./varrer-itens');
 
 const pagina = (texto, n = 1) => ({ pagina: n, texto });
 
@@ -35,10 +35,61 @@ test('armadura com proteção e sem dado de dano é FICHA', () => {
   assert.equal(r.classe, 'FICHA');
 });
 
-test('três ou mais valores em TO na página é TABELA_PRECOS', () => {
-  const r = classificarPagina(pagina(['Adaga 2 TO', 'Espada Longa 15 TO', 'Montante 50 TO', 'Cota de Malha 300 TO'].join('\n')));
-  assert.equal(r.classe, 'TABELA_PRECOS');
-  assert.equal(r.valores_em_to, 4);
+test('item em prosa de loja com categoria e preço é ENTRADA_DE_LOJA', () => {
+  // Calibração: PUB-UMA-VISITA-A-VECTORA p. 27, verbatim do PDF (com a hifenização de coluna).
+  const linhas = [
+    'Mapa Planar. Este pedaço de pergaminho ras-',
+    'gado mostra caminhos entre Arton e outros planos de',
+    'existência. Olhar para essas rotas enquanto lança uma',
+    'magia de convocação aumenta a CD para resistir a ela',
+    'em +2 e todos os seus efeitos numéricos variáveis em',
+    '+1 por dado. Catalisador, T$ 300, 0,5 espaço.'
+  ];
+  const r = classificarPagina(pagina(linhas.join('\n'), 27));
+  assert.equal(r.classe, 'ENTRADA_DE_LOJA');
+  assert.equal(r.itens, 1);
+
+  const achatado = linhas.join('\n').replace(/-\s*\n\s*/g, '').replace(/\s*\n\s*/g, ' ');
+  const [item] = entradasDeLoja(achatado);
+  assert.equal(item.nome, 'Mapa Planar');
+  assert.equal(item.categoria, 'Catalisador');
+  assert.equal(item.preco, '300');
+  assert.equal(item.espaco, '0,5');
+  assert.match(item.descricao, /pergaminho/);
+});
+
+test('tabela com cabeçalho Preço + Dano e três valores é TABELA_DE_ARMAS', () => {
+  const r = classificarPagina(
+    pagina(
+      ['Arma Preço Dano Crítico Peso', 'Adaga T$ 2 1d4 19/x2 0,5kg', 'Espada Longa T$ 15 1d8 19/x2 1,5kg', 'Montante T$ 50 2d6 20/x3 3kg'].join('\n')
+    )
+  );
+  assert.equal(r.classe, 'TABELA_DE_ARMAS');
+  assert.equal(r.valores_em_to, 3);
+});
+
+test('valores em TO sem nome nem categoria são VALORES_SOLTOS, não item', () => {
+  // Calibração: DB-0174 p. 24 — "Recompensa pequena (em torno de T$3.000)" é prêmio, não item.
+  const r = classificarPagina(
+    pagina(
+      [
+        'Recompensa pequena (em torno de T$3.000).',
+        'Recompensa moderada (em torno de T$20.000).',
+        'Recompensa grande (acima de T$150.000).'
+      ].join('\n')
+    )
+  );
+  assert.equal(r.classe, 'VALORES_SOLTOS');
+});
+
+test('abertura de seção não vira nome de item', () => {
+  // Calibração: PUB-UMA-VISITA-A-VECTORA p. 33 — a frase "Mas Vectora tem um submundo —
+  // literalmente." abria a seção e terminava virando item pelo padrão da cauda.
+  const linhas = ['Mas Vectora tem um submundo —', 'literalmente. A cidade é feita de camadas. Equipamento de aventura, T$ 300, 0,5 espaço.'];
+  const achatado = linhas.join(String.fromCharCode(10));
+  assert.deepEqual(entradasDeLoja(achatado), []);
+  assert.equal(nomeDeItemValido('Mas Vectora tem um submundo — literalmente'), false);
+  assert.equal(nomeDeItemValido('Maldição Mental Engarrafada'), true);
 });
 
 test('preço em prosa não é item: não entra nos achados', () => {
@@ -57,4 +108,15 @@ test('varredura de material real encontra a caixa de item do DB-0114', { skip: !
   const p49 = r.achados.find((a) => a.pagina === 49);
   assert.ok(p49, 'a página 49 tem a caixa do sabre de luz');
   assert.equal(p49.classe, 'FICHA');
+});
+
+test('varredura de material real conta os 15 itens de loja de Uma Visita a Vectora', { skip: !fs.existsSync(path.resolve(__dirname, '../catalogo/materiais/PUB-UMA-VISITA-A-VECTORA')) }, () => {
+  const r = varrerMaterial('PUB-UMA-VISITA-A-VECTORA');
+  assert.equal(r.conclusao, 'TEM_ITEM');
+  assert.equal(r.classes.ENTRADA_DE_LOJA, 6, 'seis páginas com entrada de loja');
+  const totalItens = r.achados.reduce((soma, a) => soma + Number(a.itens || 0), 0);
+  assert.equal(totalItens, 15, 'quinze itens com nome, categoria e preço');
+  const p27 = r.achados.find((a) => a.pagina === 27);
+  assert.ok(p27);
+  assert.match(p27.prova, /Equipamento de aventura, T\$ 1\.000, 0,5 espaço\. \(\+4\)/);
 });

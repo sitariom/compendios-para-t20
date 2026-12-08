@@ -1107,3 +1107,39 @@ explícita, com teste.
 **Aberto.** Os 26 `TEM_ITEM` precisam do extrator de item em caixa, que depende de **coordenadas**
 (`extract-geometria.py`): no texto de layout o título do box fica a ~2.500 caracteres do bloco de
 atributos, então a associação nome↔ficha só sai por faixa vertical/coluna, não por proximidade.
+
+## 2026-12-08 (37) — varredura de escopo inteiro, item de loja em prosa e completos 137
+
+**Correção do (36).** A varredura de itens cobria só quem estava pendente e o relatório era
+sobrescrito a cada rodada: material declarado ausente ontem voltava a `PENDENTE` hoje por falta de
+prova. Agora o padrão é varrer o **escopo D2 inteiro** (178 materiais, `--pendentes` fica como
+recorte de diagnóstico). Números corrigidos: **28 com item · 150 sem item**; completos **137**,
+pendentes **45** (atores 31, itens 10, tabelas 10).
+
+**Classificador mais honesto.** Três classes falsas foram eliminadas olhando o PDF:
+`TABELA_PRECOS` (três valores em TO) aprovava página sem item nenhum — DB-0174 p. 24 fala de
+"Recompensa pequena (em torno de T$3.000)", prêmio de aventura, e passava como item. A varredura
+agora exige **vocabulário de categoria** (`Equipamento de aventura, T$ 300, 0,5 espaço.`) ou
+cabeçalho de coluna `Preço` + `Dano`/`Proteção`: `ENTRADA_DE_LOJA`, `TABELA_DE_ARMAS`, `FICHA`,
+`ITEM_SIMPLES` são item; `VALORES_SOLTOS` e `PRECO_EM_PROSA` não são.
+
+**Item em prosa de loja.** `scripts/extrair-itens-prosa.js` explora o padrão de suplemento de loja —
+nome em destaque, descrição corrida, ficha no fim do parágrafo — e devolve nome, categoria, preço,
+espaços, descrição verbatim e página. **Uma Visita a Vectora rendeu 15 itens** (Armadilha Rara,
+Chave Dimensional, Mapa Planar, Cinzas de Pergaminho Ancestral…), todos com preço e página do PDF.
+Guarda contra falso positivo: abertura de seção não vira nome ("Mas Vectora tem um submundo —
+literalmente" era o 16º "item" antes da guarda).
+
+**Autoria de mercadoria.** `autorar-itens.js --itens` aceita o relatório e usa `buildItem` (não
+`buildWeaponItem`/`buildArmorItem`): catalisador vira `esoterico`, acessório vira `acessorio`,
+serviço entra como `equipamento` com a palavra na descrição — **nenhuma defesa ou dano inventado**.
+15 documentos gravados em `pub-vis-vectora-equipamentos`; pack novo registrado no `module.json`
+(**353 → 354**).
+
+**Gates.** Suíte **141 → 149** (`test-varrer-itens` 11, `test-autorar-mercadoria` 4); `test:packs`
+4/4; `npm run audit` **261** — o pack novo audita **limpo** (15 docs, 0 erro), e os contadores que
+subiram estão em `rt20-026-*` e nos packs `legado-*`, que esta rodada não tocou.
+
+**Aberto (10 itens).** Os `TABELA_DE_ARMAS` (DB-0183, DB-0184, DB-0227, Coração de Rubi, Deuses de
+Arton, Guerra Artoniana, Guia de NPCs, Só Aventuras) e `ITEM_SIMPLES` (DB-0123) têm tabela com
+cabeçalho, mas o extrator por geometria não fechou a linha — é defeito de extrator, não ausência.

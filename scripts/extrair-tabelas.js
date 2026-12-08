@@ -175,6 +175,21 @@ function detectarTabelasEmPaginas(paginas = []) {
 ${paginas[i + 1].texto || ''}`
     });
     for (const t of juntada) achadas.push({ ...t, paginas: [paginas[i].pagina, paginas[i + 1].pagina] });
+
+    // Tabela que ocupa TRÊS páginas (entradas 1..3 na primeira, 4..6 na segunda, 7..8 na terceira).
+    // Só tenta quando as três páginas estão limpas: qualquer tabela isolada em uma delas já foi
+    // capturada acima e a junção tripla a duplicaria.
+    if (!juntada.length && i + 2 < paginas.length && !sozinhas[i + 2].length) {
+      const tripla = detectarTabelasNaPagina({
+        pagina: paginas[i].pagina,
+        texto: `${paginas[i].texto || ''}
+${paginas[i + 1].texto || ''}
+${paginas[i + 2].texto || ''}`
+      });
+      for (const t of tripla) {
+        achadas.push({ ...t, paginas: [paginas[i].pagina, paginas[i + 1].pagina, paginas[i + 2].pagina] });
+      }
+    }
   }
   return achadas;
 }

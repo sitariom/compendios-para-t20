@@ -1685,6 +1685,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-vis-vectora-equipamentos",
+      "label": "Equipamentos (PUB-UMA-VISITA-A-VECTORA)",
+      "path": "packs/livros/pub-uma-visita-a-vectora/pub-vis-vectora-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-voz-mares-ameacas",
       "label": "Ameaças & Perigos (A Voz das Marés)",
       "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
@@ -3243,7 +3250,8 @@
           "sorting": "m",
           "packs": [
             "pub-vis-vectora-diarios",
-            "pub-vis-vectora-ameacas"
+            "pub-vis-vectora-ameacas",
+            "pub-vis-vectora-equipamentos"
           ]
         }
       ]

@@ -1,0 +1,164 @@
+{
+  "gerado_em": "2026-12-08T05:04:03.173Z",
+  "totais": {
+    "itens": 15
+  },
+  "materiais": [
+    {
+      "material_id": "PUB-UMA-VISITA-A-VECTORA",
+      "paginas_lidas": 42,
+      "itens": [
+        {
+          "nome": "Armadilha Rara",
+          "categoria": "Equipamento de aventura",
+          "preco": 300,
+          "preco_texto": "300",
+          "espacos": 1,
+          "descricao_verbatim": "Permite que o personagem use uma das armadilhas do armadilheiro, escolhido quando o item é comprado (veja Heróis de Arton, p. 117).",
+          "pagina": 23,
+          "prova": "Equipamento de aventura, T$ 300, 1 espaço."
+        },
+        {
+          "nome": "Peça Letal",
+          "categoria": "Equipamento de aventura",
+          "preco": 90,
+          "preco_texto": "90",
+          "espacos": 0.5,
+          "descricao_verbatim": "Pode ser usada como parte da preparação de uma armadilha para aumentar a CD dela em +2 e o dano dela em +1 por dado.",
+          "pagina": 23,
+          "prova": "Equipamento de aventura, T$ 90, 0,5 espaço."
+        },
+        {
+          "nome": "Relógio da Memória",
+          "categoria": "Equipamento de aventura",
+          "preco": 900,
+          "preco_texto": "900",
+          "espacos": 0,
+          "descricao_verbatim": "Este pequeno relógio de bolso enferrujado consegue gravar o que você fez. Se você fizer uma ação igual a outra que já tenha feito na mesma cena (atacar com a mesma arma, lançar a mesma magia…) e que exija rolagens, pode gastar o relógio da memória para repetir uma rolagem realizada na ação anterior (por exemplo, um teste de ataque, o dano da magia…).",
+          "pagina": 25,
+          "prova": "Equipamento de aventura, T$ 900."
+        },
+        {
+          "nome": "Clarividência",
+          "categoria": "Serviço",
+          "preco": 150,
+          "preco_texto": "150",
+          "espacos": 0,
+          "descricao_verbatim": "Por alguns tibares, Vessara pode ver seu futuro. Role 1d10–3. Se o resultado for positivo, seu futuro é otimista. Escolha uma cena até o fim da aventura (ou do mês). Nessa cena, você recebe o número rolado em d6 de auxílio e, sempre que fizer um teste de perícia, pode gastar até 2d6 desses dados e adicionar o resultado deles como bônus no teste. Quando definir a cena, você deve descrever a previsão que Vessara fez e usar os dados de auxílio para tentar torná-la realidade. Se o resultado for negativo, seu Uma visita a Vectora futuro é pessimista; o mestre define qual cena será e poderá usar os dados como penalidade em seus testes. Por fim, se o resultado for 0, Vessara não conseguiu ver seu futuro — a adivinhação é uma arte misteriosa, que nem sempre funciona.",
+          "pagina": 26,
+          "prova": "Serviço, T$ 150."
+        },
+        {
+          "nome": "Espelho do Futuro",
+          "categoria": "Equipamento de aventura",
+          "preco": 350,
+          "preco_texto": "350",
+          "espacos": 0,
+          "descricao_verbatim": "Empunhar este espelho de mão permite que você veja o futuro próximo e reaja de acordo. Você pode rolar novamente um teste recém-realizado que não tenha sido uma falha crítica. Fazer isso quebra o espelho. Apenas um espelho do futuro pode ser usado por cena.",
+          "pagina": 26,
+          "prova": "Equipamento de aventura, T$ 350."
+        },
+        {
+          "nome": "Orbe da Visão Remota",
+          "categoria": "Equipamento de aventura",
+          "preco": 150,
+          "preco_texto": "150",
+          "espacos": 0,
+          "descricao_verbatim": "Uma esfera de cristal do tamanho de uma maçã. Você pode gastar uma ação completa para olhar para dentro da esfera e escolher um ponto qualquer em alcance longo — mesmo que não tenha linha de visão para ele. Por uma rodada, você consegue enxergar como se estivesse nesse ponto. O orbe é útil para enxergar pontos que normalmente estariam fora do alcance, como dentro de salas fechadas ou além de esquinas.",
+          "pagina": 26,
+          "prova": "Equipamento de aventura, T$ 150."
+        },
+        {
+          "nome": "Chave Dimensional",
+          "categoria": "Equipamento de aventura",
+          "preco": 1000,
+          "preco_texto": "1.000",
+          "espacos": 0.5,
+          "descricao_verbatim": "Esta pequena chave de bronze pode ser girada no ar com uma ação padrão para criar uma porta de madeira em pleno ar. A porta dura uma rodada, durante a qual qualquer criatura pode cruzá-la para entrar em um bolsão dimensional similar a uma gruta vazia e escura. Quando a rodada termina, a porta desaparece e ninguém mais pode entrar ou sair do bolsão. O bolsão dura algumas horas (suficiente para uma noite de sono em condições normais), quando então se desfaz, devolvendo todas as pessoas dentro dele para o espaço onde a porta foi conjurada. É possível empurrar alguém pela porta à força; isso exige um vencer um teste de manobra (empurrar), mas a criatura ainda tem direito a um teste de Reflexos (CD For) para se segurar no batente da porta.",
+          "pagina": 27,
+          "prova": "Equipamento de aventura, T$ 1.000, 0,5 espaço."
+        },
+        {
+          "nome": "Mapa Planar",
+          "categoria": "Catalisador",
+          "preco": 300,
+          "preco_texto": "300",
+          "espacos": 0.5,
+          "descricao_verbatim": "Este pedaço de pergaminho rasgado mostra caminhos entre Arton e outros planos de existência. Olhar para essas rotas enquanto lança uma magia de convocação aumenta a CD para resistir a ela em +2 e todos os seus efeitos numéricos variáveis em +1 por dado.",
+          "pagina": 27,
+          "prova": "Catalisador, T$ 300, 0,5 espaço."
+        },
+        {
+          "nome": "Viagem Rápida",
+          "categoria": "Serviço",
+          "preco": 800,
+          "preco_texto": "800",
+          "espacos": 0,
+          "descricao_verbatim": "Por uma taxa, Harrun Vol prepara uma das portas de sua loja para levar os personagens a qualquer lugar em Arton ou em um reino divino que não esteja protegido por magia.",
+          "pagina": 27,
+          "prova": "Serviço, T$ 800."
+        },
+        {
+          "nome": "Cinzas de Pergaminho Ancestral",
+          "categoria": "Catalisador",
+          "preco": 600,
+          "preco_texto": "600",
+          "espacos": 0,
+          "descricao_verbatim": "Guarda ecos de magias esquecidas. Permite lançar uma segunda magia como uma ação livre.",
+          "pagina": 27,
+          "prova": "Catalisador, T$ 600."
+        },
+        {
+          "nome": "Fragmento de Mana Condensada",
+          "categoria": "Catalisador",
+          "preco": 900,
+          "preco_texto": "900",
+          "espacos": 0,
+          "descricao_verbatim": "Brilha como um pequeno sol. Fornece 5 pontos de mana para usar em aprimoramentos; esses PM podem ultrapassar o seu limite.",
+          "pagina": 27,
+          "prova": "Catalisador, T$ 900."
+        },
+        {
+          "nome": "Nuvem Engarrafada",
+          "categoria": "Catalisador",
+          "preco": 300,
+          "preco_texto": "300",
+          "espacos": 0,
+          "descricao_verbatim": "Fornece deslocamento de voo de 12m por 1d4 rodadas.",
+          "pagina": 28,
+          "prova": "Catalisador, T$ 300."
+        },
+        {
+          "nome": "Pó de Estrela Cadente",
+          "categoria": "Catalisador",
+          "preco": 1200,
+          "preco_texto": "1.200",
+          "espacos": 0,
+          "descricao_verbatim": "Extremamente raro e caro, traz o poder do éter para suas magias. Fornece +2 na CD da magia, além de aumentar todos os dados dela em um passo e todos os efeitos numéricos variáveis em +1 por dado.",
+          "pagina": 28,
+          "prova": "Catalisador, T$ 1.200."
+        },
+        {
+          "nome": "Maldição Física Engarrafada",
+          "categoria": "Equipamento de aventura",
+          "preco": 360,
+          "preco_texto": "360",
+          "espacos": 0.5,
+          "descricao_verbatim": "Uma garrafa metálica enferrujada. Abri-la com uma ação padrão libera uma maldição, na forma de um uivo agonizante, sobre uma criatura à sua escolha em alcance curto. A criatura fica debilitada por 1 semana (Von CD Car reduz para fraca por 1d4 rodadas).",
+          "pagina": 33,
+          "prova": "Equipamento de aventura, T$ 360, 0,5 espaço."
+        },
+        {
+          "nome": "Maldição Mental Engarrafada",
+          "categoria": "Equipamento de aventura",
+          "preco": 360,
+          "preco_texto": "360",
+          "espacos": 0.5,
+          "descricao_verbatim": "Como a maldição física, mas a criatura fica esmorecida por 1 semana (Fort CD Car reduz para frustrada por 1d4 rodadas).",
+          "pagina": 33,
+          "prova": "Equipamento de aventura, T$ 360, 0,5 espaço."
+        }
+      ]
+    }
+  ]
+}

@@ -24,7 +24,7 @@ const path = require('path');
 const { ClassicLevel } = require('classic-level');
 
 const { itensDoArquivo } = require('./extrair-itens');
-const { buildWeaponItem, buildArmorItem, normalizeDamageType, saveToSourcePacks, generateId } = require('./create-entry');
+const { buildWeaponItem, buildArmorItem, buildItem, normalizeDamageType, saveToSourcePacks, generateId } = require('./create-entry');
 const { resolveTargetPack } = require('./catalogo-init');
 const { registrarPack } = require('./lib/packs');
 
@@ -109,6 +109,53 @@ function argumentosDeItem(item, material) {
   };
 }
 
+/**
+ * Categoria impressa (`Catalisador, T$ 300, 0,5 espaço.`) → `system.tipo` canônico do sistema
+ * Tormenta20. Os valores aqui são os que os packs já usam (`acessorio` 78, `equipamento` 35,
+ * `esoterico` 8); serviço não tem tipo próprio e entra como equipamento, com a palavra na descrição.
+ */
+const TIPO_DE_MERCADORIA = {
+  'equipamento de aventura': 'equipamento',
+  catalisador: 'esoterico',
+  'item mágico': 'acessorio',
+  'item magico': 'acessorio',
+  acessório: 'acessorio',
+  acessorio: 'acessorio',
+  componente: 'esoterico',
+  serviço: 'equipamento',
+  servico: 'equipamento',
+  consumível: 'equipamento',
+  consumivel: 'equipamento'
+};
+
+function tipoDeMercadoria(categoria) {
+  return TIPO_DE_MERCADORIA[String(categoria || '').toLowerCase().trim()] || 'equipamento';
+}
+
+/** Descrição de mercadoria: nome, categoria, texto verbatim da fonte, ficha e rodapé. */
+function descricaoDeMercadoria(item, material) {
+  const partes = [`<p><strong>${item.nome}</strong>${item.categoria ? ` — ${item.categoria}` : ''}.</p>`];
+  if (item.descricao) partes.push(`<p>${item.descricao}</p>`);
+  const ficha = [`Preço T$ ${item.preco}`];
+  if (item.espacos) ficha.push(`${item.espacos} espaço(s)`);
+  partes.push(`<p>${ficha.join(' · ')}.</p>`);
+  partes.push(`<p style="font-size:0.85em;color:#555"><strong>Fonte:</strong> <em>${material.titulo}</em>, p. ${item.pagina}.</p>`);
+  return partes.join('');
+}
+
+function argumentosDeMercadoria(item, material) {
+  return {
+    name: item.nome,
+    type: 'equipamento',
+    description: descricaoDeMercadoria(item, material),
+    system: {
+      tipo: tipoDeMercadoria(item.categoria),
+      espacos: Number(item.espacos || 0),
+      preco: Number(item.preco || 0)
+    }
+  };
+}
+
 function rotuloDoPack(tipo) {
   return tipo === 'armas' ? 'Armas' : 'Equipamentos';
 }
@@ -173,14 +220,25 @@ async function gravarItens(destino, docs) {
   }
 }
 
+/**
+ * Documento do item, pela forma que a fonte sustenta: arma (dano), armadura/escudo (defesa) ou
+ * mercadoria (só nome, categoria, preço e espaços — nunca defesa inventada).
+ */
+function construirDocumento(alvo, deProsa) {
+  if (deProsa) return buildItem({ ...alvo.args, id: generateId() });
+  if (alvo.arma) return buildWeaponItem({ ...alvo.args, id: generateId() });
+  return buildArmorItem({ ...alvo.args, id: generateId() });
+}
+
 async function main() {
   const argv = process.argv.slice(2);
   const arg = (nome) => (argv.indexOf(nome) > -1 ? argv[argv.indexOf(nome) + 1] : null);
   const aplicar = argv.includes('--apply');
   const materialId = arg('--material');
   const geometriaPath = arg('--geometria');
-  if (!materialId || !geometriaPath) {
-    console.error('uso: node scripts/autorar-itens.js --material <ID> --geometria <arquivo.json> [--apply]');
+  const itensPath = arg('--itens');
+  if (!materialId || (!geometriaPath && !itensPath)) {
+    console.error('uso: node scripts/autorar-itens.js --material <ID> (--geometria <arquivo.json> | --itens <arquivo.json>) [--apply]');
     process.exit(1);
   }
 
@@ -188,10 +246,22 @@ async function main() {
   const material = catalogo.materiais[materialId];
   if (!material) throw new Error(`material ${materialId} não está no catálogo`);
 
-  const geometria = JSON.parse(fs.readFileSync(path.resolve(geometriaPath), 'utf8'));
-  const { itens } = itensDoArquivo(geometria);
+  // Duas fontes de item, nenhuma inventada: a geometria da tabela (arma/armadura com coluna) e o
+  // relatório de prosa de loja (`extrair-itens-prosa.js`), que já traz nome, categoria e preço
+  // verbatim da fonte. Item de prosa é mercadoria: vai por `buildItem`, não por arma/armadura.
+  let itens;
+  let deProsa = false;
+  if (itensPath) {
+    const dados = JSON.parse(fs.readFileSync(path.resolve(itensPath), 'utf8'));
+    const doMaterial = (dados.materiais || []).find((m) => m.material_id === materialId);
+    itens = (doMaterial?.itens || []).map((i) => ({ ...i, descricao: i.descricao_verbatim }));
+    deProsa = true;
+  } else {
+    const geometria = JSON.parse(fs.readFileSync(path.resolve(geometriaPath), 'utf8'));
+    itens = itensDoArquivo(geometria).itens;
+  }
   if (!itens.length) {
-    console.log(`${materialId}: nenhum item com prova na geometria informada`);
+    console.log(`${materialId}: nenhum item com prova na fonte informada`);
     return;
   }
 
@@ -199,7 +269,7 @@ async function main() {
   let modMudou = false;
   const porTipo = { armas: [], equipamentos: [] };
   for (const item of itens) {
-    const alvo = argumentosDeItem(item, material);
+    const alvo = deProsa ? { arma: false, args: argumentosDeMercadoria(item, material) } : argumentosDeItem(item, material);
     porTipo[alvo.arma ? 'armas' : 'equipamentos'].push({ item, alvo });
   }
 
@@ -216,14 +286,19 @@ async function main() {
       `${materialId} · ${tipo}: ${lista.length} extraído(s), ${novos.length} novo(s), ${pulados} já no pack (${destino.packName})`
     );
     if (!aplicar) {
-      novos.slice(0, 5).forEach(({ alvo }) => console.log(`  · ${alvo.args.name} — ${alvo.arma ? alvo.args.dano : `Defesa +${alvo.args.defesa}`}`));
+      novos.slice(0, 5).forEach(({ alvo }) => {
+        const ficha = alvo.arma
+          ? alvo.args.dano
+          : alvo.args.system
+            ? `${alvo.args.system.tipo} · T$ ${alvo.args.system.preco}`
+            : `Defesa +${alvo.args.defesa}`;
+        console.log(`  · ${alvo.args.name} — ${ficha}`);
+      });
       continue;
     }
     if (!novos.length) continue;
 
-    const docs = novos.map(({ alvo }) =>
-      alvo.arma ? buildWeaponItem({ ...alvo.args, id: generateId() }) : buildArmorItem({ ...alvo.args, id: generateId() })
-    );
+    const docs = novos.map(({ alvo }) => construirDocumento(alvo, deProsa));
     await gravarItens(destino, docs);
     gravados += docs.length;
     modMudou = registrarPack(mod, destino) || modMudou;
@@ -237,4 +312,4 @@ async function main() {
 
 if (require.main === module) main();
 
-module.exports = { argumentosDeItem, lerCritico, numeroEspacos, descricaoComFonte, destinoDoPack };
+module.exports = { argumentosDeItem, argumentosDeMercadoria, tipoDeMercadoria, construirDocumento, lerCritico, numeroEspacos, descricaoComFonte, destinoDoPack };

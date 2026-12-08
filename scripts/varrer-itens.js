@@ -22,10 +22,10 @@
  * essa regra, lendo este arquivo.
  *
  * Uso:
- *   node scripts/varrer-itens.js                  # varre os materiais com itens pendentes
+ *   node scripts/varrer-itens.js                  # varre o escopo D2 inteiro (182 materiais)
  *   node scripts/varrer-itens.js --material DB-0115
  *   node scripts/varrer-itens.js --limite 10
- *   node scripts/varrer-itens.js --todos          # ignora a lista de pendentes e varre o escopo
+ *   node scripts/varrer-itens.js --pendentes      # recorte: só quem está PENDENTE hoje
  */
 
 const fs = require('fs');
@@ -48,6 +48,9 @@ const RE_DANO = /\bdano\b[\s:.]{0,3}(?:[+\-−–]?\d+)?\s*(?:d\s*\d+|1d\d+|\d+d
 const RE_DANO_CURTO = /\bdano\b[\s:.]{0,3}\d+\s*d\s*\d+/i;
 const RE_PROTECAO = /\bprote[çc][ãa]o\b[\s:.]{0,3}\+?\d|\bdefesa\b[\s:.]{0,3}\+?\d/i;
 const RE_PESO = /\bpeso\b[\s:.]{0,3}\d/i;
+// Nome de coluna de tabela de item (`Preço | Dano | Crítico | Peso`): no cabeçalho a palavra vem
+// sozinha, sem valor — por isso a checagem de coluna não pode exigir número.
+const RE_COLUNA = /\b(dano|prote[çc][ãa]o|defesa)\b/i;
 
 /**
  * A caixa de estatística de item quebra em várias linhas na diagramação:
@@ -71,6 +74,68 @@ function linhaDeFicha(linhas, i) {
   if (RE_DANO.test(janela) || RE_DANO_CURTO.test(janela) || RE_PROTECAO.test(janela)) return 'FICHA';
   if (RE_PESO.test(janela)) return 'ITEM_SIMPLES';
   return null;
+}
+
+/**
+ * Entrada de item em prosa de loja/equipamento. A diagramação imprime o nome em destaque, a
+ * descrição corrida e a ficha no fim do parágrafo:
+ *
+ *   `Mapa Planar. Este pedaço de pergaminho rasgado mostra ... Catalisador, T$ 300, 0,5 espaço.`
+ *
+ * A categoria no fim é o que autoriza chamar aquilo de item: é o rótulo que o próprio livro usa.
+ */
+const CATEGORIAS_DE_ITEM =
+  'Equipamento de aventura|Servi[çc]o|Catalisador|Item m[áa]gico|Arma|Armadura|Escudo|Consum[íi]vel|Acess[óo]rio|Componente';
+const RE_CAUDA_ITEM = new RegExp(`(${CATEGORIAS_DE_ITEM})\\s*,\\s*T\\$\\s*([\\d.,]+)(?:\\s*,\\s*([\\d,.]+)\\s*espa[çc]o)?\\s*\\.`, 'gi');
+
+/** Junta as linhas de layout num parágrafo único, desfazendo a hifenização de fim de linha. */
+function achatarLinhas(linhas) {
+  return linhas
+    .join('\n')
+    .replace(/-\s*\n\s*/g, '')
+    .replace(/\s*\n\s*/g, ' ')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+// A primeira frase do parágrafo é o nome do item — mas quando a abertura é de seção, a frase também
+// é curta e terminaria virando item ("Mas Vectora tem um submundo — literalmente. ... Catalisador").
+// Nome de item é substantivo próprio: não começa com conectivo nem estoura seis palavras.
+const CONECTIVOS_INICIAIS =
+  /^(Mas|E|Ou|Além|Porém|Também|Então|Assim|Quando|Se|Como|Este|Esta|Estes|Estas|Esse|Essa|Esses|Essas|Todo|Toda|Todos|Todas|Não|Para|Com|Sem|Depois|Antes|Cada|Outro|Outra|Nem|Ainda)/;
+
+function nomeDeItemValido(nome) {
+  const limpo = String(nome || '').trim();
+  if (limpo.length < 2 || limpo.length > 60) return false;
+  if (/\d/.test(limpo)) return false;
+  if (limpo.split(/\s+/).length > 6) return false;
+  if (CONECTIVOS_INICIAIS.test(limpo)) return false;
+  return true;
+}
+
+/**
+ * Extrai as entradas de loja de um texto já achatado. O nome é a **primeira frase** do trecho que
+ * termina na cauda — exatamente como o livro imprime —, e a descrição é o resto.
+ * @returns {Array<{nome:string, categoria:string, preco:string, espaco:string|null, descricao:string, prova:string}>}
+ */
+function entradasDeLoja(texto) {
+  const marcas = [];
+  RE_CAUDA_ITEM.lastIndex = 0;
+  let m;
+  while ((m = RE_CAUDA_ITEM.exec(texto))) {
+    marcas.push({ inicio: m.index, fim: RE_CAUDA_ITEM.lastIndex, categoria: m[1], preco: m[2], espaco: m[3] || null, prova: m[0] });
+  }
+  const saida = [];
+  let cursor = 0;
+  for (const marca of marcas) {
+    const corpo = texto.slice(cursor, marca.inicio).trim();
+    cursor = marca.fim;
+    if (corpo.length < 3) continue;
+    const nome = corpo.match(/^([A-ZÁÉÍÓÚÂÊÔÃÕÇ][^.]{1,60})\.\s/);
+    if (!nome || !nomeDeItemValido(nome[1])) continue;
+    saida.push({ nome: nome[1].trim(), categoria: marca.categoria, preco: marca.preco, espaco: marca.espaco, descricao: corpo.slice(nome[0].length).trim(), prova: marca.prova });
+  }
+  return saida;
 }
 
 /**
@@ -103,14 +168,34 @@ function classificarPagina(pg) {
     return { pagina: pg.pagina, classe, linhas_de_ficha: deFicha.map((d) => d.linha), prova: deFicha[0].linha };
   }
 
-  // Tabela de preços: três ou mais linhas com valor em TO/T$ (coluna de custo).
-  const comValor = linhas.map((l) => l.trim()).filter((l) => l && RE_VALOR_TO.test(l));
-  if (comValor.length >= 3) {
-    return { pagina: pg.pagina, classe: 'TABELA_PRECOS', valores_em_to: comValor.length, prova: comValor.slice(0, 6).join(' ⏎ ').slice(0, 400) };
+  // Entrada de loja em prosa: `Mapa Planar. Este pergaminho ... Catalisador, T$ 300, 0,5 espaço.`
+  // A categoria do item é o que separa item de valor solto — sem ela, "Recompensa pequena (em
+  // torno de T$3.000)" passaria por item, e não é: é prêmio de aventura.
+  const textoPlano = achatarLinhas(limpas);
+  const entradas = entradasDeLoja(textoPlano);
+  if (entradas.length) {
+    return {
+      pagina: pg.pagina,
+      classe: 'ENTRADA_DE_LOJA',
+      itens: entradas.length,
+      prova: entradas[0].prova + (entradas.length > 1 ? ` (+${entradas.length - 1})` : '')
+    };
   }
 
-  const emProsa = linhas.find((l) => RE_PRECO_VALOR.test(l));
-  if (emProsa) return { pagina: pg.pagina, classe: 'PRECO_EM_PROSA', prova: emProsa.trim().slice(0, 300) };
+  // Tabela de itens: cabeçalho de coluna com `Preço` e `Dano`/`Proteção` na mesma página. Aqui o
+  // item existe e o defeito é do extrator de tabela.
+  const temPrecoNoCabecalho = limpas.some((l, i) => /\bpre[çc]o\b/i.test(l) && i < 60);
+  const temAtributoNoCabecalho = limpas.some((l, i) => i < 60 && RE_COLUNA.test(l));
+  const comValor = limpas.filter((l) => l && RE_VALOR_TO.test(l));
+  if (temPrecoNoCabecalho && temAtributoNoCabecalho && comValor.length >= 3) {
+    return { pagina: pg.pagina, classe: 'TABELA_DE_ARMAS', valores_em_to: comValor.length, prova: comValor.slice(0, 6).join(' ⏎ ').slice(0, 400) };
+  }
+
+  // Valores em TO sem nome nem categoria: prêmio, tesouro, taxa. Não é item.
+  if (comValor.length >= 3) return { pagina: pg.pagina, classe: 'VALORES_SOLTOS', prova: comValor.slice(0, 6).join(' ⏎ ').slice(0, 400) };
+
+  const emProsa = limpas.find((l) => RE_PRECO_VALOR.test(l));
+  if (emProsa) return { pagina: pg.pagina, classe: 'PRECO_EM_PROSA', prova: emProsa.slice(0, 300) };
 
   return null;
 }
@@ -121,8 +206,8 @@ function varrerMaterial(materialId) {
   const achados = [];
   for (const pg of paginas) {
     const ev = classificarPagina(pg);
-    // PRECO_EM_PROSA não é item: fica fora dos achados e vira `sem_item` quando nada mais aparece.
-    if (ev && ev.classe !== 'PRECO_EM_PROSA') achados.push(ev);
+    // Preço em prosa e valor solto (prêmio, tesouro, taxa) não são item: ficam fora dos achados.
+    if (ev && ev.classe !== 'PRECO_EM_PROSA' && ev.classe !== 'VALORES_SOLTOS') achados.push(ev);
   }
   const classes = {};
   for (const a of achados) classes[a.classe] = (classes[a.classe] || 0) + 1;
@@ -138,8 +223,20 @@ function varrerMaterial(materialId) {
   };
 }
 
-function materiaisPendentes() {
+/**
+ * Materiais do escopo D2 (tudo menos `FORA_DE_ESCOPO`). A varredura cobre o escopo inteiro, não só
+ * os pendentes: o relatório é a prova de ausência de cada material, e um relatório que só lista
+ * quem estava pendente hoje apaga a prova de quem foi declarado ausente ontem.
+ */
+function materiaisDoEscopo() {
   if (!fs.existsSync(VEREDITOS_PATH)) throw new Error('catalogo/vereditos.json ausente: rode `npm run vereditos` primeiro.');
+  const dados = JSON.parse(fs.readFileSync(VEREDITOS_PATH, 'utf8'));
+  const lista = Array.isArray(dados.materiais) ? dados.materiais : dados.linhas || [];
+  return lista.filter((m) => m?.tipos?.itens?.veredito !== 'FORA_DE_ESCOPO').map((m) => m.id);
+}
+
+/** Só os pendentes — recorte de diagnóstico, não gera relatório utilizável por `vereditos.js`. */
+function materiaisPendentes() {
   const dados = JSON.parse(fs.readFileSync(VEREDITOS_PATH, 'utf8'));
   const lista = Array.isArray(dados.materiais) ? dados.materiais : dados.linhas || [];
   return lista.filter((m) => m?.tipos?.itens?.veredito === 'PENDENTE').map((m) => m.id);
@@ -155,7 +252,8 @@ function relatorioMarkdown(resultado) {
   l.push('| --- | ---: | --- |');
   l.push(`| FICHA | ${resultado.totais.FICHA || 0} | preço + dano/proteção: caixa de estatística de item |`);
   l.push(`| ITEM_SIMPLES | ${resultado.totais.ITEM_SIMPLES || 0} | preço + peso, sem combate: equipamento/consumível |`);
-  l.push(`| TABELA_PRECOS | ${resultado.totais.TABELA_PRECOS || 0} | três ou mais valores em TO/T$ na página |`);
+  l.push(`| ENTRADA_DE_LOJA | ${resultado.totais.ENTRADA_DE_LOJA || 0} | item em prosa com categoria e preço (\`Catalisador, T$ 300\`) |`);
+  l.push(`| TABELA_DE_ARMAS | ${resultado.totais.TABELA_DE_ARMAS || 0} | cabeçalho com Preço + Dano/Proteção e três valores: tabela de itens |`);
   l.push('');
   const comItem = resultado.materiais.filter((m) => m.conclusao === 'TEM_ITEM');
   if (comItem.length) {
@@ -183,20 +281,14 @@ function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--material' && argv[i + 1]) o.material = argv[++i];
     else if (argv[i] === '--limite' && argv[i + 1]) o.limite = Number(argv[++i]);
-    else if (argv[i] === '--todos') o.todos = true;
+    else if (argv[i] === '--pendentes') o.pendentes = true;
   }
   return o;
 }
 
 function main() {
   const opcoes = parseArgs(process.argv.slice(2));
-  let alvos = opcoes.todos
-    ? (() => {
-        const dados = JSON.parse(fs.readFileSync(VEREDITOS_PATH, 'utf8'));
-        const lista = Array.isArray(dados.materiais) ? dados.materiais : dados.linhas || [];
-        return lista.filter((m) => m?.tipos?.itens?.veredito !== 'FORA_DE_ESCOPO').map((m) => m.id);
-      })()
-    : materiaisPendentes();
+  let alvos = opcoes.pendentes ? materiaisPendentes() : materiaisDoEscopo();
   if (opcoes.material) alvos = alvos.filter((id) => id === opcoes.material);
   if (opcoes.limite) alvos = alvos.slice(0, opcoes.limite);
   if (!alvos.length) {
@@ -233,4 +325,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { classificarPagina, varrerMaterial, linhaDeFicha };
+module.exports = { classificarPagina, varrerMaterial, linhaDeFicha, entradasDeLoja, achatarLinhas, nomeDeItemValido };

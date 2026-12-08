@@ -1,11 +1,11 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **126** · ainda com pendência: **56**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **137** · ainda com pendência: **45**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 73 | 74 | 4 | 31 |
-| Itens | 24 | 128 | 4 | 26 |
+| Itens | 25 | 143 | 4 | 10 |
 | Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 41 | 127 | 4 | 10 |
 | Macros | 15 | 163 | 4 | 0 |
@@ -23,20 +23,20 @@ trabalho, não uma estimativa.
 | `DB-0157` | Dragão Brasil | 157 | 1 | atores | atores: 2p |
 | `DB-0169` | Dragão Brasil | 169 | 1 | atores | atores: 4p |
 | `DB-0173` | Dragão Brasil | 173 | 1 | atores | atores: 4p |
-| `DB-0174` | Dragão Brasil | 174 | 2 | atores, itens | atores: 7p · itens: 6p |
-| `DB-0178` | Dragão Brasil | 178 | 2 | atores, itens | atores: 3p · itens: 4p |
+| `DB-0174` | Dragão Brasil | 174 | 1 | atores | atores: 7p |
+| `DB-0178` | Dragão Brasil | 178 | 1 | atores | atores: 3p |
 | `DB-0179` | Dragão Brasil | 179 | 1 | atores | atores: 7p |
 | `DB-0180` | Dragão Brasil | 180 | 1 | atores | atores: 7p |
 | `DB-0183` | Dragão Brasil | 183 | 2 | atores, itens | atores: 7p · itens: 6p |
 | `DB-0184` | Dragão Brasil | 184 | 2 | atores, itens | atores: 4p · itens: 3p |
 | `DB-0185` | Dragão Brasil | 185 | 1 | atores | atores: 3p |
 | `DB-0187` | Dragão Brasil | 187 | 1 | atores | atores: 4p |
-| `DB-0188` | Dragão Brasil | 188 | 2 | atores, itens | atores: 5p · itens: 5p |
+| `DB-0188` | Dragão Brasil | 188 | 1 | atores | atores: 5p |
 | `DB-0191` | Dragão Brasil | 191 | 1 | atores | atores: 1p |
 | `DB-0196` | Dragão Brasil | 196 | 1 | atores | atores: 4p |
 | `DB-0198` | Dragão Brasil | 198 | 1 | atores | atores: 7p |
 | `DB-0199` | Dragão Brasil | 199 | 1 | atores | atores: 7p |
-| `DB-0200` | Dragão Brasil | 200 | 2 | atores, itens | atores: 3p · itens: 1p |
+| `DB-0200` | Dragão Brasil | 200 | 1 | atores | atores: 3p |
 | `DB-0202` | Dragão Brasil | 202 | 1 | atores | atores: 1p |
 | `DB-0204` | Dragão Brasil | 204 | 1 | atores | atores: 2p |
 | `DB-0205` | Dragão Brasil | 205 | 1 | atores | atores: 8p |
@@ -54,22 +54,11 @@ trabalho, não uma estimativa.
 | `DB-0225` | Dragão Brasil | 225 | 2 | atores, tabelas | atores: 3p · tabelas: 9p |
 | `DB-0226` | Dragão Brasil | 226 | 1 | tabelas | tabelas: 2p |
 | `DB-0227` | Dragão Brasil | 227 | 1 | itens | itens: 3p |
-| `RT20-001` | Revista Tormenta 20 | 1 | 1 | itens | itens: 2p |
-| `RT20-005` | Revista Tormenta 20 | 5 | 1 | itens | itens: 3p |
-| `RT20-011` | Revista Tormenta 20 | 11 | 1 | itens | itens: 1p |
-| `RT20-013` | Revista Tormenta 20 | 13 | 1 | itens | itens: 5p |
-| `RT20-016` | Revista Tormenta 20 | 16 | 1 | itens | itens: 2p |
-| `RT20-018` | Revista Tormenta 20 | 18 | 1 | itens | itens: 2p |
-| `PUB-A-LIBERTACAO-DE-VALKARIA` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 7p |
-| `PUB-ATLAS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 12p |
 | `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 2 | itens, tabelas | itens: 17p · tabelas: 11p |
 | `PUB-DEUSES-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 25p |
-| `PUB-DUELO-DE-DRAGOES` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 40p |
-| `PUB-FAQ-123` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 9p |
-| `PUB-FIM-DOS-TEMPOS-2` | Tormenta 20 — Livros & Aventuras | — | 2 | itens, tabelas | itens: 18p · tabelas: 22p |
+| `PUB-FIM-DOS-TEMPOS-2` | Tormenta 20 — Livros & Aventuras | — | 1 | tabelas | tabelas: 22p |
 | `PUB-FULLGOR-DOS-DEUSES` | Tormenta 20 — Livros & Aventuras | — | 1 | tabelas | tabelas: 10p |
 | `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 39p |
 | `PUB-GUIA-DE-NPCS` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 12p |
 | `PUB-HEROIS-DE-ARTON` | Tormenta 20 — Livros & Aventuras | — | 1 | tabelas | tabelas: 31p |
 | `PUB-SO-AVENTURAS-T20` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 14p |
-| `PUB-UMA-VISITA-A-VECTORA` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 11p |
