@@ -331,3 +331,45 @@ documento. Corrigido: o namespace agora sai do `type` declarado no `module.json`
 
 **173/182 completos** · atores 0 pendentes · **itens 6** · tabelas 3.
 Suíte **170/170** (2 testes novos do versalete) · `test:packs` 4/4 · `audit` **261**.
+
+## 13. Itens das Caçadoras: a tabela de verdade e o filtro que apagava célula
+
+O pendente mais promissor dos 6 era **SO-Aventuras p. 142**: o log afirmava tabela
+`Item | Preço | Espaços` com 6 itens, e a extração de layout só devolvia prosa e uma pilha de
+preços soltos. A geometria do PyMuPDF mostrou por quê: **não é prosa com preço perdido — é
+tabela**, e cada linha chega num único bloco (`Veste de teia de aranha\nT$3.000\n2`).
+
+Duas causas independentes, cada uma de uma linha de código:
+
+1. **`scripts/extract-layout.py` filtrava número por LINHA.** O filtro existia para descartar o
+   número de página solto (`140`), mas `t.isdigit() and len(t) <= 4` apagava também a célula da
+   coluna Espaços — `2`, `1`, `1`. Resultado: a tabela parecia não ter a terceira coluna, e o
+   item entraria com **zero espaço** (invenção silenciosa). Agora o filtro é por **BLOCO**: só
+   cai o bloco cujo conteúdo inteiro é um número curto.
+2. **Não havia extrator para essa forma.** `extrair-itens-prosa.js` conhecia três: catálogo
+   mágico, ficha em linha e caixa de arma. Entrou a quarta — **tabela com cabeçalho**
+   (`itensDeTabelaCabecalho`): reconhece as três linhas de cabeçalho (`Item`/`Preço`/`Espaços`) e
+   pareia nome → `T$ n` → espaços na ordem de leitura, usando a seção da tabela (Armadura,
+   Vestuário, Ferramentas, Alquímicos - Preparados, Outros) como categoria impressa.
+
+**Duas regras de honestidade** no pareamento: linha sem a célula de Espaços **não entra** (a
+coluna existe; 0 espaço seria invenção) e preço sem nome acima não vira item. `—` na coluna de
+Espaços é **zero impresso**, não célula ausente: entra como 0 e a prova guarda o travessão.
+
+**Descrição:** a prosa de abertura de cada item está na mesma página; o pareamento é por tokens
+do rótulo (`Fígado de Lagarto` casa `Fígado de Lagarto-Trovão` por prefixo, ignorando
+preposições). Sete itens, todos com descrição verbatim — inclusive a Veste, cuja prosa imprime
+`Defesa +4` e `penalidade 0` no texto (a tabela não imprime ficha de armadura, então o item entra
+como `equipamento` e a regra fica na descrição, sem campo inventado).
+
+**Terceiro bug, de legado:** `extrair-itens-prosa.js --material` **substituía** o relatório
+global em vez de recortar — o run do Hoopak deixou `catalogo/itens-prosa.json` com **1 material**
+em vez de 11. Agora `--material` mescla (atualiza a entrada e preserva o resto), e o arquivo foi
+regenerado inteiro: **232 itens em 11 materiais**.
+
+### Placar
+
+**174/182 completos** · atores 0 pendentes · **itens 5** · tabelas 3.
+Suíte **177/177** (6 testes novos da tabela) · `test:packs` 4/4 · `audit` **261** (sem erro novo)
+· `validate:conformance` acusa **164 falhas de legado** em ~33 atores de packs *Ameaças* em
+formato pré-canônico (falham os 5 marcadores, não só a citação) — próxima frente de correção.

@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T19:15:58.599Z",
+ "gerado_em": "2026-12-08T19:36:09.328Z",
  "resumo": {
   "materiais": 182,
-  "completos": 173,
-  "pendentes": 9,
+  "completos": 174,
+  "pendentes": 8,
   "porTipo": {
    "atores": {
     "CRIADO": 104,
@@ -12,10 +12,10 @@
     "PENDENTE": 0
    },
    "itens": {
-    "CRIADO": 29,
+    "CRIADO": 30,
     "AUSENTE_NA_FONTE": 143,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 6
+    "PENDENTE": 5
    },
    "diarios": {
     "CRIADO": 115,
@@ -5748,8 +5748,8 @@
      "prova": "4 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "14 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5764,7 +5764,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS",

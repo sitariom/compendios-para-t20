@@ -1,11 +1,11 @@
 # Vereditos por tipo — acervo T20
 
-Materiais no escopo: **182** · com os cinco tipos resolvidos: **173** · ainda com pendência: **9**
+Materiais no escopo: **182** · com os cinco tipos resolvidos: **174** · ainda com pendência: **8**
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 104 | 74 | 4 | 0 |
-| Itens | 29 | 143 | 4 | 6 |
+| Itens | 30 | 143 | 4 | 5 |
 | Diários | 115 | 63 | 4 | 0 |
 | Tabelas | 48 | 127 | 4 | 3 |
 | Macros | 15 | 163 | 4 | 0 |
@@ -25,4 +25,3 @@ trabalho, não uma estimativa.
 | `PUB-CORACAO-DE-RUBI` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 17p |
 | `PUB-GUERRA-ARTONIANA` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 39p |
 | `PUB-GUIA-DE-NPCS` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 12p |
-| `PUB-SO-AVENTURAS-T20` | Tormenta 20 — Livros & Aventuras | — | 1 | itens | itens: 14p |

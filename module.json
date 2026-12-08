@@ -1923,6 +1923,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-so-av-equipamentos",
+      "label": "Equipamentos (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-so-av-tabelas",
       "label": "Tabelas (PUB-SO-AVENTURAS-T20)",
       "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-tabelas",
@@ -3722,7 +3729,8 @@
           "packs": [
             "pub-so-av-diarios",
             "pub-so-av-tabelas",
-            "pub-so-av-ameacas"
+            "pub-so-av-ameacas",
+            "pub-so-av-equipamentos"
           ]
         },
         {

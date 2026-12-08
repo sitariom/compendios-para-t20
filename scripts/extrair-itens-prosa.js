@@ -182,6 +182,122 @@ function itensDeCaixaDeArma(materialId) {
   return itens;
 }
 
+/**
+ * Tabela de mercadoria com cabeçalho (SO-Aventuras p. 142, "Itens das Caçadoras"). A diagramação
+ * imprime as três colunas em linhas do mesmo bloco:
+ *
+ *   `Item` / `Preço` / `Espaços`            ← cabeçalho
+ *   `Armadura`                              ← seção: é a categoria impressa do item
+ *   `Veste de teia de aranha` / `T$3.000` / `2`
+ *
+ * A ordem de leitura é o que permite parear sem adivinhar: nome, preço e espaços são linhas
+ * consecutivas. Duas regras de honestidade: (1) sem a célula de `Espaços` a linha NÃO entra — 0
+ * espaço seria invenção, e a coluna existe; (2) sem a linha de nome o preço não vira item.
+ */
+const RE_CABECALHO_TABELA = [/^Item$/, /^Pre[çc]o$/i, /^Espa[çc]os$/i];
+const RE_PRECO_CELULA = /^T\$\s*([\d.,]+)$/;
+const RE_ESPACOS_CELULA = /^(?:—|–|-|\d+(?:[.,]\d+)?)$/;
+// Lead-in de prosa (`Bálsamo da Drogadora. Um pote de cerâmica`): o nome em destaque abre o
+// parágrafo e o ponto encerra o rótulo. Só a descrição é aproveitada; nome e preço vêm da tabela.
+const RE_LEADIN_PROSA = /^([A-ZÀ-Ú][A-Za-zÀ-ú0-9'’\- ]{2,45}?)\.\s+(.+)$/;
+const PARADAS_PROSA = /^(?:Tabela\s|Item$|Pre[çc]o$|Espa[çc]os$|Aventura\s|Cena\s|Cap[íi]tulo\s)/;
+const PALAVRAS_VAZIAS = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'a', 'o', 'as', 'os']);
+
+function tokensDoNome(texto) {
+  return String(texto)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter((t) => t && !PALAVRAS_VAZIAS.has(t));
+}
+
+/** Trechos de prosa com rótulo em destaque, na ordem da página. */
+function prosasComRotulo(linhas) {
+  const trechos = [];
+  for (let i = 0; i < linhas.length; i++) {
+    const m = RE_LEADIN_PROSA.exec(linhas[i]);
+    if (!m) continue;
+    let fim = i + 1;
+    while (fim < linhas.length && !RE_LEADIN_PROSA.test(linhas[fim]) && !PARADAS_PROSA.test(linhas[fim])) fim++;
+    const texto = [m[2], ...linhas.slice(i + 1, fim)].join(' ').replace(/\s+/g, ' ').trim();
+    trechos.push({ rotulo: m[1].trim(), texto });
+    i = fim - 1;
+  }
+  return trechos;
+}
+
+/** Descrição verbatim do item: o trecho cujo rótulo começa pelos mesmos tokens do nome. */
+function descricaoDoTrecho(nome, trechos) {
+  const alvo = tokensDoNome(nome);
+  if (!alvo.length) return '';
+  for (const trecho of trechos) {
+    const rotulo = tokensDoNome(trecho.rotulo);
+    if (alvo.every((token, k) => rotulo[k] === token)) return trecho.texto.slice(0, 800);
+  }
+  return '';
+}
+
+/** Parser puro de uma página: recebe as linhas já limpas e devolve os itens da tabela. */
+function itensDaTabela(linhas, pagina) {
+  const itens = [];
+  {
+    for (let i = 0; i < linhas.length - 2; i++) {
+      if (!RE_CABECALHO_TABELA[0].test(linhas[i])) continue;
+      if (!RE_CABECALHO_TABELA[1].test(linhas[i + 1]) || !RE_CABECALHO_TABELA[2].test(linhas[i + 2])) continue;
+      const trechos = prosasComRotulo(linhas);
+      let categoria = '';
+      let pendentes = [];
+      for (let j = i + 3; j < linhas.length; j++) {
+        const preco = RE_PRECO_CELULA.exec(linhas[j]);
+        if (!preco) {
+          pendentes.push(linhas[j]);
+          continue;
+        }
+        const nome = pendentes.pop();
+        // Cabeçalho de seção (Armadura, Vestuário, Ferramentas...) persiste para as linhas
+        // seguintes da mesma seção: só troca quando uma nova sobe acima do nome.
+        if (pendentes.length) categoria = pendentes[pendentes.length - 1];
+        const espacos = RE_ESPACOS_CELULA.exec(linhas[j + 1] || '');
+        pendentes = [];
+        if (!nome || !espacos) continue;
+        // `—` na coluna de Espaços é zero IMPRESSO (item que não ocupa espaço), não célula
+        // ausente: entra como 0 e a prova guarda o travessão como a fonte o imprimiu.
+        const celulaEspacos = /^[—–-]$/.test(espacos[0]) ? '0' : espacos[0];
+        const item = normalizar(
+          {
+            nome,
+            categoria,
+            preco: preco[1],
+            preco_texto: preco[1],
+            espaco: celulaEspacos,
+            descricao: descricaoDoTrecho(nome, trechos),
+            prova: `${nome} · ${preco[0]} · ${espacos[0]}`
+          },
+          pagina
+        );
+        item.forma = 'tabela_cabecalho';
+        itens.push(item);
+        j += 1; // a célula de espaços já foi consumida
+      }
+    }
+  }
+  return itens;
+}
+
+function itensDeTabelaCabecalho(materialId) {
+  const paginas = lerExtracao(materialId) || [];
+  const itens = [];
+  for (const pg of paginas) {
+    const linhas = String(pg.texto || '')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    itens.push(...itensDaTabela(linhas, pg.pagina));
+  }
+  return itens;
+}
+
 function itensDeCatalogoMagico(materialId) {
   const paginas = lerExtracao(materialId) || [];
   const itens = [];
@@ -233,7 +349,12 @@ function itensDeProsa(materialId) {
   }
   // Catálogo de item mágico (`Acessório maior, preço T$ 37.000.`) e ficha de arma em uma linha:
   // mesma lista, formas diferentes.
-  for (const item of [...itensDeCatalogoMagico(materialId), ...itensDeFichaEmLinha(materialId), ...itensDeCaixaDeArma(materialId)]) {
+  for (const item of [
+    ...itensDeCatalogoMagico(materialId),
+    ...itensDeFichaEmLinha(materialId),
+    ...itensDeCaixaDeArma(materialId),
+    ...itensDeTabelaCabecalho(materialId)
+  ]) {
     const chave = item.nome.toLowerCase();
     if (vistos.has(chave)) continue;
     vistos.add(chave);
@@ -271,6 +392,16 @@ function relatorioMarkdown(resultado) {
   return l.join('\n');
 }
 
+/** Relatório já gravado — base do recorte por material. */
+function lerRelatorioAnterior() {
+  try {
+    const dados = JSON.parse(fs.readFileSync(SAIDA_JSON, 'utf8'));
+    return Array.isArray(dados.materiais) ? dados.materiais : [];
+  } catch {
+    return [];
+  }
+}
+
 function parseArgs(argv) {
   const o = { todos: false };
   for (let i = 0; i < argv.length; i++) {
@@ -282,6 +413,7 @@ function parseArgs(argv) {
 
 function main() {
   const opcoes = parseArgs(process.argv.slice(2));
+  const recorte = Boolean(opcoes.material);
   let alvos = opcoes.pendentes ? materiaisComEntradaDeLoja() : materiaisDoEscopo();
   if (opcoes.material) alvos = [opcoes.material];
   if (!alvos.length) {
@@ -289,18 +421,26 @@ function main() {
     return;
   }
 
-  const materiais = [];
+  // `--material` é RECORTE, não substituição: ele atualiza a entrada daquele material e preserva
+  // o resto do relatório. Sem isso, um run de conferência apagava o levantamento inteiro (foi o
+  // que aconteceu com o arquivo antes de 8/dez: sobrou um material só).
+  const anteriores = recorte ? lerRelatorioAnterior() : [];
+  const porMaterial = new Map(anteriores.map((m) => [m.material_id, m]));
   for (const id of alvos) {
     const r = itensDeProsa(id);
     if (!r.itens.length) {
-      if (opcoes.material) console.log(`${id}: nenhum item em prosa`);
+      if (recorte) {
+        console.log(`${id}: nenhum item em prosa`);
+        porMaterial.delete(id);
+      }
       continue;
     }
-    materiais.push(r);
+    porMaterial.set(id, r);
     console.log(`${id}: ${r.itens.length} item(ns) — ${r.itens.map((i) => i.nome).slice(0, 4).join(', ')}${r.itens.length > 4 ? ', …' : ''}`);
   }
 
-  const totais = { itens: materiais.reduce((s, m) => s + m.itens.length, 0) };
+  const materiais = [...porMaterial.values()].sort((a, b) => a.material_id.localeCompare(b.material_id));
+  const totais = { itens: materiais.reduce((s, m) => s + m.itens.length, 0), materiais: materiais.length };
   const resultado = { gerado_em: new Date().toISOString(), totais, materiais };
   fs.writeFileSync(SAIDA_JSON, JSON.stringify(resultado, null, 2) + '\n', 'utf8');
   fs.writeFileSync(SAIDA_MD, relatorioMarkdown(resultado) + '\n', 'utf8');
@@ -317,4 +457,13 @@ if (require.main === module) {
   }
 }
 
-module.exports = { itensDeProsa, itensDeFichaEmLinha, itensDeCatalogoMagico, itensDeCaixaDeArma, desversalete, normalizar };
+module.exports = {
+  itensDeProsa,
+  itensDeFichaEmLinha,
+  itensDeCatalogoMagico,
+  itensDeCaixaDeArma,
+  itensDeTabelaCabecalho,
+  itensDaTabela,
+  desversalete,
+  normalizar
+};

@@ -43,9 +43,8 @@ def _limpar(texto):
         t = " ".join(linha.split())
         if not t:
             continue
-        # Número de página solto / marca d'água de compra do PDF.
-        if t.isdigit() and len(t) <= 4:
-            continue
+        # Número de página solto NÃO é filtrado aqui: em bloco de tabela a célula `2` da coluna
+        # Espaços é conteúdo. O filtro é aplicado por BLOCO, em `_blocos_pagina`.
         if "@" in t:
             continue
         # Placeholder de imagem do PyMuPDF não é texto do livro.
@@ -62,6 +61,11 @@ def _blocos_pagina(page):
         x0, y0, x1, y1, texto = b[0], b[1], b[2], b[3], b[4]
         linhas = _limpar(texto)
         if not linhas:
+            continue
+        # Número de página solto: o bloco INTEIRO é um número curto (`140`). Filtrar por linha
+        # apagava célula numérica de tabela — a coluna Espaços de "Itens das Caçadoras" perdia
+        # 2/1/1 e o item entrava com zero espaço.
+        if len(linhas) == 1 and linhas[0].isdigit() and len(linhas[0]) <= 4:
             continue
         atravessa = x0 < mid - MARGEM_MEIO and x1 > mid + MARGEM_MEIO
         coluna = -1 if atravessa else (0 if x1 <= mid + MARGEM_MEIO else 1)
