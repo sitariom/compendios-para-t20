@@ -1,0 +1,30 @@
+{
+  "material": "DB-0201",
+  "nota": "Legião de Tauron na aventura de DB #201 (p. 70-73). Falas e reportes autorais; a descrição repete só o que a ficha impressa traz.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Recruta Legionário",
+      "fala": "Taxa de dez tibares. Armas no chão. Documento vale uma estada. Ofender a Legião custa mais caro.",
+      "reporte": "Jovem, chifres ainda claros, lança e escudo de couro batido. Sozinho é quase nada: nove pontos de vida. O problema é o sino. Um deles corre para tocar, e a cada 1d4+1 turnos chega outro. E tem o detalhe que salva vidas: perto de queda de três metros ou mais, o recruta fica abalado. Quem luta em terreno alto luta contra minotauros com medo.",
+      "descricao": "Humanoide (minotauro) Médio, ND ½, Defesa 15 e 9 pontos de vida. Lança +7 (1d6+3) e chifres +7 (1d6+3). Medo de Altura: adjacente a uma queda de 3m ou mais, fica abalado. Equipamento: couro batido, escudo leve, lança.",
+      "fonte": "Dragão Brasil #201, p. 73."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Decúria de Recrutas",
+      "fala": "Dez contra um não é covardia. É formação.",
+      "reporte": "Dez recrutas contados como uma criatura Grande, e é assim que se deve enfrentá-los: como unidade, não como pessoas. O ataque em bando deles acerta com +14 e, se exceder a Defesa por 10 ou mais, causa o dobro. Mesmo errando, ainda machuca. Continua valendo o medo de altura, o que é a única boa notícia do relatório.",
+      "descricao": "Humanoide (minotauro) Grande, ND 2, Defesa 22 e 25 pontos de vida. [Bando] Lanças +14 (1d6+3) e chifres +14 (1d6+3). Medo de Altura: adjacente a uma queda de 3m ou mais, fica abalada. Equipamento: couro batido, escudo leve, lança.",
+      "fonte": "Dragão Brasil #201, p. 73."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Magnus de Tauron",
+      "fala": "Eu, Magnus de Tauron, centurião imperial, ordeno que se entreguem! Ou que o Deus da Força tenha pena de vocês.",
+      "reporte": "Diferente dos jovens de chifre claro: mais alto, chifres negros, rosto cruzado de cicatrizes e loriga segmentada já sem brilho. Machado de guerra no ombro. Ele não quer matar, quer prender, e por isso bate com a lateral da arma, sofrendo −5 em todos os ataques. Não confunda isso com bondade: é logística. Ele precisa de você vivo na masmorra.",
+      "descricao": "Humanoide (minotauro) Médio, ND 4, Defesa 26 e 130 pontos de vida. Machado de guerra +16 (3d6+6, x3) e chifres +16. Centurião imperial da Legião de Tauron; seus ataques são não-letais (−5) porque o objetivo é desacordar e aprisionar, não matar.",
+      "fonte": "Dragão Brasil #201, p. 70 e 74."
+    }
+  ]
+}

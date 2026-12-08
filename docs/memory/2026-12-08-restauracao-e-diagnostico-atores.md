@@ -618,3 +618,29 @@ de Dor). Conformance: **320 → 285**; DB-0157 **35 → 0**.
 atributos no recorte —, então não existe como ator. Fica para a rodada que atacar o recorte de
 "ficha que continua no pé da coluna" (o mesmo caso do Vermax em DB-0207 e do Sargento, que está sem
 `ataquescac` porque o `Corpo a Corpo` ficou no bloco de cima).
+
+---
+
+## 20. DB-0201: cinco cascas de dragão viram sete atores de verdade
+
+O pack `db-0201-ameacas` tinha **cinco documentos**, e nenhum era conteúdo: os nomes eram a linha
+de tipo (`Monstro (dragão) Médio`, `Pequeno`, `Minúsculo`, `Grande`, `Enorme`), com PV e Defesa de
+outras fichas. O material estava marcado **CRIADO** com lixo dentro — o mesmo padrão de DB-0207.
+
+1. As cinco cascas foram removidas com `remover-documentos.js` (IDs explícitos).
+2. `rodar-atores --material DB-0201 --apply` criou **7 atores reais**: Banguela, Dragonite, Haku
+   (recusado: falta PV), Lockheed, Spyro, Recruta Legionário, Decúria de Recrutas e Magnus de Tauron
+   — 7 aceitos, 2 recusados pelo parser (Haku sem PV e Ozai sem atributos).
+3. Biografias em **dois lotes**: `lote7` (Banguela, Dragonite, Lockheed, Spyro — os dragões do
+   artigo) e `lote8` (os três minotauros da Legião de Tauron, da aventura).
+
+O que a ficha impressa ensinou: Banguela **rola dois dados e escolhe o melhor enquanto voa**;
+Dragonite tem `Multiescama` (dano pela metade com PV cheio) e ganha **ação padrão extra** se agir
+primeiro; Lockheed é **Minúsculo com 280 PV** e o sopro causa **dano dobrado contra bandos e
+enxames**; Spyro troca a mordida por uma **cabeçada que atordoa**. Nada disso caberia numa
+descrição genérica de "dragão" — e é por isso que a descrição do verbete repete a ficha.
+
+Conformance: **285 → 260**; DB-0201 **25 → 0**.
+
+**Dívida:** Haku (Espírito Grande, ND 9) e Ozai (ND 20) continuam fora do catálogo porque o recorte
+não fecha o bloco deles — Haku sem `Pontos de Vida` na caixa e Ozai sem a linha de atributos.

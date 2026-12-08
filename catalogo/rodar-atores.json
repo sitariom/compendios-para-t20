@@ -1,21 +1,32 @@
 {
-  "gerado_em": "2026-12-08T21:58:03.238Z",
+  "gerado_em": "2026-12-08T22:24:43.803Z",
   "aplicado": true,
   "totais": {
     "materiais": 1,
-    "fichas": 17,
-    "aceitas": 17,
-    "criadas": 2
+    "fichas": 9,
+    "aceitas": 7,
+    "criadas": 7
   },
   "materiais": [
     {
-      "material_id": "DB-0207",
-      "pack": "db-0207-ameacas",
-      "fichas": 17,
-      "completas": 17,
-      "aceitas": 17,
-      "criadas": 2,
-      "rejeitadas": []
+      "material_id": "DB-0201",
+      "pack": "db-0201-ameacas",
+      "fichas": 9,
+      "completas": 7,
+      "aceitas": 7,
+      "criadas": 7,
+      "rejeitadas": [
+        {
+          "pagina": 38,
+          "nome": "Haku",
+          "motivo": "parser canônico não fechou o bloco"
+        },
+        {
+          "pagina": 94,
+          "nome": "Ozai, o Senhor do Fogo",
+          "motivo": "parser canônico não fechou o bloco"
+        }
+      ]
     }
   ]
 }

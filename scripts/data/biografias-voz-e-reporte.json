@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-08T21:29:57.220Z",
-  "total": 554,
+  "total": 561,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -4689,6 +4689,55 @@
       "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
       "citacao": "A companhia segue o mais forte. Eu sou o mais forte. Portanto, andem.",
       "reporte": "Gigante de pedra liderando companhia: pense no que isso diz do bando. Um líder equivalente a arma de cerco, com 156 pontos de vida, machado de guerra e rocha arremessada a alcance médio. Comandar dá +1 em perícia para os aliados até o fim da cena; Durão corta um dano pela metade. E quando ele gira o machado, um ataque só acerta todo mundo em volta. Não cerque o capitão."
+    },
+    {
+      "id": "hQhoVj33xUkn3ZZv",
+      "nome": "Banguela",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "KRRRSSH... *não há rugido: há o silêncio de asas que você não viu chegar*",
+      "reporte": "Preto como a noite, olhos felinos, e o corpo se ajusta para voar melhor do que qualquer coisa que eu já vi. Enquanto está no ar, rola dois dados e escolhe o melhor, em ataque e em resistência. Não tente acertá-lo no céu. O sopro é eletricidade em linha, e cada dado no máximo soma outro. O que me assusta não é a força: é que se acreditava que a espécie estava extinta."
+    },
+    {
+      "id": "j73vRdKf2emFgHXa",
+      "nome": "Dragonite",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "WROOOOON! *e o som atravessa a costa inteira antes de ele pousar*",
+      "reporte": "Benevolente até você provocar. Já houve relato de dragonite resgatando afogado e guiando náufrago para a praia; também já houve ilha arrasada por um deles em fúria. Dá a volta ao mundo em dezesseis horas e, se for o primeiro a agir, ganha uma ação padrão extra. Com todos os pontos de vida, todo dano contra ele cai pela metade. Não é um dragão que se desgasta: é um dragão que se vence de uma vez ou não se vence."
+    },
+    {
+      "id": "3u8txeEXbtGmvACz",
+      "nome": "Lockheed",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "Sim.",
+      "reporte": "Pequeno, roxo, e do tamanho de um gato. Engana. Entende todos os idiomas e, uma vez por cena, diz uma palavra, e foi assim que respondi à pergunta errada. É predador natural dos devoradores da Ninhada: o sopro dele causa dano dobrado contra bandos e enxames. Num mundo que mede ameaça por tamanho, ele é a exceção que morde. Não é familiar de estimação: é veterano de guerra com cara de filhote."
+    },
+    {
+      "id": "UHSGwl7kbXwB5JIM",
+      "nome": "Spyro",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "Hehe! *o som curto e presunçoso de quem já sabe que vai dar certo*",
+      "reporte": "Roxo, pequeno e muito mais forte do que o tamanho sugere. Trata dragões como sociedade cooperativa, não como reino de tiranos, e é exatamente isso que o mete em encrenca em Arton. A cabeçada é a surpresa: na investida, troca a mordida por 4d6+14 de impacto e atordoa por 1d4 rodadas. Um garoto de meio metro que atordoa um gigante é o tipo de coisa que aparece em relatório e ninguém acredita."
+    },
+    {
+      "id": "iJXK5XUAgfIGzZAr",
+      "nome": "Recruta Legionário",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "Taxa de dez tibares. Armas no chão. Documento vale uma estada. Ofender a Legião custa mais caro.",
+      "reporte": "Jovem, chifres ainda claros, lança e escudo de couro batido. Sozinho é quase nada: nove pontos de vida. O problema é o sino. Um deles corre para tocar, e a cada 1d4+1 turnos chega outro. E tem o detalhe que salva vidas: perto de queda de três metros ou mais, o recruta fica abalado. Quem luta em terreno alto luta contra minotauros com medo."
+    },
+    {
+      "id": "ZrE20Ii5fKYne0zY",
+      "nome": "Decúria de Recrutas",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "Dez contra um não é covardia. É formação.",
+      "reporte": "Dez recrutas contados como uma criatura Grande, e é assim que se deve enfrentá-los: como unidade, não como pessoas. O ataque em bando deles acerta com +14 e, se exceder a Defesa por 10 ou mais, causa o dobro. Mesmo errando, ainda machuca. Continua valendo o medo de altura, o que é a única boa notícia do relatório."
+    },
+    {
+      "id": "9VC6wI8TCSH0VLTQ",
+      "nome": "Magnus de Tauron",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "Eu, Magnus de Tauron, centurião imperial, ordeno que se entreguem! Ou que o Deus da Força tenha pena de vocês.",
+      "reporte": "Diferente dos jovens de chifre claro: mais alto, chifres negros, rosto cruzado de cicatrizes e loriga segmentada já sem brilho. Machado de guerra no ombro. Ele não quer matar, quer prender, e por isso bate com a lateral da arma, sofrendo −5 em todos os ataques. Não confunda isso com bondade: é logística. Ele precisa de você vivo na masmorra."
     }
   ]
 }
