@@ -992,3 +992,25 @@ material nenhum "perde" o pack por nome.
 
 **Learned.** Contagem de veredito e resolução de pack compartilham a mesma chave: quando o prefixo é
 diferente do id, ou se declara o alias, ou o dado existe e o relatório não vê.
+
+## 2026-12-08 (32) — Sinal negativo do PDF: 453 fichas eram recusadas por um traço
+
+**O que.** `extract-statblocks.py` exigia `[+-]?` antes dos valores de atributo. As fichas imprimem
+o negativo como **U+2212 (−1)**, não como hífen: "For −1, Des 0, Con 2, Int 5, Sab 1, Car −2" não
+casava, a ficha era marcada `faltando: atributos` e descartada. A regex agora aceita `+`, `-`, `−`,
+`–` e `—`.
+
+**Medição (mesmos PDFs, antes → depois).** Ameaças de Arton **154 → 182** completas (320 fichas);
+Bestiário de Arton **57 → 68** (152); Duelo de Dragões **43 → 48** (130); Guia de NPCs **17 → 20**
+(55); Deuses de Arton **9 → 14** (71). Nas seis fontes medidas, 280 → 332 fichas completas — **+52**
+com uma linha de regex.
+
+**O que ainda falta (medido, não estimado).** As 138 fichas restantes de Ameaças falham por
+`atributos` porque a linha de atributos mora em **bloco separado**, às vezes numa faixa acima da
+`Defesa` da criatura (p. 22: `For −1…` em y=245, `Defesa` em y=332). O parser corta o corpo descendo
+a partir da Defesa, então não a alcança. Isso pede passe por caixa (buscar o bloco de atributos por
+proximidade de coluna), não uma regex nova.
+
+**Learned.** Quando um campo falta em massa, o defeito costuma ser de **caractere**, não de layout:
+medir o histograma de `faltando` antes de reescrever o parser é o que separa um dia de trabalho de
+uma linha.

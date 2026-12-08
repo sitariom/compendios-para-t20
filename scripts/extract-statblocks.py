@@ -38,7 +38,10 @@ except ImportError:  # pragma: no cover
 RE_DEFESA = re.compile(r'Defesa\s+\d+\s*,\s*(?:Fort|For)\s*[+-]?\d+', re.I)
 RE_PV = re.compile(r'(Pontos de Vida|PV)\s*:?\s*\d+', re.I)
 RE_ND = re.compile(r'\bND\s+[\d/]+', re.I)
-RE_ATRIBUTOS = re.compile(r'For\s*[+-]?\d+\s*,\s*Des\s*[+-]?\d+', re.I)
+# O PDF imprime sinal negativo como U+2212 (−1), não como hífen. Sem aceitar os três traços,
+# 453 fichas de Ameaças/Bestiário/Duelo/Guia/Deuses eram descartadas só por causa do sinal.
+SINAL = r'[+\-−–—]?'
+RE_ATRIBUTOS = re.compile(r'For\s*' + SINAL + r'\d+\s*,\s*Des\s*' + SINAL + r'\d+', re.I)
 RE_TIPO = re.compile(
     r'^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-?[Vv]ivo|Drag[ãa]o|'
     r'Dem[ôo]nio|Elemental|Planta|Inseto|Aberra[çc][ãa]o|Gigante|Lefeu|Besta|'
