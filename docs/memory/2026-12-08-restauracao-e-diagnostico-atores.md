@@ -434,5 +434,4 @@ meio. Fica PENDENTE com o motivo, não AUSENTE (a fonte imprime tabela).
 ### Placar e gates
 
 **181/182** · atores 104/104 · itens 33 CRIADO (0 pendente) · tabelas 50 (1 pendente) · diários e
-macros 0 pendentes. Suíte **181/181** (7 testes novos: 6 da tabela com cabeçalho + 4 de destaque e
-veículo, descontando os 3 que já existiam) · `test:packs` 4/4 · `audit` **261** (sem erro novo).
+macros 0 pendentes. Suíte **181/181** (10 testes novos: 6 da tabela com cabeçalho e 4 de destaque e veículo) · `test:packs` 4/4 · `audit` **261** (sem erro novo).
