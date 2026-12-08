@@ -136,3 +136,12 @@ Biografia de duas vozes autorada e a fala registrada em
 DB-0188 (Íris), DB-0196 (6: Carter, Turba, Leillian, Subhi, Grakko, Danim Ancião) — cada um precisa
 de biografia de duas vozes antes de entrar. DB-0218/0225 ainda não rendem ficha: o nome vem na
 última linha do bloco de seção (`NPCs & Criaturas / Pirata`) e o ND é bloco solto à direita.
+
+### O guard do F5 morde de novo (e de novo no mesmo lugar)
+
+O `rodar-atores --apply` grava o pack **e** declara no `module.json`. O commit do ator levou só
+`packs/`: o diretório ficou em 9 arquivos no HEAD e a declaração, fora. `npm run test:packs`
+passava porque a árvore estava suja — num checkout limpo o pack seria invisível no Foundry.
+Corrigido em commit próprio (`fix(packs)`), com o teste verde depois de `git checkout -- packs/`.
+**Regra:** ao aplicar ator, conferir `git status module.json` **antes** de commitar, e rodar
+`test:packs` com a árvore restaurada, não com o churn da sessão.
