@@ -799,3 +799,30 @@ rodapé **com a página que o documento já declara** — 170 atores corrigidos 
 **Learned.** O gate de tela lê o **mundo**, não a árvore: corrigir pack local não muda veredito até
 sair release e o mundo atualizar. O ciclo é `corrigir → release → update → validar`, e cada release
 carrega só o que está commitado.
+
+## 2026-12-07 (23) — Gate de tela rodado em 16 edições da RT20: 11 aprovadas, 4 reprovadas, 1 sem veredito
+
+**O que.** Com o mundo em 316 packs (v2.7.24), o gate por material rodou em RT20-005 a RT20-020.
+Resultado verificado em `catalogo/catalogo.json`:
+
+| veredito | edições |
+|---|---|
+| `APROVADO` (11) | 005, 006, 008, 009, 010, 011, 012, 013, 014, 017, 019 |
+| `REPROVADO` (4) | 015, 016, 018, 020 |
+| sem veredito (1) | 007 (execução terminou sem linha de veredito; segue `PENDENTE`) |
+
+O #005 foi o diagnóstico que destravou: reprovava por rodapé `Fonte:` ausente nos atores — corrigido
+em 170 documentos (v2.7.24) e o gate voltou `APROVADO (6 amostras)`.
+
+**Conformance.** Com os rodapés, `validate:conformance` caiu de **432 para 294** erros (−138) nas
+mesmas 11.360 checagens. O restante é a dívida antiga: citação de biografia que não é verbatim do PDF.
+
+**O que falta para fechar as 20.** (a) Rodar #007 de novo e capturar o motivo; (b) diagnosticar
+015/016/018/020 — o motivo do gate não é persistido por material, então cada um precisa de nova
+execução com saída completa; (c) `npm run catalogo:run` promove a `PUBLICADO` quando todos os
+artefatos estão `VALIDADO` **e** `playwright_status = APROVADO` (243 artefatos ainda em
+`PROCESSADO_VALIDACAO_PENDENTE`).
+
+**Learned.** O gate grava evidência (PNG) mas não o motivo da reprovação em arquivo — a única fonte
+é o stdout da execução. Para 20 materiais isso vira trabalho de arqueologia; o próximo passo é
+persistir `playwright-report.json` por material.
