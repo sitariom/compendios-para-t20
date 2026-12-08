@@ -277,3 +277,29 @@ conformance com **24 atores novos / 144 checagens / 0 erros**.
 PUB-GUERRA-ARTONIANA, PUB-GUIA-DE-NPCS, PUB-SO-AVENTURAS-T20) e tabelas (3: DB-0138, DB-0207,
 DB-0209). Ameaças de Arton passou de 248 a **359** fichas completas no recorte — é o próximo
 lote grande de atores já destravado, fora dos 182 do escopo do catálogo.
+
+## 11. Itens — o que os 7 materiais realmente têm (medido, não estimado)
+
+Primeiro bloqueio era mecânico: `rodar-itens` lê `extracao-layout.json.gz`, e **3 dos 7 não tinham**
+o arquivo (DB-0123, DB-0211, DB-0227) — o extrator não via página nenhuma. Gerado com
+`python scripts/extract-layout.py --lote`, os três passaram a ter página candidata.
+
+Depois disso, a página a página:
+
+| material | o que a página candidata é | item real? |
+|---|---|---|
+| `DB-0123` p. 49 | caixa `aRma: hooPaK` + `Arma Exótica • Preço 5 TO • Peso 2kg` | **sim — 1** |
+| `DB-0211` p. 70 | tabela de custos de base (`T$ 100/200/400…`), não de itens | não |
+| `DB-0227` p. 18 | prosa de custo de poção ("poção de 1 PM custa T$ 30") | não |
+| `PUB-CORACAO-DE-RUBI` | 9 páginas com preço em prosa, sem ficha | não |
+| `PUB-GUERRA-ARTONIANA` | 20 páginas idem | não |
+| `PUB-GUIA-DE-NPCS` | 5 páginas idem | não |
+| `PUB-SO-AVENTURAS-T20` p. 142 | itens em prosa (`Bálsamo da Drogadora…`), preços soltos no fim | não |
+
+A varredura marca esses 6 como `TEM_ITEM` por `TABELA_DE_ARMAS` — três ou mais valores em TO na
+página —, mas preço em prosa **não é item**: casar nome com preço aqui seria inventar a coluna.
+O único item de ficha impressa é o **Hoopak**, e ele exige uma quarta forma de extração
+(`Categoria • Preço N TO • Peso Nkg` com o nome no cabeçalho `ARMA: <nome>`).
+
+**Estado:** itens seguem 7 pendentes; 1 tem item extraível (DB-0123), 6 não têm ficha na fonte.
+Não declarei ausência nos 6 porque a fonte imprime preço — só não imprime ficha.
