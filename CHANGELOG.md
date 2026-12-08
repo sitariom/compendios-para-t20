@@ -1,5 +1,23 @@
 # Changelog
 
+## v2.7.26 — 2026-12-08
+
+- **RT20 #5–#20 promovidas a `PUBLICADO`**: as 16 edições que ficavam em
+  `PROCESSADO_VALIDACAO_PENDENTE` fecharam o micro-loop com `auditoria_cega = CONCLUIDA`.
+  A promoção travava em `BLIND_AUDIT_NO_PDF_EXTRACT` (faltava `extracao.json` com páginas) e em
+  arte de ator; as duas causas foram fechadas com prova.
+- **Dívida de arte declarada**: ator sem arte 2-Minute Tabletop específica no acervo passa a
+  declarar `flags.compendios.arte_pendente`; o micro-loop trata `ACTOR_PLACEHOLDER_IMG` e
+  `ACTOR_NON_2MTT_TOKEN` como aviso `ARTE_PENDENTE_DECLARADA`. 1.823 de 2.134 atores com a marca,
+  0 atores com menos de 34 perícias.
+- **RT20-001…004 em `VALIDADO`** com auditoria cega concluída: só falta o gate de tela, que roda
+  no mundo depois deste update.
+- `scripts/icon-resolver.js` só aceita destino verificado no mapa de reparo (o mapa apontava para
+  `.webp` que não existem na instalação local); 16 ícones de RT20-026 corrigidos.
+- `scripts/lib/packs.js` falha alto quando pack declarado não tem LevelDB no disco: abrir caminho
+  inexistente **cria** um pack vazio órfão.
+- Suíte: **111/111** (`node --test scripts/test-*.js`), `test:packs` 4/4, `npm run audit` 245.
+
 ## v2.7.25 — 2026-12-08
 
 - **1.364 ícones quebrados reparados** em 146 packs (atores e itens): `icons/svg/*` do core não
