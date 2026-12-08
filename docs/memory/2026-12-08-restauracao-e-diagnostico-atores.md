@@ -435,3 +435,35 @@ meio. Fica PENDENTE com o motivo, não AUSENTE (a fonte imprime tabela).
 
 **181/182** · atores 104/104 · itens 33 CRIADO (0 pendente) · tabelas 50 (1 pendente) · diários e
 macros 0 pendentes. Suíte **181/181** (10 testes novos: 6 da tabela com cabeçalho e 4 de destaque e veículo) · `test:packs` 4/4 · `audit` **261** (sem erro novo).
+
+## 15. Tabela ordinal por bloco — 182/182, zero pendências
+
+Fechou o último pendente: **PUB-GHANOR-LIVRO-DAS-BUSCAS**. A p. 36 tem **duas** tabelas de caixa e
+uma lista numerada de descrições, e o extrator de linhas via a coisa errada: aceitava a lista
+(`1. ESTAMOS SENDO / OBSERVADOS!` …) como tabela e não via as caixas.
+
+**Por que linhas não bastam:** na caixa, o número e o texto de cada resultado vivem no MESMO bloco
+(`1\nVê arbustos se mexendo`), e na linha 5 o número sai no meio (`Se assusta quando um galho se` /
+`5` / `quebra e cai...`). A extração de layout junta tudo numa sequência de linhas e perde a
+fronteira de bloco — sem ela, não há como dizer onde termina uma célula.
+
+**O que entrou:**
+
+- `scripts/extract-blocos.py` — blocos por página em ordem de leitura (banda → esquerda → direita).
+- `scripts/tabelas-ordinais.js` — cabeçalho `1D<n>` + coluna de rótulo + um bloco por resultado.
+  Aceitação dura: cobertura tem de fechar **1..face** exatamente, cada resultado precisa de texto e
+  os blocos têm de ser consecutivos na mesma coluna. Faixa (`1-2`, `5-6`) soma dois resultados.
+- Cabeçalho de **duas linhas** (dado + um rótulo). Tabela de mais colunas (`1D8 / NOME / RAÇA /
+  traço...`) fica de fora: as colunas são lidas uma a uma e a linha viraria "musculosa animada
+  humana Clementine" — embaralhada. Melhor não criar do que criar torto.
+- Na página em que a ordinal existe, a tabela numerada é descartada: ali a lista numerada é a
+  DESCRIÇÃO dos resultados, não a tabela.
+
+**Rendimento:** 5 tabelas de caixa (p. 36 `O GRUPO...` 1d10/10, p. 36 `ENCONTRO` 1d10/10,
+p. 52 1d10/7 com faixas, p. 62 1d10/9, p. 83 1d6/5). Rótulo repetido ganha a página no nome
+(`ENCONTRO — p. 52`), senão o pack sairia com quatro documentos homônimos.
+
+### Placar final
+
+**182/182** · atores 104 CRIADO / 0 pendente · itens 33 / 0 · tabelas 51 / 0 · diários 115 / 0 ·
+macros 15 / 0. Suíte **187/187** (6 testes novos do ordinal) · `test:packs` 4/4 · `audit` 261.

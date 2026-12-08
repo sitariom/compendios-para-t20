@@ -18,6 +18,7 @@ const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
 const { ClassicLevel } = require('classic-level');
+const { detectarTabelasOrdinais } = require('./tabelas-ordinais');
 const { generateId } = require('./create-entry');
 const { resolveTargetPack } = require('./catalogo-init');
 const { registrarPack: registrarPackDoModulo } = require('./lib/packs');
@@ -531,7 +532,19 @@ async function main() {
       console.log(`⏭️  ${material.id}: ${estado.motivo} — intocado`);
       continue;
     }
-    const tabelas = detectarTabelasEmPaginas(paginas);
+    // Duas leituras, nenhuma inventada: a tabela ORDINAL (caixa com `1D10` + uma linha por
+    // resultado, que o extrator de linhas não vê) e a numerada clássica. Na página em que a ordinal
+    // existe, a numerada é descartada — ali a lista numerada é a DESCRIÇÃO dos resultados
+    // (`1. ESTAMOS SENDO / OBSERVADOS!`), não a tabela.
+    const ordinais = detectarTabelasOrdinais(material.id);
+    const paginasOrdinais = new Set(ordinais.map((t) => t.pagina));
+    const numeradas = detectarTabelasEmPaginas(paginas).filter((t) => !paginasOrdinais.has(t.pagina));
+    const tabelas = [...ordinais, ...numeradas];
+    // Rótulo de coluna repete entre páginas (`ENCONTRO` em quatro tabelas): sem a página no nome,
+    // o pack ficaria com quatro documentos homônimos. Só desambigua quando há repetição.
+    const contagemNomes = new Map();
+    for (const t of tabelas) if (t.nome) contagemNomes.set(t.nome, (contagemNomes.get(t.nome) || 0) + 1);
+    for (const t of tabelas) if (t.nome && contagemNomes.get(t.nome) > 1) t.nome = `${t.nome} — p. ${t.pagina}`;
     if (!tabelas.length) continue;
     totalTabelas += tabelas.length;
     if (!aplicar) {

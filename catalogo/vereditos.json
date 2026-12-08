@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T20:37:11.945Z",
+ "gerado_em": "2026-12-08T20:43:56.813Z",
  "resumo": {
   "materiais": 182,
-  "completos": 181,
-  "pendentes": 1,
+  "completos": 182,
+  "pendentes": 0,
   "porTipo": {
    "atores": {
     "CRIADO": 104,
@@ -24,10 +24,10 @@
     "PENDENTE": 0
    },
    "tabelas": {
-    "CRIADO": 50,
+    "CRIADO": 51,
     "AUSENTE_NA_FONTE": 127,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 1
+    "PENDENTE": 0
    },
    "macros": {
     "CRIADO": 15,
@@ -92,15 +92,15 @@
      "prova": "12 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "16 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-GHANOR-RPG",

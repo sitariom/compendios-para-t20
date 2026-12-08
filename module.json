@@ -1769,6 +1769,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-gha-buscas-tabelas",
+      "label": "Tabelas (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
+      "path": "packs/livros/pub-ghanor-livro-das-buscas/pub-gha-buscas-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ghanor-rpg-armas",
       "label": "Armas (PUB-GHANOR-RPG)",
       "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-armas",
@@ -3829,7 +3836,8 @@
           "sorting": "m",
           "packs": [
             "pub-gha-buscas-diarios",
-            "pub-gha-buscas-ameacas"
+            "pub-gha-buscas-ameacas",
+            "pub-gha-buscas-tabelas"
           ]
         },
         {
