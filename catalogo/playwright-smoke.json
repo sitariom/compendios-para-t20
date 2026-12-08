@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-08T02:08:49.853Z",
+  "executado_em": "2026-12-08T02:55:11.472Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.25",
+    "versionBefore": "2.7.26",
     "confirmedDialog": false,
-    "versionAfter": "2.7.26",
+    "versionAfter": "2.7.27",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.7.26",
+      "version": "2.7.27",
       "active": true
     },
-    "packsCount": 316,
+    "packsCount": 321,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -141,6 +141,22 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.db-0141-tabelas",
+        "name": "db-0141-tabelas",
+        "label": "Tabelas (DB-0141)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0154-tabelas",
+        "name": "db-0154-tabelas",
+        "label": "Tabelas (DB-0154)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0157-diarios",
         "name": "db-0157-diarios",
         "label": "Diários (DB-0157)",
@@ -227,6 +243,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 15
+      },
+      {
+        "collection": "compendios-para-t20.db-0183-tabelas",
+        "name": "db-0183-tabelas",
+        "label": "Tabelas (DB-0183)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0184-diarios",
@@ -465,6 +489,14 @@
         "name": "db-0218-diarios",
         "label": "Diários (DB-0218)",
         "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0218-tabelas",
+        "name": "db-0218-tabelas",
+        "label": "Tabelas (DB-0218)",
+        "type": "RollTable",
         "locked": true,
         "indexSize": 1
       },
@@ -1557,6 +1589,14 @@
         "indexSize": 27
       },
       {
+        "collection": "compendios-para-t20.pub-lib-valk-tabelas",
+        "name": "pub-lib-valk-tabelas",
+        "label": "Tabelas (PUB-A-LIBERTACAO-DE-VALKARIA)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-livro-base-diarios",
         "name": "pub-livro-base-diarios",
         "label": "Diários (PUB-LIVRO-BASICO)",
@@ -2565,11 +2605,11 @@
         "indexSize": 1
       }
     ],
-    "packFoldersCount": 135
+    "packFoldersCount": 137
   },
   "local_manifest": {
-    "version": "2.7.26",
-    "packsCount": 316
+    "version": "2.7.27",
+    "packsCount": 321
   },
   "pack_sync_match": true,
   "sample_doc_check": {
