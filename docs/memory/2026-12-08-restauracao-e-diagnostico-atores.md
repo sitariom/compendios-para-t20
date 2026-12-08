@@ -1,0 +1,105 @@
+# Restauração de contexto 2026-12-08 — o parecer "outro sistema" estava errado
+
+> Sessão de retomada. Nenhum ator foi autorado: o objetivo deste registro é corrigir o
+> diagnóstico que a sessão anterior deixou escrito e medir o trabalho real antes de tocar conteúdo.
+
+## 1. Estado restaurado (medido, não herdado)
+
+| Item | Valor medido | Onde |
+|---|---|---|
+| HEAD | `7401dff` (v2.7.36 no CHANGELOG, tag local) | `git log` |
+| Publicado | v2.7.36 **não** enviada; último release no GitHub é **v2.7.35** | `gh release list` |
+| `module.json` | versão **2.7.35**, **381 packs** (falta o bump da 2.7.36) | `module.json` |
+| `main` | 1 commit à frente do `origin`, tag `v2.7.36` só local | `git status -sb` |
+| Mundo de teste | **2.7.33 / 369 packs** (não sincronizado desde a 2.7.33) | `docs/memory/log.md` |
+| Suíte | **159** testes, 159 passam | `node --test scripts/test-*.js` |
+| `test:packs` | **4/4** (381 declarados = 381 no disco) | `npm run test:packs` |
+| `audit` | **261** erros, todos de legado (imagem/IDs pré-existentes) | `npm run audit` |
+| `vereditos --check` | **158/182** completos, **24** pendentes | `npm run vereditos -- --check` |
+
+Pendências por tipo: atores **14** · itens **7** · tabelas **3** · diários **0** · macros **0**.
+
+### Correções no CHANGELOG (números não batiam com `catalogo/vereditos.json`)
+
+O `vereditos.json` de cada commit foi lido e comparado com o texto publicado:
+
+| Versão | Escrito | Medido |
+|---|---|---|
+| v2.7.34 | tabelas `CRIADO` **42 → 48**, pendentes **9 → 3**, completos **150 → 153** | **41 → 48**, **10 → 3**, **149 → 153** |
+| v2.7.36 | atores `CRIADO` **90 → 94** | **86 → 90** (a soma fecha em 182: 90+74+4+14) |
+
+## 2. O parecer herdado estava errado
+
+A sessão anterior registrou, no log e no plano, que seis edições (`DB-0169`, `DB-0173`,
+`DB-0178`, `DB-0191`, `DB-0218`, `DB-0225`) "não rendem ficha porque o marcador veio de blocos
+3D&T / Savage Worlds / M&M / Dragon Age". **Isso não se sustenta na leitura das páginas.**
+
+Medido com o texto extraído, página a página:
+
+- `DB-0191` p. 81 — `Anão Infectado ND 3 · Monstro Médio · Defesa 20, Fort +15, Ref +4, Von +6 …
+  Pontos de Vida 70 · For 3, Des 0, Con 5, Int –3, Sab 0, Car –2` — ficha T20 completa.
+- `DB-0218` p. 67 — `Pirata · Humanoide (humano) Médio · Defesa 14, Fort +2 … PV 8 · ND ½` e
+  `Sandura Ninteles, raposa bucaneira · Defesa 18 … PV 46 · ND 2`.
+- `DB-0225` p. 72 — `Iniciado Ceifeiro … Pontos de Mana 7` (mana é a prova forte de T20);
+  p. 94 — `TORMENTA20 Demônio-Bomba … Defesa 36 … Pontos de Vida 320`.
+- `DB-0169` p. 35 — `Magatixa · ND ½ · Monstro 2, Minúsculo · Defesa 15; Fort +4, Ref +8, Von +1`.
+
+Censo de candidatos (linha de tipo + `Defesa` na mesma coluna) nas 14 edições pendentes:
+**82 candidatos**, **52 com nome + ND**, **20 com a linha dos seis atributos por perto**.
+Com o extrator como estava: **0 fichas completas** em todas as 14.
+
+### Por que o extrator não via nada (causas medidas)
+
+1. **`RE_DEFESA` exigia vírgula depois do número.** As Breves Jornadas imprimem
+   `Defesa 15; Fort +4, Ref +8, Von +1` — com **ponto e vírgula**. Nenhuma página casava, então
+   nenhuma ficha existia para o material — e a ausência foi lida como "não é T20".
+2. **`RE_ROTULO_ND` só aceitava `[\d/]`.** O título da caixa usa **½** (`Magatixa / ND ½`),
+   então o nome nunca era recuperado.
+3. **`limpa()` não tratava espaço não separável.** A linha de tipo termina em `\xa0`
+   (`Monstro 2, Minúsculo\xa0`).
+4. **A linha de tipo podia abrir bloco próprio acima da `Defesa`.** O caminho do título procurava
+   o tipo só DENTRO do bloco da `Defesa`.
+
+As quatro correções estão aplicadas em `scripts/extract-statblocks.py` (aditivas: nenhum material
+publicado regrediu — `DB-0157` 8/7, `DB-0183` 4/3, `DB-0205` 7/4, `RT20-010` 1/1,
+`PUB-AMEACAS-DE-ARTON` 312/248).
+
+## 3. Por que **nenhum ator foi criado**
+
+Aberta a porta, o recorte **contamina**: as fichas de revista pequena ocupam 3 colunas e a caixa
+atravessa coluna e página. Rodando `rodar-atores --material DB-0169`:
+
+```
+DB-0169: 3 ficha(s) · 2 completa(s) · 0 aceita(s) pelo parser [dry-run]
+```
+
+E o texto recortado da Magatixa (ND ½, Minúsculo) traz `for 8, des 20, con 12, Int 14` — que **não
+são dela**: é a linha de atributos de outra criatura. O Pua'Kai recebe junto `Pontos de Vida 625`,
+`Deslocamento 3m (2q)` e o `Ataque Furtivo` da Mimicasa, mais os números de página do caderno
+(`66`, `67`).
+
+Criar ator com isso violaria a regra do projeto — *melhor ausente do que com For/Des inventados*.
+O caminho fechado pelo parser canônico (`0 aceita(s)`) foi o que impediu o dano.
+
+**Trabalho real antes de autorar:** limitar o corpo da ficha à coluna da `Defesa` (parar na
+próxima linha de tipo, na próxima `Defesa`, no rodapé numérico) e escolher o bloco de atributos
+pela coluna da criatura, não por proximidade em Y.
+
+## 4. Churn de LevelDB
+
+Abrir os packs (`audit`, `rodar-atores`) reescreve `CURRENT`/`LOG`/`MANIFEST` e cria `.log`
+novos. Isso já é padrão do projeto (a v2.7.36 commitou 56 renomeações só em `module.json`… e o
+`audit` mudou de 261 para 262 com a árvore suja, voltando a **261** depois de
+`git checkout -- packs/`). Consequência prática: **medir audit sempre com `packs/` restaurado**,
+e nunca limpar não-rastreados com `git ls-files --others packs/ | xargs rm -f` (foi o que deixou
+207 packs ilegíveis na v2.7.15).
+
+## 5. Próximo passo (ordem medida)
+
+1. Recorte por coluna + atributos por coluna (as 4 causas acima já estão corrigidas; falta o
+   limite do corpo). Provar em `DB-0169` p. 35–36 e `DB-0225` p. 71–72.
+2. Fechar os 6 materiais que o parecer errado condenava, agora **criando** o ator.
+3. `DB-0174`/`DB-0179`: ficha T20 sob o rótulo `Tormenta20 ND n` — exige autoria com o título do
+   artigo, não recorte por bloco.
+4. Itens (7) e tabelas (3) seguem como estavam.
+5. Fechar v2.7.36 (bump + push + release + mundo) **quando o dono autorizar**.

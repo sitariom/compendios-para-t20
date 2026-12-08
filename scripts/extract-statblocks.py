@@ -35,7 +35,10 @@ except ImportError:  # pragma: no cover
 
 # 'For' aparece no lugar de 'Fort' em alguns livros (Bestiario do Folclore):
 # sem aceitar as duas formas, a ficha inteira do livro e ignorada.
-RE_DEFESA = re.compile(r'Defesa\s+\d+\s*,\s*(?:Fort|For)\s*[+-]?\d+', re.I)
+# A caixa de ficha separa a Defesa das resistências com `;` nas Breves Jornadas
+# (`Defesa 15; Fort +4, Ref +8, Von +1`) e com `,` nos livros. Exigir vírgula apagava a ficha
+# inteira daquele formato: nenhuma página casava e o material ficava "sem ator" sem prova.
+RE_DEFESA = re.compile(r'Defesa\s+\d+\s*[;,]?\s*(?:Fort|For)\s*[+-]?\d+', re.I)
 RE_PV = re.compile(r'(Pontos de Vida|PV)\s*:?\s*\d+', re.I)
 RE_ND = re.compile(r'\bND\s+[\d/]+', re.I)
 # O PDF imprime sinal negativo como U+2212 (−1), não como hífen. Sem aceitar os três traços,
@@ -85,7 +88,9 @@ def eh_linha_de_tipo(linha):
 
 
 def limpa(texto):
-    return re.sub(r'[ \t]+', ' ', (texto or '')).strip()
+    # A revista fecha a linha de tipo com espaço não separável (`Monstro 2, Minúsculo\xa0`). Sem
+    # tratá-lo a linha não casa com o padrão de tipo e a ficha perde nome e tipo.
+    return re.sub(r'[ \u00a0\t]+', ' ', (texto or '')).strip()
 
 
 # A caixa de ficha de revista imprime o ND na MESMA linha do nome ("Varu Amaldicoada    ND 7").
@@ -205,7 +210,7 @@ def bloco_de_atributos(bloco, ordem, usados):
     return None
 
 
-RE_ROTULO_ND = re.compile(r'^\s*ND\s+[\d/]+\s*$', re.I)
+RE_ROTULO_ND = re.compile(r'^\s*ND\s+[\d/\u00bd\u2153\u2154]+\s*$', re.I)
 
 
 def cabecalho_com_nd(texto):
@@ -328,6 +333,11 @@ def fichas_da_pagina(numero, pagina, pendente=None):
                 candidatos.sort(key=lambda c: c[0])
                 _, (nome_titulo, rotulo_nd), bloco_titulo = candidatos[-1]
                 linha_tipo = next((l for l in linhas if eh_linha_de_tipo(l)), None)
+                if not linha_tipo:
+                    # Breves Jornadas (DB-0191/0218/0225): a linha de tipo abre um bloco próprio
+                    # ACIMA da `Defesa` — "Monstro 2, Minúsculo" separado por um espaço de bloco.
+                    # Olhar só o bloco da Defesa descartava a ficha inteira.
+                    linha_tipo = next((l for l in prefixo if eh_linha_de_tipo(l)), None)
                 if linha_tipo:
                     nome, tipo = nome_titulo, linha_tipo
                     nd = rotulo_nd

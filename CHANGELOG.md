@@ -13,7 +13,7 @@
   corroborada.`), rótulo de sistema (`Tormenta20 ND 7`) é recusado e `ND18` é ruído.
 - **Completude exige os seis atributos na mesma linha** — `For 2, Des 2` dentro de prosa alheia
   fazia ficha truncada passar por completa.
-- Atores `CRIADO` **90 → 94** (15 fichas novas: 7 mercenários de DB-0157, 3 de DB-0183, Galadriel,
+- Atores `CRIADO` **86 → 90** (15 fichas novas: 7 mercenários de DB-0157, 3 de DB-0183, Galadriel,
   4 de DB-0205); atores pendentes **18 → 14**. Materiais completos **154 → 158**, pendentes **24**.
   Packs **377 → 381**. Suíte **160/160**, `test:packs` 4/4, audit **261**.
 
@@ -34,12 +34,12 @@
 - **Três diagramações de tabela que o extrator não lia**: lista corrida
   (`Role 1d6: 1) …; 2) …`), segundo marcador de rolagem na mesma página
   (`Role 1d8 … , role 1d6.`) e número solto no meio da sequência (rodapé `20)`). Tabelas `CRIADO`
-  **42 → 48**, pendentes **9 → 3**.
+  **41 → 48**, pendentes **10 → 3**.
 - **Entrada de uma palavra** (`1. Sangue`) deixou de derrubar a tabela; **rótulo de campo** com
   espaçamento largo (`Objetivo  Exterminar…`) encerra a última entrada em vez de ser engolido.
 - **Nome de tabela** quebrado em duas linhas é remontado (`PRÉDIO OCUPADO POR CRIATURAS`); `VD 180` e
   título terminando em número são recusados; junção de páginas deduplica tabela remontada.
-- Materiais completos **150 → 153**, pendentes **29** (atores 18, itens 8, tabelas 3).
+- Materiais completos **149 → 153**, pendentes **29** (atores 18, itens 8, tabelas 3).
   Packs **369 → 376**. Suíte **158/158**, `test:packs` 4/4, audit **261**.
 
 ## v2.7.33 — 2026-12-08
