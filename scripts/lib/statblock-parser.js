@@ -23,7 +23,7 @@
 
 // `For` e `Fort` são a mesma linha de resistência: o Bestiário do Folclore imprime "Defesa 15, For
 // +3, Ref +5, Von +0" e o parser exigia `Fort` — 6 fichas recusadas por causa de uma letra.
-const RE_DEFESA = /Defesa\s+(\d+)\s*,\s*For(?:t|titude)?\s*([+-]\d+)\s*,\s*Ref\s*([+-]\d+)\s*,\s*Von\s*([+-]\d+)([^\n]*)/i;
+const RE_DEFESA = /Defesa\s+(\d+)\s*[;,]?\s*For(?:t|titude)?\s*([+-]\d+)\s*,\s*Ref\s*([+-]\d+)\s*,\s*Von\s*([+-]\d+)([^\n]*)/i;
 const RE_PV = /Pontos de Vida\s+(\d+)/i;
 const RE_PM = /\b(\d+)\s*PM\b/i;
 const RE_ND = /\bND\s+(\d+)/;
@@ -41,7 +41,7 @@ const RE_TIPO_LINHA = /^(Monstro|Humanoide|Animal|Construto|Esp[íi]rito|Morto-V
 // A ficha de revista (Dragon Brasil) imprime o tipo como `raça nível, tamanho` — "Humano 4, Médio",
 // "Anão 10, Médio", "Osteon 11, Médio" —, forma que não é nenhuma palavra da lista acima. Sem
 // aceitá-la, as fichas da edição eram recusadas com "parser canônico não fechou o bloco".
-const RE_TIPO_RACA = /^([A-ZÀ-Ú][\wÀ-ú'’-]+(?:\s*\([^)]{2,40}\))?)\s+\d{1,2}\s*,\s*(?:Mi[úu]do|Pequeno|M[ée]dio|Grande|Enorme|Colossal)\b/i;
+const RE_TIPO_RACA = /^([A-ZÀ-Ú][\wÀ-ú'’-]+(?:\s*\([^)]{2,40}\))?)\s+\d{1,2}\s*,\s*(?:Min[úu]sculo|Mi[úu]do|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\b/i;
 
 /** Casa a linha de tipo nas duas formas e devolve o `match` (grupo 1 = palavra do tipo). */
 function casarLinhaTipo(linha) {
@@ -49,6 +49,9 @@ function casarLinhaTipo(linha) {
 }
 
 const TAMANHOS = {
+  minúsculo: 'min',
+  minusculo: 'min',
+  imenso: 'enor',
   miúdo: 'min',
   miudo: 'min',
   pequeno: 'peq',
@@ -143,7 +146,7 @@ function extrairBloco(texto, pagina) {
   const tipoPalavra = casarLinhaTipo(linhaTipo)[1].toLowerCase();
   const subtipo = (linhaTipo.match(/\(([^)]+)\)/) || [])[1] || '';
   const tamanhoPalavra =
-    (linhaTipo.match(/\b(Miúdo|Miudo|Pequeno|Médio|Medio|Grande|Enorme|Colossal)\b/i) || [])[1] || '';
+    (linhaTipo.match(/\b(Minúsculo|Minusculo|Miúdo|Miudo|Pequeno|Médio|Medio|Grande|Enorme|Colossal|Imenso)\b/i) || [])[1] || '';
   const tamanho = TAMANHOS[String(tamanhoPalavra).toLowerCase()] || 'med';
 
   const ini = RE_INICIATIVA.exec(t);

@@ -103,3 +103,36 @@ e nunca limpar não-rastreados com `git ls-files --others packs/ | xargs rm -f` 
    artigo, não recorte por bloco.
 4. Itens (7) e tabelas (3) seguem como estavam.
 5. Fechar v2.7.36 (bump + push + release + mundo) **quando o dono autorizar**.
+
+---
+
+## 6. Retomada — o recorte passou a criar ator (piloto DB-0191)
+
+Depois do diagnóstico, o corpo da ficha foi limitado: a expansão para no próximo bloco que
+**abre outra criatura** (linha de tipo *com tamanho* — `eh_criatura_nova`) ou em outra `Defesa`,
+e o rodapé numérico do caderno (`66   67`) deixou de entrar no texto. O bloco de atributos segue a
+ordem de leitura por coluna e para na mesma fronteira. `ND ½` é normalizado para `ND 1/2`.
+
+Um cuidado que o medo inicial escondeu: `for 8, des 20, con 12…` **é** da Magatixa (a coluna 2
+continua a coluna 1) — o dado estava certo; o errado era só o rodapé e o bloco do vizinho.
+
+O parser canônico (`scripts/lib/statblock-parser.js`) tinha a **mesma** exigência de vírgula e não
+conhecia `Minúsculo`/`Imenso` como tamanho — as fichas eram recusadas mesmo depois do recorte
+certo. Duas correções, três testes novos (`test-statblock-parser` 3 → 6).
+
+**Efeito medido (`rodar-atores` em modo seco, 14 edições):** 0 → **11 atores aceitos**
+(DB-0169 2, DB-0179 1, DB-0188 1, DB-0191 1, DB-0196 6). Sem regressão: Ameaças 248/312,
+DB-0157 8/7, DB-0183 4/3, DB-0205 7/4, RT20-010 1/1.
+
+**Piloto aplicado — `Anão Infectado` (DB-0191, p. 81):** ND 3, Defesa 20, PV 70,
+For 3 / Des 0 / Con 5 / Int –3 / Sab 0 / Car –2 — valor a valor igual ao impresso.
+Biografia de duas vozes autorada e a fala registrada em
+`scripts/data/biografias-voz-e-reporte.json` (o verbete vive em `verbetes[]`, não como chave solta).
+
+**Gate:** `validate:conformance` → `DB-0191: 1 atores — 6 checagens, 0 erros`.
+`test:packs` 4/4, `test:biography` 8/8, `audit` **261** (sem dívida nova).
+
+**Fila real que sobrou deste lote:** DB-0169 (Pua'Kai e Magatixa), DB-0179 (Mesmerizador),
+DB-0188 (Íris), DB-0196 (6: Carter, Turba, Leillian, Subhi, Grakko, Danim Ancião) — cada um precisa
+de biografia de duas vozes antes de entrar. DB-0218/0225 ainda não rendem ficha: o nome vem na
+última linha do bloco de seção (`NPCs & Criaturas / Pirata`) e o ND é bloco solto à direita.

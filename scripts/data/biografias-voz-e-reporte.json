@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-01",
-  "total": 319,
+  "total": 320,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -2670,6 +2670,13 @@
       "citacao": "A menina queria uma cura. Eu dei a ela uma porta, e a porta não se fecha de dentro.",
       "papel": "fala",
       "lastro": "verbete_autoral"
+    },
+    {
+      "id": "99lVAaPmbSekC1m8",
+      "nome": "Anão Infectado",
+      "pack": "packs/revistas/dragao-brasil/edicao-191/db-0191-ameacas",
+      "citacao": "A pedra me chamou primeiro. Eu só obedeci ao que ela sussurrava na galeria funda, e o corpo aprendeu a gostar do escuro.",
+      "reporte": "Encontrei o anão sozinho no túnel, ainda com o machado na cinta e a barba tomada por um fungo claro. Não recuou quando acendi a tocha: avançou para a luz. Anotei cada garra que cresceu sobre os dedos e saí antes que a segunda mão mudasse."
     }
   ]
 }

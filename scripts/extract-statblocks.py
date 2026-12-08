@@ -87,6 +87,21 @@ def eh_linha_de_tipo(linha):
     return bool(RE_TIPO.match(linha) or RE_TIPO_AMPLO.match(linha))
 
 
+RE_TAMANHO = re.compile(r'\b(?:Min[úu]sculo|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\b', re.I)
+
+
+def eh_criatura_nova(texto_bloco):
+    """O bloco ABRE outra criatura? Usado para não herdar o corpo/atributos do vizinho.
+
+    `eh_linha_de_tipo` sozinho não serve: RE_TIPO casa por prefixo e uma habilidade de raça
+    ("Criatura das Profundezas. Você recebe visão no escuro…") virava linha de tipo, cortando o
+    bloco de atributos de verdade. Linha de tipo de ficha sempre traz o tamanho ao lado.
+    """
+    primeira = limpa(texto_bloco).splitlines()[0] if limpa(texto_bloco) else ''
+    return eh_linha_de_tipo(primeira) and bool(RE_TAMANHO.search(primeira))
+
+
+
 def limpa(texto):
     # A revista fecha a linha de tipo com espaço não separável (`Monstro 2, Minúsculo\xa0`). Sem
     # tratá-lo a linha não casa com o padrão de tipo e a ficha perde nome e tipo.
@@ -201,6 +216,11 @@ def bloco_de_atributos(bloco, ordem, usados):
         achatado = re.sub(r'\s+', ' ', outro['texto'])
         if RE_DEFESA.search(achatado):
             return None
+        if RE_SO_NUMERO.match(achatado.strip()):
+            continue  # rodapé do caderno no meio da ordem de leitura
+        # Linha de tipo completa = começou outra criatura: os atributos dela não são desta.
+        if eh_criatura_nova(outro['texto']):
+            return None
         if not RE_ATRIBUTOS.search(achatado):
             continue
         if id(outro) in usados:
@@ -211,6 +231,20 @@ def bloco_de_atributos(bloco, ordem, usados):
 
 
 RE_ROTULO_ND = re.compile(r'^\s*ND\s+[\d/\u00bd\u2153\u2154]+\s*$', re.I)
+# Rodapé do caderno: o número da página impressa chega como bloco próprio ("66   67", uma
+# página dupla por arquivo). Não é corpo de ficha e não pode entrar no texto do ator.
+RE_SO_NUMERO = re.compile(r'^\d{1,3}(?:\s+\d{1,3})?$')
+FRACOES = {'\u00bd': '1/2', '\u2153': '1/3', '\u2154': '2/3', '\u00bc': '1/4', '\u00be': '3/4'}
+
+
+def nd_normalizado(rotulo):
+    """`ND ½` → `ND 1/2`: o ND é lido por expressão que espera dígitos e barra."""
+    texto = limpa(rotulo)
+    for chave, valor in FRACOES.items():
+        texto = texto.replace(chave, valor)
+    m = re.match(r'^ND\s*([\d/]+)\s*$', texto, re.I)
+    return 'ND ' + m.group(1) if m else texto
+
 
 
 def cabecalho_com_nd(texto):
@@ -340,7 +374,7 @@ def fichas_da_pagina(numero, pagina, pendente=None):
                     linha_tipo = next((l for l in prefixo if eh_linha_de_tipo(l)), None)
                 if linha_tipo:
                     nome, tipo = nome_titulo, linha_tipo
-                    nd = rotulo_nd
+                    nd = nd_normalizado(rotulo_nd)
                     cabecalho = bloco_titulo['texto']
         if not nome and pendente:
             # Título da página anterior: só vale para a PRIMEIRA caixa da página, que é a
@@ -364,6 +398,14 @@ def fichas_da_pagina(numero, pagina, pendente=None):
                 break
             if sobrepoe(bloco, vizinho) < 0.3:
                 continue
+            achatado_viz = re.sub(r'\s+', ' ', vizinho['texto'])
+            if RE_SO_NUMERO.match(achatado_viz.strip()):
+                continue  # rodapé do caderno ("66   67")
+            # Outra criatura começa aqui: linha de tipo ou outra `Defesa`. Sem esse corte a
+            # caixa do vizinho entrava no texto (o Pua'Kai recebia PV 625 e o Ataque Furtivo
+            # da Mimicasa) e o ator nascia com números de outra ficha.
+            if RE_DEFESA.search(achatado_viz) or eh_criatura_nova(vizinho['texto']):
+                break
             partes.append(vizinho['texto'])
             if re.match(r'^(Equipamento|Tesouro)\b', limpa(vizinho['texto']), re.I):
                 break

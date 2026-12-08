@@ -44,3 +44,36 @@ test('bloco sem ND continua recusado (nada é inferido)', () => {
   const semNd = DRAGAO_BRASIL.replace('ND 14', '');
   assert.equal(extrairBloco(semNd, 37), null);
 });
+
+// Calibração real: as Breves Jornadas (DB-0191/0218/0225) separam a Defesa das resistências
+// com PONTO E VÍRGULA — "Defesa 15; Fort +4, Ref +8, Von +1". O parser exigia vírgula e
+// recusava a ficha inteira: 14 edições ficaram sem ator e a ausência foi lida como "não é T20".
+const BREVES_JORNADAS = `Magatixa
+Monstro 2, Minúsculo
+Defesa 15; Fort +4, Ref +8, Von +1
+Pontos de Vida 22
+For 8, Des 20, Con 12, Int 14, Sab 10, Car 12
+ND 1/2`;
+
+test('Defesa separada por ponto e vírgula é aceita (Breves Jornadas)', () => {
+  const bloco = extrairBloco(BREVES_JORNADAS, 35);
+  assert.ok(bloco, 'bloco fechado');
+  assert.equal(bloco.nome, 'Magatixa');
+  assert.equal(bloco.defesa, 15);
+  assert.equal(bloco.pv, 22);
+  assert.equal(bloco.atributos.des, 20);
+});
+
+test('tamanho Minúsculo é lido como `min`, não como Médio por omissão', () => {
+  const bloco = extrairBloco(BREVES_JORNADAS, 35);
+  assert.equal(bloco.tamanho, 'min');
+});
+
+test('tamanhos além de Médio: Miúdo continua `min` e Imenso vira `enor`', () => {
+  const miudo = extrairBloco(BREVES_JORNADAS.replace('Minúsculo', 'Miúdo'), 35);
+  assert.ok(miudo, 'Miúdo continua aceito');
+  assert.equal(miudo.tamanho, 'min');
+  const imenso = extrairBloco(BREVES_JORNADAS.replace('Minúsculo', 'Imenso'), 35);
+  assert.ok(imenso, 'Imenso aceito');
+  assert.equal(imenso.tamanho, 'enor');
+});
