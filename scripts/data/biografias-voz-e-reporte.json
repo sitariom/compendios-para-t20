@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-08T21:29:57.220Z",
-  "total": 561,
+  "total": 563,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -4738,6 +4738,20 @@
       "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
       "citacao": "Eu, Magnus de Tauron, centurião imperial, ordeno que se entreguem! Ou que o Deus da Força tenha pena de vocês.",
       "reporte": "Diferente dos jovens de chifre claro: mais alto, chifres negros, rosto cruzado de cicatrizes e loriga segmentada já sem brilho. Machado de guerra no ombro. Ele não quer matar, quer prender, e por isso bate com a lateral da arma, sofrendo −5 em todos os ataques. Não confunda isso com bondade: é logística. Ele precisa de você vivo na masmorra."
+    },
+    {
+      "id": "BSO8OumK7B2lRKEH",
+      "nome": "Vidente Mercenário",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "Eu já vi como isso termina. Você pode escolher acreditar, mas o resultado não muda.",
+      "reporte": "Mesmo o mercenário mais embrutecido reconhece o valor das dádivas de Wynna, e este é o motivo: um misto de fonte de informação e arma de cerco. Sessenta pontos de vida e Defesa 14, ou seja, não é linha de frente. Ameaça de verdade são os diabretes de sombra que ele evoca e a magia acelerada, que transforma ação completa em livre uma vez por rodada. Mate o vidente primeiro. Ele já sabe que você vai tentar."
+    },
+    {
+      "id": "lX80GZbn3aFezXpE",
+      "nome": "Haku",
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "citacao": "Você não devia estar aqui. Siga-me, e não olhe para trás até eu mandar.",
+      "reporte": "Dragão celestial preso na casa de banho do mundo espiritual: mais bem-humorado e inocente do que se espera de um dragão, e é justamente isso que o torna um guia tão bom em Sora. Espírito Grande, Defesa 34, 360 pontos de vida, imune a metabolismo, eletricidade e medo. A Metamorfose Celestial permite virar outras criaturas, mas ele só se sente confortável como menino humano. Contra ácido, sofre. Guarde isso."
     }
   ]
 }

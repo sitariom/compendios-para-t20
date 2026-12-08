@@ -644,3 +644,49 @@ Conformance: **285 → 260**; DB-0201 **25 → 0**.
 
 **Dívida:** Haku (Espírito Grande, ND 9) e Ozai (ND 20) continuam fora do catálogo porque o recorte
 não fecha o bloco deles — Haku sem `Pontos de Vida` na caixa e Ozai sem a linha de atributos.
+
+---
+
+## 21. A caixa de duas colunas: a dívida que travava uma família de fichas
+
+A dívida anotada nas seções 18 e 19 (Vermax, Vidente, Haku, Sargento) tinha **uma causa só**, e ela
+só ficou visível quando olhei a página renderizada: a ficha de revista é uma **caixa com duas colunas
+internas**. O cabeçalho (tipo, Iniciativa, Defesa) fica numa coluna; o corpo (PV, ataques, atributos,
+tesouro) na outra — e o corpo pode começar **acima** do cabeçalho no eixo Y.
+
+Na DB-0207 p. 45, o Vermax tem a `Defesa` em y 595 e o `Corpo a Corpo` em y 68 da coluna vizinha. Na
+DB-0201 p. 38, o Haku tem o `Pontos de Vida` 220pt acima da `Defesa`. Nenhum dos dois é erro do PDF:
+é diagramação. O extrator, que só descia a partir da `Defesa`, colhia metade da ficha.
+
+**`costurar_campos_da_caixa(bloco, lista, partes, achatado)`** (novo, em `extract-statblocks.py`):
+para cada campo que FALTA (`PV`, ataque, atributos, tesouro), procura **um** bloco que traga o
+rótulo, numa coluna vizinha (100..700pt de distância horizontal, dos dois lados) e dentro de uma
+janela vertical folgada (`y0 − 600 .. y1 + 80`). Bloco com `Defesa` é outra criatura e fica fora.
+
+Três armadilhas que custaram iterações e agora estão comentadas no código:
+
+1. **Mesma coluna não entra.** Sem o piso de 100pt, a costura do Vermax pegou o `tesouro` do
+   **Vhagar**, que fica na coluna dele mesmo, 300pt acima. Há teste para isso.
+2. **Âncora do ataque é o nome em maiúscula.** `corpo a corpo` aparece no meio do parágrafo de
+   `Parceiro` ("+1d8 em rolagens de dano corpo a corpo") e casava como se fosse ataque. A regex
+   passou a exigir `Corpo a Corpo <Maiúscula>`.
+3. **`continuacao_de_corpo` abortava por causa da própria costura.** A guarda "se já tem
+   Perícias/Tesouro, não está truncada" disparava na Dreamfyre depois de a costura trazer o tesouro
+   da página seguinte — e a ficha perdia os 700 PV. Agora faltar `PV` é prova de truncamento por si
+   só, e a junção roda.
+
+**Resultado nos três números:** DB-0207 **17/17** fichas completas, DB-0157 **8/8**, DB-0201
+**8/9** (só Ozai). O reparo corrigiu de uma vez o que estava anotado como dívida: Sargento ganhou
+`ataquescac` e `tesouro`, Meleys e Syrax ganharam tesouro, Vermax ganhou ataque e tesouro.
+
+**Atores que a costura destravou:** Vidente Mercenário (DB-0157) e Haku (DB-0201) passaram a fechar
+bloco e foram criados; biografias no `lote9`. Conformance: **260 → 260** na medição final, com
+DB-0157, DB-0201 e DB-0207 em **zero** (os 10 pontos que subiram eram justamente os dois atores
+novos sem bio, agora escritos).
+
+**Teste de regressão novo:** `scripts/test-extract-statblocks-caixa.js`, 6 casos, roda o extrator de
+verdade nos PDFs (pula, nunca aprova, quando o acervo não está na máquina).
+
+**Dívida restante:** Ozai, o Senhor do Fogo (ND 20) continua sem a linha de atributos no recorte; e
+Verminthor ainda sai com `tesouro: Nenhum` (o bloco do tesouro dele fica na coluna vizinha mas fora
+da janela vertical).

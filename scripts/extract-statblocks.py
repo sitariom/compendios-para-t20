@@ -330,6 +330,56 @@ def cabecalho_pendente(pagina):
     return candidatos[-1][1]
 
 
+RE_CORPO_A_CORPO = re.compile(r'[Cc]or[Pp]o a [Cc]or[Pp]o\s+[A-ZÀ-Ú]')
+
+# Campos que a caixa imprime em coluna separada do cabeçalho. A ordem é a da ficha.
+RE_TESOURO_LINHA = re.compile(r'[Tt]esouro\s+\S')
+
+CAMPOS_DA_CAIXA = (
+    ('PV', RE_PV),
+    ('ataque', RE_CORPO_A_CORPO),
+    ('atributos', RE_ATRIBUTOS_LINHA),
+    ('tesouro', RE_TESOURO_LINHA),
+)
+
+
+def costurar_campos_da_caixa(bloco, lista, partes, achatado):
+    """Junta o corpo da ficha que a diagramação colocou na coluna vizinha da caixa.
+
+    A ficha de revista é uma caixa com duas colunas internas: o cabeçalho (tipo, Iniciativa,
+    Defesa) numa e o corpo (PV, ataques, atributos, tesouro) na outra. O corpo pode começar bem
+    ACIMA do cabeçalho no eixo Y — em DB-0207 p. 45 o Vermax tem a `Defesa` em y 595 e o
+    `Corpo a Corpo` em y 68; em DB-0201 p. 38 o Haku tem o PV 220pt acima da `Defesa`.
+
+    Regra: só procura o que FALTA e numa coluna vizinha (100..700pt de distância horizontal: a MESMA
+    coluna fica de fora, senão a costura pega o tesouro da ficha vizinha). A coluna vizinha pode estar
+    dos dois lados — o Vaghar tem o cabeçalho na direita e o tesouro na esquerda (DB-0207 p. 44).
+    dentro de uma janela vertical folgada. Bloco que traz `Defesa` é outra criatura e fica fora.
+    """
+    def achatado_de(b):
+        return re.sub(r'\s+', ' ', b['texto'])
+
+    usados = {id(p) for p in partes}
+    for _, rx in CAMPOS_DA_CAIXA:
+        if rx.search(achatado):
+            continue
+        candidatos = [
+            b for b in lista
+            if b is not bloco
+            and id(b['texto']) not in usados
+            and rx.search(achatado_de(b))
+            and not RE_DEFESA.search(achatado_de(b))
+            and 100 <= abs(b['x0'] - bloco['x0']) <= 700
+            and bloco['y0'] - 600 <= b['y0'] <= bloco['y1'] + 80
+        ]
+        if not candidatos:
+            continue
+        candidatos.sort(key=lambda b: abs(b['y0'] - bloco['y0']))
+        partes = partes + [candidatos[0]['texto']]
+        achatado = re.sub(r'\s+', ' ', '\n'.join(limpa(p) for p in partes))
+    return partes
+
+
 def fichas_da_pagina(numero, pagina, pendente=None):
     lista = blocos(pagina)
     ordem = ordem_de_leitura(lista)
@@ -492,6 +542,14 @@ def fichas_da_pagina(numero, pagina, pendente=None):
 
         texto = '\n'.join(limpa(p) for p in partes)
         achatado = re.sub(r'\s+', ' ', texto)
+        # Caixa de ficha em DUAS colunas internas: o cabeçalho (tipo, Iniciativa, Defesa) fica na
+        # coluna da esquerda e o corpo (PV, ataques, atributos, tesouro) na da direita, com o corpo
+        # podendo começar ACIMA do cabeçalho no eixo Y. Em DB-0207 p. 45 o Vermax tem a `Defesa` em
+        # y 595 e o `Corpo a Corpo` em y 68 da coluna vizinha; em DB-0201 p. 38 o Haku tem o PV a
+        # 220pt acima da Defesa. Ler só o que está abaixo da Defesa perdia a ficha inteira.
+        partes = costurar_campos_da_caixa(bloco, lista, partes, achatado)
+        texto = '\n'.join(limpa(p) for p in partes)
+        achatado = re.sub(r'\s+', ' ', texto)
         if not RE_ATRIBUTOS.search(achatado):
             por_caixa = bloco_de_atributos(bloco, ordem, usados_atributos)
             if por_caixa:
@@ -545,11 +603,13 @@ def continuacao_de_corpo(ficha, proxima):
     começa com corpo de ficha e os atributos aparecem ANTES da próxima `Defesa`. Depois de uma
     `Defesa` começa outra criatura, e juntar ali seria colar atributo do vizinho.
     """
-    if 'atributos' not in ficha.get('faltando', []):
+    if not ({'atributos', 'PV'} & set(ficha.get('faltando', []))):
         return None
     # Ficha completa imprime Perícias/Equipamento/Tesouro DEPOIS dos atributos. Se algum deles
     # já aparece, o corpo não está truncado: a página seguinte é de outro assunto.
-    if RE_FIM_DE_CORPO.search(ficha.get('texto', '')):
+    # Faltar PV é sinal de truncamento por si só: a costura pode ter trazido o tesouro da
+    # página seguinte (Dreamfyre), e aí `RE_FIM_DE_CORPO` casaria e abortaria a junção.
+    if 'PV' not in ficha.get('faltando', []) and RE_FIM_DE_CORPO.search(ficha.get('texto', '')):
         return None
     partes = []
     lista = blocos(proxima)

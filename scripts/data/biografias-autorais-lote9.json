@@ -1,0 +1,22 @@
+{
+  "material": "DB-0157+DB-0201",
+  "nota": "Dois atores que a costura de caixa destravou: Vidente Mercenário (DB-0157) e Haku (DB-0201).",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Vidente Mercenário",
+      "fala": "Eu já vi como isso termina. Você pode escolher acreditar, mas o resultado não muda.",
+      "reporte": "Mesmo o mercenário mais embrutecido reconhece o valor das dádivas de Wynna, e este é o motivo: um misto de fonte de informação e arma de cerco. Sessenta pontos de vida e Defesa 14, ou seja, não é linha de frente. Ameaça de verdade são os diabretes de sombra que ele evoca e a magia acelerada, que transforma ação completa em livre uma vez por rodada. Mate o vidente primeiro. Ele já sabe que você vai tentar.",
+      "descricao": "Sulfure 12, Médio, ND 5, Defesa 14, 60 pontos de vida e 41 PM. Adaga +14 (1d4, 19). Poder Mágico x2. Diabretes Sombrios (Padrão, 2 PM): evoca 1d4+1 diabretes de sombra em alcance curto; cada um ataca um inimigo adjacente no início do turno do vidente causando 1d6+1 de trevas (For 14, Des 14, 6 PV, sem Defesa). Magia Acelerada (Livre, 4 PM): muda a execução de uma magia para livre, uma vez por rodada. Sombras Profanas: Escuridão custa −1 PM. Magias de 1º e 2º círculo, CD 21.",
+      "fonte": "Dragão Brasil #157, p. 43."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Haku",
+      "fala": "Você não devia estar aqui. Siga-me, e não olhe para trás até eu mandar.",
+      "reporte": "Dragão celestial preso na casa de banho do mundo espiritual: mais bem-humorado e inocente do que se espera de um dragão, e é justamente isso que o torna um guia tão bom em Sora. Espírito Grande, Defesa 34, 360 pontos de vida, imune a metabolismo, eletricidade e medo. A Metamorfose Celestial permite virar outras criaturas, mas ele só se sente confortável como menino humano. Contra ácido, sofre. Guarde isso.",
+      "descricao": "Espírito Grande, ND 9, Defesa 34 e 360 pontos de vida. Mordida +29 (4d10+20, 18) e duas garras +29 (3d10+20, 18). Imunidade a efeitos de metabolismo, eletricidade e medo; RD 5; resistência à magia +2; vulnerabilidade a ácido. Metamorfose Celestial (Completa): transforma-se em outras criaturas como a magia Metamorfose, sem limite para tamanhos menores que o seu. Parceiro especial (ajudante): +2 em Conhecimento, Diplomacia e Misticismo e, uma vez por cena, permite rolar de novo um teste de perícia baseada em Carisma.",
+      "fonte": "Dragão Brasil #201, p. 38."
+    }
+  ]
+}
