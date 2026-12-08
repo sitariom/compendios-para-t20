@@ -1,14 +1,51 @@
 {
-  "gerado_em": "2026-12-08T06:33:20.215Z",
+  "gerado_em": "2026-12-08T19:55:36.588Z",
   "materiais": [
     {
       "material_id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
       "paginas_lidas": 99,
-      "paginas_marcadas": 5,
+      "paginas_marcadas": 16,
       "classes": {
-        "PROSA": 5
+        "PROSA": 13,
+        "LISTA_QUEBRADA": 2,
+        "LISTA_PARCIAL": 1
       },
       "achados": [
+        {
+          "pagina": 7,
+          "classe": "PROSA",
+          "face": 10,
+          "entradas": [],
+          "prova": "o ⏎ s aventureiros estão no porão de um ⏎ navio, rumo à ilha de Santa Sicária. Lá, ⏎ almejam colocar suas armas a serviço"
+        },
+        {
+          "pagina": 15,
+          "classe": "PROSA",
+          "face": 10,
+          "entradas": [],
+          "prova": "localidades indicadas pelos sábios, entre elas ou de ⏎ volta a aldeia, peça para um jogador rolar 1d10 na ⏎ taBela De enContros aleatórios, na página 34, ⏎ para ver o que os heróis encontram pelo caminho. ⏎ Cada encontro é uma cena extra, separada. ⏎ OS CINCO TRABALHOS"
+        },
+        {
+          "pagina": 18,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "encarar uma espera entediante: peça para um jogador ⏎ rolar 1d6. Com um resultado 6, o navio aparece. Do ⏎ contrário, algumas horas se passam e é preciso rolar ⏎ novamente. Para cada tempo de espera, é preciso fazer ⏎ um teste de Vontade (CD 15). Em caso de falha, o ⏎ personagem fica entediado (em termos de regras, fica"
+        },
+        {
+          "pagina": 20,
+          "classe": "PROSA",
+          "face": 4,
+          "entradas": [],
+          "prova": "combate surpresos. No início da primeira rodada, ⏎ peça para um jogador rolar 1d4. Este é o número ⏎ de rodadas que mais quatro goblins demoram para ⏎ chegar ao local e atacar os personagens. Se todas as ⏎ sentinelas forem vencidas, a tribo goblin se rende, ⏎ não querendo mais sangue derramado, e aceitará a"
+        },
+        {
+          "pagina": 21,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "• Ir morar no porto e, com a ajuda dos locais, ⏎ erguer outra estrutura semelhante ao moinho, mas ⏎ movida pela água do rio ou pelo vento. ⏎ • Em troca de grãos, patrulhar a ilha e manter"
+        },
         {
           "pagina": 29,
           "classe": "PROSA",
@@ -20,21 +57,36 @@
           "pagina": 36,
           "classe": "PROSA",
           "face": 10,
+          "entradas": [
+            1
+          ],
+          "prova": "se deslocam entre locais marcados no mapa de Santa ⏎ Sicária, peça para um deles rolar 1d10, consulte a tabela ⏎ ao lado e então a descrição da cena correspondente. ⏎ Uma vez que um encontro específico tenha sido ⏎ “desbloqueado” o grupo pode voltar ao lugar em ⏎ que ele ocorreu mais tarde, sem necessidade de rolar"
+        },
+        {
+          "pagina": 51,
+          "classe": "PROSA",
+          "face": 20,
           "entradas": [],
-          "prova": "de recompensas metamorfo. ⏎ mecânica. Role 1d10 para ver com o que ⏎ grupo se depara. Independentemente da visão, cada ⏎ personagem precisa fazer um teste de Vontade (CD ⏎ 15, +2 por vez que esse encontro se repetir). Se falhar, ⏎ perde 1 PM, representando seu abalo emocional. Por"
+          "prova": "exemplo, se o grupo resolver acampar nas monta- ⏎ nhas) —, peça para um jogador rolar 1d20, +1 por ⏎ teste já realizado. Se o resultado for 20 ou mais, ⏎ aquela cena vai incluir um ataque da Fera. Você ⏎ decide exatamente como e quando ela aparece (ela ⏎ pode inclusive aparecer no meio de um combate e"
         },
         {
           "pagina": 52,
           "classe": "PROSA",
-          "face": 6,
-          "entradas": [],
-          "prova": "condição dos cadáveres, etc.) indica que se trata dela. ⏎ Role 1d6; com um resultado 1 ou 2 a vítima foi uma ⏎ ou mais pessoas (caçadores, pastores e suas ovelhas, ⏎ viajantes, goblins, um gigante solitário etc.), com ⏎ um 3 ou 4 foram animais (cervos, vacas, lobos…) ⏎ e com um resultado 5 ou 6 trata-se de um monstro"
+          "face": 10,
+          "entradas": [
+            1
+          ],
+          "prova": "capturar a Fera a monstros selvagens. Entre cada ⏎ cena, peça para um jogador rolar 1d10 e consulte a ⏎ tabela ao lado. Se preferir, você pode simplesmente ⏎ escolher algum encontro e narrá-lo, especialmente ⏎ se o grupo estiver empacado na história — talvez ⏎ você queira garantir que eles descubram o segredo"
         },
         {
           "pagina": 53,
-          "classe": "PROSA",
+          "classe": "LISTA_QUEBRADA",
           "face": 6,
-          "entradas": [],
+          "entradas": [
+            1,
+            3,
+            5
+          ],
           "prova": "as arapucas, graças às dicas de Sir Mordred. Quando ⏎ o grupo encontra uma armadilha, role 1d6 para ⏎ saber o tipo. ⏎ 1-2) ArmADilhA De urso CAmuflADA. A ⏎ clássica armadilha em forma de “mandíbula aberta” ⏎ que se fecha quando uma criatura pisa no ponto"
         },
         {
@@ -45,15 +97,60 @@
             1
           ],
           "prova": "No início de cada dia de viagem, um jogador deve ⏎ rolar 1d10 para determinar o que o grupo encontra ⏎ naquele dia. ⏎ 1D10 ⏎ ENCONTRO ⏎ Velho da ponte"
+        },
+        {
+          "pagina": 63,
+          "classe": "LISTA_QUEBRADA",
+          "face": 20,
+          "entradas": [
+            7,
+            25
+          ],
+          "prova": "podem seguir viagem ou procurar abrigo. No pri- ⏎ meiro caso, cada personagem deve rolar 1d20. O ⏎ azarado que rolar o menor valor será atingido por um ⏎ raio, sofrendo 8d10 pontos de dano de eletricidade. ⏎ No segundo caso, precisam passar num teste de ⏎ Sobrevivência (CD 25 — a dificuldade maior repre-"
+        },
+        {
+          "pagina": 79,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [
+            20
+          ],
+          "prova": "chuva, cada personagem que estiver carregando ⏎ esses itens deve rolar 1d6. Em um resultado ímpar, ⏎ os itens se molham, estragam e se tornam perigosos ⏎ para o portador: o pó de lich vira uma solução que ⏎ transborda e envenena o personagem, causando a ⏎ perda de 4d12 pontos de vida. Já a terra de cemitério"
+        },
+        {
+          "pagina": 83,
+          "classe": "LISTA_PARCIAL",
+          "face": 6,
+          "entradas": [
+            1,
+            2,
+            3
+          ],
+          "prova": "No início de cada dia de viagem, peça para um ⏎ jogador rolar 1d6 e consulte a tabela a seguir. ⏎ 1D6 ⏎ ENCONTRO ⏎ Constritora gigante ⏎ Arqueiros élficos"
+        },
+        {
+          "pagina": 84,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "para e o nível de água diminui. A cada hora de espera, ⏎ um jogador pode rolar 1d6. Se rolar “6”, a chuva para. ⏎ Caso contrário, continua. Além disso, a cada hora, ⏎ todos os aventureiros precisam fazer um teste de ⏎ Fortitude (CD 15 +1 por teste anterior). Falha causa ⏎ 1d6 pontos de dano de frio."
+        },
+        {
+          "pagina": 85,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "e se afoga. É reduzido a 0 PV e sofre 4d6 pontos ⏎ de dano por rodada, até ser retirado da água ou ⏎ morrer. Retirar um aventureiro da água exige estar ⏎ adjacente a ele e passar em um teste de Atletismo"
         }
       ]
     },
     {
       "material_id": "PUB-GHANOR-RPG",
       "paginas_lidas": 340,
-      "paginas_marcadas": 20,
+      "paginas_marcadas": 25,
       "classes": {
-        "PROSA": 20
+        "PROSA": 24,
+        "TABELA": 1
       },
       "achados": [
         {
@@ -62,6 +159,20 @@
           "face": 6,
           "entradas": [],
           "prova": "resultado ímpar equivale a 1 e um resultado par ⏎ equivale a 2), d3 (role 1d6, divida o resultado por 2 ⏎ e arredonde para cima) e d% (role dois dados de dez ⏎ faces, um para a dezena e outro para a unicade; em ⏎ uma rolagem de 00, o resultado é 100). Você pode ⏎ adquirir os dados no site da Jambô. Na falta deles, há"
+        },
+        {
+          "pagina": 15,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "teste. A mecânica básica do jogo. Sempre ⏎ que você tenta uma ação difícil, precisa rolar 1d20, ⏎ somar quaisquer modificadores aplicáveis e com- ⏎ parar o resultado com uma dificuldade estipulada ⏎ pelo mestre. Testes são explicados em detalhes no ⏎ CAPítUlo 5: JoGAnDo."
+        },
+        {
+          "pagina": 38,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "rodada, quando faz um teste de perícia, você pode ⏎ rolar 1d6 e adicionar o resultado ao seu teste. Porém, ⏎ se falhar nesse teste, até o fim da cena você sofre –1 em ⏎ testes de perícia e não pode mais usar esta habilidade. ⏎ pernAs Do mAr. Você está acostumado à ⏎ superfície oscilante do convés. Você recebe +2 em"
         },
         {
           "pagina": 58,
@@ -134,6 +245,13 @@
           "prova": "Regras do Jogo ⏎ TesTes ⏎ Sempre que um personagem tenta fazer uma ⏎ ação cujo resultado é incerto, o jogador faz um teste."
         },
         {
+          "pagina": 183,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "tentar todas as possibilidades, até passar. Em vez de ⏎ rolar 1d20, considere um resultado 20 automático. ⏎ Escolher 20 exige vinte vezes mais tempo que o ⏎ normal para executar a perícia (ou, para simplificar, ⏎ a cena inteira, de acordo com o mestre). ⏎ TesTes"
+        },
+        {
           "pagina": 191,
           "classe": "PROSA",
           "face": 4,
@@ -156,9 +274,12 @@
         },
         {
           "pagina": 234,
-          "classe": "PROSA",
+          "classe": "TABELA",
           "face": 4,
-          "entradas": [],
+          "entradas": [
+            1,
+            4
+          ],
           "prova": "sofre –5 em todas as ações abaixo. ⏎ Além disso, no fim de cada rodada, role 1d4 para cada ⏎ animal ou monstro irracional acompanhando o ⏎ grupo. Num resultado 1, a criatura se assusta e foge, ⏎ desaparecendo na tempestade. Uma criatura que ⏎ fuja dessa forma pode ser encontrada quando a"
         },
         {
@@ -188,6 +309,22 @@
           "face": 12,
           "entradas": [],
           "prova": "de caça. O dano de sua Marca da Presa aumenta em ⏎ um passo (por exemplo, de 1d12 para 3d6). ⏎ CADAfAlso. Um palanque de madeira para a ⏎ execução de condenados. Fornece +2 em Intimidação ⏎ — todos levam a sério um regente acostumado a ⏎ executar pessoas em praça pública."
+        },
+        {
+          "pagina": 306,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [
+            4
+          ],
+          "prova": "fenômeno mágiCo. Um evento bizarro e ⏎ sobrenatural. O regente deve rolar 1d6: 1) mortos ⏎ vagam pela terra! Você não pode fazer ações de ⏎ domínio neste turno. 2-3) uma comitiva feérica visita ⏎ e traz o caos (troca bebês por duendes, faz as vacas ⏎ ficarem inteligentes e atacarem os fazendeiros...)."
+        },
+        {
+          "pagina": 307,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "regAliA. Um evento favorável. O regente ⏎ deve rolar 1d6: 1-2) clima bom melhora a colheita, ⏎ o suserano presenteia o regente... (+1d6 LO neste ⏎ turno); 3-4) um conselheiro tem uma boa ideia, os ⏎ plebeus se unem para ajudar o domínio (+2 nos testes ⏎ de ação de domínio neste turno); 5-6) um festival"
         },
         {
           "pagina": 332,
@@ -302,9 +439,9 @@
     {
       "material_id": "DB-0118",
       "paginas_lidas": 63,
-      "paginas_marcadas": 1,
+      "paginas_marcadas": 2,
       "classes": {
-        "PROSA": 1
+        "PROSA": 2
       },
       "achados": [
         {
@@ -315,34 +452,55 @@
             20
           ],
           "prova": "ou mais criaturas perigosas casualmente encontram o grupo. ⏎ Em resumo, funciona assim: a cada hora, role 1d20 (+1 ⏎ cumulativo para cada teste anterior sem sucesso) contra CD ⏎ 20. Em caso de “sucesso”, um encontro acontece. O mestre ⏎ pode então escolher o tipo de monstro, ou rolar em uma ⏎ tabela própria do Bestiário."
+        },
+        {
+          "pagina": 53,
+          "classe": "PROSA",
+          "face": 4,
+          "entradas": [],
+          "prova": "e carcaças pela areia. Cada dia que o grupo ficar de vigia, ⏎ um jogador deve rolar 1d4. Caso role um “4”, o grupo ⏎ avista 1d3 homens-tubarão. ⏎ Os personagens também podem tentar uma solução ⏎ mais permanente para o problema. Com um teste de Ob- ⏎ ter Informação contra CD 20 ou de Conhecimento (re-"
         }
       ]
     },
     {
       "material_id": "DB-0119",
       "paginas_lidas": 65,
-      "paginas_marcadas": 1,
+      "paginas_marcadas": 2,
       "classes": {
-        "PROSA": 1
+        "PROSA": 2
       },
       "achados": [
         {
+          "pagina": 28,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "contra seus governantes. Durante a etapa de ajuste de cada ⏎ turno de domínio, você pode rolar 1d6. Com um resultado 4, ⏎ 5 ou 6, a lealdade do domínio aumenta em uma categoria ⏎ (até o máximo de prestativo). ⏎ minotauros. Disciplinados e militaristas, minotauros ⏎ erguem exércitos (que chamam de “legiões”) como nenhum"
+        },
+        {
           "pagina": 54,
           "classe": "PROSA",
-          "face": 100,
+          "face": 4,
           "entradas": [],
-          "prova": "dor rolar 1d4; com um resultado “1”, um evento ocorre. ⏎ Nesse caso, deve rolar 1d100 para definir qual evento. Se ⏎ quiser, role 1d12 para definir a hora do dia e uma moeda ⏎ para definir se o evento ocorre de dia ou a noite. Adapte ⏎ os eventos para a situação. Por exemplo, selakos serão mais ⏎ uma curiosidade que um problema... A não ser que al-"
+          "prova": "No início de cada dia de viagem, peça para um joga- ⏎ dor rolar 1d4; com um resultado “1”, um evento ocorre. ⏎ Nesse caso, deve rolar 1d100 para definir qual evento. Se ⏎ quiser, role 1d12 para definir a hora do dia e uma moeda ⏎ para definir se o evento ocorre de dia ou a noite. Adapte ⏎ os eventos para a situação. Por exemplo, selakos serão mais"
         }
       ]
     },
     {
       "material_id": "DB-0120",
       "paginas_lidas": 69,
-      "paginas_marcadas": 1,
+      "paginas_marcadas": 2,
       "classes": {
-        "PROSA": 1
+        "PROSA": 2
       },
       "achados": [
+        {
+          "pagina": 31,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "Este evento representa qualquer coisa relacionada a ⏎ comércio e economia. O regente deve rolar 1d6. Um re- ⏎ sultado 1 a 5 representa um problema, como uma disputa ⏎ entre guildas, o sumiço de uma caravana, o surgimento de ⏎ contrabandistas ou qualquer coisa assim. Os ganhos do ⏎ domínio neste turno diminuem em 1d6 LO. Um resultado 6"
+        },
         {
           "pagina": 56,
           "classe": "PROSA",
@@ -357,9 +515,9 @@
     {
       "material_id": "DB-0121",
       "paginas_lidas": 62,
-      "paginas_marcadas": 1,
+      "paginas_marcadas": 2,
       "classes": {
-        "PROSA": 1
+        "PROSA": 2
       },
       "achados": [
         {
@@ -370,6 +528,13 @@
             3
           ],
           "prova": "acertar um ataque contra um alvo que não ⏎ seja devoto de seu deus, role 1d4 juntamente ⏎ com o dano da arma. Com um resultado 4, ⏎ adicione 2d6 de dano ao seu ataque (você ⏎ não adiciona dano com um resultado de 1 a ⏎ 3). O tipo de dano depende de sua divindade”."
+        },
+        {
+          "pagina": 51,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "sucedido, consegue desviar o olhar. Se falhar, deve ⏎ rolar 1d6. Se o resultado for 1, o personagem morre ⏎ (Fort CD 17 evita). Se for 2 ou 3, fica permanen- ⏎ temente cego (Fort CD 17 evita). Se for 4 a 6, o ⏎ personagem fica confuso por 1d4 rodadas (Von CD ⏎ 17 evita). Um personagem pode fechar os olhos para"
         }
       ]
     },
@@ -386,25 +551,32 @@
           "classe": "PROSA",
           "face": 6,
           "entradas": [],
-          "prova": "o personagem perde 1 ponto permanente numa habilidade ⏎ básica (role 1d6, sendo “1” Força, “2” Destreza e assim ⏎ por diante). De acordo com o mestre, o personagem pode ⏎ estancar ou continuar sangrando, para campanhas especial- ⏎ mente cruéis e realistas. ⏎ Como a CD inicial é 10, e um personagem morre apenas"
+          "prova": "o personagem perde 1 ponto permanente numa habilidade ⏎ básica (role 1d6, sendo “1” Força, “2” Destreza e assim ⏎ por diante). De acordo com o mestre, o personagem pode ⏎ estancar ou continuar sangrando, para campanhas especial- ⏎ mente cruéis e realistas. ⏎ A essa altura, você pode pensar que os personagens"
         },
         {
           "pagina": 33,
           "classe": "PROSA",
           "face": 6,
           "entradas": [],
-          "prova": "ser mais cruel, pode fazer com que cada personagem perca ⏎ 1 ponto permanente numa habilidade básica (role 1d6, ⏎ sendo “1” Força, “2” Destreza e assim por diante). ⏎ A qualquer momento, um jogador pode declarar que está ⏎ “desafiando a morte”. Se há um deus da morte em seu cenário, ⏎ você pode alterar o nome da ação de acordo (por exemplo,"
+          "prova": "ser mais cruel, pode fazer com que cada personagem perca ⏎ 1 ponto permanente numa habilidade básica (role 1d6, ⏎ sendo “1” Força, “2” Destreza e assim por diante). ⏎ Se o jogador arriscar, pode gravar sua marca no mun- ⏎ do. Mas se perder... bem, ele sabia dos riscos que estava ⏎ correndo."
         }
       ]
     },
     {
       "material_id": "DB-0124",
       "paginas_lidas": 57,
-      "paginas_marcadas": 2,
+      "paginas_marcadas": 3,
       "classes": {
-        "PROSA": 2
+        "PROSA": 3
       },
       "achados": [
+        {
+          "pagina": 6,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "Domínio da Morte diz que o personagem ⏎ deve rolar 1d6 por nível e, se isso igualar ⏎ ou exceder os PV do alvo, a vítima morre. ⏎ Mas, para esse “1d6 por nível”, consi­ ⏎ dera­se somente os níveis de clérigo (ou ⏎ druida, ou outra classe de servo dos deu­"
+        },
         {
           "pagina": 21,
           "classe": "PROSA",
@@ -453,7 +625,7 @@
           "classe": "PROSA",
           "face": 10,
           "entradas": [],
-          "prova": "(Pausa para um comentário: no jogo Numenera, ao rolar ⏎ uma falha, o jogador tem a escolha de recusar essa falha — ⏎ ou então aceitá-la e ganhar XP. Achei essa ideia genial; na ⏎ vida real, ganhamos mais experiência com falhas e derrotas,"
+          "prova": "o mesmo goblin. O guerreiro confia que desta vez rolará ⏎ melhor. Consegue um 17. Ótimo! Agora vamos rolar 1d10 ⏎ para o dano e... 1. O goblin fica bastante ferido, mas conti- ⏎ nua vivo. MIL pitombas! ⏎ Assim, um duelo que deveria ser rápido e fácil para o ⏎ guerreiro acaba consumindo quase uma hora em tempo"
         },
         {
           "pagina": 60,
@@ -513,6 +685,30 @@
       ]
     },
     {
+      "material_id": "DB-0138",
+      "paginas_lidas": 62,
+      "paginas_marcadas": 2,
+      "classes": {
+        "PROSA": 2
+      },
+      "achados": [
+        {
+          "pagina": 21,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "ou penalidade. Por exemplo, para rolar 3d6, digite /r 3d6 ⏎ e aperte Enter. Para rolar 1d20+5, digite /r 1d20+5. Você ⏎ também pode digitar /gmroll para uma rolagem que apenas ⏎ você e o mestre verão. ⏎ Apenas o mestre pode criar elementos no Diário. Além ⏎ disso, elementos criados aparecem apenas no Diário do"
+        },
+        {
+          "pagina": 22,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "cionante! O Roll20 mostra apenas dados convencionais (d4, ⏎ d6, d8, d10, d12 e d20). Por exemplo, se você rolar 1d20, ⏎ ele aparecerá na mesa. Se rolar 1d7, não haverá nenhuma ⏎ animação (mas ele ainda irá gerar um valor aleatório entre ⏎ 1 e 7, que aparecerá no chat). ⏎ O tipo de macro mais comuns são rolagens específicas."
+        }
+      ]
+    },
+    {
       "material_id": "DB-0139",
       "paginas_lidas": 58,
       "paginas_marcadas": 1,
@@ -523,20 +719,19 @@
         {
           "pagina": 25,
           "classe": "PROSA",
-          "face": 4,
+          "face": 20,
           "entradas": [],
-          "prova": "monstro errAnte. Um clássico. Os aventureiros são atacados por um monstro que estava na beira da estrada, esperando ⏎ por um viajante incauto para devorar. Role 1d4–1 e some o resultado ao nível médio do grupo. Então, escolha uma ⏎ criatura com esse nível de desafio. Ou seja, um grupo de 5º nível poderá enfrentar uma criatura com ND 5 a 8. ⏎ 4 ⏎ sAntuário mALigno. O grupo passa por um santuário na beira da estrada. Ele é consagrado a um deus maligno ⏎ (escolha um do seu mundo de jogo), mas não d"
+          "prova": "Quando o grupo estiver viajando por estradas (indo de uma cidade a outra, ou de um reino a outro, desde que por vias ⏎ civilizadas), peça para um jogador rolar 1d20. Então, consulte a tabela abaixo. ⏎ Via de regra, uma rolagem por jornada é o ideal. Você quer ter um evento, caso contrário, a viagem se torna uma mera ⏎ narrativa. Mas você não quer ter muitos eventos, pois isso acaba atrasando a história principal. ⏎ D20 ⏎ encontro"
         }
       ]
     },
     {
       "material_id": "DB-0141",
       "paginas_lidas": 54,
-      "paginas_marcadas": 4,
+      "paginas_marcadas": 5,
       "classes": {
-        "TABELA": 1,
-        "PROSA": 2,
-        "LISTA_QUEBRADA": 1
+        "TABELA": 2,
+        "PROSA": 3
       },
       "achados": [
         {
@@ -558,12 +753,11 @@
         },
         {
           "pagina": 28,
-          "classe": "LISTA_QUEBRADA",
+          "classe": "TABELA",
           "face": 10,
           "entradas": [
-            8,
-            9,
-            10
+            1,
+            5
           ],
           "prova": "Para determinar a parte do corpo atingida e o respec- ⏎ tivo efeito de um ferimento crítico, role 1d10 e consulte ⏎ as tabelas a seguir: ⏎ tormenta rPg e imPÉrio de Jade ⏎ 1-2. pernas: Você sofre uma penalidade de –4 em ⏎ testes de Acrobacia, Atletismo e Iniciativa. Seu desloca-"
         },
@@ -573,6 +767,15 @@
           "face": 6,
           "entradas": [],
           "prova": "D&D, sempre que o personagem falhar em um death save, ⏎ role 1d6 e adicione à severidade do ferimento. ⏎ E já que você está deixando seu mestre malvado ⏎ aflorar, aqui vai mais uma regra opcional: ⏎ Sempre que um personagem rolar um “1” em um teste ⏎ de resistência contra um efeito que cause dano e sofrer"
+        },
+        {
+          "pagina": 42,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [
+            4
+          ],
+          "prova": "Para deixar as coisas mais emocionantes, peça ⏎ para um jogador rolar 1d6 no início de cada rodada. ⏎ Num resultado “1” ou “2”, reforços inimigos che- ⏎ gam para proteger o oficial. Ou seja, quanto mais ⏎ tempo o grupo levar para derrotar o comandante ⏎ Purista, mais difícil será a luta."
         }
       ]
     },
@@ -862,17 +1065,41 @@
     {
       "material_id": "DB-0168",
       "paginas_lidas": 63,
-      "paginas_marcadas": 1,
+      "paginas_marcadas": 2,
       "classes": {
-        "PROSA": 1
+        "PROSA": 2
       },
       "achados": [
+        {
+          "pagina": 15,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "faz um teste com CD 12). Se falhar, o personagem sofre ⏎ um dos traumas abaixo. O mestre pode rolar 1d6 ou ⏎ escolher um da lista que achar mais apropriado para a ⏎ situação. ⏎ Algoz. O personagem adquire um medo profundo ⏎ do tipo de criatura que o deixou perto da morte. Sempre"
+        },
         {
           "pagina": 39,
           "classe": "PROSA",
           "face": 6,
           "entradas": [],
           "prova": "Cura (CD 15) em uma criatura. Se passar, ela recupera ⏎ 1d6 PV, mais 1d6 para cada 5 pontos pelos quais o re- ⏎ sultado do teste exceder a CD (2d6 com um resultado 20, ⏎ 3d6 com um resultado 25 e assim por diante). Ela pode ⏎ usar este poder uma vez por dia numa mesma criatura. ⏎ for 10, des 12, con 14, int 8, sAb 22, cAr 12"
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0170",
+      "paginas_lidas": 57,
+      "paginas_marcadas": 1,
+      "classes": {
+        "PROSA": 1
+      },
+      "achados": [
+        {
+          "pagina": 51,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "deve ser o resultado conquistado. Jogamos todos os da- ⏎ dos aos quais temos direito, somamos as características, ⏎ consideramos os críticos e comparamos os valores. ⏎ Não há nenhum freio ou impeditivo. Um personagem"
         }
       ]
     },
@@ -1154,6 +1381,26 @@
       ]
     },
     {
+      "material_id": "DB-0190",
+      "paginas_lidas": 127,
+      "paginas_marcadas": 1,
+      "classes": {
+        "TABELA": 1
+      },
+      "achados": [
+        {
+          "pagina": 94,
+          "classe": "TABELA",
+          "face": 4,
+          "entradas": [
+            1,
+            4
+          ],
+          "prova": "Como se tudo isso não fosse o bastante, peça para ⏎ alguém rolar 1d4 duas vezes. Dependendo do resultado ⏎ em cada jogada, estas coisas acontecem em algum ⏎ momento durante o percurso: ⏎ 1. Um membro do grupo (escolhido aleatoriamente) ⏎ corta o pé em uma pedra e sofre dano. Se estiver"
+        }
+      ]
+    },
+    {
       "material_id": "DB-0191",
       "paginas_lidas": 136,
       "paginas_marcadas": 1,
@@ -1235,6 +1482,23 @@
       ]
     },
     {
+      "material_id": "DB-0197",
+      "paginas_lidas": 122,
+      "paginas_marcadas": 1,
+      "classes": {
+        "PROSA": 1
+      },
+      "achados": [
+        {
+          "pagina": 88,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "o responsável por um ataque semelhante, dez anos ⏎ atrás. Desde então, este cultista fugiu para um bosque ⏎ próximo e, supostamente, tem vivido lá desde então. ⏎ Toda a aldeia oferece aos aventureiros uma gorda"
+        }
+      ]
+    },
+    {
       "material_id": "DB-0203",
       "paginas_lidas": 141,
       "paginas_marcadas": 2,
@@ -1254,7 +1518,7 @@
           "classe": "PROSA",
           "face": 100,
           "entradas": [],
-          "prova": "seria mera trapaça: “Então sempre que ⏎ alguém morrer pode rolar 1d100 para tentar ⏎ sobreviver?”. Foi emocionante porque o ⏎ púbico viu a rolagem verdadeira, sabia ⏎ de minhas chances e experimentou ⏎ conosco uma sorte improvável. Foi"
+          "prova": "tentar isso uma vez em toda a campanha ⏎ e precisava rolar 1d100, obtendo um valor ⏎ igual ou menor que o nível do personagem. ⏎ Estávamos no nível 15, eu tinha 15% de ⏎ chance de sobreviver. ⏎ Os dados me favoreceram e Lothar"
         }
       ]
     },
@@ -1295,9 +1559,9 @@
     {
       "material_id": "DB-0206",
       "paginas_lidas": 133,
-      "paginas_marcadas": 4,
+      "paginas_marcadas": 5,
       "classes": {
-        "PROSA": 4
+        "PROSA": 5
       },
       "achados": [
         {
@@ -1306,6 +1570,13 @@
           "face": 4,
           "entradas": [],
           "prova": "início de cada cena envol vendo um perigo, ⏎ role 1d4. Em um resultado ímpar, você fica ⏎ alquebrado até o fim da cena. Além disso, ⏎ seu companheiro inconveniente conta em ⏎ seu limite de parceiros. ⏎ Cabeça Quente"
+        },
+        {
+          "pagina": 77,
+          "classe": "PROSA",
+          "face": 4,
+          "entradas": [],
+          "prova": "Covarde ⏎ Seu lema é “aquele que foge hoje vive para lutar ⏎ amanhã”. Claro, se der para evitar a luta de amanhã ⏎ também, melhor! Você sofre –5 em testes de"
         },
         {
           "pagina": 86,
@@ -1357,6 +1628,23 @@
             2
           ],
           "prova": "Para cada dia investigando a floresta, ⏎ role 1d8 para um dos eventos abaixo. Cada ⏎ evento conta como uma cena para efeitos ⏎ que dependem dessa medida. ⏎ 1) Gorlogg Raivoso ⏎ O barulho de patas rapidamente batendo"
+        }
+      ]
+    },
+    {
+      "material_id": "DB-0209",
+      "paginas_lidas": 135,
+      "paginas_marcadas": 1,
+      "classes": {
+        "PROSA": 1
+      },
+      "achados": [
+        {
+          "pagina": 80,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "Espírito Atribulado Ao início de uma cena ⏎ de ação, Téspis precisa rolar 1d6. Com um ⏎ resultado 1, fica confusa. ⏎ Feridas na Alma Téspis é imune a magias que ⏎ causam efeitos mentais. Além disso, quem ⏎ tenta vasculhar seus pensamentos sofre 2d6"
         }
       ]
     },
@@ -1426,9 +1714,9 @@
     {
       "material_id": "DB-0213",
       "paginas_lidas": 139,
-      "paginas_marcadas": 2,
+      "paginas_marcadas": 3,
       "classes": {
-        "PROSA": 2
+        "PROSA": 3
       },
       "achados": [
         {
@@ -1437,6 +1725,13 @@
           "face": 8,
           "entradas": [],
           "prova": "um ataque, você causa +1d8 pontos de dano ⏎ +1d8 para cada PE que gastar (1 PE = +2d8; ⏎ 2 PE = +3d8; 3PE = +4d8). ⏎ • Nível de Afinidade 10: você recebe +5 ⏎ na Defesa e, quando bloqueia, recebe RD 5. ⏎ SocorriStA"
+        },
+        {
+          "pagina": 68,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "de Iniciativa igual a 19. Se os personagens ⏎ empatarem, cada um deve rolar 1d20. Aquele ⏎ que tirar o maior valor age primeiro em todas ⏎ as cenas. Em caso de empate entre uma ⏎ criatura e um personagem, o personagem ⏎ age primeiro — se o jogador não tem agência"
         },
         {
           "pagina": 79,
@@ -1617,11 +1912,28 @@
       ]
     },
     {
+      "material_id": "DB-0224",
+      "paginas_lidas": 129,
+      "paginas_marcadas": 1,
+      "classes": {
+        "PROSA": 1
+      },
+      "achados": [
+        {
+          "pagina": 88,
+          "classe": "PROSA",
+          "face": 2,
+          "entradas": [],
+          "prova": "1d2 câmaras. ⏎ • Rei: Um jogador deve rolar 1d2. Se o ⏎ resultado for par, é igual a uma carta 8, 9 ⏎ ou 10, mas a rolagem é feita na linha de ⏎ ND equivalente ao nível do personagem ⏎ –1. Se for ímpar, é igual a uma carta valete"
+        }
+      ]
+    },
+    {
       "material_id": "DB-0225",
       "paginas_lidas": 125,
-      "paginas_marcadas": 4,
+      "paginas_marcadas": 9,
       "classes": {
-        "PROSA": 3,
+        "PROSA": 8,
         "LISTA_QUEBRADA": 1
       },
       "achados": [
@@ -1642,6 +1954,38 @@
           "prova": "malmente. Sempre que ela sofrer dano, ⏎ role 1d6. ⏎ Se o resultado for 1, o morto-vivo ⏎ morre permanentemente. Se o resultado ⏎ for 2 a 6, o morto-vivo continua comba- ⏎ tendo com 0PV, sofrendo apenas alguma"
         },
         {
+          "pagina": 50,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [
+            7
+          ],
+          "prova": "semana de viagem, um grupo desse patamar ⏎ deve rolar 1d6. Com um resultado 1, todos ⏎ morrem instantaneamente. Com resultados ⏎ de 2 a 5, há um encontro aleatório — já ⏎ vamos falar sobre isso. Com um resultado ⏎ 6, nada acontece e os personagens podem"
+        },
+        {
+          "pagina": 55,
+          "classe": "PROSA",
+          "face": 4,
+          "entradas": [],
+          "prova": "Na edição de hoje, vamos inserir o ⏎ Oráculo dos Deuses nessa brincadeira e ⏎ aprender como os vinte deuses de Arton ⏎ podem mudar o funcionamento de uma"
+        },
+        {
+          "pagina": 56,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "Maldição. Uma vez por câmara para cada personagem, quando uma ⏎ magia for lançada, o mestre pode escolher rolar 1d6. Se o resultado ⏎ for 1, a magia falha, mas os PM são gastos mesmo assim. ⏎ Allihanna ⏎ Bênção. Ao descansar em qualquer local da masmorra, Allihanna ⏎ provê descanso em condição confortável. Em sua versão aprimorada,"
+        },
+        {
+          "pagina": 58,
+          "classe": "PROSA",
+          "face": 4,
+          "entradas": [
+            20
+          ],
+          "prova": "Maldição. Quando o grupo entra em uma câmara, cada personagem ⏎ deve rolar 1d4; se rolar 1, enquanto estiver na masmorra, suas rola- ⏎ gens de dados em testes são invertidas — 20 é considerado 1, 19 é ⏎ considerado 2 e assim por diante. ⏎ Hyninn ⏎ Bênção. Os personagens recebem +2 em testes de Acrobacia, Furtividade"
+        },
+        {
           "pagina": 69,
           "classe": "LISTA_QUEBRADA",
           "face": 6,
@@ -1651,6 +1995,13 @@
             4
           ],
           "prova": "do que um ataque repentino. ⏎ Role 1d4 ou escolha uma armadilha (veja ⏎ Tormenta20, p. 317) entre: 1 – arame farpado; ⏎ 2 – fosso camuflado; 3 – rede; 4 – virote. ⏎ Após definir uma delas, peça a todos um teste ⏎ de Investigação ou Sobrevivência contra"
+        },
+        {
+          "pagina": 89,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "derrotado, você pode colocá-lo em foco ⏎ e rolar 1d6. Se rolar 6 e houver outros ⏎ adversários na cena, o gigante se monta ⏎ novamente e desmarca todos os PV. ⏎ 89"
         },
         {
           "pagina": 90,
@@ -1786,9 +2137,9 @@
     {
       "material_id": "RT20-008",
       "paginas_lidas": 32,
-      "paginas_marcadas": 1,
+      "paginas_marcadas": 2,
       "classes": {
-        "PROSA": 1
+        "PROSA": 2
       },
       "achados": [
         {
@@ -1799,6 +2150,13 @@
             15
           ],
           "prova": "hostis de Arton, sem um navio ou carruagem aérea? ⏎ Role 1d6 em segredo para definir o número de ⏎ horas necessárias até a chegada de Tabalinn, o irmão ⏎ marinheiro de Durgalinn. Conforme o tempo passa, o ⏎ chifre treme mais e mais. Um teste de Misticismo (CD ⏎ 15) confirma que a aura mágica indica a aproximação"
+        },
+        {
+          "pagina": 17,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "muito graves. ⏎ Peça para um jogador rolar 1d6, o resultado define ⏎ o número de dias que Lia precisa descansar. Quando ⏎ acordar, ela não lembrará do que a deixou inconsciente. ⏎ Depois desse teste, Alvolis dirá: ⏎ “Posso tratá-la sozinho e talvez consiga reduzir"
         }
       ]
     },
@@ -2270,18 +2628,44 @@
     {
       "material_id": "PUB-CORACAO-DE-RUBI",
       "paginas_lidas": 130,
-      "paginas_marcadas": 7,
+      "paginas_marcadas": 11,
       "classes": {
-        "PROSA": 6,
-        "LISTA_PARCIAL": 1
+        "PROSA": 8,
+        "TABELA": 1,
+        "LISTA_PARCIAL": 1,
+        "LISTA_QUEBRADA": 1
       },
       "achados": [
+        {
+          "pagina": 19,
+          "classe": "PROSA",
+          "face": 4,
+          "entradas": [],
+          "prova": "No final de cada duas rodadas de combate, um ⏎ jogador deve rolar 1d4. Se rolar “1”, outro gorlogg ⏎ surge do rio e se junta à luta. Isso pode acontecer ⏎ até duas vezes, tornando o combate muito perigoso! ⏎ Lembre os jogadores que eles podem fugir e voltar ⏎ para a cidade. Remover a cauda de um gorlogg abatido"
+        },
         {
           "pagina": 20,
           "classe": "PROSA",
           "face": 6,
           "entradas": [],
           "prova": "Todos os testes têm CD 15. Cada sucesso revela uma ⏎ das informações abaixo (role 1d6 para definir qual). ⏎ Se os jogadores acumularem três falhas, são expulsos ⏎ da taverna por serem enxeridos demais. Isso encerra a ⏎ investigação. O grupo pode recorrer à violência, mas ⏎ lembre-os de que isso é um crime dentro da cidade,"
+        },
+        {
+          "pagina": 25,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "faz um teste, o jogador pode escolher “gastar” uma ⏎ testemunha para rolar 1d6 e adicionar esse resultado ⏎ ao valor final. O jogador pode decidir usar o dado ⏎ bônus após fazer o teste, mas deve fazê-lo antes do ⏎ mestre declarar se o teste passou ou não. ⏎ Cena 6"
+        },
+        {
+          "pagina": 56,
+          "classe": "TABELA",
+          "face": 6,
+          "entradas": [
+            1,
+            4
+          ],
+          "prova": "mágicas, mas não qual é o efeito dela. Um personagem ⏎ que beba o licor deve rolar 1d6: ⏎ 1-2) Personagem fica inebriado (–2 em testes de ⏎ Destreza e Sabedoria e em perícias baseadas nesses ⏎ atributos) até o final do dia. ⏎ 3) Nenhum efeito."
         },
         {
           "pagina": 59,
@@ -2315,6 +2699,16 @@
           "prova": "ARQUEMIS-B perde um dos efeitos da habilidade ⏎ Torres de Artilharia (role 1d4), até perder todos no ⏎ final da oitava rodada. ⏎ Fonte de Mana ⏎ “Há um reator interno... e ele é muito potente. Os ⏎ puristas não tiveram tempo de reunir artefatos mágicos"
         },
         {
+          "pagina": 112,
+          "classe": "LISTA_QUEBRADA",
+          "face": 20,
+          "entradas": [
+            10,
+            11
+          ],
+          "prova": "ar entra em combustão com chamas horrendas e sobrenaturais. ⏎ Cada jogador deve rolar 1d20. Com um resultado ⏎ ímpar, é atingido por uma coluna de chamas, sofrendo ⏎ 10d6 pontos de dano (metade fogo, metade trevas; ⏎ Ref CD 35 reduz à metade). Isso se repete por mais ⏎ 1d4 rodadas. Não há como escapar das labaredas, mas"
+        },
+        {
           "pagina": 119,
           "classe": "PROSA",
           "face": 6,
@@ -2333,9 +2727,9 @@
     {
       "material_id": "PUB-DUELO-DE-DRAGOES",
       "paginas_lidas": 581,
-      "paginas_marcadas": 19,
+      "paginas_marcadas": 20,
       "classes": {
-        "PROSA": 19
+        "PROSA": 20
       },
       "achados": [
         {
@@ -2381,6 +2775,13 @@
             15
           ],
           "prova": "hostis de Arton, sem um navio ou carruagem aérea? ⏎ Role 1d6 em segredo para definir o número de ⏎ horas necessárias até a chegada de Tabalinn, o irmão ⏎ marinheiro de Durgalinn. Conforme o tempo passa, o ⏎ chifre treme mais e mais. Um teste de Misticismo (CD ⏎ 15) confirma que a aura mágica indica a aproximação"
+        },
+        {
+          "pagina": 205,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "muito graves. ⏎ Peça para um jogador rolar 1d6, o resultado define ⏎ o número de dias que Lia precisa descansar. Quando ⏎ acordar, ela não lembrará do que a deixou inconsciente. ⏎ Depois desse teste, Alvolis dirá: ⏎ “Posso tratá-la sozinho e talvez consiga reduzir"
         },
         {
           "pagina": 233,
@@ -2480,12 +2881,21 @@
     {
       "material_id": "PUB-FIM-DOS-TEMPOS-1",
       "paginas_lidas": 229,
-      "paginas_marcadas": 9,
+      "paginas_marcadas": 10,
       "classes": {
-        "PROSA": 8,
+        "PROSA": 9,
         "TABELA": 1
       },
       "achados": [
+        {
+          "pagina": 38,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [
+            4
+          ],
+          "prova": "metade do preço. Porém, sempre que forem usados ⏎ deve-se rolar 1d6. Com um valor par, o item funciona. ⏎ Com um ímpar, funciona ao contrário (ácido, fogo ⏎ alquímico e granada causam seu dano no usuário, ⏎ bálsamo causa dano, essência de mana drena PM). ⏎ Fim dos Tempos"
+        },
         {
           "pagina": 50,
           "classe": "PROSA",
@@ -2559,9 +2969,9 @@
     {
       "material_id": "PUB-FIM-DOS-TEMPOS-2",
       "paginas_lidas": 326,
-      "paginas_marcadas": 20,
+      "paginas_marcadas": 22,
       "classes": {
-        "PROSA": 17,
+        "PROSA": 19,
         "LISTA_PARCIAL": 1,
         "TABELA": 2
       },
@@ -2572,6 +2982,13 @@
           "face": 6,
           "entradas": [],
           "prova": "ocorre se Vectora estiver atracada em Valkaria. Ao ⏎ fim de cada aventura, role 1d6. Com um resultado 6, ⏎ Vectora está chegando e os aventureiros podem pegar ⏎ este caso. A chance aumenta em +1 a cada aventura ⏎ (ou seja, apenas um resultado 6 depois da primeira ⏎ aventura, 5 ou 6 depois da segunda, 4, 5 ou 6 depois"
+        },
+        {
+          "pagina": 127,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "A CD do teste é 25. Com um sucesso, os jogadores ⏎ devem rolar 1d20. Com um resultado 1, é o grupo ⏎ certo. Testes adicionais não aumentam a dificuldade, ⏎ mas diminuem o tamanho do dado rolado. Com dois ⏎ sucessos, eles rolam 1d12; com três, 1d10; com quatro, ⏎ 1d8; com cinco, 1d6; com seis, 1d4; e com sete ou"
         },
         {
           "pagina": 128,
@@ -2718,6 +3135,13 @@
           "face": 4,
           "entradas": [],
           "prova": "barulhento ou maior nas salas 5, 6 e 9, como ⏎ se fossem monstros errantes. Então role 1d4 ⏎ para determinar a quantidade de bulettes ⏎ que surgem. Lembre-se apenas que, ao ⏎ contrário de monstros errantes comuns, os ⏎ bulettes não rolam na tabela de Reações,"
+        },
+        {
+          "pagina": 304,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "Sala 7 ⏎ Cemitério de Heróis ⏎ Esta sala retangular é adornada com vasos e urnas ⏎ funerárias. Na parede norte há uma porta de pedra e"
         }
       ]
     },
@@ -2726,8 +3150,9 @@
       "paginas_lidas": 128,
       "paginas_marcadas": 10,
       "classes": {
-        "PROSA": 7,
-        "LISTA_QUEBRADA": 3
+        "PROSA": 6,
+        "LISTA_QUEBRADA": 1,
+        "TABELA": 3
       },
       "achados": [
         {
@@ -2761,11 +3186,11 @@
         },
         {
           "pagina": 44,
-          "classe": "LISTA_QUEBRADA",
+          "classe": "TABELA",
           "face": 6,
           "entradas": [
-            6,
-            6
+            1,
+            3
           ],
           "prova": "dificílimo, exige um teste de Percepção (CD 30). ⏎ • Role 1d6 para a reação dos terriers: ⏎ 1-3) Atacam. Apenas aqueles ainda imóveis e não ⏎ percebidos agem na primeira rodada, os personagens ⏎ ficam surpreendidos. ⏎ 4-5) Fogem, mergulhando na pedra ou sumindo"
         },
@@ -2796,22 +3221,21 @@
         },
         {
           "pagina": 83,
-          "classe": "PROSA",
+          "classe": "TABELA",
           "face": 6,
           "entradas": [
-            3
+            1,
+            5
           ],
           "prova": "• Cada teste de Sobrevivência, bem-sucedido ou ⏎ não, resulta em um encontro aleatório (role 1d6 no ⏎ quadro acima). ⏎ 1-2. Rastros Recentes ⏎ As pegadas marcam a poeira como cortes no silêncio. ⏎ Botas pesadas, arrastadas, indo e voltando. Há algo"
         },
         {
           "pagina": 119,
-          "classe": "LISTA_QUEBRADA",
+          "classe": "TABELA",
           "face": 6,
           "entradas": [
-            3,
-            4,
-            5,
-            6
+            1,
+            5
           ],
           "prova": "falhas seguintes. ⏎ • Falhas seguintes. Role 1d6: ⏎ 1-2) O personagem é imobilizado pelos tentáculos, os demais ⏎ precisam libertá-lo. Os testes seguintes de todos sofrem ⏎ penalidade de –2. ⏎ 3) A luz é intensa demais. O personagem fica cego até deixar"
         },
@@ -2827,9 +3251,9 @@
     {
       "material_id": "PUB-HEROIS-DE-ARTON",
       "paginas_lidas": 332,
-      "paginas_marcadas": 26,
+      "paginas_marcadas": 31,
       "classes": {
-        "PROSA": 24,
+        "PROSA": 29,
         "LISTA_QUEBRADA": 2
       },
       "achados": [
@@ -2864,6 +3288,34 @@
           "face": 6,
           "entradas": [],
           "prova": "pontos de dano de essência e fica vulnerável por 1 ⏎ rodada. Esse dano aumenta em +1d6 para cada círculo ⏎ de magia acima do 1º que você puder lançar. Quando ⏎ faz um ataque como parte da execução de uma magia ⏎ (como pelo aprimoramento de Toque Chocante), você ⏎ pode usar este poder no lugar do ataque. e"
+        },
+        {
+          "pagina": 73,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "um dado da habilidade (por exemplo, um 5 ou 6 ao ⏎ rolar 1d6), role um dado extra. Pré-requisito: 5º nível ⏎ de ladino. ⏎ Bombardeiro Furtivo ⏎ Você pode usar Ataque Furtivo ao utilizar prepa- ⏎ rados alquímicos de dano. Pré-requisito: treinado em"
+        },
+        {
+          "pagina": 78,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "máximo em um dado da habilidade (por exemplo, um ⏎ 5 ou 6 ao rolar 1d6), role um dado extra. Pré-requisito: ⏎ 5º nível de nobre. ⏎ Protocolo Impecável ⏎ Quando chega em um ambiente social (veja Fofocas ⏎ da Corte), você pode gastar 2 PM e fazer um teste de"
+        },
+        {
+          "pagina": 90,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "• Sempre que você lança uma magia de glamour ⏎ que não pede testes de resistência, precisa rolar 1d6. ⏎ Se rolar 1, a magia não funciona (mas você gasta os ⏎ PM mesmo assim) e você não pode mais lançar magias ⏎ de glamour até o fim da cena. ⏎ • Sempre que você lança uma magia de glamour"
+        },
+        {
+          "pagina": 91,
+          "classe": "PROSA",
+          "face": 10,
+          "entradas": [],
+          "prova": "Glamour Maior ⏎ Duende, Eiradaan, Sílfide ⏎ Você aprende mais três magias, de 1º ou 2º cír- ⏎ culo, arcanas ou divinas, que pode lançar como ma-"
         },
         {
           "pagina": 92,
@@ -3004,6 +3456,13 @@
           "prova": "• Ferimento Permanente. Você perde 1 ponto per- ⏎ manente em um atributo (role 1d6, sendo 1 Força, ⏎ 2 Destreza e assim por diante). A critério do mestre, ⏎ isso pode ser substituído por uma complicação coe- ⏎ rente. Um ferimento permanente pode ser curado pe- ⏎ las magias Desejo ou Intervenção Divina, mas um perso-"
         },
         {
+          "pagina": 313,
+          "classe": "PROSA",
+          "face": 4,
+          "entradas": [],
+          "prova": "sua próxima rolagem de encontro, o grupo deverá ⏎ rolar 1d4. Após isso, a categoria volta para padrão — a ⏎ menos, é claro, que os personagens continuem com ⏎ seu comportamento descuidado. ⏎ Exemplo de Tabela de Encontros Aleatórios ⏎ A seguir, uma tabela de encontros aleatórios como exemplo. O Templo do Conflito Eterno era a sede de uma ordem de"
+        },
+        {
           "pagina": 319,
           "classe": "PROSA",
           "face": 12,
@@ -3014,7 +3473,9 @@
           "pagina": 328,
           "classe": "PROSA",
           "face": 6,
-          "entradas": [],
+          "entradas": [
+            2
+          ],
           "prova": "Fenômeno Mágico. Um evento bizarro e ⏎ sobrenatural. Role 1d6: 1) Mortos vagam pela terra! ⏎ Você não pode fazer ações de domínio nesse turno. ⏎ 2-3) Uma comitiva feérica visita e traz o caos (troca ⏎ bebês por duendes, faz as vacas ficarem inteligentes ⏎ e atacarem os fazendeiros...). Você sofre –5 nas ações"
         },
         {
@@ -3029,9 +3490,9 @@
     {
       "material_id": "PUB-LIVRO-BASICO",
       "paginas_lidas": 407,
-      "paginas_marcadas": 24,
+      "paginas_marcadas": 28,
       "classes": {
-        "PROSA": 24
+        "PROSA": 28
       },
       "achados": [
         {
@@ -3040,6 +3501,13 @@
           "face": 6,
           "entradas": [],
           "prova": "equivale a 1 e um resultado par equivale a 2), d3 ⏎ (role 1d6, divida o resultado por 2 e arredonde para ⏎ cima) e d% (role dois dados de dez faces, um para a ⏎ dezena e outro para a unicade; em uma rolagem de ⏎ 00, o resultado é 100). Você pode adquirir os dados ⏎ no site da Jambô. Na falta deles, o aplicativo oficial"
+        },
+        {
+          "pagina": 17,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "Teste. A mecânica básica do jogo. Sempre ⏎ que você tenta uma ação difícil, precisa rolar 1d20, ⏎ somar quaisquer modificadores aplicáveis e com- ⏎ parar o resultado com uma dificuldade estipulada ⏎ pelo mestre. Testes são explicados em detalhes no ⏎ Capítulo 5: Jogando."
         },
         {
           "pagina": 45,
@@ -3140,11 +3608,32 @@
           "prova": "para as quais nenhuma perícia se aplica. Para fazer ⏎ um teste de atributo, role 1d20 e some o valor do ⏎ atributo apropriado. ⏎ Teste de Atributo = ⏎ 1d20 + Atributo ⏎ Aqui estão alguns exemplos de testes de atributo,"
         },
         {
+          "pagina": 228,
+          "classe": "PROSA",
+          "face": 20,
+          "entradas": [],
+          "prova": "realizar a tarefa com calma, sem chance para erros. ⏎ Em vez de rolar 1d20, considere um resultado 10 ⏎ automático. Isso costuma bastar para muitas tarefas. ⏎ Escolher 20. Quando não há pressão e a tare- ⏎ fa não oferece nenhuma consequência ou penalidade ⏎ em caso de falha, você pode escolher 20. Isso signi-"
+        },
+        {
           "pagina": 236,
           "classe": "PROSA",
           "face": 4,
           "entradas": [],
           "prova": "causou. O tipo de dado depende da arma ou ataque ⏎ utilizado — por exemplo, 1d4 para uma adaga ou ⏎ 1d8 para uma espada longa. O dano de cada arma ⏎ é descrito no Capítulo 3: Equipamento. Para ⏎ ataques corpo a corpo ou com armas de arremesso, ⏎ você soma sua Força na rolagem de dano."
+        },
+        {
+          "pagina": 275,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "passadas. Um personagem que entre em uma ruína ⏎ deve rolar 1d6. Com um resultado 1 ou 2, a ruína ⏎ possui apenas uma ameaça (normalmente uma ar- ⏎ madilha ou monstro, a critério do mestre). Com um ⏎ resultado 3 ou 4, estará vazia. Com um resultado ⏎ 5, possui uma ameaça e um tesouro. Com um re-"
+        },
+        {
+          "pagina": 280,
+          "classe": "PROSA",
+          "face": 10,
+          "entradas": [],
+          "prova": "ciano que viu um bandido procurado do outro lado do ⏎ mercado. Na dúvida, o mestre pode rolar 1d10 x 3m. ⏎ Conduzindo a Perseguição ⏎ Para conduzir uma perseguição, utilize as regras ⏎ de corrida, descritas na perícia Atletismo (veja a ⏎ página 116). Cada participante faz um teste de Atle-"
         },
         {
           "pagina": 285,
@@ -3211,11 +3700,18 @@
     {
       "material_id": "PUB-UMA-VISITA-A-VECTORA",
       "paginas_lidas": 42,
-      "paginas_marcadas": 4,
+      "paginas_marcadas": 5,
       "classes": {
-        "PROSA": 4
+        "PROSA": 5
       },
       "achados": [
+        {
+          "pagina": 7,
+          "classe": "PROSA",
+          "face": 6,
+          "entradas": [],
+          "prova": "uma rodada de exploração em Vectora. Além disso, ⏎ um dos jogadores deve rolar 1d6. Em um resultado 1 ⏎ ou 2, um acidente acontece — todos os personagens ⏎ no veículo sofrem 8d6 pontos de dano de impacto e ⏎ precisam voltar para a fila! T$ 10 por pessoa. ⏎ Carona alada. Ginetes de grifos, magos com"
+        },
         {
           "pagina": 17,
           "classe": "PROSA",
@@ -3242,18 +3738,18 @@
         {
           "pagina": 37,
           "classe": "PROSA",
-          "face": 20,
+          "face": 6,
           "entradas": [],
-          "prova": "encontro aleatório acontece; nesse caso, eles devem ⏎ rolar 1d20 na tabela abaixo para determinar qual. ⏎ A critério do mestre, uma nova rolagem de encontro ⏎ aleatório pode acontecer sempre que os personagens ⏎ mudarem de setor. ⏎ Tabela: Encontros em Vectora"
+          "prova": "No início de cada dia em Vectora, os perso- ⏎ nagens devem rolar 1d6. Em um resultado 1, um ⏎ encontro aleatório acontece; nesse caso, eles devem ⏎ rolar 1d20 na tabela abaixo para determinar qual. ⏎ A critério do mestre, uma nova rolagem de encontro ⏎ aleatório pode acontecer sempre que os personagens"
         }
       ]
     }
   ],
   "totais": {
-    "PROSA": 282,
-    "TABELA": 13,
+    "PROSA": 330,
     "LISTA_QUEBRADA": 10,
-    "LISTA_PARCIAL": 7,
-    "paginas": 312
+    "LISTA_PARCIAL": 8,
+    "TABELA": 20,
+    "paginas": 368
   }
 }

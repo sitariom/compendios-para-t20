@@ -22,6 +22,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const zlib = require('zlib');
 
 const { lerExtracao } = require('./extrair-tabelas');
 const { entradasDeLoja, achatarLinhas } = require('./varrer-itens');
@@ -110,7 +111,8 @@ function itensDeFichaEmLinha(materialId) {
  * ficha impressa traz só categoria e preço, e é isso que o documento carrega.
  */
 const CATEGORIA_MAGICA = '(?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)';
-const RE_CAUDA_MAGICA = /((?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)[a-zà-ú ]{0,25}?),?\s*pre[çc]o\s*T\$\s*([\d.,]+)\s*\.?/i;
+const RE_CAUDA_MAGICA =
+  /((?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)[a-zà-ú ]{0,25}?)[,;]?\s*pre[çc]o\s*T\$\s*([\d.,]+)\s*\.?/i;
 const RE_DIVINDADE = /^[A-ZÀ-Ú][a-zà-ú]{2,18}$/;
 
 function nomeDoCatalogoMagico(buffer) {
@@ -333,6 +335,182 @@ function itensDeCatalogoMagico(materialId) {
   return itens;
 }
 
+/**
+ * Item de catálogo em que o NOME é tipográfico. No Coração de Rubi p. 61 o nome sai em
+ * `IowanOldStyle-Black` e o corpo em `IowanOldStyle-Roman`; o texto sozinho não distingue
+ * `Pingente da Sereia Adormecida` de uma linha qualquer. `scripts/extract-destaques.py` guarda as
+ * linhas em fonte de destaque, e aqui elas viram candidatas a nome.
+ *
+ * A aceitação é dura: só vira item quando a ficha impressa (`Acessório menor; preço T$ 3.000.`)
+ * fecha o trecho entre este destaque e o próximo. Destaque sem ficha é título de seção ou
+ * cabeçalho de caixa, e fica fora.
+ */
+const RE_CAUDA_VEICULO =
+  /((?:Ve[íi]culo|Embarca[çc][ãa]o)\s+[A-Za-zÀ-ú]+)[^.]{0,400}?pre[çc]o\s*:\s*T\$\s*([\d.,]+)/i;
+
+const DESTAQUES_DIR = path.join(ROOT, 'catalogo', 'materiais');
+
+function lerDestaques(materialId) {
+  const arquivo = path.join(DESTAQUES_DIR, materialId, 'destaques.json.gz');
+  if (!fs.existsSync(arquivo)) return null;
+  try {
+    const dados = JSON.parse(zlib.gunzipSync(fs.readFileSync(arquivo)).toString('utf8'));
+    return Array.isArray(dados.paginas) ? dados.paginas : null;
+  } catch {
+    return null;
+  }
+}
+
+const semAcento = (t) =>
+  String(t)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+
+/**
+ * Veículo comprado: navio/embarcação com ficha de preço (`preço: T$ 12.000`).
+ *
+ * Duas formas de nome na mesma página: run-in em negrito (`Prosciutto Del Mare. O famoso Presunto`)
+ * e parágrafo comum (`Caronte. O famoso navio de Draco Mandíbula`). O primeiro vem dos destaques;
+ * quando não há destaque, o nome é o último candidato válido antes da ficha — a validação exige
+ * uma frase curta (até 6 palavras, sem dígito), o que rejeita prosa como `É equipado com dois
+ * canhões (veja a seguir)`.
+ */
+const VALIDACAO_NOME = /^(Mas|E|Ou|Al[ée]m|Por[ée]m|Tamb[ée]m|Ent[ãa]o|Assim|Quando|Se|Como|Este|Esta|Estes|Estas|Esse|Essa|Esses|Essas|Um|Uma|Todo|Toda|Todos|Todas|N[ãa]o|Para|Com|Sem|Depois|Antes|Cada|Outro|Outra|Nem|Ainda|É|S[ãa]o|Feita|Feito|Foi|Tem|Pode|Cada)\b/;
+
+function nomeDeVeiculoValido(nome) {
+  const limpo = String(nome || '').trim();
+  if (limpo.length < 3 || limpo.length > 55) return false;
+  if (/\d/.test(limpo) || /[.!?]$/.test(limpo)) return false;
+  if (limpo.split(/\s+/).length > 6) return false;
+  if (VALIDACAO_NOME.test(limpo)) return false;
+  return true;
+}
+
+function itensDeVeiculo(materialId) {
+  const paginas = lerExtracao(materialId) || [];
+  const destaques = lerDestaques(materialId) || [];
+  const itens = [];
+  for (const pg of paginas) {
+    const linhas = String(pg.texto || '')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const texto = achatarLinhas(linhas);
+    const marcas = destaques.find((p) => p.pagina === pg.pagina)?.destaques || [];
+    const re = new RegExp(RE_CAUDA_VEICULO.source, 'gi');
+    // Uma vez consumido, o destaque não nomeia outra ficha: o negrito do navio anterior não pode
+    // batizar o próximo (`Prosciutto Del Mare` nomeando o `Caronte`).
+    const usados = new Set();
+    let m;
+    while ((m = re.exec(texto))) {
+      const fichaInicio = m.index;
+      // Nome em destaque: o run-in em negrito traz nome + começo da descrição.
+      let nome = null;
+      let posicao = -1;
+      for (const d of marcas) {
+        const primeiro = (d.texto.match(/^([^.]{3,60})\.\s/) || [null, d.texto])[1].trim();
+        if (!nomeDeVeiculoValido(primeiro)) continue;
+        const pos = texto.lastIndexOf(primeiro, fichaInicio);
+        if (pos < 0 || fichaInicio - pos > 1200) continue;
+        if (usados.has(pos)) continue;
+        if (pos > posicao) {
+          posicao = pos;
+          nome = primeiro;
+        }
+      }
+      // Sem destaque: último candidato curto antes da ficha.
+      if (!nome) {
+        const antes = texto.slice(Math.max(0, fichaInicio - 900), fichaInicio);
+        const candidatos = [...antes.matchAll(/(?:^|(?<=[.!?])\s)([A-ZÀ-Ú][^.!?]{2,60})\.\s/g)].map((x) => x[1]);
+        for (let i = candidatos.length - 1; i >= 0; i--) {
+          if (!nomeDeVeiculoValido(candidatos[i])) continue;
+          nome = candidatos[i].trim();
+          posicao = texto.lastIndexOf(nome, fichaInicio);
+          break;
+        }
+      }
+      if (!nome || posicao < 0) continue;
+      const descricao = texto
+        .slice(posicao + nome.length, fichaInicio)
+        .replace(/^[\s.]+/, '')
+        .trim();
+      if (posicao >= 0) usados.add(posicao);
+      itens.push({
+        nome,
+        categoria: m[1].trim(),
+        preco: Number(String(m[2]).replace(/\./g, '').replace(',', '.')) || 0,
+        preco_texto: m[2],
+        espacos: 0,
+        descricao_verbatim: descricao.slice(0, 1200),
+        pagina: pg.pagina,
+        prova: m[0].trim(),
+        forma: 'veiculo'
+      });
+    }
+  }
+  return itens;
+}
+
+function itensDeDestaque(materialId) {
+  const paginasDestaques = lerDestaques(materialId);
+  if (!paginasDestaques) return [];
+  const paginas = lerExtracao(materialId) || [];
+  const itens = [];
+  for (const pg of paginas) {
+    const marcas = paginasDestaques.find((p) => p.pagina === pg.pagina);
+    const destaques = (marcas && marcas.destaques) || [];
+    if (destaques.length < 2) continue;
+    const linhas = String(pg.texto || '')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const indices = destaques
+      .map((d) => {
+        const alvo = semAcento(d.texto);
+        const idx = linhas.findIndex((l) => semAcento(l) === alvo);
+        return idx >= 0 ? { ...d, idx } : null;
+      })
+      .filter(Boolean)
+      .sort((a, b) => a.idx - b.idx);
+    for (let i = 0; i < indices.length; i++) {
+      const marca = indices[i];
+      const fim = i + 1 < indices.length ? indices[i + 1].idx : linhas.length;
+      if (fim <= marca.idx + 1) continue;
+      const corpo = linhas
+        .slice(marca.idx + 1, fim)
+        .join(' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      // Nome de item não tem dígito nem fecha em ponto: linha de ficha (`Perícias Guerra +21,
+      // Intuição +19.`) é destaque tipográfico, mas nunca nome.
+      const destaque = marca.texto.replace(/\s+/g, ' ').trim();
+      const nome = (destaque.match(/^([^.]{3,60})\.\s/) || [null, destaque])[1].replace(/\.$/, '').trim();
+      if (nome.length < 3 || nome.length > 60 || /\d/.test(nome) || /\.$/.test(nome)) continue;
+      // Duas fichas possíveis: item mágico (`Acessório menor; preço T$ 3.000.`) e veículo
+      // (`Veículo Enorme, ... preço: T$ 12.000.`). O preço é o mesmo dado; muda a forma.
+      const ficha = RE_CAUDA_MAGICA.exec(corpo) || RE_CAUDA_VEICULO.exec(corpo);
+      if (!ficha) continue;
+      const descricao = corpo.slice(0, ficha.index).trim();
+      if (descricao.replace(/[^A-Za-zÀ-ÿ0-9]/g, '').length < 10) continue;
+      itens.push({
+        nome,
+        categoria: ficha[1].trim(),
+        preco: Number(String(ficha[2]).replace(/\./g, '').replace(',', '.')) || 0,
+        preco_texto: ficha[2],
+        espacos: 0,
+        descricao_verbatim: descricao.slice(0, 1200),
+        pagina: pg.pagina,
+        prova: ficha[0].trim(),
+        forma: 'destaque_tipografico'
+      });
+    }
+  }
+  return itens;
+}
+
 /** Itens de prosa de um material, deduplicados por nome (a mesma entrada pode repetir na página). */
 function itensDeProsa(materialId) {
   const paginas = lerExtracao(materialId) || [];
@@ -353,7 +531,9 @@ function itensDeProsa(materialId) {
     ...itensDeCatalogoMagico(materialId),
     ...itensDeFichaEmLinha(materialId),
     ...itensDeCaixaDeArma(materialId),
-    ...itensDeTabelaCabecalho(materialId)
+    ...itensDeTabelaCabecalho(materialId),
+    ...itensDeDestaque(materialId),
+    ...itensDeVeiculo(materialId)
   ]) {
     const chave = item.nome.toLowerCase();
     if (vistos.has(chave)) continue;
@@ -464,6 +644,9 @@ module.exports = {
   itensDeCaixaDeArma,
   itensDeTabelaCabecalho,
   itensDaTabela,
+  itensDeDestaque,
+  itensDeVeiculo,
+  nomeDeVeiculoValido,
   desversalete,
   normalizar
 };

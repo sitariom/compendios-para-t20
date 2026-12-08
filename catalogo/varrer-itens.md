@@ -29,7 +29,7 @@ Materiais varridos: **178** · com item na fonte: **28** · sem item: **150**
 
 ### `DB-0123` — 1 página(s): ITEM_SIMPLES 1
 - **p. 49** — ITEM_SIMPLES
-  > clava. Arma Exótica • Preço 5 TO • Peso 2kg old Dragon: dependendo de como estiver sendo
+  > clava. Arma Exótica • Preço 5 TO • Peso 2kg Mas de todos os costumes dos kenders, o mais
 
 ### `DB-0124` — 1 página(s): FICHA 1
 - **p. 37** — FICHA
@@ -73,11 +73,11 @@ Materiais varridos: **178** · com item na fonte: **28** · sem item: **150**
 
 ### `DB-0211` — 1 página(s): TABELA_DE_ARMAS 1
 - **p. 70** — TABELA_DE_ARMAS
-  > T$ 100 ⏎ T$ 200 ⏎ T$ 400 ⏎ T$ 800 ⏎ T$ 1.600 ⏎ T$ 3.200
+  > seu custo de manutenção é de T$ 800 e ela ⏎ T$ 100 ⏎ T$ 200 ⏎ T$ 400 ⏎ T$ 800 ⏎ T$ 1.600
 
 ### `DB-0227` — 1 página(s): TABELA_DE_ARMAS 1
 - **p. 18** — TABELA_DE_ARMAS
-  > poção de 1 PM custa T$ 30, então o custo ⏎ para fabricá-la deveria ser T$ 10. Porém, a ⏎ de T$ 30! Qual é o valor correto? ⏎ Itens de Uso Único: T$ 30 x o custo em PM da ⏎ você gasta T$ 10 em matéria-prima.  ■
+  > poção de 1 PM custa T$ 30, então o custo ⏎ para fabricá-la deveria ser T$ 10. Porém, a ⏎ de T$ 30! Qual é o valor correto? ⏎ Itens de Uso Único: T$ 30 x o custo em PM da ⏎ você gasta T$ 10 em matéria-prima. ■
 
 ### `PUB-AMEACAS-DE-ARTON` — 4 página(s): TABELA_DE_ARMAS 4
 - **p. 63** — TABELA_DE_ARMAS
@@ -167,7 +167,7 @@ Materiais varridos: **178** · com item na fonte: **28** · sem item: **150**
 - **p. 28** — ENTRADA_DE_LOJA
   > Catalisador, T$ 300. (+1)
 - **p. 33** — ENTRADA_DE_LOJA
-  > Equipamento de aventura, T$ 300, 0,5 espaço. (+2)
+  > Equipamento de aventura, T$ 360, 0,5 espaço. (+1)
 
 ### `PUB-VOZ-DAS-MARES` — 1 página(s): TABELA_DE_ARMAS 1
 - **p. 9** — TABELA_DE_ARMAS

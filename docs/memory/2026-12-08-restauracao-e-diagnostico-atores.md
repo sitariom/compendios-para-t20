@@ -373,3 +373,66 @@ regenerado inteiro: **232 itens em 11 materiais**.
 Suíte **177/177** (6 testes novos da tabela) · `test:packs` 4/4 · `audit` **261** (sem erro novo)
 · `validate:conformance` acusa **164 falhas de legado** em ~33 atores de packs *Ameaças* em
 formato pré-canônico (falham os 5 marcadores, não só a citação) — próxima frente de correção.
+
+## 14. Duas formas novas de item e três bugs de régua — 181/182
+
+O placar saiu de **174** para **181 de 182** materiais completos. Nada foi inventado: cada item saiu
+com nome, preço e descrição verbatim, e cada correção de extrator foi provada contra a página.
+
+### Formas novas de item (5ª e 6ª)
+
+1. **Destaque tipográfico** (`itensDeDestaque`). No Coração de Rubi o nome do item sai em
+   `IowanOldStyle-Black` e o corpo em `IowanOldStyle-Roman`; o texto sozinho não distingue
+   `Pingente da Sereia Adormecida` de uma linha de prosa. Entrou `scripts/extract-destaques.py`:
+   compara cada linha com a fonte dominante da página e guarda as linhas em fonte de destaque.
+   O item só nasce quando a ficha em prosa (`Acessório menor; preço T$ 3.000.`) fecha o trecho
+   entre este destaque e o próximo — destaque sem ficha é título de seção e fica fora.
+2. **Veículo** (`itensDeVeiculo`). Guerra Artoniana p. 139 imprime navios com a ficha
+   `Veículo Enorme, ..., preço: T$ 12.000.` — **dois-pontos** no preço, categoria `Veículo`. Nome por
+   destaque quando o run-in é negrito (`Prosciutto Del Mare. O famoso...`) e, quando o parágrafo é
+   comum (`Caronte. O famoso navio...`), pelo último candidato curto antes da ficha. Um destaque
+   consumido não batiza a ficha seguinte: sem isso o `Prosciutto` nomeava o `Caronte`.
+
+### Três bugs de régua (cada um escondia tabela/item)
+
+1. **`extract-layout.py` filtrava número por LINHA** (seção 13): a célula `2` da coluna Espaços
+   sumia. Corrigido por BLOCO.
+2. **`RE_ENTRADA` não aceitava faixa com texto.** `7-8) Calmaria` (DB #207 p. 71) não é intervalo
+   sem texto — é entrada que cobre dois resultados. A tabela parecia ter 6 entradas para um `1d8` e
+   era recusada. Agora `entradaDaLinha()` devolve `{numero, ate}` e a aceitação passou de "N
+   entradas = face" para "cobertura = face".
+3. **A instrução de rolagem no infinitivo não contava.** O extrator só aceitava `Role 1d8`; a
+   DB #147 p. 19 diz `um dos jogadores deve rolar 1d6` e a tabela existia. A triagem de tipos já
+   aceitava as duas formas — o lado estreito era o extrator. Alargado, e a varredura sincronizada.
+
+**Efeito medido:** páginas classificadas como TABELA 13 → 20 na varredura; DB-0207 (d8 com
+`7-8) Calmaria`) e PUB-GHANOR-RPG, DB-0141 e PUB-FÚLGOR ganharam tabelas que já estavam impressas.
+A junção de páginas passou a preferir a MENOR janela (2 páginas em vez de 3): a tabela da DB #207
+saía citada como p. 69 quando começa na p. 70.
+
+### O relatório que se apagava sozinho
+
+`extrair-itens-prosa.js --material` **substituía** `catalogo/itens-prosa.json` em vez de recortar.
+O run do Hoopak tinha deixado o arquivo com **1 material** (era 11). Agora `--material` mescla;
+regenerado: **246 itens em 13 materiais**.
+
+### Decisões com prova, não com heurística
+
+DB-0211 p. 70 imprime custo de **base/manutenção** (T$ 100/200/400/800/1.600) e DB-0227 p. 18
+responde dúvida de **custo de fabrico** de poção. Nenhum item. Em vez de inventar um heurístico que
+poderia esconder trabalho futuro, entrou `catalogo/decisoes-itens.json`: decisão revisada à mão,
+com trecho verbatim e página, que só resolve PENDENTE (nunca sobrepõe CRIADO nem FORA_DE_ESCOPO).
+
+### O que ficou pendente (1 de 182)
+
+**PUB-GHANOR-LIVRO-DAS-BUSCAS · tabelas.** A p. 36 tem **duas** tabelas na mesma página: uma de
+encontros com títulos em caixa alta quebrados em duas linhas (`1. ESTAMOS SENDO / OBSERVADOS!`) e
+outra `1D10 | O GRUPO...` sem número por linha (o valor é a ordem). Transcrever isso exige juntar
+título de duas linhas e parear tabela sem entrada numerada — o extrator atual cortaria os títulos no
+meio. Fica PENDENTE com o motivo, não AUSENTE (a fonte imprime tabela).
+
+### Placar e gates
+
+**181/182** · atores 104/104 · itens 33 CRIADO (0 pendente) · tabelas 50 (1 pendente) · diários e
+macros 0 pendentes. Suíte **181/181** (7 testes novos: 6 da tabela com cabeçalho + 4 de destaque e
+veículo, descontando os 3 que já existiam) · `test:packs` 4/4 · `audit` **261** (sem erro novo).

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T04:58:58.354Z",
+  "gerado_em": "2026-12-08T19:47:03.649Z",
   "materiais": [
     {
       "material_id": "PUB-BESTIARIO-FOLCLORE",
@@ -201,10 +201,10 @@
           "pagina": 49,
           "classe": "ITEM_SIMPLES",
           "linhas_de_ficha": [
-            "clava. Arma Exótica • Preço 5 TO • Peso 2kg old Dragon: dependendo de como estiver sendo",
-            "Tamanho M • Preço 5 PO  • Peso 2kg DRAGÃO – 94"
+            "clava. Arma Exótica • Preço 5 TO • Peso 2kg Mas de todos os costumes dos kenders, o mais",
+            "Tamanho M • Preço 5 PO • Peso 2kg cordas, botões, dentes de animais, ossos, frutas"
           ],
-          "prova": "clava. Arma Exótica • Preço 5 TO • Peso 2kg old Dragon: dependendo de como estiver sendo"
+          "prova": "clava. Arma Exótica • Preço 5 TO • Peso 2kg Mas de todos os costumes dos kenders, o mais"
         }
       ]
     },
@@ -1073,7 +1073,7 @@
           "pagina": 70,
           "classe": "TABELA_DE_ARMAS",
           "valores_em_to": 7,
-          "prova": "T$ 100 ⏎ T$ 200 ⏎ T$ 400 ⏎ T$ 800 ⏎ T$ 1.600 ⏎ T$ 3.200"
+          "prova": "seu custo de manutenção é de T$ 800 e ela ⏎ T$ 100 ⏎ T$ 200 ⏎ T$ 400 ⏎ T$ 800 ⏎ T$ 1.600"
         }
       ]
     },
@@ -1226,7 +1226,7 @@
           "pagina": 18,
           "classe": "TABELA_DE_ARMAS",
           "valores_em_to": 5,
-          "prova": "poção de 1 PM custa T$ 30, então o custo ⏎ para fabricá-la deveria ser T$ 10. Porém, a ⏎ de T$ 30! Qual é o valor correto? ⏎ Itens de Uso Único: T$ 30 x o custo em PM da ⏎ você gasta T$ 10 em matéria-prima.  ■"
+          "prova": "poção de 1 PM custa T$ 30, então o custo ⏎ para fabricá-la deveria ser T$ 10. Porém, a ⏎ de T$ 30! Qual é o valor correto? ⏎ Itens de Uso Único: T$ 30 x o custo em PM da ⏎ você gasta T$ 10 em matéria-prima. ■"
         }
       ]
     },
@@ -2030,8 +2030,8 @@
         {
           "pagina": 33,
           "classe": "ENTRADA_DE_LOJA",
-          "itens": 3,
-          "prova": "Equipamento de aventura, T$ 300, 0,5 espaço. (+2)"
+          "itens": 2,
+          "prova": "Equipamento de aventura, T$ 360, 0,5 espaço. (+1)"
         }
       ]
     },

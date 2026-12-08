@@ -544,6 +544,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0207-tabelas",
+      "label": "Tabelas (DB-0207)",
+      "path": "packs/revistas/dragao-brasil/edicao-207/db-0207-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0208-ameacas",
       "label": "Ameaças (DB-0208)",
       "path": "packs/revistas/dragao-brasil/edicao-208/db-0208-ameacas",
@@ -1538,6 +1545,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-cor-rubi-equipamentos",
+      "label": "Equipamentos (PUB-CORACAO-DE-RUBI)",
+      "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-cor-rubi-tabelas",
       "label": "Tabelas (PUB-CORACAO-DE-RUBI)",
       "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-tabelas",
@@ -1769,6 +1783,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ghanor-rpg-tabelas",
+      "label": "Tabelas (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-guerra-art-ameacas",
       "label": "Ameaças (PUB-GUERRA-ARTONIANA)",
       "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-ameacas",
@@ -1780,6 +1801,13 @@
       "label": "Diários (PUB-GUERRA-ARTONIANA)",
       "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guerra-art-equipamentos",
+      "label": "Equipamentos (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-equipamentos",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -1801,6 +1829,13 @@
       "label": "Diários (PUB-GUIA-DE-NPCS)",
       "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-equipamentos",
+      "label": "Equipamentos (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-equipamentos",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -3051,7 +3086,8 @@
           "name": "Edição 207",
           "sorting": "m",
           "packs": [
-            "db-0207-diarios"
+            "db-0207-diarios",
+            "db-0207-tabelas"
           ]
         },
         {
@@ -3632,7 +3668,8 @@
           "packs": [
             "pub-cor-rubi-diarios",
             "pub-cor-rubi-ameacas",
-            "pub-cor-rubi-tabelas"
+            "pub-cor-rubi-tabelas",
+            "pub-cor-rubi-equipamentos"
           ]
         },
         {
@@ -3694,7 +3731,8 @@
           "packs": [
             "pub-guerra-art-diarios",
             "pub-guerra-art-tabelas",
-            "pub-guerra-art-ameacas"
+            "pub-guerra-art-ameacas",
+            "pub-guerra-art-equipamentos"
           ]
         },
         {
@@ -3710,7 +3748,8 @@
           "packs": [
             "pub-guia-npcs-diarios",
             "pub-guia-npcs-tabelas",
-            "pub-guia-npcs-ameacas"
+            "pub-guia-npcs-ameacas",
+            "pub-guia-npcs-equipamentos"
           ]
         },
         {
@@ -3810,7 +3849,8 @@
           "sorting": "m",
           "packs": [
             "pub-ghanor-rpg-diarios",
-            "pub-ghanor-rpg-armas"
+            "pub-ghanor-rpg-armas",
+            "pub-ghanor-rpg-tabelas"
           ]
         },
         {

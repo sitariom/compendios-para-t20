@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-08T19:30:32.317Z",
+  "gerado_em": "2026-12-08T20:19:23.126Z",
   "totais": {
-    "itens": 232,
-    "materiais": 11
+    "itens": 246,
+    "materiais": 13
   },
   "materiais": [
     {
@@ -473,6 +473,17 @@
           "forma": "tabela_cabecalho"
         },
         {
+          "nome": "Bacamarte",
+          "categoria": "",
+          "preco": 450,
+          "preco_texto": "450",
+          "espacos": 2,
+          "descricao_verbatim": "Esta arma de fogo tem boca larga, capaz de espalhar a munição como um cone de 6m (seu alcance máximo). Para atacar, faça um ataque à distância e compare com a Defesa de cada criatura na área. Recarregar exige uma ação completa e 2 balas. Arma de fogo de duas mão • Dano 4d6 • Crítico 19/x3 • Perfuração.",
+          "pagina": 70,
+          "prova": "Bacamarte · T$ 450 · 2",
+          "forma": "tabela_cabecalho"
+        },
+        {
           "nome": "Elixir da vida",
           "categoria": "",
           "preco": 210,
@@ -481,6 +492,17 @@
           "descricao_verbatim": "Ingerir este tônico analgésico é uma ação padrão e recupera 4d6 pontos de vida. Preparado alquímico; a CD para fabricar este item aumenta em +5.",
           "pagina": 70,
           "prova": "Elixir da vida · T$ 210 · 0,5",
+          "forma": "tabela_cabecalho"
+        },
+        {
+          "nome": "Lançador alquímico",
+          "categoria": "",
+          "preco": 600,
+          "preco_texto": "600",
+          "espacos": 2,
+          "descricao_verbatim": "Este cano grosso com uma empunhadura e gatilho pode ser carregado com um preparado ou poção como uma ação padrão. Exige as duas mãos e permite arremessar o item carregado em alcance médio. Além disso, aumenta em +2 a CD para resistir ao efeito do item arremessado. Equipamento de aventura.",
+          "pagina": 70,
+          "prova": "Lançador alquímico · T$ 600 · 2",
           "forma": "tabela_cabecalho"
         },
         {
@@ -504,6 +526,61 @@
           "pagina": 70,
           "prova": "Tônico revigorante · T$ 60 · 0,5",
           "forma": "tabela_cabecalho"
+        },
+        {
+          "nome": "Manopla dos Anões",
+          "categoria": "Acessório menor",
+          "preco": 9000,
+          "preco_texto": "9.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Esta manopla de aço-rubi foi originalmente criada por mestres anões. Uma vez por rodada, você pode gastar 1 PM para receber +2 em Força por 1 rodada.",
+          "pagina": 44,
+          "prova": "Acessório menor, preço T$ 9.000.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Pingente da Sereia Adormecida",
+          "categoria": "Acessório menor",
+          "preco": 3000,
+          "preco_texto": "3.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Uma pérola enorme e brilhante, envolta em uma rede de fios de prata. Seu usuário se torna imune a sono e sua recuperação de PV e PM é sempre confortável. O usuário pode gastar uma ação de movimento e 1 PM para remover uma condição de fadiga que esteja afetando qualquer criatura em alcance curto.",
+          "pagina": 61,
+          "prova": "Acessório menor; preço T$ 3.000.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Cálices Encantados de Mulk",
+          "categoria": "Acessório médio",
+          "preco": 7500,
+          "preco_texto": "7.500.",
+          "espacos": 0,
+          "descricao_verbatim": "Um par de cálices de vidro de aparência elegante, idênticos para qualquer um, exceto seu usuário. Quando a palavra de comando é pronunciada, o usuário enxerga um dos cálices ficar escuro. O cálice escuro torna venenoso qualquer líquido dentro dele, e quem beber um gole da taça deve passar em um teste de Fortitude CD Int, ou ficará enjoado e perde 4d12 PV por veneno rodada, por 10 rodadas. Já o outro cálice transforma líquido em antídoto — ideal para chantagens…",
+          "pagina": 61,
+          "prova": "Acessório médio; preço T$ 7.500.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Adaga do Último Suspiro",
+          "categoria": "Arma específica",
+          "preco": 70000,
+          "preco_texto": "70.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Uma adaga prateada com uma lágrima vermelha em rubi na base de sua lâmina e uma empunhadura totalmente preta, a Último Suspiro é uma adaga formidável assassina sanguinária. Você pode gastar 2 PM para tocar em um cadáver e ver a última cena vista por esta criatura antes de morrer.",
+          "pagina": 61,
+          "prova": "Arma específica; preço T$ 70.000.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Manoplas do Mestre Moldador",
+          "categoria": "Acessório médio",
+          "preco": 21000,
+          "preco_texto": "21.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Esse par de manoplas grossas feitas de couro avermelhado e reforçadas com aço permite que o usuário molde rocha e minérios comuns (mas não material especial) com as mãos. Você pode lançar Transmutar Objetos, com um aprimoramento adicional: +3 PM: muda a execução para ação completa e a duração para permanente.. Caso já conheça a magia, o custo para lançá-la diminui em –1 PM.",
+          "pagina": 61,
+          "prova": "Acessório médio; preço T$ 21.000.",
+          "forma": "destaque_tipografico"
         }
       ]
     },
@@ -1137,6 +1214,95 @@
           "pagina": 52,
           "prova": "Sacramento · T$ 50 · —",
           "forma": "tabela_cabecalho"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-GUERRA-ARTONIANA",
+      "paginas_lidas": 401,
+      "itens": [
+        {
+          "nome": "Prosciutto Del Mare",
+          "categoria": "Veículo Enorme",
+          "preco": 12000,
+          "preco_texto": "12.000.",
+          "espacos": 0,
+          "descricao_verbatim": "do Mar foi o primeiro navio comandado por Nargom Mandíbula. É uma embarcação de três velas, típica para viagens, própria tanto para rios quanto para alto-mar.",
+          "pagina": 139,
+          "prova": "Veículo Enorme, tripulação mínima/máxima 5/30, deslocamento flutuar 12m, Defesa 12, 280 PV, RD 5, preço: T$ 12.000.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Navio Que Nós Compramos Barato",
+          "categoria": "Veículo Grande",
+          "preco": 1500,
+          "preco_texto": "1.500.",
+          "espacos": 0,
+          "descricao_verbatim": "banheira embarcação pequena e velha possui apenas um mastro e alguns remos para fornecer mais velo- cidade. Pode navegar por rios e mares, embora não seja recomendável tirá-la do porto… Navegar esta em- barcação impõe –2 nos testes de Pilotagem devido a suas péssimas condições.",
+          "pagina": 139,
+          "prova": "Veículo Grande, tri- pulação mínima/máxima 1/10, deslocamen- to flutuar 9m, Defesa 10, 100 PV, RD 5, preço: T$ 1.500.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Caronte",
+          "categoria": "Veículo Enorme",
+          "preco": 25000,
+          "preco_texto": "25.000.",
+          "espacos": 0,
+          "descricao_verbatim": "O famoso navio de Draco Mandíbula. Feita de madeira reforçada, é uma embarcação de três mastros, projetada para navegar em alto-mar, embora possa fazê-lo por rios largos e fundos. É equipado com dois canhões (veja a seguir).",
+          "pagina": 139,
+          "prova": "Veículo Enorme, tripulação mínima/máxima 10/40, deslocamento flutuar 9m (15m em alto mar), Defesa 14, 350 PV, RD 10, preço: T$ 25.000.",
+          "forma": "veiculo"
+        }
+      ]
+    },
+    {
+      "material_id": "PUB-GUIA-DE-NPCS",
+      "paginas_lidas": 83,
+      "itens": [
+        {
+          "nome": "Punhal Escarlate",
+          "categoria": "Arma específica média",
+          "preco": 41000,
+          "preco_texto": "41.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Criada por Hemera, esta adaga formidável causa +1d6 pontos de dano de essência. Além disso, conta como um orbe cristalino.",
+          "pagina": 28,
+          "prova": "Arma específica média, preço T$ 41.000.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Braceletes das Escamas",
+          "categoria": "Acessório médio",
+          "preco": 21000,
+          "preco_texto": "21.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Criados por Acteia, estes braceletes de aço escurecido são entalhados de forma a parecer escamas de dragão. Fornecem redução de dano 5 e contam como uma luva de ferro.",
+          "pagina": 28,
+          "prova": "Acessório médio, preço T$ 21.000.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Face Dracônica",
+          "categoria": "Acessório médio",
+          "preco": 25000,
+          "preco_texto": "25.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Esta máscara dourada, semelhante ao rosto estilizado de um dragão, fortalece o poder arcano do usuário. Fruto do poder de Ilítia, fornece +2 na CD para resistir a suas habilidades mágicas (incluindo magias) e conta como um medalhão de prata.",
+          "pagina": 28,
+          "prova": "Acessório médio, preço T$ 25.000.",
+          "forma": "destaque_tipografico"
+        },
+        {
+          "nome": "Avir",
+          "categoria": "Arma específica maior",
+          "preco": 96000,
+          "preco_texto": "96.000.",
+          "espacos": 0,
+          "descricao_verbatim": "Este montante aumentado macabro maciço formidável tumular foi fabricado a partir do fêmur da irmã de Narsogg. Uma arma única, conta como um cajado arcano. Além dos benefícios desse esotérico, as magias do usuário que causam dano de trevas causam +1 ponto de dano por dado.",
+          "pagina": 57,
+          "prova": "Arma específica maior, preço T$ 96.000.",
+          "forma": "destaque_tipografico"
         }
       ]
     },

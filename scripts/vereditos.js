@@ -27,6 +27,21 @@ const TIPOS = ['atores', 'itens', 'diarios', 'tabelas', 'macros'];
 const ROTULO_TIPO = { atores: 'Atores', itens: 'Itens', diarios: 'Diários', tabelas: 'Tabelas', macros: 'Macros' };
 
 /**
+ * Decisões editoriais de ITEM revisadas à mão (`catalogo/decisoes-itens.json`): página que imprime
+ * PREÇO e não imprime item (custo de base, custo de manutenção, resposta sobre regra de fabrico).
+ * Sem isso, "falta extrator de itens" continuaria na fila para sempre num material que não tem item.
+ * A decisão NUNCA sobrepõe CRIADO nem FORA_DE_ESCOPO — só resolve PENDENTE, com prova citada.
+ */
+const DECISOES_ITENS = (() => {
+  try {
+    const dados = JSON.parse(fs.readFileSync(path.join(ROOT, 'catalogo', 'decisoes-itens.json'), 'utf8'));
+    return dados.materiais || {};
+  } catch {
+    return {};
+  }
+})();
+
+/**
  * Veredito de um tipo para um material. Puro: recebe o material do catálogo e o digesto (ou null).
  *
  * @param {{contagem?: Record<string, number>, sistema_era?: string}} material
@@ -81,6 +96,12 @@ function veredictoDoTipo(material, tipo, digest, triagem, varredura = null, varr
       };
     }
   }
+  // Decisão editorial revisada com a fonte aberta (só resolve PENDENTE de item).
+  const decisao = tipo === 'itens' ? DECISOES_ITENS[material.id] : null;
+  if (decisao && decisao.veredito === 'AUSENTE_NA_FONTE') {
+    return { veredito: 'AUSENTE_NA_FONTE', prova: decisao.prova };
+  }
+
   // Triagem: varredura de marcador estrutural do tipo. Zero marcador em páginas lidas é prova de
   // ausência; marcador presente é prova de que falta trabalho (segue PENDENTE, com o número).
   const tri = triagem && triagem[tipo];

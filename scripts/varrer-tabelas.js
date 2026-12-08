@@ -26,7 +26,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const { lerExtracao, detectarTabelasNaPagina } = require('./extrair-tabelas');
+const { lerExtracao, detectarTabelasNaPagina, entradaDaLinha } = require('./extrair-tabelas');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOGO_DIR = path.join(ROOT, 'catalogo');
@@ -35,8 +35,11 @@ const SAIDA_JSON = path.join(CATALOGO_DIR, 'varrer-tabelas.json');
 const SAIDA_MD = path.join(CATALOGO_DIR, 'varrer-tabelas.md');
 
 // Mesmos padrões do extrator: a varredura tem de olhar o que ele olha.
-const RE_ROLAGEM = /rol(?:e|em)\s*1d(\d+)|1d(\d+)\s*(?:para|na tabela)/i;
-const RE_ENTRADA = /^(\d{1,2})\s*(?:[).]\s*|[–-]\s+)(\S.*)$/;
+// Mesma régua do extrator: imperativo E infinitivo (`deve rolar 1d6`). Divergir aqui fazia a
+// varredura declarar "sem tabela" num material cuja prosa usa o verbo "rolar" (DB #138 e #209
+// ficavam PENDENTES por duas frases de tutorial).
+const RE_ROLAGEM = /rol(?:e|ar|em)\s*1d(\d+)|1d(\d+)\s*(?:para|na tabela)/i;
+
 
 /** Recorte verbatim em volta da instrução de rolagem, para a prova caber no relatório. */
 function trechoDaProva(linhas, linhaRolagem, janela = 4) {
@@ -70,8 +73,8 @@ function classificarPagina(pg) {
   // Entradas numeradas depois da rolagem (até 20 linhas: a lista pode começar depois de um parágrafo).
   const numeros = [];
   for (let i = linhaRolagem + 1; i < Math.min(linhas.length, linhaRolagem + 21); i++) {
-    const m = RE_ENTRADA.exec(linhas[i].trim());
-    if (m) numeros.push(Number(m[1]));
+    const marcador = entradaDaLinha(linhas[i]);
+    if (marcador) numeros.push(marcador.numero);
   }
   const contigua = numeros.length > 0 && numeros.every((n, i) => n === i + 1);
   const classe = numeros.length >= 2 ? (contigua ? 'LISTA_PARCIAL' : 'LISTA_QUEBRADA') : 'PROSA';

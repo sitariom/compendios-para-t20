@@ -1,20 +1,32 @@
 # Varredura de tabelas — marcador da triagem vs. prova na página
 
-Materiais varridos: **88** · páginas com instrução de rolagem: **312**
+Materiais varridos: **94** · páginas com instrução de rolagem: **368**
 
 | classe | páginas | significado |
 | --- | ---: | --- |
-| TABELA | 13 | regra completa casa — se o pack não tem, o defeito é do extrator |
-| LISTA_PARCIAL | 7 | entradas 1..N contíguas, mas N ≠ face (tabela partida entre páginas) |
+| TABELA | 20 | regra completa casa — se o pack não tem, o defeito é do extrator |
+| LISTA_PARCIAL | 8 | entradas 1..N contíguas, mas N ≠ face (tabela partida entre páginas) |
 | LISTA_QUEBRADA | 10 | entradas numeradas fora de 1..N |
-| PROSA | 282 | rolagem em texto corrido, sem tabela impressa |
+| PROSA | 330 | rolagem em texto corrido, sem tabela impressa |
 
 ## Materiais com algo além de prosa
+
+### `PUB-GHANOR-LIVRO-DAS-BUSCAS`
+- **p. 53** — LISTA_QUEBRADA · face 6 · entradas [1, 3, 5]
+  > as arapucas, graças às dicas de Sir Mordred. Quando ⏎ o grupo encontra uma armadilha, role 1d6 para ⏎ saber o tipo. ⏎ 1-2) ArmADilhA De urso CAmuflADA. A ⏎ clássica armadilha em forma de “mandíbula aberta” ⏎ que se fecha quando uma criatura pisa no ponto
+- **p. 63** — LISTA_QUEBRADA · face 20 · entradas [7, 25]
+  > podem seguir viagem ou procurar abrigo. No pri- ⏎ meiro caso, cada personagem deve rolar 1d20. O ⏎ azarado que rolar o menor valor será atingido por um ⏎ raio, sofrendo 8d10 pontos de dano de eletricidade. ⏎ No segundo caso, precisam passar num teste de ⏎ Sobrevivência (CD 25 — a dificuldade maior repre-
+- **p. 83** — LISTA_PARCIAL · face 6 · entradas [1, 2, 3]
+  > No início de cada dia de viagem, peça para um ⏎ jogador rolar 1d6 e consulte a tabela a seguir. ⏎ 1D6 ⏎ ENCONTRO ⏎ Constritora gigante ⏎ Arqueiros élficos
+
+### `PUB-GHANOR-RPG`
+- **p. 234** — TABELA · face 4 · entradas [1, 4]
+  > sofre –5 em todas as ações abaixo. ⏎ Além disso, no fim de cada rodada, role 1d4 para cada ⏎ animal ou monstro irracional acompanhando o ⏎ grupo. Num resultado 1, a criatura se assusta e foge, ⏎ desaparecendo na tempestade. Uma criatura que ⏎ fuja dessa forma pode ser encontrada quando a
 
 ### `DB-0141`
 - **p. 10** — TABELA · face 6 · entradas [1, 6]
   > dedos apenas escolhendo seu humor, suas emoções atuais. ⏎ Está indeciso demais para decidir? Rápido, role 1d6 aqui! ⏎ 1) felicidade. O camponês está bem-humorado. ⏎ Quando abordado, falará com os heróis sobre o filho sau- ⏎ dável que a esposa acaba de ter, ou sobre o ótimo preço ⏎ que conseguiu ao vender suas hortaliças, ou sobre este dia
-- **p. 28** — LISTA_QUEBRADA · face 10 · entradas [8, 9, 10]
+- **p. 28** — TABELA · face 10 · entradas [1, 5]
   > Para determinar a parte do corpo atingida e o respec- ⏎ tivo efeito de um ferimento crítico, role 1d10 e consulte ⏎ as tabelas a seguir: ⏎ tormenta rPg e imPÉrio de Jade ⏎ 1-2. pernas: Você sofre uma penalidade de –4 em ⏎ testes de Acrobacia, Atletismo e Iniciativa. Seu desloca-
 
 ### `DB-0152`
@@ -38,6 +50,10 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 ### `DB-0183`
 - **p. 60** — LISTA_PARCIAL · face 6 · entradas [1, 2]
   > um dos encontros abaixo ocorre. Para determinar o que acon- ⏎ tece, role 1d6 ou escolha um dos listados abaixo. Em caso de ⏎ falha total, a loba-das-cavernas os embosca, dando início à ⏎ cena 3, porém, todos os personagens estarão surpreendidos. ⏎ Cada encontro conta como uma cena individual. ⏎ 1) Dríade moribunda
+
+### `DB-0190`
+- **p. 94** — TABELA · face 4 · entradas [1, 4]
+  > Como se tudo isso não fosse o bastante, peça para ⏎ alguém rolar 1d4 duas vezes. Dependendo do resultado ⏎ em cada jogada, estas coisas acontecem em algum ⏎ momento durante o percurso: ⏎ 1. Um membro do grupo (escolhido aleatoriamente) ⏎ corta o pé em uma pedra e sofre dano. Se estiver
 
 ### `DB-0195`
 - **p. 60** — LISTA_PARCIAL · face 6 · entradas [1, 2, 3, 4]
@@ -82,8 +98,12 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
   > Mil Olhos (Movimento) O tirano dispara 1d4 olhos menores, ⏎ que emitem os efeitos a seguir (role 1d6 para cada olho; o ⏎ mesmo efeito pode ser usado mais de uma vez na mesma ⏎ ação). Recarga (movimento). e ⏎ 1. Olhar Enervante. Uma criatura em alcance médio fica ⏎ apavorada por 1 rodada e depois abalada até o fim da
 
 ### `PUB-CORACAO-DE-RUBI`
+- **p. 56** — TABELA · face 6 · entradas [1, 4]
+  > mágicas, mas não qual é o efeito dela. Um personagem ⏎ que beba o licor deve rolar 1d6: ⏎ 1-2) Personagem fica inebriado (–2 em testes de ⏎ Destreza e Sabedoria e em perícias baseadas nesses ⏎ atributos) até o final do dia. ⏎ 3) Nenhum efeito.
 - **p. 71** — LISTA_PARCIAL · face 12 · entradas [1, 2]
   > Cada teste representa uma hora de viagem. A cada hora, ⏎ um jogador deve rolar 1d12 para determinar um evento ⏎ da lista a seguir. Se um resultado repetido for rolado, use ⏎ o evento 1. Em caso de falha total no teste estendido, ⏎ os personagens se perdem e precisam começar de novo. ⏎ 1) Pântano dos Mortos
+- **p. 112** — LISTA_QUEBRADA · face 20 · entradas [10, 11]
+  > ar entra em combustão com chamas horrendas e sobrenaturais. ⏎ Cada jogador deve rolar 1d20. Com um resultado ⏎ ímpar, é atingido por uma coluna de chamas, sofrendo ⏎ 10d6 pontos de dano (metade fogo, metade trevas; ⏎ Ref CD 35 reduz à metade). Isso se repete por mais ⏎ 1d4 rodadas. Não há como escapar das labaredas, mas
 
 ### `PUB-FIM-DOS-TEMPOS-1`
 - **p. 107** — TABELA · face 8 · entradas [1, 8]
@@ -100,9 +120,11 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 ### `PUB-FULLGOR-DOS-DEUSES`
 - **p. 10** — LISTA_QUEBRADA · face 6 · entradas [5, 6, 6]
   > céu, e o vento faz seus ossos rangerem. Parece… mover-se. ⏎ Mestre, role 1d6: ⏎ 1 a 4) Cadáver comum, devoto de Keenn em sua ⏎ última súplica. ⏎ 5) Guardião das cinzas, com maça e escudo pesado, ⏎ que se ergue e ataca.
-- **p. 44** — LISTA_QUEBRADA · face 6 · entradas [6, 6]
+- **p. 44** — TABELA · face 6 · entradas [1, 3]
   > dificílimo, exige um teste de Percepção (CD 30). ⏎ • Role 1d6 para a reação dos terriers: ⏎ 1-3) Atacam. Apenas aqueles ainda imóveis e não ⏎ percebidos agem na primeira rodada, os personagens ⏎ ficam surpreendidos. ⏎ 4-5) Fogem, mergulhando na pedra ou sumindo
-- **p. 119** — LISTA_QUEBRADA · face 6 · entradas [3, 4, 5, 6]
+- **p. 83** — TABELA · face 6 · entradas [1, 5]
+  > • Cada teste de Sobrevivência, bem-sucedido ou ⏎ não, resulta em um encontro aleatório (role 1d6 no ⏎ quadro acima). ⏎ 1-2. Rastros Recentes ⏎ As pegadas marcam a poeira como cortes no silêncio. ⏎ Botas pesadas, arrastadas, indo e voltando. Há algo
+- **p. 119** — TABELA · face 6 · entradas [1, 5]
   > falhas seguintes. ⏎ • Falhas seguintes. Role 1d6: ⏎ 1-2) O personagem é imobilizado pelos tentáculos, os demais ⏎ precisam libertá-lo. Os testes seguintes de todos sofrem ⏎ penalidade de –2. ⏎ 3) A luz é intensa demais. O personagem fica cego até deixar
 
 ### `PUB-HEROIS-DE-ARTON`
@@ -113,24 +135,23 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 
 ## Só prosa (candidatos a `AUSENTE_NA_FONTE` com prova)
 
-- `PUB-GHANOR-LIVRO-DAS-BUSCAS` — p. 29: e tocando bandolim. São bastante amigáveis e têm ⏎ coisas que gostariam de vender. Role 1d3 para ⏎ saber qual deles os personagens encontram a cada ⏎ sessão de jogo. ⏎ • Ecbert é o irmão caçula, um matreiro gentil e ⏎ am
-- `PUB-GHANOR-RPG` — p. 13: resultado ímpar equivale a 1 e um resultado par ⏎ equivale a 2), d3 (role 1d6, divida o resultado por 2 ⏎ e arredonde para cima) e d% (role dois dados de dez ⏎ faces, um para a dezena e outro para a unicade; em ⏎ uma rol
 - `PUB-SKYFALL-RPG` — p. 22: tos de dano de perfuração com ataques desarmados. ⏎ Você aumenta esse dano em +1d4 para cada ⏎ dois outros poderes de aetherídeo que ⏎ você tiver. ⏎ Sinapses Naturais. Escolha um ⏎ poder geral de magia. Você recebe
 - `DB-0114` — p. 36: o item voar para longe. Nesse caso, role ⏎ 1d8 para determinar a direção (sendo ⏎ “1” diretamente à sua frente) e 1d6 para ⏎ determinar a distância, em quadrados. ⏎ Da mesma forma, se dois piratas estão ⏎ duelando por um
 - `DB-0115` — p. 31: raco negro! Em termos de jogo, a nave sofre um dano de ⏎ +11 a +20 (role 1d20, divida por 2 e some 10). Depois ⏎ do acidente você sai do hiperespaço e fica perdido — ⏎ supondo que a nave não tenha explodido, é claro! ⏎ T
 - `DB-0116` — p. 30: sua Honra para ganhar um benefício temporário. Gaste uma ⏎ ação livre e faça um teste de Honra — isso é, role 1d20 mais ⏎ seu modificador de Honra — contra CD 15. Se você for bem- ⏎ sucedido, recebe um dos benefícios aba
 - `DB-0117` — p. 22: de boatos e superstições. ⏎ Por fim, o jogador rola 1d20 na Tabela ⏎ de Desafios e Perícias, para definir a terceira ⏎ e última perícia. A tabela traz exemplos de ⏎ desafios relacionados a cada perícia, mas o ⏎ mestre po
 - `DB-0118` — p. 9: ou mais criaturas perigosas casualmente encontram o grupo. ⏎ Em resumo, funciona assim: a cada hora, role 1d20 (+1 ⏎ cumulativo para cada teste anterior sem sucesso) contra CD ⏎ 20. Em caso de “sucesso”, um encontro acon
-- `DB-0119` — p. 54: dor rolar 1d4; com um resultado “1”, um evento ocorre. ⏎ Nesse caso, deve rolar 1d100 para definir qual evento. Se ⏎ quiser, role 1d12 para definir a hora do dia e uma moeda ⏎ para definir se o evento ocorre de dia ou a 
-- `DB-0120` — p. 56: uma penalidade de –2d4 em uma habilidade defi- ⏎ nida aleatoriamente (role 1d6, sendo “1” Força, “2” ⏎ destreza e assim por diante). Um teste de Vontade ⏎ contra cd 25 anula a maldição. a maldição é per- ⏎ manente, mas p
+- `DB-0119` — p. 28: contra seus governantes. Durante a etapa de ajuste de cada ⏎ turno de domínio, você pode rolar 1d6. Com um resultado 4, ⏎ 5 ou 6, a lealdade do domínio aumenta em uma categoria ⏎ (até o máximo de prestativo). ⏎ minotauro
+- `DB-0120` — p. 31: Este evento representa qualquer coisa relacionada a ⏎ comércio e economia. O regente deve rolar 1d6. Um re- ⏎ sultado 1 a 5 representa um problema, como uma disputa ⏎ entre guildas, o sumiço de uma caravana, o surgimento
 - `DB-0121` — p. 5: acertar um ataque contra um alvo que não ⏎ seja devoto de seu deus, role 1d4 juntamente ⏎ com o dano da arma. Com um resultado 4, ⏎ adicione 2d6 de dano ao seu ataque (você ⏎ não adiciona dano com um resultado de 1 a ⏎ 3
 - `DB-0123` — p. 32: o personagem perde 1 ponto permanente numa habilidade ⏎ básica (role 1d6, sendo “1” Força, “2” Destreza e assim ⏎ por diante). De acordo com o mestre, o personagem pode ⏎ estancar ou continuar sangrando, para campanhas e
-- `DB-0124` — p. 21: TL”. Para evitar números redondos, diminua o primeiro ⏎ dígito em 1 e role 1d10 para cada dígito subsequente. ⏎ Por exemplo, se o tesouro gerado for 3.000 TL, você ⏎ reduz o primeiro dígito em 1 e rola 1d10 para cada um 
+- `DB-0124` — p. 6: Domínio da Morte diz que o personagem ⏎ deve rolar 1d6 por nível e, se isso igualar ⏎ ou exceder os PV do alvo, a vítima morre. ⏎ Mas, para esse “1d6 por nível”, consi­ ⏎ dera­se somente os níveis de clérigo (ou ⏎ druida
 - `DB-0130` — p. 30: Sempre que um evento que tenha um combate for rolado, ⏎ o jogador que rolou um evento deve rolar 1d10 para definir ⏎ quais inimigos o grupo irá enfrentar, de acordo com a tabela ⏎ do exército. Para as estatísticas do gen
-- `DB-0131` — p. 12: (Pausa para um comentário: no jogo Numenera, ao rolar ⏎ uma falha, o jogador tem a escolha de recusar essa falha — ⏎ ou então aceitá-la e ganhar XP. Achei essa ideia genial; na ⏎ vida real, ganhamos mais experiência com 
+- `DB-0131` — p. 12: o mesmo goblin. O guerreiro confia que desta vez rolará ⏎ melhor. Consegue um 17. Ótimo! Agora vamos rolar 1d10 ⏎ para o dano e... 1. O goblin fica bastante ferido, mas conti- ⏎ nua vivo. MIL pitombas! ⏎ Assim, um duelo 
 - `DB-0134` — p. 36: A cada turno (4 horas) de viagem no Subterrâneo, ⏎ role 1d20 e consulte a tabela abaixo. Um personagem ⏎ com a habilidade de classe Terreno Predileto (subterrâ- ⏎ neo) pode fazer um teste de Sobrevivência (CD 20) no ⏎ in
 - `DB-0136` — p. 25: Vontade. Em vez disso, causam dano nos pontos de coragem ⏎ do personagem. O dano varia: 1d4 para sustos pequenos ⏎ (um barulho súbito, um gato pulando em você do escuro); 1d6 ⏎ para uma visão assustadora; 2d6 para uma vi
-- `DB-0139` — p. 25: monstro errAnte. Um clássico. Os aventureiros são atacados por um monstro que estava na beira da estrada, esperando ⏎ por um viajante incauto para devorar. Role 1d4–1 e some o resultado ao nível médio do grupo. Então, es
+- `DB-0138` — p. 21: ou penalidade. Por exemplo, para rolar 3d6, digite /r 3d6 ⏎ e aperte Enter. Para rolar 1d20+5, digite /r 1d20+5. Você ⏎ também pode digitar /gmroll para uma rolagem que apenas ⏎ você e o mestre verão. ⏎ Apenas o mestre p
+- `DB-0139` — p. 25: Quando o grupo estiver viajando por estradas (indo de uma cidade a outra, ou de um reino a outro, desde que por vias ⏎ civilizadas), peça para um jogador rolar 1d20. Então, consulte a tabela abaixo. ⏎ Via de regra, uma r
 - `DB-0143` — p. 43: participar. Para resolver cenas que ficaram sem a partici- ⏎ pação dos jogadores, role 1d6 para cada exército. Quem ⏎ tirou mais vence. Se houver empate, vence o defensor do ⏎ forte (o exército de Cálida!). As cenas deve
 - `DB-0145` — p. 11: caos primordial em seu sangue, você recebe +2 em um atri- ⏎ buto aleatório escolhido pelo mestre (ou role 1d6). ⏎ Herança de Arbória. Como parte do Ciclo de Al- ⏎ lihanna, você recebe os benefícios da habilidade Forma ⏎ 
 - `DB-0149` — p. 32: No início de cada turno, peça ao jogador auxiliado ⏎ por Elastrus que role 1d12 e determine como Elastrus vai ⏎ se comportar. ⏎ • 1 – Elastrus declama uma ode à Nimb e não faz ⏎ nada de útil. ⏎ • 2 – Ajudante veterano (+
@@ -140,7 +161,8 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 - `DB-0159` — p. 48: garra que causam cada um dano equivalente a uma ⏎ espada longa própria para seu tamanho (1d8 para ⏎ uma criatura Média), e os benefícios do talento Ataque ⏎ Duplo, sem precisar atender seus pré-requisitos. Caso já ⏎ poss
 - `DB-0161` — p. 41: Meiose Glópica Quando ameaçada, uma glop mamãe pode gerar ou- ⏎ tros glops para protegê-la. No início de cada turno, role 1d4. Em um ⏎ resultado “4”, um glop surge num espaço adjacente à mamãe. Ele ⏎ age normalmente, no 
 - `DB-0162` — p. 45: senta o cansaço e só pode ser curado após a chegada ⏎ na mansão maldita. Em caso de 3 falhas, jogue 1d6 para ⏎ determinar um encontro aleatório (1-3: 2d6 gorloggs; ⏎ 4-6: 2d6 trogloditas). ⏎ Criaturas 2d6 gorloggs; 2d6 t
-- `DB-0168` — p. 39: Cura (CD 15) em uma criatura. Se passar, ela recupera ⏎ 1d6 PV, mais 1d6 para cada 5 pontos pelos quais o re- ⏎ sultado do teste exceder a CD (2d6 com um resultado 20, ⏎ 3d6 com um resultado 25 e assim por diante). Ela p
+- `DB-0168` — p. 15: faz um teste com CD 12). Se falhar, o personagem sofre ⏎ um dos traumas abaixo. O mestre pode rolar 1d6 ou ⏎ escolher um da lista que achar mais apropriado para a ⏎ situação. ⏎ Algoz. O personagem adquire um medo profund
+- `DB-0170` — p. 51: deve ser o resultado conquistado. Jogamos todos os da- ⏎ dos aos quais temos direito, somamos as características, ⏎ consideramos os críticos e comparamos os valores. ⏎ Não há nenhum freio ou impeditivo. Um personagem
 - `DB-0172` — p. 24: Em cenas assim, peça para que o dono da engenhoca ⏎ teste sua sorte num dado: use 1d6 para engenhocas com ⏎ magias de 1º círculo, 1d8 para 2º círculo, 1d10 para 3º ⏎ círculo, 1d12 para 4º círculo e 1d20 para 5º. Um resul
 - `DB-0175` — p. 41: O conteúdo de cada túmulo ⏎ é aleatório (role 1d8): ⏎ 1-2-3 ⏎ 4-5 ⏎ 6-7
 - `DB-0178` — p. 42: itens mágicos, reinos, cidades, lugares ou qualquer outra coisa. ⏎ O método é simples: role 1d100 (1d10 para a dezena e ⏎ outro para unidade) e ganhe seu nome de batismo! Se quiser ⏎ um nome composto, role duas vezes! ⏎ 
@@ -153,10 +175,12 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 - `DB-0191` — p. 78: notam quando uma criatura surgindo de repente, mordendo ⏎ um dos dois (role 1d4, 1 e 2 será Brokk, 3 e 4 Eitri) e ⏎ levando-o para longe. ⏎ O monstro é uma fera selvagem que nos anos recentes ⏎ se espalhou pelo Reinado, 
 - `DB-0192` — p. 76: possuir armadilhas. Nesta cena (e entre cada uma das próxi- ⏎ mas cenas), role 1d6 para definir o que acontece (ou escolha ⏎ uma das opções): ⏎ 1-2 Nenhuma armadilha ⏎ 3 Arame farpado ⏎ 4 Virote
 - `DB-0194` — p. 95: cidade da explosão e levar seu cavaleiro à segurança. O ⏎ esforço é intenso, no entanto; após os testes, role 1d20: ⏎ em um resultado 6 ou mais, ele não poderá mais ser usado ⏎ até o fim da cena; 5 ou menos, morrerá devi
+- `DB-0197` — p. 88: o responsável por um ataque semelhante, dez anos ⏎ atrás. Desde então, este cultista fugiu para um bosque ⏎ próximo e, supostamente, tem vivido lá desde então. ⏎ Toda a aldeia oferece aos aventureiros uma gorda
 - `DB-0203` — p. 29: e Intelecto, porém, essa rolagem tem 50% de ⏎ chance de falhar (Role 1d20, se tirar 10 para ⏎ baixo é uma falha automática). ⏎ SUPLEMENTO: MARCAS FRAGMENTADAS ⏎ 29
 - `DB-0204` — p. 83: pontos de dano psíquico (Vontade CD Sab reduz à metade e ⏎ evita a condição). Este dano aumenta em +1d6 para cada poder ⏎ da Tormenta que possui. Este poder conta como um poder ⏎ da Tormenta (exceto para perda de Carisma
 - `DB-0205` — p. 29: etc. Se falhar, não consegue acessar o ⏎ Outro Lado e perde 1d6 (+1d6 para cada ⏎ transcender bem-sucedido anterior) ⏎ pontos de esforço. O ser pode tentar o ⏎ ritual novamente após dormir em uma ⏎ ação de interlúdio.
 - `DB-0206` — p. 76: início de cada cena envol vendo um perigo, ⏎ role 1d4. Em um resultado ímpar, você fica ⏎ alquebrado até o fim da cena. Além disso, ⏎ seu companheiro inconveniente conta em ⏎ seu limite de parceiros. ⏎ Cabeça Quente
+- `DB-0209` — p. 80: Espírito Atribulado Ao início de uma cena ⏎ de ação, Téspis precisa rolar 1d6. Com um ⏎ resultado 1, fica confusa. ⏎ Feridas na Alma Téspis é imune a magias que ⏎ causam efeitos mentais. Além disso, quem ⏎ tenta vasculha
 - `DB-0213` — p. 30: um ataque, você causa +1d8 pontos de dano ⏎ +1d8 para cada PE que gastar (1 PE = +2d8; ⏎ 2 PE = +3d8; 3PE = +4d8). ⏎ • Nível de Afinidade 10: você recebe +5 ⏎ na Defesa e, quando bloqueia, recebe RD 5. ⏎ SocorriStA
 - `DB-0214` — p. 16: tenha mais de uma afinidade, ele recebe ⏎ +1d8 para cada afinidade? ⏎ — Cons. Aguiar Bryan ⏎ Saudações elementalísticas, conselheiro! ⏎ Quando um místico com mais de uma afi-
 - `DB-0216` — p. 28: condição. Por outro lado, se não estiver ⏎ sangrando, role 1d20 e, se cair ímpar, fica ⏎ sangrando. ⏎ Discente (+2 PE): muda o alcance para ⏎ longo e o efeito para 4d8+4 PV. Requer 2º ⏎ círculo.
@@ -164,6 +188,7 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 - `DB-0221` — p. 59: interesse. Para calcular o bônus de adver- ⏎ sários em testes opostos, role 1d6+1, em ⏎ que o "+1" depende da rodada da prova ⏎ que estiverem (1d6+1 na primeira, 1d6+2 ⏎ na segunda, e assim por diante). ⏎ Prova da Adapta
 - `DB-0222` — p. 39: acumular 20 Marcadores de Radiação, ⏎ role 1d6. Com um resultado máximo no ⏎ dado, ganha gratuitamente a vantagem ⏎ Mutação. Porém, se rolar 1, deve comprar ⏎ uma Desvantagem qualquer sem receber ⏎ pontos por ela.
 - `DB-0223` — p. 27: ser alguém importante para você. A cada ⏎ morte, role 1d20. A chance começa em 1 ⏎ e aumenta em +1 para cada nova morte. ⏎ Se o valor dentro da chance for rolado, ⏎ essa pessoa importante morre e a chance ⏎ volta para 1.
+- `DB-0224` — p. 88: 1d2 câmaras. ⏎ • Rei: Um jogador deve rolar 1d2. Se o ⏎ resultado for par, é igual a uma carta 8, 9 ⏎ ou 10, mas a rolagem é feita na linha de ⏎ ND equivalente ao nível do personagem ⏎ –1. Se for ímpar, é igual a uma car
 - `DB-0227` — p. 72: saíram de rota, tendo que reiniciar o teste ⏎ estendido. Após cada teste, role 1d6 ou ⏎ escolha um dos encontros abaixo. Cada ⏎ encontro conta como uma cena individual. ⏎ 1 e 2) Planícies Calmas ⏎ O clima parece ainda ma
 - `RT20-002` — p. 13: hora de viagem, e a cada hora, um joga- ⏎ dor deve rolar 1d6 para determinar um ⏎ evento da tabela na página a seguir. Se ⏎ um resultado repetido for rolado, use ⏎ o encontro 1. ⏎ Além disso, o frio continua
 - `RT20-005` — p. 5: usada apenas uma vez; e a cada falha, um dos en- ⏎ contros a seguir acontece (escolha ou role 1d8 na ⏎ tabela Encontros nos Túneis abaixo). Caso tenham ⏎ três falhas antes de obter três sucessos, os heróis ⏎ acabam preci
@@ -180,5 +205,5 @@ Materiais varridos: **88** · páginas com instrução de rolagem: **312**
 - `RT20-020` — p. 12: cada NPC. Para cada NPC selecionado, ⏎ o mestre rola 1d100 para determinar se ⏎ sobrevive ou não. ⏎ Exemplo 2: os personagens dos jogadores ⏎ selecionam Sir Daran, Mari (com sua runa ⏎ lanceira), Mojo (reforçada pelo Pen
 - `PUB-DUELO-DE-DRAGOES` — p. 42: hora de viagem, e a cada hora, um joga- ⏎ dor deve rolar 1d6 para determinar um ⏎ evento da tabela na página a seguir. Se ⏎ um resultado repetido for rolado, use ⏎ o encontro 1. ⏎ Além disso, o frio continua
 - `PUB-LIVRO-BASICO` — p. 15: equivale a 1 e um resultado par equivale a 2), d3 ⏎ (role 1d6, divida o resultado por 2 e arredonde para ⏎ cima) e d% (role dois dados de dez faces, um para a ⏎ dezena e outro para a unicade; em uma rolagem de ⏎ 00, o re
-- `PUB-UMA-VISITA-A-VECTORA` — p. 17: tenimento, assistir a uma peça é uma aula de como ⏎ modelar expressões, falas e trejeitos. Role 1d4; você ⏎ recebe o resultado dessa rolagem em d4 de auxílio. ⏎ Até o fim da aventura, quando faz um teste de perícia ⏎ bas
+- `PUB-UMA-VISITA-A-VECTORA` — p. 7: uma rodada de exploração em Vectora. Além disso, ⏎ um dos jogadores deve rolar 1d6. Em um resultado 1 ⏎ ou 2, um acidente acontece — todos os personagens ⏎ no veículo sofrem 8d6 pontos de dano de impacto e ⏎ precisam vol
 

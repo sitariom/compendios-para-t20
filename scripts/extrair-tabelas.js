@@ -50,7 +50,29 @@ function lerExtracao(materialId) {
 // `1) texto`, `1. texto` e `1 – texto`. A faixa `1-2` fica de fora (sem espaço após o traço),
 // porque é intervalo de resultado, não entrada — aceitá-la exigiria inventar o texto.
 const RE_ENTRADA = /^(\d{1,2})\s*(?:[).]\s*|[–-]\s+)(\S.*)$/;
-const RE_ROLAGEM = /rol(?:e|em)\s*1d(\d+)|1d(\d+)\s*(?:para|na tabela)/i;
+// Entrada em FAIXA com texto impresso: `7-8) Calmaria` (DB #207 p. 71). Aqui nada é inventado — a
+// faixa e o texto estão na fonte; é a linha que cobre dois resultados de uma vez. Antes, a tabela
+// parecia ter 6 entradas para um `1d8` e era recusada pela regra `N = face`.
+const RE_ENTRADA_FAIXA = /^(\d{1,2})\s*[–—-]\s*(\d{1,2})\s*[).]\s*(\S.*)$/;
+
+/** Marcador de entrada em uma linha: número simples ou faixa com texto. */
+function entradaDaLinha(linha) {
+  const l = String(linha || '').trim();
+  const faixa = RE_ENTRADA_FAIXA.exec(l);
+  if (faixa) {
+    const de = Number(faixa[1]);
+    const ate = Number(faixa[2]);
+    if (ate > de) return { numero: de, ate, resto: faixa[3] };
+  }
+  const simples = RE_ENTRADA.exec(l);
+  if (simples) return { numero: Number(simples[1]), ate: Number(simples[1]), resto: simples[2] };
+  return null;
+}
+// A instrução aparece nas duas formas: imperativo (`Role 1d8`) e infinitivo depois de "deve/pode/
+// peça para" (`um jogador deve rolar 1d6 e conferir a tabela abaixo` — DB #147 p. 19). Aceitar só o
+// imperativo escondia tabelas inteiras. A triagem de tipos já aceitava as duas, então o extrator era
+// o lado estreito da régua.
+const RE_ROLAGEM = /rol(?:e|ar|em)\s*1d(\d+)|1d(\d+)\s*(?:para|na tabela)/i;
 // Campo de ficha encerra a entrada SÓ quando vem com valor (`Pontos de Vida 36`); a mesma
 // palavra em prosa (`pontos de vida por 1 rodada.`) é conteúdo da tabela e não pode cortar.
 const RE_PARADA = /^(for|des|con|int|sab|car)\s*[−–-]?\s*\d|^(per[ií]cias|equipamento|tesouro|magias|iniciativa|defesa|pontos de vida|deslocamento|corpo a corpo|nd)\s*[:.]?\s*\d/i;
@@ -63,18 +85,22 @@ const RE_ROTULO_CAMPO = /^[A-ZÀ-Ú][A-Za-zÀ-ú]{2,15}\s{2,}\S/;
 
 /** Junta o texto de uma entrada até a próxima entrada/cabeçalho. */
 function textoDaEntrada(linhas, inicio) {
-  const partes = [linhas[inicio].replace(RE_ENTRADA, '$2').trim()];
+  const marcador = entradaDaLinha(linhas[inicio]);
+  const partes = [marcador ? marcador.resto.trim() : linhas[inicio].trim()];
   for (let i = inicio + 1; i < linhas.length; i++) {
     const l = linhas[i].trim();
     if (!l) break;
-    if (RE_ENTRADA.test(l)) break;
+    if (entradaDaLinha(l)) break;
     if (RE_TITULO.test(l)) break;
     if (RE_PARADA.test(l)) break;
     if (RE_ROTULO_CAMPO.test(l)) break;
     // Título do artigo seguinte entra na mesma coluna do texto: linha curta, sem pontuação
     // final, logo depois de uma frase fechada. Sem isso, a última entrada da tabela engole o
     // cabeçalho alheio ("Mordida Descendente (Movimento)", "Vampirismo Oportuno").
-    const anteriorFechada = /[.!?]$/.test(partes[partes.length - 1]);
+    // Título de entrada terminado em `?`/`!` (`4) Foi você?`) abre parágrafo: a primeira linha
+    // do corpo vem logo abaixo e é curta — tratá-la como título alheio cortava a entrada no título.
+    const tituloComCorpo = partes.length === 1 && /[?!]$/.test(partes[0]);
+    const anteriorFechada = !tituloComCorpo && /[.!?]$/.test(partes[partes.length - 1]);
     if (anteriorFechada && l.length <= 45 && !/[.,;:!?]$/.test(l)) break;
     partes.push(l);
     if (partes.join(' ').length > 1200) break;
@@ -110,7 +136,7 @@ function tabelaDeUmaRolagem(pg, linhaRolagem, face) {
   const texto = String(pg.texto || '');
   const linhas = texto.split(/\r?\n/);
   const indices = [];
-  for (let i = 0; i < linhas.length; i++) if (RE_ENTRADA.test(linhas[i].trim())) indices.push(i);
+  for (let i = 0; i < linhas.length; i++) if (entradaDaLinha(linhas[i])) indices.push(i);
   if (indices.length < 2) return null;
 
   // A instrução de rolagem tem de estar colada na ENTRADA 1 (até 8 linhas antes dela: o texto
@@ -121,8 +147,8 @@ function tabelaDeUmaRolagem(pg, linhaRolagem, face) {
   // p. 26) e seria tomado como primeira entrada, escondendo a tabela de verdade.
   if (linhaRolagem < 0) return null;
   const primeiraEntrada = indices.find((idx) => {
-    const numero = Number(RE_ENTRADA.exec(linhas[idx].trim())[1]);
-    return numero === 1 && idx > linhaRolagem && idx - linhaRolagem <= 8;
+    const marcador = entradaDaLinha(linhas[idx]);
+    return marcador.numero === 1 && idx > linhaRolagem && idx - linhaRolagem <= 8;
   });
   if (primeiraEntrada === undefined) return null;
 
@@ -130,9 +156,10 @@ function tabelaDeUmaRolagem(pg, linhaRolagem, face) {
   const itens = [];
   const inicio = primeiraEntrada;
   let ultimoAceito = inicio;
+  let cobertura = 0;
   for (const idx of indices.filter((i) => i >= inicio)) {
-    const numero = Number(RE_ENTRADA.exec(linhas[idx].trim())[1]);
-    if (numero !== itens.length + 1) {
+    const entrada = entradaDaLinha(linhas[idx]);
+    if (entrada.numero !== cobertura + 1) {
       // Número solto no meio da tabela (rodapé `20)`, número de página) não pode descartar as
       // entradas seguintes. Só continua pulando enquanto o salto for curto: entrada de outra
       // tabela/coluna distante encerra a busca.
@@ -148,9 +175,10 @@ function tabelaDeUmaRolagem(pg, linhaRolagem, face) {
       itens.length = 0;
       break;
     }
-    itens.push({ range: [numero, numero], texto: corpo });
+    itens.push({ range: [entrada.numero, entrada.ate], texto: corpo });
+    cobertura = entrada.ate;
   }
-  if (itens.length !== face) return null;
+  if (cobertura !== face) return null;
 
   let nome = null;
   for (let i = inicio - 1; i >= 0 && i >= inicio - 15; i--) {
@@ -310,13 +338,16 @@ ${paginas[i + 2].texto || ''}`
   }
   // A junção de páginas pode remontar exatamente a tabela que uma das páginas já fechava
   // (CORAÇÃO DE RUBI p. 70/71): duas cópias com os mesmos itens entram como se fossem duas tabelas.
-  const vistos = new Set();
-  return achadas.filter((t) => {
+  // A mesma tabela pode ser remontada por 2 e por 3 páginas (o join triplo começa uma página
+  // antes). A citação de página tem de ser a MENOR janela que fecha a tabela — senão a tabela da
+  // DB #207 p. 70-71 sai citada como p. 69.
+  const porChave = new Map();
+  for (const t of achadas) {
     const chave = `${t.formula}|${t.itens.map((i) => i.texto).join('|')}`;
-    if (vistos.has(chave)) return false;
-    vistos.add(chave);
-    return true;
-  });
+    const atual = porChave.get(chave);
+    if (!atual || t.paginas.length < atual.paginas.length) porChave.set(chave, t);
+  }
+  return [...porChave.values()];
 }
 
 /** Nome legível quando o PDF imprime o cabeçalho com letras espaçadas ("NA TUREZA DO PESADELO").
@@ -523,4 +554,12 @@ if (require.main === module) {
   });
 }
 
-module.exports = { detectarTabelasNaPagina, detectarListaCorrida, detectarTabelasEmPaginas, normalizarNome, destinoDoMaterial, lerExtracao };
+module.exports = {
+  detectarTabelasNaPagina,
+  detectarListaCorrida,
+  detectarTabelasEmPaginas,
+  entradaDaLinha,
+  normalizarNome,
+  destinoDoMaterial,
+  lerExtracao
+};

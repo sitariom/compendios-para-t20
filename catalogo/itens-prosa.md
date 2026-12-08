@@ -1,6 +1,6 @@
 # Itens em prosa de loja — extração com prova
 
-Materiais com item: **11** · itens: **232**
+Materiais com item: **13** · itens: **246**
 
 ## `DB-0121` — 1 item(ns) em 62 página(s)
 
@@ -65,14 +65,21 @@ Materiais com item: **11** · itens: **232**
 | Peçonha irritante | Equipamento de Aventura | T$ 10 | 0.5 | 400 |
 | Veneno batráquio | Equipamento de Aventura | T$ 30 | 0.5 | 400 |
 
-## `PUB-CORACAO-DE-RUBI` — 4 item(ns) em 130 página(s)
+## `PUB-CORACAO-DE-RUBI` — 11 item(ns) em 130 página(s)
 
 | item | categoria | preço | espaços | p. |
 | --- | --- | ---: | ---: | ---: |
 | Antídoto universal |  | T$ 15 | 0.5 | 70 |
+| Bacamarte |  | T$ 450 | 2 | 70 |
 | Elixir da vida |  | T$ 210 | 0.5 | 70 |
+| Lançador alquímico |  | T$ 600 | 2 | 70 |
 | Pomada protetora |  | T$ 750 | 0.5 | 70 |
 | Tônico revigorante |  | T$ 60 | 0.5 | 70 |
+| Manopla dos Anões | Acessório menor | T$ 9.000. | — | 44 |
+| Pingente da Sereia Adormecida | Acessório menor | T$ 3.000. | — | 61 |
+| Cálices Encantados de Mulk | Acessório médio | T$ 7.500. | — | 61 |
+| Adaga do Último Suspiro | Arma específica | T$ 70.000. | — | 61 |
+| Manoplas do Mestre Moldador | Acessório médio | T$ 21.000. | — | 61 |
 
 ## `PUB-DEUSES-DE-ARTON` — 57 item(ns) em 324 página(s)
 
@@ -135,6 +142,23 @@ Materiais com item: **11** · itens: **232**
 | Casamento (por pessoa) | Serviços | T$ 150 | — | 52 |
 | Cerimônia religiosa | Serviços | T$ 20 | — | 52 |
 | Sacramento | Serviços | T$ 50 | — | 52 |
+
+## `PUB-GUERRA-ARTONIANA` — 3 item(ns) em 401 página(s)
+
+| item | categoria | preço | espaços | p. |
+| --- | --- | ---: | ---: | ---: |
+| Prosciutto Del Mare | Veículo Enorme | T$ 12.000. | — | 139 |
+| Navio Que Nós Compramos Barato | Veículo Grande | T$ 1.500. | — | 139 |
+| Caronte | Veículo Enorme | T$ 25.000. | — | 139 |
+
+## `PUB-GUIA-DE-NPCS` — 4 item(ns) em 83 página(s)
+
+| item | categoria | preço | espaços | p. |
+| --- | --- | ---: | ---: | ---: |
+| Punhal Escarlate | Arma específica média | T$ 41.000. | — | 28 |
+| Braceletes das Escamas | Acessório médio | T$ 21.000. | — | 28 |
+| Face Dracônica | Acessório médio | T$ 25.000. | — | 28 |
+| Avir | Arma específica maior | T$ 96.000. | — | 57 |
 
 ## `PUB-HEROIS-DE-ARTON` — 49 item(ns) em 332 página(s)
 

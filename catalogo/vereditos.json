@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T19:36:09.328Z",
+ "gerado_em": "2026-12-08T20:20:44.612Z",
  "resumo": {
   "materiais": 182,
-  "completos": 174,
-  "pendentes": 8,
+  "completos": 181,
+  "pendentes": 1,
   "porTipo": {
    "atores": {
     "CRIADO": 104,
@@ -12,10 +12,10 @@
     "PENDENTE": 0
    },
    "itens": {
-    "CRIADO": 30,
-    "AUSENTE_NA_FONTE": 143,
+    "CRIADO": 33,
+    "AUSENTE_NA_FONTE": 145,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 5
+    "PENDENTE": 0
    },
    "diarios": {
     "CRIADO": 115,
@@ -24,10 +24,10 @@
     "PENDENTE": 0
    },
    "tabelas": {
-    "CRIADO": 48,
+    "CRIADO": 50,
     "AUSENTE_NA_FONTE": 127,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 3
+    "PENDENTE": 1
    },
    "macros": {
     "CRIADO": 15,
@@ -92,15 +92,15 @@
      "prova": "12 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 5 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "veredito": "PENDENTE",
+     "prova": "16 página(s) com marcador — falta extrator de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 0
+   "pendentes": 1
   },
   {
    "id": "PUB-GHANOR-RPG",
@@ -124,8 +124,8 @@
      "prova": "40 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 20 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -445,7 +445,7 @@
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1052,15 +1052,15 @@
      "prova": "3 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0139",
@@ -3229,7 +3229,7 @@
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 4 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "prova": "varredura: 5 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3260,15 +3260,15 @@
      "prova": "9 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "2 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0208",
@@ -3324,15 +3324,15 @@
      "prova": "15 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0210",
@@ -3380,8 +3380,8 @@
      "prova": "8 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "sem digesto nem extrator do tipo"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "p. 70 imprime custo de base e de manutenção (T$ 100/200/400/800/1.600), nenhuma ficha de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3396,7 +3396,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0212",
@@ -3453,7 +3453,7 @@
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "prova": "varredura: 3 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3892,8 +3892,8 @@
      "prova": "5 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "3 página(s) com marcador — falta extrator de itens"
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "p. 18 responde dúvida de custo de fabricação de poção (T$ 30 x PM), nenhuma ficha de item"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3908,7 +3908,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0228",
@@ -4349,7 +4349,7 @@
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5332,8 +5332,8 @@
      "prova": "10 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "17 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "11 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5348,7 +5348,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-DEUSES-DE-ARTON",
@@ -5405,7 +5405,7 @@
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 19 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "prova": "varredura: 20 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5588,8 +5588,8 @@
      "prova": "31 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "39 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5604,7 +5604,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-GUIA-DE-DEUSES-MENORES",
@@ -5652,8 +5652,8 @@
      "prova": "24 documento(s) no pack"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "12 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5668,7 +5668,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-HEROIS-DE-ARTON",
@@ -5725,7 +5725,7 @@
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 24 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "prova": "varredura: 28 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5821,7 +5821,7 @@
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 4 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "prova": "varredura: 5 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
