@@ -130,6 +130,17 @@ const T20_VALIDO_CATALOG = [
   { id: 'PUB-DUELO-DE-DRAGOES', scriptSlug: 'duelo-de-dragoes', packPrefix: 'pub-duelo-drag', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Duelo de Dragões', file: 'Tormenta_20_JdA_Duelo_De_Dragoes.pdf' }
 ];
 
+// O prefixo de pack declarado no próprio catálogo é a fonte da verdade do nome: `PUB-LIVRO-BASICO`
+// mora em `pub-livro-base-*` e `PUB-AMEACAS-DE-ARTON` em `pub-ameacas-art-*`. Sem esta derivação,
+// quem resolve pack pelo id não enxerga o conteúdo — e o veredito `CRIADO` nunca aparece, mesmo com
+// os documentos gravados.
+for (const def of T20_VALIDO_CATALOG) {
+  const prefixo = String(def.packPrefix || '');
+  if (!prefixo || prefixo === String(def.id).toLowerCase()) continue;
+  const atuais = PACK_PREFIX_ALIASES[def.id] || [];
+  if (!atuais.includes(prefixo)) PACK_PREFIX_ALIASES[def.id] = [...atuais, prefixo];
+}
+
 // Entidades de DB #226 e RT20 #25 criadas antes da padronização por prefixo de ID
 const EXPLICIT_EDITION_IDS = {
   YuNalZOnONBoAq70: 'DB-0226', // Regras de Reputação (DB #226)

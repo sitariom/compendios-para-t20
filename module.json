@@ -1097,10 +1097,24 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ameacas-art-armas",
+      "label": "Armas (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ameacas-art-diarios",
       "label": "Diários (PUB-AMEACAS-DE-ARTON)",
       "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-equipamentos",
+      "label": "Equipamentos (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-equipamentos",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -1314,6 +1328,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ghanor-rpg-armas",
+      "label": "Armas (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ghanor-rpg-diarios",
       "label": "Diários (PUB-GHANOR-RPG)",
       "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-diarios",
@@ -1384,6 +1405,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-livro-base-armas",
+      "label": "Armas (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-livro-base-diarios",
       "label": "Diários (PUB-LIVRO-BASICO)",
       "path": "packs/livros/pub-livro-basico/pub-livro-base-diarios",
@@ -1391,9 +1419,23 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-livro-base-equipamentos",
+      "label": "Equipamentos (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-livro-base-magias",
       "label": "Magias (PUB-LIVRO-BASICO)",
       "path": "packs/livros/pub-livro-basico/pub-livro-base-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-skyfall-armas",
+      "label": "Armas (PUB-SKYFALL-RPG)",
+      "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-armas",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -2767,7 +2809,9 @@
           "sorting": "m",
           "packs": [
             "pub-ameacas-art-diarios",
-            "pub-ameacas-art-tabelas"
+            "pub-ameacas-art-tabelas",
+            "pub-ameacas-art-armas",
+            "pub-ameacas-art-equipamentos"
           ]
         },
         {
@@ -2893,7 +2937,9 @@
           "sorting": "m",
           "packs": [
             "pub-livro-base-diarios",
-            "pub-livro-base-magias"
+            "pub-livro-base-magias",
+            "pub-livro-base-armas",
+            "pub-livro-base-equipamentos"
           ]
         },
         {
@@ -2958,7 +3004,8 @@
           "name": "A Lenda de Ghanor RPG",
           "sorting": "m",
           "packs": [
-            "pub-ghanor-rpg-diarios"
+            "pub-ghanor-rpg-diarios",
+            "pub-ghanor-rpg-armas"
           ]
         },
         {
@@ -2972,7 +3019,8 @@
           "name": "Skyfall RPG",
           "sorting": "m",
           "packs": [
-            "pub-skyfall-diarios"
+            "pub-skyfall-diarios",
+            "pub-skyfall-armas"
           ]
         }
       ]

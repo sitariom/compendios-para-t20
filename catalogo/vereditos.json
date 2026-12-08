@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T02:47:33.288Z",
+ "gerado_em": "2026-12-08T03:06:02.491Z",
  "resumo": {
   "materiais": 182,
-  "completos": 97,
-  "pendentes": 85,
+  "completos": 99,
+  "pendentes": 83,
   "porTipo": {
    "atores": {
     "CRIADO": 47,
@@ -12,10 +12,10 @@
     "PENDENTE": 54
    },
    "itens": {
-    "CRIADO": 20,
+    "CRIADO": 24,
     "AUSENTE_NA_FONTE": 77,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 81
+    "PENDENTE": 77
    },
    "diarios": {
     "CRIADO": 115,
@@ -24,10 +24,10 @@
     "PENDENTE": 0
    },
    "tabelas": {
-    "CRIADO": 40,
+    "CRIADO": 41,
     "AUSENTE_NA_FONTE": 127,
     "FORA_DE_ESCOPO": 4,
-    "PENDENTE": 11
+    "PENDENTE": 10
    },
    "macros": {
     "CRIADO": 15,
@@ -116,8 +116,8 @@
      "prova": "triagem: 0 de 340 página(s) com marcador de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "1 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "45 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -132,7 +132,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "PUB-GHANOR-SO-AVENTURAS",
@@ -180,8 +180,8 @@
      "prova": "triagem: 0 de 50 página(s) com marcador de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "7 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "12 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -196,7 +196,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 1
+   "pendentes": 0
   },
   {
    "id": "DB-0112",
@@ -5180,15 +5180,15 @@
      "prova": "27 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "PENDENTE",
-     "prova": "31 página(s) com marcador — falta extrator de tabelas"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 3
+   "pendentes": 2
   },
   {
    "id": "PUB-AMEACAS-DE-ARTON",
@@ -5204,8 +5204,8 @@
      "prova": "263 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "51 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "17 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5220,7 +5220,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "PUB-ATLAS-DE-ARTON",
@@ -5716,8 +5716,8 @@
      "prova": "30 página(s) com marcador — falta extrator de atores"
     },
     "itens": {
-     "veredito": "PENDENTE",
-     "prova": "73 página(s) com marcador — falta extrator de itens"
+     "veredito": "CRIADO",
+     "prova": "201 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5732,7 +5732,7 @@
      "prova": "macro é automação de Foundry; não há macro impressa na fonte"
     }
    },
-   "pendentes": 2
+   "pendentes": 1
   },
   {
    "id": "PUB-SO-AVENTURAS-T20",

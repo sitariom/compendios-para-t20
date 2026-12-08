@@ -87,6 +87,8 @@
     "test:icones": "node --test scripts/test-reparar-icones.js",
     "test:normalizar": "node --test scripts/test-normalizar-atores.js",
     "test:varrer-tabelas": "node --test scripts/test-varrer-tabelas.js",
+    "test:rodar-itens": "node --test scripts/test-rodar-itens.js",
+    "rodar:itens": "node scripts/rodar-itens.js --all",
     "varrer:tabelas": "node scripts/varrer-tabelas.js",
     "medir:fila": "node scripts/medir-fila.js"
   },

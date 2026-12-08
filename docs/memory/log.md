@@ -971,3 +971,24 @@ pack)` — união, não substituição, porque o catálogo conta documento que m
 
 **Estado do acervo.** 97 de 182 completos · pendentes: atores 54, itens 81, tabelas 11 ·
 diários e macros zero. Suíte total **119/119**.
+
+## 2026-12-08 (31) — Onda de itens: 121 itens com prova de geometria em 4 livros
+
+**O que.** O gargalo de item nunca foi a geometria — era **achar a página**. `scripts/rodar-itens.js`
+(`npm run rodar:itens`) seleciona páginas candidatas (`Preço` + `Dano`/`Proteção`), chama
+`extract-geometria.py` só nelas e passa por `autorar-itens.js`, que aceita apenas linha com preço
+**e** dano/proteção na mesma linha visual.
+
+**Resultado (dry-run reproduziu Heróis de Arton com 51 itens e 0 duplicado).** 121 itens novos:
+Livro Básico 47, Ghanor RPG 45, Ameaças de Arton 17, Skyfall 12. Todos com `Fonte:` e preço/dano da
+tabela. `npm run audit` continua **245** (ícone resolvido por `resolveIcon`, caminho verificado);
+`test:packs` 4/4. Itens `CRIADO` **20 → 24**; packs **321 → 327**.
+
+**Defeito de resolução encontrado e fechado.** `PUB-LIVRO-BASICO` grava em `pub-livro-base-*` e
+`PUB-AMEACAS-DE-ARTON` em `pub-ameacas-art-*`, mas `PACK_PREFIX_ALIASES` só conhecia a Torre dos
+Pesadelos: 121 itens gravados e **veredito ainda PENDENTE**, porque quem procura pack pelo id não via
+o conteúdo. Os aliases agora derivam do `packPrefix` declarado no próprio catálogo (25 aliases), então
+material nenhum "perde" o pack por nome.
+
+**Learned.** Contagem de veredito e resolução de pack compartilham a mesma chave: quando o prefixo é
+diferente do id, ou se declara o alias, ou o dado existe e o relatório não vê.
