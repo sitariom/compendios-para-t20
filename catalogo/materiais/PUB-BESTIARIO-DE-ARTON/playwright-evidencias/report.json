@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.18",
-    "packsCount": 208,
-    "packFoldersCount": 114
+    "moduleVersion": "2.7.29",
+    "packsCount": 353,
+    "packFoldersCount": 148
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-07T04:46:43.749Z",
+  "executado_em": "2026-12-08T04:31:10.101Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -37,13 +37,15 @@
   "modo": "deep",
   "cobertura": {
     "tipos_cobertos": [
-      "JournalEntry:doc"
+      "JournalEntry:doc",
+      "RollTable:doc"
     ],
     "amostras_por_tipo": {
-      "JournalEntry:doc": 2
+      "JournalEntry:doc": 3,
+      "RollTable:doc": 2
     },
-    "total_amostras": 2,
-    "aprovadas": 2,
+    "total_amostras": 5,
+    "aprovadas": 5,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -184,6 +186,167 @@
         }
       ],
       "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-bestiario-de-arton:5inJNLgnCfjMxIiK",
+      "nome": "ND 20 — Bestiário de Arton, p. 136–141",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-BESTIARIO-DE-ARTON\\playwright-evidencias\\JournalEntry_5inJNLgnCfjMxIiK.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 136",
+          "chars": 4640,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 137",
+          "chars": 2372,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 138",
+          "chars": 2812,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 139",
+          "chars": 2384,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 140",
+          "chars": 3512,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 141",
+          "chars": 3335,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-bestiario-de-arton:51qSTubbnQdqOG2i",
+      "nome": "Tabela — Bestiário de Arton, p. 161 (Bestiário de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-BESTIARIO-DE-ARTON\\playwright-evidencias\\RollTable_51qSTubbnQdqOG2i.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Bestiário de Arton , p. 161. Role 1d6. 1d6 1d6 1 1 1 Olhar Enervante. Uma criatura Olhar Enervante. Uma criatura em alcance médio fica apavorada por 1 rodada e depois abalada até o fim da cena (Von CD 37 reduz para abalado por 1d4 rodadas).",
+          "resultado": [
+            "Olhar Enervante. Uma criatura"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-bestiario-de-arton:hSQOLW8cXWXQCksS",
+      "nome": "Tabela — Bestiário de Arton, p. 149 (Bestiário de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-BESTIARIO-DE-ARTON\\playwright-evidencias\\RollTable_hSQOLW8cXWXQCksS.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 4,
+        "sorteados": 4,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Bestiário de Arton , p. 149. Role 1d4. 1d4 1d4 1 1 1 Pesadelo de Desastre. Uma cria Pesadelo de Desastre. Uma criatura atingida pela mordida do pesadelo fica confusa (Vontade evita; uma criatura só pode ficar confusa por esta habilidade uma vez por cena).",
+          "resultado": [
+            "Pesadelo de Desastre. Uma cria"
+          ]
+        }
+      },
       "macro": null,
       "playlist": null,
       "deep_erro": null

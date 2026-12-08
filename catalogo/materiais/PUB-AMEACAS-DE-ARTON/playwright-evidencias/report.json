@@ -6,12 +6,12 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.28",
-    "packsCount": 327,
-    "packFoldersCount": 137
+    "moduleVersion": "2.7.29",
+    "packsCount": 353,
+    "packFoldersCount": 148
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-08T03:26:06.573Z",
+  "executado_em": "2026-12-08T04:32:46.579Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -343,9 +343,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 64. Role 1d6. 1d6 1d6 1 1 1 Definhamento. Criaturas na áre Definhamento. Criaturas na área perdem 10d8 pontos de vida e ficam debilitadas (Fort CD 52 evita).",
+          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 64. Role 1d6. 1d6 1d6 5 5 5 Pesadelos Reais. Cada criatura Pesadelos Reais. Cada criatura na área deve fazer um teste de Vontade (CD 52). Se falhar, enxerga seu maior pesadelo e fica apavorada. Enquanto estiver sob essa condição, a vítima deve fazer um novo teste de Vontade no início de cada um de seus turnos. Se falhar, sofre 6d8 pontos de dan",
           "resultado": [
-            "Definhamento. Criaturas na áre"
+            "Pesadelos Reais. Cada criatura"
           ]
         }
       },

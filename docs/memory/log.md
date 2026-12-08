@@ -1057,3 +1057,20 @@ ator sobrescrevendo o outro. (2) `buildNpcActor` aponta por padrão para a pasta
 `flags.compendios.arte_pendente` — nunca com o fallback genérico (Hippion virou colosso na primeira
 tentativa e foi corrigido). Habilidades impressas ficam em `flags.compendios.habilidades_impressas`
 (texto verbatim) em vez de virarem efeito sem contrato.
+
+## 2026-12-08 (35) — v2.7.29 no mundo: 353 packs e ator novo renderizando na tela
+
+**O que.** Release **v2.7.29** publicada (353 packs, 101,7 MB) e mundo sincronizado: smoke
+`--update-module --smoke` APROVADO com **353 packs ativos = 353 locais**. O gate de tela rodou nas
+obras que ganharam ator e **aprovou todas** — Bestiário de Arton (5 amostras), Ameaças de Arton (6),
+Guerra Artoniana (4) —, ou seja, o ator criado pela ficha abre, mostra ND/Defesa/PV e não quebra
+imagem (placeholder neutro é renderizável; o que quebrava era caminho inexistente).
+
+**Estado do acervo (medido).** **101 de 182** completos (era 99) · pendentes: **atores 31, itens 77,
+tabelas 10** · diários e macros zero. Atores `CRIADO` **73** (eram 47). Suíte **130/130**;
+`npm run audit` **245**; `test:packs` 4/4.
+
+**Próximos passos medidos.** (1) `atributos` ainda é o que derruba 56 fichas de Ameaças — atributo na
+página seguinte ao recorte; (2) `habilidades_impressas` precisa virar item/efeito com contrato (é o
+que separa "ator com números" de "ator jogável"); (3) itens pendentes: separar tabela de prosa com o
+mesmo método da varredura de tabelas.
