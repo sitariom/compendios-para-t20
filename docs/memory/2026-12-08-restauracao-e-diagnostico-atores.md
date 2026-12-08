@@ -145,3 +145,26 @@ passava porque a árvore estava suja — num checkout limpo o pack seria invisí
 Corrigido em commit próprio (`fix(packs)`), com o teste verde depois de `git checkout -- packs/`.
 **Regra:** ao aplicar ator, conferir `git status module.json` **antes** de commitar, e rodar
 `test:packs` com a árvore restaurada, não com o churn da sessão.
+
+## 7. Lote 1 fechado — 11 atores das Breves Jornadas no catálogo
+
+Aplicados com `rodar-atores --apply` e bio pelas vozes autorais (`scripts/aplicar-bio-autoral.js` +
+`scripts/data/biografias-autorais-lote1.json`):
+
+| material | atores | conformance |
+|---|---|---|
+| DB-0169 | Magatixa, Pua'Kai | 12 checagens, 0 erros |
+| DB-0179 | Mesmerizador | 6 checagens, 0 erros |
+| DB-0188 | Íris, Duelista Mercenária | 6 checagens, 0 erros |
+| DB-0196 | Carter, Turba, Leillian, Subhi, Grakko, Danim Ancião | 36 checagens, 0 erros |
+| DB-0191 | Anão Infectado | 6 checagens, 0 erros |
+
+**Total:** 11 atores, 66 checagens, 0 erros. `test:packs` 4/4, `test:biography` 8/8,
+`audit` **261** (sem dívida nova). Quatro packs Actor novos (`db-0169/0179/0188/0196-ameacas`)
+declarados no `module.json` **no mesmo commit** — a lição do F5 virou rotina.
+
+**Como a bio é escrita (para não inventar):** o parágrafo descritivo usa só o que a ficha imprime
+(tipo, tamanho, ND, Defesa, PV, ataques, habilidades); a fala e o reporte de Grunk são autorais e
+vão para `biografias-voz-e-reporte.json`, que é o registro que o gate B2 consulta. Sem esse
+registro, o gate exige verbatim do PDF — e é isso que impede lore inventada entrar calada.
+Enriquecer a descrição com a prosa da revista fica para uma onda de revisão, não para a criação.

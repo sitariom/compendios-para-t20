@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-01",
-  "total": 320,
+  "total": 330,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -2677,6 +2677,76 @@
       "pack": "packs/revistas/dragao-brasil/edicao-191/db-0191-ameacas",
       "citacao": "A pedra me chamou primeiro. Eu só obedeci ao que ela sussurrava na galeria funda, e o corpo aprendeu a gostar do escuro.",
       "reporte": "Encontrei o anão sozinho no túnel, ainda com o machado na cinta e a barba tomada por um fungo claro. Não recuou quando acendi a tocha: avançou para a luz. Anotei cada garra que cresceu sobre os dedos e saí antes que a segunda mão mudasse."
+    },
+    {
+      "id": "KhKpiBQlcWXipO4y",
+      "nome": "Magatixa",
+      "pack": "packs/revistas/dragao-brasil/edicao-169/db-0169-ameacas",
+      "citacao": "Meu ninho fica onde vocês jogam fora o que não presta. Pergaminho, poção, tudo tem gosto de magia, e magia é casa.",
+      "reporte": "Achei o ninho atrás do beco dos alquimistas: três bichos pequenos de escamas claras roendo um pergaminho pela metade. Não fugiram, ficaram me olhando com cara de quem já sabe onde eu guardo a bolsa."
+    },
+    {
+      "id": "SlXSb9Vo81qSN5GQ",
+      "nome": "Pua’Kai",
+      "pack": "packs/revistas/dragao-brasil/edicao-169/db-0169-ameacas",
+      "citacao": "A montanha me deu o corpo e o fogo me deu a paciência. Quem chega até aqui já desistiu duas vezes no caminho.",
+      "reporte": "Encontrei o rastro na encosta ainda quente. A criatura não corre, ela espera. Vi a barba de fumaça subir antes de qualquer garra e a lava do cuspe abrir uma trilha no basalto."
+    },
+    {
+      "id": "M0rOgmmgP2B68xGW",
+      "nome": "Mesmerizador",
+      "pack": "packs/revistas/dragao-brasil/edicao-179/db-0179-ameacas",
+      "citacao": "Não durma. Se as minhas lentes começarem a girar, o que você lembra de ser já não serve para nada.",
+      "reporte": "O construto ficou parado no corredor por um minuto inteiro, e nesse minuto dois dos nossos esqueceram o próprio nome. Anotei a ordem das lentes: quando a terceira gira, é hora de virar o rosto."
+    },
+    {
+      "id": "sCDvyzbvl7OLogfJ",
+      "nome": "Íris, Duelista Mercenária",
+      "pack": "packs/revistas/dragao-brasil/edicao-188/db-0188-ameacas",
+      "citacao": "Eu cobro por duelo, não por morte. Se você quiser as duas coisas, o preço dobra.",
+      "reporte": "Íris aceitou o desafio antes de eu terminar a frase. Limpou a lâmina na manga, contou as moedas na mesa e pediu que eu ficasse fora da linha. É o tipo de gente que a Gazeta paga para não entrevistar."
+    },
+    {
+      "id": "f1rzFa2TW390ojMa",
+      "nome": "Carter Timont",
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "citacao": "A carruagem vai partir com ou sem você. Eu já perdi tempo demais esperando gente que jurou que vinha.",
+      "reporte": "Carter estava com a mão no freio da carruagem e o mapa aberto no joelho. Não levantou os olhos quando cheguei; só perguntou quantos éramos e se alguém sabia cuidar de cavalo. Anotei o caminho para Aslothia."
+    },
+    {
+      "id": "mnOZabwPDEK9RhtD",
+      "nome": "Turba de Assaltantes",
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "citacao": "Larga a bolsa e ninguém precisa se machucar. Somos muitos, e vocês são poucos e cansados.",
+      "reporte": "Eles saíram do mato sem grito nenhum, o que é pior. Contei nove, talvez dez com o que ficou atrás da árvore. A turba avança junto e recua junto: quem se separa do grupo é que apanha."
+    },
+    {
+      "id": "01sFf4aB9JwOSRLc",
+      "nome": "Leillian Timont",
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "citacao": "Eu não preciso de espada. O fogo vem quando eu chamo, e ele não pergunta quem é parente.",
+      "reporte": "Leillian lançou a Explosão de Chamas sem levantar a voz. O cone de seis metros torrou a cerca e deixou a carruagem intacta por dois dedos. Ela pediu desculpas à família e continuou andando."
+    },
+    {
+      "id": "D5D6zsMUBNAIGxpb",
+      "nome": "Subhi de Azgher",
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "citacao": "O sol não julga, ele só queima. Eu sou só a mão que aponta para onde a luz deve cair.",
+      "reporte": "Subhi esperou o meio-dia para falar comigo, e escolheu a sombra mais curta do pátio. Não ameaçou uma vez sequer. Disse que a devoção se prova em obediência, não em sermão, e voltou a rezar."
+    },
+    {
+      "id": "TLrEnxFayKfa4hFB",
+      "nome": "Grakko Timont",
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "citacao": "Sou pequeno, mas enxergo longe. Enquanto vocês discutem o caminho, eu já contei quantos vêm atrás da gente.",
+      "reporte": "Grakko subiu no teto da carruagem sem pedir licença e de lá avisou dos cavaleiros antes de qualquer um de nós ouvir casco. Pequeno, rápido e com opinião sobre tudo."
+    },
+    {
+      "id": "36YQ6rYxRG39Sq64",
+      "nome": "Danim Ancião",
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "citacao": "Já enterrei metade desta vila. Você acha mesmo que eu vou ter medo de você no meu quintal?",
+      "reporte": "O velho abriu a porta com a espada curta já na mão e o arco pendurado nas costas. Andava devagar até a metade do quintal, e depois não andava mais: ficava parado, esperando que eu chegasse perto."
     }
   ]
 }
