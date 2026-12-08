@@ -120,7 +120,7 @@ async function main() {
     for (const ficha of fichas) {
       const tipoJaNoTexto = String(ficha.texto || '').startsWith(String(ficha.tipo_linha || '\u0000'));
       const texto = [ficha.nome, tipoJaNoTexto ? null : ficha.tipo_linha, ficha.texto, ficha.nd].filter(Boolean).join('\n');
-      const bloco = extrairBloco(texto, ficha.pagina);
+      const bloco = extrairBloco(texto, ficha.pagina, ndLimpo(ficha));
       if (!bloco) {
         console.log(`  · ${ficha.nome}: parser não fechou o bloco — pulado`);
         continue;

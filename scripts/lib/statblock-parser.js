@@ -144,7 +144,7 @@ function escolherNome(antes, idxTipo) {
  * @param {boolean} fecharEmPonto quando `false` (tesouro) o valor já é a frase inteira
  * @returns {string} valor em uma linha, ou '' quando o rótulo não aparece
  */
-const ROTULO_DE_CAMPO = /^(cor[Pp]o a [Cc]or[Pp]o|[ÀA]\s+[Dd][Ii]st|[Pp]er[íi]cias|[Tt]esouro|[Ee]quipamento|[Ii]niciativa|Defesa|Pontos|[Dd]eslocamento|ND)\b/;
+const ROTULO_DE_CAMPO = /^(cor[Pp]o a [Cc]or[Pp]o|[ÀA]\s+[Dd][Ii]st|[Pp]er[íi]cias|[Tt]esouro|[Ee]quipamento|[Ii]niciativa|Defesa|Pontos|[Dd]eslocamento|[Ff]or\s*[+\-\u2212\u2013]?\d+|ND)\b/;
 
 function campoDeVariasLinhas(texto, rotulo, fecharEmPonto = true) {
   const achado = rotulo.exec(texto);
@@ -152,13 +152,20 @@ function campoDeVariasLinhas(texto, rotulo, fecharEmPonto = true) {
   const linhas = texto.slice(achado.index + achado[0].length).split('\n');
   const partes = [];
   for (const bruta of linhas) {
-    const linha = bruta.trim();
+    // O ataque pode dividir a linha com a habilidade seguinte ("... (3d6+13, x3). burro
+    // Demais..."): corta no `).` que fecha a expressão de dano.
+    const corteInterno = bruta.search(/\)\./);
+    const linha = (corteInterno > 0 ? bruta.slice(0, corteInterno + 2) : bruta).trim();
     if (partes.length && /^[A-ZÀ-Ú]/.test(linha)) break;
     // Rótulo de outro campo sempre interrompe, mesmo em minúsculas: o deslocamento de
     // Arrax é seguido de `corPo a corpo ...` e sem esta parada o movimento engolia o ataque.
     if (partes.length && ROTULO_DE_CAMPO.test(linha)) break;
     partes.push(linha);
     if (fecharEmPonto && /\.\s*$/.test(linha)) break;
+    // Ataque que fecha no parêntese de dano está completo mesmo sem ponto final: em DB-0157
+    // o Guarda do Portão imprime `Machado de guerra +17 (3d6+13, x3)` e a linha seguinte é prosa
+    // da habilidade, que sem esta parada entrava no campo de ataque.
+    if (fecharEmPonto && /\)\s*$/.test(linha) && /[+-]\d+\s*\(/.test(linha)) break;
     if (!fecharEmPonto && /[.)]\s*$/.test(linha)) break;
     if (partes.length >= 6) break;
   }
@@ -169,14 +176,18 @@ function campoDeVariasLinhas(texto, rotulo, fecharEmPonto = true) {
  * Extrai UM bloco de ficha de uma janela de texto.
  * @returns {null|object} null quando falta campo obrigatório.
  */
-function extrairBloco(texto, pagina) {
+function extrairBloco(texto, pagina, ndInformado) {
   const t = normalizaTexto(juntarHifenizacao(texto));
   const defesa = RE_DEFESA.exec(t);
   if (!defesa) return null;
   const pv = RE_PV.exec(t);
   if (!pv) return null;
-  const nd = RE_ND.exec(t);
-  if (!nd) return null;
+  // `ndInformado` vence o texto: o recorte já sabe o ND do TÍTULO da ficha, e o texto pode
+  // trazer o ND de outra criatura colada no fim (em DB-0157 o Gorlogg ND 2 carregava o
+  // "Capitão Mercenário ND 8" do bloco seguinte).
+  const doTexto = RE_ND.exec(t);
+  const ndTexto = ndInformado ? String(ndInformado) : (doTexto ? doTexto[1] : null);
+  if (!ndTexto) return null;
   const atributos = RE_ATRIBUTOS.exec(t);
   if (!atributos) return null;
 
@@ -243,7 +254,7 @@ function extrairBloco(texto, pagina) {
     extrasDefesa: normalizaTexto(defesa[5] || '').replace(/^[,\s]+/, ''),
     pv: numero(pv[1]),
     pm: numero(pm ? pm[1] : 0),
-    nd: /\//.test(nd[1]) ? nd[1] : numero(nd[1]),
+    nd: /\//.test(ndTexto) ? ndTexto : numero(ndTexto),
     iniciativa: ini ? numero(ini[1]) : null,
     percepcao: ini ? numero(ini[2]) : null,
     sentidos: ini ? normalizaTexto(sentidosCompleto || ini[3] || '').replace(/^[,\s]+/, '') : '',

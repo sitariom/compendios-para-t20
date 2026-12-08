@@ -207,7 +207,7 @@ async function main() {
       const textoComCabecalho = [ficha.nome, tipoJaNoTexto ? null : ficha.tipo_linha, ficha.texto, ficha.nd]
         .filter(Boolean)
         .join('\n');
-      const bloco = extrairBloco(textoComCabecalho, ficha.pagina);
+      const bloco = extrairBloco(textoComCabecalho, ficha.pagina, ndLimpo(ficha));
       if (!bloco) {
         rejeitadas.push({ pagina: ficha.pagina, nome: ficha.nome, motivo: 'parser canônico não fechou o bloco' });
         continue;

@@ -590,3 +590,31 @@ página. Aplicado com `aplicar-bio-autoral.js`, que já registra cada citação 
 2. **Meleys, Syrax, Vaghar, Verminthor e Dreamfyre** saíram com `tesouro: Nenhum` porque a linha do
    tesouro caiu na coluna/página vizinha. O reparo agora não apaga, mas também não inventa.
 3. A regra de ND por coluna depende de a coluna ter pelo menos 150pt de largura (padrão da revista).
+
+---
+
+## 19. DB-0157: os sete mercenários e o ND que vinha do vizinho
+
+`Bandos de Mercenários` (DB #157, p. 42-44) tinha **7 atores com bio só de `Fonte:`** — 35 falhas
+de conformance. Antes de escrever, o recorte precisou de dois consertos que a edição expôs:
+
+1. **`ndInformado` no `extrairBloco`.** O Gorlogg é **ND 2** e nascia **ND 8**: o texto do recorte
+   trazia, colado no fim, o título da ficha seguinte (`Capitão Mercenário ND 8`), e o parser pegava o
+   primeiro `ND` que encontrasse. Agora o ND do título da ficha **vence o texto** — `rodar-atores` e
+   `reparar-atores-campos` passam `ndLimpo(ficha)` como terceiro argumento.
+2. **Ataque que fecha no parêntese de dano.** O Guarda do Portão imprime
+   `Machado de guerra +17 (3d6+13, x3)` **sem ponto final**, e a linha seguinte é prosa de habilidade
+   (`burro DemaIs...`). O campo engolia a prosa. Agora, quando a linha termina em `)` e contém
+   `[+-]N (`, o ataque está completo e a leitura para ali. Também há corte no primeiro `).` dentro da
+   linha e `For 18, Des …` entrou na lista de rótulos que interrompem (o `movimento` do Sargento
+   estava engolindo a linha dos atributos).
+
+**Biografias:** `scripts/data/biografias-autorais-lote6.json` — 7 verbetes (soldado, sargento, guarda,
+carcereiro, espião, gorlogg e capitão), com as habilidades impressas de cada ficha no corpo da
+descrição (Bote, Essência do Medo, Mordida Infecciosa, Agarrar Aprimorado, Comandar, Durão, Tornado
+de Dor). Conformance: **320 → 285**; DB-0157 **35 → 0**.
+
+**Dívida nova:** o **Vidente Mercenário** (ND 5, sulfure) não fecha bloco — falta a linha de
+atributos no recorte —, então não existe como ator. Fica para a rodada que atacar o recorte de
+"ficha que continua no pé da coluna" (o mesmo caso do Vermax em DB-0207 e do Sargento, que está sem
+`ataquescac` porque o `Corpo a Corpo` ficou no bloco de cima).

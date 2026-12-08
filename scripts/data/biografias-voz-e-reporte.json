@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-08T21:29:57.220Z",
-  "total": 547,
+  "total": 554,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -4640,6 +4640,55 @@
       "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
       "citacao": "TSSSSSSS! *o som da teia saindo, e depois o cheiro de pedra comendo pedra*",
       "reporte": "Aranha grande com teia de ácido: o dano é pouco, a condição é o problema. Quem fica enredado continua queimando no início de cada turno dela, e sair custa uma ação completa e um teste de Força ou Acrobacia contra CD 20, ou cortar 1,5m de teia por vez, com 15 pontos de vida e RD 5 cada. Já vi gente morrer tentando cortar caminho."
+    },
+    {
+      "id": "2VGyfqwFuXFN76v0",
+      "nome": "Soldado Mercenário",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "Pago por dia, luto por dia. Hoje o dia é seu, patrão.",
+      "reporte": "É a base da companhia e o motivo de ela ser perigosa: gente que veio de exército regular, de fazenda queimada, de nada. Falta treinamento marcial de elite, sobra ação. Um deles é fácil. O problema é que nunca tem um: tem fileira, e fileira treinada pela necessidade não recua porque o sargento gritou."
+    },
+    {
+      "id": "xbyRkXg0SMVY4xPk",
+      "nome": "Sargento Mercenário",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "Andar! Quem parar para respirar vira carga para os outros carregarem!",
+      "reporte": "Anão, durão e mal-humorado, que é exatamente o currículo necessário para transformar bando em companhia. Os gritos dele não são teatro: enquanto grita, todo aliado em alcance médio bate melhor e anda mais. Matar o sargento primeiro não é crueldade, é tática. E ele sabe disso, por isso fica atrás dos escudos."
+    },
+    {
+      "id": "XrD8tYd5SNniZdRU",
+      "nome": "Guarda do Portão",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "Portão fechado. Você não passa. Não é pessoal, é contrato.",
+      "reporte": "Ogro de loriga segmentada e machado de guerra aumentado, plantado na única entrada do forte. Estúpido e ignorante, sim. Também grande, forte e resistente, que é o que importa numa porta. E tem o detalhe que mata: todo dano de corte, impacto e perfuração que ele sofre cai pela metade. Não tente derrubar o ogro; descubra outro jeito de entrar."
+    },
+    {
+      "id": "eq3RJEfyHFfTS6nC",
+      "nome": "Carcereiro Mercenário",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "A cela é pequena, mas a brasa é grande. Escolha o que quer conhecer primeiro.",
+      "reporte": "O forte mercenário sempre tem hóspede: desertor, prisioneiro de guerra, refém que vale resgate. Quem mantém todos na linha é o osteon, e ele faz isso com ferro em brasa e gancho de carne. O medo não é efeito colateral do trabalho dele, é ferramenta: contra quem está amedrontado, ele bate melhor. Se você entrar na cela dele, entre sabendo que vai sair com marca."
+    },
+    {
+      "id": "1Hk6SEfvTBbwFcqx",
+      "nome": "Espião Mercenário",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "Não me viu entrar, não vai me ver sair. O relatório chega antes de mim.",
+      "reporte": "Homem-rato que faz o serviço que exército regular não confessa: descobre onde há trabalho, quem paga melhor e, quando precisa, planta a confusão que gera o contrato. Furtividade boa em esgoto e lixo urbano, o que explica onde ele costuma estar. E a mordida dele transmite febre do esgoto. Não é o dano que mata, é a doença depois."
+    },
+    {
+      "id": "V1eS2m0z74eK9iwG",
+      "nome": "Gorlogg de Estimação",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "GRRRRR... *e o rabo bate no chão de pedra, uma vez, antes do salto*",
+      "reporte": "Mascote é símbolo de status entre mercenários: quanto mais perigoso e raro, melhor. Este é um gorlogg adulto, de cota de malha, criado para ser cão de guarda e companheiro de batalha. Setenta pontos de vida e mordida que agarra. Não é animal de estimação, é declaração de poder com dentes. E ninguém mantém um desses se não quiser que a visita saiba."
+    },
+    {
+      "id": "kaOdgXiEhJy6NIaI",
+      "nome": "Capitão Mercenário",
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "citacao": "A companhia segue o mais forte. Eu sou o mais forte. Portanto, andem.",
+      "reporte": "Gigante de pedra liderando companhia: pense no que isso diz do bando. Um líder equivalente a arma de cerco, com 156 pontos de vida, machado de guerra e rocha arremessada a alcance médio. Comandar dá +1 em perícia para os aliados até o fim da cena; Durão corta um dano pela metade. E quando ele gira o machado, um ataque só acerta todo mundo em volta. Não cerque o capitão."
     }
   ]
 }
