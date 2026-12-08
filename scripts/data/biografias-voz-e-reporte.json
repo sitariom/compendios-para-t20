@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-08T21:29:57.220Z",
-  "total": 530,
+  "total": 547,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -4521,6 +4521,125 @@
       "papel": "fala",
       "lastro": "voz_autoral_legado",
       "registrado_em": "2026-12-08"
+    },
+    {
+      "id": "IvJ3XJShPQCwPtNG",
+      "nome": "Arrax",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "RRIIINN! *um grito fino, curto, de garganta que ainda não aprendeu a fazer o mundo recuar*",
+      "reporte": "Jovem, mas já carrega cavaleiro, e foi isso que o matou. Vi o que restou do confronto: não houve luta, houve fim. Contra um dragão de guerra experiente, dragão novo não foge: ele nem sabe que deveria. Anote: Arrax não é ameaça de exército, é a promessa de uma. Quem o enfrenta hoje enfrenta o que ele seria em cem anos."
+    },
+    {
+      "id": "aDyVh5BOgqMq9l6Y",
+      "nome": "Asaprata",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "GRRRAAAUU! *e as escamas prateadas devolvem o sol na cara de quem olhou*",
+      "reporte": "Aceitou um plebeu como cavaleiro e nem por isso ficou menor: é tão rodada quanto o Vermithor, que é dizer muito. O que me chamou atenção foi outra coisa: quando os dois voam juntos, ninguém ataca um sem o outro responder. Não é amizade de estimação, é formação de combate. Se você vir duas sombras prateadas no céu, conte com o dobro do estrago."
+    },
+    {
+      "id": "i7qKbPoGUqqBqEgT",
+      "nome": "Bailalua",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "KIIIRRR! *um assobio curto e já distante — ela não fica parada para ser olhada*",
+      "reporte": "Pequena para dragão, pouco maior que um cavalo, e ainda assim não é presa fácil: é a mais rápida do bando e sabe disso. Ela não trava combate, ela escolhe de onde vem o combate. Contei três passagens antes de o alvo entender que estava sendo atacado. Contra Bailalua, alcance não vale nada: quem fica parado é que é lento."
+    },
+    {
+      "id": "B9qQ9C940JDAzBwu",
+      "nome": "Caraxes",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "RRRRRAAAAGH! *longo, grave, vindo de um pescoço comprido demais para o corpo*",
+      "reporte": "Veterano de verdade: já lutava antes de a guerra começar. O pescoço alongado é a armadilha. Você mede distância de criatura Enorme e ele alcança de onde não deveria. Já vi gente morrer por recuar um passo e continuar dentro do alcance. Contra Caraxes, a única distância segura é a que ele não alcança voando."
+    },
+    {
+      "id": "ucsIoXCt4MW5XE9Z",
+      "nome": "Dreamfyre",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "HMMMMMM... *um ronco baixo e paciente, do fundo de um poço de pedra*",
+      "reporte": "Centenária, guardada no Fosso dos Dragões, e ainda assim a mais apegada de todas às cavaleiras que teve. Quando a princesa parou de montá-la, ela não fugiu: ficou. Isso é o que me preocupa. Dragão trancado não fica manso, fica esperando. E o que ela sabe fazer pelo cavaleiro, ela faz sem pensar duas vezes, inclusive levar o golpe no lugar dele."
+    },
+    {
+      "id": "eXmOBFAWLO82WJkH",
+      "nome": "Fumaresia",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "GRRRRNN! *cinza contra cinza do céu, quase invisível até o último instante*",
+      "reporte": "Ficou sem cavaleiro por morte e aceitou outro bastardo quando a guerra apertou. Não é das mais experientes, mas o tamanho do estrago não acompanha a experiência: já tem força para enfrentar os veteranos. O que falta a ela é malícia, não músculo. Dê dois anos e ninguém vai lembrar que era a mais nova do bando."
+    },
+    {
+      "id": "UrIlKkMCdGCxjW1i",
+      "nome": "Meleys",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "RRRAAAHHH! *escarlate, e o rugido vem antes de o corpo aparecer no céu*",
+      "reporte": "Velha, rubra, e a única de quem se diz, sem discussão, que enfrentaria a Vhagar de igual para igual. A idade tirou agilidade, não tirou fúria. A investida dela não é ataque: é uma parede de escamas correndo por cima de um batalhão inteiro, e o que fica no chão atrás dela não levanta. Meça a linha dela antes de formar linha própria."
+    },
+    {
+      "id": "QsANVJJo2Bdizdx3",
+      "nome": "Sunfyre",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "KRAAAAM! *e a chama sai dourada, mais clara que o fogo dos outros*",
+      "reporte": "Um dos mais novos da casa e já combatente sério, montaria de rei, o que explica a pressa. O sopro dele não é maior que o dos veteranos, mas é o mais bonito de ver, e beleza em dragão é só uma forma mais educada de dizer que você vai morrer olhando para ele. Não subestime por ser jovem nem por ser dourado."
+    },
+    {
+      "id": "nH5ONXWDpsTWeDxa",
+      "nome": "Syrax",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "RRUUUNN! *amarela como açafrão, e o chão treme antes do cone de fogo*",
+      "reporte": "Enorme, mas não é Caraxes, e ela sabe. A força dela está em outro lugar: as ninhadas. Enquanto os outros queimam exércitos, Syrax enche o mundo de dragões. Quem a enfrenta achando que vai achar uma matriarca lenta descobre que 650 pontos de vida não se derrubam com boa vontade."
+    },
+    {
+      "id": "RoFrPWgh9Cyf2mpn",
+      "nome": "Tessarion",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "FIUUUSH! *um silvo azul, agudo, e a chama sobe em espiral em vez de correr reta*",
+      "reporte": "A Rainha Azul ainda não apareceu inteira nesta guerra, mas o vínculo com o cavaleiro é antigo, desde muito novo. É das mais jovens e das mais ágeis, e as chamas dela têm fama de bonitas, o que é um jeito de dizer que queimam diferente. Dragão novo com cavaleiro veterano dá combinação pior do que dragão velho sozinho."
+    },
+    {
+      "id": "aHbEb8rKokBEgzoI",
+      "nome": "Tyraxes",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "RRIII! *curto e raivoso, do tamanho de um cão grande com asas*",
+      "reporte": "Ainda não está pronto para ser montado, e é bom que não esteja: do tamanho de um cavalo, já mata como dragão adulto. Não entrou na guerra por falta de idade, não por falta de vontade. Deixei claro no relatório: não é montaria, é ameaça de curral. Quem chegar perto contando com o peso do cavaleiro vai descobrir que ele não precisa de um."
+    },
+    {
+      "id": "HMUjwiwmkjuGsrzm",
+      "nome": "Vaghar",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "RRRRRRRAAAAAAAGH! *o rugido mais antigo de Westeros, e ele dura mais do que devia*",
+      "reporte": "Última sobrevivente dos três dragões da Conquista, e a maior fera dracônica que já se viu nestas terras. Rivaliza com o Balerion, o que já é dizer tudo. Montada por um sanguinário. Não existe plano de combate contra ela: existe distância. Se ela abrir a boca e te engolir, o problema não é o dano do dente, é o que acontece no turno seguinte."
+    },
+    {
+      "id": "5keyBxInPPwVJDPE",
+      "nome": "Vermax",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "PRRRT! *um trinado de filhote que já sabe que o céu é dele*",
+      "reporte": "Ovo que eclodiu pouco antes da guerra, e o cavaleiro o usa para viagem longa, não para batalha, decisão sensata. Dragão novo em viagem é mensageiro; dragão novo em batalha é baixa. Se você o encontrar no ar longe de casa, não é ataque: é correspondência com dentes."
+    },
+    {
+      "id": "hMDLItEYk3ETEVVA",
+      "nome": "Verminthor",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "GRRRUUUMMM! *grave, de peito fundo, o som que faz o inimigo conferir a própria formação*",
+      "reporte": "Aceitou um cavaleiro chamado Hugh e não perdeu nada com isso. O detalhe que importa: é inseparável da Asaprata. Voam juntos, brigam juntos e, quando flanqueiam, o dano dos dois cresce. Contra um deles, você luta contra um dragão; contra os dois, você luta contra uma unidade. Já vi esquadra inteira escolher a retirada só por ver as duas sombras."
+    },
+    {
+      "id": "2KEYH7hUy59vteqJ",
+      "nome": "Gnoll Capanga",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "Carne! Carne agora, ossos depois!",
+      "reporte": "Sozinho é nada: oito pontos de vida caem com um golpe bem dado. O problema é que ele nunca vem sozinho e nunca ataca sozinho. O bote dele é investida com espada e mordida na MESMA criatura, e os dois ataques levam o bônus da investida. Vi três deles derrubarem um mercenário de armadura boa em duas rodadas. Conte os corpos antes de contar vitórias."
+    },
+    {
+      "id": "6k5SlhUMNSwW10OT",
+      "nome": "Gambá",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "SSSHHHHH! *o assobio e o cheiro chegam juntos*",
+      "reporte": "Não morde para matar, morde para afastar. O perigo é o almíscar: quem tem Faro ou Sentidos Aguçados sofre ainda mais no teste, e o enjoo dura rodadas, tempo de sobra para o bando dele atravessar a estrada. Não é ameaça de combate, é ameaça de atraso. E atraso, em terreno de gnoll, mata mais que mordida."
+    },
+    {
+      "id": "gbeSk7fmp8RFgUbN",
+      "nome": "Dracnídea Cáustica",
+      "pack": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "citacao": "TSSSSSSS! *o som da teia saindo, e depois o cheiro de pedra comendo pedra*",
+      "reporte": "Aranha grande com teia de ácido: o dano é pouco, a condição é o problema. Quem fica enredado continua queimando no início de cada turno dela, e sair custa uma ação completa e um teste de Força ou Acrobacia contra CD 20, ou cortar 1,5m de teia por vez, com 15 pontos de vida e RD 5 cada. Já vi gente morrer tentando cortar caminho."
     }
   ]
 }

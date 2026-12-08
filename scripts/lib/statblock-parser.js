@@ -26,10 +26,9 @@
 const RE_DEFESA = /Defesa\s+(\d+)\s*[;,]?\s*For(?:t|titude)?\s*([+-]\d+)\s*,\s*Ref\s*([+-]\d+)\s*,\s*Von\s*([+-]\d+)([^\n]*)/i;
 const RE_PV = /Pontos de Vida\s+(\d+)/i;
 const RE_PM = /\b(\d+)\s*PM\b/i;
-const RE_ND = /\bND\s+(\d+)/;
+const RE_ND = /\bND\s+(\d+(?:\/\d+)?)/;
 const RE_INICIATIVA = /Iniciativa\s*([+-]\d+)\s*,\s*Percep[cç][ãa]o\s*([+-]\d+)([^\n]*)/i;
 const RE_DESLOC = /Deslocamento\s+([^\n]+)/i;
-const RE_TESOURO = /Tesouro\s+([^\n]+)/i;
 // O sinal negativo muda de glifo conforme a diagramação: `-` (hífen), `−` (menos U+2212) e `–`
 // (travessão U+2013, que a Dragon Brasil usa em "Int –4"). Aceitar os três é ler o que está impresso.
 const SINAL = '[+\\-\\u2212\\u2013\\u2014]?';
@@ -128,6 +127,45 @@ function escolherNome(antes, idxTipo) {
 }
 
 /**
+ * Campo que a diagramação imprime em VÁRIAS linhas (`Tesouro`, `Corpo a Corpo`).
+ *
+ * A ficha de revista quebra a linha onde couber: em DB-0207 o tesouro de Arrax vira
+ * `tesouro 2 peças de osso de dragão (CD 21` + `para extrair, cada peça equivale a um couro ...`,
+ * e o ataque vira `Mordida x2 +20 (2d6+10, 19) e` + `cauda +20 (1d12+5, 19).`. Ler só a primeira
+ * linha gravava o campo pela metade — o ator nascia com `tesouro` cortado em "(CD 21".
+ *
+ * A regra é a do leitor: continua enquanto a linha não fecha a frase (ponto no fim) e a próxima
+ * não abre linha nova em maiúscula (nome de habilidade). Uma regex com `i` não distingue
+ * `cauda +20 ...` (continuação) de `Investida de Valíria ...` (campo novo), porque `[A-Z]` passa
+ * a casar minúsculas.
+ *
+ * @param {string} texto texto já normalizado, com quebras de linha
+ * @param {RegExp} rotulo regex consumida até o começo do valor
+ * @param {boolean} fecharEmPonto quando `false` (tesouro) o valor já é a frase inteira
+ * @returns {string} valor em uma linha, ou '' quando o rótulo não aparece
+ */
+const ROTULO_DE_CAMPO = /^(cor[Pp]o a [Cc]or[Pp]o|[ÀA]\s+[Dd][Ii]st|[Pp]er[íi]cias|[Tt]esouro|[Ee]quipamento|[Ii]niciativa|Defesa|Pontos|[Dd]eslocamento|ND)\b/;
+
+function campoDeVariasLinhas(texto, rotulo, fecharEmPonto = true) {
+  const achado = rotulo.exec(texto);
+  if (!achado) return '';
+  const linhas = texto.slice(achado.index + achado[0].length).split('\n');
+  const partes = [];
+  for (const bruta of linhas) {
+    const linha = bruta.trim();
+    if (partes.length && /^[A-ZÀ-Ú]/.test(linha)) break;
+    // Rótulo de outro campo sempre interrompe, mesmo em minúsculas: o deslocamento de
+    // Arrax é seguido de `corPo a corpo ...` e sem esta parada o movimento engolia o ataque.
+    if (partes.length && ROTULO_DE_CAMPO.test(linha)) break;
+    partes.push(linha);
+    if (fecharEmPonto && /\.\s*$/.test(linha)) break;
+    if (!fecharEmPonto && /[.)]\s*$/.test(linha)) break;
+    if (partes.length >= 6) break;
+  }
+  return partes.join(' ').replace(/\s+/g, ' ').trim();
+}
+
+/**
  * Extrai UM bloco de ficha de uma janela de texto.
  * @returns {null|object} null quando falta campo obrigatório.
  */
@@ -157,8 +195,11 @@ function extrairBloco(texto, pagina) {
   const tamanho = TAMANHOS[String(tamanhoPalavra).toLowerCase()] || 'med';
 
   const ini = RE_INICIATIVA.exec(t);
+  // Sentidos e deslocamento também quebram linha (faro, visão no / escuro).
+  const sentidosCompleto = campoDeVariasLinhas(t, /Iniciativa\s*[+-]\d+\s*,\s*Percep[cç][ãa]o\s*[+-]\d+/i);
+  const deslocCompleto = campoDeVariasLinhas(t, /Deslocamento\s+/);
   const desloc = RE_DESLOC.exec(t);
-  const tesouro = RE_TESOURO.exec(t);
+  const tesouro = campoDeVariasLinhas(t, /[Tt]esouro\s+/, false);
   const pm = RE_PM.exec(t);
 
   const corpo = t.slice(defesa.index);
@@ -175,8 +216,10 @@ function extrairBloco(texto, pagina) {
     });
   }
 
-  const cac = (t.match(/Corpo a Corpo\s+([^\n]+)/i) || [])[1] || '';
-  const ad = (t.match(/[ÀA]\s+Dist[âa]ncia\s+([^\n]+)/i) || [])[1] || '';
+  // O ataque também quebra linha no meio ("Mordida x2 +20 (2d6+10, 19) e\ncauda +20 ...") e a
+  // forma antiga devolvia a linha crua terminando em "e". Vai até o ponto que fecha o ataque.
+  const cac = campoDeVariasLinhas(t, /[Cc]or[Pp]o a [Cc]or[Pp]o\s+/);
+  const ad = campoDeVariasLinhas(t, /[ÀA]\s+[Dd][Ii]st[âa]ncia\s+/);
 
   // Perícias treinadas citadas na ficha: "Perícias: Atletismo +14, Furtividade +10."
   const pericias = {};
@@ -200,12 +243,12 @@ function extrairBloco(texto, pagina) {
     extrasDefesa: normalizaTexto(defesa[5] || '').replace(/^[,\s]+/, ''),
     pv: numero(pv[1]),
     pm: numero(pm ? pm[1] : 0),
-    nd: numero(nd[1]),
+    nd: /\//.test(nd[1]) ? nd[1] : numero(nd[1]),
     iniciativa: ini ? numero(ini[1]) : null,
     percepcao: ini ? numero(ini[2]) : null,
-    sentidos: ini ? normalizaTexto(ini[3] || '').replace(/^[,\s]+/, '') : '',
-    deslocamento: desloc ? normalizaTexto(desloc[1]) : '',
-    tesouro: tesouro ? normalizaTexto(tesouro[1]) : 'Nenhum',
+    sentidos: ini ? normalizaTexto(sentidosCompleto || ini[3] || '').replace(/^[,\s]+/, '') : '',
+    deslocamento: normalizaTexto(deslocCompleto || (desloc ? desloc[1] : '')),
+    tesouro: tesouro ? normalizaTexto(tesouro) : 'Nenhum',
     atributos: {
       for: numero(atributos[1]),
       des: numero(atributos[2]),

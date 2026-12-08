@@ -97,6 +97,8 @@ def eh_linha_de_tipo(linha):
     return bool(RE_TIPO.match(linha) or RE_TIPO_AMPLO.match(linha) or RE_TIPO_RACA_SIMPLES.match(linha))
 
 
+VALOR_CHARS = r'[+\-−–—]?\d'
+
 RE_TAMANHO = re.compile(r'\b(?:Min[úu]sculo|Pequeno|M[ée]dio|Grande|Enorme|Colossal|Imenso)\b', re.I)
 
 
@@ -180,7 +182,10 @@ def nome_e_tipo(bloco_texto):
     """Devolve (nome, linha_de_tipo) a partir das linhas de um bloco."""
     linhas = [limpa(l) for l in bloco_texto.splitlines() if limpa(l)]
     for i, linha in enumerate(linhas):
-        if RE_TIPO.match(linha) and i >= 1:
+        # Linha de tipo de ficha SEMPRE traz o tamanho ao lado ("Monstro (dragão) Colossal").
+        # RE_TIPO casa por prefixo e por isso aceitava PROSA ("dragão capaz de enfrentá-la.") como
+        # tipo — a DB #207 p. 44 perdia o Vhagar e nascia com nome de fragmento de frase.
+        if eh_linha_de_tipo(linha) and RE_TAMANHO.search(linha) and i >= 1:
             nome = nome_sem_nd(linhas[i - 1])
             # "(ND 1/2)" é rótulo, não nome de criatura.
             if re.match(r'^\(?\s*ND', nome, re.I):
@@ -352,7 +357,10 @@ def fichas_da_pagina(numero, pagina, pendente=None):
         if pos_defesa is not None:
             prefixo.extend(linhas[:pos_defesa])
         for k, linha in enumerate(prefixo):
-            if not RE_TIPO.match(linha) or k == 0:
+            # O tamanho é obrigatório aqui também: sem ele a PROSA da caixa anterior entrava
+            # como tipo — em DB-0207 p. 44 "dragão capaz de enfrentá-la." casava `Drag[ãa]o` e
+            # o Vhagar nascia com o nome `Aemond, talvez não haja nenhum outro`.
+            if not RE_TIPO.match(linha) or not RE_TAMANHO.search(linha) or k == 0:
                 continue
             # Volta sobre rótulos "(ND 1/2)" até achar o nome de verdade.
             pos = k - 1
@@ -441,14 +449,42 @@ def fichas_da_pagina(numero, pagina, pendente=None):
         # do nome e próximo em Y da Defesa. Escolher por distância (e não "o primeiro
         # ND abaixo") evita herdar o ND da ficha vizinha na mesma página. Quando o ND já veio
         # do título (ficha de revista), a busca por proximidade é o vizinho de coluna: não roda.
+        # A regra "mais perto do bloco da `Defesa`" escolhia o ND da ficha de BAIXO quando as
+        # duas dividem a página: em DB-0207 p. 37 a Defesa de Arrax (y 260) fica a 6pt do
+        # `ND 14` do Asaprata e a 22pt do próprio `ND 6`. O ND impresso pertence ao TÍTULO —
+        # fica na mesma faixa Y do nome, à direita dele —, então a âncora é o nome e a
+        # candidata precisa cair DENTRO da coluna da ficha.
+        topo = bloco['y0']
+        for vizinho in acima:
+            if any(limpa(l) == nome for l in vizinho['texto'].splitlines()):
+                topo = vizinho['y0']
+        # Largura mínima de 150pt para reconhecer a coluna vizinha: o próprio `ND n` da ficha
+        # fica ~180pt à direita do início da coluna e seria confundido com ela (Arrax, p. 37).
+        direitas = [
+            b['x0'] for b in lista
+            if b['x0'] >= bloco['x0'] + 150 and not RE_ROTULO_ND.match(re.sub(r'\s+', ' ', b['texto']).strip())
+        ]
+        limite_direita = min(direitas) if direitas else bloco['x0'] + 400
         melhor = None
         for outro in lista:
             casou = RE_ND.search(re.sub(r'\s+', ' ', outro['texto']))
             if not casou:
                 continue
-            distancia = abs(outro['y0'] - bloco['y0'])
-            if distancia <= 150 and (melhor is None or distancia < melhor[0]):
+            if not (bloco['x0'] - 5 <= outro['x0'] < limite_direita):
+                continue
+            distancia = abs(outro['y0'] - topo)
+            if distancia <= 45 and (melhor is None or distancia < melhor[0]):
                 melhor = (distancia, outro)
+        if melhor is None:
+            # Diagramação em que o ND abre a caixa, colado na Defesa: mantém a janela antiga,
+            # mas só aceita o rótulo que está ACIMA do corpo da ficha (o de baixo é do vizinho).
+            for outro in lista:
+                casou = RE_ND.search(re.sub(r'\s+', ' ', outro['texto']))
+                if not casou or outro['y0'] > bloco['y0'] + 10:
+                    continue
+                distancia = abs(outro['y0'] - bloco['y0'])
+                if distancia <= 150 and (melhor is None or distancia < melhor[0]):
+                    melhor = (distancia, outro)
         if melhor and nd is None:
             nd = nd_normalizado(RE_ND.search(re.sub(r'\s+', ' ', melhor[1]['texto'])).group(0))
             if melhor[1]['texto'] not in partes:
@@ -516,9 +552,27 @@ def continuacao_de_corpo(ficha, proxima):
     if RE_FIM_DE_CORPO.search(ficha.get('texto', '')):
         return None
     partes = []
-    for indice, bloco in enumerate(blocos(proxima)):
-        if indice == 0 and bloco['y0'] > 130:
-            return None  # a página seguinte não abre com corpo de ficha
+    lista = blocos(proxima)
+    # Duas colunas podem abrir no topo: em DB-0207 p. 73 o título de OUTRA criatura ("A Besta da
+    # Floresta") fica 2pt acima do corpo que continua a ficha. A coluna da continuação é a que
+    # traz texto de corpo, não a que traz um nome solto — por isso o critério é o volume de texto.
+    cabeca = [b for b in lista if b['y0'] <= 130]
+    if not cabeca:
+        return None  # a página seguinte não abre com corpo de ficha
+    # Corpo de ficha se reconhece pelo vocabulário do bloco (`Pontos de Vida`, `Deslocamento`,
+    # `Corpo a Corpo`, os seis atributos), não pelo tamanho: na p. 73 a coluna vizinha abre com
+    # 338 caracteres de PROSA de outra criatura, mais longa que o corpo do Gambá.
+    corpo_de_ficha = [
+        b for b in cabeca
+        if re.search(r'Pontos [Dd]e [Vv]ida|Deslocamento|Corpo a Corpo|[ÀA] Dist[âa]ncia|For\s*' + VALOR_CHARS, b['texto'])
+    ]
+    abertura = max(corpo_de_ficha or cabeca, key=lambda b: len(b['texto']))
+    for indice, bloco in enumerate(lista):
+        # A continuação mora na MESMA coluna do bloco de abertura: em DB-0207 p. 40 o corpo da
+        # Dreamfyre abre na coluna da esquerda e a `Defesa` do Fumaresia (coluna da direita) era
+        # lida antes dos atributos, abortando a junção e perdendo a ficha inteira.
+        if sobrepoe(abertura, bloco) < 0.3:
+            continue
         achatado = re.sub(r'\s+', ' ', bloco['texto'])
         if RE_DEFESA.search(achatado) or cabecalho_com_nd(bloco['texto']):
             return None  # começou outra criatura

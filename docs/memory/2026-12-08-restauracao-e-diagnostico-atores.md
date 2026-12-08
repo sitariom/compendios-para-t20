@@ -531,3 +531,62 @@ trabalho de escrita em lote, não de script.
 
 1. 114 atores sem biografia (só `Fonte:`) — oficina de duas vozes, em lotes, com prova por PDF.
 2. 7 citações antigas ainda não registradas (aparecem como falha B2 e não estão no relatório).
+
+---
+
+## 18. DB-0207: as cascas viram 17 dragões, e o recorte aprende a ler a ficha de revista
+
+O pack `db-0207-ameacas` tinha nove **cascas de extração**: ator sem ND/PV/Defesa, ícone
+`mystery-man`, bio só de `Fonte:`, e nomes que eram a *linha de tipo* (`Monstro (dragão) Grande`)
+ou um fragmento de prosa. Elas foram removidas com `scripts/remover-documentos.js` (novo — remove
+por `_id` e leva os subdocumentos junto) e o material foi reprocessado: 15 atores reais primeiro,
+17 depois do conserto do recorte.
+
+### O que estava errado no recorte (e agora tem teste)
+
+| Sintoma | Causa | Correção |
+|---|---|---|
+| Arrax nascia **ND 14** (é ND 6) | o ND era buscado perto do bloco da `Defesa`; o `ND 14` do Asaprata fica 6pt abaixo | âncora passou a ser o **nome**, com o rótulo obrigatoriamente dentro da coluna da ficha |
+| Meleys nascia **ND 6** (é ND 17) | mesma coisa, ficha acima | idem |
+| Vhagar nascia como `Aemond, talvez não haja nenhum outro` | `RE_TIPO` casava **prosa** (`dragão capaz de enfrentá-la.`) como linha de tipo | linha de tipo passou a exigir **tamanho** (`Grande`, `Enorme`…) em todos os caminhos |
+| Dreamfyre sem PV e sem atributos | a continuação na página seguinte era abortada pela `Defesa` do vizinho de coluna | a junção segue a **coluna do corpo**, não a ordem de leitura |
+| Gambá sem PV e sem atributos | a página seguinte abre com o título de OUTRA criatura 2pt acima do corpo | a coluna da continuação é a que traz **vocabulário de ficha**, não a que traz um nome |
+| `tesouro` cortado em `(CD 21` | `Tesouro\s+([^\n]+)` parava na primeira linha | `campoDeVariasLinhas` junta até fechar a frase, parando em rótulo conhecido |
+| `ataquescac` terminando em `e` | idem, o ataque quebra entre `Mordida ... e` e `cauda ...` | idem |
+| `sentidos` cortado em `visão no` | a linha quebra antes de `escuro` | idem |
+
+**Armadilha registrada:** uma regex com `/i` transforma `[A-Z]` em “qualquer letra”, então parar
+“em linha que começa com maiúscula” **não funciona** com case-insensitive. A primeira tentativa
+cortou o ataque em `... (2d6+10, 19) e`. A parada por classe de rótulo (`ROTULO_DE_CAMPO`) não
+depende de caixa e é a que ficou.
+
+### `scripts/reparar-atores-campos.js` (novo)
+
+`rodar-atores.js` **só cria** quem falta (`if (existentes.has(nome)) continue`), então ator nascido
+com o extrator antigo guardava o número errado para sempre — e republicar teria mentido na ficha.
+O reparo relê o recorte, compara campo a campo e grava **só** `nd`, `nivel`, `tesouro`,
+`ataquescac`, `ataquesad`, `movimento` e `sentidos`, sem tocar em biografia, arte, pasta ou `_id`.
+Duas proteções que os testes fixam: campo que o recorte não trouxe **não apaga** o que está
+gravado, e valor que é **prefixo** do atual (truncamento na origem) não sobrescreve.
+
+Em DB-0207 o reparo aplicou **34 correções em 16 atores** — inclusive `sentidos` que estava
+literalmente `[object Object]` porque o campo é `{value, custom}`, não texto.
+
+### Biografias: lote 5
+
+`scripts/data/biografias-autorais-lote5.json` — **17 verbetes** (os 14 dragões e as 3 criaturas de
+NPCs & Criaturas), com fala, reporte de Grunk, descrição tirada da ficha impressa e `Fonte:` por
+página. Aplicado com `aplicar-bio-autoral.js`, que já registra cada citação no relatório de vozes.
+
+- Conformance: **395 → 320** falhas.
+- DB-0207: **75 → 0**.
+- O gate recusou 12 reportes por conterem travessão (a assinatura é uma só, no fim do bloco) —
+  reescritos sem `—`.
+
+### Dívida anotada (não escondida)
+
+1. **Vermax** está sem `ataquescac` e sem `tesouro`: a ficha dele começa no pé da coluna e o corpo
+   fica **acima** do bloco da `Defesa`, caminho que o extrator ainda não cobre.
+2. **Meleys, Syrax, Vaghar, Verminthor e Dreamfyre** saíram com `tesouro: Nenhum` porque a linha do
+   tesouro caiu na coluna/página vizinha. O reparo agora não apaga, mas também não inventa.
+3. A regra de ND por coluna depende de a coluna ter pelo menos 150pt de largura (padrão da revista).
