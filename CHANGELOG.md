@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.7.28 — 2026-12-08
+
+- **121 itens autorados com prova de geometria**: Livro Básico 47, Ghanor RPG 45, Ameaças de Arton 17
+  e Skyfall 12. `scripts/rodar-itens.js` (`npm run rodar:itens`) acha as páginas de tabela de
+  equipamento, extrai por coordenada e aceita só linha com preço **e** dano/proteção.
+- **Aliases de pack derivados do catálogo**: `PUB-LIVRO-BASICO` grava em `pub-livro-base-*` e
+  `PUB-AMEACAS-DE-ARTON` em `pub-ameacas-art-*`; sem o alias o documento existia e o veredito não
+  enxergava. Itens `CRIADO` 20 → 24.
+- **`extract-statblocks.py` aceita U+2212**: o PDF imprime `−1`, e a regex exigia `[+-]?`; 453 fichas
+  eram recusadas por "atributos". Medido: Ameaças 154 → 182, Bestiário 57 → 68, Duelo 43 → 48,
+  Guia de NPCs 17 → 20, Deuses 9 → 14 completas.
+- Packs: **321 → 327**. Suíte: **125/125**.
+
 ## v2.7.27 — 2026-12-08
 
 - **5 tabelas de rolagem recuperadas** com prova: `vereditos` passou a usar a varredura dirigida
