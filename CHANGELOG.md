@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.7.25 — 2026-12-08
+
+- **1.364 ícones quebrados reparados** em 146 packs (atores e itens): `icons/svg/*` do core não
+  existem no Foundry 13 e o gate de tela reprovava com `<img>` 404. A troca usa só o mapa de
+  remediação do `icon-resolver` e exige caminho verificado; 1 documento sem mapa ficou intocado.
+- `npm run audit`: **347 → 245** erros. Gate de tela: RT20-015/016/018/020 reprovavam por ícone.
+- `scripts/reparar-icones.js` (`npm run icones:reparar`) com `--material`, `--limite` e 4 testes.
+
 ## v2.7.24 — 2026-12-07
 
 - **Rodapé `Fonte:` nos 170 atores que declaram página de origem**: herança do Duelo de Dragões

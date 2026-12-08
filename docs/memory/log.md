@@ -826,3 +826,19 @@ artefatos estão `VALIDADO` **e** `playwright_status = APROVADO` (243 artefatos 
 **Learned.** O gate grava evidência (PNG) mas não o motivo da reprovação em arquivo — a única fonte
 é o stdout da execução. Para 20 materiais isso vira trabalho de arqueologia; o próximo passo é
 persistir `playwright-report.json` por material.
+
+## 2026-12-08 (24) — 1.364 ícones quebrados: a causa real das reprovações 015/016/018/020
+
+**O que.** O motivo das reprovações não estava no conteúdo e sim na imagem: `icons/svg/dragon.svg`
+(ícone core que não existe no Foundry 13) devolvia **404** e o check `brokenImgs` reprovava o ator.
+A varredura encontrou **1.365 documentos** com ícone não verificado em 42 packs — dívida antiga que o
+`audit` já contava como aviso. `scripts/reparar-icones.js` troca somente quando o mapa de remediação
+do `icon-resolver` conhece o caminho **e** o destino é verificado.
+
+**Resultado.** 1.364 corrigidos em 146 packs; 1 intocado (caminho `tokenizer/...` sem mapa).
+Ícones quebrados: **1.365 → 1**. `npm run audit`: **347 → 245** erros (−102). Suíte **16/16**.
+
+**Learned.** O gate de tela reprova por três famílias distintas — biografia (Fonte/vozes), imagem 404
+e estrutura — e o relatório por material (`playwright-evidencias/report.json`) traz `brokenImgs`,
+`biography` e `checks` separados. Ler o relatório antes de "consertar conteúdo" evitou reescrever 4
+edições que estavam corretas.

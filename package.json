@@ -83,6 +83,8 @@
     "test:autorar": "node --test scripts/test-autorar-itens.js",
     "fonte:atores": "node scripts/completar-fonte-atores.js",
     "test:fonte-atores": "node --test scripts/test-completar-fonte.js",
+    "icones:reparar": "node scripts/reparar-icones.js",
+    "test:icones": "node --test scripts/test-reparar-icones.js",
     "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {
