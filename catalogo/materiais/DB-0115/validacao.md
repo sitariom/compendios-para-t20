@@ -12,4 +12,4 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0115:wrFz0FstYwydOtkO` | AMIGOS DE KLUNC — Dragão Brasil #115, p. 69–72 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0115:wrFz0FstYwydOtkO` | AMIGOS DE KLUNC — Dragão Brasil #115, p. 69–72 | JournalEntry | doc | 0 | `PUBLICADO` |

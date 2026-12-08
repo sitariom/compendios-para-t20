@@ -1,6 +1,7 @@
 {
   "material_id": "RT20-004",
-  "cobertura_pdf": "atores reorganizados (sem digesto)",
+  "cobertura_pdf": "100% (10/10)",
+  "gerado_em": "2026-12-08T01:55:27.703Z",
   "artefatos": [
     {
       "artefato_id": "actor:rt20-004:1xvtqAKYRjcmX80q",
@@ -9,7 +10,22 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.1xvtqAKYRjcmX80q",
       "pack_destino_hierarquico": "rt20-004-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        7,
+        9,
+        11,
+        12,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -19,7 +35,20 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.8RU8k7QtxELNr0NG",
       "pack_destino_hierarquico": "rt20-004-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        8,
+        10,
+        16,
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -29,7 +58,18 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.990n4x0HJt1EaRnO",
       "pack_destino_hierarquico": "rt20-004-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        10,
+        16,
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -39,7 +79,23 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.Ju70rvXSiZmptCGq",
       "pack_destino_hierarquico": "rt20-004-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -49,7 +105,23 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.bsf0KhsFU9Taxd4p",
       "pack_destino_hierarquico": "rt20-004-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -59,7 +131,22 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.ekruqLIiPNCFtcXG",
       "pack_destino_hierarquico": "rt20-004-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        8,
+        9,
+        10,
+        15,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -69,7 +156,86 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.jgXUDz8qjJYHTYtX",
       "pack_destino_hierarquico": "rt20-004-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        6,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-004:3J9GhdmCfgGN2p2J",
+      "nome": "Duelo de Dragões — Edição 4 — p. 13–22",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.3J9GhdmCfgGN2p2J",
+      "pack_destino_hierarquico": "rt20-004-diarios",
+      "paginas_pdf": [
+        3,
+        4,
+        6,
+        11,
+        12
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-004:TAlG4N03pyamUoox",
+      "nome": "Duelo de Dragões — Edição 4 — p. 23",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.TAlG4N03pyamUoox",
+      "pack_destino_hierarquico": "rt20-004-diarios",
+      "paginas_pdf": [
+        3,
+        4,
+        6,
+        11,
+        12
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-004:q0mk4bHbWnpVDPm5",
+      "nome": "UMA SEMANA TRANQUILA — Duelo de Dragões — Edição 4, p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.q0mk4bHbWnpVDPm5",
+      "pack_destino_hierarquico": "rt20-004-diarios",
+      "paginas_pdf": [
+        2,
+        5,
+        6
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]

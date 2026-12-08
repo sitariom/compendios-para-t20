@@ -12,16 +12,16 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0215:6qm0cjOQ4DL3zTk5` | AÇÕES — Dragão Brasil #215, p. 25–30 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:BGad8QqhNUxoRFud` | OS LANÇAMENTOS DE MAIO CHEGARAM — Dragão Brasil #215, p. 6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:Eec18Hj2bkMOwkfi` | VYRGULYON ATACA — Dragão Brasil #215, p. 54–59 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:GB9wJ6sH5CKynPrJ` | DRAGAO — Dragão Brasil #215, p. 1–4 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:IcWKHmIgzS4ZYK7q` | Dragão Brasil #215 — p. 112–116 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:Ike5RE2us0YqkgeF` | TOOLBOX — Dragão Brasil #215, p. 43–52 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:LDfd2ItajKlOd5s0` | OS DADOS — Dragão Brasil #215, p. 18–23 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:QuZKjX1bhcwgBtQV` | RESENHA — Dragão Brasil #215, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:ZdrPbVrAtNK2X3Tm` | Dragão Brasil #215 — p. 87–88 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:lQhVXN8hpyMG3NbX` | Dragão Brasil #215 — p. 33–42 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:pFdyyIRaWKRV3Lz0` | SEJA UM APOIADOR — Dragão Brasil #215, p. 102–111 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:xLwezvIeeucaYiP9` | Dragão Brasil #215 — p. 77–86 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0215:xgbUrOv5zcEp3rfB` | KITS DE — Dragão Brasil #215, p. 97–100 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0215:6qm0cjOQ4DL3zTk5` | AÇÕES — Dragão Brasil #215, p. 25–30 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:BGad8QqhNUxoRFud` | OS LANÇAMENTOS DE MAIO CHEGARAM — Dragão Brasil #215, p. 6 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:Eec18Hj2bkMOwkfi` | VYRGULYON ATACA — Dragão Brasil #215, p. 54–59 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:GB9wJ6sH5CKynPrJ` | DRAGAO — Dragão Brasil #215, p. 1–4 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:IcWKHmIgzS4ZYK7q` | Dragão Brasil #215 — p. 112–116 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:Ike5RE2us0YqkgeF` | TOOLBOX — Dragão Brasil #215, p. 43–52 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:LDfd2ItajKlOd5s0` | OS DADOS — Dragão Brasil #215, p. 18–23 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:QuZKjX1bhcwgBtQV` | RESENHA — Dragão Brasil #215, p. 8–17 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:ZdrPbVrAtNK2X3Tm` | Dragão Brasil #215 — p. 87–88 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:lQhVXN8hpyMG3NbX` | Dragão Brasil #215 — p. 33–42 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:pFdyyIRaWKRV3Lz0` | SEJA UM APOIADOR — Dragão Brasil #215, p. 102–111 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:xLwezvIeeucaYiP9` | Dragão Brasil #215 — p. 77–86 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0215:xgbUrOv5zcEp3rfB` | KITS DE — Dragão Brasil #215, p. 97–100 | JournalEntry | doc | 0 | `PUBLICADO` |

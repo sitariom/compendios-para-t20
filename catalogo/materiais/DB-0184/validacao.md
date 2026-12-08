@@ -12,8 +12,8 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0184:4J8oGQFZvxqwCS9b` | A ÚLTIMA LIÇÃO — Dragão Brasil #184, p. 32–41 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0184:GvDTxLeErnTl0nS2` | C H E F E D E F A S E — Dragão Brasil #184, p. 42–50 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0184:ZHDGbQj4CENTYPmr` | A D A P T A Ç Ã O — Dragão Brasil #184, p. 12–20 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0184:hqRClZl1F6H7gA5i` | G.L.E.C.O. ND 17 — Dragão Brasil #184, p. 22–31 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0184:l11PfPAwl2SwefXF` | DRAGAO — Dragão Brasil #184, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0184:4J8oGQFZvxqwCS9b` | A ÚLTIMA LIÇÃO — Dragão Brasil #184, p. 32–41 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0184:GvDTxLeErnTl0nS2` | C H E F E D E F A S E — Dragão Brasil #184, p. 42–50 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0184:ZHDGbQj4CENTYPmr` | A D A P T A Ç Ã O — Dragão Brasil #184, p. 12–20 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0184:hqRClZl1F6H7gA5i` | G.L.E.C.O. ND 17 — Dragão Brasil #184, p. 22–31 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0184:l11PfPAwl2SwefXF` | DRAGAO — Dragão Brasil #184, p. 1–10 | JournalEntry | doc | 0 | `PUBLICADO` |

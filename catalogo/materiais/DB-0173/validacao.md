@@ -12,6 +12,6 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0173:73YD5u1sIaxbwdpk` | Dragão Brasil #173 — p. 40–45 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0173:AazTjwWFP67h5kva` | A APOSTA DESAFIADORA DOS CINCO — Dragão Brasil #173, p. 20–29 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0173:yLEI2oPO8980N940` | B R E V E S J O R N A D A S — Dragão Brasil #173, p. 30–39 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0173:73YD5u1sIaxbwdpk` | Dragão Brasil #173 — p. 40–45 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0173:AazTjwWFP67h5kva` | A APOSTA DESAFIADORA DOS CINCO — Dragão Brasil #173, p. 20–29 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0173:yLEI2oPO8980N940` | B R E V E S J O R N A D A S — Dragão Brasil #173, p. 30–39 | JournalEntry | doc | 0 | `PUBLICADO` |

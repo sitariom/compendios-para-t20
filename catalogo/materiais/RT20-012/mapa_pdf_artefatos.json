@@ -1,6 +1,7 @@
 {
   "material_id": "RT20-012",
-  "cobertura_pdf": "atores + digesto verbatim",
+  "cobertura_pdf": "100% (8/8)",
+  "gerado_em": "2026-12-08T01:35:05.599Z",
   "artefatos": [
     {
       "artefato_id": "actor:rt20-012:L5fZZS6nrfa4pF91",
@@ -9,7 +10,30 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.L5fZZS6nrfa4pF91",
       "pack_destino_hierarquico": "rt20-012-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -19,7 +43,26 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.MYRUcjBEyjiOvXU1",
       "pack_destino_hierarquico": "rt20-012-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -29,7 +72,29 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.NJRc7ViGjlYK2JFF",
       "pack_destino_hierarquico": "rt20-012-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -39,7 +104,26 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.PreH1e23BU4np07c",
       "pack_destino_hierarquico": "rt20-012-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -49,37 +133,95 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.TfawfvEiwgyyhtk3",
       "pack_destino_hierarquico": "rt20-012-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        8,
+        9,
+        11,
+        12,
+        19,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-012:i23P5ttEAtiP5srd",
+      "artefato_id": "journalentry:rt20-012:gZfyrxW34emsM6TD",
       "nome": "Duelo de Dragões — Edição 12 — p. 23",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.i23P5ttEAtiP5srd",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.gZfyrxW34emsM6TD",
       "pack_destino_hierarquico": "rt20-012-diarios",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        13,
+        16,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-012:mqH6rQJceCZqhuzy",
+      "artefato_id": "journalentry:rt20-012:hNNokANVzCRBA3o2",
       "nome": "ND 12 — Duelo de Dragões — Edição 12, p. 13–22",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.mqH6rQJceCZqhuzy",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.hNNokANVzCRBA3o2",
       "pack_destino_hierarquico": "rt20-012-diarios",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-012:wY4n3vagL5vakjrE",
+      "artefato_id": "journalentry:rt20-012:wzJ8KiEMaSIdpdFW",
       "nome": "Duelo de Dragões — Edição 12 — p. 3–12",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.wY4n3vagL5vakjrE",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.wzJ8KiEMaSIdpdFW",
       "pack_destino_hierarquico": "rt20-012-diarios",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        13,
+        16,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]

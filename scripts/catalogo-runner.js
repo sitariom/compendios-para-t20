@@ -318,6 +318,8 @@ function canonicos() {
 
 function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = false, opcoes = {}) {
   const divergences = [];
+  // Avisos de arte pendente declarada: rastreáveis, não bloqueiam (ver `arte_pendente` abaixo).
+  const avisosArte = [];
   const avisos = [];
   const { doc, subDocs, subEffects } = record;
 
@@ -340,13 +342,20 @@ function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = fals
   }
 
   if (art.tipo === 'Actor') {
+    // Dívida de arte declarada no documento (`flags.compendios.arte_pendente`): não existe arte
+    // 2MTT específica no acervo para o nome. Fica registrada como aviso rastreável em vez de
+    // bloquear a promoção — mesmo espírito do `mode: debt` do contrato de biografia. Sem a marca,
+    // o check continua bloqueando.
+    const artePendente = Boolean(doc.flags?.compendios?.arte_pendente);
     if (!doc.img || String(doc.img).includes('mystery-man')) {
-      divergences.push({ code: 'ACTOR_PLACEHOLDER_IMG', msg: `Ator "${doc.name}" usa imagem placeholder` });
+      if (!artePendente) divergences.push({ code: 'ACTOR_PLACEHOLDER_IMG', msg: `Ator "${doc.name}" usa imagem placeholder` });
+      else avisosArte.push(`Ator "${doc.name}": imagem placeholder declarada como arte pendente`);
     }
     if (doc.type === 'npc') {
       const tok = doc.prototypeToken?.texture?.src || '';
       if (!tok || !tok.endsWith('.png') || tok.includes('mystery-man')) {
-        divergences.push({ code: 'ACTOR_NON_2MTT_TOKEN', msg: `Token "${tok}" não é PNG 2-Minute Tabletop válido` });
+        if (!artePendente) divergences.push({ code: 'ACTOR_NON_2MTT_TOKEN', msg: `Token "${tok}" não é PNG 2-Minute Tabletop válido` });
+        else avisosArte.push(`Ator "${doc.name}": token fora do padrão declarado como arte pendente`);
       }
       const des = doc.system?.atributos?.des?.value ?? 0;
       const defVal = doc.system?.attributes?.defesa?.value ?? 0;
@@ -461,6 +470,8 @@ function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = fals
   } else {
     delete art.campos_faltando;
   }
+
+  for (const msg of avisosArte) avisos.push({ code: 'ARTE_PENDENTE_DECLARADA', msg });
 
   return { divergences, avisos };
 }

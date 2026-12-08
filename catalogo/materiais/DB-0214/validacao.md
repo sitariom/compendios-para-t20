@@ -12,9 +12,9 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0214:0GGoheoaJ40ZKmcT` | ARSENAL IMPROVISADO — Dragão Brasil #214, p. 33–38 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0214:7JpFzDsx9mhp8JPV` | SEJA UM APOIADOR — Dragão Brasil #214, p. 83–92 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0214:KZN6nGPDJ9ggpglv` | DRAGAO — Dragão Brasil #214, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0214:QufJGNJs6IPM6uDF` | Dragão Brasil #214 — p. 93–100 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0214:UziLsKN0LYFY2SZ1` | TRANSPORTE PERI- — Dragão Brasil #214, p. 40–46 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0214:cXEI2G0wkfSFLNu6` | ENFRENTANDO O MEDO — Dragão Brasil #214, p. 25–31 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0214:0GGoheoaJ40ZKmcT` | ARSENAL IMPROVISADO — Dragão Brasil #214, p. 33–38 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0214:7JpFzDsx9mhp8JPV` | SEJA UM APOIADOR — Dragão Brasil #214, p. 83–92 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0214:KZN6nGPDJ9ggpglv` | DRAGAO — Dragão Brasil #214, p. 1–6 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0214:QufJGNJs6IPM6uDF` | Dragão Brasil #214 — p. 93–100 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0214:UziLsKN0LYFY2SZ1` | TRANSPORTE PERI- — Dragão Brasil #214, p. 40–46 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0214:cXEI2G0wkfSFLNu6` | ENFRENTANDO O MEDO — Dragão Brasil #214, p. 25–31 | JournalEntry | doc | 0 | `PUBLICADO` |

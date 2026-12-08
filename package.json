@@ -85,6 +85,7 @@
     "test:fonte-atores": "node --test scripts/test-completar-fonte.js",
     "icones:reparar": "node scripts/reparar-icones.js",
     "test:icones": "node --test scripts/test-reparar-icones.js",
+    "test:normalizar": "node --test scripts/test-normalizar-atores.js",
     "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {

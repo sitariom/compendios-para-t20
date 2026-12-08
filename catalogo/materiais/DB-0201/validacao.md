@@ -12,12 +12,12 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0201:49qRRnhexiO2vPmf` | TEM DRAGÃO — Dragão Brasil #201, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:6NzjtYBB8AjH49m6` | Dragão Brasil #201 — p. 93–94 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:HxSo76hNOw7At9QD` | EXPLORAR — Dragão Brasil #201, p. 97–106 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:MLMcy7T9gkXX2rup` | RESENHA — Dragão Brasil #201, p. 8–16 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:MPanFovhzb3lsREG` | Dragão Brasil #201 — p. 77–84 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:XEz0kXgiqodN8tgr` | FUGA DA SELVA — Dragão Brasil #201, p. 86–91 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:pWYydP8iYqmNfwyh` | A IMPORTÂNCIA — Dragão Brasil #201, p. 19–25 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:rU8k6Fe4FfqYinxv` | CINZENTO E QUADRADO — Dragão Brasil #201, p. 27–31 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0201:sfLsFV6C76GF6QCQ` | Dragão Brasil #201 — p. 107–110 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0201:49qRRnhexiO2vPmf` | TEM DRAGÃO — Dragão Brasil #201, p. 1–6 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:6NzjtYBB8AjH49m6` | Dragão Brasil #201 — p. 93–94 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:HxSo76hNOw7At9QD` | EXPLORAR — Dragão Brasil #201, p. 97–106 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:MLMcy7T9gkXX2rup` | RESENHA — Dragão Brasil #201, p. 8–16 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:MPanFovhzb3lsREG` | Dragão Brasil #201 — p. 77–84 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:XEz0kXgiqodN8tgr` | FUGA DA SELVA — Dragão Brasil #201, p. 86–91 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:pWYydP8iYqmNfwyh` | A IMPORTÂNCIA — Dragão Brasil #201, p. 19–25 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:rU8k6Fe4FfqYinxv` | CINZENTO E QUADRADO — Dragão Brasil #201, p. 27–31 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0201:sfLsFV6C76GF6QCQ` | Dragão Brasil #201 — p. 107–110 | JournalEntry | doc | 0 | `PUBLICADO` |

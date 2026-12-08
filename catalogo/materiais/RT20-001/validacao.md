@@ -1,17 +1,21 @@
 # Validação — Duelo de Dragões — Edição 1 (RT20-001)
 
-- **Status:** `SEM_CONTEUDO_T20`
+- **Status:** `VALIDADO`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `N/A`
-- **Total de Artefatos:** 5
-- **Auditoria Cega (2ª Passagem):** `NAO_APLICAVEL_LEGADO`
+- **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
+- **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
+- **Total de Artefatos:** 7
+- **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
 - **Validação Playwright (Foundry Live):** `PENDENTE`
 
-## Artefatos Registrados
-| ID | Nome | Tipo | Subtipo | Pack Atual | Destino Hierárquico | Status |
-|---|---|---|---|---|---|---|
-| `actor:rt20-001:7Y8L8bqJIYM3wf8K` | Saqueador das Uivantes (Machadinhas) | Actor | npc | `rt20-001-ameacas` | `rt20-001-ameacas` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `actor:rt20-001:NS3wqSNdEJCYKJyf` | Kallyagrai do Frio Inferior | Actor | npc | `rt20-001-ameacas` | `rt20-001-ameacas` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `actor:rt20-001:QRyZXa7zJNIZnSxc` | Saqueador das Uivantes (Escudo) | Actor | npc | `rt20-001-ameacas` | `rt20-001-ameacas` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `actor:rt20-001:U28jBFp9rCIA1TMe` | Glop de Gelo | Actor | npc | `rt20-001-ameacas` | `rt20-001-ameacas` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `actor:rt20-001:qLWk7UH2EdOeCb5D` | Kallyagrai do Frio | Actor | npc | `rt20-001-ameacas` | `rt20-001-ameacas` | `PROCESSADO_VALIDACAO_PENDENTE` |
+## Artefatos
+| ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
+|---|---|---|---|---:|---|
+| `actor:rt20-001:7Y8L8bqJIYM3wf8K` | Saqueador das Uivantes (Machadinhas) | Actor | npc | 0 | `VALIDADO` |
+| `actor:rt20-001:NS3wqSNdEJCYKJyf` | Kallyagrai do Frio Inferior | Actor | npc | 0 | `VALIDADO` |
+| `actor:rt20-001:QRyZXa7zJNIZnSxc` | Saqueador das Uivantes (Escudo) | Actor | npc | 0 | `VALIDADO` |
+| `actor:rt20-001:U28jBFp9rCIA1TMe` | Glop de Gelo | Actor | npc | 0 | `VALIDADO` |
+| `actor:rt20-001:qLWk7UH2EdOeCb5D` | Kallyagrai do Frio | Actor | npc | 0 | `VALIDADO` |
+| `journalentry:rt20-001:5tlnf3C7qqXKo1Wg` | Duelo de Dragões — Edição 1 — p. 13–17 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:rt20-001:yCvvsPBmqMhEs2zr` | Duelo de Dragões — Edição 1 — p. 3–12 | JournalEntry | doc | 0 | `VALIDADO` |

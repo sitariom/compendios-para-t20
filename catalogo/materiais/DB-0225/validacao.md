@@ -12,17 +12,17 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0225:3YVqXI6zuE2MtWLH` | Dragão Brasil #225 — p. 108–115 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:4URXDbnzyLPsSnQh` | ABRIGO COBRA — Dragão Brasil #225, p. 52–61 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:5rPifGzdkftA2RhD` | PSICOPOMPO — Dragão Brasil #225, p. 26–28 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:E4vx3YjwNB6YtOyw` | Dragão Brasil #225 — p. 74–76 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:UgOp3dJapzw05kH4` | RESUMO DA AVENTURA — Dragão Brasil #225, p. 66–72 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:W4IDAD1vMpejYGvN` | VARIAÇÕES DE AGÊNCIA — Dragão Brasil #225, p. 18–24 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:X2JvWD18JJFXRxqn` | CAPACIDADE DE CARGA — Dragão Brasil #225, p. 31–40 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:ZAZ7YzZgWqyJsFRs` | RESENHA — Dragão Brasil #225, p. 8–17 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:ZMHt2HjTKTQnznDu` | DRAGAO — Dragão Brasil #225, p. 1–6 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:auTfsSLepp5vvuvI` | TOOLBOX — Dragão Brasil #225, p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:jskz6burNeXwhIwk` | DAGGERHEART — Dragão Brasil #225, p. 78–87 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:kCqdEOlpWS71jSni` | Dragão Brasil #225 — p. 63–64 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:lTbgpBZ3SR1grUfP` | CHEFE DE FASE — Dragão Brasil #225, p. 88–97 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0225:wmcNYuVdIngrII3f` | FAÇANHAS — Dragão Brasil #225, p. 98–107 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0225:3YVqXI6zuE2MtWLH` | Dragão Brasil #225 — p. 108–115 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:4URXDbnzyLPsSnQh` | ABRIGO COBRA — Dragão Brasil #225, p. 52–61 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:5rPifGzdkftA2RhD` | PSICOPOMPO — Dragão Brasil #225, p. 26–28 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:E4vx3YjwNB6YtOyw` | Dragão Brasil #225 — p. 74–76 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:UgOp3dJapzw05kH4` | RESUMO DA AVENTURA — Dragão Brasil #225, p. 66–72 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:W4IDAD1vMpejYGvN` | VARIAÇÕES DE AGÊNCIA — Dragão Brasil #225, p. 18–24 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:X2JvWD18JJFXRxqn` | CAPACIDADE DE CARGA — Dragão Brasil #225, p. 31–40 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:ZAZ7YzZgWqyJsFRs` | RESENHA — Dragão Brasil #225, p. 8–17 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:ZMHt2HjTKTQnznDu` | DRAGAO — Dragão Brasil #225, p. 1–6 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:auTfsSLepp5vvuvI` | TOOLBOX — Dragão Brasil #225, p. 42–51 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:jskz6burNeXwhIwk` | DAGGERHEART — Dragão Brasil #225, p. 78–87 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:kCqdEOlpWS71jSni` | Dragão Brasil #225 — p. 63–64 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:lTbgpBZ3SR1grUfP` | CHEFE DE FASE — Dragão Brasil #225, p. 88–97 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0225:wmcNYuVdIngrII3f` | FAÇANHAS — Dragão Brasil #225, p. 98–107 | JournalEntry | doc | 0 | `PUBLICADO` |

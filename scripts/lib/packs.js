@@ -71,6 +71,15 @@ async function abrirDoMaterial(materialId, tipo, sufixo) {
   const defs = (mod.packs || []).filter(
     (p) => p.type === tipo && pertenceAoMaterial(p.name, materialId) && (!sufixo || p.name.endsWith(`-${sufixo}`))
   );
+  // `new ClassicLevel(<caminho inexistente>)` **cria** um LevelDB vazio — foi assim que um script de
+  // inspeção gerou `packs/revistas/.../edicao-026/rt20-026-poderes` órfão, semeador de falso verde.
+  // Melhor falhar alto do que inventar pack.
+  for (const d of defs) {
+    const caminho = path.join(ROOT, d.path);
+    if (!fs.existsSync(path.join(caminho, 'CURRENT'))) {
+      throw new Error(`Pack declarado sem LevelDB no disco: ${d.path} (material ${materialId}/${tipo})`);
+    }
+  }
   const dbs = defs.map((d) => new ClassicLevel(path.join(ROOT, d.path), { valueEncoding: 'json' }));
   await Promise.all(dbs.map((db) => db.open()));
   return {

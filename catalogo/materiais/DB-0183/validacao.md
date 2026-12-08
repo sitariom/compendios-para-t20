@@ -12,18 +12,18 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0183:DTAw1MK7r8iY1ptI` | D I C A S D E M E S T R E — Dragão Brasil #183, p. 18–20 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:IptVrV8rCcpjhzZT` | A D A P T A Ç Ã O — Dragão Brasil #183, p. 33–34 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:IrdOKcoxiQy4mtAA` | Dragão Brasil #183 — p. 38–43 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:JXUanvxGbortLeZY` | Dragão Brasil #183 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:Lcs4ibyGSR3F5CAN` | PERSONAGENS DO MESTRE — Dragão Brasil #183, p. 105–107 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:TEBN0g7bzokAOUyf` | Dragão Brasil #183 — p. 67–75 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:W3nLfahHJ9Q8qdEt` | Dragão Brasil #183 — p. 45–46 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:Z3ASvvPuZrO4Ysoz` | AEROPORCO — Dragão Brasil #183, p. 91–92 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:Zq4tW2KDoDhyzcPz` | Dragão Brasil #183 — p. 48–52 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:eFBlI5qsF5VQlYrC` | Dragão Brasil #183 — p. 54–63 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:epCSU2DwWkt9dtjw` | Dragão Brasil #183 — p. 79–88 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:gamDXYje8UH3LnN7` | Dragão Brasil #183 — p. 89 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:qLp0YJrBHQcmqIRX` | CENA 5 — Dragão Brasil #183, p. 95–104 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:qyGuhJ4BqqSbS1qI` | A D A P T A Ç Ã O — Dragão Brasil #183, p. 23–32 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0183:x0kZvt63BBPeQAfJ` | Dragão Brasil #183 — p. 113–115 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0183:DTAw1MK7r8iY1ptI` | D I C A S D E M E S T R E — Dragão Brasil #183, p. 18–20 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:IptVrV8rCcpjhzZT` | A D A P T A Ç Ã O — Dragão Brasil #183, p. 33–34 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:IrdOKcoxiQy4mtAA` | Dragão Brasil #183 — p. 38–43 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:JXUanvxGbortLeZY` | Dragão Brasil #183 — p. 13–15 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:Lcs4ibyGSR3F5CAN` | PERSONAGENS DO MESTRE — Dragão Brasil #183, p. 105–107 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:TEBN0g7bzokAOUyf` | Dragão Brasil #183 — p. 67–75 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:W3nLfahHJ9Q8qdEt` | Dragão Brasil #183 — p. 45–46 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:Z3ASvvPuZrO4Ysoz` | AEROPORCO — Dragão Brasil #183, p. 91–92 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:Zq4tW2KDoDhyzcPz` | Dragão Brasil #183 — p. 48–52 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:eFBlI5qsF5VQlYrC` | Dragão Brasil #183 — p. 54–63 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:epCSU2DwWkt9dtjw` | Dragão Brasil #183 — p. 79–88 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:gamDXYje8UH3LnN7` | Dragão Brasil #183 — p. 89 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:qLp0YJrBHQcmqIRX` | CENA 5 — Dragão Brasil #183, p. 95–104 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:qyGuhJ4BqqSbS1qI` | A D A P T A Ç Ã O — Dragão Brasil #183, p. 23–32 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0183:x0kZvt63BBPeQAfJ` | Dragão Brasil #183 — p. 113–115 | JournalEntry | doc | 0 | `PUBLICADO` |

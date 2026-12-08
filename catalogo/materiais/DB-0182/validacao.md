@@ -12,14 +12,14 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0182:1ngydgZ2EYEZkQgx` | CONSELHEIROS — Dragão Brasil #182, p. 109–116 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:7fhDuejl7ESiTR3t` | Dragão Brasil #182 — p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:Qht1ITMYBttzGg7u` | Dragão Brasil #182 — p. 13–15 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:QkrczW2YilK4CBKp` | SEGURANÇA DA SPA VD 5 — Dragão Brasil #182, p. 71–73 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:aM61u7cLJLnClAoM` | D I C A S D E M E S T R E — Dragão Brasil #182, p. 20–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:bNdGmWpHK478FUfm` | MISSÃO: CARGA MORTAL — Dragão Brasil #182, p. 61–70 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:dGsSIXVdQT1qJlnD` | Dragão Brasil #182 — p. 75–79 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:gsmkO4RIdjQF1Pfx` | Dragão Brasil #182 — p. 55–57 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:mRd6lBxjbDQr8gVy` | Dragão Brasil #182 — p. 81–85 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:okYHPUv4O8NOy27j` | Dragão Brasil #182 — p. 52 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0182:vqZSGnVy8WhDTnAY` | Dragão Brasil #182 — p. 87–89 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0182:1ngydgZ2EYEZkQgx` | CONSELHEIROS — Dragão Brasil #182, p. 109–116 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:7fhDuejl7ESiTR3t` | Dragão Brasil #182 — p. 42–51 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:Qht1ITMYBttzGg7u` | Dragão Brasil #182 — p. 13–15 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:QkrczW2YilK4CBKp` | SEGURANÇA DA SPA VD 5 — Dragão Brasil #182, p. 71–73 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:aM61u7cLJLnClAoM` | D I C A S D E M E S T R E — Dragão Brasil #182, p. 20–22 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:bNdGmWpHK478FUfm` | MISSÃO: CARGA MORTAL — Dragão Brasil #182, p. 61–70 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:dGsSIXVdQT1qJlnD` | Dragão Brasil #182 — p. 75–79 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:gsmkO4RIdjQF1Pfx` | Dragão Brasil #182 — p. 55–57 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:mRd6lBxjbDQr8gVy` | Dragão Brasil #182 — p. 81–85 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:okYHPUv4O8NOy27j` | Dragão Brasil #182 — p. 52 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0182:vqZSGnVy8WhDTnAY` | Dragão Brasil #182 — p. 87–89 | JournalEntry | doc | 0 | `PUBLICADO` |

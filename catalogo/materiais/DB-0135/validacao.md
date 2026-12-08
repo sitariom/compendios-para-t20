@@ -12,4 +12,4 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0135:ZwgeJh7t1csSMx3r` | Dragão Brasil #135 — p. 48 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0135:ZwgeJh7t1csSMx3r` | Dragão Brasil #135 — p. 48 | JournalEntry | doc | 0 | `PUBLICADO` |

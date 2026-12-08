@@ -12,5 +12,5 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0157:9SkAmu4om5RkjkBr` | TESOUROS ANCESTRAIS — Dragão Brasil #157, p. 52–56 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0157:UCjyHCvV4luhEHwG` | ND 5 — Dragão Brasil #157, p. 42–51 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0157:9SkAmu4om5RkjkBr` | TESOUROS ANCESTRAIS — Dragão Brasil #157, p. 52–56 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0157:UCjyHCvV4luhEHwG` | ND 5 — Dragão Brasil #157, p. 42–51 | JournalEntry | doc | 0 | `PUBLICADO` |

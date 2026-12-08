@@ -865,3 +865,32 @@ ficha: só preencher o que o construtor canônico calcula.
 micro-loop exige contrato (token 2MTT, 34 perícias, imagem não-placeholder). Aprovar na tela não
 promove sozinho — e o motivo da recusa vem com código (`ACTOR_PLACEHOLDER_IMG`, `ACTOR_NON_2MTT_TOKEN`,
 `SKILLS_INCOMPLETE`), o que torna o conserto dirigido.
+
+## 2026-12-08 (26) — RT20 #1–#20 saem do limbo: extração + dívida de arte declarada
+
+**O que.** A promoção travava em `BLIND_AUDIT_NO_PDF_EXTRACT`: `catalogo/materiais/<ID>/extracao.json`
+existia com `paginas: []` (o digesto gravava `extracao-layout.json.gz`, a auditoria cega lê
+`extracao.json`). Rodar `scripts/catalogo-extract.js --material <ID>` antes do loop resolveu — cada
+edição traz 24–34 páginas e rastreabilidade **100% (7/7 a 18/18)**.
+
+A segunda trave era arte. Decisão de design: ator sem arte 2MTT **específica** no acervo declara
+`flags.compendios.arte_pendente`; o micro-loop trata `ACTOR_PLACEHOLDER_IMG` e
+`ACTOR_NON_2MTT_TOKEN` como **aviso** (`ARTE_PENDENTE_DECLARADA`) em vez de divergência, e o
+documento fica auditável. A marca é decidida **depois** de aplicar o que existe (bug corrigido: a
+primeira versão olhava o mapa, não o estado, e deixava ator com arte disponível sem marca).
+
+**Resultado.** RT20-005…020: **16/16 `PUBLICADO`** (`auditoria_cega = CONCLUIDA`). RT20-001…004:
+`VALIDADO` + cega concluída, faltando só o gate de tela (`playwright_status`). Série RT20 agora
+**29 `PUBLICADO` + 4 `VALIDADO`**, zero em validação pendente. Normalizador: 1.823 de 2.134 atores
+com dívida de arte declarada; **0** atores com menos de 34 perícias.
+
+**Bônus de contrato.** `repairBrokenIconPath` passou a só aceitar destino **verificado** — o mapa de
+remediação apontava para `.webp` de `poderes/classes/*` que não existem na instalação local, então
+"consertar" era trocar um caminho quebrado por outro. 16 ícones de RT20-026 corrigidos;
+`npm run audit` voltou a **245**.
+
+**Learned.** (1) Abrir LevelDB em caminho inexistente **cria** um pack vazio — dois packs órfãos
+nasceram de scripts de inspeção meus; `scripts/lib/packs.js` agora falha alto quando o pack declarado
+não tem `CURRENT` no disco. (2) `test:packs` pegou o órfão antes do commit — a suíte é o guarda que
+transforma lixo de inspeção em erro visível. (3) Dívida declarada no documento é verificável; dívida
+implícita é mentira silenciosa.

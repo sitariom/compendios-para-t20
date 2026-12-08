@@ -5,7 +5,7 @@
 - **Hash Fonte:** `sha256:062693cae2586a23cec93f970206882f654377c0e40f326766cf4c71df304890`
 - **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
 - **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
-- **Total de Artefatos:** 26
+- **Total de Artefatos:** 36
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
 - **Validação Playwright (Foundry Live):** `APROVADO`
 
@@ -20,6 +20,16 @@
 | `item:db-0228:vNDPN4N1W8tsYoLR` | Arma Silente | Item | arma | 0 | `PUBLICADO` |
 | `item:db-0228:08dvhxFTgF3MxVln` | Bilhete de Valluk Delsori | Item | consumivel | 0 | `PUBLICADO` |
 | `item:db-0228:XeTZ3ffbj9HOzbzF` | Bomba de Tinta | Item | consumivel | 0 | `PUBLICADO` |
+| `journalentry:db-0228:43xvMvyCflxnJam3` | CONFRARIA DOURADA — Dragão Brasil #228, p. 10–19 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:Eun6UcObhVqR5nU1` | O TRAVESSO ÁLGIDEÍMPARES SÃO FORÇAS ÍMPARES SÃO FORÇAS — Dragão Brasil #228, p. 76–85 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:LFF0y5yBJLHjfEKc` | SIRDERITE SIRDERITE — Dragão Brasil #228, p. 86–88 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:NLNmkWmcpV3ouhUS` | ESCAMAS NOVAS — Dragão Brasil #228, p. 2–8 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:Qw4oLH6VOjkiXAzw` | Dragão Brasil #228 — p. 90–91 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:XhY3VRfHP7xeduFI` | MAIS ALÉM — Dragão Brasil #228, p. 30–32 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:b6q7dPSOJW0RGaLE` | P H R PA PM PV — Dragão Brasil #228, p. 61–65 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:lZ724EgarHgcmiWI` | CRIANDO UMA QUIMERA — Dragão Brasil #228, p. 67–74 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:lq2wZdmRL71Nl6Oc` | COLOCANDO UM — Dragão Brasil #228, p. 51–59 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0228:r6hdPMsHf8oQKcIa` | HERDEIROS DA ESCAMA — Dragão Brasil #228, p. 20–29 | JournalEntry | doc | 0 | `PUBLICADO` |
 | `item:db-0228:2hVBcDokMYkfvx45` | Pingente Rubro | Item | equipamento | 0 | `PUBLICADO` |
 | `item:db-0228:4htqOC0DhQftKyzv` | Corso Sombrio | Item | equipamento | 0 | `PUBLICADO` |
 | `item:db-0228:KSIr5sDoKWXgXh5C` | Alma de Dragão | Item | equipamento | 0 | `PUBLICADO` |

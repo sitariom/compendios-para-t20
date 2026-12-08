@@ -12,7 +12,7 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:pub-uma-visita-a-vectora:CKjVwEjuSiG1H8l8` | CD 30 — Uma Visita a Vectora, p. 3–12 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-uma-visita-a-vectora:DpjRP5uKZjG9mRYw` | Uma Visita a Vectora — p. 13–22 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-uma-visita-a-vectora:UWZYKF1iaMHa1Tdr` | Uma Visita a Vectora — p. 23–32 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:pub-uma-visita-a-vectora:YMnExbGLwjL6VUsg` | Uma Visita a Vectora — p. 33–41 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:pub-uma-visita-a-vectora:CKjVwEjuSiG1H8l8` | CD 30 — Uma Visita a Vectora, p. 3–12 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-uma-visita-a-vectora:DpjRP5uKZjG9mRYw` | Uma Visita a Vectora — p. 13–22 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-uma-visita-a-vectora:UWZYKF1iaMHa1Tdr` | Uma Visita a Vectora — p. 23–32 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:pub-uma-visita-a-vectora:YMnExbGLwjL6VUsg` | Uma Visita a Vectora — p. 33–41 | JournalEntry | doc | 0 | `PUBLICADO` |

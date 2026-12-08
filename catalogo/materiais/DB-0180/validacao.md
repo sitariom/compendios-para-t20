@@ -12,8 +12,8 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0180:BGg0MLEFmnOJfOzH` | Dragão Brasil #180 — p. 21–24 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0180:Oj453U6AtkOKDAtX` | Dragão Brasil #180 — p. 36–37 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0180:lLs03Mmi5kmDNxpK` | ENCONTRO ALEATÓRIO — Dragão Brasil #180, p. 1–8 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0180:n3iIhMOljtdn02p3` | Dragão Brasil #180 — p. 26–35 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0180:n5w0DGFekPyAACef` | A D A P T A Ç Ã O — Dragão Brasil #180, p. 11–20 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0180:BGg0MLEFmnOJfOzH` | Dragão Brasil #180 — p. 21–24 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0180:Oj453U6AtkOKDAtX` | Dragão Brasil #180 — p. 36–37 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0180:lLs03Mmi5kmDNxpK` | ENCONTRO ALEATÓRIO — Dragão Brasil #180, p. 1–8 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0180:n3iIhMOljtdn02p3` | Dragão Brasil #180 — p. 26–35 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0180:n5w0DGFekPyAACef` | A D A P T A Ç Ã O — Dragão Brasil #180, p. 11–20 | JournalEntry | doc | 0 | `PUBLICADO` |

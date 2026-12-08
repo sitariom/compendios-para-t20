@@ -1,6 +1,7 @@
 {
   "material_id": "RT20-013",
-  "cobertura_pdf": "atores + digesto verbatim",
+  "cobertura_pdf": "100% (11/11)",
+  "gerado_em": "2026-12-08T01:35:28.982Z",
   "artefatos": [
     {
       "artefato_id": "actor:rt20-013:ChaCyeTcpYGnei5O",
@@ -9,7 +10,22 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.ChaCyeTcpYGnei5O",
       "pack_destino_hierarquico": "rt20-013-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        8,
+        16,
+        19,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -19,7 +35,24 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.JC02Taa0crhtJ0YT",
       "pack_destino_hierarquico": "rt20-013-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -29,7 +62,19 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.LmW94mLFp5HZlDyl",
       "pack_destino_hierarquico": "rt20-013-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        12,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -39,7 +84,23 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.Onv1wb9uWAs6PECr",
       "pack_destino_hierarquico": "rt20-013-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        8,
+        16,
+        19,
+        21,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -49,7 +110,20 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.QNV2pkyb1Kye65Rh",
       "pack_destino_hierarquico": "rt20-013-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        11,
+        12,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -59,7 +133,27 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.b2cEek2HBTs3kPQa",
       "pack_destino_hierarquico": "rt20-013-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        8,
+        9,
+        10,
+        11,
+        14,
+        16,
+        17,
+        19,
+        22,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
@@ -69,47 +163,134 @@
       "subtipo": "npc",
       "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.hCYXTdUJdMwAI4yR",
       "pack_destino_hierarquico": "rt20-013-ameacas",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        2,
+        4,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-013:7dQAIQU7NUikr91W",
-      "nome": "Duelo de Dragões — Edição 13 — p. 3–12",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.7dQAIQU7NUikr91W",
-      "pack_destino_hierarquico": "rt20-013-diarios",
-      "campos_mapeados": [],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "journalentry:rt20-013:FGMr2hR2GHy1Ce96",
-      "nome": "ND 9 — Duelo de Dragões — Edição 13, p. 16–25",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.FGMr2hR2GHy1Ce96",
-      "pack_destino_hierarquico": "rt20-013-diarios",
-      "campos_mapeados": [],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "journalentry:rt20-013:owRBgD4tBdJpKe5P",
+      "artefato_id": "journalentry:rt20-013:HhVDiC3ZLT2ihjfC",
       "nome": "Duelo de Dragões — Edição 13 — p. 26–27",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.owRBgD4tBdJpKe5P",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.HhVDiC3ZLT2ihjfC",
       "pack_destino_hierarquico": "rt20-013-diarios",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-013:tnHMr3HL7VTT6R2e",
+      "artefato_id": "journalentry:rt20-013:SkkVFDcSBBnuDoN3",
       "nome": "Duelo de Dragões — Edição 13 — p. 13–14",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.tnHMr3HL7VTT6R2e",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.SkkVFDcSBBnuDoN3",
       "pack_destino_hierarquico": "rt20-013-diarios",
-      "campos_mapeados": [],
+      "paginas_pdf": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-013:VhHbCI1wk8gM0ENC",
+      "nome": "ND 9 — Duelo de Dragões — Edição 13, p. 16–25",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.VhHbCI1wk8gM0ENC",
+      "pack_destino_hierarquico": "rt20-013-diarios",
+      "paginas_pdf": [
+        19,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-013:rYREQRz6085rGEDQ",
+      "nome": "Duelo de Dragões — Edição 13 — p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.rYREQRz6085rGEDQ",
+      "pack_destino_hierarquico": "rt20-013-diarios",
+      "paginas_pdf": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]

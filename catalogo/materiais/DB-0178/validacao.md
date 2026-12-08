@@ -12,5 +12,5 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0178:GKGVoNW7aqm441Va` | D I C A S D E M E S T R E — Dragão Brasil #178, p. 11–16 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0178:TqSSM1BUfV198D3O` | DICAS DE MESTRE — Dragão Brasil #178, p. 1–10 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0178:GKGVoNW7aqm441Va` | D I C A S D E M E S T R E — Dragão Brasil #178, p. 11–16 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0178:TqSSM1BUfV198D3O` | DICAS DE MESTRE — Dragão Brasil #178, p. 1–10 | JournalEntry | doc | 0 | `PUBLICADO` |

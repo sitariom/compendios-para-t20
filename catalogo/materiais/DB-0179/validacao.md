@@ -12,5 +12,5 @@
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `journalentry:db-0179:0xaAWqjZ7SO717Si` | B R E V E S J O R N A D A S — Dragão Brasil #179, p. 29–33 | JournalEntry | doc | 0 | `VALIDADO` |
-| `journalentry:db-0179:nWybpr5zvttEyJJt` | RIOS DESAPARECEM EM CALLISTIA — Dragão Brasil #179, p. 19–28 | JournalEntry | doc | 0 | `VALIDADO` |
+| `journalentry:db-0179:0xaAWqjZ7SO717Si` | B R E V E S J O R N A D A S — Dragão Brasil #179, p. 29–33 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0179:nWybpr5zvttEyJJt` | RIOS DESAPARECEM EM CALLISTIA — Dragão Brasil #179, p. 19–28 | JournalEntry | doc | 0 | `PUBLICADO` |

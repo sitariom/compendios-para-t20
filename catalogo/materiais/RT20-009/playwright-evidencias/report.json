@@ -2,41 +2,17 @@
   "material_id": "RT20-009",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.21",
-    "confirmedDialog": false,
-    "versionAfter": "2.7.22",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.22",
-    "packsCount": 243,
-    "packFoldersCount": 129
+    "moduleVersion": "2.7.24",
+    "packsCount": 316,
+    "packFoldersCount": 135
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-07T16:44:40.517Z",
+  "status": "APROVADO",
+  "executado_em": "2026-12-08T00:23:58.926Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -73,35 +49,10 @@
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 4,
-    "atores_aprovados": 0,
-    "atores_reprovados": 4,
-    "falhas": [
-      {
-        "nome": "Trina",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      },
-      {
-        "nome": "Sacerdote de Hyninn",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      },
-      {
-        "nome": "Gatuno Mestre",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      },
-      {
-        "nome": "Zakkrad",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      }
-    ]
+    "atores_verificados": 3,
+    "atores_aprovados": 3,
+    "atores_reprovados": 0,
+    "falhas": []
   },
   "modo": "deep",
   "cobertura": {
@@ -110,12 +61,12 @@
       "JournalEntry:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:npc": 4,
-      "JournalEntry:doc": 4
+      "Actor:npc": 3,
+      "JournalEntry:doc": 3
     },
-    "total_amostras": 8,
-    "aprovadas": 4,
-    "reprovadas": 4,
+    "total_amostras": 6,
+    "aprovadas": 6,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
@@ -125,7 +76,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-009\\playwright-evidencias\\Actor_2dvaUM4ng8FLnSfp.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -133,10 +84,8 @@
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"O mundo me ensinou a me colocar em primeiro lugar. Quando eu estiver segura no topo, talvez eu pense em ajudar os outros. Até lá... não cruze o meu caminho.\"— Trina",
@@ -283,7 +232,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-009\\playwright-evidencias\\Actor_E67HZfEx78M69R0F.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -291,10 +240,8 @@
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"Que Hyninn abençoe seus bolsos... ou melhor, os meus!\"— Sacerdote de Hyninn",
@@ -438,7 +385,7 @@
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-009\\playwright-evidencias\\Actor_JI4P1Mxn3UZxOFjq.png",
-      "ok": false,
+      "ok": true,
       "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
@@ -446,10 +393,8 @@
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"Vocês estão olhando para a sombra errada. Boa noite.\"— Gatuno Mestre",
@@ -559,162 +504,6 @@
         "comparados": 46,
         "ignorados": 0,
         "na_tela": 46,
-        "divergencias": []
-      },
-      "abas": [
-        "statblock",
-        "attributes",
-        "journal",
-        "effects",
-        "sheet",
-        "skills",
-        "inventory",
-        "powers",
-        "spells",
-        "modifiers"
-      ],
-      "rolagens": [
-        {
-          "alvo": "iniciativa",
-          "ok": true,
-          "cartao": true,
-          "dialogo": null,
-          "avisos": []
-        }
-      ],
-      "efeitos": null,
-      "paginas": null,
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "actor:rt20-009:jS5TZm1xSHDgSaqj",
-      "nome": "Zakkrad",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-009\\playwright-evidencias\\Actor_jS5TZm1xSHDgSaqj.png",
-      "ok": false,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"A vitória pertence àqueles que não hesitam em puxar o gatilho, seja a dez passos ou com o cano pressionado contra o peito do inimigo. Eu vivo no fio da lâmina, e você morrerá sob o fogo dela.\"— Zakkrad",
-          "corpo": "\"A vitória pertence àqueles que não hesitam em puxar o gatilho, seja a dez passos ou com o cano pressionado contra o peito do inimigo. Eu vivo no fio da lâmina, e você morrerá sob o fogo dela.\"",
-          "autor": "— Zakkrad"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Uma faca atada a um cano de pólvora? Que mente distorcida cria algo assim? E nas mãos desse devoto de Arsenal, a coisa vira um pesadelo: ele bloqueia o seu golpe com as correntes, te derruba e descarrega chumbo nas suas tripas! Ele tem o estilo de Tamu-ra, mas a brutalidade purista. Um conselho? Fiquem longe, ou rezem para o seu deus favorito.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Uma faca atada a um cano de pólvora? Que mente distorcida cria algo assim? E nas mãos desse devoto de Arsenal, a coisa vira um pesadelo: ele bloqueia o seu golpe com as correntes, te derruba e descarrega chumbo nas suas tripas! Ele tem o estilo de Tamu-ra, mas a brutalidade purista. Um conselho? Fiquem longe, ou rezem para o seu deus favorito.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-009\\playwright-evidencias\\Actor_jS5TZm1xSHDgSaqj_biografia.png",
-      "campos": {
-        "total_canonicos": 21,
-        "faltando": [],
-        "total_folhas": 411,
-        "vazios": [
-          "attributes.carga.bonus",
-          "attributes.conjuracao",
-          "attributes.defesa.bonus",
-          "attributes.movement.walk.bonus",
-          "attributes.movement.climb.bonus",
-          "attributes.movement.burrow.bonus",
-          "attributes.movement.swim.bonus",
-          "attributes.movement.fly.bonus",
-          "detalhes.origem",
-          "detalhes.biography.public",
-          "modificadores.atributos.for",
-          "modificadores.atributos.des",
-          "modificadores.atributos.con",
-          "modificadores.atributos.int",
-          "modificadores.atributos.sab",
-          "modificadores.atributos.car",
-          "modificadores.atributos.fisicos",
-          "modificadores.atributos.mentais",
-          "modificadores.atributos.geral",
-          "modificadores.ataque.geral",
-          "modificadores.ataque.cac",
-          "modificadores.ataque.ad",
-          "modificadores.cura.geral",
-          "modificadores.cura.mag",
-          "modificadores.dano.ad",
-          "modificadores.dano.alq",
-          "modificadores.dano.cac",
-          "modificadores.dano.geral",
-          "modificadores.dano.mag",
-          "modificadores.pericias.geral",
-          "modificadores.pericias.resistencia",
-          "modificadores.pericias.semataque",
-          "modificadores.pericias.ataque",
-          "modificadores.pericias.atr.for",
-          "modificadores.pericias.atr.des",
-          "modificadores.pericias.atr.con",
-          "modificadores.pericias.atr.int",
-          "modificadores.pericias.atr.sab",
-          "modificadores.pericias.atr.car",
-          "pericias.inic.bonus",
-          "pericias.fort.bonus",
-          "pericias.refl.bonus",
-          "pericias.vont.bonus",
-          "pericias.perc.bonus",
-          "pericias.acro.bonus",
-          "pericias.atle.bonus",
-          "pericias.furt.bonus",
-          "pericias.guer.bonus",
-          "pericias.inti.bonus",
-          "pericias.luta.bonus",
-          "pericias.pont.bonus",
-          "tracos.ic.custom",
-          "tracos.idiomas.value",
-          "tracos.profArmaduras.value",
-          "tracos.profArmas.value",
-          "tracos.resistencias.dano.bonus",
-          "tracos.resistencias.perda.value",
-          "tracos.resistencias.perda.bonus",
-          "tracos.resistencias.acido.value",
-          "tracos.resistencias.acido.bonus",
-          "tracos.resistencias.corte.value",
-          "tracos.resistencias.corte.bonus",
-          "tracos.resistencias.eletricidade.value",
-          "tracos.resistencias.eletricidade.bonus",
-          "tracos.resistencias.essencia.value",
-          "tracos.resistencias.essencia.bonus",
-          "tracos.resistencias.fogo.value",
-          "tracos.resistencias.fogo.bonus",
-          "tracos.resistencias.frio.value",
-          "tracos.resistencias.frio.bonus",
-          "tracos.resistencias.impacto.value",
-          "tracos.resistencias.impacto.bonus",
-          "tracos.resistencias.luz.value",
-          "tracos.resistencias.luz.bonus",
-          "tracos.resistencias.psiquico.value",
-          "tracos.resistencias.psiquico.bonus",
-          "tracos.resistencias.perfuracao.value",
-          "tracos.resistencias.perfuracao.bonus",
-          "tracos.resistencias.trevas.value",
-          "tracos.resistencias.trevas.bonus"
-        ],
-        "comparados": 52,
-        "ignorados": 0,
-        "na_tela": 52,
         "divergencias": []
       },
       "abas": [
@@ -947,91 +736,6 @@
         {
           "nome": "p. 32",
           "chars": 7191,
-          "temFonte": true
-        }
-      ],
-      "tabela": null,
-      "macro": null,
-      "playlist": null,
-      "deep_erro": null
-    },
-    {
-      "id": "journalentry:rt20-009:urIeriMv7bsf6Q6N",
-      "nome": "Duelo de Dragões — Edição 9 — p. 13–22",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-009\\playwright-evidencias\\JournalEntry_urIeriMv7bsf6Q6N.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "rollErro": null,
-      "effectToggleOk": true,
-      "rendered": true,
-      "modo": "deep",
-      "biography": null,
-      "biography_screenshot": null,
-      "campos": {
-        "total_canonicos": 8,
-        "faltando": [],
-        "total_folhas": 0,
-        "vazios": [],
-        "comparados": 0,
-        "ignorados": 0,
-        "na_tela": 0,
-        "divergencias": []
-      },
-      "abas": [],
-      "rolagens": [],
-      "efeitos": null,
-      "paginas": [
-        {
-          "nome": "p. 13",
-          "chars": 4578,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 14",
-          "chars": 4360,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 15",
-          "chars": 3539,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 16",
-          "chars": 4096,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 17",
-          "chars": 4412,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 18",
-          "chars": 4361,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 19",
-          "chars": 4491,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 20",
-          "chars": 4187,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 21",
-          "chars": 3865,
-          "temFonte": true
-        },
-        {
-          "nome": "p. 22",
-          "chars": 5117,
           "temFonte": true
         }
       ],

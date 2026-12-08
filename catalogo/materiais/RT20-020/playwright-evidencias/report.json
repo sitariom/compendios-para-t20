@@ -2,30 +2,16 @@
   "material_id": "RT20-020",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.20",
-    "confirmedDialog": false,
-    "versionAfter": "2.7.20",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.21",
-    "packsCount": 243,
-    "packFoldersCount": 129
+    "moduleVersion": "2.7.25",
+    "packsCount": 316,
+    "packFoldersCount": 135
   },
-  "status": "REPROVADO",
-  "executado_em": "2026-12-07T16:28:38.826Z",
+  "status": "APROVADO",
+  "executado_em": "2026-12-08T01:13:43.067Z",
   "pregame_errors": [
     {
       "type": "http",
@@ -36,175 +22,50 @@
       "type": "console",
       "text": "Failed to load resource: the server responded with a status of 404 ()",
       "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/claw.svg"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/claw.svg"
-    },
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
     }
   ],
-  "console_errors": [
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    }
-  ],
+  "console_errors": [],
   "page_errors": [],
-  "network_errors": [
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    },
-    {
-      "status": 404,
-      "url": "https://lipesrpg.com.br/icons/svg/dragon.svg"
-    }
-  ],
+  "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
     "atores_verificados": 3,
-    "atores_aprovados": 0,
-    "atores_reprovados": 3,
-    "falhas": [
-      {
-        "nome": "Beluhga, a Dragoa-Rainha do Gelo",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      },
-      {
-        "nome": "Beluhga, a Voz de Kallyadranoch",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      },
-      {
-        "nome": "Edauros",
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ]
-      }
-    ]
+    "atores_aprovados": 3,
+    "atores_reprovados": 0,
+    "falhas": []
   },
   "modo": "deep",
   "cobertura": {
     "tipos_cobertos": [
-      "Actor:npc"
+      "Actor:npc",
+      "JournalEntry:doc"
     ],
     "amostras_por_tipo": {
-      "Actor:npc": 3
+      "Actor:npc": 3,
+      "JournalEntry:doc": 3
     },
-    "total_amostras": 3,
-    "aprovadas": 0,
-    "reprovadas": 3,
+    "total_amostras": 6,
+    "aprovadas": 6,
+    "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
     {
-      "id": "actor:legado-duelo-de-dragoes:ithehvYS7Mq0zYYV",
+      "id": "actor:rt20-020:ithehvYS7Mq0zYYV",
       "nome": "Beluhga, a Dragoa-Rainha do Gelo",
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_ithehvYS7Mq0zYYV.png",
-      "ok": false,
-      "brokenImgs": [
-        "icons/svg/dragon.svg"
-      ],
+      "ok": true,
+      "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"O inverno não é uma punição, é o abraço gélido da perfeição silenciando o caos febril dos vivos. Submetam-se à tempestade ou estilhacem-se.\"— Beluhga, a Dragoa-Rainha do Gelo",
@@ -362,25 +223,21 @@
       "deep_erro": null
     },
     {
-      "id": "actor:legado-duelo-de-dragoes:rr2b1P6Pn8emwI4T",
+      "id": "actor:rt20-020:rr2b1P6Pn8emwI4T",
       "nome": "Beluhga, a Voz de Kallyadranoch",
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_rr2b1P6Pn8emwI4T.png",
-      "ok": false,
-      "brokenImgs": [
-        "icons/svg/dragon.svg"
-      ],
+      "ok": true,
+      "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"A minha voz carrega o peso das geleiras e a ganância inesgotável das chamas. Ajoelhem-se perante o Deus dos Dragões!\"— Beluhga, a Voz de Kallyadranoch",
@@ -538,25 +395,21 @@
       "deep_erro": null
     },
     {
-      "id": "actor:legado-duelo-de-dragoes:WMzLKlqZTzkZXiEe",
+      "id": "actor:rt20-020:WMzLKlqZTzkZXiEe",
       "nome": "Edauros",
       "tipo": "Actor",
       "subtipo": "npc",
       "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\Actor_WMzLKlqZTzkZXiEe.png",
-      "ok": false,
-      "brokenImgs": [
-        "icons/svg/dragon.svg"
-      ],
+      "ok": true,
+      "brokenImgs": [],
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
       "rendered": true,
       "modo": "deep",
       "biography": {
-        "ok": false,
-        "falhas": [
-          "rodapé \"Fonte:\" ausente na aba de biografia"
-        ],
+        "ok": true,
+        "falhas": [],
         "fala": {
           "cor": "rgb(128, 0, 0)",
           "texto": "\"A natureza pacata dos elfos sempre me causou repulsa. Nós temos sangue de dragão, e é através do fogo, do poder e do medo que o mundo deve ser moldado!\"— Edauros",
@@ -707,6 +560,226 @@
       ],
       "efeitos": null,
       "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-020:d5NZzJKtyZSozoWc",
+      "nome": "Duelo de Dragões — Edição 20 — p. 22–31",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\JournalEntry_d5NZzJKtyZSozoWc.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 22",
+          "chars": 3354,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 23",
+          "chars": 4403,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 5002,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 5606,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 5276,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 5644,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 5228,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 3116,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 4362,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 7276,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-020:hAA89qUVxTnlXAyD",
+      "nome": "Duelo de Dragões — Edição 20 — p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\JournalEntry_hAA89qUVxTnlXAyD.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 3",
+          "chars": 4067,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 4",
+          "chars": 1439,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 5",
+          "chars": 4288,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 4833,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 2217,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 2681,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 2478,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 3649,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 3675,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 2878,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-020:mDbqLYbNe77IEcNg",
+      "nome": "Duelo de Dragões — Edição 20 — p. 13–15",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-020\\playwright-evidencias\\JournalEntry_mDbqLYbNe77IEcNg.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 13",
+          "chars": 3806,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 4521,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 3799,
+          "temFonte": true
+        }
+      ],
       "tabela": null,
       "macro": null,
       "playlist": null,

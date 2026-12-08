@@ -22,10 +22,19 @@
 | Série | Materiais | Status | Atores | Itens | Magias | Diários | Tabelas | Macros |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
 | Dragão Brasil #112–#233 | 122 | 55 `PUBLICADO` · 67 `SEM_CONTEUDO_T20` | 69 | 78 | 1 | 424 | 20 | 0 |
-| Revista Tormenta 20 #1–#33 | 33 | 13 `PUBLICADO` · 20 `PROCESSADO_VALIDACAO_PENDENTE` | 262 | 53 | 0 | 79 | 34 | 12 |
+| Revista Tormenta 20 #1–#33 | 33 | 29 `PUBLICADO` · 4 `VALIDADO` (só falta o gate de tela) | 262 | 53 | 0 | 79 | 34 | 12 |
 | Tormenta 20 — Livros & Aventuras | 23 | 23 `PUBLICADO` | 33 | 29 | 154 | 562 | 21 | 1 |
 | Acervo legado (68 materiais) + 4 publicações | 72 | 68 `LEGADO_MANUAL` · 4 `PUBLICADO` | 1.911 | 2.584 | 89 | 57 | 94 | 29 |
 | **Total** | **250** | | **2.275** | **2.744** | **244** | **1.122** | **169** | **42** |
+
+> **Atualização de 2026-12-08 (sessão 26).** RT20 #5–#20 saíram de `PROCESSADO_VALIDACAO_PENDENTE`
+> para `PUBLICADO` (16 edições, `auditoria_cega = CONCLUIDA`), somando as 13 já publicadas. RT20
+> #1–#4 ficaram em `VALIDADO` com auditoria cega concluída: o único item aberto é o gate de tela
+> (`playwright_status = PENDENTE`), que roda no mundo depois do release. Os dois bloqueios reais da
+> promoção eram `BLIND_AUDIT_NO_PDF_EXTRACT` (faltava `extracao.json` com páginas) e arte de ator —
+> resolvidos por `scripts/catalogo-extract.js --material <ID>` e pela **dívida de arte declarada**
+> (`flags.compendios.arte_pendente` → aviso `ARTE_PENDENTE_DECLARADA`, nunca mais divergência
+> silenciosa). `npm run audit` segue em **245** erros.
 
 Somatório do catálogo: **7.509 artefatos** (7.504 + as 5 tabelas novas), distribuídos em 314 packs.
 
