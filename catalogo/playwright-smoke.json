@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-08T05:58:25.623Z",
+  "executado_em": "2026-12-08T06:18:10.311Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.31",
+    "versionBefore": "2.7.32",
     "confirmedDialog": false,
-    "versionAfter": "2.7.32",
+    "versionAfter": "2.7.33",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.7.32",
+      "version": "2.7.33",
       "active": true
     },
-    "packsCount": 367,
+    "packsCount": 369,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -269,6 +269,14 @@
         "indexSize": 11
       },
       {
+        "collection": "compendios-para-t20.db-0183-armas",
+        "name": "db-0183-armas",
+        "label": "Armas (DB-0183)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0183-diarios",
         "name": "db-0183-diarios",
         "label": "Diários (DB-0183)",
@@ -289,6 +297,14 @@
         "name": "db-0184-ameacas",
         "label": "Ameaças (DB-0184)",
         "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0184-armas",
+        "name": "db-0184-armas",
+        "label": "Armas (DB-0184)",
+        "type": "Item",
         "locked": true,
         "indexSize": 1
       },
@@ -2976,8 +2992,8 @@
     "packFoldersCount": 160
   },
   "local_manifest": {
-    "version": "2.7.32",
-    "packsCount": 367
+    "version": "2.7.33",
+    "packsCount": 369
   },
   "pack_sync_match": true,
   "sample_doc_check": {

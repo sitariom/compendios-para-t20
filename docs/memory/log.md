@@ -1257,3 +1257,17 @@ ser igual ao `module.json`, e o `test:packs` pegou.
 
 **Gates.** Suíte **152 → 154** (ficha em linha + arma vinda de prosa continua arma); `test:packs` 4/4;
 `npm run audit` **261**.
+
+**Mundo sincronizado.** Release **v2.7.33** publicada e mundo atualizado (`2.7.32 -> 2.7.33`): smoke
+**APROVADO**, **369 packs ativos = 369 locais**.
+
+**Próximo passo medido (itens).** Duas formas de item apareceram nas páginas que restaram e nenhuma
+foi extraída ainda: (a) `PUB-DEUSES-DE-ARTON` imprime item mágico com cauda própria — `Acessório
+maior, preço T$ 37.000.` (35 ocorrências medidas em 57 páginas; a mesma forma aparece 1× em Coração
+de Rubi). O nome fica na linha acima da divindade (`Coração Corrompido` / `Aharadak`), sem ponto
+final, então a regra de "primeira frase" da prosa de loja não vale — a validação honesta é
+nome-sem-ponto + linha seguinte sendo uma palavra capitalizada (a divindade). (b)
+`PUB-SO-AVENTURAS-T20` p. 142 tem tabela real `Tabela 6-3: Itens das Caçadoras` (Item | Preço |
+Espaços) com 6 itens: nome numa linha, preço na seguinte, categoria depois — coluna de preço puro,
+sem dano, que o extrator de tabela por geometria ainda não fecha.
+
