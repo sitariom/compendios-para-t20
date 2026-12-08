@@ -1,24 +1,34 @@
 {
-  "gerado_em": "2026-12-08T22:37:05.800Z",
+  "gerado_em": "2026-12-08T22:54:11.561Z",
   "aplicado": true,
   "totais": {
     "materiais": 1,
-    "fichas": 9,
+    "fichas": 11,
     "aceitas": 8,
-    "criadas": 1
+    "criadas": 6
   },
   "materiais": [
     {
-      "material_id": "DB-0201",
-      "pack": "db-0201-ameacas",
-      "fichas": 9,
+      "material_id": "DB-0220",
+      "pack": "db-0220-ameacas",
+      "fichas": 11,
       "completas": 8,
       "aceitas": 8,
-      "criadas": 1,
+      "criadas": 6,
       "rejeitadas": [
         {
-          "pagina": 94,
-          "nome": "Ozai, o Senhor do Fogo",
+          "pagina": 63,
+          "nome": "Camponês",
+          "motivo": "parser canônico não fechou o bloco"
+        },
+        {
+          "pagina": 69,
+          "nome": "Caçador da Neve",
+          "motivo": "parser canônico não fechou o bloco"
+        },
+        {
+          "pagina": 79,
+          "nome": "Wandinha",
           "motivo": "parser canônico não fechou o bloco"
         }
       ]

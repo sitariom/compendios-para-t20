@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-08T21:29:57.220Z",
-  "total": 563,
+  "total": 580,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -4752,6 +4752,125 @@
       "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
       "citacao": "Você não devia estar aqui. Siga-me, e não olhe para trás até eu mandar.",
       "reporte": "Dragão celestial preso na casa de banho do mundo espiritual: mais bem-humorado e inocente do que se espera de um dragão, e é justamente isso que o torna um guia tão bom em Sora. Espírito Grande, Defesa 34, 360 pontos de vida, imune a metabolismo, eletricidade e medo. A Metamorfose Celestial permite virar outras criaturas, mas ele só se sente confortável como menino humano. Contra ácido, sofre. Guarde isso."
+    },
+    {
+      "id": "uSc1wGBqyGgZqvLf",
+      "nome": "Patrulha Kobold",
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "citacao": "Achei! Achei! Pega, pega, pega!",
+      "reporte": "Um kobold é piada. Cinco kobolds com funda são outra coisa: o ataque em bando acerta com +17 e, se exceder a Defesa por 10 ou mais, causa o dobro. O que me fez anotar com letra grande é a Peste Oportunista: contra quem já levou dano na rodada, os ataques causam +1d4. Ou seja, bata em um e os outros viram chacina. Mate o ferido primeiro, ou espalhe o dano."
+    },
+    {
+      "id": "hjxqqkKFc7FN3Gnh",
+      "nome": "Mercenário Bêbado",
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "citacao": "Paga a rodada e eu... eu... peraí, quantos de vocês são?",
+      "reporte": "Oito pontos de vida e uma noite de ganância nas costas. O Estupor Alcoólico é o que define: sempre que faz um teste, rola dois dados e usa o PIOR; só recupera o juízo normal gastando uma ação completa. Contratar essa gente é barato e sai caro. Contra o grupo, é um turno de alívio. A favor do grupo, é um turno de comédia."
+    },
+    {
+      "id": "wvhU7LSWSXcmGl9Q",
+      "nome": "Rokshmi (especialista)",
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "citacao": "Moleque insolente! Eu sou Rokshmi, e você está atrasado para o meu experimento.",
+      "reporte": "Humano mago de 4º nível, e o problema não é a magia: é a Metamorfose Dracônica. A cada rodada ímpar ele ganha uma característica nova: RD 5 e imunidade a fogo, depois voo, depois um sopro de cone 6m. Ou seja, o combate piora sozinho com o tempo. Quem deixa Rokshmi chegar à sétima rodada está enfrentando outra criatura. Pressão, não paciência."
+    },
+    {
+      "id": "tKKMqtMKPeUXfTMy",
+      "nome": "Dragão-de-Aço",
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "citacao": "*o som de engrenagem gigante se ajustando, e depois nada: ele não respira*",
+      "reporte": "Um drolem: golem feito à imagem dos filhos de Kallyadranoch, com uma crueldade de projeto: não tem asas. Um dragão que não voa, mas pensa. Foi construído num laboratório nas Montanhas Sanguinárias e só caiu diante do paladino Taskan Skylander. Mil e cinquenta pontos de vida e quatro garras. Se o grupo encontrar o laboratório, o problema não é o construto acordado: é o que ele aprendeu esperando."
+    },
+    {
+      "id": "2TghVf5IzPjNEpRC",
+      "nome": "Trog Encrenqueiro",
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "citacao": "Carne... carne que já sangrou é melhor.",
+      "reporte": "Trinta e cinco pontos de vida, Defesa 19, e um cheiro que resolve combate sozinho: o Mau Cheiro enjooa por 1d6 rodadas em alcance curto (Fortitude CD 14 evita, e quem passa fica imune por um dia). O detalhe cruel é o Gosto por Tripas: +2 de dano contra quem ele já feriu na cena. Ele não ataca para matar rápido, ataca para deixar todo mundo ferido. Aí o bônus aparece."
+    },
+    {
+      "id": "rT5etbMtm7fNeypI",
+      "nome": "Bandido Ligeiro",
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "citacao": "Bolsos ou dentes. Escolhe rápido que eu tenho pressa.",
+      "reporte": "Nove pontos de vida: um golpe resolve. O problema nunca foi o bandido, foi a quantidade e a fuga: Furtividade +6 e um ataque à distância com funda que ele usa para abrir o combate de longe. Bando de ligeiros não trava luta, cerca e foge. Se você matar o líder, os outros somem; se não matar, eles voltam na próxima estrada."
+    },
+    {
+      "id": "JXMACHbSsxFvrJ01",
+      "nome": "Mestre Luriel",
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "citacao": "Sente-se. Vou explicar exatamente onde você errou, e vou começar pelo começo.",
+      "reporte": "Elfo, noventa pontos de vida e a arma mais desagradável que já anotei: o Elfo Falante. Ele começa a falar e não para, e qualquer criatura inteligente em alcance médio fica PASMA por 1d4 rodadas (Vontade CD 25 evita; uma vez por cena por criatura). Não é dano, é tempo. Em combate, tempo é a única coisa que o grupo não pode comprar. Imune a efeitos mentais e medo, então não tente devolver na mesma moeda."
+    },
+    {
+      "id": "BCxtQ5fqGGoz1wWW",
+      "nome": "Ferrugem",
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "citacao": "*o rangido de metal velho, e então o impacto de duas pancadas*",
+      "reporte": "Construto Grande, trezentos pontos de vida, Defesa 31 e RD 5. A armadilha está no nome: Ferrugem tem Fonte Elemental, então dano de eletricidade em vez de machucar CURA metade do valor. Se o grupo tem mago de raio, o mago é a pior escolha para esse combate. Parceiro guardião veterano, o que também quer dizer que alguém confia nele. Duas pancadas +25 resolvem a discussão."
+    },
+    {
+      "id": "d0I12kXDYagOYTtP",
+      "nome": "Dacilda",
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "citacao": "Anã, maga e sóbria. Três coisas que você não esperava juntas.",
+      "reporte": "Maga de 2º nível com 14 PM e uma qualidade que muda a conta: Arcano de Batalha soma a Inteligência (+3) no dano das magias. Seta Infalível vira 1d4+4 e a segunda seta recebe o mesmo bônus. Não é dano de dragão, é dano que nunca erra, e ela tem 50 pontos de vida para aguentar enquanto repete. Contra Dacilda, cobertura não vale nada."
+    },
+    {
+      "id": "6J21B7ppUJvwyvx4",
+      "nome": "Líder Mercenário",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "De pé, preguiçoso! Ainda não acabou, e você ainda me deve a soldada.",
+      "reporte": "Tácitus, osteon, 65 pontos de vida e uma habilidade que estraga plano de combate: De Pé, Preguiçoso reanima em alcance curto um aliado vivo com 0 PV ou menos, que volta estável com 2d6 PV. Uma vez por cena por criatura. Ou seja, derrubar um mercenário não é derrubar: é adiar. Inescrupuloso ainda dá +2 nos ataques e +1d6 de dano contra quem já está ferido. Foque o líder, sempre."
+    },
+    {
+      "id": "HNiN57ooTn7YL7Ws",
+      "nome": "Inexperientes",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "Ninguém disse que ia ter dragão!",
+      "reporte": "Dez mercenários contados como uma criatura Grande, 14 pontos de vida, e o ataque em bando que já conheço: se exceder a Defesa por 10 ou mais, dobra o dano; se errar, ainda causa metade. Imunes a manobras de combate e a efeitos que afetam uma criatura só. É o oposto do herói: sozinhos não valem nada, juntos seguram uma estrada. E fogem na primeira baixa real."
+    },
+    {
+      "id": "w5RZEu2r7lQmnJFl",
+      "nome": "Lobisomem Aldeão",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "A lua não me perguntou se eu queria. Por que você pergunta?",
+      "reporte": "Setenta pontos de vida, cura acelerada 20 e uma fraqueza que decide o combate: prata. Sem prata, você não vence, você cansa. Derrubar (Livre) na mordida coloca o alvo no chão, e no chão a garra acerta com vantagem. Líder da Matilha melhora a atitude de cães e lobos em um passo, então o aldeão raramente luta sozinho. Ele não é monstro de masmorra: é vizinho."
+    },
+    {
+      "id": "f66y9W6t836dSJ4x",
+      "nome": "Soldado Vampírico",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "Não sinta nada. É mais rápido assim.",
+      "reporte": "Cinquenta pontos de vida, Defesa 26, cura acelerada 10 e RD 5 contra luz. O que assusta não é o número, é o deslocamento: 15m andando e 15m escalando. Ele sobe parede como você anda no corredor. Espada longa x2 +22 (1d10+10). Soldado não negocia, não foge e não se distrai: é o tipo de inimigo que existe para gastar recurso do grupo antes do chefe."
+    },
+    {
+      "id": "DQQZiAVvm7Y4NKiX",
+      "nome": "Vampiro Neófito",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "Fique quieto. Eu só quero lembrar como era ter um coração.",
+      "reporte": "O mais novo da linhagem e o mais perigoso de conversar: Dominação Vampírica (Von CD 20) deixa a vítima confusa, enfeitiçada ou fascinada até o fim da cena, ou apaga a última hora de memória. Uma vez por criatura. Cento e quarenta pontos de vida, cura acelerada 5 e RD 5/luz. Um neófito não vence o grupo na espada, vence na memória: ninguém consegue relatar o que esqueceu."
+    },
+    {
+      "id": "KyEPuiFNrlZUmomp",
+      "nome": "Vampiro Fidalgo",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "Você me oferece o pescoço com essa educação toda. É quase comovente.",
+      "reporte": "Duzentos e oitenta pontos de vida, Defesa 34 e Reflexos +21: não dá para cercar, ele sai de qualquer cerco. A espada longa causa 1d8+18 mais 2d10 de trevas, e a garra idem. Dominação Vampírica com Von CD 20 continua sendo a ameaça real, porque fidalgo não luta para matar, luta para colecionar. Se ele conversar em vez de atacar, é pior: já está escolhendo quem vai ficar."
+    },
+    {
+      "id": "e6s8TZmqNVroABW2",
+      "nome": "Vampiro Príncipe da Noite",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "Vocês vieram até aqui. Deixem que eu decida se voltam.",
+      "reporte": "Setecentos e cinquenta pontos de vida, Defesa 54, Reflexos +30 e cura acelerada 10. Deslocamento 18m, escalando 18m. Cada ataque que acerta soma 2d10 de trevas, e ele tem quatro por rodada entre espada e garra. Contra o príncipe não existe atrito: existe uma decisão, tomada antes do combate, sobre quem vai morrer primeiro. Dominação com Vontade CD 20 tira do grupo uma ação por cena."
+    },
+    {
+      "id": "VYGxHvsPpR5WPyRN",
+      "nome": "Condessa Sirissa Tarvela",
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "citacao": "Aparência apaixonante é um verbo, meu caro. Eu a exerço.",
+      "reporte": "Quatrocentos pontos de vida, Defesa 42, evasão aprimorada e 2d10 de trevas em cada ataque. O problema começa antes do primeiro golpe: Aparência Apaixonante exige Vontade CD 36 da primeira criatura inteligente que a atacar em cada cena, e quem falha perde a ação e fica enfeitiçada. Ou seja, o grupo pode perder o turno de abertura inteiro, de graça, por educação. Contra a condessa, ataque de longe e em silêncio."
     }
   ]
 }

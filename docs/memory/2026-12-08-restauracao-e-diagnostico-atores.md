@@ -712,3 +712,36 @@ Arial), forma de escrita tolerada (com ou sem espaço, com ou sem aspas). Teste 
 biografia só com rodapé `Fonte:`.
 
 **Conformance: 260 → 206**, sem tocar em um único documento.
+
+---
+
+## 23. Três materiais com casca viram 17 atores reais (DB-0200, DB-0209, DB-0220)
+
+Terceira leva do mesmo padrão: pack "CRIADO" cheio de documento cujo **nome é a linha de tipo**.
+Desta vez o recorte já estava bom (o extrator consertado nas seções 18, 19 e 21 lê essas fichas),
+então o trabalho foi limpar e reescrever.
+
+| material | cascas removidas | atores criados | biografias |
+|---|---|---|---|
+| DB-0200 | 3 (`Monstro (kobold) Médio`, `Humanoide (humano) Médio` ×2) | Patrulha Kobold, Rokshmi, Dragão-de-Aço, Mercenário Bêbado | `lote10` (4) |
+| DB-0209 | 3 (`Construto Grande`, `Humanoide (elfo) Médio`, `Humanoide (anã) Médio`) | Trog Encrenqueiro, Bandido Ligeiro, Mestre Luriel, Ferrugem, Dacilda | `lote11` (5) |
+| DB-0220 | 1 (`Morto-vivo Médio`) | Líder Mercenário, Inexperientes, Lobisomem Aldeão, Soldado Vampírico, Vampiro Neófito, Vampiro Fidalgo, Vampiro Príncipe da Noite, Condessa Sirissa Tarvela | `lote12` (8) |
+
+**Dois casos que exigiram correção manual, com dívida anotada no recorte:**
+
+1. **`Mercenário Bêbado` nascia como `Rokshmi` e com ND 4.** Na p. 97 o título do bêbado
+   (`Mercenário Bêbado`) e o ND (`ND1/2`) estão em blocos separados, e o bloco do ND carrega junto o
+   título da ficha vizinha (`ND1/2 Rokshmi`). O recorte herdou nome e ND do vizinho. Renomeado e
+   corrigido no pack; **o recorte ainda não trata esse caso** (título à esquerda + `ND` à direita na
+   mesma faixa, com o nome do vizinho colado no bloco do ND).
+2. **Rokshmi aparece duas vezes na fonte** (lacaio e especialista). O `rodar-atores` só cria um.
+   O segundo foi renomeado para `Rokshmi (especialista)` e o outro virou `Mercenário Bêbado`; a
+   desambiguação com papel entre parênteses é a mesma ideia do `— p. N` das tabelas.
+
+**O que as fichas ensinaram:** Mestre Luriel não causa dano com a arma, causa **tempo** (Elfo
+Falante deixa pasmo por 1d4 rodadas, Vontade CD 25); Ferrugem **cura** com eletricidade (Fonte
+Elemental); o Líder Mercenário reanima aliado caído (De Pé, Preguiçoso); os vampiros de DB-0220
+atacam a memória antes do corpo (Dominação Vampírica) e a Condessa Sirissa tira a **ação de
+abertura** de quem a ataca (Aparência Apaixonante, Vontade CD 36).
+
+**Conformance: 206 → 161.** DB-0200, DB-0209 e DB-0220 em **zero**. Audit segue 0 erros.
