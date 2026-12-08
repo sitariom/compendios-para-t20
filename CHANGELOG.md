@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.7.27 — 2026-12-08
+
+- **5 tabelas de rolagem recuperadas** com prova: `vereditos` passou a usar a varredura dirigida
+  (`catalogo/varrer-tabelas.json`) como evidência e o extrator ganhou remontagem de tabela partida
+  na virada de página. Tabelas `CRIADO` 36 → **40**; pendentes 54 → **11**.
+- `scripts/varrer-tabelas.js` (`npm run varrer:tabelas`): 88 materiais, 312 páginas marcadas
+  classificadas em `PROSA` (284), `LISTA_PARCIAL` (10), `LISTA_QUEBRADA` (11) e `TABELA` (7), com o
+  trecho verbatim de cada página como prova.
+- **AUSENTE_NA_FONTE para prosa sem lista** (decisão do dono): material cujas páginas são todas
+  prosa não tem tabela impressa — a ausência fica provada em vez de pendente. Materiais com lista
+  parcial continuam pendentes e são remontados por junção de páginas.
+- Des-hifenização de fim de linha (`sau- dável` → `saudável`) na transcrição das entradas.
+- Packs: **316 → 321**. Suíte: **119/119**.
+
 ## v2.7.26 — 2026-12-08
 
 - **RT20 #5–#20 promovidas a `PUBLICADO`**: as 16 edições que ficavam em
