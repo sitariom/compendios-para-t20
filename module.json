@@ -313,6 +313,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0191-ameacas",
+      "label": "Ameaças (DB-0191)",
+      "path": "packs/revistas/dragao-brasil/edicao-191/db-0191-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0191-diarios",
       "label": "Diários (DB-0191)",
       "path": "packs/revistas/dragao-brasil/edicao-191/db-0191-diarios",
@@ -3344,6 +3351,13 @@
           "sorting": "m",
           "packs": [
             "db-0205-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #191",
+          "sorting": "m",
+          "packs": [
+            "db-0191-ameacas"
           ]
         }
       ]
