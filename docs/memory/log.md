@@ -894,3 +894,35 @@ nasceram de scripts de inspeção meus; `scripts/lib/packs.js` agora falha alto 
 não tem `CURRENT` no disco. (2) `test:packs` pegou o órfão antes do commit — a suíte é o guarda que
 transforma lixo de inspeção em erro visível. (3) Dívida declarada no documento é verificável; dívida
 implícita é mentira silenciosa.
+
+## 2026-12-08 (27) — Série RT20 fechada: 33/33 `PUBLICADO`
+
+**O que.** Release **v2.7.26** (316 packs, 101 MB) subiu para o mundo de teste e o gate de tela
+rodou nas 4 edições que faltavam: RT20-001, 002, 003 e 004 **APROVADO** (duas repetições por
+oscilação de rede/`selectOption`, não por conteúdo). O micro-loop então promoveu as quatro.
+
+**Resultado.** `RT20-001…033` = **33 `PUBLICADO`**, todas com `auditoria_cega = CONCLUIDA` e
+`playwright_status = APROVADO`. Catálogo: **115 `PUBLICADO` · 67 `SEM_CONTEUDO_T20` · 68
+`LEGADO_MANUAL`** — zero material em validação pendente.
+
+**Learned.** O gate de tela escreve `playwright_status` no material e o micro-loop **lê** esse campo
+para decidir a promoção: sem release + update no mundo, aprovar não muda nada. A ordem que funciona
+é uma só: extrair → normalizar arte → release → update do mundo → gate de tela → micro-loop.
+
+## 2026-12-08 (28) — Medição do que trava os 89 materiais restantes
+
+Os cinco tipos fecham em 93 de 182 materiais. Pendências: **atores 54 · itens 81 · tabelas 54**
+(diários e macros, zero). A triagem (`catalogo/triagem.json`, medida, não estimada) mostra:
+
+- **94 materiais** têm *marcador* de tabela (alguma página manda rolar dado); **65** deles não têm
+  nenhuma página com **estrutura** de tabela (entradas numeradas contíguas). Em DB-0115, por
+  exemplo: `paginas_marcadas: 1`, `paginas_com_estrutura: 0` — a rolagem está em prosa, não em
+  tabela impressa.
+- `scripts/extrair-tabelas.js --all-pendentes` devolve **0 tabelas**: a regra conservadora exige
+  dado + entradas contíguas de 1 a N com N = face, e nenhum desses materiais tem as três provas.
+- `paginas_com_estrutura` só é calculado para tabelas (`atores`/`itens` ficam em 0) — a triagem não
+  mede estrutura de ficha, só marcador.
+
+**Consequência.** O bucket de tabelas não se resolve com código: ou o dono aceita `AUSENTE_NA_FONTE`
+para "marcador em prosa, sem tabela impressa" (o teste `test-vereditos.js` hoje diz o contrário:
+"com marcador mantém pendente"), ou essas 54 ficam pendentes por decisão, não por falta de trabalho.
