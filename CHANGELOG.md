@@ -1,5 +1,21 @@
 # Changelog
 
+## v2.7.30 — 2026-12-08
+
+- **Varredura de itens no escopo inteiro (178 materiais)**: 28 com item na fonte, 150 sem. A prova de
+  ausência passou a cobrir o escopo todo, não só os pendentes — material declarado `AUSENTE_NA_FONTE`
+  não volta a `PENDENTE` na rodada seguinte. Itens pendentes **77 → 10**.
+- **Classificador corrigido no PDF**: `TABELA_PRECOS` (três valores em TO) aprovava página sem item
+  (DB-0174 p. 24, “Recompensa pequena (em torno de T$3.000)” é prêmio). Agora a página precisa de
+  vocabulário de categoria (`Equipamento de aventura, T$ 300, 0,5 espaço.`) ou cabeçalho de coluna
+  `Preço` + `Dano`/`Proteção`.
+- **15 itens de Uma Visita a Vectora** autorados a partir de prosa de loja
+  (`scripts/extrair-itens-prosa.js` + `autorar-itens.js --itens`): catalisador vira `esoterico`,
+  acessório vira `acessorio`, serviço entra como `equipamento` — nenhuma defesa ou dano inventado.
+  Pack novo `pub-vis-vectora-equipamentos`.
+- Materiais completos **101 → 137**, pendentes **81 → 45** (atores 31, itens 10, tabelas 10).
+  Packs **353 → 354**. Suíte **149/149**, `test:packs` 4/4.
+
 ## v2.7.29 — 2026-12-08
 
 - **238 atores autorados a partir da ficha impressa** (Ameaças de Arton 43, Bestiário 36, Guerra
