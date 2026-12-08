@@ -778,3 +778,24 @@ declarados = disco depois da criação.
 **Learned.** O documento de item não precisa de decisão editorial; precisa de campo com prova. Separar
 "extrair" (geometria) de "autorar" (construtor canônico) deixou cada metade testável — e a autoria
 pôde reusar o construtor que os injetores históricos já usavam.
+
+## 2026-12-07 (22) — Gate de tela destravado: release v2.7.23, mundo com 316 packs e 170 atores com `Fonte:`
+
+**O que.** Com autorização do dono, publiquei a **v2.7.23** (manifest `releases/latest`): 99,1 MB,
+2.445 arquivos, 316 packs. O mundo de teste (`lipesrpg.com.br`, `teste-compendios-para-t20`) saiu de
+**243 packs ativos para 316 = 316 locais**, com `validate:playwright:smoke` **APROVADO** (Foundry
+13.351, tormenta20 1.5.015). O `validate:playwright:update` instalou a versão e iniciou o mundo.
+
+**Defeito no validador.** O smoke citava `avisosAcesso`, variável que só existe no fluxo de auditoria
+por material → `ReferenceError`. Agora o smoke separa ele mesmo as recusas de "locked compendium"
+(artefato do teste) e usa só as relevantes no veredito.
+
+**Primeiro veredito real por material.** `--material RT20-005` **reprovou**: 3 atores sem rodapé
+`Fonte:` na aba de biografia. Causa: a herança do Duelo tem `flags.compendios.pagina_origem` e as
+duas citações canônicas, mas o rodapé nunca foi gravado. `scripts/completar-fonte-atores.js` monta o
+rodapé **com a página que o documento já declara** — 170 atores corrigidos em 19 packs
+(`Fonte:` 161 → 331); 1.803 atores sem página seguem intocados (não se inventa página).
+
+**Learned.** O gate de tela lê o **mundo**, não a árvore: corrigir pack local não muda veredito até
+sair release e o mundo atualizar. O ciclo é `corrigir → release → update → validar`, e cada release
+carrega só o que está commitado.

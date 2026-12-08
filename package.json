@@ -81,6 +81,8 @@
     "extrair:itens": "node scripts/extrair-itens.js",
     "autorar:itens": "node scripts/autorar-itens.js",
     "test:autorar": "node --test scripts/test-autorar-itens.js",
+    "fonte:atores": "node scripts/completar-fonte-atores.js",
+    "test:fonte-atores": "node --test scripts/test-completar-fonte.js",
     "medir:fila": "node scripts/medir-fila.js"
   },
   "repository": {

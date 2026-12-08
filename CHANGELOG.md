@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.7.24 — 2026-12-07
+
+- **Rodapé `Fonte:` nos 170 atores que declaram página de origem**: herança do Duelo de Dragões
+  tinha `flags.compendios.pagina_origem` e as duas citações canônicas, mas sem o rodapé exigido
+  pelo contrato e pelo gate de tela. O rodapé é montado com a página que o próprio documento
+  declara — ator sem página (1.803) segue intocado, sem invenção.
+- `scripts/completar-fonte-atores.js` (`npm run fonte:atores`) com `--material` e
+  `--todos-pendentes`; 3 testes novos.
+- **Release anterior (v2.7.23)** entregou 51 itens de Heróis de Arton, 5 tabelas novas e a
+  árvore com 316 packs declarados; o mundo de teste já roda 316 packs ativos.
+
 ## v2.7.23 — 2026-12-07
 
 - **51 itens autorados em Heróis de Arton**: extrator de item por geometria da tabela
