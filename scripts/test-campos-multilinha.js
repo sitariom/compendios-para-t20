@@ -10,7 +10,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 
 const { extrairBloco } = require('./lib/statblock-parser');
-const { diferencas, ndLimpo, nivelNumerico } = require('./reparar-atores-campos');
+const { diferencas, ndLimpo, nivelNumerico, sentidosLimpos } = require('./reparar-atores-campos');
 
 /** Ficha do Arrax como o extrator entrega: nome, tipo e ND vêm em campos separados. */
 const FICHA_ARRAX = {
@@ -153,4 +153,18 @@ test('resistência com travessão (Von –1) é lida como número', () => {
   const bloco = extrairBloco(textoDoBloco(FICHA_COM_VIZINHA), 80, 2);
   assert.ok(bloco);
   assert.equal(bloco.defesa, 10);
+});
+
+test('sentidos não engole a linha da Defesa e dos PV', () => {
+  const sujo = 'visão no escuro defesa 15, fOrt +5, ref +10, vOn +1 pOntOs de vida 9';
+  assert.equal(sentidosLimpos(sujo), 'visão no escuro');
+});
+
+test('sentidos sem linha de ficha fica intacto', () => {
+  assert.equal(sentidosLimpos('faro, visão na penumbra'), 'faro, visão na penumbra');
+  assert.equal(sentidosLimpos(''), '');
+});
+
+test('sentidos que só tem lixo de ficha vira vazio, não texto inventado', () => {
+  assert.equal(sentidosLimpos('defesa 16, fOrt +11, ref +5'), '');
 });

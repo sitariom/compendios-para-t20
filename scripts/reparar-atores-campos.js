@@ -41,6 +41,18 @@ function umaLinha(v) {
   return normalizaTexto(String(v || '').replace(/\s*\n\s*/g, ' '));
 }
 
+/**
+ * `sentidos` é campo de SENTIDO. O recorte de caixa às vezes costura a `Defesa`, os PV e o
+ * deslocamento dentro dele (Pakk, Edmond, Suplicante, Sarriel em DB-0215): o campo passa a exibir
+ * "visão no escuro defesa 15, fOrt +5, ref +10...". Cortar na primeira linha de ficha devolve ao
+ * campo o que ele deve conter, sem inventar nada.
+ */
+function sentidosLimpos(valor) {
+  const texto = String(valor || '');
+  const corte = texto.search(/(?:defesa\s+\d|pontos de vida)/i);
+  return umaLinha(corte >= 0 ? texto.slice(0, corte) : texto);
+}
+
 /** Compara o que está no ator com o que a ficha impressa diz AGORA. Puro, para teste. */
 function diferencas(ator, bloco, ficha) {
   const nd = ndLimpo(ficha);
@@ -51,7 +63,7 @@ function diferencas(ator, bloco, ficha) {
     ataquescac: umaLinha(bloco.ataquescac),
     ataquesad: umaLinha(bloco.ataquesad),
     movimento: umaLinha(bloco.deslocamento),
-    sentidos: umaLinha(bloco.sentidos)
+    sentidos: sentidosLimpos(bloco.sentidos)
   };
   const atual = {
     nd: String(ator.system?.attributes?.nd ?? ''),
@@ -60,7 +72,7 @@ function diferencas(ator, bloco, ficha) {
     ataquescac: umaLinha(ator.system?.detalhes?.ataquescac),
     ataquesad: umaLinha(ator.system?.detalhes?.ataquesad),
     movimento: umaLinha(ator.system?.detalhes?.movimento),
-    sentidos: umaLinha(ator.system?.attributes?.sentidos?.custom)
+    sentidos: sentidosLimpos(ator.system?.attributes?.sentidos?.custom)
   };
   const saida = [];
   for (const campo of Object.keys(esperado)) {
@@ -117,6 +129,27 @@ async function main() {
   const db = new ClassicLevel(packPath, { valueEncoding: 'json' });
   await db.open();
   try {
+    // Modo sem recorte: só limpa `sentidos` que engoliu a linha da Defesa/PV. Serve para ator cuja
+    // ficha impressa o parser não fecha — a sujeira do campo é reconhecível sem reler o PDF.
+    if (argv.includes('--limpar-sentidos')) {
+      for await (const [chave, doc] of db.iterator()) {
+        if (!chave.startsWith('!actors!') || doc?.type !== 'npc') continue;
+        const atual = String(doc.system?.attributes?.sentidos?.custom || '');
+        const limpo = sentidosLimpos(atual);
+        if (limpo === atual) continue;
+        alterados++;
+        totalCampos++;
+        console.log(`  ~ ${doc.name}`);
+        console.log(`      sentidos: ${JSON.stringify(atual)} -> ${JSON.stringify(limpo)}`);
+        if (aplicarMudanca) {
+          aplicar(doc, [{ campo: 'sentidos', para: limpo }]);
+          await db.put(chave, doc);
+        }
+      }
+      console.log(`${aplicarMudanca ? '' : '[dry-run] '}${alterados} ator(es), ${totalCampos} campo(s) divergente(s) em ${material}`);
+      return;
+    }
+
     for (const ficha of fichas) {
       const tipoJaNoTexto = String(ficha.texto || '').startsWith(String(ficha.tipo_linha || '\u0000'));
       const texto = [ficha.nome, tipoJaNoTexto ? null : ficha.tipo_linha, ficha.texto, ficha.nd].filter(Boolean).join('\n');
@@ -155,4 +188,4 @@ async function main() {
 }
 
 if (require.main === module) main();
-module.exports = { diferencas, aplicar, ndLimpo, nivelNumerico, umaLinha };
+module.exports = { diferencas, aplicar, ndLimpo, nivelNumerico, umaLinha, sentidosLimpos };
