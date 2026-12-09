@@ -745,3 +745,55 @@ atacam a memória antes do corpo (Dominação Vampírica) e a Condessa Sirissa t
 abertura** de quem a ataca (Aparência Apaixonante, Vontade CD 36).
 
 **Conformance: 206 → 161.** DB-0200, DB-0209 e DB-0220 em **zero**. Audit segue 0 erros.
+
+## 24. Conformance em ZERO: 160 → 0 com a mesma raiz de sempre
+
+Quarta leva. O placar que importava estava em **160 falhas em 32 atores**, todas com a mesma
+assinatura: 5 falhas por ator, bio com 57 caracteres (só o rodapé `Fonte:`). Nenhuma era
+problema de ficha, todas eram **biografia canônica ausente**.
+
+### O que era casca e o que era conteúdo
+
+27 atores tinham nome legítimo e ficha correta, só sem biografia. 7 eram casca de verdade — nome
+igual à linha de tipo — e foram removidos e recriados:
+
+| material | casca | ator real |
+|---|---|---|
+| DB-0203 | `ND 2` | Mineiro Meio-Orc |
+| DB-0204 | `Espirito (elemental) Minúsculo` | Pakk |
+| DB-0206 | `Humanoide (humano) Médio` | Soldado Devotado |
+| DB-0212 | `Monstro Médio` | Lobo Ocular |
+| DB-0213 | `Humanoide (humano) Médio` | Yasuke, o Samurai |
+| DB-0214 | `Espírito Grande` | Mulher-Aranha Jovem |
+| DB-0215 | `Humanoide (humano) Médio` ×2 | Suplicante, Edmond Gillern, Sarriel de Marah |
+
+### Três correções de raiz, com teste
+
+1. **`cortarNaSegundaFicha()`** em `lib/statblock-parser.js`. Em DB-0203 p. 80 a ficha do
+   `Mineiro Meio-Orc` continua no cabeçalho da `Carruagem de Comando Danificada`; o parser lia o
+   último tipo da janela e batizava o ator de **"Comando Danificada"** com a Defesa 17 e os 99 PV
+   da carruagem. Agora o texto para no segundo cabeçalho (linha de tipo com `Defesa` logo abaixo).
+2. **`Von –1` com travessão**. `RE_DEFESA` exigia `[+-]\d+` literal e recusava toda ficha em que a
+   Dragon Brasil imprimiu o sinal como `–` (U+2013). O `SINAL` já existia para os atributos;
+   passou a valer para as resistências também. Sem isso o `Mineiro` continuava sem ficha.
+3. **O pack da edição 26 é GERADO.** `scripts/inject-fullgor26.js` reescreve RT20-026 a cada
+   `node --test` (via `test-avrl-retroactive-fullgor26.js`). Corrigir a biografia só no pack era
+   trabalho perdido: a correção passou a ser feita no gerador, com `PAGINA_NO_PDF` (p. 19 a 21 do
+   índice) e `biografiaCanonica()`, que reusa `repararBio()`.
+
+### Scripts novos
+
+- **`scripts/reparar-bio-atores.js`** — corrige assinatura da fala (`— O Aço Selvagem` →
+  `— Aço Selvagem`) e anexa/normaliza o rodapé `Fonte:` com a página real do recorte. Puro e
+  testável; `--atores`, `--material`, `--apply`.
+- **`scripts/registrar-vozes.js`** — registra em `scripts/data/biografias-voz-e-reporte.json` a
+  voz autoral que já estava gravada no ator. Foi o que destravou 7 falhas de "citação não é
+  verbatim": os verbetes existiam só com `reporte`, sem `citacao`, e o gate B2 exige a fala.
+
+### Biografias
+
+32 atores ganharam duas vozes em quatro lotes (`lote13` a `lote16`), com fala, reporte de Grunk e
+descrição repetindo a ficha impressa (ND, Defesa, PV, ataque, habilidade). Nenhum travessão nos
+reportes; a assinatura é sempre o nome exato do ator.
+
+**Placar final: conformance 0 falhas (13.216 checagens), 226/226 testes.**

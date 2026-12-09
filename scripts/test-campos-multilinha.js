@@ -109,3 +109,48 @@ test('reparo não troca valor completo por prefixo truncado', () => {
   const lista = diferencas(ator, bloco, { nd: 'ND 6' });
   assert.deepStrictEqual(lista, []);
 });
+
+/**
+ * DB-0203 p.80: a ficha do `Mineiro Meio-Orc` continua no cabeçalho da `Carruagem de Comando
+ * Danificada`. Sem cortar na segunda ficha, o parser lia o tipo do vizinho e batizava o ator
+ * de "Comando Danificada" com a Defesa e os PV da carruagem.
+ */
+const FICHA_COM_VIZINHA = {
+  pagina: 80,
+  nome: 'Mineiro Meio-Orc',
+  tipo_linha: 'Humanoide (meio-orc) Médio',
+  nd: 'ND 2',
+  texto: [
+    'Humanoide (meio-orc) Médio ',
+    'InIcIatIva +2, PercePção +1 (+3 em subterrâneo), ',
+    'visão no escuro',
+    'Defesa 10, fort +2, ref +0, von –1',
+    'Pontos De vIDa 5',
+    'Deslocamento 9m (6q) ',
+    'corPo a corPo Arma +7 (1d6+3, x4).',
+    'For 3, Des 0, Con 2, Int 0, Sab 1, Car 0',
+    'equIPamento Picareta tesouro Nenhum.',
+    'Carruagem de ',
+    'Comando Danificada',
+    'ND 2',
+    'Construto Enorme ',
+    'InIcIatIva +6, PercePção +4, visão no escuro',
+    'Defesa 17, fort +11, ref +7, von +2',
+    'Pontos De vIDa 99'
+  ].join('\n')
+};
+
+test('ficha que continua no cabeçalho da vizinha para no primeiro bloco', () => {
+  const bloco = extrairBloco(textoDoBloco(FICHA_COM_VIZINHA), 80, 2);
+  assert.ok(bloco, 'o bloco do primeiro ator precisa fechar');
+  assert.equal(bloco.nome, 'Mineiro Meio-Orc');
+  assert.equal(bloco.defesa, 10);
+  assert.equal(bloco.pv, 5);
+  assert.equal(bloco.tipo, 'hum');
+});
+
+test('resistência com travessão (Von –1) é lida como número', () => {
+  const bloco = extrairBloco(textoDoBloco(FICHA_COM_VIZINHA), 80, 2);
+  assert.ok(bloco);
+  assert.equal(bloco.defesa, 10);
+});

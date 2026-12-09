@@ -21,17 +21,22 @@
  * motivo — nada é inferido.
  */
 
+// O sinal negativo muda de glifo conforme a diagramação: `-` (hífen), `−` (menos U+2212) e `–`
+// (travessão U+2013, que a Dragon Brasil usa em "Von –1"). Aceitar os três é ler o que está
+// impresso — vale para as resistências da Defesa e para os seis atributos.
+const SINAL = '[+\\-\\u2212\\u2013\\u2014]?';
+const RESISTENCIA = `${SINAL}\\d+`;
 // `For` e `Fort` são a mesma linha de resistência: o Bestiário do Folclore imprime "Defesa 15, For
 // +3, Ref +5, Von +0" e o parser exigia `Fort` — 6 fichas recusadas por causa de uma letra.
-const RE_DEFESA = /Defesa\s+(\d+)\s*[;,]?\s*For(?:t|titude)?\s*([+-]\d+)\s*,\s*Ref\s*([+-]\d+)\s*,\s*Von\s*([+-]\d+)([^\n]*)/i;
+const RE_DEFESA = new RegExp(
+  `Defesa\\s+(\\d+)\\s*[;,]?\\s*For(?:t|titude)?\\s*(${RESISTENCIA})\\s*,\\s*Ref\\s*(${RESISTENCIA})\\s*,\\s*Von\\s*(${RESISTENCIA})([^\\n]*)`,
+  'i'
+);
 const RE_PV = /Pontos de Vida\s+(\d+)/i;
 const RE_PM = /\b(\d+)\s*PM\b/i;
 const RE_ND = /\bND\s+(\d+(?:\/\d+)?)/;
 const RE_INICIATIVA = /Iniciativa\s*([+-]\d+)\s*,\s*Percep[cç][ãa]o\s*([+-]\d+)([^\n]*)/i;
 const RE_DESLOC = /Deslocamento\s+([^\n]+)/i;
-// O sinal negativo muda de glifo conforme a diagramação: `-` (hífen), `−` (menos U+2212) e `–`
-// (travessão U+2013, que a Dragon Brasil usa em "Int –4"). Aceitar os três é ler o que está impresso.
-const SINAL = '[+\\-\\u2212\\u2013\\u2014]?';
 // `Int —` é o valor IMPRESSO de quem não tem o atributo (construto, colosso). Exigir dígito
 // derrubava a linha dos seis atributos: 35 fichas de Ameaças de Arton ficavam "incompletas".
 const VALOR = `(?:${SINAL}\\d+|\\u2014|\\u2013|-)`;
@@ -173,11 +178,36 @@ function campoDeVariasLinhas(texto, rotulo, fecharEmPonto = true) {
 }
 
 /**
+ * Recorte que junta DUAS fichas na mesma janela.
+ *
+ * Em DB-0203 p.80 a ficha do `Mineiro Meio-Orc` continua no cabeçalho da `Carruagem de Comando
+ * Danificada`, e o parser acabava lendo nome e números do vizinho (nasceu um ator "Comando
+ * Danificada" com a Defesa e os PV da carruagem). Aqui o texto é cortado no segundo cabeçalho
+ * de ficha: uma linha de TIPO (`Construto Enorme`) com `Defesa <n>` logo abaixo, depois de já
+ * ter aparecido uma `Defesa`.
+ */
+function cortarNaSegundaFicha(texto) {
+  const linhas = String(texto).split('\n');
+  let viuDefesa = false;
+  for (let i = 0; i < linhas.length; i++) {
+    const linha = linhas[i].trim();
+    if (/^Defesa\s+\d/i.test(linha)) {
+      viuDefesa = true;
+      continue;
+    }
+    if (!viuDefesa || !casarLinhaTipo(linha)) continue;
+    const proximas = linhas.slice(i + 1, i + 8).join('\n');
+    if (/^Defesa\s+\d/im.test(proximas)) return linhas.slice(0, i).join('\n');
+  }
+  return String(texto);
+}
+
+/**
  * Extrai UM bloco de ficha de uma janela de texto.
  * @returns {null|object} null quando falta campo obrigatório.
  */
 function extrairBloco(texto, pagina, ndInformado) {
-  const t = normalizaTexto(juntarHifenizacao(texto));
+  const t = normalizaTexto(juntarHifenizacao(cortarNaSegundaFicha(texto)));
   const defesa = RE_DEFESA.exec(t);
   if (!defesa) return null;
   const pv = RE_PV.exec(t);
@@ -308,4 +338,4 @@ function extrairBlocos(paginas) {
   return { blocos, rejeitadas };
 }
 
-module.exports = { extrairBloco, extrairBlocos, juntarHifenizacao, normalizaTexto };
+module.exports = { extrairBloco, extrairBlocos, juntarHifenizacao, normalizaTexto, cortarNaSegundaFicha };

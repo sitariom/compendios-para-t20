@@ -1,34 +1,24 @@
 {
-  "gerado_em": "2026-12-08T22:54:11.561Z",
-  "aplicado": true,
+  "gerado_em": "2026-12-08T23:25:50.188Z",
+  "aplicado": false,
   "totais": {
     "materiais": 1,
-    "fichas": 11,
-    "aceitas": 8,
-    "criadas": 6
+    "fichas": 4,
+    "aceitas": 3,
+    "criadas": 0
   },
   "materiais": [
     {
-      "material_id": "DB-0220",
-      "pack": "db-0220-ameacas",
-      "fichas": 11,
-      "completas": 8,
-      "aceitas": 8,
-      "criadas": 6,
+      "material_id": "DB-0215",
+      "pack": "db-0215-ameacas",
+      "fichas": 4,
+      "completas": 4,
+      "aceitas": 3,
+      "criadas": 0,
       "rejeitadas": [
         {
-          "pagina": 63,
-          "nome": "Camponês",
-          "motivo": "parser canônico não fechou o bloco"
-        },
-        {
-          "pagina": 69,
-          "nome": "Caçador da Neve",
-          "motivo": "parser canônico não fechou o bloco"
-        },
-        {
-          "pagina": 79,
-          "nome": "Wandinha",
+          "pagina": 95,
+          "nome": "Tormenta 20",
           "motivo": "parser canônico não fechou o bloco"
         }
       ]

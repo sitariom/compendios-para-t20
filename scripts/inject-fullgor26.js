@@ -23,6 +23,28 @@ const {
   buildNpcActor,
   saveToSourcePacks
 } = require('./create-entry');
+const { repararBio } = require('./reparar-bio-atores');
+
+/**
+ * Página impressa de cada NPC no PDF (índice "NPCs & Criaturas", p. 19-21).
+ * O rodapé `Fonte:` da biografia canônica exige publicação e página — e a página vem daqui,
+ * nunca de um chute.
+ */
+const PAGINA_NO_PDF = {
+  'Asmithar Martelo-Mudo': 19,
+  'Xellmaras, a Ladra Acorrentada': 20,
+  'Gangue de Hyninn Deturpada': 20,
+  'Sacerdote de Hyninn Deturpado': 21,
+  'Tigre-de-Hyninn Deturpado': 21,
+  'Aço Selvagem': 21
+};
+
+/** Biografia canônica: assinatura igual ao nome do ator e rodapé `Fonte:` com a página. */
+function biografiaCanonica(actor) {
+  const pagina = PAGINA_NO_PDF[actor.name];
+  const fonte = pagina ? `Fúlgor dos Deuses — Edição 26: Forja da Vingança, p. ${pagina}` : null;
+  return repararBio(actor.biography, { nome: actor.name, fonte });
+}
 
 const PACKS_DIR = path.join(__dirname, '..', 'packs');
 // A edicao 26 vive nos packs hierarquicos desde a reorganizacao por publicacao;
@@ -37,11 +59,15 @@ const PACK_TABELAS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/r
 const PACK_MACROS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-macros';
 const SRC_PACKS_DIR = path.join(__dirname, '..', 'src', 'packs');
 
-const FOLDER_AMEACAS = 'n591wfGB7keSNe7I'; // Pasta "Fullgor dos Deuses" existente
-const FOLDER_ITENS = 'fldItensFolder26';
-const FOLDER_DIARIOS = 'fldDiariosFold26';
-const FOLDER_TABELAS = 'fldTabelasFold26';
-const FOLDER_MACROS = 'fldFolderMacro26';
+// Os packs da edição 26 não têm pasta (0 registros) e nenhum desses IDs existe neles.
+// Apontar para pasta de outro pack deixa cada documento numa pasta fantasma e o `audit` conta
+// cada um como "pasta órfã" (foram 8 erros: 6 atores + 2 itens). O padrão do acervo em pack novo
+// é `folder: null` — o documento fica na raiz do compêndio.
+const FOLDER_AMEACAS = null;
+const FOLDER_ITENS = null;
+const FOLDER_DIARIOS = null;
+const FOLDER_TABELAS = null;
+const FOLDER_MACROS = null;
 
 const statsHeader = {
   coreVersion: '13.351',
@@ -751,6 +777,7 @@ async function injectThreats() {
   });
 
   for (const t of threats) {
+    t.biography = biografiaCanonica(t);
     const built = buildNpcActor({
       id: t.id,
       name: t.name,
@@ -799,18 +826,6 @@ async function injectThreats() {
 // ============================================================================
 async function injectItems() {
   console.log('\n--- Injetando Itens da Edição 26 em Itens_T20 ---');
-  await ensureFolder(PACK_ITENS, {
-    name: 'Fullgor dos Deuses',
-    type: 'Item',
-    folder: null,
-    sorting: 'a',
-    _id: FOLDER_ITENS,
-    description: 'Itens, qualidades antidivinas e materiais especiais da campanha Fúlgor dos Deuses.',
-    sort: 1400000,
-    flags: {},
-    _stats: statsHeader
-  });
-
   // Um item físico (equipamento/arma/consumível/mágia) não pertence ao pack de poderes.
   const PACK_POR_TIPO = {
     equipamento: PACK_EQUIPAMENTOS,
@@ -1270,18 +1285,6 @@ async function injectItems() {
 // ============================================================================
 async function injectJournals() {
   console.log('\n--- Injetando Diários da Edição 26 em Diarios_T20 ---');
-  await ensureFolder(PACK_DIARIOS, {
-    name: 'Fullgor dos Deuses',
-    type: 'JournalEntry',
-    folder: null,
-    sorting: 'a',
-    _id: FOLDER_DIARIOS,
-    description: 'Crônicas, cenas e capítulos da campanha oficial Fúlgor dos Deuses.',
-    sort: 1400000,
-    flags: {},
-    _stats: statsHeader
-  });
-
   const db = new ClassicLevel(path.join(PACKS_DIR, PACK_DIARIOS), { valueEncoding: 'json' });
   await db.open();
 
@@ -1512,18 +1515,6 @@ async function injectJournals() {
 // ============================================================================
 async function injectTables() {
   console.log('\n--- Injetando Tabelas de Rolagem da Edição 26 em Tabelas_T20 ---');
-  await ensureFolder(PACK_TABELAS, {
-    name: 'Fullgor dos Deuses',
-    type: 'RollTable',
-    folder: null,
-    sorting: 'a',
-    _id: FOLDER_TABELAS,
-    description: 'Tabelas de encontros, boatos e qualidades de Fúlgor dos Deuses.',
-    sort: 1400000,
-    flags: {},
-    _stats: statsHeader
-  });
-
   const db = new ClassicLevel(path.join(PACKS_DIR, PACK_TABELAS), { valueEncoding: 'json' });
   await db.open();
 
@@ -1674,18 +1665,6 @@ async function injectTables() {
 // ============================================================================
 async function injectMacros() {
   console.log('\n--- Injetando Macro da Edição 26 em Macros_T20 ---');
-  await ensureFolder(PACK_MACROS, {
-    name: 'Fullgor dos Deuses',
-    type: 'Macro',
-    folder: null,
-    sorting: 'a',
-    _id: FOLDER_MACROS,
-    description: 'Macros de suporte para as mecânicas de Fúlgor dos Deuses.',
-    sort: 1400000,
-    flags: {},
-    _stats: statsHeader
-  });
-
   const db = new ClassicLevel(path.join(PACKS_DIR, PACK_MACROS), { valueEncoding: 'json' });
   await db.open();
 

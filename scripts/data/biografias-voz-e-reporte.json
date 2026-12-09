@@ -1,7 +1,7 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
   "geradoEm": "2026-12-08T21:29:57.220Z",
-  "total": 580,
+  "total": 612,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -739,10 +739,11 @@
     {
       "id": "PbnbEYGrGP7v36Jn",
       "nome": "Lyuba",
-      "pack": "packs/Ameacas_T20",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
       "reporte": "Registro o que apurei num relato manchado de sangue: caçadores levaram presas de mamute das Montanhas Uivantes e deixaram a carcaça ao vento. Os nativos avisaram, ninguém escutou. Depois a tempestade devolveu um mamute mumificado pelo gelo, erguido por cólera e magia necrótica, e a dívida foi cobrada. O couro dele ainda paga bem, para quem tiver coragem.",
       "papel": "reporte",
-      "lastro": "preservado"
+      "lastro": "preservado",
+      "citacao": "*Um urro ressecado, misturado com o som de ossos velhos e couro estalando, ecoa pela geleira.*"
     },
     {
       "id": "PxvxPQFL9HgTHUPR",
@@ -1519,10 +1520,11 @@
     {
       "id": "rr2b1P6Pn8emwI4T",
       "nome": "Beluhga, a Voz de Kallyadranoch",
-      "pack": "packs/Ameacas_T20",
+      "pack": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
       "reporte": "Encontrei o que fizeram da Dragoa-Rainha das Uivantes e não recomendo o passeio. Apuramos que a corrupção tem voz: um avatar animado pelos poderes de Edauros para servir de recipiente à fúria de Kallyadranoch. Ela fala de gelo e de ganância com a mesma boca, e o ar entorta em volta quando se move. Não há abrigo, nem elemento, nem reza que sirva.",
       "papel": "reporte",
-      "lastro": "preservado"
+      "lastro": "preservado",
+      "citacao": "A minha voz carrega o peso das geleiras e a ganância inesgotável das chamas. Ajoelhem-se perante o Deus dos Dragões!"
     },
     {
       "id": "rrkMy9rR6fwPpULi",
@@ -1805,7 +1807,8 @@
       "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
       "reporte": "Apuramos com Rotsheel que Arzak não corre pela taça, corre por uma conta aberta com o segundo lugar. O kum'shrak dele morde fundo e quem é tocado sangra até ficar vazio. Registro que me mantive longe da pista e mais longe ainda daquele hobgoblin.",
       "papel": "reporte",
-      "lastro": "preservado"
+      "lastro": "preservado",
+      "citacao": "*Eu não corro pela taça nem pelos aplausos dos tolos. Corro porque sangue hobgoblin não aceita segundos lugares.*"
     },
     {
       "id": "gq8KCeifPes230AA",
@@ -1831,7 +1834,8 @@
       "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
       "reporte": "O bugbear de Tyrondir não é rápido, é insistente. Rotsheel me avisou que ele nada, escava e ainda arremessa azagaia como quem derruba cerca. Apurei que a fama é justa, ele não desvia de ninguém, passa por cima. Registro que, na Corrida Brutal, o bruto é uma muralha que corre.",
       "papel": "reporte",
-      "lastro": "preservado"
+      "lastro": "preservado",
+      "citacao": "*Acham que podem me acompanhar nas curvas? Eu escavo a rocha e quebro a carcaça de vocês com as mãos limpas!*"
     },
     {
       "id": "gq8KGineOni230AA",
@@ -1866,7 +1870,8 @@
       "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
       "reporte": "Apurei que a Crônica dos Sislach não exagera, eles são os arquitetos originais do Reino dos Pesadelos e até os lordes de Aslothia gelam diante deles. O mestre alquimista Judara trata a criatura como prêmio máximo de qualquer arcanista e fala da centelha onírica com brilho nos olhos. Registro que não cheguei perto e já tenho título para a matéria.",
       "papel": "reporte",
-      "lastro": "preservado"
+      "lastro": "preservado",
+      "citacao": "Sua carne é ilusão viva, mas suas garras e caudas esmagam como aço de cerco. Extrair sua centelha onírica é o prêmio máximo para qualquer arcanista de Arton."
     },
     {
       "id": "gq8KNocnMur230AA",
@@ -1892,7 +1897,8 @@
       "pack": "packs/revistas/dragao-brasil/edicao-230/db-0230-ameacas",
       "reporte": "Rotsheel me contou dos fanáticos de Ragnar que vivem nas ruínas de Tyrondir, de manto esfarrapado e foice enlameada de lodo negro. Eles espalham poças mortíferas na reta final e lutam como quem não teme a morte, porque de fato não teme. Registro que não são soldados, são promessas de sangue esperando a curva seguinte.",
       "papel": "reporte",
-      "lastro": "preservado"
+      "lastro": "preservado",
+      "citacao": "*Ragnar caiu, mas a sede de massacre nunca abandonou nossos corações. Cada gota de sangue derramada nas ruínas de Tyrondir nos aproxima do retorno do Deus da Morte!*"
     },
     {
       "id": "gq8KSargOni230AA",
@@ -1981,7 +1987,8 @@
       "pack": "packs/revistas/dragao-brasil/edicao-231/db-0231-ameacas",
       "reporte": "Encontrei o mestre de cerimônias do Circo Sombria sob luz de archote: traje de corte macabro, chicote cruel na mão e um sorriso de quem já contou as oferendas. Selina, a Adivinha, me avisou que o estalo daquele chicote ergue os mortos do picadeiro, então mantive distância respeitável. Registro também que, encurralado, ele escorre pelas sombras sem se despedir.",
       "papel": "reporte",
-      "lastro": "preservado"
+      "lastro": "preservado",
+      "citacao": "*Ora, ora, ora. Temos um espetáculo diferente nesta bela noite! Além de um banquete de oferendas para minha Senhora, recebemos novos membros!*"
     },
     {
       "id": "gq8231RessecLidA",
@@ -4871,6 +4878,230 @@
       "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
       "citacao": "Aparência apaixonante é um verbo, meu caro. Eu a exerço.",
       "reporte": "Quatrocentos pontos de vida, Defesa 42, evasão aprimorada e 2d10 de trevas em cada ataque. O problema começa antes do primeiro golpe: Aparência Apaixonante exige Vontade CD 36 da primeira criatura inteligente que a atacar em cada cena, e quem falha perde a ação e fica enfeitiçada. Ou seja, o grupo pode perder o turno de abertura inteiro, de graça, por educação. Contra a condessa, ataque de longe e em silêncio."
+    },
+    {
+      "id": "S3UvifT3Pbwsuh8d",
+      "nome": "Bando de Camponeses",
+      "pack": "packs/revistas/dragao-brasil/edicao-175/db-0175-ameacas",
+      "citacao": "Pega a clava, Juca! Se essa coisa chegar na plantação, a gente não come no inverno, e aí a forca deles é o menor dos nossos problemas!",
+      "reporte": "O bando é gente de verdade: camponês com clava de madeira, ND 1, Defesa 10 e 15 pontos de vida, o que significa que um único golpe bem colocado dispersa o grupo. O perigo nunca está na ficha, está no número. Eles atacam em massa, ocupam terreno e fecham a linha de fuga, então controlar área vale mais que causar dano. Registro que vi um grupo desses derrubar um mercenário bem equipado só por não deixarem ele respirar."
+    },
+    {
+      "id": "DsB59ZAe3SCvhCG1",
+      "nome": "Varu Amaldiçoada",
+      "pack": "packs/revistas/dragao-brasil/edicao-180/db-0180-ameacas",
+      "citacao": "Ele me tirou do templo, me vestiu de seda e me chamou de noiva. Vinte anos depois eu ainda uso o véu, mas agora ele não esconde mais nada.",
+      "reporte": "A maldição não é castigo divino, é contrato antigo: Varu Amaldiçoada é humanoide Médio de ND 7, Defesa 31 e 280 pontos de vida, e luta com duas espadas curtas em +19 (2d6+5). Ela se move pouco, 6m por rodada, e enxerga no escuro, o que faz dela uma sentinela paciente dentro de qualquer cripta ou santuário. Aviso ao aventureiro de plantão: não é a força dela que mata, é a constância. Ela está ali há mais tempo que o tesouro que você veio buscar."
+    },
+    {
+      "id": "R7k0RnBhhusbjPxv",
+      "nome": "Sanguinárias",
+      "pack": "packs/revistas/dragao-brasil/edicao-180/db-0180-ameacas",
+      "citacao": "O machado era do meu irmão. Depois da noite da torre, ele não precisou mais dele, e eu não precisei mais dele também.",
+      "reporte": "Gigantes de tamanho Grande, ND 7, Defesa 27 e 280 pontos de vida, as Sanguinárias carregam machado de guerra aumentado em +26 e arremessam azagaia aumentada em +17 (1d8+30) a distância, com 9m de deslocamento e escalada de 6m. O nome não é poético: onde elas passam, o chão fica da cor do trabalho. Trate como artilharia de cerco com pernas, e não como força de vanguarda."
+    },
+    {
+      "id": "FLeIg3i5F2zmo0zx",
+      "nome": "Destruidor Vulcânico",
+      "pack": "packs/livros/db-0181/db-0181-ameacas",
+      "citacao": "MÁQUINA. NÃO CANSA. NÃO NEGOCIA. NÃO DEIXA.",
+      "reporte": "Construto Grande de ND 4, Defesa 21 e 105 pontos de vida, com dois pistões pressurizados em +14 (1d10+5 impacto) e velocidade de 6m por rodada. É lento, é previsível e é exatamente por isso que assusta: não existe moral para quebrar nem medo para explorar. A oficina que o construiu não mandou um soldado, mandou uma prensa com pernas. Contra ele, terreno difícil vale mais que qualquer magia de dano."
+    },
+    {
+      "id": "o3vXSEQb0YryD738",
+      "nome": "Cayden Amaldiçoado",
+      "pack": "packs/livros/db-0181/db-0181-ameacas",
+      "citacao": "Eu corri até o fim do mundo e o mundo correu comigo. Agora a flecha sai do meu próprio osso, e ela nunca erra duas vezes.",
+      "reporte": "Cayden Amaldiçoado é humanoide Médio de ND 7, Defesa 30 e 280 pontos de vida, com 12m de deslocamento e visão no escuro. Chute +20 (1d8+13 impacto) ou espada no corpo a corpo, e duas flechas ósseas +20 (2d8+8 perfuração) à distância. A maldição mexeu no esqueleto dele: as flechas são o próprio corpo. Registro que persegui-lo é pior do que enfrentá-lo, porque ele não para."
+    },
+    {
+      "id": "hUV6dSR5R3qAlcvU",
+      "nome": "Dona Jaci",
+      "pack": "packs/revistas/dragao-brasil/edicao-182/db-0182-ameacas",
+      "citacao": "Senta aí, meu filho. Come um pedaço de bolo e me conta direito essa história de assombração, que a cozinha escuta melhor que o padre.",
+      "reporte": "Dona Jaci é humanoide Médio de ND 6, Defesa 28 e 240 pontos de vida, e o número de pontos de vida não é enfeite: ela aguenta coisa que mataria um soldado. Não há ataque impresso na ficha, então não é uma criatura de linha de frente; é um NPC de peso político e sobrenatural, do tipo que resolve uma aventura com uma conversa e uma panela. Aviso: subestimá-la é o erro mais barato que um grupo pode cometer."
+    },
+    {
+      "id": "WbshSywKbOyT2abP",
+      "nome": "Javaporco Gigante",
+      "pack": "packs/revistas/dragao-brasil/edicao-183/db-0183-ameacas",
+      "citacao": "GRRRRUMPH!",
+      "reporte": "Animal Grande de ND 1, Defesa 16 e 32 pontos de vida, com Mordida +8 (1d8+8), faro e visão na penumbra, correndo 12m por rodada. Parece pouco e não é: o ataque tem +8 de dano fixo, então qualquer personagem de nível baixo sente. Ele não persegue por maldade, persegue porque a matilha manda. Cuidado com a carga: o problema do javaporco é que ele vem em grupo e em linha reta."
+    },
+    {
+      "id": "fHDEJ4r1Er7s198k",
+      "nome": "Dracnídea",
+      "pack": "packs/revistas/dragao-brasil/edicao-183/db-0183-ameacas",
+      "citacao": "Ele chamava aquilo de jardim. As flores eram enormes, tinham dentes e respondiam pelo nome. Eu só queria saber se o cheiro era de mel ou de sangue.",
+      "reporte": "Dracnídea é monstro Grande de ND 2, Defesa 19 e 70 pontos de vida, com Mordida +12 (1d8+6), visão no escuro, 12m de deslocamento e escalada de 12m. Escalar é o detalhe que mata: ela ataca de cima, de parede, de teto de estufa, e o grupo que olha só para o chão perde a rodada. Já vi uma dessas atravessar um jardim suspenso sem tocar o chão."
+    },
+    {
+      "id": "xwSoDvpRvWlk5ar6",
+      "nome": "Mithanar",
+      "pack": "packs/revistas/dragao-brasil/edicao-183/db-0183-ameacas",
+      "citacao": "A lâmina não corta porque é afiada. Corta porque eu esperei trezentos anos para usá-la.",
+      "reporte": "Mithanar é elfo de tamanho Médio, ND 8, Defesa 24 e 320 pontos de vida, com visão no escuro e 12m de deslocamento. A Espada Gélida +26 (2d10+7 mais 1d6+2 de frio) é o ataque que define o combate: quem fica na linha dela perde vida em duas frentes por rodada. Registro que ele não corre, caminha. Nunca vi alguém com tanta pressa gastar tão pouco passo."
+    },
+    {
+      "id": "jDkMtDRwHeJGvOV6",
+      "nome": "Vórtice de Mana",
+      "pack": "packs/revistas/dragao-brasil/edicao-184/db-0184-ameacas",
+      "citacao": "Não há dentro nem fora. Há apenas o que sobra quando a magia esquece de parar.",
+      "reporte": "Espírito Grande de ND 14, Defesa 45 e 690 pontos de vida, o Vórtice de Mana flutua a 12m por rodada e ataca com Chicotada de mana três vezes em +39 (3d12+30 essência). Não há corpo para acertar: é uma fenda viva, e o dano de essência ignora boa parte das defesas físicas do grupo. Logística primeiro: se a luta durar, o grupo perde. Ele não cansa, não precisa acertar sempre, e três chicotadas por rodada encontram qualquer buraco."
+    },
+    {
+      "id": "1kEDiMO1NlfOM7uj",
+      "nome": "Galadriel",
+      "pack": "packs/revistas/dragao-brasil/edicao-185/db-0185-ameacas",
+      "citacao": "Eu vi o mundo antes dos homens darem nome a ele. Vocês ainda acham que uma espada resolve alguma coisa?",
+      "reporte": "Galadriel é elfa de tamanho Médio, ND 15, Defesa 54 e 650 pontos de vida, com visão na penumbra e 12m de deslocamento. A Espada longa x3 +42 (3d6+25, 17) é o número mais alto que já registrei num corpo humanoide: três ataques, margem de ameaça 17 e vinte e cinco de dano fixo. Não existe formação que aguente três rodadas disso. Se o grupo encontrar essa ficha do outro lado da mesa, a conversa é a única arma que resta."
+    },
+    {
+      "id": "JFVlbjZPSpNPQIEs",
+      "nome": "Decúria de Legionários Inexperientes",
+      "pack": "packs/revistas/dragao-brasil/edicao-187/db-0187-ameacas",
+      "citacao": "Formação! FORMAAÇÃO! ...alguém viu onde eu deixei a azagaia?",
+      "reporte": "Decúria de Legionários Inexperientes é um grupo humanoide de minotauros, tamanho Grande, ND 4, Defesa 13 e 40 pontos de vida. O detalhe é que os 40 pontos são do conjunto: Chifres +19 (2d6+6) e lança +19 (2d6+6) no corpo a corpo, azagaia +17 (2d8) à distância, e faro para não perder o grupo de vista. Inexperientes sim, inofensivos não: dez ataques por rodada somam mais que qualquer herói de nível baixo aguenta."
+    },
+    {
+      "id": "MJkHm5q2frHdahw9",
+      "nome": "Rei dos Ratos",
+      "pack": "packs/livros/db-0197/db-0197-ameacas",
+      "citacao": "Todo esgoto tem um trono. Todo trono tem um rei. E todo rei tem fome.",
+      "reporte": "O Rei dos Ratos é humanoide Médio, ND 5, Defesa 22 e 140 pontos de vida, com faro, visão na penumbra e 9m de deslocamento. Luta com Mordida +15 (1d6+5) e florete +15 (1d6+5, 18), dois ataques por rodada com margem de ameaça decente. O que a ficha não mostra é o resto do reino: onde ele está, há ratos. A luta nunca é contra um, é contra o esgoto inteiro."
+    },
+    {
+      "id": "enbIrWWRiiY290xQ",
+      "nome": "Recruta do Clã do Lótus",
+      "pack": "packs/revistas/dragao-brasil/edicao-199/db-0199-ameacas",
+      "citacao": "O mestre disse que eu ainda não posso usar a pistola. O mestre não está aqui hoje.",
+      "reporte": "Recruta do Clã do Lótus é humano de tamanho Médio, ND 1/2, Defesa 13 e 6 pontos de vida, o menor número da minha lista. No corpo a corpo, clava +7 (1d6+1); à distância, pistola +9 (2d6, 19/x3), e é aí que a ficha engana: seis pontos de vida não impedem um tiro de 2d6 com ameaça em 19. Enxerga no escuro e anda 9m. Um recruta é nada; um corredor com cinco deles é um pelotão de fuzilamento."
+    },
+    {
+      "id": "DAlymfTacm6ZKNwr",
+      "nome": "Bando de Boguns",
+      "pack": "packs/livros/db-0203/db-0203-ameacas",
+      "citacao": "Sssh... o mato tá olhando pra gente.",
+      "reporte": "Construto Médio de ND 2, Defesa 20 e 13 pontos de vida, o Bando de Boguns é vegetação animada que bate com Galho +11 (1d3+2 impacto) e cospe veneno. A Defesa 20 é o número que importa: para uma criatura de ND 2, é uma muralha, e o grupo de nível baixo vai passar rodadas errando. Natureza vegetal, visão no escuro e 6m de deslocamento. Não persegue: espera você entrar no mato."
+    },
+    {
+      "id": "rFJnifG6KO7ubZK3",
+      "nome": "Mineiro Meio-Orc",
+      "pack": "packs/livros/db-0203/db-0203-ameacas",
+      "citacao": "A galeria é minha, a picareta é minha e o veio é meu. Desce quem quer, volta quem consegue.",
+      "reporte": "Mineiro Meio-Orc é humanoide de tamanho Médio, ND 2, Defesa 10 e 5 pontos de vida, com visão no escuro e +3 em Percepção no subterrâneo. O ataque é Arma +7 (1d6+3, x4) e o tesouro é nenhum, porque o que ele guarda não cabe no bolso. A ficha é de plebeu armado, e é exatamente esse o ponto: um túnel com vinte mineiros é um problema que nenhum grupo resolve com uma espada."
+    },
+    {
+      "id": "7aFELB6W6m7BMHOi",
+      "nome": "Pakk",
+      "pack": "packs/revistas/dragao-brasil/edicao-204/db-0204-ameacas",
+      "citacao": "*Um estalo de pedra, como dentes batendo, e um sopro de ar quente que não vem de boca nenhuma.*",
+      "reporte": "Pakk é espírito elemental de tamanho Minúsculo, ND 1, Defesa 15 e 9 pontos de vida, e voa 12m por rodada. A ficha é feita de negações: imune a acertos críticos, atordoado, cansaço, efeitos de metabolismo, fogo e paralisia, e vulnerável a frio. Ou seja, o grupo que trouxe espada, fogo e sono trouxe nada. Registro que a criatura menor da página foi a que mais fez o bando suar."
+    },
+    {
+      "id": "5YH0CfAtB8qo31Yb",
+      "nome": "NAHOBINO",
+      "pack": "packs/revistas/dragao-brasil/edicao-205/db-0205-ameacas",
+      "citacao": "Eu já morri uma vez para salvar este mundo. Não me peça para fazer cerimônia na segunda.",
+      "reporte": "Nahobino é espírito de tamanho Médio, ND 8, Defesa 34 e 60 pontos de vida, com visão no escuro, 12m de deslocamento e tesouro padrão. Luta com Duas lâminas de essência +29 e a discrepância da ficha é o ponto: Defesa 34 com 60 pontos de vida significa que ele evita muito e aguenta pouco. Acertar é o problema; quando acerta, ele cai. Registro que o Protocolo dele não é conversa de taverna."
+    },
+    {
+      "id": "ZAIglZ77N5cCfVW0",
+      "nome": "LEANAN SIDHE",
+      "pack": "packs/revistas/dragao-brasil/edicao-205/db-0205-ameacas",
+      "citacao": "Fica mais um pouco. Eu ainda não terminei de te contar como era o mundo antes de você chegar.",
+      "reporte": "Leanan Sidhe é espírito de tamanho Médio, ND 7, Defesa 29 e 196 pontos de vida, com visão no escuro e 9m de deslocamento. A ficha impressa não fecha um ataque limpo no recorte que tenho, e eu não vou inventar número: o que se sabe é o padrão da criatura, encanto, inspiração e dependência. Ela não vence a luta, vence a semana. Registro que o grupo sai do encontro achando que ganhou."
+    },
+    {
+      "id": "gZRaUtN9Rq9Kt3ZP",
+      "nome": "YOKO HIROMINE",
+      "pack": "packs/revistas/dragao-brasil/edicao-205/db-0205-ameacas",
+      "citacao": "A fé é uma arma de dois fios. Eu escolhi o lado que corta mais fundo.",
+      "reporte": "Yoko Hiromine é espírito de tamanho Médio, ND 9, Defesa 35 e 300 pontos de vida, com visão no escuro e 15m de deslocamento. O ataque é Golpes x4 +28 (2d8+13), quatro por rodada, e é isso que define o encontro: não existe turno em que ela não machuque. Registro que a velocidade é a defesa dela e a ruína do grupo, porque ninguém consegue se reposicionar contra 15m por rodada."
+    },
+    {
+      "id": "sBwlJHN5kvlm5Vwt",
+      "nome": "LILITH",
+      "pack": "packs/revistas/dragao-brasil/edicao-205/db-0205-ameacas",
+      "citacao": "Vocês construíram templos para me esquecer. Eu só precisei esperar que o teto caísse.",
+      "reporte": "Lilith é espírito de tamanho Médio, ND 13, Defesa 40 e 455 pontos de vida, com Garras x2 +35 (1d6+23) e deslocamento de 9m em terra e 15m em voo. O dano fixo de vinte e três em cada garra é a assinatura: não é uma criatura de sorte, é uma criatura de soma. Registro que os 455 pontos de vida são só metade da notícia, porque ela escolhe a rodada em que o combate começa."
+    },
+    {
+      "id": "65gSOxZaAWs8dDId",
+      "nome": "Soldado Devotado",
+      "pack": "packs/revistas/dragao-brasil/edicao-206/db-0206-ameacas",
+      "citacao": "Eu não jurei para o capitão. Jurei para a deusa. O capitão que reclame com ela.",
+      "reporte": "Soldado Devotado é humano de tamanho Médio, ND 1, Defesa 15 e 9 pontos de vida, com Espada longa +11 (1d8+12, 19) e 6m de deslocamento. O detalhe despercebido é o dano fixo de doze: um soldado de ND 1 que acerta causa o mesmo estrago que muita criatura de ND 4. Tesouro metade, disciplina inteira. Registro que a fé deles não é enfeite de ficha, é o motivo de não fugirem."
+    },
+    {
+      "id": "c1Hrm9LM4itdOvli",
+      "nome": "Lobo Ocular",
+      "pack": "packs/revistas/dragao-brasil/edicao-212/db-0212-ameacas",
+      "citacao": "*Um rosnado curto, e o ar ao redor do focinho parece ondular como água.*",
+      "reporte": "Lobo Ocular é monstro de tamanho Médio, ND 1, Defesa 14 e 14 pontos de vida, com faro, visão na penumbra e 15m de deslocamento. A Mordida +7 (1d6+5) vem com a manobra Derrubar de brinde, e essa é a ficha inteira: ele não precisa matar, precisa derrubar. Um grupo no chão perde ação, perde posição e perde a rodada que precisava. Lacaio de ND 1 que custa caro."
+    },
+    {
+      "id": "jCQnJxiNH3vlc2hz",
+      "nome": "Yasuke, o Samurai",
+      "pack": "packs/revistas/dragao-brasil/edicao-213/db-0213-ameacas",
+      "citacao": "Eu nunca recusei um pedido de ajuda de um inocente. É por isso que esta lâmina está no meu lado, e não na sua.",
+      "reporte": "Yasuke é humano de tamanho Médio, ND 12, Defesa 43 e 620 pontos de vida, com visão no escuro e Katana x2 +36 (2d10+60, 17) ou Tetsubo x2 +38 (4d6+64, x2). O dano fixo de sessenta em cada golpe é a coisa mais absurda que já anotei numa ficha de humanoide. Código do Samurai, Derrubar Aprimorado e Iaijutsu completam o pacote. A luta dura o tempo que o código dele permitir."
+    },
+    {
+      "id": "QlRtu3g5a08bhEEl",
+      "nome": "Falcão Fatídico",
+      "pack": "packs/revistas/dragao-brasil/edicao-214/db-0214-ameacas",
+      "citacao": "*Um grito agudo que parece partir o céu em dois, e o bater de asas que vem de todos os lados ao mesmo tempo.*",
+      "reporte": "Falcão Fatídico é monstro de tamanho Médio, ND 3, Defesa 20 e 72 pontos de vida, com Mordida +12 (1d8+6) e garras +12 (1d6+6), visão no escuro, 3m no chão e 18m de voo. Os 18m são a ficha: ele escolhe a altura, escolhe o ângulo e escolhe quando desce. Tesouro do encontro, porque o que ele carrega não é dele. Registro que atirar para cima é mais difícil do que parece."
+    },
+    {
+      "id": "vWYbJaGdR22PAGFH",
+      "nome": "Mulher-Aranha Jovem",
+      "pack": "packs/revistas/dragao-brasil/edicao-214/db-0214-ameacas",
+      "citacao": "Não pisa na teia. Ela ainda está aprendendo a segurar as coisas.",
+      "reporte": "Mulher-Aranha Jovem é espírito de tamanho Grande, ND 2, Defesa 17 e 49 pontos de vida, com Duas garras +10 (1d6+5), visão no escuro, 12m de deslocamento e 12m de escalada. Jovem no nome e Grande na ficha: o tamanho já dá alcance e o dano já mata plebeu. Registro que o perigo não é o teto onde ela fica, é o chão onde a teia já está posta."
+    },
+    {
+      "id": "3GUmCcvhi274PVTz",
+      "nome": "Edmond Gillern",
+      "pack": "packs/revistas/dragao-brasil/edicao-215/db-0215-ameacas",
+      "citacao": "Meu nome é Edmond Gillern, e eu não vou embora desta casa. Nem morto. Principalmente morto.",
+      "reporte": "Edmond Gillern é humano de tamanho Médio, ND 1, Defesa 16 e 35 pontos de vida, com 9m de deslocamento. A ficha é curta e a Defesa é o que salta: 16 num ND 1 significa que ele não é um aldeão, é alguém que ainda sabe se proteger. Não há ataque listado no recorte, e eu não invento. O peso dele na história não está nos números, está no nome que ele repete."
+    },
+    {
+      "id": "3hVIpgF368ZXdM0r",
+      "nome": "Suplicante",
+      "pack": "packs/revistas/dragao-brasil/edicao-215/db-0215-ameacas",
+      "citacao": "Por favor. Só mais uma oração. Ela sempre responde até o fim da terceira.",
+      "reporte": "Suplicante é humano de tamanho Médio, ND 2, Defesa 10 e 3 pontos de vida, com imunidade a medo e 9m de deslocamento. Três pontos de vida é o menor número que já anotei, e ainda assim a criatura aparece em cenários de horror com papel importante. Não há ataque no recorte, e isso combina com a proposta: ele não é obstáculo de combate, é presságio. Registro que o grupo vai tentar salvá-lo, e é aí que o problema começa."
+    },
+    {
+      "id": "RkKVh43vSq67dkts",
+      "nome": "Sarriel de Marah",
+      "pack": "packs/revistas/dragao-brasil/edicao-215/db-0215-ameacas",
+      "citacao": "Eu não fui enviado para te perdoar. Fui enviado para ver se você merece ser perdoado.",
+      "reporte": "Sarriel de Marah é espírito aggelus de tamanho Médio, ND 2, Defesa 15 e 49 pontos de vida, com visão no escuro e 9m de deslocamento. A habilidade impressa é <em>Amor Encarnado</em>: em testes de perícia baseados em Carisma, Sarriel rola dois dados e usa o melhor. Não há ataque listado no recorte, e para um aggelus isso faz sentido. Registro que a ficha social dele é mais perigosa que a marcial."
+    },
+    {
+      "id": "yqDO2fbL79g3slch",
+      "nome": "Predador Caçador",
+      "pack": "packs/revistas/dragao-brasil/edicao-221/db-0221-ameacas",
+      "citacao": "*O som não vem de uma boca. Vem da armadura, das paredes, e de dentro da sua própria cabeça.*",
+      "reporte": "Predador Caçador é monstro de tamanho Médio, ND 9, Defesa 34 e 360 pontos de vida, com percepção às cegas e 12m de deslocamento. Ataque com Lança +27 (2d10+15) e garra-retrátil x2 +27 (2d8+15, 19): três golpes por rodada, todos com quinze fixos. Percepção às cegas é o detalhe cruel, porque escuridão, invisibilidade e fumaça deixam de funcionar. Ele caça, o grupo só tenta sobreviver à caçada."
+    },
+    {
+      "id": "WvqkOVauZarItCYM",
+      "nome": "Animal Colossal",
+      "pack": "packs/revistas/dragao-brasil/edicao-222/db-0222-ameacas",
+      "citacao": "*O chão treme antes do som. O som chega depois, e é pior.*",
+      "reporte": "Animal Colossal é uma criatura de tamanho Colossal, ND 11, Defesa 41 e 600 pontos de vida, com faro, visão na penumbra, 12m de deslocamento e escalada de 12m. Mordida +34 (4d10+35, 19/x3) é o ataque, e o multiplicador x3 transforma um crítico em fim de combate. Não há estratégia elegante contra tonelagem: há distância, terreno e cobertura. Registro que a ficha não é uma luta, é um desastre natural com iniciativa."
+    },
+    {
+      "id": "S9Iia3ix6GUCIjv1",
+      "nome": "Terrier",
+      "pack": "packs/revistas/dragao-brasil/edicao-223/db-0223-ameacas",
+      "citacao": "*Um som de pedra rolando dentro de uma garganta, seguido de um latido que não tem nada de cão.*",
+      "reporte": "Terrier é espírito elemental de tamanho Pequeno, ND 1, Defesa 16 e 35 pontos de vida, com visão no escuro e 6m de deslocamento. Pancada +9 (2d6+8) é o ataque, e os trinta e cinco pontos de vida são muitos para um ND 1: o bicho aguenta mais que o soldado que o enfrenta. Registro que ele não persegue. Ele fica. É essa a diferença entre um cão e uma pedra que morde."
     }
   ]
 }

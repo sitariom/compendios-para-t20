@@ -1,8 +1,8 @@
 # Onda de atores — ficha do PDF → ator canônico
 
-Materiais: **1** · fichas recortadas: **11** · aceitas pelo parser: **8** · criadas: **6**
+Materiais: **1** · fichas recortadas: **4** · aceitas pelo parser: **3** (dry-run)
 
 | material | fichas | aceitas | criadas |
 | --- | ---: | ---: | ---: |
-| `DB-0220` | 11 | 8 | 6 |
+| `DB-0215` | 4 | 3 | 0 |
 
