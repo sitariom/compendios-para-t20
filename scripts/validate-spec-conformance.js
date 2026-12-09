@@ -18,6 +18,7 @@
  */
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
 const { isCanonicalSpell, findSpell } = require('./spell-library');
@@ -53,6 +54,7 @@ function norm(value) {
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[\u2013\u2212]/g, '-')
     .replace(/[*]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -77,6 +79,28 @@ function materialIdFromPackName(packPath) {
   if (db) return `DB-${db[1].padStart(4, '0')}`;
   const rt = base.match(/^rt20-(\d{2,3})-/i);
   if (rt) return `RT20-${rt[1].padStart(3, '0')}`;
+  if (/^pub-/i.test(base)) {
+    const slug = base.replace(/-(ameacas|itens|poderes|magias|diarios|tabelas|macros)$/i, '').toLowerCase();
+    const PUB_ALIASES = {
+      'pub-ameacas-art': 'PUB-AMEACAS-DE-ARTON',
+      'pub-best-art': 'PUB-BESTIARIO-DE-ARTON',
+      'pub-cor-rubi': 'PUB-CORACAO-DE-RUBI',
+      'pub-deuses-art': 'PUB-DEUSES-DE-ARTON',
+      'pub-duelo-drag': 'PUB-DUELO-DE-DRAGOES',
+      'pub-fdt-arco1': 'PUB-FIM-DOS-TEMPOS-1',
+      'pub-fdt-arco2': 'PUB-FIM-DOS-TEMPOS-2',
+      'pub-folclore': 'PUB-BESTIARIO-FOLCLORE',
+      'pub-fullgor': 'PUB-FULLGOR-DOS-DEUSES',
+      'pub-gha-buscas': 'PUB-GHANOR-LIVRO-DAS-BUSCAS',
+      'pub-guerra-art': 'PUB-GUERRA-ARTONIANA',
+      'pub-guia-npcs': 'PUB-GUIA-DE-NPCS',
+      'pub-lib-valk': 'PUB-A-LIBERTACAO-DE-VALKARIA',
+      'pub-livro-base': 'PUB-LIVRO-BASICO',
+      'pub-so-av': 'PUB-SO-AVENTURAS-T20',
+      'pub-vis-vectora': 'PUB-UMA-VISITA-A-VECTORA'
+    };
+    return PUB_ALIASES[slug] || `PUB-${slug.replace(/^pub-/, '').toUpperCase()}`;
+  }
   return null;
 }
 
@@ -121,21 +145,27 @@ async function validateActorPack(pack, extraction) {
 }
 
 async function readPack(packDir) {
-  const db = new ClassicLevel(packDir, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
-  await db.open();
-  const docs = [];
-  for await (const [key, value] of db.iterator()) {
-    if (key.startsWith('!folders')) continue;
-    let doc;
-    try {
-      doc = JSON.parse(value);
-    } catch {
-      continue;
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 't20-spec-'));
+  try {
+    fs.cpSync(packDir, tmpDir, { recursive: true });
+    const db = new ClassicLevel(tmpDir, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
+    await db.open();
+    const docs = [];
+    for await (const [key, value] of db.iterator()) {
+      if (key.startsWith('!folders')) continue;
+      let doc;
+      try {
+        doc = JSON.parse(value);
+      } catch {
+        continue;
+      }
+      docs.push({ key, doc });
     }
-    docs.push({ key, doc });
+    await db.close();
+    return docs;
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
   }
-  await db.close();
-  return docs;
 }
 
 /* ------------------------------------------------------------------ *
@@ -446,12 +476,18 @@ function findStatblock(extraction, actorName) {
     const text = norm(String(page.texto || '')).replace(/\s+/g, ' ');
     let idx = text.indexOf(target);
     while (idx >= 0) {
+      const before = text.slice(Math.max(0, idx - 12), idx);
+      if (/\b(?:de|do|da|dos|das)\s+$/.test(before)) {
+        idx = text.indexOf(target, idx + 1);
+        continue;
+      }
       const seg = text.slice(idx, idx + 1500);
-      const head = text.slice(idx, idx + 60);
-      const hasNd = /nd\s*\d/.test(head);
+      const after = seg.slice(target.length).trim();
+      const isHeader = /^(?:nd\s*[\d/]+|(?:monstro|humanoide|animal|construto|morto-vivo|espirito|aberr\s*acao|aberracao|vegetal)\b)/.test(after);
+      const hasNd = /nd\s*\d/.test(seg.slice(0, 350));
       const hasDef = /defesa\s+\d+/.test(seg);
       const hasType = typeLine.test(seg.slice(0, 320));
-      if (hasNd && hasDef && hasType) {
+      if (isHeader && hasNd && hasDef && hasType) {
         candidates.push({ page: page.pagina, text: seg, score: (hasType ? 2 : 0) + (idx === 0 ? 1 : 0) });
       }
       idx = text.indexOf(target, idx + 1);
@@ -657,6 +693,31 @@ async function main() {
         `   Sem extração (verbatim não verificado, contabilizado como pendência): ${[...semExtracao].sort().join(', ')}`
       );
     }
+  }
+
+  // Gate A sobre packs `Item` não-legado fora de `packs/publicacoes/` (revistas + livros).
+  const modFile = path.join(ROOT_DIR, 'module.json');
+  const modJson = fs.existsSync(modFile) ? JSON.parse(fs.readFileSync(modFile, 'utf8')) : { packs: [] };
+  const extraItemPacks = (modJson.packs || []).filter(
+    (p) => p && p.type === 'Item' && typeof p.path === 'string' &&
+      !p.path.startsWith('packs/publicacoes/') && !p.path.startsWith('packs/legado/') && p.path !== 'packs/Itens_T20'
+  );
+  if (extraItemPacks.length && !wantedMaterial) {
+    let extraItems = 0;
+    const beforeGateA = { checks, errors };
+    for (const ip of extraItemPacks) {
+      const ipDir = path.join(ROOT_DIR, ip.path);
+      if (!fs.existsSync(path.join(ipDir, 'CURRENT'))) continue;
+      const matId = materialIdFromPackName(ip.path) || path.basename(ip.path).toUpperCase();
+      const docs = await readPack(ipDir);
+      for (const { doc } of docs) {
+        if (doc && doc.type) {
+          checkItemClassification(matId, path.basename(ip.path), doc);
+          extraItems++;
+        }
+      }
+    }
+    console.log(`   Gate A (Itens fora de packs/publicacoes): ${extraItemPacks.length} packs, ${extraItems} itens — ${checks - beforeGateA.checks} checagens, ${errors - beforeGateA.errors} erros`);
   }
 
   const argJson = process.argv.indexOf('--json');

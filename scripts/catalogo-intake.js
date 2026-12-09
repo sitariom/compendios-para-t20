@@ -620,7 +620,6 @@ function main() {
 
   if (opts.audit) {
     const ok = auditar(catalogo, opts);
-    saveCatalogo(catalogo);
     process.exit(ok ? 0 : 1);
   }
 

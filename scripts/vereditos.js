@@ -286,11 +286,13 @@ async function main() {
   const linhas = calcularVereditos(Object.values(catalogo.materiais), materiaisDir, triagem, varredura, varreduraItens);
   const resumo = resumir(linhas);
 
-  fs.writeFileSync(
-    path.join(ROOT, 'catalogo/vereditos.json'),
-    JSON.stringify({ gerado_em: new Date().toISOString(), resumo, materiais: linhas }, null, 1) + '\n'
-  );
-  fs.writeFileSync(path.join(ROOT, 'catalogo/vereditos.md'), markdown(resumo, linhas, triagem));
+  if (!process.argv.includes('--check')) {
+    fs.writeFileSync(
+      path.join(ROOT, 'catalogo/vereditos.json'),
+      JSON.stringify({ gerado_em: new Date().toISOString(), resumo, materiais: linhas }, null, 1) + '\n'
+    );
+    fs.writeFileSync(path.join(ROOT, 'catalogo/vereditos.md'), markdown(resumo, linhas, triagem));
+  }
 
   console.log(`materiais no escopo: ${resumo.materiais} | completos: ${resumo.completos} | pendentes: ${resumo.pendentes}`);
   for (const tipo of TIPOS) {

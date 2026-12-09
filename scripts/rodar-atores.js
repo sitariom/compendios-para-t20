@@ -134,7 +134,11 @@ function destinoDoPack(material, mod) {
 
   const packName = resolveTargetPack(material.id, 'Actor');
   const irmao = (mod.packs || []).find((p) => p.name.startsWith(`${packName.replace(/-ameacas$/, '')}-`));
-  const dir = irmao ? path.posix.dirname(irmao.path) : `packs/livros/${material.id.toLowerCase()}`;
+  const dbMatch = material.id.match(/^DB-(\d+)$/i);
+  const defaultDir = dbMatch
+    ? `packs/revistas/dragao-brasil/edicao-${dbMatch[1].padStart(3, '0')}`
+    : `packs/livros/${material.id.toLowerCase()}`;
+  const dir = irmao ? path.posix.dirname(irmao.path) : defaultDir;
   return {
     packName,
     packPath: path.join(ROOT, dir, packName),
@@ -233,7 +237,10 @@ async function main() {
         for (const { actorDoc, embeddedDocs } of aceitas) {
           if (existentes.has(String(actorDoc.name).toLowerCase())) continue;
           await db.put(`!actors!${actorDoc._id}`, actorDoc);
-          for (const [chave, valor] of embeddedDocs || []) await db.put(chave, valor);
+          for (const sub of embeddedDocs || []) {
+            if (Array.isArray(sub)) await db.put(sub[0], sub[1]);
+            else if (sub && sub.key) await db.put(sub.key, sub.doc);
+          }
           criadas++;
         }
       } finally {

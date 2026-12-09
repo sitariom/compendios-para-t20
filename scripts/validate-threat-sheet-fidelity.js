@@ -16,6 +16,7 @@
 
 const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const { normEquipStr, parseEquipmentLine } = require('./create-entry');
 const { MONITORED_EQUIPAMENTOS } = require('./avrl-runner');
@@ -39,22 +40,28 @@ async function loadAllActorRecords() {
   const records = new Map();
   for (const p of actorPacks) {
     if (!fs.existsSync(p.absPath)) continue;
-    const db = new ClassicLevel(p.absPath, { valueEncoding: 'json' });
-    await db.open();
-    const actors = new Map();
-    const itemsByActor = new Map();
-    for await (const [k, v] of db.iterator()) {
-      if (k.startsWith('!actors!') && !k.includes('.')) {
-        actors.set(v._id, v);
-      } else if (k.startsWith('!actors.items!')) {
-        const actorId = (k.split('!')[2] || '').split('.')[0];
-        if (!itemsByActor.has(actorId)) itemsByActor.set(actorId, []);
-        itemsByActor.get(actorId).push(v);
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 't20-fidelity-'));
+    try {
+      fs.cpSync(p.absPath, tmpDir, { recursive: true });
+      const db = new ClassicLevel(tmpDir, { valueEncoding: 'json' });
+      await db.open();
+      const actors = new Map();
+      const itemsByActor = new Map();
+      for await (const [k, v] of db.iterator()) {
+        if (k.startsWith('!actors!') && !k.includes('.')) {
+          actors.set(v._id, v);
+        } else if (k.startsWith('!actors.items!')) {
+          const actorId = (k.split('!')[2] || '').split('.')[0];
+          if (!itemsByActor.has(actorId)) itemsByActor.set(actorId, []);
+          itemsByActor.get(actorId).push(v);
+        }
       }
-    }
-    await db.close();
-    for (const [id, actorDoc] of actors.entries()) {
-      records.set(id, { actorDoc, items: itemsByActor.get(id) || [] });
+      await db.close();
+      for (const [id, actorDoc] of actors.entries()) {
+        records.set(id, { actorDoc, items: itemsByActor.get(id) || [] });
+      }
+    } finally {
+      fs.rmSync(tmpDir, { recursive: true, force: true });
     }
   }
   return records;

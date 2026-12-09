@@ -563,7 +563,8 @@ function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVer
     anomalies.push(`Token corrigido para 2MTT: ${fixedToken}`);
     modified = true;
   }
-  if ((created || forceIconVerify) && (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img))) {
+  const artePendente = Boolean(actorDoc.flags?.compendios?.arte_pendente);
+  if ((created || (forceIconVerify && !artePendente)) && (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img))) {
     const fixedImg = repairBrokenIconPath(actorDoc.img, { name: actorDoc.name, type: 'npc' });
     if (fixedImg !== actorDoc.img) {
       actorDoc.img = fixedImg;
@@ -799,11 +800,12 @@ function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVer
     }
   }
 
-  // F. Resistências texto não-vazio
-  if (!actorDoc.system?.detalhes?.resistencias) {
+  // F. Resistências texto não-vazio (apenas para criação; não mutar silenciosamente atores existentes)
+  if (created && !actorDoc.system?.detalhes?.resistencias) {
     actorDoc.system = actorDoc.system || {};
     actorDoc.system.detalhes = actorDoc.system.detalhes || {};
     actorDoc.system.detalhes.resistencias = 'Nenhuma';
+    anomalies.push('detalhes.resistencias inicializado para "Nenhuma"');
     modified = true;
   }
 

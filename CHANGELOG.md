@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.7.37 — 2026-12-09
+
+- **Gates de conformidade e fidelidade sem falso-verde (`scripts/validate-spec-conformance.js`)**:
+  - `materialIdFromPackName` passa a resolver todos os 16 prefixos `pub-*` para seus IDs canônicos (`PUB-*`) em vez de mascará-los como `LEGADO-pub-*`.
+  - Gate A (`checkItemClassification`) estendido para cobrir todos os packs `Item` não-legado em `packs/revistas/**` e `packs/livros/**`.
+  - `readPack`, `audit.js` e `validate-threat-sheet-fidelity.js` passam a abrir LevelDB em cópia temporária (eliminando churn em `packs/`), e `norm()`/`findStatblock()` normalizam travessões (`–`/`−`) e cabeçalhos JdA (`Lacedon Lacerado`, `Gali-Gali`, `Nerites`, `Soldado`, `Pelotão`).
+- **AVRL e scripts read-only**: `avrl-runner.js` respeita `flags.compendios.arte_pendente` e não muta silenciosamente `detalhes.resistencias`; `catalogo-intake.js --audit` e `vereditos.js --check` deixam de reescrever arquivos em modo verificação.
+- **Taxonomia, atores, itens e DB-0222**:
+  - `rodar-atores.js` corrigido na gravação de `embeddedDocs` e no roteamento de `DB-*` para `packs/revistas/dragao-brasil/edicao-NNN/`.
+  - `db-0181-ameacas`, `db-0197-ameacas` e `db-0203-ameacas` movidos para `packs/revistas/dragao-brasil/` e reconciliados em `module.json` e `catalogo/catalogo.json`.
+  - Adicionado `Fonte:` a **95 itens** e **30 diários** sem citação de origem; **282 NPCs** enriquecidos com **492 itens embutidos** (`arma`, `poder`, `magia`, `equipamento`); **242** biografias de duas vozes registradas em `scripts/data/biografias-voz-e-reporte.json`.
+  - Removidas cascas inválidas e populado `db-0222-ameacas` com **Cultista do Devorador** (p. 74) e **Anaconda** (p. 90).
+- **Verificação final**: `validate:conformance` (**0 erros**), `validate-threat-sheet-fidelity.js` (**3.203 checagens | 0 erros**), `vereditos --check` (**182/182 completos, 0 pendentes**), `audit` (**0 erros**), `test:packs` (**4/4**), `openspec validate --all --strict` (**16/16**).
+
 ## v2.7.36 — 2026-12-08
 
 - **Ficha de revista (Dragon Brasil) passa a ser recortada**: o título é diagramado em versalete no

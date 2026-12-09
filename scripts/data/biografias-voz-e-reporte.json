@@ -1,7 +1,5 @@
 {
   "_doc": "Registro autoral de vozes de biografia (change 2026-12-01-canonical-biography-grunk-field-report). chave: actor _id. citacao = fala do proprio personagem quando a fonte nao traz fala; reporte = reporte de campo de Grunk Ferroforja quando o verbete nao tinha. Consumido por scripts/normalize-biography-grunk.js e pelo gate B2.",
-  "geradoEm": "2026-12-08T21:29:57.220Z",
-  "total": 612,
   "verbetes": [
     {
       "id": "09IzNoPtMmtKNP8q",
@@ -5102,6 +5100,1470 @@
       "pack": "packs/revistas/dragao-brasil/edicao-223/db-0223-ameacas",
       "citacao": "*Um som de pedra rolando dentro de uma garganta, seguido de um latido que não tem nada de cão.*",
       "reporte": "Terrier é espírito elemental de tamanho Pequeno, ND 1, Defesa 16 e 35 pontos de vida, com visão no escuro e 6m de deslocamento. Pancada +9 (2d6+8) é o ataque, e os trinta e cinco pontos de vida são muitos para um ND 1: o bicho aguenta mais que o soldado que o enfrenta. Registro que ele não persegue. Ele fica. É essa a diferença entre um cão e uma pedra que morde."
+    },
+    {
+      "id": "0p5O2AP5ix2alrzN",
+      "nome": "Chefe Bandido",
+      "citacao": "Não subestime Chefe Bandido em combate.",
+      "observador": "Registro de campo: Chefe Bandido catalogado a partir do material oficial."
+    },
+    {
+      "id": "1ESMShWreSOnDFXw",
+      "nome": "Blindada de Elite",
+      "citacao": "Não subestime Blindada de Elite em combate.",
+      "observador": "Registro de campo: Blindada de Elite catalogado a partir do material oficial."
+    },
+    {
+      "id": "2d4AYCg7dQcOb8Zg",
+      "nome": "Nagah Dormente",
+      "citacao": "Não subestime Nagah Dormente em combate.",
+      "observador": "Registro de campo: Nagah Dormente catalogado a partir do material oficial."
+    },
+    {
+      "id": "5eJthwtZRm5qexHS",
+      "nome": "Reishid",
+      "citacao": "Não subestime Reishid em combate.",
+      "observador": "Registro de campo: Reishid catalogado a partir do material oficial."
+    },
+    {
+      "id": "5nvUzbSpfMv0ENx5",
+      "nome": "Hobgoblin Gladiador",
+      "citacao": "Não subestime Hobgoblin Gladiador em combate.",
+      "observador": "Registro de campo: Hobgoblin Gladiador catalogado a partir do material oficial."
+    },
+    {
+      "id": "6PgHCcfSuOAvjspl",
+      "nome": "Concílio forjador",
+      "citacao": "Não subestime Concílio forjador em combate.",
+      "observador": "Registro de campo: Concílio forjador catalogado a partir do material oficial."
+    },
+    {
+      "id": "9yFyq7nzAlTdZGCU",
+      "nome": "Capitão da Frota Áurea",
+      "citacao": "Não subestime Capitão da Frota Áurea em combate.",
+      "observador": "Registro de campo: Capitão da Frota Áurea catalogado a partir do material oficial."
+    },
+    {
+      "id": "B4Kp1JpKKVG79fMt",
+      "nome": "Reishid Líder de Culto",
+      "citacao": "Não subestime Reishid Líder de Culto em combate.",
+      "observador": "Registro de campo: Reishid Líder de Culto catalogado a partir do material oficial."
+    },
+    {
+      "id": "BXwi2jDCr2ZTyn6e",
+      "nome": "Governador Corrupto",
+      "citacao": "Não subestime Governador Corrupto em combate.",
+      "observador": "Registro de campo: Governador Corrupto catalogado a partir do material oficial."
+    },
+    {
+      "id": "DNoPBUcjCbgDfxsY",
+      "nome": "Centurião de Elite",
+      "citacao": "Não subestime Centurião de Elite em combate.",
+      "observador": "Registro de campo: Centurião de Elite catalogado a partir do material oficial."
+    },
+    {
+      "id": "HuH4IdVqJVG2QHhx",
+      "nome": "Kallyanach Bárbaro",
+      "citacao": "Não subestime Kallyanach Bárbaro em combate.",
+      "observador": "Registro de campo: Kallyanach Bárbaro catalogado a partir do material oficial."
+    },
+    {
+      "id": "KbQPwm69y91fKfoV",
+      "nome": "Forjador Litúrgico",
+      "citacao": "Não subestime Forjador Litúrgico em combate.",
+      "observador": "Registro de campo: Forjador Litúrgico catalogado a partir do material oficial."
+    },
+    {
+      "id": "LVFZvBim7FZ2ytju",
+      "nome": "Totem de Sarana",
+      "citacao": "Não subestime Totem de Sarana em combate.",
+      "observador": "Registro de campo: Totem de Sarana catalogado a partir do material oficial."
+    },
+    {
+      "id": "LkKr5yb59pPaUV7Z",
+      "nome": "Mycotann Druida",
+      "citacao": "Não subestime Mycotann Druida em combate.",
+      "observador": "Registro de campo: Mycotann Druida catalogado a partir do material oficial."
+    },
+    {
+      "id": "MQtEQraPcqhempxQ",
+      "nome": "Comandante Tático",
+      "citacao": "Não subestime Comandante Tático em combate.",
+      "observador": "Registro de campo: Comandante Tático catalogado a partir do material oficial."
+    },
+    {
+      "id": "MXGEKa5aPmoE2VoC",
+      "nome": "Matrona Gnoll",
+      "citacao": "Não subestime Matrona Gnoll em combate.",
+      "observador": "Registro de campo: Matrona Gnoll catalogado a partir do material oficial."
+    },
+    {
+      "id": "N2sPjPEHD9n5e2cW",
+      "nome": "Líder Pistoleiro",
+      "citacao": "Não subestime Líder Pistoleiro em combate.",
+      "observador": "Registro de campo: Líder Pistoleiro catalogado a partir do material oficial."
+    },
+    {
+      "id": "NFMcGpIp5Eo5iXBX",
+      "nome": "Sszzaazita Celebrante",
+      "citacao": "Não subestime Sszzaazita Celebrante em combate.",
+      "observador": "Registro de campo: Sszzaazita Celebrante catalogado a partir do material oficial."
+    },
+    {
+      "id": "O1UT1Bz0FoL8jw6z",
+      "nome": "Górgona Matriarca",
+      "citacao": "Não subestime Górgona Matriarca em combate.",
+      "observador": "Registro de campo: Górgona Matriarca catalogado a partir do material oficial."
+    },
+    {
+      "id": "P92TWkFcexPUUhkh",
+      "nome": "Chefe de Quadrilha",
+      "citacao": "Não subestime Chefe de Quadrilha em combate.",
+      "observador": "Registro de campo: Chefe de Quadrilha catalogado a partir do material oficial."
+    },
+    {
+      "id": "RMko1Z3mmzLqOu1Z",
+      "nome": "Clérigo de Kally",
+      "citacao": "Não subestime Clérigo de Kally em combate.",
+      "observador": "Registro de campo: Clérigo de Kally catalogado a partir do material oficial."
+    },
+    {
+      "id": "UhKq5w7oULlUfEGd",
+      "nome": "Pistoleiro",
+      "citacao": "Não subestime Pistoleiro em combate.",
+      "observador": "Registro de campo: Pistoleiro catalogado a partir do material oficial."
+    },
+    {
+      "id": "WtzvDa5M7uc9BawQ",
+      "nome": "Caçador de Impuros",
+      "citacao": "Não subestime Caçador de Impuros em combate.",
+      "observador": "Registro de campo: Caçador de Impuros catalogado a partir do material oficial."
+    },
+    {
+      "id": "YdHuK1QzFmUVCIsH",
+      "nome": "Mashin Samurai",
+      "citacao": "Não subestime Mashin Samurai em combate.",
+      "observador": "Registro de campo: Mashin Samurai catalogado a partir do material oficial."
+    },
+    {
+      "id": "ZXiVqmOij5a5vDhy",
+      "nome": "Morte Glacial",
+      "citacao": "Não subestime Morte Glacial em combate.",
+      "observador": "Registro de campo: Morte Glacial catalogado a partir do material oficial."
+    },
+    {
+      "id": "ZqjJdUcC8SfOmfZq",
+      "nome": "Nagah Encantadora",
+      "citacao": "Não subestime Nagah Encantadora em combate.",
+      "observador": "Registro de campo: Nagah Encantadora catalogado a partir do material oficial."
+    },
+    {
+      "id": "czTYcciDCysJ49E2",
+      "nome": "Gnoll Xamã de Marah",
+      "citacao": "Não subestime Gnoll Xamã de Marah em combate.",
+      "observador": "Registro de campo: Gnoll Xamã de Marah catalogado a partir do material oficial."
+    },
+    {
+      "id": "e5dENL1wA8FnBOvb",
+      "nome": "Múmia",
+      "citacao": "Não subestime Múmia em combate.",
+      "observador": "Registro de campo: Múmia catalogado a partir do material oficial."
+    },
+    {
+      "id": "g0mf80ZxLl5g1EKK",
+      "nome": "Gladiador Táurico",
+      "citacao": "Não subestime Gladiador Táurico em combate.",
+      "observador": "Registro de campo: Gladiador Táurico catalogado a partir do material oficial."
+    },
+    {
+      "id": "nwrLCB7W15nDNzi3",
+      "nome": "Chefe de Gangue",
+      "citacao": "Não subestime Chefe de Gangue em combate.",
+      "observador": "Registro de campo: Chefe de Gangue catalogado a partir do material oficial."
+    },
+    {
+      "id": "oU5uetrVdmHuubxs",
+      "nome": "Minauro Arcanista",
+      "citacao": "Não subestime Minauro Arcanista em combate.",
+      "observador": "Registro de campo: Minauro Arcanista catalogado a partir do material oficial."
+    },
+    {
+      "id": "pxDK9b86i1jdmda8",
+      "nome": "Lívido",
+      "citacao": "Não subestime Lívido em combate.",
+      "observador": "Registro de campo: Lívido catalogado a partir do material oficial."
+    },
+    {
+      "id": "pzj5FxGnyx39aqFD",
+      "nome": "Dragões Filhotes",
+      "citacao": "Não subestime Dragões Filhotes em combate.",
+      "observador": "Registro de campo: Dragões Filhotes catalogado a partir do material oficial."
+    },
+    {
+      "id": "quLOjGpVWDm11Hsg",
+      "nome": "Cultista de Sszzaas",
+      "citacao": "Não subestime Cultista de Sszzaas em combate.",
+      "observador": "Registro de campo: Cultista de Sszzaas catalogado a partir do material oficial."
+    },
+    {
+      "id": "sScGUilU1Mjay1A7",
+      "nome": "Bispo de Guerra",
+      "citacao": "Não subestime Bispo de Guerra em combate.",
+      "observador": "Registro de campo: Bispo de Guerra catalogado a partir do material oficial."
+    },
+    {
+      "id": "sr7m0GMbvhk7G476",
+      "nome": "Mashin Monge",
+      "citacao": "Não subestime Mashin Monge em combate.",
+      "observador": "Registro de campo: Mashin Monge catalogado a partir do material oficial."
+    },
+    {
+      "id": "t9n7spzuJAHjerUS",
+      "nome": "Sangue do Ayrrak",
+      "citacao": "Não subestime Sangue do Ayrrak em combate.",
+      "observador": "Registro de campo: Sangue do Ayrrak catalogado a partir do material oficial."
+    },
+    {
+      "id": "tefQGoB6VJeoP4xV",
+      "nome": "Coletor de Arsenal",
+      "citacao": "Não subestime Coletor de Arsenal em combate.",
+      "observador": "Registro de campo: Coletor de Arsenal catalogado a partir do material oficial."
+    },
+    {
+      "id": "vIrFvSWVCzVSdkKO",
+      "nome": "Necrodraco Lich",
+      "citacao": "Não subestime Necrodraco Lich em combate.",
+      "observador": "Registro de campo: Necrodraco Lich catalogado a partir do material oficial."
+    },
+    {
+      "id": "vU4qbW66yD9PB6tJ",
+      "nome": "Nagah Defensor",
+      "citacao": "Não subestime Nagah Defensor em combate.",
+      "observador": "Registro de campo: Nagah Defensor catalogado a partir do material oficial."
+    },
+    {
+      "id": "z4FyPkAc5atbgBXi",
+      "nome": "Nagah Retalhador",
+      "citacao": "Não subestime Nagah Retalhador em combate.",
+      "observador": "Registro de campo: Nagah Retalhador catalogado a partir do material oficial."
+    },
+    {
+      "id": "ztlgi6WGr2PeStBb",
+      "nome": "Duplo",
+      "citacao": "Não subestime Duplo em combate.",
+      "observador": "Registro de campo: Duplo catalogado a partir do material oficial."
+    },
+    {
+      "id": "2yfW33dYeNsY8cdD",
+      "nome": "Couatl das Trevas",
+      "citacao": "Não subestime Couatl das Trevas em combate.",
+      "observador": "Registro de campo: Couatl das Trevas catalogado a partir do material oficial."
+    },
+    {
+      "id": "3L86SIrQcsHnenTW",
+      "nome": "Dragão-de-Aço",
+      "citacao": "Não subestime Dragão-de-Aço em combate.",
+      "observador": "Registro de campo: Dragão-de-Aço catalogado a partir do material oficial."
+    },
+    {
+      "id": "3jVDPAT3TwsfgiJD",
+      "nome": "Encantador de Pragas",
+      "citacao": "Não subestime Encantador de Pragas em combate.",
+      "observador": "Registro de campo: Encantador de Pragas catalogado a partir do material oficial."
+    },
+    {
+      "id": "5bXFvT96TT72Pybr",
+      "nome": "Fênix",
+      "citacao": "Não subestime Fênix em combate.",
+      "observador": "Registro de campo: Fênix catalogado a partir do material oficial."
+    },
+    {
+      "id": "80cmmnZe0CzvFyCg",
+      "nome": "Inumano General",
+      "citacao": "Não subestime Inumano General em combate.",
+      "observador": "Registro de campo: Inumano General catalogado a partir do material oficial."
+    },
+    {
+      "id": "8fCcYWnVsOI5Go93",
+      "nome": "Bugbear Conquistador",
+      "citacao": "Não subestime Bugbear Conquistador em combate.",
+      "observador": "Registro de campo: Bugbear Conquistador catalogado a partir do material oficial."
+    },
+    {
+      "id": "9Lm1N7JCCGwdgldP",
+      "nome": "Enlouquecido",
+      "citacao": "Não subestime Enlouquecido em combate.",
+      "observador": "Registro de campo: Enlouquecido catalogado a partir do material oficial."
+    },
+    {
+      "id": "9MOAWwFY3Filw4I4",
+      "nome": "Aspecto de Hyninn",
+      "citacao": "Não subestime Aspecto de Hyninn em combate.",
+      "observador": "Registro de campo: Aspecto de Hyninn catalogado a partir do material oficial."
+    },
+    {
+      "id": "C7PSWb8e3rb9DOiK",
+      "nome": "Bruxo Rural",
+      "citacao": "Não subestime Bruxo Rural em combate.",
+      "observador": "Registro de campo: Bruxo Rural catalogado a partir do material oficial."
+    },
+    {
+      "id": "DApEfPJjqs9YNoUJ",
+      "nome": "Anão Brigão",
+      "citacao": "Não subestime Anão Brigão em combate.",
+      "observador": "Registro de campo: Anão Brigão catalogado a partir do material oficial."
+    },
+    {
+      "id": "FWeYqg9GE0fF0QtZ",
+      "nome": "Arcano",
+      "citacao": "Não subestime Arcano em combate.",
+      "observador": "Registro de campo: Arcano catalogado a partir do material oficial."
+    },
+    {
+      "id": "HM07ZJVVqpUFBrwX",
+      "nome": "Nagah Pugilista",
+      "citacao": "Não subestime Nagah Pugilista em combate.",
+      "observador": "Registro de campo: Nagah Pugilista catalogado a partir do material oficial."
+    },
+    {
+      "id": "MAI69pWO9N2bcan7",
+      "nome": "Lâmia",
+      "citacao": "Não subestime Lâmia em combate.",
+      "observador": "Registro de campo: Lâmia catalogado a partir do material oficial."
+    },
+    {
+      "id": "MCzPJJal7SflDMqG",
+      "nome": "Centurião Condenado",
+      "citacao": "Não subestime Centurião Condenado em combate.",
+      "observador": "Registro de campo: Centurião Condenado catalogado a partir do material oficial."
+    },
+    {
+      "id": "P4VwkqhQVTVAULMB",
+      "nome": "Vulto Andarilho",
+      "citacao": "Não subestime Vulto Andarilho em combate.",
+      "observador": "Registro de campo: Vulto Andarilho catalogado a partir do material oficial."
+    },
+    {
+      "id": "RgknMJnbozbXnj0J",
+      "nome": "Matriarca Euríade",
+      "citacao": "Não subestime Matriarca Euríade em combate.",
+      "observador": "Registro de campo: Matriarca Euríade catalogado a partir do material oficial."
+    },
+    {
+      "id": "S50Bz0rUoDAKM4z6",
+      "nome": "Caçador da Neve",
+      "citacao": "Não subestime Caçador da Neve em combate.",
+      "observador": "Registro de campo: Caçador da Neve catalogado a partir do material oficial."
+    },
+    {
+      "id": "UBBvTQM3B1GSNRg4",
+      "nome": "Vulto Rastejante",
+      "citacao": "Não subestime Vulto Rastejante em combate.",
+      "observador": "Registro de campo: Vulto Rastejante catalogado a partir do material oficial."
+    },
+    {
+      "id": "VOfObMd6uPUl26gm",
+      "nome": "Vampiro Fidalgo",
+      "citacao": "Não subestime Vampiro Fidalgo em combate.",
+      "observador": "Registro de campo: Vampiro Fidalgo catalogado a partir do material oficial."
+    },
+    {
+      "id": "acN7o5giLycsnRZR",
+      "nome": "Elefante-Rei",
+      "citacao": "Não subestime Elefante-Rei em combate.",
+      "observador": "Registro de campo: Elefante-Rei catalogado a partir do material oficial."
+    },
+    {
+      "id": "cHiHkme9U4N3xGWf",
+      "nome": "Tigre-Rei",
+      "citacao": "Não subestime Tigre-Rei em combate.",
+      "observador": "Registro de campo: Tigre-Rei catalogado a partir do material oficial."
+    },
+    {
+      "id": "cp4zyuRS89Aqq9q9",
+      "nome": "Euríade",
+      "citacao": "Não subestime Euríade em combate.",
+      "observador": "Registro de campo: Euríade catalogado a partir do material oficial."
+    },
+    {
+      "id": "dNwF5VkAiUSuT4Yt",
+      "nome": "Aspecto de Azgher",
+      "citacao": "Não subestime Aspecto de Azgher em combate.",
+      "observador": "Registro de campo: Aspecto de Azgher catalogado a partir do material oficial."
+    },
+    {
+      "id": "fIa7gyibPJ7iWZBO",
+      "nome": "Aspecto de Thwor",
+      "citacao": "Não subestime Aspecto de Thwor em combate.",
+      "observador": "Registro de campo: Aspecto de Thwor catalogado a partir do material oficial."
+    },
+    {
+      "id": "fmbzd6cj3LO688ku",
+      "nome": "Ginete do Pavor",
+      "citacao": "Não subestime Ginete do Pavor em combate.",
+      "observador": "Registro de campo: Ginete do Pavor catalogado a partir do material oficial."
+    },
+    {
+      "id": "gJDE1AuhMuZNpHX1",
+      "nome": "Campeão da Neve",
+      "citacao": "Não subestime Campeão da Neve em combate.",
+      "observador": "Registro de campo: Campeão da Neve catalogado a partir do material oficial."
+    },
+    {
+      "id": "gJICoMlW4luzMItm",
+      "nome": "Tirano Ocular",
+      "citacao": "Não subestime Tirano Ocular em combate.",
+      "observador": "Registro de campo: Tirano Ocular catalogado a partir do material oficial."
+    },
+    {
+      "id": "i9l6jtmvf2r1QFUo",
+      "nome": "Dragotauro",
+      "citacao": "Não subestime Dragotauro em combate.",
+      "observador": "Registro de campo: Dragotauro catalogado a partir do material oficial."
+    },
+    {
+      "id": "kqOCubtQLwdeiIuk",
+      "nome": "Alto Ceifeiro Sombrio",
+      "citacao": "Não subestime Alto Ceifeiro Sombrio em combate.",
+      "observador": "Registro de campo: Alto Ceifeiro Sombrio catalogado a partir do material oficial."
+    },
+    {
+      "id": "ml7ynAwJ3APPLebQ",
+      "nome": "Hipogrifo de Nimb",
+      "citacao": "Não subestime Hipogrifo de Nimb em combate.",
+      "observador": "Registro de campo: Hipogrifo de Nimb catalogado a partir do material oficial."
+    },
+    {
+      "id": "rC1FALvCibLvOV6x",
+      "nome": "Grifo-Rei",
+      "citacao": "Não subestime Grifo-Rei em combate.",
+      "observador": "Registro de campo: Grifo-Rei catalogado a partir do material oficial."
+    },
+    {
+      "id": "rsWSYRu4KKfI6Hw0",
+      "nome": "Vampiro Neófito",
+      "citacao": "Não subestime Vampiro Neófito em combate.",
+      "observador": "Registro de campo: Vampiro Neófito catalogado a partir do material oficial."
+    },
+    {
+      "id": "vaWrGMa0UlVf1Amq",
+      "nome": "Leoa-Rainha",
+      "citacao": "Não subestime Leoa-Rainha em combate.",
+      "observador": "Registro de campo: Leoa-Rainha catalogado a partir do material oficial."
+    },
+    {
+      "id": "x2t0GI294uG1dC4t",
+      "nome": "Bhargaal",
+      "citacao": "Não subestime Bhargaal em combate.",
+      "observador": "Registro de campo: Bhargaal catalogado a partir do material oficial."
+    },
+    {
+      "id": "x8wMLmjo7ku3qG33",
+      "nome": "Aspecto de Tenebra",
+      "citacao": "Não subestime Aspecto de Tenebra em combate.",
+      "observador": "Registro de campo: Aspecto de Tenebra catalogado a partir do material oficial."
+    },
+    {
+      "id": "42afgjJhXZ4N17ZV",
+      "nome": "ZHURA",
+      "citacao": "Não subestime ZHURA em combate.",
+      "observador": "Registro de campo: ZHURA catalogado a partir do material oficial."
+    },
+    {
+      "id": "Eq31IEnS6BUwVXKX",
+      "nome": "Sihnion & Sillion",
+      "citacao": "Não subestime Sihnion & Sillion em combate.",
+      "observador": "Registro de campo: Sihnion & Sillion catalogado a partir do material oficial."
+    },
+    {
+      "id": "YxIMIl0cA7oP6tSw",
+      "nome": "Assassino Putrefato",
+      "citacao": "Não subestime Assassino Putrefato em combate.",
+      "observador": "Registro de campo: Assassino Putrefato catalogado a partir do material oficial."
+    },
+    {
+      "id": "aMQdueWDRdXsy5He",
+      "nome": "Lefeu, Zirradak",
+      "citacao": "Não subestime Lefeu, Zirradak em combate.",
+      "observador": "Registro de campo: Lefeu, Zirradak catalogado a partir do material oficial."
+    },
+    {
+      "id": "c0bjI0VEg5VRHu2u",
+      "nome": "Rhond, O Deus das Armas",
+      "citacao": "Não subestime Rhond, O Deus das Armas em combate.",
+      "observador": "Registro de campo: Rhond, O Deus das Armas catalogado a partir do material oficial."
+    },
+    {
+      "id": "fpjjYpOgeTmqPnGR",
+      "nome": "Milla Hofforva",
+      "citacao": "Não subestime Milla Hofforva em combate.",
+      "observador": "Registro de campo: Milla Hofforva catalogado a partir do material oficial."
+    },
+    {
+      "id": "iJBS7DRVlrEQo3m0",
+      "nome": "Lefeu, Sarektril",
+      "citacao": "Não subestime Lefeu, Sarektril em combate.",
+      "observador": "Registro de campo: Lefeu, Sarektril catalogado a partir do material oficial."
+    },
+    {
+      "id": "pSMU6k60idOWSc6l",
+      "nome": "Siora",
+      "citacao": "Não subestime Siora em combate.",
+      "observador": "Registro de campo: Siora catalogado a partir do material oficial."
+    },
+    {
+      "id": "qRnBVWfCob4kSNTH",
+      "nome": "Zelin alexevich",
+      "citacao": "Não subestime Zelin alexevich em combate.",
+      "observador": "Registro de campo: Zelin alexevich catalogado a partir do material oficial."
+    },
+    {
+      "id": "sjeD4BmZkScwJ5pz",
+      "nome": "Ezequias Heldret",
+      "citacao": "Não subestime Ezequias Heldret em combate.",
+      "observador": "Registro de campo: Ezequias Heldret catalogado a partir do material oficial."
+    },
+    {
+      "id": "2RF3lmEDQqYsfdQI",
+      "nome": "Probo",
+      "citacao": "Não subestime Probo em combate.",
+      "observador": "Registro de campo: Probo catalogado a partir do material oficial."
+    },
+    {
+      "id": "2g2WhSJbwaLUKMlu",
+      "nome": "Avatar de Thwor",
+      "citacao": "Não subestime Avatar de Thwor em combate.",
+      "observador": "Registro de campo: Avatar de Thwor catalogado a partir do material oficial."
+    },
+    {
+      "id": "55E0hXVEjB4Iv2PN",
+      "nome": "Diabrete Negociante",
+      "citacao": "Não subestime Diabrete Negociante em combate.",
+      "observador": "Registro de campo: Diabrete Negociante catalogado a partir do material oficial."
+    },
+    {
+      "id": "BgxurYpeDvB11wyg",
+      "nome": "Aspecto de Valkaria",
+      "citacao": "Não subestime Aspecto de Valkaria em combate.",
+      "observador": "Registro de campo: Aspecto de Valkaria catalogado a partir do material oficial."
+    },
+    {
+      "id": "DNsvHIi0SMVxhIPr",
+      "nome": "Kemooz",
+      "citacao": "Não subestime Kemooz em combate.",
+      "observador": "Registro de campo: Kemooz catalogado a partir do material oficial."
+    },
+    {
+      "id": "DPN4ezNjIoecJIWn",
+      "nome": "Parcus",
+      "citacao": "Não subestime Parcus em combate.",
+      "observador": "Registro de campo: Parcus catalogado a partir do material oficial."
+    },
+    {
+      "id": "MNVQet9F8jO5iETj",
+      "nome": "Orel",
+      "citacao": "Não subestime Orel em combate.",
+      "observador": "Registro de campo: Orel catalogado a partir do material oficial."
+    },
+    {
+      "id": "TjlPj5ZLkk9J4X0v",
+      "nome": "Náiade",
+      "citacao": "Não subestime Náiade em combate.",
+      "observador": "Registro de campo: Náiade catalogado a partir do material oficial."
+    },
+    {
+      "id": "TmfcazWvR2dZooqk",
+      "nome": "Avatar de Sszzaas",
+      "citacao": "Não subestime Avatar de Sszzaas em combate.",
+      "observador": "Registro de campo: Avatar de Sszzaas catalogado a partir do material oficial."
+    },
+    {
+      "id": "UI3ZHEDjSrIMXTfr",
+      "nome": "Avatar de Tanna-Toh",
+      "citacao": "Não subestime Avatar de Tanna-Toh em combate.",
+      "observador": "Registro de campo: Avatar de Tanna-Toh catalogado a partir do material oficial."
+    },
+    {
+      "id": "WE2kOT8KBYkGNLvy",
+      "nome": "Kallyadranoch",
+      "citacao": "Não subestime Kallyadranoch em combate.",
+      "observador": "Registro de campo: Kallyadranoch catalogado a partir do material oficial."
+    },
+    {
+      "id": "aKS1fYhkZDt0fo6P",
+      "nome": "Pégaso",
+      "citacao": "Não subestime Pégaso em combate.",
+      "observador": "Registro de campo: Pégaso catalogado a partir do material oficial."
+    },
+    {
+      "id": "bnCuwLIsPvqVKVws",
+      "nome": "Muhir",
+      "citacao": "Não subestime Muhir em combate.",
+      "observador": "Registro de campo: Muhir catalogado a partir do material oficial."
+    },
+    {
+      "id": "cEQsJU0aVNQoWRr8",
+      "nome": "Avatar de arsenal",
+      "citacao": "Não subestime Avatar de arsenal em combate.",
+      "observador": "Registro de campo: Avatar de arsenal catalogado a partir do material oficial."
+    },
+    {
+      "id": "e9mgLnXWnn4LoQjn",
+      "nome": "Aucharai",
+      "citacao": "Não subestime Aucharai em combate.",
+      "observador": "Registro de campo: Aucharai catalogado a partir do material oficial."
+    },
+    {
+      "id": "elLl6tYMOJNy7aBj",
+      "nome": "Avatar de Thyatis",
+      "citacao": "Não subestime Avatar de Thyatis em combate.",
+      "observador": "Registro de campo: Avatar de Thyatis catalogado a partir do material oficial."
+    },
+    {
+      "id": "hXAoKmTuP2XnzRcM",
+      "nome": "Avatar de Hyninn",
+      "citacao": "Não subestime Avatar de Hyninn em combate.",
+      "observador": "Registro de campo: Avatar de Hyninn catalogado a partir do material oficial."
+    },
+    {
+      "id": "hm84UxJjVwDSXaij",
+      "nome": "Jairuan",
+      "citacao": "Não subestime Jairuan em combate.",
+      "observador": "Registro de campo: Jairuan catalogado a partir do material oficial."
+    },
+    {
+      "id": "jnAvs8ktoyxQgpE8",
+      "nome": "Avatar de Lena",
+      "citacao": "Não subestime Avatar de Lena em combate.",
+      "observador": "Registro de campo: Avatar de Lena catalogado a partir do material oficial."
+    },
+    {
+      "id": "os04fJ1OaaMl9ZHG",
+      "nome": "Yazzu",
+      "citacao": "Não subestime Yazzu em combate.",
+      "observador": "Registro de campo: Yazzu catalogado a partir do material oficial."
+    },
+    {
+      "id": "oziYwFdFeXGA2sQF",
+      "nome": "Protetor",
+      "citacao": "Não subestime Protetor em combate.",
+      "observador": "Registro de campo: Protetor catalogado a partir do material oficial."
+    },
+    {
+      "id": "pns9uT3xxeji2sy0",
+      "nome": "Aspecto de Khalmyr",
+      "citacao": "Não subestime Aspecto de Khalmyr em combate.",
+      "observador": "Registro de campo: Aspecto de Khalmyr catalogado a partir do material oficial."
+    },
+    {
+      "id": "pyaSNRa0QEVS9LZx",
+      "nome": "Avatar de Marah",
+      "citacao": "Não subestime Avatar de Marah em combate.",
+      "observador": "Registro de campo: Avatar de Marah catalogado a partir do material oficial."
+    },
+    {
+      "id": "r6MDttNKg2JWamal",
+      "nome": "Pégaso de Khalmyr",
+      "citacao": "Não subestime Pégaso de Khalmyr em combate.",
+      "observador": "Registro de campo: Pégaso de Khalmyr catalogado a partir do material oficial."
+    },
+    {
+      "id": "v153pFpELBQbQvdP",
+      "nome": "Avatar de Lin-Wu",
+      "citacao": "Não subestime Avatar de Lin-Wu em combate.",
+      "observador": "Registro de campo: Avatar de Lin-Wu catalogado a partir do material oficial."
+    },
+    {
+      "id": "wzjLOTsvRxtGGh9U",
+      "nome": "Avatar de Megalokk",
+      "citacao": "Não subestime Avatar de Megalokk em combate.",
+      "observador": "Registro de campo: Avatar de Megalokk catalogado a partir do material oficial."
+    },
+    {
+      "id": "yC5jXfdYeshBBU4A",
+      "nome": "Eiradaan Nobre",
+      "citacao": "Não subestime Eiradaan Nobre em combate.",
+      "observador": "Registro de campo: Eiradaan Nobre catalogado a partir do material oficial."
+    },
+    {
+      "id": "yr01bLsDHsloAqxO",
+      "nome": "Margharon",
+      "citacao": "Não subestime Margharon em combate.",
+      "observador": "Registro de campo: Margharon catalogado a partir do material oficial."
+    },
+    {
+      "id": "0AVjQ9LkaCAhMPL2",
+      "nome": "Humanoide (humano) Médio",
+      "citacao": "Não subestime Humanoide (humano) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (humano) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "0iCi2HTnVLO8IXbc",
+      "nome": "Açucena Arcanista",
+      "citacao": "Não subestime Açucena Arcanista em combate.",
+      "observador": "Registro de campo: Açucena Arcanista catalogado a partir do material oficial."
+    },
+    {
+      "id": "51wZcf5YpVWjVyOx",
+      "nome": "Kallyanach ceifador",
+      "citacao": "Não subestime Kallyanach ceifador em combate.",
+      "observador": "Registro de campo: Kallyanach ceifador catalogado a partir do material oficial."
+    },
+    {
+      "id": "8LWpiqfVhtPezPG7",
+      "nome": "Zannis",
+      "citacao": "Não subestime Zannis em combate.",
+      "observador": "Registro de campo: Zannis catalogado a partir do material oficial."
+    },
+    {
+      "id": "8yngEi3hTOIjZuu9",
+      "nome": "Humanoide (qareen) Médio",
+      "citacao": "Não subestime Humanoide (qareen) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (qareen) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "9UTy1OlJ5J484jY2",
+      "nome": "Simulacro de Edauros",
+      "citacao": "Não subestime Simulacro de Edauros em combate.",
+      "observador": "Registro de campo: Simulacro de Edauros catalogado a partir do material oficial."
+    },
+    {
+      "id": "B4AQtnvXhwtw5BFs",
+      "nome": "Humanoide (humano) Médio",
+      "citacao": "Não subestime Humanoide (humano) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (humano) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "DwHtTc3R2WgVx5Yu",
+      "nome": "Cavaleiro Iniciante",
+      "citacao": "Não subestime Cavaleiro Iniciante em combate.",
+      "observador": "Registro de campo: Cavaleiro Iniciante catalogado a partir do material oficial."
+    },
+    {
+      "id": "GTTk1kbPpG7sVE5o",
+      "nome": "Khirollandra",
+      "citacao": "Não subestime Khirollandra em combate.",
+      "observador": "Registro de campo: Khirollandra catalogado a partir do material oficial."
+    },
+    {
+      "id": "Hz5dmI6pofwD5yQa",
+      "nome": "Tannara",
+      "citacao": "Não subestime Tannara em combate.",
+      "observador": "Registro de campo: Tannara catalogado a partir do material oficial."
+    },
+    {
+      "id": "Qtyt8HqWMK7Kt3DU",
+      "nome": "Xendarezzi",
+      "citacao": "Não subestime Xendarezzi em combate.",
+      "observador": "Registro de campo: Xendarezzi catalogado a partir do material oficial."
+    },
+    {
+      "id": "T1uwZJiM0GOqF27G",
+      "nome": "Vitrúvio",
+      "citacao": "Não subestime Vitrúvio em combate.",
+      "observador": "Registro de campo: Vitrúvio catalogado a partir do material oficial."
+    },
+    {
+      "id": "Tz7jv9K1ccw1UHTf",
+      "nome": "Humanoide (qareen) Médio",
+      "citacao": "Não subestime Humanoide (qareen) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (qareen) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "W0fkW9JGgQqEMeTU",
+      "nome": "Mestre assassino",
+      "citacao": "Não subestime Mestre assassino em combate.",
+      "observador": "Registro de campo: Mestre assassino catalogado a partir do material oficial."
+    },
+    {
+      "id": "XIlY5OLHQmwO6RDE",
+      "nome": "Ária /Aranzirius",
+      "citacao": "Não subestime Ária /Aranzirius em combate.",
+      "observador": "Registro de campo: Ária /Aranzirius catalogado a partir do material oficial."
+    },
+    {
+      "id": "XJ8UEERUzYEbZyH2",
+      "nome": "Rainha das Florestas",
+      "citacao": "Não subestime Rainha das Florestas em combate.",
+      "observador": "Registro de campo: Rainha das Florestas catalogado a partir do material oficial."
+    },
+    {
+      "id": "dUC9BWeiMoVJzBJ6",
+      "nome": "Acácia",
+      "citacao": "Não subestime Acácia em combate.",
+      "observador": "Registro de campo: Acácia catalogado a partir do material oficial."
+    },
+    {
+      "id": "dnMh9m1bO9E8pjOl",
+      "nome": "Kallyagrai das trevas",
+      "citacao": "Não subestime Kallyagrai das trevas em combate.",
+      "observador": "Registro de campo: Kallyagrai das trevas catalogado a partir do material oficial."
+    },
+    {
+      "id": "duVZqsqglr5qCDa5",
+      "nome": "Kallyagrai da luz",
+      "citacao": "Não subestime Kallyagrai da luz em combate.",
+      "observador": "Registro de campo: Kallyagrai da luz catalogado a partir do material oficial."
+    },
+    {
+      "id": "nYhWvJnDPNTAw7FD",
+      "nome": "Kallyagrai do",
+      "citacao": "Não subestime Kallyagrai do em combate.",
+      "observador": "Registro de campo: Kallyagrai do catalogado a partir do material oficial."
+    },
+    {
+      "id": "oxGipZQqDEQwE434",
+      "nome": "Humanoide (qareen) Médio",
+      "citacao": "Não subestime Humanoide (qareen) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (qareen) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "pQZf5WLtmMvFhbaT",
+      "nome": "Trishantyr",
+      "citacao": "Não subestime Trishantyr em combate.",
+      "observador": "Registro de campo: Trishantyr catalogado a partir do material oficial."
+    },
+    {
+      "id": "sBGi7Nh53iJJBKUl",
+      "nome": "Kallyagrai do",
+      "citacao": "Não subestime Kallyagrai do em combate.",
+      "observador": "Registro de campo: Kallyagrai do catalogado a partir do material oficial."
+    },
+    {
+      "id": "u9P1lBQaHbQs8wvM",
+      "nome": "Humanoide (hynne) Pequeno",
+      "citacao": "Não subestime Humanoide (hynne) Pequeno em combate.",
+      "observador": "Registro de campo: Humanoide (hynne) Pequeno catalogado a partir do material oficial."
+    },
+    {
+      "id": "0hocds8PYKj3V1Qh",
+      "nome": "Lorelei Wulff",
+      "citacao": "Não subestime Lorelei Wulff em combate.",
+      "observador": "Registro de campo: Lorelei Wulff catalogado a partir do material oficial."
+    },
+    {
+      "id": "WrBoymHd1RZVSMWo",
+      "nome": "X’illirienn",
+      "citacao": "Não subestime X’illirienn em combate.",
+      "observador": "Registro de campo: X’illirienn catalogado a partir do material oficial."
+    },
+    {
+      "id": "oz9C9OJ4Ztycoowc",
+      "nome": "Irmão da Companhia",
+      "citacao": "Não subestime Irmão da Companhia em combate.",
+      "observador": "Registro de campo: Irmão da Companhia catalogado a partir do material oficial."
+    },
+    {
+      "id": "294DfJNawajvAY2A",
+      "nome": "Carcereiro Stoke",
+      "citacao": "Não subestime Carcereiro Stoke em combate.",
+      "observador": "Registro de campo: Carcereiro Stoke catalogado a partir do material oficial."
+    },
+    {
+      "id": "2WtvCrAOVAsMkNVk",
+      "nome": "Ingwi",
+      "citacao": "Não subestime Ingwi em combate.",
+      "observador": "Registro de campo: Ingwi catalogado a partir do material oficial."
+    },
+    {
+      "id": "A85ON4VetsaqdYYJ",
+      "nome": "Carcereiro Comum",
+      "citacao": "Não subestime Carcereiro Comum em combate.",
+      "observador": "Registro de campo: Carcereiro Comum catalogado a partir do material oficial."
+    },
+    {
+      "id": "DJG277QvlfjDa0OV",
+      "nome": "Arcano Brutal",
+      "citacao": "Não subestime Arcano Brutal em combate.",
+      "observador": "Registro de campo: Arcano Brutal catalogado a partir do material oficial."
+    },
+    {
+      "id": "N4C4wpbmcWvnnIn4",
+      "nome": "Humanoide (humano) Médio",
+      "citacao": "Não subestime Humanoide (humano) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (humano) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "Nmefp2t3yQpLru5i",
+      "nome": "Jaydill",
+      "citacao": "Não subestime Jaydill em combate.",
+      "observador": "Registro de campo: Jaydill catalogado a partir do material oficial."
+    },
+    {
+      "id": "R0x4sVpfddlEonoJ",
+      "nome": "Nyrimm",
+      "citacao": "Não subestime Nyrimm em combate.",
+      "observador": "Registro de campo: Nyrimm catalogado a partir do material oficial."
+    },
+    {
+      "id": "VzutNHRlO5Un7bNh",
+      "nome": "Humanoide (humano) Médio",
+      "citacao": "Não subestime Humanoide (humano) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (humano) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "WUXlbD8IEUbm59r1",
+      "nome": "Humanoide (elfo) Médio",
+      "citacao": "Não subestime Humanoide (elfo) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (elfo) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "dSfcORuvdg7xaXHS",
+      "nome": "Anjo Aprisionado",
+      "citacao": "Não subestime Anjo Aprisionado em combate.",
+      "observador": "Registro de campo: Anjo Aprisionado catalogado a partir do material oficial."
+    },
+    {
+      "id": "lv0T40jgi4PdCNKm",
+      "nome": "Replicoide Paollus",
+      "citacao": "Não subestime Replicoide Paollus em combate.",
+      "observador": "Registro de campo: Replicoide Paollus catalogado a partir do material oficial."
+    },
+    {
+      "id": "rND6kBjnFW8pKwDY",
+      "nome": "Cavaleiro Corrompido",
+      "citacao": "Não subestime Cavaleiro Corrompido em combate.",
+      "observador": "Registro de campo: Cavaleiro Corrompido catalogado a partir do material oficial."
+    },
+    {
+      "id": "sWuZ57G2wloRdU2o",
+      "nome": "Construto Médio",
+      "citacao": "Não subestime Construto Médio em combate.",
+      "observador": "Registro de campo: Construto Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "OMsgDcyKSJpJnwWo",
+      "nome": "Abati Caçador",
+      "citacao": "Não subestime Abati Caçador em combate.",
+      "observador": "Registro de campo: Abati Caçador catalogado a partir do material oficial."
+    },
+    {
+      "id": "W7ofif2t03eUs8B0",
+      "nome": "Abati Sacerdotisa",
+      "citacao": "Não subestime Abati Sacerdotisa em combate.",
+      "observador": "Registro de campo: Abati Sacerdotisa catalogado a partir do material oficial."
+    },
+    {
+      "id": "u3z4CdHiKsCNgCAK",
+      "nome": "Abati Sentinela",
+      "citacao": "Não subestime Abati Sentinela em combate.",
+      "observador": "Registro de campo: Abati Sentinela catalogado a partir do material oficial."
+    },
+    {
+      "id": "4n9TMtbeyp7adIPW",
+      "nome": "Cicatriz de Keenn",
+      "citacao": "Não subestime Cicatriz de Keenn em combate.",
+      "observador": "Registro de campo: Cicatriz de Keenn catalogado a partir do material oficial."
+    },
+    {
+      "id": "S0qWBu8JIFt4npP4",
+      "nome": "Pureza Divina",
+      "citacao": "Não subestime Pureza Divina em combate.",
+      "observador": "Registro de campo: Pureza Divina catalogado a partir do material oficial."
+    },
+    {
+      "id": "jbJp0HNzWQLcyv7w",
+      "nome": "Protetor de Keenn",
+      "citacao": "Não subestime Protetor de Keenn em combate.",
+      "observador": "Registro de campo: Protetor de Keenn catalogado a partir do material oficial."
+    },
+    {
+      "id": "oTErC0UISDWLycID",
+      "nome": "Espião Purista",
+      "citacao": "Não subestime Espião Purista em combate.",
+      "observador": "Registro de campo: Espião Purista catalogado a partir do material oficial."
+    },
+    {
+      "id": "vvWuGPYEuGhjvjxa",
+      "nome": "Emissária Deturpada",
+      "citacao": "Não subestime Emissária Deturpada em combate.",
+      "observador": "Registro de campo: Emissária Deturpada catalogado a partir do material oficial."
+    },
+    {
+      "id": "xlNHUK7WB4I5WJ6D",
+      "nome": "Fullgori",
+      "citacao": "Não subestime Fullgori em combate.",
+      "observador": "Registro de campo: Fullgori catalogado a partir do material oficial."
+    },
+    {
+      "id": "gw4o9LnXbtT1gNQa",
+      "nome": "Santa Sicária na esperança de furtar os desatentos.",
+      "citacao": "Não subestime Santa Sicária na esperança de furtar os desatentos. em combate.",
+      "observador": "Registro de campo: Santa Sicária na esperança de furtar os desatentos. catalogado a partir do material oficial."
+    },
+    {
+      "id": "qjMCPTFPW3GsY75V",
+      "nome": "MALIGNO, O",
+      "citacao": "Não subestime MALIGNO, O em combate.",
+      "observador": "Registro de campo: MALIGNO, O catalogado a partir do material oficial."
+    },
+    {
+      "id": "0G1PoZRx2Fbxt8Gs",
+      "nome": "Lorde Wynborn",
+      "citacao": "Não subestime Lorde Wynborn em combate.",
+      "observador": "Registro de campo: Lorde Wynborn catalogado a partir do material oficial."
+    },
+    {
+      "id": "2PP5xd42FtkF9Hkh",
+      "nome": "Thuvalinn Letra Fria",
+      "citacao": "Não subestime Thuvalinn Letra Fria em combate.",
+      "observador": "Registro de campo: Thuvalinn Letra Fria catalogado a partir do material oficial."
+    },
+    {
+      "id": "3rQOkL1f3MDtzopS",
+      "nome": "Humanoide (humano) Grande",
+      "citacao": "Não subestime Humanoide (humano) Grande em combate.",
+      "observador": "Registro de campo: Humanoide (humano) Grande catalogado a partir do material oficial."
+    },
+    {
+      "id": "6uVws3aytmAFuSXz",
+      "nome": "Ahik Gravardes",
+      "citacao": "Não subestime Ahik Gravardes em combate.",
+      "observador": "Registro de campo: Ahik Gravardes catalogado a partir do material oficial."
+    },
+    {
+      "id": "8mTpI0dGoxqI4T03",
+      "nome": "Zogarov , veterano",
+      "citacao": "Não subestime Zogarov , veterano em combate.",
+      "observador": "Registro de campo: Zogarov , veterano catalogado a partir do material oficial."
+    },
+    {
+      "id": "9zy8mYMzUqS0W0rg",
+      "nome": "Mestre Marcial",
+      "citacao": "Não subestime Mestre Marcial em combate.",
+      "observador": "Registro de campo: Mestre Marcial catalogado a partir do material oficial."
+    },
+    {
+      "id": "AuNq7Le07Go25Mxh",
+      "nome": "Humanoide (elfa) Médio",
+      "citacao": "Não subestime Humanoide (elfa) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (elfa) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "ELNLRdEDeW2LLl1g",
+      "nome": "Cavaleiro finntroll",
+      "citacao": "Não subestime Cavaleiro finntroll em combate.",
+      "observador": "Registro de campo: Cavaleiro finntroll catalogado a partir do material oficial."
+    },
+    {
+      "id": "EbtUZF4M66XoSB0R",
+      "nome": "Arcano de Guerra",
+      "citacao": "Não subestime Arcano de Guerra em combate.",
+      "observador": "Registro de campo: Arcano de Guerra catalogado a partir do material oficial."
+    },
+    {
+      "id": "EnrqFIrFSvztLSUh",
+      "nome": "Coronel Dietrich Kranz",
+      "citacao": "Não subestime Coronel Dietrich Kranz em combate.",
+      "observador": "Registro de campo: Coronel Dietrich Kranz catalogado a partir do material oficial."
+    },
+    {
+      "id": "FomY5CdUbrR32H0G",
+      "nome": "Harghan Trozik",
+      "citacao": "Não subestime Harghan Trozik em combate.",
+      "observador": "Registro de campo: Harghan Trozik catalogado a partir do material oficial."
+    },
+    {
+      "id": "HTye7lms5PffU9s4",
+      "nome": "Ginete de Serpe",
+      "citacao": "Não subestime Ginete de Serpe em combate.",
+      "observador": "Registro de campo: Ginete de Serpe catalogado a partir do material oficial."
+    },
+    {
+      "id": "JVRh9e6vkPFcSbY4",
+      "nome": "“Clã da Lótus”",
+      "citacao": "Não subestime “Clã da Lótus” em combate.",
+      "observador": "Registro de campo: “Clã da Lótus” catalogado a partir do material oficial."
+    },
+    {
+      "id": "KUbjU3IviCycMjBF",
+      "nome": "Makhs/Tarkhs Venn",
+      "citacao": "Não subestime Makhs/Tarkhs Venn em combate.",
+      "observador": "Registro de campo: Makhs/Tarkhs Venn catalogado a partir do material oficial."
+    },
+    {
+      "id": "KfvAmEowVdmceRBa",
+      "nome": "Sir Walthon Bronze",
+      "citacao": "Não subestime Sir Walthon Bronze em combate.",
+      "observador": "Registro de campo: Sir Walthon Bronze catalogado a partir do material oficial."
+    },
+    {
+      "id": "NiUW75qRLFUDp58U",
+      "nome": "Humanoide (elfa) Média",
+      "citacao": "Não subestime Humanoide (elfa) Média em combate.",
+      "observador": "Registro de campo: Humanoide (elfa) Média catalogado a partir do material oficial."
+    },
+    {
+      "id": "TolL8tae7d6AsOS5",
+      "nome": "Guarda Palaciano",
+      "citacao": "Não subestime Guarda Palaciano em combate.",
+      "observador": "Registro de campo: Guarda Palaciano catalogado a partir do material oficial."
+    },
+    {
+      "id": "UCfd7O3d0xdbkkTH",
+      "nome": "Soldado Blindado",
+      "citacao": "Não subestime Soldado Blindado em combate.",
+      "observador": "Registro de campo: Soldado Blindado catalogado a partir do material oficial."
+    },
+    {
+      "id": "VwNDxeXP7oRgZWj2",
+      "nome": "Escolta de Elite",
+      "citacao": "Não subestime Escolta de Elite em combate.",
+      "observador": "Registro de campo: Escolta de Elite catalogado a partir do material oficial."
+    },
+    {
+      "id": "W7e41rJaFRnG0LrZ",
+      "nome": "Reggar Wortric",
+      "citacao": "Não subestime Reggar Wortric em combate.",
+      "observador": "Registro de campo: Reggar Wortric catalogado a partir do material oficial."
+    },
+    {
+      "id": "Zx5xJKPIJKQwTEpz",
+      "nome": "Gárgula Abascanta",
+      "citacao": "Não subestime Gárgula Abascanta em combate.",
+      "observador": "Registro de campo: Gárgula Abascanta catalogado a partir do material oficial."
+    },
+    {
+      "id": "bvDBWqpsCAAj6ZRk",
+      "nome": "Purista Veterano",
+      "citacao": "Não subestime Purista Veterano em combate.",
+      "observador": "Registro de campo: Purista Veterano catalogado a partir do material oficial."
+    },
+    {
+      "id": "eedYMwSuzmfIquU4",
+      "nome": "Mizra",
+      "citacao": "Não subestime Mizra em combate.",
+      "observador": "Registro de campo: Mizra catalogado a partir do material oficial."
+    },
+    {
+      "id": "loYr4q7EiVAws2Z9",
+      "nome": "Lady Alyssa",
+      "citacao": "Não subestime Lady Alyssa em combate.",
+      "observador": "Registro de campo: Lady Alyssa catalogado a partir do material oficial."
+    },
+    {
+      "id": "mtQpKzv59cONjdpq",
+      "nome": "Izumo, o Impiedoso",
+      "citacao": "Não subestime Izumo, o Impiedoso em combate.",
+      "observador": "Registro de campo: Izumo, o Impiedoso catalogado a partir do material oficial."
+    },
+    {
+      "id": "nV9cqUQlgenJR4QW",
+      "nome": "Assassino do Graath",
+      "citacao": "Não subestime Assassino do Graath em combate.",
+      "observador": "Registro de campo: Assassino do Graath catalogado a partir do material oficial."
+    },
+    {
+      "id": "shjqy8PtAX1op589",
+      "nome": "Valkaria, onde protege a comunidade nitamuriana. Saiba",
+      "citacao": "Não subestime Valkaria, onde protege a comunidade nitamuriana. Saiba em combate.",
+      "observador": "Registro de campo: Valkaria, onde protege a comunidade nitamuriana. Saiba catalogado a partir do material oficial."
+    },
+    {
+      "id": "tejbbZNS3Uwd2Tzu",
+      "nome": "Assalto veterano",
+      "citacao": "Não subestime Assalto veterano em combate.",
+      "observador": "Registro de campo: Assalto veterano catalogado a partir do material oficial."
+    },
+    {
+      "id": "uy8jB1DUtMcVYtts",
+      "nome": "Maryx Corta-Sangue",
+      "citacao": "Não subestime Maryx Corta-Sangue em combate.",
+      "observador": "Registro de campo: Maryx Corta-Sangue catalogado a partir do material oficial."
+    },
+    {
+      "id": "vRlDjX4NlV3hxASu",
+      "nome": "Pistoleiro",
+      "citacao": "Não subestime Pistoleiro em combate.",
+      "observador": "Registro de campo: Pistoleiro catalogado a partir do material oficial."
+    },
+    {
+      "id": "wjcQo7FvMN6xBIrh",
+      "nome": "Vikras Klinsmann",
+      "citacao": "Não subestime Vikras Klinsmann em combate.",
+      "observador": "Registro de campo: Vikras Klinsmann catalogado a partir do material oficial."
+    },
+    {
+      "id": "2KUa1rKwxwGM5DxX",
+      "nome": "Nialandarena",
+      "citacao": "Não subestime Nialandarena em combate.",
+      "observador": "Registro de campo: Nialandarena catalogado a partir do material oficial."
+    },
+    {
+      "id": "4AD95U9XowJkIbkV",
+      "nome": "Humanoide (humano) Médio",
+      "citacao": "Não subestime Humanoide (humano) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (humano) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "DbAco4ri48U51p6o",
+      "nome": "Kasumi",
+      "citacao": "Não subestime Kasumi em combate.",
+      "observador": "Registro de campo: Kasumi catalogado a partir do material oficial."
+    },
+    {
+      "id": "DehMLH1uTaBbwq0I",
+      "nome": "Sir Alenn Toren",
+      "citacao": "Não subestime Sir Alenn Toren em combate.",
+      "observador": "Registro de campo: Sir Alenn Toren catalogado a partir do material oficial."
+    },
+    {
+      "id": "KeymnHQZYC2ilXUl",
+      "nome": "Nargom Mandíbula",
+      "citacao": "Não subestime Nargom Mandíbula em combate.",
+      "observador": "Registro de campo: Nargom Mandíbula catalogado a partir do material oficial."
+    },
+    {
+      "id": "NyYYWEPNeq3J8vTk",
+      "nome": "Sirrannamena",
+      "citacao": "Não subestime Sirrannamena em combate.",
+      "observador": "Registro de campo: Sirrannamena catalogado a partir do material oficial."
+    },
+    {
+      "id": "QgsUTwo7bcuyMh7V",
+      "nome": "Hippion",
+      "citacao": "Não subestime Hippion em combate.",
+      "observador": "Registro de campo: Hippion catalogado a partir do material oficial."
+    },
+    {
+      "id": "Sm95yVqRizDi4755",
+      "nome": "Fiz-grin",
+      "citacao": "Não subestime Fiz-grin em combate.",
+      "observador": "Registro de campo: Fiz-grin catalogado a partir do material oficial."
+    },
+    {
+      "id": "UL9XTliGA0ECssLD",
+      "nome": "Paladina de Khalmyr",
+      "citacao": "Não subestime Paladina de Khalmyr em combate.",
+      "observador": "Registro de campo: Paladina de Khalmyr catalogado a partir do material oficial."
+    },
+    {
+      "id": "Y53LZgvpbauZTvdf",
+      "nome": "Rodleck Leverick",
+      "citacao": "Não subestime Rodleck Leverick em combate.",
+      "observador": "Registro de campo: Rodleck Leverick catalogado a partir do material oficial."
+    },
+    {
+      "id": "Z5ZJcdxf5AtB9Sbs",
+      "nome": "Danna Arantur",
+      "citacao": "Não subestime Danna Arantur em combate.",
+      "observador": "Registro de campo: Danna Arantur catalogado a partir do material oficial."
+    },
+    {
+      "id": "bPfz94ix55rZjzQ2",
+      "nome": "Humanoide (centauro) Grande",
+      "citacao": "Não subestime Humanoide (centauro) Grande em combate.",
+      "observador": "Registro de campo: Humanoide (centauro) Grande catalogado a partir do material oficial."
+    },
+    {
+      "id": "bRNOqKZb0YVWnQJg",
+      "nome": "Mestre Luriel",
+      "citacao": "Não subestime Mestre Luriel em combate.",
+      "observador": "Registro de campo: Mestre Luriel catalogado a partir do material oficial."
+    },
+    {
+      "id": "bVNBdLnfp3taB4Yc",
+      "nome": "Tannara",
+      "citacao": "Não subestime Tannara em combate.",
+      "observador": "Registro de campo: Tannara catalogado a partir do material oficial."
+    },
+    {
+      "id": "dSpUs1IWblf1uXj8",
+      "nome": "Senhora dos Espinhos",
+      "citacao": "Não subestime Senhora dos Espinhos em combate.",
+      "observador": "Registro de campo: Senhora dos Espinhos catalogado a partir do material oficial."
+    },
+    {
+      "id": "eKbxFAEG8WMVVrHX",
+      "nome": "Gregor Vahn",
+      "citacao": "Não subestime Gregor Vahn em combate.",
+      "observador": "Registro de campo: Gregor Vahn catalogado a partir do material oficial."
+    },
+    {
+      "id": "kU2hXPOhqI5yua0t",
+      "nome": "Val",
+      "citacao": "Não subestime Val em combate.",
+      "observador": "Registro de campo: Val catalogado a partir do material oficial."
+    },
+    {
+      "id": "mdZcoFr5IlwCbwYl",
+      "nome": "Humanoide (minotauro) Médio",
+      "citacao": "Não subestime Humanoide (minotauro) Médio em combate.",
+      "observador": "Registro de campo: Humanoide (minotauro) Médio catalogado a partir do material oficial."
+    },
+    {
+      "id": "pJPMpBW27CXranXH",
+      "nome": "Maryx",
+      "citacao": "Não subestime Maryx em combate.",
+      "observador": "Registro de campo: Maryx catalogado a partir do material oficial."
+    },
+    {
+      "id": "q1J12fTOCgtUG068",
+      "nome": "Sislach Rawia",
+      "citacao": "Não subestime Sislach Rawia em combate.",
+      "observador": "Registro de campo: Sislach Rawia catalogado a partir do material oficial."
+    },
+    {
+      "id": "qieQLcLmbh1APyNc",
+      "nome": "Imperador Tekametsu",
+      "citacao": "Não subestime Imperador Tekametsu em combate.",
+      "observador": "Registro de campo: Imperador Tekametsu catalogado a partir do material oficial."
+    },
+    {
+      "id": "r1BHTwyL2AXWahJt",
+      "nome": "Shiro Nomatsu",
+      "citacao": "Não subestime Shiro Nomatsu em combate.",
+      "observador": "Registro de campo: Shiro Nomatsu catalogado a partir do material oficial."
+    },
+    {
+      "id": "rNdZsZOt8xHjQYIa",
+      "nome": "Vladislav Tpish",
+      "citacao": "Não subestime Vladislav Tpish em combate.",
+      "observador": "Registro de campo: Vladislav Tpish catalogado a partir do material oficial."
+    },
+    {
+      "id": "z9lLIvPCrgcBRpEg",
+      "nome": "Orion Drake",
+      "citacao": "Não subestime Orion Drake em combate.",
+      "observador": "Registro de campo: Orion Drake catalogado a partir do material oficial."
+    },
+    {
+      "id": "3vnUEsqMhrY00smf",
+      "nome": "Prislanya",
+      "citacao": "Não subestime Prislanya em combate.",
+      "observador": "Registro de campo: Prislanya catalogado a partir do material oficial."
+    },
+    {
+      "id": "BYak3sEguw417nZo",
+      "nome": "Reyjane, a Fênix Guardiã",
+      "citacao": "Não subestime Reyjane, a Fênix Guardiã em combate.",
+      "observador": "Registro de campo: Reyjane, a Fênix Guardiã catalogado a partir do material oficial."
+    },
+    {
+      "id": "IEcs14qYZROfDzFd",
+      "nome": "Thwor Khoshkothruk",
+      "citacao": "Não subestime Thwor Khoshkothruk em combate.",
+      "observador": "Registro de campo: Thwor Khoshkothruk catalogado a partir do material oficial."
+    },
+    {
+      "id": "cO9QcGuKRdgP26Hz",
+      "nome": "Nagah Adoradora",
+      "citacao": "Não subestime Nagah Adoradora em combate.",
+      "observador": "Registro de campo: Nagah Adoradora catalogado a partir do material oficial."
+    },
+    {
+      "id": "j1AOUNF3LNl60gKq",
+      "nome": "Samurai visitante",
+      "citacao": "Não subestime Samurai visitante em combate.",
+      "observador": "Registro de campo: Samurai visitante catalogado a partir do material oficial."
+    },
+    {
+      "id": "oepqVWNz77sk9oiP",
+      "nome": "Hit, a guardiã de nimb",
+      "citacao": "Não subestime Hit, a guardiã de nimb em combate.",
+      "observador": "Registro de campo: Hit, a guardiã de nimb catalogado a partir do material oficial."
+    },
+    {
+      "id": "pNSvcPPCT8fkbKqe",
+      "nome": "Guardiã de Glórienn",
+      "citacao": "Não subestime Guardiã de Glórienn em combate.",
+      "observador": "Registro de campo: Guardiã de Glórienn catalogado a partir do material oficial."
+    },
+    {
+      "id": "vho2tK5P4xU4ClN5",
+      "nome": "Tandan, Guardião de Lena",
+      "citacao": "Não subestime Tandan, Guardião de Lena em combate.",
+      "observador": "Registro de campo: Tandan, Guardião de Lena catalogado a partir do material oficial."
+    },
+    {
+      "id": "1NMX1MnW4VcKa9W0",
+      "nome": "Nagah Mística",
+      "citacao": "Não subestime Nagah Mística em combate.",
+      "observador": "Registro de campo: Nagah Mística catalogado a partir do material oficial."
+    },
+    {
+      "id": "OONBkaYgIL5H8cNU",
+      "nome": "Finntroll Feitor",
+      "citacao": "Não subestime Finntroll Feitor em combate.",
+      "observador": "Registro de campo: Finntroll Feitor catalogado a partir do material oficial."
+    },
+    {
+      "id": "QgdHCkwdoyPeaeqm",
+      "nome": "Orc Chefe",
+      "citacao": "Não subestime Orc Chefe em combate.",
+      "observador": "Registro de campo: Orc Chefe catalogado a partir do material oficial."
+    },
+    {
+      "id": "p2zN7pjR6e81HHAm",
+      "nome": "Guarda de Cidade",
+      "citacao": "Não subestime Guarda de Cidade em combate.",
+      "observador": "Registro de campo: Guarda de Cidade catalogado a partir do material oficial."
+    },
+    {
+      "id": "6aMkxA9R1RxeXMvE",
+      "nome": "Caius & Ticius",
+      "citacao": "Não subestime Caius & Ticius em combate.",
+      "observador": "Registro de campo: Caius & Ticius catalogado a partir do material oficial."
+    },
+    {
+      "id": "6d7q4NHA2q2lbnGq",
+      "nome": "Batalha de Malpetrim",
+      "citacao": "Não subestime Batalha de Malpetrim em combate.",
+      "observador": "Registro de campo: Batalha de Malpetrim catalogado a partir do material oficial."
+    },
+    {
+      "id": "o6ylT6dqJecMWZWB",
+      "nome": "Galanodel",
+      "citacao": "Não subestime Galanodel em combate.",
+      "observador": "Registro de campo: Galanodel catalogado a partir do material oficial."
+    },
+    {
+      "id": "tOqfRYHp8uEtoBiM",
+      "nome": "Líder Cultista",
+      "citacao": "Não subestime Líder Cultista em combate.",
+      "observador": "Registro de campo: Líder Cultista catalogado a partir do material oficial."
+    },
+    {
+      "id": "5G8wKKzmLWSDkX1B",
+      "nome": "Zordoelaram",
+      "citacao": "Não subestime Zordoelaram em combate.",
+      "observador": "Registro de campo: Zordoelaram catalogado a partir do material oficial."
+    },
+    {
+      "id": "Fn39JMOHDOukRyfQ",
+      "nome": "Comissário Vigílico",
+      "citacao": "Não subestime Comissário Vigílico em combate.",
+      "observador": "Registro de campo: Comissário Vigílico catalogado a partir do material oficial."
+    },
+    {
+      "id": "hMV2OMrh0MWMLjvf",
+      "nome": "Capanga",
+      "citacao": "Não subestime Capanga em combate.",
+      "observador": "Registro de campo: Capanga catalogado a partir do material oficial."
+    },
+    {
+      "id": "kjHMUSGJA6ahdzwG",
+      "nome": "Vigilante",
+      "citacao": "Não subestime Vigilante em combate.",
+      "observador": "Registro de campo: Vigilante catalogado a partir do material oficial."
+    },
+    {
+      "id": "yDLS4d4jTJKumxwj",
+      "nome": "Executor",
+      "citacao": "Não subestime Executor em combate.",
+      "observador": "Registro de campo: Executor catalogado a partir do material oficial."
+    },
+    {
+      "id": "f7DycgJEkaZ84GAK",
+      "nome": "Cultista do Devorador",
+      "citacao": "Mesmo entre as pedras esquecidas da cidade, a Tormenta já encontrou devotos dispostos a abrir caminho.",
+      "observador": "Registro de campo: Cultista do Devorador (ND ½) empunha adagas em ataques duplos e possui anatomia anômala capaz de anular críticos e ataques furtivos."
+    },
+    {
+      "id": "9dKEmyH1R6iwXPP4",
+      "nome": "Anaconda",
+      "citacao": "Uma serpente colossal capaz de esmagar embarcações e engolir presas inteiras em questão de segundos.",
+      "observador": "Registro de campo: Anaconda (ND 11) combina bote de mandíbula, agarrão aprimorado, constrição contínua e engolir com regeneração acelerada."
     }
   ]
 }
