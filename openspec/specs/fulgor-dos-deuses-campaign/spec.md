@@ -183,7 +183,6 @@ The compendium `packs/Diarios_T20` SHALL contain *Fúlgor dos Deuses — Ediçã
 - **WHEN** `npm run validate:fullgor28` executes
 - **THEN** the journal has 7 valid 16-char pages, all 3 tables have 6, 10, and 8 valid 16-char results respectively, and the macro is a valid `script` macro
 
-
 ### Requirement: Canonical Threat Actors and Hazards of Fúlgor dos Deuses Edition 29
 Threats and hazards from Edition 29 (*Dor Profunda*) SHALL reside in hierarchical pack `rt20-029-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-29/rt20-029-ameacas` with 16-char `fld29*` IDs, 34 skills, dynamic defense base (`base + des === value`), atomic abilities, and exclusive 2-Minute Tabletop transparent tokens (`3x3` Enorme, `4x4` Colossal).
 
@@ -300,3 +299,89 @@ All canonical threats and complex hazards from Edition 32 (*Como um Deus*) SHALL
 - **GIVEN** the Edition 32 documents across `rt20-032-*`
 - **WHEN** `npm run validate:fullgor32` executes
 - **THEN** all actors, hazards, items, 7-page journal, 3 tables, and macro pass with 0 errors
+
+### Requirement: Canonical Threat Actors and Hazards of Fúlgor dos Deuses Edition 33
+All canonical threats and complex hazards from Edition 33 (*Visita à Memória*) SHALL reside in `rt20-033-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-ameacas` with 16-char `fld33*` IDs, 34 skills, dynamic defense base (`base + des === value`), atomic abilities, individual spells for Probo, embedded physical equipment (`equipado: false`), and 2-Minute Tabletop transparent tokens (`1x1` Medium, `2x2` Large).
+
+#### Scenario: Probo and Klunc, o Bárbaro schema validation
+- **GIVEN** the two Edition 33 threats (`Probo` ND 11 and `Klunc, o Bárbaro` ND 13)
+- **WHEN** the actor documents are validated
+- **THEN** Probo is Medium (`1x1`), defense 40 (`base 38 + Des 2`), PV 550, PM 58, CD 31, `Espada bastarda sagrada x3 +26 (1d10+23, 19, +2d6 frio)`, atomic abilities (`Analisar Suspeito`, `Ler seus Direitos`, `Negar Recurso`), 4 individual spell items (`Disfarce Ilusório`, `Dissipar Magia`, `Imobilizar`, `Silêncio`), and embedded equipment (`equipado: false`)
+- **AND** Klunc, o Bárbaro is Large (`2x2`), defense 42 (`base 41 + Des 1`), PV 410, RD 15, `Machado de guerra energético x3 +38 (3d6+35 essência, x3)`, atomic abilities (`Amigo de Klunc`, `Klunc Mais Klunc`, `Klunc Não Morre`, `Klunc Quebra`, `Klunc Quase Ogro`), and embedded equipment (`equipado: false`)
+
+#### Scenario: Edition 33 complex hazards validation
+- **GIVEN** the four Edition 33 complex hazards (`A Ruína que Lembra`, `Selva de Pedra`, `Tomos Infinitos`, `Batalhas Históricas`, all ND 13)
+- **WHEN** the hazard documents are inspected
+- **THEN** all four use type `hazard`, ND `13`, valid 2-Minute Tabletop tokens, and verbatim rules and DCs from pages 7, 10, 14, and 16
+
+### Requirement: Edition 33 Pantheon Blessings, Tomo da Memória Rewards, Journal, Roll Tables, and Macro
+`rt20-033-poderes` SHALL contain the 7 Pantheon blessings and 6 Tomo da Memória historical visions with valid `ActiveEffects`, `rt20-033-diarios` SHALL contain the 7-page adventure journal *Fúlgor dos Deuses — Edição 33: Visita à Memória*, `rt20-033-tabelas` SHALL contain 3 roll tables (`1d6` each), and `rt20-033-macros` SHALL contain the interactive Edition 33 tracker macro.
+
+#### Scenario: Validating Edition 33 compliance suite
+- **GIVEN** the Edition 33 documents across `rt20-033-*`
+- **WHEN** `npm run validate:fullgor33` executes
+- **THEN** all actors, hazards, powers, 7-page journal, 3 tables, and macro pass with 0 errors
+
+### Requirement: Canonical Threat Actors of Fúlgor dos Deuses Edition 21
+All 5 threats from Edition 21 (*A Cripta de Keenn*) SHALL reside in `rt20-021-ameacas` under `packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas` with 16-char `fld21*` IDs, 34 skills, dynamic defense base (`base + des === value`), atomic abilities, embedded equipment (`equipado: false`), and 2-Minute Tabletop tokens.
+
+#### Scenario: Edition 21 threats schema validation
+- **GIVEN** Gorlogg do Rancor (ND 1), Cicatriz de Keenn (ND 1/2), Guardião das Cinzas (ND 1/2), Protetor de Keenn (ND 1), and Protetor Fullgori (ND 2)
+- **WHEN** `npm run validate:fullgor21` executes
+- **THEN** all 5 actors pass statblock, skill, equipment, token, and Fullgor trait assertions with 0 errors
+
+### Requirement: Adventure Journal, Roll Table, and Narrative Macro for Edition 21
+`rt20-021-diarios` SHALL contain *Fúlgor dos Deuses — Edição 21: A Cripta de Keenn* (5+ pages), `rt20-021-tabelas` SHALL contain the *Armas da Ira (1d4)* roll table, and `rt20-021-macros` SHALL contain the Edition 21 tracker macro.
+
+#### Scenario: Edition 21 journal, table, and macro validation
+- **GIVEN** the Edition 21 documents across `rt20-021-{diarios,tabelas,macros}`
+- **WHEN** `npm run validate:fullgor21` executes
+- **THEN** all pages, table results, and macro script validate with 0 errors
+
+### Requirement: Canonical Threat Actors and Relic Weapon of Fúlgor dos Deuses Edition 22
+All 3 threats from Edition 22 (*Promessa de Cinzas*) SHALL reside in `rt20-022-ameacas` (`fld22*` IDs, 34 skills, dynamic defense base, 2MTT tokens), and the magic halberd *Promessa das Cinzas* SHALL reside in `rt20-022-armas`.
+
+#### Scenario: Edition 22 threats and weapon validation
+- **GIVEN** Slark (ND 1), Slark Fullgori (ND 1), Avatar da Promessa (ND 3), and Promessa das Cinzas
+- **WHEN** `npm run validate:fullgor22` executes
+- **THEN** all actors and the weapon pass schema, skill, equipment, and token assertions with 0 errors
+
+### Requirement: Adventure Journal, Roll Table, and Macro for Edition 22
+`rt20-022-diarios` SHALL contain *Fúlgor dos Deuses — Edição 22: Promessa de Cinzas* (5+ pages), `rt20-022-tabelas` SHALL contain a campaign table, and `rt20-022-macros` SHALL contain the Edition 22 tracker macro.
+
+#### Scenario: Edition 22 journal, table, and macro validation
+- **GIVEN** the Edition 22 documents across `rt20-022-{diarios,tabelas,macros}`
+- **WHEN** `npm run validate:fullgor22` executes
+- **THEN** all pages, table results, and macro script validate with 0 errors
+
+### Requirement: Canonical Threat Actors of Fúlgor dos Deuses Edition 23
+All 6 threats from Edition 23 (*Glória à Humanidade*) SHALL reside in `rt20-023-ameacas` (`fld23*` IDs, 34 skills, dynamic defense base, individual spells for Acólito, embedded equipment `equipado: false`, 2MTT tokens).
+
+#### Scenario: Edition 23 threats schema validation
+- **GIVEN** Carvarel Enfraquecido (ND 1), Carvarel Fullgori (ND 2), Cultista da Pureza Divina (ND 1/2), Espião Purista (ND 1), Acólito da Pureza Divina (ND 2), and Ídolo Fullgori (ND 1)
+- **WHEN** `npm run validate:fullgor23` executes
+- **THEN** all 6 actors pass statblock, skill, spell, equipment, and token assertions with 0 errors
+
+### Requirement: Adventure Journal, Roll Table, and Macro for Edition 23
+`rt20-023-diarios` SHALL contain *Fúlgor dos Deuses — Edição 23: Glória à Humanidade* (5+ pages), `rt20-023-tabelas` SHALL contain a campaign table, and `rt20-023-macros` SHALL contain the Edition 23 tracker macro.
+
+#### Scenario: Edition 23 journal, table, and macro validation
+- **GIVEN** the Edition 23 documents across `rt20-023-{diarios,tabelas,macros}`
+- **WHEN** `npm run validate:fullgor23` executes
+- **THEN** all pages, table results, and macro script validate with 0 errors
+
+### Requirement: Canonical Threat Actors of Fúlgor dos Deuses Edition 24
+All 3 threats from Edition 24 (*O Jardim e o Tumor*) SHALL reside in `rt20-024-ameacas` (`fld24*` IDs, 34 skills, dynamic defense base, atomic abilities, Fullgor traits, and 2MTT tokens).
+
+#### Scenario: Edition 24 threats schema validation
+- **GIVEN** Emissária Deturpada (ND 4), Zumbis Fullgori (ND 1/2), and Criança do Solo Mudo (ND 1/2)
+- **WHEN** `npm run validate:fullgor24` executes
+- **THEN** all 3 actors pass statblock, skill, Fullgor trait, and token assertions with 0 errors
+
+### Requirement: Adventure Journal, Roll Table, and Macro for Edition 24
+`rt20-024-diarios` SHALL contain *Fúlgor dos Deuses — Edição 24: O Jardim e o Tumor* (5+ pages), `rt20-024-tabelas` SHALL contain the *Cura Agressiva (1d4)* roll table, and `rt20-024-macros` SHALL contain the Edition 24 tracker macro.
+
+#### Scenario: Edition 24 journal, table, and macro validation
+- **GIVEN** the Edition 24 documents across `rt20-024-{diarios,tabelas,macros}`
+- **WHEN** `npm run validate:fullgor24` executes
+- **THEN** all pages, table results, and macro script validate with 0 errors

@@ -1,0 +1,244 @@
+{
+  "material_id": "RT20-004",
+  "cobertura_pdf": "100% (10/10)",
+  "gerado_em": "2026-12-10T21:14:10.774Z",
+  "artefatos": [
+    {
+      "artefato_id": "actor:rt20-004:dd04Act000000001",
+      "nome": "borr",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000001",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        6,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-004:dd04Act000000002",
+      "nome": "minotauro da manada",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000002",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-004:dd04Act000000003",
+      "nome": "minotauro da manada adolescente",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000003",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-004:dd04Act000000004",
+      "nome": "frisiano",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000004",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        8,
+        9,
+        10,
+        15,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-004:dd04Act000000005",
+      "nome": "serpe branca",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000005",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        7,
+        9,
+        11,
+        12,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-004:dd04Act000000006",
+      "nome": "zumbi",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000006",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        8,
+        10,
+        16,
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-004:dd04Act000000007",
+      "nome": "turba zumbi",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000007",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        10,
+        16,
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "journalentry:rt20-004:dd04Jrn000000001",
+      "nome": "Duelo de Dragões — Edição 4",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.dd04Jrn000000001",
+      "pack_destino_hierarquico": "rt20-004-diarios",
+      "paginas_pdf": [
+        3,
+        4,
+        6,
+        11,
+        12
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "macro:rt20-004:dd04Mac000000001",
+      "nome": "Rastreador: Duelo de Dragões — Edição 4",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-macros.Macro.dd04Mac000000001",
+      "pack_destino_hierarquico": "rt20-004-macros",
+      "paginas_pdf": [
+        3,
+        4,
+        6,
+        11,
+        12
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "rolltable:rt20-004:dd04Tbl000000001",
+      "nome": "Duelo de Dragões — Encontros (Edição 4)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-tabelas.RollTable.dd04Tbl000000001",
+      "pack_destino_hierarquico": "rt20-004-tabelas",
+      "paginas_pdf": [
+        3,
+        4,
+        6,
+        11,
+        12
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    }
+  ]
+}

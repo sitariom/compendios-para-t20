@@ -1142,7 +1142,7 @@ function buildNpcEquipmentItem({ name, qtd = 1, raw = '' }) {
 }
 
 function isWeaponClause(normName) {
-  return /^(adaga|azagaia|espada|machado|lanca|lança|arco|besta|cimitarra|foice|maca|maça|machadinha|clava|mangual|tridente|chicote|pistola|alabarda|tacape|montante|corrente|kum|armamento|braco)/.test(normName);
+  return /^(adaga|azagaia|espada|machado|lanca|lança|arco|besta|cimitarra|foice|maca|maça|machadinha|clava|mangual|tridente|chicote|pistola|alabarda|tacape|montante|corrente|kum|armamento|braco|zipana)/.test(normName);
 }
 
 function syncActorEquipmentItems(actorDoc, embeddedDocs = []) {

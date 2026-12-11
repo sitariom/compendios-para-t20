@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.4.3",
+  "version": "2.5.0",
   "authors": [
     {
       "name": "sitariom",
@@ -292,10 +292,766 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0233-ameacas",
+      "label": "Ameaças (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-armas",
+      "label": "Armas (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-classes",
+      "label": "Classes (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-diarios",
+      "label": "Diários (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-magias",
+      "label": "Magias (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-poderes",
+      "label": "Poderes & Parceiros (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-racas",
+      "label": "Raças (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0233-tabelas",
+      "label": "Tabelas (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-001-ameacas",
+      "label": "Ameaças (RT20-001)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-001-diarios",
+      "label": "Diários (RT20-001)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-001-macros",
+      "label": "Macros (RT20-001)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-001-tabelas",
+      "label": "Tabelas (RT20-001)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-002-ameacas",
+      "label": "Ameaças (RT20-002)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-002-diarios",
+      "label": "Diários (RT20-002)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-002-macros",
+      "label": "Macros (RT20-002)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-002-tabelas",
+      "label": "Tabelas (RT20-002)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-003-ameacas",
+      "label": "Ameaças (RT20-003)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-003-diarios",
+      "label": "Diários (RT20-003)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-003-macros",
+      "label": "Macros (RT20-003)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-003-tabelas",
+      "label": "Tabelas (RT20-003)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-004-ameacas",
+      "label": "Ameaças (RT20-004)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-004-diarios",
+      "label": "Diários (RT20-004)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-004-macros",
+      "label": "Macros (RT20-004)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-004-tabelas",
+      "label": "Tabelas (RT20-004)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-005-ameacas",
+      "label": "Ameaças (RT20-005)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-005-diarios",
+      "label": "Diários (RT20-005)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-005-macros",
+      "label": "Macros (RT20-005)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-005-tabelas",
+      "label": "Tabelas (RT20-005)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-006-ameacas",
+      "label": "Ameaças (RT20-006)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-006-diarios",
+      "label": "Diários (RT20-006)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-006-macros",
+      "label": "Macros (RT20-006)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-006-tabelas",
+      "label": "Tabelas (RT20-006)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-007-ameacas",
+      "label": "Ameaças (RT20-007)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-007-diarios",
+      "label": "Diários (RT20-007)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-007-macros",
+      "label": "Macros (RT20-007)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-007-tabelas",
+      "label": "Tabelas (RT20-007)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-008-ameacas",
+      "label": "Ameaças (RT20-008)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-008-diarios",
+      "label": "Diários (RT20-008)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-008-macros",
+      "label": "Macros (RT20-008)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-008-tabelas",
+      "label": "Tabelas (RT20-008)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-009-ameacas",
+      "label": "Ameaças (RT20-009)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-009-diarios",
+      "label": "Diários (RT20-009)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-009-macros",
+      "label": "Macros (RT20-009)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-009-tabelas",
+      "label": "Tabelas (RT20-009)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-010-ameacas",
+      "label": "Ameaças (RT20-010)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-010-diarios",
+      "label": "Diários (RT20-010)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-010-macros",
+      "label": "Macros (RT20-010)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-010-tabelas",
+      "label": "Tabelas (RT20-010)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-011-ameacas",
+      "label": "Ameaças (RT20-011)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-011-diarios",
+      "label": "Diários (RT20-011)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-011-macros",
+      "label": "Macros (RT20-011)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-011-tabelas",
+      "label": "Tabelas (RT20-011)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-012-ameacas",
+      "label": "Ameaças (RT20-012)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-012-diarios",
+      "label": "Diários (RT20-012)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-012-macros",
+      "label": "Macros (RT20-012)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-012-tabelas",
+      "label": "Tabelas (RT20-012)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-013-ameacas",
+      "label": "Ameaças (RT20-013)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-013-diarios",
+      "label": "Diários (RT20-013)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-013-macros",
+      "label": "Macros (RT20-013)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-013-tabelas",
+      "label": "Tabelas (RT20-013)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-014-ameacas",
+      "label": "Ameaças (RT20-014)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-014-diarios",
+      "label": "Diários (RT20-014)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-014-macros",
+      "label": "Macros (RT20-014)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-014-tabelas",
+      "label": "Tabelas (RT20-014)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-015-ameacas",
+      "label": "Ameaças (RT20-015)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-015-diarios",
+      "label": "Diários (RT20-015)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-015-macros",
+      "label": "Macros (RT20-015)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-015-tabelas",
+      "label": "Tabelas (RT20-015)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-016-ameacas",
+      "label": "Ameaças (RT20-016)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-016-diarios",
+      "label": "Diários (RT20-016)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-016-macros",
+      "label": "Macros (RT20-016)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-016-tabelas",
+      "label": "Tabelas (RT20-016)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-017-ameacas",
+      "label": "Ameaças (RT20-017)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-017-diarios",
+      "label": "Diários (RT20-017)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-017-macros",
+      "label": "Macros (RT20-017)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-017-tabelas",
+      "label": "Tabelas (RT20-017)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-018-ameacas",
+      "label": "Ameaças (RT20-018)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-018-diarios",
+      "label": "Diários (RT20-018)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-018-macros",
+      "label": "Macros (RT20-018)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-018-tabelas",
+      "label": "Tabelas (RT20-018)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-019-ameacas",
+      "label": "Ameaças (RT20-019)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-019-diarios",
+      "label": "Diários (RT20-019)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-019-macros",
+      "label": "Macros (RT20-019)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-019-tabelas",
+      "label": "Tabelas (RT20-019)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-020-ameacas",
+      "label": "Ameaças (RT20-020)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-020-diarios",
+      "label": "Diários (RT20-020)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-020-macros",
+      "label": "Macros (RT20-020)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-020-tabelas",
+      "label": "Tabelas (RT20-020)",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-ameacas",
+      "label": "Ameaças (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-diarios",
+      "label": "Diários (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-macros",
+      "label": "Macros (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-021-tabelas",
+      "label": "Tabelas (RT20-021)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-ameacas",
+      "label": "Ameaças (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-armas",
+      "label": "Armas (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-diarios",
+      "label": "Diários (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-macros",
+      "label": "Macros (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-022-tabelas",
+      "label": "Tabelas (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-ameacas",
+      "label": "Ameaças (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-diarios",
+      "label": "Diários (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-macros",
+      "label": "Macros (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-023-tabelas",
+      "label": "Tabelas (RT20-023)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-ameacas",
+      "label": "Ameaças (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-diarios",
+      "label": "Diários (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-macros",
+      "label": "Macros (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-tabelas",
+      "label": "Tabelas (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "rt20-025-ameacas",
       "label": "Ameaças (RT20-025)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-ameacas",
       "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-025-diarios",
+      "label": "Diários (RT20-025)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-025-macros",
+      "label": "Macros (RT20-025)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-025-tabelas",
+      "label": "Tabelas (RT20-025)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -593,6 +1349,41 @@
       "system": "tormenta20"
     },
     {
+      "name": "rt20-033-ameacas",
+      "label": "Ameaças (RT20-033)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-033-diarios",
+      "label": "Diários (RT20-033)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-033-macros",
+      "label": "Macros (RT20-033)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-033-poderes",
+      "label": "Poderes & Parceiros (RT20-033)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-033-tabelas",
+      "label": "Tabelas (RT20-033)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-voz-mares-ameacas",
       "label": "Ameaças & Perigos (A Voz das Marés)",
       "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
@@ -745,6 +1536,523 @@
       "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-tabelas",
       "type": "RollTable",
       "system": "tormenta20"
+    },
+    {
+      "name": "rt20-001-armas",
+      "label": "RT20 #1 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-001-equipamentos",
+      "label": "RT20 #1 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-002-armas",
+      "label": "RT20 #2 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-002-equipamentos",
+      "label": "RT20 #2 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-003-armas",
+      "label": "RT20 #3 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-003-equipamentos",
+      "label": "RT20 #3 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-004-armas",
+      "label": "RT20 #4 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-004-equipamentos",
+      "label": "RT20 #4 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-005-armas",
+      "label": "RT20 #5 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-005-equipamentos",
+      "label": "RT20 #5 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-006-armas",
+      "label": "RT20 #6 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-006-equipamentos",
+      "label": "RT20 #6 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-007-armas",
+      "label": "RT20 #7 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-007-equipamentos",
+      "label": "RT20 #7 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-008-armas",
+      "label": "RT20 #8 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-008-equipamentos",
+      "label": "RT20 #8 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-009-armas",
+      "label": "RT20 #9 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-009-equipamentos",
+      "label": "RT20 #9 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-009-consumiveis",
+      "label": "RT20 #9 (Duelo de Dragões) - Consumíveis",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-consumiveis",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-010-armas",
+      "label": "RT20 #10 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-010-equipamentos",
+      "label": "RT20 #10 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-010-consumiveis",
+      "label": "RT20 #10 (Duelo de Dragões) - Consumíveis",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-consumiveis",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-011-armas",
+      "label": "RT20 #11 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-011-equipamentos",
+      "label": "RT20 #11 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-011-consumiveis",
+      "label": "RT20 #11 (Duelo de Dragões) - Consumíveis",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-consumiveis",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-012-armas",
+      "label": "RT20 #12 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-012-equipamentos",
+      "label": "RT20 #12 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-013-armas",
+      "label": "RT20 #13 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-013-equipamentos",
+      "label": "RT20 #13 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-013-consumiveis",
+      "label": "RT20 #13 (Duelo de Dragões) - Consumíveis",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-consumiveis",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-014-armas",
+      "label": "RT20 #14 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-014-equipamentos",
+      "label": "RT20 #14 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-015-armas",
+      "label": "RT20 #15 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-015-equipamentos",
+      "label": "RT20 #15 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-015-consumiveis",
+      "label": "RT20 #15 (Duelo de Dragões) - Consumíveis",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-consumiveis",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-016-armas",
+      "label": "RT20 #16 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-016-equipamentos",
+      "label": "RT20 #16 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-016-consumiveis",
+      "label": "RT20 #16 (Duelo de Dragões) - Consumíveis",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-consumiveis",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-017-armas",
+      "label": "RT20 #17 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-017-equipamentos",
+      "label": "RT20 #17 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-017-consumiveis",
+      "label": "RT20 #17 (Duelo de Dragões) - Consumíveis",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-consumiveis",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-018-armas",
+      "label": "RT20 #18 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-018-equipamentos",
+      "label": "RT20 #18 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-019-armas",
+      "label": "RT20 #19 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-019-equipamentos",
+      "label": "RT20 #19 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-020-armas",
+      "label": "RT20 #20 (Duelo de Dragões) - Armas",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-armas",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rt20-020-equipamentos",
+      "label": "RT20 #20 (Duelo de Dragões) - Equipamentos",
+      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-equipamentos",
+      "type": "Item",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "url": "https://github.com/sitariom/compendios-para-t20",

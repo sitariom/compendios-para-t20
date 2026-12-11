@@ -1,0 +1,9 @@
+2026/12/10-18:25:45.687 a38 Recovering log #28
+2026/12/10-18:25:45.687 a38 Level-0 table #30: started
+2026/12/10-18:25:45.720 a38 Level-0 table #30: 1418 bytes OK
+2026/12/10-18:25:45.731 a38 Delete type=0 #28
+2026/12/10-18:25:45.732 a38 Delete type=3 #27
+2026/12/10-18:25:45.732 73bc Compacting 4@0 + 0@1 files
+2026/12/10-18:25:45.741 73bc Generated table #32@0: 4 keys, 1418 bytes
+2026/12/10-18:25:45.741 73bc Compacted 4@0 + 0@1 files => 1418 bytes
+2026/12/10-18:25:45.743 73bc compacted to: files[ 0 1 0 0 0 0 0 ]

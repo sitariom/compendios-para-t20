@@ -22,6 +22,7 @@ const CATALOGO_DIR = path.join(ROOT_DIR, 'catalogo');
 const MATERIAIS_DIR = path.join(CATALOGO_DIR, 'materiais');
 
 const SOURCE_PATHS = {
+  duelo: process.env.T20_DUELO_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/Duelo_de_dragoes',
   fullgor: process.env.T20_FULLGOR_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/Fullgor_dos_Deuses',
   dbEdicoes: process.env.T20_DB_EDICOES_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/dragao_brasil/Edicoes_Completas',
   dbAcervo: process.env.DB_ACERVO_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/DB_Acervo_Completo',
@@ -77,6 +78,16 @@ const EDITION_METADATA = {
   'DB-0230': { serie: 'Dragão Brasil', campanha: null, edicao: 230, titulo: 'Dragão Brasil #230', pdfMatch: /230/ },
   'DB-0231': { serie: 'Dragão Brasil', campanha: null, edicao: 231, titulo: 'Dragão Brasil #231', pdfMatch: /231/ },
   'DB-0232': { serie: 'Dragão Brasil', campanha: null, edicao: 232, titulo: 'Dragão Brasil #232', pdfMatch: /232/ },
+  'DB-0233': { serie: 'Dragão Brasil', campanha: null, edicao: 233, titulo: 'Dragão Brasil #233', pdfMatch: /233/ },
+  ...Object.fromEntries(Array.from({ length: 20 }, (_, i) => {
+    const n = i + 1;
+    const id = `RT20-${String(n).padStart(3, '0')}`;
+    return [id, { serie: 'Revista Tormenta 20', campanha: 'Duelo de Dragões', edicao: n, titulo: `Duelo de Dragões — Edição ${n}`, pdfMatch: new RegExp(`(?:#|-)${n}(?:\\.pdf|$)`, 'i') }];
+  })),
+  'RT20-021': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 21, titulo: 'Fúlgor dos Deuses — Edição 21: A Cripta de Keenn', pdfMatch: /#21|RT20-21/i },
+  'RT20-022': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 22, titulo: 'Fúlgor dos Deuses — Edição 22: Promessa de Cinzas', pdfMatch: /#22|RT20-22/i },
+  'RT20-023': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 23, titulo: 'Fúlgor dos Deuses — Edição 23: Glória à Humanidade', pdfMatch: /#23|RT20-23/i },
+  'RT20-024': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 24, titulo: 'Fúlgor dos Deuses — Edição 24: O Jardim e o Tumor', pdfMatch: /#24|RT20-24/i },
   'RT20-025': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 25, titulo: 'Fúlgor dos Deuses — Edição 25', pdfMatch: /RT20-25/i },
   'RT20-026': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 26, titulo: 'Fúlgor dos Deuses — Edição 26: Forja da Vingança', pdfMatch: /RT20-26/i },
   'RT20-027': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 27, titulo: 'Fúlgor dos Deuses — Edição 27: Dia e Noite', pdfMatch: /RT20-27/i },
@@ -84,7 +95,8 @@ const EDITION_METADATA = {
   'RT20-029': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 29, titulo: 'Fúlgor dos Deuses — Edição 29: Dor Profunda', pdfMatch: /RT20-29/i },
   'RT20-030': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 30, titulo: 'Fúlgor dos Deuses — Edição 30: Guerra e Paz', pdfMatch: /RT20-30/i },
   'RT20-031': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 31, titulo: 'Fúlgor dos Deuses — Edição 31: Pecados do Pai', pdfMatch: /RT20-31/i },
-  'RT20-032': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 32, titulo: 'Fúlgor dos Deuses — Edição 32: Como um Deus', pdfMatch: /RT20-32/i }
+  'RT20-032': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 32, titulo: 'Fúlgor dos Deuses — Edição 32: Como um Deus', pdfMatch: /RT20-32/i },
+  'RT20-033': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 33, titulo: 'Fúlgor dos Deuses — Edição 33: Visita à Memória', pdfMatch: /RT20-33/i }
 };
 
 const T20_VALIDO_CATALOG = [
@@ -171,9 +183,11 @@ function collectScriptIdMap() {
   for (const file of files) {
     let matId = null;
     const dbMatch = file.match(/db(22[6-9]|23[0-9])/i);
-    const flMatch = file.match(/fullgor(2[5-9]|3[0-9])/i);
+    const flMatch = file.match(/fullgor(2[1-9]|3[0-9])/i);
+    const ddMatch = file.match(/duelo(0?[1-9]|1[0-9]|20)/i);
     if (dbMatch) matId = `DB-0${dbMatch[1]}`;
     else if (flMatch) matId = `RT20-0${flMatch[1]}`;
+    else if (ddMatch) matId = `RT20-${String(parseInt(ddMatch[1], 10)).padStart(3, '0')}`;
     else {
       const pubEntry = T20_VALIDO_CATALOG.find(p => file.includes(`pub-${p.scriptSlug}`));
       if (pubEntry) matId = pubEntry.id;
@@ -212,6 +226,25 @@ function collectPdfsRecursive(dir, results = []) {
 
 function discoverPdfFiles() {
   const byId = new Map();
+
+  if (fs.existsSync(SOURCE_PATHS.duelo)) {
+    for (const full of collectPdfsRecursive(SOURCE_PATHS.duelo)) {
+      const f = path.basename(full);
+      const m1 = f.match(/(?:#|-)(\d+)(?:\.pdf|$)/i);
+      const edNum = m1 ? parseInt(m1[1], 10) : null;
+      const id = edNum ? `RT20-${String(edNum).padStart(3, '0')}` : `MAT-${slugify(f)}`;
+      if (!byId.has(id)) {
+        byId.set(id, {
+          id,
+          serie: 'Revista Tormenta 20',
+          campanha: 'Duelo de Dragões',
+          edicao: edNum,
+          titulo: `Duelo de Dragões — Edição ${edNum || f}`,
+          arquivo: full
+        });
+      }
+    }
+  }
 
   if (fs.existsSync(SOURCE_PATHS.fullgor)) {
     for (const full of collectPdfsRecursive(SOURCE_PATHS.fullgor)) {

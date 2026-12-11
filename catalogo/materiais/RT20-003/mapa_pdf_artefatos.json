@@ -1,0 +1,260 @@
+{
+  "material_id": "RT20-003",
+  "cobertura_pdf": "100% (10/10)",
+  "gerado_em": "2026-12-10T21:14:05.760Z",
+  "artefatos": [
+    {
+      "artefato_id": "actor:rt20-003:dd03Act000000001",
+      "nome": "carcaju",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000001",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        15,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-003:dd03Act000000002",
+      "nome": "cerise",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000002",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-003:dd03Act000000003",
+      "nome": "hip higgarin",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000003",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        10,
+        11,
+        13,
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-003:dd03Act000000004",
+      "nome": "kallyagrai do frio inferior",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000004",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        8,
+        13,
+        14,
+        15,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-003:dd03Act000000005",
+      "nome": "kallyagrai do frio superior",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000005",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        8,
+        14,
+        15,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-003:dd03Act000000006",
+      "nome": "kobold patrulheiro",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000006",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "actor:rt20-003:dd03Act000000007",
+      "nome": "kobold corajoso",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000007",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "journalentry:rt20-003:dd03Jrn000000001",
+      "nome": "Duelo de Dragões — Edição 3",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-diarios.JournalEntry.dd03Jrn000000001",
+      "pack_destino_hierarquico": "rt20-003-diarios",
+      "paginas_pdf": [
+        4,
+        5,
+        6,
+        15,
+        16,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "macro:rt20-003:dd03Mac000000001",
+      "nome": "Rastreador: Duelo de Dragões — Edição 3",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-macros.Macro.dd03Mac000000001",
+      "pack_destino_hierarquico": "rt20-003-macros",
+      "paginas_pdf": [
+        4,
+        5,
+        6,
+        15,
+        16,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    },
+    {
+      "artefato_id": "rolltable:rt20-003:dd03Tbl000000001",
+      "nome": "Duelo de Dragões — Encontros (Edição 3)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-tabelas.RollTable.dd03Tbl000000001",
+      "pack_destino_hierarquico": "rt20-003-tabelas",
+      "paginas_pdf": [
+        4,
+        5,
+        6,
+        15,
+        16,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "VALIDADO"
+    }
+  ]
+}
