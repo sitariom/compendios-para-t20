@@ -1,0 +1,2928 @@
+{
+  "material_id": "DB-0233",
+  "cobertura_pdf": "96% (102/106)",
+  "gerado_em": "2026-12-10T05:44:39.960Z",
+  "artefatos": [
+    {
+      "artefato_id": "actor:db-0233:gq8233AxelConstr",
+      "nome": "Axel",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233AxelConstr",
+      "pack_destino_hierarquico": "db-0233-ameacas",
+      "paginas_pdf": [
+        51,
+        55,
+        56,
+        57
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:db-0233:gq8233BracoMecan",
+      "nome": "Braço Mecânico",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233BracoMecan",
+      "pack_destino_hierarquico": "db-0233-ameacas",
+      "paginas_pdf": [
+        54,
+        55,
+        57
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:db-0233:gq8233GalpaoHaza",
+      "nome": "Atravessar o Galpão (Perigo Complexo ND 3)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233GalpaoHaza",
+      "pack_destino_hierarquico": "db-0233-ameacas",
+      "paginas_pdf": [
+        5,
+        7,
+        9,
+        54
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:db-0233:gq8233GlopOleoAA",
+      "nome": "Glop de Óleo",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233GlopOleoAA",
+      "pack_destino_hierarquico": "db-0233-ameacas",
+      "paginas_pdf": [
+        53,
+        57
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:db-0233:gq8233KharadMeca",
+      "nome": "Kharad Mecanizado",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233KharadMeca",
+      "pack_destino_hierarquico": "db-0233-ameacas",
+      "paginas_pdf": [
+        5,
+        51,
+        52,
+        55,
+        56,
+        58
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233ZipanaArmaA",
+      "nome": "Zipana",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-armas.Item.i8233ZipanaArmaA",
+      "pack_destino_hierarquico": "db-0233-armas",
+      "paginas_pdf": [
+        2,
+        20,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233ClasseMisti",
+      "nome": "Místico",
+      "tipo": "Item",
+      "subtipo": "classe",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-classes.Item.i8233ClasseMisti",
+      "pack_destino_hierarquico": "db-0233-classes",
+      "paginas_pdf": [
+        2,
+        11,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        44
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:db-0233:j8233CoracaoAcoJ",
+      "nome": "Aventura: Coração de Aço (DB #233)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233CoracaoAcoJ",
+      "pack_destino_hierarquico": "db-0233-diarios",
+      "paginas_pdf": [
+        3,
+        11,
+        35,
+        50,
+        51,
+        55,
+        61,
+        71,
+        84,
+        85
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:db-0233:j8233Gazeta165AA",
+      "nome": "Gazeta do Reinado — Edição 165 (DB #233)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233Gazeta165AA",
+      "pack_destino_hierarquico": "db-0233-diarios",
+      "paginas_pdf": [
+        3,
+        11,
+        13,
+        14,
+        20,
+        21,
+        25,
+        27,
+        29,
+        35,
+        38,
+        40,
+        43,
+        46
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:db-0233:j8233StrSumula11",
+      "nome": "Supremo Tribunal Regreiro — Súmula de 11/2026 (DB #233)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233StrSumula11",
+      "pack_destino_hierarquico": "db-0233-diarios",
+      "paginas_pdf": [
+        3,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:db-0233:j8233UbaniAncest",
+      "nome": "Ancestral: Ubani (DB #233)",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233UbaniAncest",
+      "pack_destino_hierarquico": "db-0233-diarios",
+      "paginas_pdf": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        34,
+        38,
+        39,
+        41
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233ControlarAr",
+      "nome": "Controlar Ar",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-magias.Item.i8233ControlarAr",
+      "pack_destino_hierarquico": "db-0233-magias",
+      "paginas_pdf": [
+        26,
+        27,
+        33,
+        91,
+        94
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000001",
+      "nome": "Marca: Comunhão Elétrica (Gêmeo do Trovão)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000001",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        23,
+        25,
+        29,
+        34,
+        35,
+        36,
+        37
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000002",
+      "nome": "Dínamo Vivo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000002",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        35,
+        37
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000003",
+      "nome": "Atração e Repulsão",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000003",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000004",
+      "nome": "Escudo Cintilante",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000004",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        28,
+        31,
+        37,
+        72,
+        88
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000005",
+      "nome": "Salto Trovejante",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000005",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000006",
+      "nome": "Super Choque",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000006",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        36,
+        37,
+        61
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000007",
+      "nome": "Marca: Instinto Assassino (Retalhador Panzajiri)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000007",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        5,
+        32,
+        38,
+        40
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000008",
+      "nome": "Talho Tenebroso",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000008",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000009",
+      "nome": "Ardil da Lâmina",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000009",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        21,
+        38,
+        40,
+        61,
+        84,
+        85,
+        89
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000010",
+      "nome": "Cortar Almas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000010",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000011",
+      "nome": "Mortalha Afiada",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000011",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        13,
+        40
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000012",
+      "nome": "Passo Instantâneo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000012",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000013",
+      "nome": "Marca: Abraço da Chama (Senhor das Chamas)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000013",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        20,
+        41,
+        43
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000014",
+      "nome": "Labaredas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000014",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        41,
+        43
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000015",
+      "nome": "Contos nas Cinzas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000015",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        13,
+        43
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000016",
+      "nome": "Em Chamas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000016",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        26,
+        27,
+        29,
+        31,
+        32,
+        33,
+        41,
+        43,
+        57
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000017",
+      "nome": "Moldar Fogo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000017",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        22,
+        23,
+        25,
+        29,
+        43
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Dist0000018",
+      "nome": "Obliterar",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000018",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233GuiaEl00001",
+      "nome": "Guia Elemental: Água",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00001",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        11,
+        17,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        51,
+        53
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233GuiaEl00002",
+      "nome": "Guia Elemental: Ar",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00002",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [],
+      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233GuiaEl00003",
+      "nome": "Guia Elemental: Fogo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00003",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        17,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        41,
+        43,
+        46,
+        52,
+        54,
+        55,
+        57,
+        73,
+        87,
+        88,
+        89,
+        93,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233GuiaEl00004",
+      "nome": "Guia Elemental: Luz",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00004",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [],
+      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233GuiaEl00005",
+      "nome": "Guia Elemental: Terra",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00005",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        6,
+        13,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24,
+        25,
+        27,
+        30,
+        31,
+        32,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        72,
+        73,
+        74,
+        93,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233GuiaEl00006",
+      "nome": "Guia Elemental: Trevas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00006",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        11,
+        17,
+        21,
+        22,
+        23,
+        24,
+        26,
+        28,
+        29,
+        31,
+        32,
+        40,
+        89,
+        93,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Kip00000001",
+      "nome": "Linhagem Kipane: Água",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000001",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        11,
+        17,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        51,
+        53
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Kip00000002",
+      "nome": "Linhagem Kipane: Ar",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000002",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [],
+      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Kip00000003",
+      "nome": "Linhagem Kipane: Fogo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000003",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        17,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        41,
+        43,
+        46,
+        52,
+        54,
+        55,
+        57,
+        73,
+        87,
+        88,
+        89,
+        93,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Kip00000004",
+      "nome": "Linhagem Kipane: Luz",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000004",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [],
+      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Kip00000005",
+      "nome": "Linhagem Kipane: Terra",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000005",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        6,
+        13,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24,
+        25,
+        27,
+        30,
+        31,
+        32,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        72,
+        73,
+        74,
+        93,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233Kip00000006",
+      "nome": "Linhagem Kipane: Trevas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000006",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        11,
+        17,
+        21,
+        22,
+        23,
+        24,
+        26,
+        28,
+        29,
+        31,
+        32,
+        40,
+        89,
+        93,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00001",
+      "nome": "Afinidade Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00001",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00002",
+      "nome": "Magias (Místico)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00002",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        11,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        35,
+        37,
+        41,
+        43,
+        44,
+        46,
+        48,
+        50
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00003",
+      "nome": "Combate Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00003",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00004",
+      "nome": "Língua Primordial",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00004",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        17,
+        18,
+        25,
+        28,
+        29,
+        34,
+        48
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00005",
+      "nome": "Moldar Elemento",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00005",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        14,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        41,
+        43,
+        84,
+        85,
+        87,
+        92,
+        94,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00006",
+      "nome": "Tradição Oral",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00006",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        21,
+        25,
+        29,
+        41
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00007",
+      "nome": "Sexto Sentido",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00007",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        6,
+        8,
+        17,
+        21,
+        25,
+        29,
+        46,
+        52,
+        80,
+        81
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00008",
+      "nome": "Afinidade Evoluída",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00008",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisHab00009",
+      "nome": "Comunhão Suprema",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00009",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        19,
+        25,
+        29,
+        34,
+        35,
+        36,
+        60
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00001",
+      "nome": "Absorver Elemento",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00001",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        14,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        41,
+        84,
+        85,
+        87,
+        92,
+        94,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00002",
+      "nome": "Afinidade Maior",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00002",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00003",
+      "nome": "Andar pelas Paredes",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00003",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        25,
+        52
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00004",
+      "nome": "Armadura Rochosa",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00004",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        25,
+        37,
+        41,
+        55,
+        58,
+        61,
+        66,
+        72,
+        73,
+        84,
+        85,
+        88
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00005",
+      "nome": "Aumento de Atributo (Místico)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00005",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        11,
+        17,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        33,
+        35,
+        37,
+        41,
+        43,
+        44,
+        48,
+        51,
+        84,
+        85,
+        91,
+        94
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00006",
+      "nome": "Auréola Celeste",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00006",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00007",
+      "nome": "Busca Mágica",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00007",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        3,
+        6,
+        13,
+        19,
+        22,
+        25,
+        26,
+        30,
+        46,
+        51,
+        64,
+        76,
+        77,
+        84,
+        85,
+        88,
+        89,
+        91,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00008",
+      "nome": "Contramágica Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00008",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00009",
+      "nome": "Contramágica Poderosa",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00009",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        5,
+        26,
+        47,
+        63,
+        84,
+        85,
+        87
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00010",
+      "nome": "Corpo Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00010",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00011",
+      "nome": "Ditame Absoluto",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00011",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        8,
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00012",
+      "nome": "Ditame do Breu",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00012",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00013",
+      "nome": "Ditame das Brumas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00013",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00014",
+      "nome": "Ditame das Chamas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00014",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27,
+        29,
+        31,
+        32,
+        33,
+        41,
+        43,
+        57
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00015",
+      "nome": "Ditame da Chuva",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00015",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00016",
+      "nome": "Ditame do Crepúsculo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00016",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00017",
+      "nome": "Ditame da Cura",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00017",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00018",
+      "nome": "Ditame do Espadachim",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00018",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27,
+        39
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00019",
+      "nome": "Ditame da Manhã",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00019",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00020",
+      "nome": "Ditame da Montanha",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00020",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        7,
+        24,
+        26,
+        27,
+        31,
+        41,
+        65,
+        72,
+        87,
+        94
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00021",
+      "nome": "Ditame dos Portais",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00021",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00022",
+      "nome": "Ditame da Profecia",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00022",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27,
+        82,
+        83
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00023",
+      "nome": "Ditame dos Ventos",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00023",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        24,
+        26,
+        27,
+        31,
+        60
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00024",
+      "nome": "Disparo em Linha",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00024",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        27,
+        43,
+        87
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00025",
+      "nome": "Disparo Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00025",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        87,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00026",
+      "nome": "Elemento Indomável",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00026",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        14,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        41,
+        84,
+        85,
+        87,
+        92,
+        94,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00027",
+      "nome": "Elemento Penetrante",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00027",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        14,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        41,
+        84,
+        85,
+        87,
+        92,
+        94,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00028",
+      "nome": "Elemento Poderoso",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00028",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        14,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        41,
+        71,
+        73,
+        84,
+        85,
+        87,
+        89,
+        92,
+        94,
+        95
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00029",
+      "nome": "Empuxo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00029",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00030",
+      "nome": "Escavadeira",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00030",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00031",
+      "nome": "Estabilidade Terrena",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00031",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00032",
+      "nome": "Escudo Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00032",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        72,
+        88,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00033",
+      "nome": "Familiar Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00033",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        41,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00034",
+      "nome": "Flagelo Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00034",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00035",
+      "nome": "Frenesi Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00035",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00036",
+      "nome": "Hidratação",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00036",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        28
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00037",
+      "nome": "Oito Nuvens",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00037",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        28,
+        69
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00038",
+      "nome": "Pacto Cooperativo",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00038",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        28
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00039",
+      "nome": "Pacto Elemental",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00039",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        43,
+        51,
+        55,
+        56,
+        57,
+        93
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00040",
+      "nome": "Pacto Hábil",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00040",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        28
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00041",
+      "nome": "Perícia Mística",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00041",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        17,
+        20,
+        24,
+        25,
+        28,
+        29,
+        32,
+        45,
+        47,
+        48,
+        50,
+        52,
+        55,
+        57,
+        58,
+        69
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00042",
+      "nome": "Propulsão",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00042",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        28
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00043",
+      "nome": "Resistência Tenebrosa",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00043",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        8,
+        17,
+        26,
+        28,
+        32,
+        33,
+        43,
+        47,
+        58,
+        61,
+        72,
+        73,
+        74,
+        88
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00044",
+      "nome": "Supernova",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00044",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        29
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00045",
+      "nome": "Sustento Primordial",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00045",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        17,
+        25,
+        28,
+        29,
+        34
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233MisPod00046",
+      "nome": "Visão Noturna",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00046",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        29
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233OrigAjudant",
+      "nome": "Origem: Ajudante Nato (Ubani)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigAjudant",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        32,
+        34,
+        38,
+        39,
+        41,
+        67,
+        71,
+        74
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233OrigBoriEnr",
+      "nome": "Origem: Bori Enredado (Ubani)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigBoriEnr",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        34,
+        38,
+        39,
+        41
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233OrigCelebra",
+      "nome": "Origem: Celebrante da Vida (Ubani)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigCelebra",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        34,
+        38,
+        39,
+        41
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233OrigVerdugo",
+      "nome": "Origem: Verdugo da Morte (Ubani)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigVerdugo",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        19,
+        20,
+        21,
+        34,
+        38,
+        39,
+        41
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233ParcKharadA",
+      "nome": "Parceiro: Kharad (Especial — Coração de Aço)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233ParcKharadA",
+      "pack_destino_hierarquico": "db-0233-poderes",
+      "paginas_pdf": [
+        51,
+        52,
+        55,
+        56,
+        58
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:db-0233:i8233QareenUbanA",
+      "nome": "Qareen Ubaneri",
+      "tipo": "Item",
+      "subtipo": "race",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-racas.Item.i8233QareenUbanA",
+      "pack_destino_hierarquico": "db-0233-racas",
+      "paginas_pdf": [
+        2,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        30,
+        34,
+        35,
+        38,
+        41
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:db-0233:t8233GalpaoFalha",
+      "nome": "Atravessar o Galpão — Tabela de Falhas (DB #233)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-tabelas.RollTable.t8233GalpaoFalha",
+      "pack_destino_hierarquico": "db-0233-tabelas",
+      "paginas_pdf": [
+        5,
+        7,
+        9,
+        54
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:db-0233:t8233NomesUbaner",
+      "nome": "Nomes Ubaneri (DB #233)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-tabelas.RollTable.t8233NomesUbaner",
+      "pack_destino_hierarquico": "db-0233-tabelas",
+      "paginas_pdf": [
+        2,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        30,
+        34,
+        35,
+        38,
+        41
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:db-0233:t8233SeisElement",
+      "nome": "Os Seis Elementos do Místico (DB #233)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.db-0233-tabelas.RollTable.t8233SeisElement",
+      "pack_destino_hierarquico": "db-0233-tabelas",
+      "paginas_pdf": [
+        2,
+        11,
+        14,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        41,
+        44,
+        84,
+        85,
+        87,
+        92,
+        94
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    }
+  ]
+}

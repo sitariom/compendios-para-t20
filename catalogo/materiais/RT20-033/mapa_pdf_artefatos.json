@@ -1,0 +1,671 @@
+{
+  "material_id": "RT20-033",
+  "cobertura_pdf": "100% (24/24)",
+  "gerado_em": "2026-12-10T05:44:41.049Z",
+  "artefatos": [
+    {
+      "artefato_id": "actor:rt20-033:fld33BatalhasHis",
+      "nome": "Batalhas Históricas (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-ameacas.Actor.fld33BatalhasHis",
+      "pack_destino_hierarquico": "rt20-033-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        14,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-033:fld33KluncBarbar",
+      "nome": "Klunc, o Bárbaro",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-ameacas.Actor.fld33KluncBarbar",
+      "pack_destino_hierarquico": "rt20-033-ameacas",
+      "paginas_pdf": [
+        2,
+        14,
+        16,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-033:fld33ProboOrdemA",
+      "nome": "Probo",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-ameacas.Actor.fld33ProboOrdemA",
+      "pack_destino_hierarquico": "rt20-033-ameacas",
+      "paginas_pdf": [
+        12,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-033:fld33RuinaLembra",
+      "nome": "A Ruína que Lembra (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-ameacas.Actor.fld33RuinaLembra",
+      "pack_destino_hierarquico": "rt20-033-ameacas",
+      "paginas_pdf": [
+        2,
+        5,
+        6,
+        7,
+        10,
+        17,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-033:fld33SelvaPedraA",
+      "nome": "Selva de Pedra (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-ameacas.Actor.fld33SelvaPedraA",
+      "pack_destino_hierarquico": "rt20-033-ameacas",
+      "paginas_pdf": [
+        2,
+        10,
+        11
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-033:fld33TomosInfini",
+      "nome": "Tomos Infinitos (Perigo Complexo ND 13)",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-ameacas.Actor.fld33TomosInfini",
+      "pack_destino_hierarquico": "rt20-033-ameacas",
+      "paginas_pdf": [
+        2,
+        13,
+        14,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-033:fld33DiarioVisit",
+      "nome": "Fúlgor dos Deuses — Edição 33: Visita à Memória",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-diarios.JournalEntry.fld33DiarioVisit",
+      "pack_destino_hierarquico": "rt20-033-diarios",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "macro:rt20-033:fld33MacroVisitM",
+      "nome": "Rastreador: Cartório da Compreensão, Klunc & Tomo da Memória (Edição 33)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-macros.Macro.fld33MacroVisitM",
+      "pack_destino_hierarquico": "rt20-033-macros",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33BencaoCaosA",
+      "nome": "Bênção do Panteão: Aharadak, Nimb (Biblioteca)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33BencaoCaosA",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33BencaoDefes",
+      "nome": "Bênção do Panteão: Azgher, Khalmyr, Marah (Biblioteca)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33BencaoDefes",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33BencaoGuerr",
+      "nome": "Bênção do Panteão: Arsenal, Megalokk, Thwor (Biblioteca)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33BencaoGuerr",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33BencaoManaA",
+      "nome": "Bênção do Panteão: Kallyadranoch, Tenebra, Wynna (Biblioteca)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33BencaoManaA",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33BencaoPeric",
+      "nome": "Bênção do Panteão: Hyninn, Sszzaas, Tanna-Toh (Biblioteca)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33BencaoPeric",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33BencaoResis",
+      "nome": "Bênção do Panteão: Allihanna, Lin-Wu, Oceano (Biblioteca)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33BencaoResis",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33BencaoVidaA",
+      "nome": "Bênção do Panteão: Lena, Thyatis, Valkaria (Biblioteca)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33BencaoVidaA",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19,
+        20,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33MemAliancaC",
+      "nome": "Tomo da Memória: Aliança do Caos",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33MemAliancaC",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33MemChamArmA",
+      "nome": "Tomo da Memória: Chamado às Armas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33MemChamArmA",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        14,
+        19,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33MemHorrorAb",
+      "nome": "Tomo da Memória: Horror Aberrante",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33MemHorrorAb",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        17,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33MemImperioR",
+      "nome": "Tomo da Memória: Império Renascido",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33MemImperioR",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33MemLabirint",
+      "nome": "Tomo da Memória: O Labirinto Que Ri",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33MemLabirint",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        10,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-033:fld33MemPrimCidA",
+      "nome": "Tomo da Memória: A Primeira Cidade",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-poderes.Item.fld33MemPrimCidA",
+      "pack_destino_hierarquico": "rt20-033-poderes",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        13,
+        14,
+        16,
+        17,
+        19,
+        20,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:rt20-033:fld33TabKluncFra",
+      "nome": "Klunc, o Bárbaro — Falas & Reações (Edição 33)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-tabelas.RollTable.fld33TabKluncFra",
+      "pack_destino_hierarquico": "rt20-033-tabelas",
+      "paginas_pdf": [
+        2,
+        14,
+        16,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:rt20-033:fld33TabTerapoli",
+      "nome": "Terápolis — Seleção de Cenas (Edição 33)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-tabelas.RollTable.fld33TabTerapoli",
+      "pack_destino_hierarquico": "rt20-033-tabelas",
+      "paginas_pdf": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        17,
+        18,
+        19,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:rt20-033:fld33TabTomoMemo",
+      "nome": "Tomo da Memória — As Seis Visões (Edição 33)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-033-tabelas.RollTable.fld33TabTomoMemo",
+      "pack_destino_hierarquico": "rt20-033-tabelas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    }
+  ]
+}

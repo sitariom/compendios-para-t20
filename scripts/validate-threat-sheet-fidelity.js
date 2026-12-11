@@ -69,6 +69,33 @@ async function runFidelityAudit() {
 
   // Regras de Verificação de Fidelidade Específica por Ator
   const expectations = [
+    // --- DB #233 ---
+    {
+      id: 'gq8233GlopOleoAA',
+      name: 'Glop de Óleo',
+      expectedPowers: ['Corpo Combustível'],
+      expectedResistencias: 'imunidade a fogo'
+    },
+    {
+      id: 'gq8233BracoMecan',
+      name: 'Braço Mecânico',
+      expectedPowers: ['Agarrar Aprimorado', 'Constrição'],
+      expectedResistencias: 'redução de dano 5'
+    },
+    {
+      id: 'gq8233AxelConstr',
+      name: 'Axel',
+      expectedCd: 18,
+      expectedPowers: ['Combatente Misericordioso', 'Fonte Elemental do Fogo', 'Pancada Atordoante'],
+      expectedResistencias: 'imunidade a fogo'
+    },
+    {
+      id: 'gq8233KharadMeca',
+      name: 'Kharad Mecanizado',
+      expectedPowers: ['Liberar Vapor', 'Marcha do Progresso', 'Pulso Elétrico', 'Sensores', 'Tremor'],
+      expectedResistencias: 'redução de dano 5'
+    },
+
     // --- DB #232 ---
     {
       id: 'gq8232LoboUrbAAA',
@@ -206,6 +233,27 @@ async function runFidelityAudit() {
       rangedName: 'Adaga',
       expectedPowers: ['Um com as Sombras', 'Evasão Aprimorada', 'Manobras Evasivas', 'Sangrento']
     },
+    // --- Fúlgor dos Deuses: Edição 21 (A Cripta de Keenn) ---
+    { id: 'fld21GorloggRanc', name: 'Gorlogg do Rancor', expectedPowers: ['Agarrar Aprimorado'], expectedResistencias: 'imunidade a efeitos baseados em visão' },
+    { id: 'fld21CicatrizKee', name: 'Cicatriz de Keenn', hasRanged: true, rangedName: 'Azagaia', expectedPowers: ['Escarificação Ritualística'], expectedResistencias: 'Nenhuma' },
+    { id: 'fld21GuardiaoCin', name: 'Guardião das Cinzas', expectedPowers: ['Arma da Ira', 'Fúria Sagrada'], expectedResistencias: 'redução de corte, frio e perfuração 5' },
+    { id: 'fld21ProtetorKee', name: 'Protetor de Keenn', expectedPowers: ['Aura Protetora', 'Rasante'], expectedResistencias: 'redução de dano 5, resistência a magia +2' },
+    { id: 'fld21ProtetorFul', name: 'Protetor Fullgori', expectedCd: 16, expectedPowers: ['Teofagia', 'Imunidades Fullgori', 'Aura Fullgori', 'Rasante'], expectedResistencias: 'redução de dano 10, resistência a magia +5; imunidade fullgori (acertos críticos, cansaço, metabolismo, metamorfose e paralisia)' },
+    // --- Fúlgor dos Deuses: Edição 22 (Promessa de Cinzas) ---
+    { id: 'fld22SlarkNormal', name: 'Slark', expectedCd: 14, expectedPowers: ['Queda Livre', 'Saliva'], expectedResistencias: 'redução de ácido 5' },
+    { id: 'fld22SlarkFullgo', name: 'Slark Fullgori', expectedCd: 14, expectedPowers: ['Queda Livre', 'Saliva Luminosa', 'Detonação Fulgurante'], expectedResistencias: 'redução de ácido e luz 5' },
+    { id: 'fld22AvatarProme', name: 'Avatar da Promessa', expectedPowers: ['Teofagia', 'Imunidades Fullgori', 'Investida Fulgaz', 'Julgamento Brutal', 'Promessa das Cinzas', 'Apego Fanático'], expectedResistencias: 'redução de dano 5, resistência a magia divina +5; imunidade fullgori (acertos críticos, cansaço, metabolismo, metamorfose e paralisia)' },
+    // --- Fúlgor dos Deuses: Edição 23 (Glória à Humanidade) ---
+    { id: 'fld23CarvarelEnf', name: 'Carvarel Enfraquecido', expectedPowers: ['Marrada'], expectedResistencias: 'imunidade a ácido e venenos, redução de dano 5, redução de fogo e frio 10' },
+    { id: 'fld23CarvarelFul', name: 'Carvarel Fullgori', expectedPowers: ['Decepador Divino', 'Marrada Fullgori'], expectedResistencias: 'imunidade a ácido e venenos, redução de dano 10, resistência a magia divina +2' },
+    { id: 'fld23CultistaPur', name: 'Cultista da Pureza Divina', expectedPowers: ['Ódio Puro'], expectedResistencias: 'Nenhuma' },
+    { id: 'fld23EspiaoPuris', name: 'Espião Purista', expectedCd: 16, expectedPowers: ['Ataque Furtivo +2d6', 'Ódio Puro', 'Um na Multidão', 'Veneno (Peçonha Comum)'], expectedResistencias: 'evasão' },
+    { id: 'fld23AcolitoPure', name: 'Acólito da Pureza Divina', expectedCd: 16, expectedPowers: ['Ódio Puro'], expectedSpells: ['Arma Espiritual', 'Arma Mágica', 'Bênção', 'Curar Ferimentos'], expectedResistencias: 'imunidade a medo' },
+    { id: 'fld23IdoloFullgo', name: 'Ídolo Fullgori', expectedCd: 18, expectedPowers: ['Teofagia', 'Imunidades Fullgori', 'Almejar o Fullgor', 'Arsenal Fullgurante', 'Grilhões Luminosos', 'Ódio Fullgori', 'Sinos Infinitos'], expectedResistencias: 'imunidade a efeitos de movimento e a medo, redução de dano 10, resistência a magia divina +5; imunidade fullgori (acertos críticos, cansaço, metabolismo, metamorfose e paralisia)' },
+    // --- Fúlgor dos Deuses: Edição 24 (O Jardim e o Tumor) ---
+    { id: 'fld24EmissariaDe', name: 'Emissária Deturpada', expectedCd: 20, expectedPowers: ['Teofagia', 'Imunidades Fullgori', 'Absorver Energia Positiva', 'Asas Cortantes', 'Chuva de Lágrimas', 'Fullgor pelas Mãos', 'Implorar por Misericórdia'], expectedResistencias: 'cura acelerada 10, redução de dano 5; imunidade fullgori (acertos críticos, cansaço, metabolismo, metamorfose e paralisia)' },
+    { id: 'fld24ZumbiFullgo', name: 'Zumbis Fullgori', expectedCd: 13, expectedPowers: ['Teofagia', 'Imunidades Fullgori', 'Cura Agressiva', 'Detonação Regenerativa', 'Mortos do Fullgor', 'Toque Fullgori'], expectedResistencias: 'imunidade a dano de luz, vulnerabilidade a trevas; imunidade fullgori (acertos críticos, cansaço, metabolismo, metamorfose e paralisia)' },
+    { id: 'fld24CriancaSolo', name: 'Criança do Solo Mudo', expectedCd: 13, expectedPowers: ['Teofagia', 'Imunidades Fullgori', 'Prantos Desesperantes', 'Semente do Fullgor', 'Toque do Solo Mudo'], expectedResistencias: 'vulnerabilidade a fogo; imunidade fullgori (acertos críticos, cansaço, metabolismo, metamorfose e paralisia)' },
     // --- Fúlgor dos Deuses: Edição 26 (Forja da Vingança) ---
     {
       id: 'C6JxlK5xzXU8PYuK',
@@ -416,6 +464,22 @@ async function runFidelityAudit() {
       expectedSpells: ['Comando', 'Curar Ferimentos', 'Dispersar as Trevas', 'Imobilizar', 'Marca da Obediência', 'Raio Solar', 'Santuário', 'Selo de Mana'],
       expectedSpellRolls: ['Curar Ferimentos', 'Marca da Obediência', 'Raio Solar'],
       expectedResistencias: 'imunidade a caído, flanqueado e veneno, maior que a morte, redução de dano 10, resistência a magia +5'
+    },
+    // --- Fúlgor dos Deuses: Edição 33 (Visita à Memória) ---
+    {
+      id: 'fld33ProboOrdemA',
+      name: 'Probo',
+      expectedCd: 31,
+      expectedPowers: ['Analisar Suspeito', 'Ler seus Direitos', 'Negar Recurso'],
+      expectedSpells: ['Disfarce Ilusório', 'Dissipar Magia', 'Imobilizar', 'Silêncio'],
+      expectedResistencias: 'cura acelerada 5, imunidade a frio, redução de dano 10, resistência a magia +5'
+    },
+    {
+      id: 'fld33KluncBarbar',
+      name: 'Klunc, o Bárbaro',
+      expectedCd: 35,
+      expectedPowers: ['Amigo de Klunc', 'Klunc Mais Klunc', 'Klunc Não Morre', 'Klunc Quebra', 'Klunc Quase Ogro'],
+      expectedResistencias: 'redução de dano 15'
     },
     // --- Kit Introdutório T20: A Voz das Marés (PUB-VOZ-DAS-MARES) ---
     {
