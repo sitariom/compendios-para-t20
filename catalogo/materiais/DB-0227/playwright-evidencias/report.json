@@ -2,41 +2,17 @@
   "material_id": "DB-0227",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": {
-    "triggered": true,
-    "mode": "updatePackage",
-    "moduleId": "compendios-para-t20",
-    "versionBefore": "2.0.0",
-    "confirmedDialog": false,
-    "versionAfter": "2.0.1",
-    "notifications": [
-      {
-        "msg": "SETUP.InstallSuccess",
-        "type": "info"
-      }
-    ],
-    "notifText": "Module compendios-para-t20 was installed successfully"
-  },
+  "module_update": null,
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.0.1",
-    "packsCount": 58,
-    "packFoldersCount": 20
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
   },
   "status": "APROVADO",
-  "executado_em": "2026-11-28T02:21:46.870Z",
+  "executado_em": "2026-12-07T04:41:15.084Z",
   "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    },
     {
       "type": "http",
       "status": 404,
@@ -52,6 +28,27 @@
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 2,
+    "atores_aprovados": 2,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:npc",
+      "Item:poder"
+    ],
+    "amostras_por_tipo": {
+      "Actor:npc": 2,
+      "Item:poder": 2
+    },
+    "total_amostras": 4,
+    "aprovadas": 4,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
   "checks": [
     {
       "id": "actor:db-0227:6jcy63pS6TLhCoHm",
@@ -62,8 +59,303 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"*ROAAAR!*, O rugido faz as pedras tremerem e os próprios pássaros caírem dos galhos antes mesmo da investida começar.\"— Lynel",
+          "corpo": "\"*ROAAAR!*, O rugido faz as pedras tremerem e os próprios pássaros caírem dos galhos antes mesmo da investida começar.\"",
+          "autor": "— Lynel"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Quem vê um centauro-leão à distância pensa que é só mais uma fera. Erro fatal! O desgraçado troca de arma no meio da luta, saca um arco com precisão de mestre e ainda cospe fogo como um dragão adulto! Se você avistar um nos descampados, dê meia-volta devagar e reze para que ele não se sinta territorial.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Quem vê um centauro-leão à distância pensa que é só mais uma fera. Erro fatal! O desgraçado troca de arma no meio da luta, saca um arco com precisão de mestre e ainda cospe fogo como um dragão adulto! Se você avistar um nos descampados, dê meia-volta devagar e reze para que ele não se sinta territorial.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0227\\playwright-evidencias\\Actor_6jcy63pS6TLhCoHm_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Espada Bastarda e Escudo Lynel",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Espada Bastarda e Escudo Lynel",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Alabarda Lynel",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Alabarda Lynel",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Machado de Guerra Lynel",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Machado de Guerra Lynel",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Tacape Lynel",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Tacape Lynel",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Mordida",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Mordida",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Garras",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Garras",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Arco de Guerra Lynel",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Arco de Guerra Lynel",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Sopro",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Sopro",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Coice Oportuno",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Coice Oportuno",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Investida Galopante",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Investida Galopante",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
       "id": "actor:db-0227:KnUyjOaSBfGcl48v",
@@ -74,44 +366,362 @@
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
+      "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Deixa o escudo aí, humaninho. Eu viro ferro em ferrugem antes de você terminar de suar.\"— Oxxdon",
+          "corpo": "\"Deixa o escudo aí, humaninho. Eu viro ferro em ferrugem antes de você terminar de suar.\"",
+          "autor": "— Oxxdon"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Minha picareta favorita virou pó marrom em menos de dois segundos! Essas toupeiras carnívoras não se importam com o seu escudo de adamante; para elas, metal é só aperitivo crocante. Levem porretes de madeira ou fiquem sem espada. O som do desarmamento me garantiu: ‘*TZZZZT!*, O estalo cáustico de aço temperado dissolvendo-se em ferrugem instantânea.’\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Minha picareta favorita virou pó marrom em menos de dois segundos! Essas toupeiras carnívoras não se importam com o seu escudo de adamante; para elas, metal é só aperitivo crocante. Levem porretes de madeira ou fiquem sem espada. O som do desarmamento me garantiu: ‘*TZZZZT!*, O estalo cáustico de aço temperado dissolvendo-se em ferrugem instantânea.’\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0227\\playwright-evidencias\\Actor_KnUyjOaSBfGcl48v_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Mordida",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Mordida",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Antena",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Antena",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "actor:db-0227:XEdZUz2ETKvxvjZH",
-      "nome": "Enxame de Armas",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0227\\playwright-evidencias\\Actor_XEdZUz2ETKvxvjZH.png",
+      "id": "iGeRDgDuMbQFnUXt",
+      "nome": "Coice Oportuno (Lynel)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0227\\playwright-evidencias\\Item_iGeRDgDuMbQFnUXt.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 19,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Coice Oportuno",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Coice Oportuno",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Coice Oportuno",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     },
     {
-      "id": "actor:db-0227:ZB0VONjuE8XS5gmH",
-      "nome": "Tropa de Mortos",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0227\\playwright-evidencias\\Actor_ZB0VONjuE8XS5gmH.png",
+      "id": "LhKCtVWlJXsPVc5V",
+      "nome": "Ferrugem (Oxxdon)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0227\\playwright-evidencias\\Item_LhKCtVWlJXsPVc5V.png",
       "ok": true,
       "brokenImgs": [],
       "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
-    },
-    {
-      "id": "actor:db-0227:po00j60czLdn1eu5",
-      "nome": "Inumano",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0227\\playwright-evidencias\\Actor_po00j60czLdn1eu5.png",
-      "ok": true,
-      "brokenImgs": [],
-      "rollOk": true,
-      "effectToggleOk": true,
-      "rendered": true
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Ferrugem",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Ferrugem (Destruição de Metal / Condições em Golens)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
     }
   ]
 }

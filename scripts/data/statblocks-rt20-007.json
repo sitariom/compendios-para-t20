@@ -1,0 +1,55 @@
+{
+ "resumo": {
+  "pdf": "C:/Users/simoe/OneDrive/Documentos/t20/T20/Duelo_de_dragoes/Revista-Tormenta20-7.pdf",
+  "fichas": 5,
+  "completas": 3,
+  "incompletas": 2,
+  "paginas_com_ficha": 4
+ },
+ "fichas": [
+  {
+   "pagina": 20,
+   "nome": "Cavaleiro Iniciante",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1/2",
+   "texto": "Iniciativa +3, Percepção +3\nDefesa 22, Fort +16, Ref +3, Von +8, resistência a medo +2\nPontos de Vida 100\nDeslocamento 6m (4q)\nCorpo a Corpo Espada longa x2 +12 (1d8+6, 19).\nCavaleiro Iniciante O cavaleiro iniciante passa automati-\ncamente em testes de Cavalgar para não cair da montaria \nquando sofre dano, e não sofre penalidades para atacar \nà distância enquanto montado.\nCorcel de Batalha O cavaleiro cavalga um cavalo de guerra\n(veja Tormenta20, p. 262). Enquanto ele estiver montado, \nseu deslocamento se torna 15m, ele recebe uma ação de \nmovimento extra por turno (apenas para se deslocar) e \n+2 nos testes de ataque corpo a corpo.\nDuelo (Livre) Uma vez por rodada, o cavaleiro escolhe\num oponente em alcance curto e recebe +2 em testes de \nataque e rolagens de dano contra ele até o fim da cena ou \naté atacar outro oponente.\nFor 3, Des 1, Con 3, Int 0, Sab 1, Car 3\nPerícias Atletismo +6, Cavalgar +4, Diplomacia +6, Guerra\nND 1/2",
+   "faltando": []
+  },
+  {
+   "pagina": 20,
+   "nome": "cultista",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1/2",
+   "texto": "Iniciativa +4, Percepção +2, faro, visão no escuro\nDefesa 13, Fort +3, Ref +0, Von +5\nPontos de Vida 6\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga cruel x2 +9 (1d4+3, 19).\nSopro de Dragão (Padrão) Criaturas em um cone de 6m\nsofrem 2d10 pontos de dano de frio e ficam lentas por 1d4 \nrodadas (Ref CD 13 reduz à metade e evita a condição). \nRecarga (outro cultista ser reduzido a 0 PV).\nFor 1, Des 2, Con 1, Int 0, Sab 0, Car 2\nEquipamento Adaga cruel, armadura de couro. Tesouro\nND 1/2",
+   "faltando": []
+  },
+  {
+   "pagina": 21,
+   "nome": "dame Lia",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 27, Fort +6, Ref +12, Von +18, resistência a veneno +5\nPontos de Vida 240\nDeslocamento 6m (4q)\nPontos de Mana 18\nCorpo a Corpo Mangual certeiro x2 +18 (2d8+10 mais\nveneno).\nBaluarte (Reação, 1 PM) Quando Dame Lia sofre um ataque\nou faz um teste de resistência, ela recebe +2 na Defesa e \nnos testes de resistência até o início do seu próximo turno.\nDuelo (Livre, 2 PM) Lia recebe +2 em testes de ataque e\nrolagens de dano contra um oponente a sua escolha em \nalcance curto. Este bônus dura até o fim da cena ou até \nela atacar outro oponente.\nNascida na Sela Lia passa automaticamente em testes de\nCavalgar para não cair da montaria quando sofre dano, e \nnão sofre penalidades para atacar à distância enquanto \nmontada. Além disso, quando faz uma investida monta-\nda, ela pode fazer dois ataques com seu mangual, causa \n+2d8 pontos de dano em cada um deles e pode continuar \nse movendo depois do ataque. Ela deve se mover em \nlinha reta e seu movimento máximo ainda é o dobro do \nseu deslocamento.\nOlhar Atordoante (Movimento, 1 PM) Uma criatura em\nalcance curto fica atordoada por 1 rodada (apenas uma \nvez por cena; Fort CD 22 evita).\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 22,
+   "nome": "veneno pequeno",
+   "tipo_linha": "Espírito (elemental) Pequeno",
+   "nd": "ND 2",
+   "texto": "Iniciativa +3, Percepção +5, percepção às cegas\nDefesa 17, Fort +13, Ref +2, Von +7, imunidade a acertos\ncríticos, atordoado, caído, efeitos de cansaço, metabolis-\nmo, paralisia e veneno\nPontos de Vida 49\nDeslocamento voo 6m (4q)\nÀ Distância Pústula asquerosa +12 (enjoado por 1d4 rodadas,\nalcance médio).\nCorpo Nocivo Quando o elemental do veneno pequeno sofre\ndano por um ataque corpo a corpo, o atacante perde 1d6 \npontos de vida por veneno, a menos que esteja usando \numa arma alongada.\nServo do Deus Dragão O elemental ignora imunidade a\nveneno de todas as criaturas, exceto servos e devotos de \nKallyadranoch.\nNão deve\nNão deve\nter um\nter um\ncheiro bom...\ncheiro bom...\nND 2",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 25,
+   "nome": "serpe jovem",
+   "tipo_linha": "Monstro Médio",
+   "nd": "ND 3",
+   "texto": "Iniciativa +5, Percepção +5, faro, visão no escuro\nDefesa 20, Fort +9, Ref +15, Von +3, imunidade a\nparalisia\nPontos de Vida 120\nDeslocamento 9m (6q), voo 18m (12q)\nCorpo a Corpo Mordida +14 (2d6+5) e ferrão +14 (1d8+5\nmais veneno).\nAgarrar Aprimorado (Livre) Mordida (teste +14).\nVeneno Peçonha concentrada (perde 1d12 pontos de\nvida por rodada durante 3 rodadas, Fort CD 17 reduz \na duração para uma rodada).\nFor 4, Des 2, Con 4, Int –2, Sab 1, Car –1\nTesouro 1d4 doses de peçonha concentrada (CD 18 para extrair).\nserpe \nMonstro Grande\nND 3",
+   "faltando": []
+  }
+ ]
+}

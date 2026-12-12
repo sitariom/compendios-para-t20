@@ -12,10 +12,12 @@
  */
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
 const { ClassicLevel } = require('classic-level');
 const { discoverPacksFromModuleJson } = require('./pack-discovery');
+const { camposAusentes, carregarCanonicos } = require('./lib/screen-audit');
 const {
   MONITORED_CDS,
   MONITORED_EQUIPAMENTOS,
@@ -173,12 +175,55 @@ function checkReentryTriggers(catalogo, artefatos, dataModels) {
 }
 
 /**
- * Carrega documento + subdocumentos de um pack LevelDB.
+ * Cache de packs abertos em cópia temporária.
+ *
+ * Abrir o LevelDB do repositório no Windows/OneDrive falha na compactação ("RenameFile CURRENT:
+ * Acesso negado") e ainda gera churn em 141 packs. O runner só lê: cada pack é copiado para um
+ * diretório temporário na primeira leitura e reutilizado até o fim da execução.
+ */
+let _packCache = null;
+let _packTmp = null;
+
+async function abrirPackLeitura(packDef) {
+  if (!_packCache) {
+    _packCache = new Map();
+    _packTmp = fs.mkdtempSync(path.join(os.tmpdir(), 'runner-packs-'));
+  }
+  if (_packCache.has(packDef.absPath)) return _packCache.get(packDef.absPath);
+  const destino = path.join(_packTmp, String(_packCache.size));
+  fs.cpSync(packDef.absPath, destino, { recursive: true });
+  const db = new ClassicLevel(destino, { valueEncoding: 'json' });
+  await db.open();
+  _packCache.set(packDef.absPath, db);
+  return db;
+}
+
+async function fecharPackCache() {
+  if (!_packCache) return;
+  for (const db of _packCache.values()) {
+    try {
+      await db.close();
+    } catch {
+      /* fecha o que der */
+    }
+  }
+  _packCache.clear();
+  if (_packTmp) {
+    try {
+      fs.rmSync(_packTmp, { recursive: true, force: true });
+    } catch {
+      /* temporário do sistema */
+    }
+    _packTmp = null;
+  }
+}
+
+/**
+ * Carrega documento + subdocumentos de um pack LevelDB (cópia temporária em cache).
  */
 async function loadArtifactRecord(packDef, art) {
-  const db = new ClassicLevel(packDef.absPath, { valueEncoding: 'json' });
-  await db.open();
-  try {
+  const db = await abrirPackLeitura(packDef);
+  {
     const rootKey = `!${packDef.namespace}!${art._id}`;
     const doc = await db.get(rootKey).catch(() => null);
     const subDocs = [];
@@ -204,8 +249,6 @@ async function loadArtifactRecord(packDef, art) {
       }
     }
     return { doc, subDocs, subEffects };
-  } finally {
-    await db.close();
   }
 }
 
@@ -267,13 +310,22 @@ function validateItemDataModel(item, divergences, prefix = '') {
 /**
  * Executa validação estrutural + DataModel + PDF/Auditoria Cega para 1 artefato.
  */
-function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = false) {
+let _canonicos = null;
+function canonicos() {
+  if (!_canonicos) _canonicos = carregarCanonicos();
+  return _canonicos;
+}
+
+function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = false, opcoes = {}) {
   const divergences = [];
+  // Avisos de arte pendente declarada: rastreáveis, não bloqueiam (ver `arte_pendente` abaixo).
+  const avisosArte = [];
+  const avisos = [];
   const { doc, subDocs, subEffects } = record;
 
   if (!doc) {
     divergences.push({ code: 'MISSING_DOCUMENT', msg: `Documento ${art._id} não encontrado em ${art.pack_atual}` });
-    return divergences;
+    return { divergences, avisos };
   }
 
   if (!/^[a-zA-Z0-9]{16}$/.test(doc._id || '')) {
@@ -290,13 +342,20 @@ function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = fals
   }
 
   if (art.tipo === 'Actor') {
+    // Dívida de arte declarada no documento (`flags.compendios.arte_pendente`): não existe arte
+    // 2MTT específica no acervo para o nome. Fica registrada como aviso rastreável em vez de
+    // bloquear a promoção — mesmo espírito do `mode: debt` do contrato de biografia. Sem a marca,
+    // o check continua bloqueando.
+    const artePendente = Boolean(doc.flags?.compendios?.arte_pendente);
     if (!doc.img || String(doc.img).includes('mystery-man')) {
-      divergences.push({ code: 'ACTOR_PLACEHOLDER_IMG', msg: `Ator "${doc.name}" usa imagem placeholder` });
+      if (!artePendente) divergences.push({ code: 'ACTOR_PLACEHOLDER_IMG', msg: `Ator "${doc.name}" usa imagem placeholder` });
+      else avisosArte.push(`Ator "${doc.name}": imagem placeholder declarada como arte pendente`);
     }
     if (doc.type === 'npc') {
       const tok = doc.prototypeToken?.texture?.src || '';
       if (!tok || !tok.endsWith('.png') || tok.includes('mystery-man')) {
-        divergences.push({ code: 'ACTOR_NON_2MTT_TOKEN', msg: `Token "${tok}" não é PNG 2-Minute Tabletop válido` });
+        if (!artePendente) divergences.push({ code: 'ACTOR_NON_2MTT_TOKEN', msg: `Token "${tok}" não é PNG 2-Minute Tabletop válido` });
+        else avisosArte.push(`Ator "${doc.name}": token fora do padrão declarado como arte pendente`);
       }
       const des = doc.system?.atributos?.des?.value ?? 0;
       const defVal = doc.system?.attributes?.defesa?.value ?? 0;
@@ -373,20 +432,48 @@ function evaluateSingleArtifact(art, record, materialMeta, blindAuditMode = fals
   // Verificação de rastreabilidade PDF (exigida para auditoria cega / certificação completa)
   if (blindAuditMode) {
     const matDir = path.join(MATERIAIS_DIR, materialMeta.id);
-    const extracaoPath = path.join(matDir, 'extracao.json');
-    if (fs.existsSync(extracaoPath)) {
-      try {
-        const ext = JSON.parse(fs.readFileSync(extracaoPath, 'utf8'));
-        if (!Array.isArray(ext.paginas) || ext.paginas.length === 0) {
-          divergences.push({ code: 'BLIND_AUDIT_NO_PDF_EXTRACT', msg: 'extracao.json ainda sem páginas extraídas do PDF para auditoria cega' });
-        }
-      } catch {
-        divergences.push({ code: 'BLIND_AUDIT_INVALID_EXTRACT', msg: 'extracao.json inválido' });
+    const extracaoPlana = path.join(matDir, 'extracao.json');
+    const extracaoGz = path.join(matDir, 'extracao.json.gz');
+    try {
+      // O intake grava `extracao.json.gz`; materiais antigos seguem em JSON plano.
+      let ext = null;
+      if (fs.existsSync(extracaoGz)) {
+        ext = JSON.parse(require('zlib').gunzipSync(fs.readFileSync(extracaoGz)).toString('utf8'));
+      } else if (fs.existsSync(extracaoPlana)) {
+        ext = JSON.parse(fs.readFileSync(extracaoPlana, 'utf8'));
       }
+      if (!ext || !Array.isArray(ext.paginas) || ext.paginas.length === 0) {
+        divergences.push({ code: 'BLIND_AUDIT_NO_PDF_EXTRACT', msg: 'extracao.json(.gz) ainda sem páginas extraídas do PDF para auditoria cega' });
+      }
+    } catch {
+      divergences.push({ code: 'BLIND_AUDIT_INVALID_EXTRACT', msg: 'extracao.json(.gz) inválido' });
     }
   }
 
-  return divergences;
+  // Campos canônicos do subtipo (fonte: schema do DataModel vivo em scripts/data/schema-t20.json,
+  // com campos-canonicos.json como fallback). Ausência de campo que o DataModel preenche por
+  // default não quebra a ficha — quem prova o preenchimento é o gate de tela, que compara valor
+  // renderizado com valor do documento. Aqui a ausência é `aviso` (dívida de completude) e só
+  // bloqueia com --strict-campos.
+  const faltando = camposAusentes(doc, art.tipo, canonicos());
+  if (faltando.length) {
+    art.campos_faltando = faltando;
+    avisos.push({
+      code: 'MISSING_CANONICAL_FIELD',
+      msg: `Campo canônico ausente: ${faltando.join(', ')}`
+    });
+    if (opcoes.strictCampos) {
+      for (const campo of faltando) {
+        divergences.push({ code: 'MISSING_CANONICAL_FIELD', msg: `Campo canônico ausente: ${campo}` });
+      }
+    }
+  } else {
+    delete art.campos_faltando;
+  }
+
+  for (const msg of avisosArte) avisos.push({ code: 'ARTE_PENDENTE_DECLARADA', msg });
+
+  return { divergences, avisos };
 }
 
 function updateMaterialDocs(mat, arts, dataModels) {
@@ -435,6 +522,7 @@ async function runCatalogoRunner(options = {}) {
   }
 
   const escalationCounts = loadPreviousEscalationCounts();
+  const opcoes = { strictCampos: Boolean(options.strictCampos) };
   const targetMaterial = options.material || null;
   const blindAudit = Boolean(options.blindAudit);
 
@@ -456,6 +544,7 @@ async function runCatalogoRunner(options = {}) {
   let validated = 0;
   let blocked = 0;
   let escalated = 0;
+  let totalAvisos = 0;
   let blockedArtifact = null;
 
   for (const art of queue) {
@@ -465,7 +554,14 @@ async function runCatalogoRunner(options = {}) {
     art.status = 'EM_VALIDAÇÃO';
 
     const record = packDef ? await loadArtifactRecord(packDef, art) : { doc: null, subDocs: [], subEffects: [] };
-    const divergences = evaluateSingleArtifact(art, record, mat, blindAudit);
+    const avaliacao = evaluateSingleArtifact(art, record, mat, blindAudit, opcoes);
+    const { divergences } = avaliacao;
+    if (avaliacao.avisos.length) {
+      art.avisos = avaliacao.avisos;
+      totalAvisos += avaliacao.avisos.length;
+    } else {
+      delete art.avisos;
+    }
     art.divergencias_abertas = divergences.length;
     art.atualizado_em = new Date().toISOString();
 
@@ -541,6 +637,8 @@ async function runCatalogoRunner(options = {}) {
     });
   }
 
+  await fecharPackCache();
+
   // Atualiza status agregado por material
   const byMat = new Map();
   for (const a of artefatosData.artefatos) {
@@ -548,8 +646,12 @@ async function runCatalogoRunner(options = {}) {
     byMat.get(a.material_id).push(a);
   }
   for (const [matId, mat] of Object.entries(catalogo.materiais)) {
-    if (mat.origem_tipo !== 'CRIADO_AGENTE') continue;
+    // O status agregado acompanha todo material que tenha artefato criado pelo agente — inclusive os
+    // do intake novo (`FONTE_DESCOBERTA`). Antes só `CRIADO_AGENTE` era promovido, então material
+    // aprovado na tela ficava preso em DESATUALIZADO para sempre.
+    if (mat.origem_tipo === 'LEGADO_MANUAL') continue;
     const arts = byMat.get(matId) || [];
+    if (!arts.some(a => a.origem_tipo === 'CRIADO_AGENTE')) continue;
     if (arts.some(a => a.status === 'ESCALONADO_CAUSA_RAIZ' || a.status === 'DESATUALIZADO')) {
       mat.status = 'DESATUALIZADO';
     } else if (arts.some(a => a.status === 'REPROVADO')) {
@@ -580,6 +682,7 @@ function parseCliArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--material' && argv[i + 1]) opts.material = argv[++i];
     else if (argv[i] === '--blind-audit') opts.blindAudit = true;
+    else if (argv[i] === '--strict-campos') opts.strictCampos = true;
   }
   return opts;
 }

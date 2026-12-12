@@ -1,0 +1,262 @@
+{
+  "material_id": "PUB-GHANOR-RPG",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.28",
+    "packsCount": 327,
+    "packFoldersCount": 137
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-08T03:24:58.005Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 3
+    },
+    "total_amostras": 3,
+    "aprovadas": 3,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-ghanor-rpg:0epEXrIFq9oqoFir",
+      "nome": "A Lenda de Ghanor RPG — p. 27–36",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0epEXrIFq9oqoFir.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 27",
+          "chars": 2775,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 2819,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 3592,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 1194,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 3525,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 32",
+          "chars": 3912,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 33",
+          "chars": 2973,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 34",
+          "chars": 3792,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 3938,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 2742,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-ghanor-rpg:0zrgsJEZ5uqu4FqG",
+      "nome": "A Lenda de Ghanor RPG — p. 187–196",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_0zrgsJEZ5uqu4FqG.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 187",
+          "chars": 2446,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 188",
+          "chars": 4661,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 189",
+          "chars": 4337,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 190",
+          "chars": 4882,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 191",
+          "chars": 2974,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 192",
+          "chars": 2298,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 193",
+          "chars": 1884,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 194",
+          "chars": 4542,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 195",
+          "chars": 4091,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 196",
+          "chars": 4036,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-ghanor-rpg:4ieVvDuEN0gBFpZk",
+      "nome": "A Lenda de Ghanor RPG — p. 5",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GHANOR-RPG\\playwright-evidencias\\JournalEntry_4ieVvDuEN0gBFpZk.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 5",
+          "chars": 537,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

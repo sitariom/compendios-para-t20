@@ -1,0 +1,177 @@
+{
+  "material_id": "PUB-GUIA-DE-DEUSES-MENORES",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:49:35.969Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-guia-de-deuses-menores:50AmfsEzgaU28lA1",
+      "nome": "Guia de Deuses Menores — p. 34–43",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUIA-DE-DEUSES-MENORES\\playwright-evidencias\\JournalEntry_50AmfsEzgaU28lA1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 34",
+          "chars": 2582,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 4461,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 4451,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 37",
+          "chars": 3372,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 38",
+          "chars": 4495,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 39",
+          "chars": 3299,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 40",
+          "chars": 4816,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 41",
+          "chars": 4525,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 42",
+          "chars": 2075,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 43",
+          "chars": 3052,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-guia-de-deuses-menores:ckTIP7uhchaK4J1F",
+      "nome": "Guia de Deuses Menores — p. 68",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUIA-DE-DEUSES-MENORES\\playwright-evidencias\\JournalEntry_ckTIP7uhchaK4J1F.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 68",
+          "chars": 1292,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

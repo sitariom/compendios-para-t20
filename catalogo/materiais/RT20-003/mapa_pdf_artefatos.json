@@ -1,44 +1,27 @@
 {
   "material_id": "RT20-003",
-  "cobertura_pdf": "100% (10/10)",
-  "gerado_em": "2026-12-10T21:14:05.760Z",
+  "cobertura_pdf": "100% (11/11)",
+  "gerado_em": "2026-12-08T01:55:01.378Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-003:dd03Act000000001",
-      "nome": "carcaju",
+      "artefato_id": "actor:rt20-003:3W1A27k3OXFo2STa",
+      "nome": "Kobold Corajoso",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.3W1A27k3OXFo2STa",
       "pack_destino_hierarquico": "rt20-003-ameacas",
       "paginas_pdf": [
         2,
-        15,
-        16
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-003:dd03Act000000002",
-      "nome": "cerise",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000002",
-      "pack_destino_hierarquico": "rt20-003-ameacas",
-      "paginas_pdf": [
-        2,
+        4,
+        10,
         11,
         12,
         13,
         14,
+        15,
         16,
         17,
+        18,
         19
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
@@ -48,14 +31,44 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-003:dd03Act000000003",
-      "nome": "hip higgarin",
+      "artefato_id": "actor:rt20-003:Finf9oglaLU68Qqy",
+      "nome": "Kobold Patrulheiro",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000003",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.Finf9oglaLU68Qqy",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-003:HNEepHhasEAlyO9E",
+      "nome": "Hip Higgarin",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.HNEepHhasEAlyO9E",
       "pack_destino_hierarquico": "rt20-003-ameacas",
       "paginas_pdf": [
         2,
@@ -71,23 +84,23 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-003:dd03Act000000004",
-      "nome": "kallyagrai do frio inferior",
+      "artefato_id": "actor:rt20-003:TN7FJ4wItGZFXis2",
+      "nome": "Cerise",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000004",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.TN7FJ4wItGZFXis2",
       "pack_destino_hierarquico": "rt20-003-ameacas",
       "paginas_pdf": [
         2,
-        4,
-        8,
+        11,
+        12,
         13,
         14,
-        15,
-        18,
+        16,
+        17,
         19
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
@@ -97,14 +110,37 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-003:dd03Act000000005",
-      "nome": "kallyagrai do frio superior",
+      "artefato_id": "actor:rt20-003:WHtVfF4TgUDFmtdB",
+      "nome": "Hip Higgarin",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000005",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.WHtVfF4TgUDFmtdB",
+      "pack_destino_hierarquico": "rt20-003-ameacas",
+      "paginas_pdf": [
+        2,
+        10,
+        11,
+        13,
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-003:lXWUs1YC5oui5hMV",
+      "nome": "Kallyagrai do Frio Superior",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.lXWUs1YC5oui5hMV",
       "pack_destino_hierarquico": "rt20-003-ameacas",
       "paginas_pdf": [
         2,
@@ -122,14 +158,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-003:dd03Act000000006",
-      "nome": "kobold patrulheiro",
+      "artefato_id": "actor:rt20-003:yFJTrx0q49hfH9yz",
+      "nome": "Kobold Patrulheiro",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000006",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.yFJTrx0q49hfH9yz",
       "pack_destino_hierarquico": "rt20-003-ameacas",
       "paginas_pdf": [
         2,
@@ -152,14 +188,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-003:dd03Act000000007",
-      "nome": "kobold corajoso",
+      "artefato_id": "actor:rt20-003:zzRpSWJrfadVQ8Qd",
+      "nome": "Kobold Corajoso",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.dd03Act000000007",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-ameacas.Actor.zzRpSWJrfadVQ8Qd",
       "pack_destino_hierarquico": "rt20-003-ameacas",
       "paginas_pdf": [
         2,
@@ -182,14 +218,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-003:dd03Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 3",
+      "artefato_id": "journalentry:rt20-003:2mzrqh6RdhjC1bYu",
+      "nome": "Duelo de Dragões — Edição 3 — p. 3–12",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-diarios.JournalEntry.dd03Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-diarios.JournalEntry.2mzrqh6RdhjC1bYu",
       "pack_destino_hierarquico": "rt20-003-diarios",
       "paginas_pdf": [
         4,
@@ -206,39 +242,15 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:rt20-003:dd03Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 3",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-macros.Macro.dd03Mac000000001",
-      "pack_destino_hierarquico": "rt20-003-macros",
-      "paginas_pdf": [
-        4,
-        5,
-        6,
-        15,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-003:dd03Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 3)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-003:LOySbNEi2epY23Nf",
+      "nome": "Duelo de Dragões — Edição 3 — p. 13–22",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-tabelas.RollTable.dd03Tbl000000001",
-      "pack_destino_hierarquico": "rt20-003-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-diarios.JournalEntry.LOySbNEi2epY23Nf",
+      "pack_destino_hierarquico": "rt20-003-diarios",
       "paginas_pdf": [
         4,
         5,
@@ -254,7 +266,31 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-003:Qp9decyaycz7giMu",
+      "nome": "Duelo de Dragões — Edição 3 — p. 23",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-003-diarios.JournalEntry.Qp9decyaycz7giMu",
+      "pack_destino_hierarquico": "rt20-003-diarios",
+      "paginas_pdf": [
+        4,
+        5,
+        6,
+        15,
+        16,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

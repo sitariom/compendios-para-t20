@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
+const { resolverPython } = require('./lib/packs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const CATALOGO_DIR = path.join(ROOT_DIR, 'catalogo');
@@ -100,7 +101,7 @@ function runExtract(options = {}) {
 
     if (!extracao) {
       console.log(`📄 [${matId}] Extraindo PDF: ${path.basename(mat.arquivo_fonte)}...`);
-      const stdout = execFileSync('python', [EXTRACT_PY, mat.arquivo_fonte], {
+      const stdout = execFileSync(resolverPython(), [EXTRACT_PY, mat.arquivo_fonte], {
         cwd: ROOT_DIR,
         encoding: 'utf8',
         maxBuffer: 50 * 1024 * 1024

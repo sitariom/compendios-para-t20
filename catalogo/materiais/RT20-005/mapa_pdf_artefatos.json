@@ -1,14 +1,68 @@
 {
   "material_id": "RT20-005",
-  "cobertura_pdf": "100% (11/11)",
-  "gerado_em": "2026-12-10T21:14:16.226Z",
+  "cobertura_pdf": "100% (12/12)",
+  "gerado_em": "2026-12-08T01:31:46.078Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-005:dd05Act000000001",
-      "nome": "arcano de guerra adepto",
+      "artefato_id": "actor:rt20-005:3tBgWEzO9G8BojKG",
+      "nome": "Dame Lia",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.3tBgWEzO9G8BojKG",
+      "pack_destino_hierarquico": "rt20-005-ameacas",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "REPROVADO"
+    },
+    {
+      "artefato_id": "actor:rt20-005:HDHdQSzXQ98VVdTU",
+      "nome": "Ogra Escravizada",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.HDHdQSzXQ98VVdTU",
+      "pack_destino_hierarquico": "rt20-005-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        11,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "EM_AUDITORIA_CEGA"
+    },
+    {
+      "artefato_id": "actor:rt20-005:OERHZ75JVrGwhYg1",
+      "nome": "Arcano de Guerra Adepto",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.OERHZ75JVrGwhYg1",
       "pack_destino_hierarquico": "rt20-005-ameacas",
       "paginas_pdf": [
         2,
@@ -34,14 +88,124 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "EM_AUDITORIA_CEGA"
     },
     {
-      "artefato_id": "actor:rt20-005:dd05Act000000002",
-      "nome": "mineiros bêbados",
+      "artefato_id": "actor:rt20-005:RGErGt5t1cZ3GfXh",
+      "nome": "Soldado Purista",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000002",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.RGErGt5t1cZ3GfXh",
+      "pack_destino_hierarquico": "rt20-005-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        25
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "EM_AUDITORIA_CEGA"
+    },
+    {
+      "artefato_id": "actor:rt20-005:TUanFH4JhrvdZohC",
+      "nome": "Recruta Purista",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.TUanFH4JhrvdZohC",
+      "pack_destino_hierarquico": "rt20-005-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        25
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "EM_AUDITORIA_CEGA"
+    },
+    {
+      "artefato_id": "actor:rt20-005:YRis341SCO8ojTyS",
+      "nome": "Soldado Purista",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.YRis341SCO8ojTyS",
+      "pack_destino_hierarquico": "rt20-005-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        25
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "EM_AUDITORIA_CEGA"
+    },
+    {
+      "artefato_id": "actor:rt20-005:n535KhyyXbEKRSdb",
+      "nome": "Bando de Mineiros Bêbados",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.n535KhyyXbEKRSdb",
       "pack_destino_hierarquico": "rt20-005-ameacas",
       "paginas_pdf": [
         2,
@@ -56,14 +220,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "EM_AUDITORIA_CEGA"
     },
     {
-      "artefato_id": "actor:rt20-005:dd05Act000000003",
-      "nome": "corcel de comando",
+      "artefato_id": "actor:rt20-005:pkt8xGMx8NPZKJfN",
+      "nome": "Corcel de Comando",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000003",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.pkt8xGMx8NPZKJfN",
       "pack_destino_hierarquico": "rt20-005-ameacas",
       "paginas_pdf": [
         2,
@@ -80,104 +244,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "EM_AUDITORIA_CEGA"
     },
     {
-      "artefato_id": "actor:rt20-005:dd05Act000000004",
-      "nome": "dame Lia",
+      "artefato_id": "actor:rt20-005:qrzPQ1w4SzT4f1vJ",
+      "nome": "Sargento-Mor Purista",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000004",
-      "pack_destino_hierarquico": "rt20-005-ameacas",
-      "paginas_pdf": [
-        2,
-        3,
-        4,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        19,
-        20
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-005:dd05Act000000005",
-      "nome": "ogra escravizada",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000005",
-      "pack_destino_hierarquico": "rt20-005-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        11,
-        20
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-005:dd05Act000000006",
-      "nome": "recruta purista",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000006",
-      "pack_destino_hierarquico": "rt20-005-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        5,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        25
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-005:dd05Act000000007",
-      "nome": "sargento-mor purista",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000007",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.qrzPQ1w4SzT4f1vJ",
       "pack_destino_hierarquico": "rt20-005-ameacas",
       "paginas_pdf": [
         2,
@@ -205,51 +279,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "EM_AUDITORIA_CEGA"
     },
     {
-      "artefato_id": "actor:rt20-005:dd05Act000000008",
-      "nome": "soldado purista",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-ameacas.Actor.dd05Act000000008",
-      "pack_destino_hierarquico": "rt20-005-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        25
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "journalentry:rt20-005:dd05Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 5",
+      "artefato_id": "journalentry:rt20-005:Nsstur4BtIIORPmO",
+      "nome": "Duelo de Dragões — Edição 5 — p. 3–12",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-diarios.JournalEntry.dd05Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-diarios.JournalEntry.Nsstur4BtIIORPmO",
       "pack_destino_hierarquico": "rt20-005-diarios",
       "paginas_pdf": [
         3,
@@ -263,36 +300,15 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "EM_AUDITORIA_CEGA"
     },
     {
-      "artefato_id": "macro:rt20-005:dd05Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 5",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-macros.Macro.dd05Mac000000001",
-      "pack_destino_hierarquico": "rt20-005-macros",
-      "paginas_pdf": [
-        3,
-        4,
-        6
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-005:dd05Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 5)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-005:nwHxIn5T74JS9PcI",
+      "nome": "Duelo de Dragões — Edição 5 — p. 13–22",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-tabelas.RollTable.dd05Tbl000000001",
-      "pack_destino_hierarquico": "rt20-005-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-diarios.JournalEntry.nwHxIn5T74JS9PcI",
+      "pack_destino_hierarquico": "rt20-005-diarios",
       "paginas_pdf": [
         3,
         4,
@@ -305,7 +321,28 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "EM_AUDITORIA_CEGA"
+    },
+    {
+      "artefato_id": "journalentry:rt20-005:pZZ4AWsWYE4bGAda",
+      "nome": "Duelo de Dragões — Edição 5 — p. 23–25",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-005-diarios.JournalEntry.pZZ4AWsWYE4bGAda",
+      "pack_destino_hierarquico": "rt20-005-diarios",
+      "paginas_pdf": [
+        3,
+        4,
+        6
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "EM_AUDITORIA_CEGA"
     }
   ]
 }

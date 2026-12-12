@@ -18,6 +18,10 @@ const { runAll: reinjectCanonicalEdition26 } = require('./inject-fullgor26');
 const { main: validateFullgor26 } = require('./validate-fullgor26-compliance');
 
 const PACKS_DIR = path.join(__dirname, '..', 'packs');
+const PACK_AMEACAS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-ameacas';
+const PACK_ITENS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-poderes';
+const PACK_DIARIOS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-diarios';
+const PACK_TABELAS = 'revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-26/rt20-026-tabelas';
 
 async function injectControlledAnomalies() {
   console.log('================================================================================');
@@ -25,7 +29,7 @@ async function injectControlledAnomalies() {
   console.log('================================================================================');
 
   // A. Anomalias em Ameacas_T20 (Asmithar e Xellmaras)
-  const dbActors = new ClassicLevel(path.join(PACKS_DIR, 'Ameacas_T20'), { valueEncoding: 'json' });
+  const dbActors = new ClassicLevel(path.join(PACKS_DIR, PACK_AMEACAS), { valueEncoding: 'json' });
   await dbActors.open();
 
   // Asmithar: token mystery-man, defesa base incorreta (10 em vez de 31), arma com proposito "tiro"
@@ -53,7 +57,7 @@ async function injectControlledAnomalies() {
   await dbActors.close();
 
   // B. Anomalias em Itens_T20 (remover ActiveEffects de Defesa Antidivina)
-  const dbItems = new ClassicLevel(path.join(PACKS_DIR, 'Itens_T20'), { valueEncoding: 'json' });
+  const dbItems = new ClassicLevel(path.join(PACKS_DIR, PACK_ITENS), { valueEncoding: 'json' });
   await dbItems.open();
 
   const defItemKey = '!items!fld26DefesaAntid';
@@ -64,8 +68,8 @@ async function injectControlledAnomalies() {
 
   await dbItems.close();
 
-  // C. Anomalias em Diarios_T20 (ownership default incorreto)
-  const dbJournals = new ClassicLevel(path.join(PACKS_DIR, 'Diarios_T20'), { valueEncoding: 'json' });
+  // C. Anomalias no pack de diarios da edicao 26 (ownership default incorreto)
+  const dbJournals = new ClassicLevel(path.join(PACKS_DIR, PACK_DIARIOS), { valueEncoding: 'json' });
   await dbJournals.open();
 
   const jKey = '!journal!fld26DiarioForja';
@@ -76,8 +80,8 @@ async function injectControlledAnomalies() {
 
   await dbJournals.close();
 
-  // D. Anomalias em Tabelas_T20 (resultado sem name)
-  const dbTables = new ClassicLevel(path.join(PACKS_DIR, 'Tabelas_T20'), { valueEncoding: 'json' });
+  // D. Anomalias no pack de tabelas da edicao 26 (resultado sem name)
+  const dbTables = new ClassicLevel(path.join(PACKS_DIR, PACK_TABELAS), { valueEncoding: 'json' });
   await dbTables.open();
 
   const tResKey = '!tables.results!fld26TabEncontro.res26Enc00000001';
@@ -114,7 +118,7 @@ async function runRetroactiveTest() {
   console.log('🔎 3. VERIFICANDO A EFICÁCIA DAS REMEDIAÇÕES NO LEVELDB');
   console.log('================================================================================');
 
-  const dbActors = new ClassicLevel(path.join(PACKS_DIR, 'Ameacas_T20'), { valueEncoding: 'json' });
+  const dbActors = new ClassicLevel(path.join(PACKS_DIR, PACK_AMEACAS), { valueEncoding: 'json' });
   await dbActors.open();
 
   const asmithar = await dbActors.get('!actors!C6JxlK5xzXU8PYuK');
@@ -143,7 +147,7 @@ async function runRetroactiveTest() {
 
   await dbActors.close();
 
-  const dbItems = new ClassicLevel(path.join(PACKS_DIR, 'Itens_T20'), { valueEncoding: 'json' });
+  const dbItems = new ClassicLevel(path.join(PACKS_DIR, PACK_ITENS), { valueEncoding: 'json' });
   await dbItems.open();
   const defItem = await dbItems.get('!items!fld26DefesaAntid');
   if (!defItem.effects || defItem.effects.length === 0) {
@@ -152,7 +156,7 @@ async function runRetroactiveTest() {
   console.log(`  ✓ ActiveEffect de Defesa Antidivina auto-configurado com sucesso: [${defItem.effects.join(', ')}]!`);
   await dbItems.close();
 
-  const dbJournals = new ClassicLevel(path.join(PACKS_DIR, 'Diarios_T20'), { valueEncoding: 'json' });
+  const dbJournals = new ClassicLevel(path.join(PACKS_DIR, PACK_DIARIOS), { valueEncoding: 'json' });
   await dbJournals.open();
   const jDoc = await dbJournals.get('!journal!fld26DiarioForja');
   if (jDoc.ownership.default !== -1) {
@@ -161,7 +165,7 @@ async function runRetroactiveTest() {
   console.log('  ✓ Ownership padrão do Diário remediado para -1 (herança)!');
   await dbJournals.close();
 
-  const dbTables = new ClassicLevel(path.join(PACKS_DIR, 'Tabelas_T20'), { valueEncoding: 'json' });
+  const dbTables = new ClassicLevel(path.join(PACKS_DIR, PACK_TABELAS), { valueEncoding: 'json' });
   await dbTables.open();
   const tRes = await dbTables.get('!tables.results!fld26TabEncontro.res26Enc00000001');
   if (!tRes.name || tRes.name.trim() === '') {

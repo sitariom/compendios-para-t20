@@ -3,8 +3,8 @@
 - **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `sha256:9a415348d96ae91daf7e1d004df7567d7be8b071c99187f370321fc1bacd2790`
-- **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
-- **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
 - **Total de Artefatos:** 47
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
 - **Validação Playwright (Foundry Live):** `APROVADO`
@@ -43,6 +43,7 @@
 | `item:pub-ghanor-so-aventuras:ghaAvWpMiseric01` | A Misericórdia de São Bernardo | Item | arma | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvWpPactifi01` | Pactífice | Item | arma | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvWpParadox01` | Paradoxo (Adaga-Montante) | Item | arma | 0 | `PUBLICADO` |
+| `journalentry:pub-ghanor-so-aventuras:pubGhaAvDiario01` | A Lenda de Ghanor — Só Aventuras (Guia & Aventuras Completas) | JournalEntry | doc | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvEqBruneaO01` | Brunea Banhada a Ouro (Sir Massimilliann) | Item | equipamento | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvEqFarsett01` | Farsetto Mediusano | Item | equipamento | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvEqGiornea01` | Giornea Prieno | Item | equipamento | 0 | `PUBLICADO` |
@@ -55,7 +56,6 @@
 | `item:pub-ghanor-so-aventuras:ghaAvPwTatCham01` | Tatuagem de Marujo: Santa das Chamas Cerúleas | Item | poder | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvPwTatEsqu01` | Tatuagem de Marujo: Tempestade de Esqualos | Item | poder | 0 | `PUBLICADO` |
 | `item:pub-ghanor-so-aventuras:ghaAvPwTatSerp01` | Tatuagem de Marujo: Serpe com Âncora | Item | poder | 0 | `PUBLICADO` |
-| `journalentry:pub-ghanor-so-aventuras:pubGhaAvDiario01` | A Lenda de Ghanor — Só Aventuras (Guia & Aventuras Completas) | JournalEntry | doc | 0 | `PUBLICADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabAnas1` | Melhorias de Ferreiros Anões de Tyráslia (Só Aventuras) | RollTable | doc | 0 | `PUBLICADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabMares` | Singrando a Serpentária — Eventos dos Quatro Mares | RollTable | doc | 0 | `PUBLICADO` |
 | `rolltable:pub-ghanor-so-aventuras:pubGhaAvTabPesca` | Pescaria em Trondjen — Tamanho e Efeito (Só Aventuras) | RollTable | doc | 0 | `PUBLICADO` |

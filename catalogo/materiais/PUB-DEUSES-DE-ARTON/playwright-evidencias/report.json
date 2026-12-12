@@ -1,0 +1,222 @@
+{
+  "material_id": "PUB-DEUSES-DE-ARTON",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:47:33.799Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-deuses-de-arton:4tCI4FotMXHXoea5",
+      "nome": "Deuses de Arton — p. 265–274",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-DEUSES-DE-ARTON\\playwright-evidencias\\JournalEntry_4tCI4FotMXHXoea5.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 265",
+          "chars": 5362,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 266",
+          "chars": 4156,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 267",
+          "chars": 1729,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 268",
+          "chars": 1000,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 269",
+          "chars": 4615,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 270",
+          "chars": 1602,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 271",
+          "chars": 4929,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 272",
+          "chars": 1755,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 273",
+          "chars": 2799,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 274",
+          "chars": 2502,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-deuses-de-arton:63favwLBl4PxMIMm",
+      "nome": "DEUS DA TORMENTA — Deuses de Arton, p. 146–155",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-DEUSES-DE-ARTON\\playwright-evidencias\\JournalEntry_63favwLBl4PxMIMm.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 146",
+          "chars": 4091,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 147",
+          "chars": 4447,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 148",
+          "chars": 4659,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 149",
+          "chars": 4260,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 150",
+          "chars": 2603,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 151",
+          "chars": 528,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 152",
+          "chars": 3614,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 153",
+          "chars": 4955,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 154",
+          "chars": 3080,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 155",
+          "chars": 983,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

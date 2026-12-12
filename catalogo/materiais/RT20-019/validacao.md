@@ -1,33 +1,26 @@
 # Validação — Duelo de Dragões — Edição 19 (RT20-019)
 
-- **Status:** `VALIDADO`
+- **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
-- **Hash Fonte:** `sha256:b2938a22080473597831c41195645e11965543192ee6ec4cf7860af544bef1d3`
-- **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
-- **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
-- **Total de Artefatos:** 19
+- **Hash Fonte:** `N/A`
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
+- **Total de Artefatos:** 12
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `APROVADO`
 
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-019:dd19Act000000001` | Koivus | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000002` | Horda de lacedons | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000003` | Horda de kallyagrai das trevas | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000004` | Mzzileyn, Dragão-Rei das Trevas | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000005` | Razza ’kham | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000006` | Saragi Dokuzawa | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000007` | Verme do Pântano | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000008` | Bando de Vermes do Pântano | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-019:dd19Act000000009` | Zadbblein, Dragoa- Rainha das Florestas | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:rt20-019:dd19Jrn000000001` | Duelo de Dragões — Edição 19 | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-019:dd19Mac000000001` | Rastreador: Duelo de Dragões — Edição 19 | Macro | script | 0 | `VALIDADO` |
-| `rolltable:rt20-019:dd19Tbl000000001` | Duelo de Dragões — Encontros (Edição 19) | RollTable | doc | 0 | `VALIDADO` |
-| `item:rt20-019:dwa1900000000001` | Shuriken x20 | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-019:dwe1900000000001` | Cetro elemental macabro poderoso | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-019:dwe1900000000002` | Ar- madura de ossos defensora sob medida (Ameaças de Arton | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-019:dwe1900000000003` | P. 395) | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-019:dwe1900000000004` | Garra feroz ameaçadora maciça | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-019:dwe1900000000005` | Clemência | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-019:dwe1900000000006` | Peçonha concentrada | Item | equipamento | 0 | `VALIDADO` |
+| `actor:rt20-019:Fzg5aEzzQOfZ6dbs` | Horda de Lacedons | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:LF9BSA3GE3RsX3ti` | Verme do Pântano | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:MzaQDViSQFtccV2H` | Zadbblein | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:gTo5yptUJ12HVTNJ` | Saragi Dokuzawa | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:jiToBq1tNPbssmVX` | Razza'kham | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:jk8zbFu08Zc5BxRv` | Mzzileyn, Dragão-Rei das Trevas | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:lkhH7gdHj0Jap8JM` | Horda de Kallyagrai das Trevas | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:uYszq64t3erILKEr` | Bando de Vermes do Pântano | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-019:zkx243XCfPjlZj7X` | Koivus | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:rt20-019:A1RWKusSflYpCpty` | Duelo de Dragões — Edição 19 — p. 13–22 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:rt20-019:IEiCiXEIEcS1WgUo` | Duelo de Dragões — Edição 19 — p. 3–12 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:rt20-019:Jt67Nm3243EO1Nny` | Duelo de Dragões — Edição 19 — p. 23–28 | JournalEntry | doc | 0 | `PUBLICADO` |

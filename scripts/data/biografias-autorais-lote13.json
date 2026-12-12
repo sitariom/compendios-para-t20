@@ -1,0 +1,69 @@
+{
+  "_doc": "Biografias autorais de duas vozes — lote 13 (DB-0175/0180/0181/0182/0183). Fala do personagem assinada com o nome exato do ator + reporte de Grunk. ND, Defesa e PV vêm da ficha impressa.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-175/db-0175-ameacas",
+      "nome": "Bando de Camponeses",
+      "fala": "Pega a clava, Juca! Se essa coisa chegar na plantação, a gente não come no inverno, e aí a forca deles é o menor dos nossos problemas!",
+      "reporte": "O bando é gente de verdade: camponês com clava de madeira, ND 1, Defesa 10 e 15 pontos de vida, o que significa que um único golpe bem colocado dispersa o grupo. O perigo nunca está na ficha, está no número. Eles atacam em massa, ocupam terreno e fecham a linha de fuga, então controlar área vale mais que causar dano. Registro que vi um grupo desses derrubar um mercenário bem equipado só por não deixarem ele respirar.",
+      "descricao": "O <strong>Bando de Camponeses</strong> é a ameaça que não aparece nos manuais de monstro: um grupo de lavradores armados de clava, ND 1, com a Defesa 10 e os 15 pontos de vida de quem nunca treinou para lutar. O corpo a corpo é Clava +11 (2d6+2), e a força do conjunto está na quantidade de ataques que chegam por rodada. Cada camponês é frágil sozinho; juntos, eles transformam uma estrada de terra em linha de batalha e uma aldeia em cerco.",
+      "fonte": "Dragão Brasil #175, p. 36."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-180/db-0180-ameacas",
+      "nome": "Varu Amaldiçoada",
+      "fala": "Ele me tirou do templo, me vestiu de seda e me chamou de noiva. Vinte anos depois eu ainda uso o véu, mas agora ele não esconde mais nada.",
+      "reporte": "A maldição não é castigo divino, é contrato antigo: Varu Amaldiçoada é humanoide Médio de ND 7, Defesa 31 e 280 pontos de vida, e luta com duas espadas curtas em +19 (2d6+5). Ela se move pouco, 6m por rodada, e enxerga no escuro, o que faz dela uma sentinela paciente dentro de qualquer cripta ou santuário. Aviso ao aventureiro de plantão: não é a força dela que mata, é a constância. Ela está ali há mais tempo que o tesouro que você veio buscar.",
+      "descricao": "A <strong>Varu Amaldiçoada</strong> é uma humanoide de tamanho Médio, ND 7, Defesa 31 e 280 pontos de vida, presa ao próprio voto por uma maldição que ninguém sabe desfazer. Desloca-se devagar, 6m por rodada, e enxerga no escuro. O ataque é Duas espadas curtas +19 (2d6+5), repetido rodada após rodada enquanto a maldição sustentar o corpo. Ela não negocia, não recua e não dorme: é a sentinela que a cripta escolheu.",
+      "fonte": "Dragão Brasil #180, p. 46."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-180/db-0180-ameacas",
+      "nome": "Sanguinárias",
+      "fala": "O machado era do meu irmão. Depois da noite da torre, ele não precisou mais dele, e eu não precisei mais dele também.",
+      "reporte": "Gigantes de tamanho Grande, ND 7, Defesa 27 e 280 pontos de vida, as Sanguinárias carregam machado de guerra aumentado em +26 e arremessam azagaia aumentada em +17 (1d8+30) a distância, com 9m de deslocamento e escalada de 6m. O nome não é poético: onde elas passam, o chão fica da cor do trabalho. Trate como artilharia de cerco com pernas, e não como força de vanguarda.",
+      "descricao": "As <strong>Sanguinárias</strong> são gigantes de tamanho Grande, ND 7, Defesa 27 e 280 pontos de vida. Lutam com Machado de guerra aumentado +26 e não precisam se aproximar para ferir: a Azagaia aumentada +17 (1d8+30) voa pelo campo antes do primeiro passo. Deslocam-se 9m e escalam 6m, com visão na penumbra, o que as torna capazes de tomar muralhas pelo lado que ninguém vigiava.",
+      "fonte": "Dragão Brasil #180, p. 37."
+    },
+    {
+      "pack": "packs/livros/db-0181/db-0181-ameacas",
+      "nome": "Destruidor Vulcânico",
+      "fala": "MÁQUINA. NÃO CANSA. NÃO NEGOCIA. NÃO DEIXA.",
+      "reporte": "Construto Grande de ND 4, Defesa 21 e 105 pontos de vida, com dois pistões pressurizados em +14 (1d10+5 impacto) e velocidade de 6m por rodada. É lento, é previsível e é exatamente por isso que assusta: não existe moral para quebrar nem medo para explorar. A oficina que o construiu não mandou um soldado, mandou uma prensa com pernas. Contra ele, terreno difícil vale mais que qualquer magia de dano.",
+      "descricao": "O <strong>Destruidor Vulcânico</strong> é um construto de tamanho Grande, ND 4, Defesa 21 e 105 pontos de vida, movido por pressão e teimosia. Os Dois pistões pressurizados +14 (1d10+5 impacto) batem em ritmo de máquina, sem hesitação e sem segundo fôlego: 6m por rodada, sempre. Enxerga no escuro e não tem tesouro. É a prova de que uma forja bem alimentada pode fabricar um cerco inteiro.",
+      "fonte": "Dragão Brasil #181, p. 48."
+    },
+    {
+      "pack": "packs/livros/db-0181/db-0181-ameacas",
+      "nome": "Cayden Amaldiçoado",
+      "fala": "Eu corri até o fim do mundo e o mundo correu comigo. Agora a flecha sai do meu próprio osso, e ela nunca erra duas vezes.",
+      "reporte": "Cayden Amaldiçoado é humanoide Médio de ND 7, Defesa 30 e 280 pontos de vida, com 12m de deslocamento e visão no escuro. Chute +20 (1d8+13 impacto) ou espada no corpo a corpo, e duas flechas ósseas +20 (2d8+8 perfuração) à distância. A maldição mexeu no esqueleto dele: as flechas são o próprio corpo. Registro que persegui-lo é pior do que enfrentá-lo, porque ele não para.",
+      "descricao": "O <strong>Cayden Amaldiçoado</strong> é um humanoide de tamanho Médio, ND 7, com Defesa 30 e 280 pontos de vida. A maldição reescreveu o corpo: no corpo a corpo, Chute +20 (1d8+13 impacto) ou espada; à distância, Duas flechas ósseas +20 (2d8+8 perfuração) que saem do próprio esqueleto. Corre 12m por rodada e enxerga no escuro. Não há acampamento seguro enquanto ele souber o caminho.",
+      "fonte": "Dragão Brasil #181, p. 49."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-182/db-0182-ameacas",
+      "nome": "Dona Jaci",
+      "fala": "Senta aí, meu filho. Come um pedaço de bolo e me conta direito essa história de assombração, que a cozinha escuta melhor que o padre.",
+      "reporte": "Dona Jaci é humanoide Médio de ND 6, Defesa 28 e 240 pontos de vida, e o número de pontos de vida não é enfeite: ela aguenta coisa que mataria um soldado. Não há ataque impresso na ficha, então não é uma criatura de linha de frente; é um NPC de peso político e sobrenatural, do tipo que resolve uma aventura com uma conversa e uma panela. Aviso: subestimá-la é o erro mais barato que um grupo pode cometer.",
+      "descricao": "Dona <strong>Jaci</strong> é uma humanoide de tamanho Médio, ND 6, Defesa 28 e 240 pontos de vida, com visão no escuro e 9m de deslocamento. A ficha impressa não lista ataque: o poder dela está na cozinha, na fama e no que ela sabe sobre a vizinhança, não num machado. É a anciã que todo mundo respeita e ninguém ousa contrariar, o tipo de NPC que transforma uma investigação em jantar e um jantar em sentença.",
+      "fonte": "Dragão Brasil #182, p. 104."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-183/db-0183-ameacas",
+      "nome": "Javaporco Gigante",
+      "fala": "GRRRRUMPH!",
+      "reporte": "Animal Grande de ND 1, Defesa 16 e 32 pontos de vida, com Mordida +8 (1d8+8), faro e visão na penumbra, correndo 12m por rodada. Parece pouco e não é: o ataque tem +8 de dano fixo, então qualquer personagem de nível baixo sente. Ele não persegue por maldade, persegue porque a matilha manda. Cuidado com a carga: o problema do javaporco é que ele vem em grupo e em linha reta.",
+      "descricao": "O <strong>Javaporco Gigante</strong> é um animal de tamanho Grande, ND 1, Defesa 16 e 32 pontos de vida, com faro e visão na penumbra. A Mordida +8 (1d8+8) carrega o peso de quem já quebrou cerca, carroça e perna de caçador. Corre 12m por rodada e não desvia: a estratégia dele é a linha reta, e a sua precisa ser outra. Onde há um, há sempre mais três atrás farejando.",
+      "fonte": "Dragão Brasil #183, p. 62."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-183/db-0183-ameacas",
+      "nome": "Dracnídea",
+      "fala": "Ele chamava aquilo de jardim. As flores eram enormes, tinham dentes e respondiam pelo nome. Eu só queria saber se o cheiro era de mel ou de sangue.",
+      "reporte": "Dracnídea é monstro Grande de ND 2, Defesa 19 e 70 pontos de vida, com Mordida +12 (1d8+6), visão no escuro, 12m de deslocamento e escalada de 12m. Escalar é o detalhe que mata: ela ataca de cima, de parede, de teto de estufa, e o grupo que olha só para o chão perde a rodada. Já vi uma dessas atravessar um jardim suspenso sem tocar o chão.",
+      "descricao": "A <strong>Dracnídea</strong> é um monstro de tamanho Grande, ND 2, Defesa 19 e 70 pontos de vida, com visão no escuro e deslocamento de 12m que também vale como escalada. A Mordida +12 (1d8+6) é só o fim da emboscada: o começo é ela descendo pela parede. Vive onde a vegetação e a pedra se encontram, e usa a vertical como trincheira. Contra ela, o grupo precisa olhar para cima antes de escolher a formação.",
+      "fonte": "Dragão Brasil #183, p. 68."
+    }
+  ]
+}

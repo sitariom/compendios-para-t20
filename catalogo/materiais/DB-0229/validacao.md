@@ -3,8 +3,8 @@
 - **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `sha256:7eeca281e8c989180741a7cff32675417c4dc2406813b2ebc035a43ee7ec3101`
-- **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
-- **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
 - **Total de Artefatos:** 20
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
 - **Validação Playwright (Foundry Live):** `APROVADO`

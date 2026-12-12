@@ -1,0 +1,217 @@
+{
+  "material_id": "DB-0221",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:40:12.969Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0221:4Lwrde1nGt7WqQHZ",
+      "nome": "PERSONAGENS — Dragão Brasil #221, p. 35–44",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0221\\playwright-evidencias\\JournalEntry_4Lwrde1nGt7WqQHZ.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 35",
+          "chars": 3115,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 1678,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 37",
+          "chars": 1202,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 38",
+          "chars": 869,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 39",
+          "chars": 830,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 40",
+          "chars": 741,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 41",
+          "chars": 1068,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 42",
+          "chars": 786,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 43",
+          "chars": 805,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 44",
+          "chars": 1088,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0221:9R6CE3sTmI50HzkD",
+      "nome": "LOUCURA CORAL — Dragão Brasil #221, p. 45–53",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0221\\playwright-evidencias\\JournalEntry_9R6CE3sTmI50HzkD.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 45",
+          "chars": 866,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 46",
+          "chars": 1872,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 47",
+          "chars": 3118,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 695,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 3007,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 2155,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 51",
+          "chars": 3156,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 52",
+          "chars": 2128,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 53",
+          "chars": 2822,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

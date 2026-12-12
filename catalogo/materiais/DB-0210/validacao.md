@@ -1,0 +1,17 @@
+# Validação — Dragão Brasil #210 (DB-0210)
+
+- **Status:** `PUBLICADO`
+- **Origem:** `CRIADO_AGENTE`
+- **Hash Fonte:** `sha256:0d3bf53f3b9ac507a3c7bc5ba21259f7fff5d7abbd57213345e90ac2a151a4fc`
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
+- **Total de Artefatos:** 3
+- **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
+- **Validação Playwright (Foundry Live):** `APROVADO`
+
+## Artefatos
+| ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
+|---|---|---|---|---:|---|
+| `actor:db-0210:fld210Capanga001` | Capanga | Actor | npc | 0 | `PUBLICADO` |
+| `actor:db-0210:fld210LurshLyin1` | Lursh-Lyin Predador | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:db-0210:db210Ameacas0001` | Dragão Brasil #210 — NPCs & Criaturas | JournalEntry | doc | 0 | `PUBLICADO` |

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-TBD - created by archiving change integrate-duelo-de-dragoes-rt20-001-020. Update Purpose after archive.
+The duelo-de-dragoes-campaign capability defines the authoritative specification and quality contracts governing all compendium documents (Actors, Items, Journals, Roll Tables, and Macros) adapted from the official Tormenta20 campaign *Duelo de Dragões* (Editions 01 to 20 of *Revista Tormenta20* by Jambô Editora).
 
 ## Requirements
 

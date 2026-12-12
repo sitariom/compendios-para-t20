@@ -1,40 +1,14 @@
 {
   "material_id": "RT20-019",
   "cobertura_pdf": "100% (12/12)",
-  "gerado_em": "2026-12-10T21:15:54.124Z",
+  "gerado_em": "2026-12-08T01:40:26.824Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-019:dd19Act000000001",
-      "nome": "Koivus",
+      "artefato_id": "actor:rt20-019:Fzg5aEzzQOfZ6dbs",
+      "nome": "Horda de Lacedons",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000001",
-      "pack_destino_hierarquico": "rt20-019-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        6,
-        7,
-        9,
-        10,
-        18,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-019:dd19Act000000002",
-      "nome": "Horda de lacedons",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000002",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.Fzg5aEzzQOfZ6dbs",
       "pack_destino_hierarquico": "rt20-019-ameacas",
       "paginas_pdf": [
         2,
@@ -48,18 +22,44 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-019:dd19Act000000003",
-      "nome": "Horda de kallyagrai das trevas",
+      "artefato_id": "actor:rt20-019:LF9BSA3GE3RsX3ti",
+      "nome": "Verme do Pântano",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000003",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.LF9BSA3GE3RsX3ti",
       "pack_destino_hierarquico": "rt20-019-ameacas",
       "paginas_pdf": [
         2,
-        3,
+        4,
+        11,
+        12,
+        13,
+        15,
+        16,
+        19,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-019:MzaQDViSQFtccV2H",
+      "nome": "Zadbblein",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.MzaQDViSQFtccV2H",
+      "pack_destino_hierarquico": "rt20-019-ameacas",
+      "paginas_pdf": [
+        2,
         4,
         5,
         6,
@@ -67,18 +67,7 @@
         8,
         9,
         10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
         18,
-        19,
-        20,
-        21,
-        22,
         23,
         24
       ],
@@ -89,39 +78,25 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-019:dd19Act000000004",
-      "nome": "Mzzileyn, Dragão-Rei das Trevas",
+      "artefato_id": "actor:rt20-019:gTo5yptUJ12HVTNJ",
+      "nome": "Saragi Dokuzawa",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000004",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.gTo5yptUJ12HVTNJ",
       "pack_destino_hierarquico": "rt20-019-ameacas",
       "paginas_pdf": [
         2,
-        3,
         4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
         13,
         14,
         15,
         16,
         17,
-        18,
-        19,
-        20,
-        21,
         22,
-        23,
-        24
+        23
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
       "campos_mapeados": [
@@ -130,14 +105,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-019:dd19Act000000005",
-      "nome": "Razza ’kham",
+      "artefato_id": "actor:rt20-019:jiToBq1tNPbssmVX",
+      "nome": "Razza'kham",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000005",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.jiToBq1tNPbssmVX",
       "pack_destino_hierarquico": "rt20-019-ameacas",
       "paginas_pdf": [
         2,
@@ -151,98 +126,18 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-019:dd19Act000000006",
-      "nome": "Saragi Dokuzawa",
+      "artefato_id": "actor:rt20-019:jk8zbFu08Zc5BxRv",
+      "nome": "Mzzileyn, Dragão-Rei das Trevas",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000006",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.jk8zbFu08Zc5BxRv",
       "pack_destino_hierarquico": "rt20-019-ameacas",
       "paginas_pdf": [
         2,
-        4,
-        13,
-        14,
-        15,
-        16,
-        17,
-        22,
-        23
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-019:dd19Act000000007",
-      "nome": "Verme do Pântano",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000007",
-      "pack_destino_hierarquico": "rt20-019-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        11,
-        12,
-        13,
-        15,
-        16,
-        19,
-        23
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-019:dd19Act000000008",
-      "nome": "Bando de Vermes do Pântano",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000008",
-      "pack_destino_hierarquico": "rt20-019-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        11,
-        12,
-        13,
-        15,
-        16,
-        19,
-        23
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-019:dd19Act000000009",
-      "nome": "Zadbblein, Dragoa- Rainha das Florestas",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.dd19Act000000009",
-      "pack_destino_hierarquico": "rt20-019-ameacas",
-      "paginas_pdf": [
-        2,
+        3,
         4,
         5,
         6,
@@ -250,7 +145,18 @@
         8,
         9,
         10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
         18,
+        19,
+        20,
+        21,
+        22,
         23,
         24
       ],
@@ -261,14 +167,108 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-019:dd19Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 19",
+      "artefato_id": "actor:rt20-019:lkhH7gdHj0Jap8JM",
+      "nome": "Horda de Kallyagrai das Trevas",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.lkhH7gdHj0Jap8JM",
+      "pack_destino_hierarquico": "rt20-019-ameacas",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-019:uYszq64t3erILKEr",
+      "nome": "Bando de Vermes do Pântano",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.uYszq64t3erILKEr",
+      "pack_destino_hierarquico": "rt20-019-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        11,
+        12,
+        13,
+        15,
+        16,
+        19,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-019:zkx243XCfPjlZj7X",
+      "nome": "Koivus",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-ameacas.Actor.zkx243XCfPjlZj7X",
+      "pack_destino_hierarquico": "rt20-019-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        10,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-019:A1RWKusSflYpCpty",
+      "nome": "Duelo de Dragões — Edição 19 — p. 13–22",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-diarios.JournalEntry.dd19Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-diarios.JournalEntry.A1RWKusSflYpCpty",
       "pack_destino_hierarquico": "rt20-019-diarios",
       "paginas_pdf": [
         3,
@@ -292,46 +292,15 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:rt20-019:dd19Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 19",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-macros.Macro.dd19Mac000000001",
-      "pack_destino_hierarquico": "rt20-019-macros",
-      "paginas_pdf": [
-        3,
-        4,
-        5,
-        6,
-        9,
-        10,
-        12,
-        15,
-        16,
-        17,
-        18,
-        20,
-        24
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-019:dd19Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 19)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-019:IEiCiXEIEcS1WgUo",
+      "nome": "Duelo de Dragões — Edição 19 — p. 3–12",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-tabelas.RollTable.dd19Tbl000000001",
-      "pack_destino_hierarquico": "rt20-019-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-diarios.JournalEntry.IEiCiXEIEcS1WgUo",
+      "pack_destino_hierarquico": "rt20-019-diarios",
       "paginas_pdf": [
         3,
         4,
@@ -354,7 +323,38 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-019:Jt67Nm3243EO1Nny",
+      "nome": "Duelo de Dragões — Edição 19 — p. 23–28",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-019-diarios.JournalEntry.Jt67Nm3243EO1Nny",
+      "pack_destino_hierarquico": "rt20-019-diarios",
+      "paginas_pdf": [
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15,
+        16,
+        17,
+        18,
+        20,
+        24
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

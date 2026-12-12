@@ -1,59 +1,14 @@
 {
   "material_id": "RT20-013",
-  "cobertura_pdf": "100% (12/12)",
-  "gerado_em": "2026-12-10T21:15:09.703Z",
+  "cobertura_pdf": "100% (11/11)",
+  "gerado_em": "2026-12-08T01:35:28.982Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-013:dd13Act000000001",
-      "nome": "alzeras",
+      "artefato_id": "actor:rt20-013:ChaCyeTcpYGnei5O",
+      "nome": "Kallyagrai da Luz",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000001",
-      "pack_destino_hierarquico": "rt20-013-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        11,
-        12,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-013:dd13Act000000002",
-      "nome": "golem de bronze",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000002",
-      "pack_destino_hierarquico": "rt20-013-ameacas",
-      "paginas_pdf": [
-        2,
-        12,
-        18,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-013:dd13Act000000003",
-      "nome": "Kallyagrai da luz",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000003",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.ChaCyeTcpYGnei5O",
       "pack_destino_hierarquico": "rt20-013-ameacas",
       "paginas_pdf": [
         2,
@@ -71,14 +26,63 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-013:dd13Act000000004",
-      "nome": "Kallyagrai das trevas",
+      "artefato_id": "actor:rt20-013:JC02Taa0crhtJ0YT",
+      "nome": "Mojo'sarindi",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000004",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.JC02Taa0crhtJ0YT",
+      "pack_destino_hierarquico": "rt20-013-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-013:LmW94mLFp5HZlDyl",
+      "nome": "Golem de Bronze",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.LmW94mLFp5HZlDyl",
+      "pack_destino_hierarquico": "rt20-013-ameacas",
+      "paginas_pdf": [
+        2,
+        12,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-013:Onv1wb9uWAs6PECr",
+      "nome": "Kallyagrai das Trevas",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.Onv1wb9uWAs6PECr",
       "pack_destino_hierarquico": "rt20-013-ameacas",
       "paginas_pdf": [
         2,
@@ -97,85 +101,21 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-013:dd13Act000000005",
-      "nome": "Khirollandra",
+      "artefato_id": "actor:rt20-013:QNV2pkyb1Kye65Rh",
+      "nome": "Alzeras",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000005",
-      "pack_destino_hierarquico": "rt20-013-ameacas",
-      "paginas_pdf": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        10,
-        11,
-        14,
-        16,
-        20,
-        22,
-        23
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-013:dd13Act000000006",
-      "nome": "mari labareda",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000006",
-      "pack_destino_hierarquico": "rt20-013-ameacas",
-      "paginas_pdf": [
-        2,
-        7,
-        14,
-        16,
-        17,
-        20
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-013:dd13Act000000007",
-      "nome": "Mojo’sarindi, dragoa adulta das estrelas",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000007",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.QNV2pkyb1Kye65Rh",
       "pack_destino_hierarquico": "rt20-013-ameacas",
       "paginas_pdf": [
         2,
         4,
-        7,
-        8,
-        9,
-        10,
         11,
         12,
-        13,
-        14,
-        16,
-        18,
-        21
+        18
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
       "campos_mapeados": [
@@ -184,42 +124,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-013:dd13Act000000008",
-      "nome": "stridnix",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000008",
-      "pack_destino_hierarquico": "rt20-013-ameacas",
-      "paginas_pdf": [
-        2,
-        3,
-        4,
-        7,
-        8,
-        14,
-        16,
-        17,
-        20,
-        22
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-013:dd13Act000000009",
+      "artefato_id": "actor:rt20-013:b2cEek2HBTs3kPQa",
       "nome": "Xendarezzi",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.dd13Act000000009",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.b2cEek2HBTs3kPQa",
       "pack_destino_hierarquico": "rt20-013-ameacas",
       "paginas_pdf": [
         2,
@@ -242,14 +154,41 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-013:dd13Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 13",
+      "artefato_id": "actor:rt20-013:hCYXTdUJdMwAI4yR",
+      "nome": "Mojo'sarindi",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-ameacas.Actor.hCYXTdUJdMwAI4yR",
+      "pack_destino_hierarquico": "rt20-013-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-013:HhVDiC3ZLT2ihjfC",
+      "nome": "Duelo de Dragões — Edição 13 — p. 26–27",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.dd13Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.HhVDiC3ZLT2ihjfC",
       "pack_destino_hierarquico": "rt20-013-diarios",
       "paginas_pdf": [
         3,
@@ -272,45 +211,15 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:rt20-013:dd13Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 13",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-macros.Macro.dd13Mac000000001",
-      "pack_destino_hierarquico": "rt20-013-macros",
-      "paginas_pdf": [
-        3,
-        7,
-        8,
-        9,
-        10,
-        13,
-        14,
-        19,
-        20,
-        21,
-        22,
-        23
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-013:dd13Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 13)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-013:SkkVFDcSBBnuDoN3",
+      "nome": "Duelo de Dragões — Edição 13 — p. 13–14",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-tabelas.RollTable.dd13Tbl000000001",
-      "pack_destino_hierarquico": "rt20-013-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.SkkVFDcSBBnuDoN3",
+      "pack_destino_hierarquico": "rt20-013-diarios",
       "paginas_pdf": [
         3,
         7,
@@ -332,7 +241,57 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-013:VhHbCI1wk8gM0ENC",
+      "nome": "ND 9 — Duelo de Dragões — Edição 13, p. 16–25",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.VhHbCI1wk8gM0ENC",
+      "pack_destino_hierarquico": "rt20-013-diarios",
+      "paginas_pdf": [
+        19,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-013:rYREQRz6085rGEDQ",
+      "nome": "Duelo de Dragões — Edição 13 — p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-013-diarios.JournalEntry.rYREQRz6085rGEDQ",
+      "pack_destino_hierarquico": "rt20-013-diarios",
+      "paginas_pdf": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

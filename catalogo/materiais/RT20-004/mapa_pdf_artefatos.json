@@ -1,113 +1,14 @@
 {
   "material_id": "RT20-004",
   "cobertura_pdf": "100% (10/10)",
-  "gerado_em": "2026-12-10T21:14:10.774Z",
+  "gerado_em": "2026-12-08T01:55:27.703Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-004:dd04Act000000001",
-      "nome": "borr",
+      "artefato_id": "actor:rt20-004:1xvtqAKYRjcmX80q",
+      "nome": "Serpe Branca",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000001",
-      "pack_destino_hierarquico": "rt20-004-ameacas",
-      "paginas_pdf": [
-        2,
-        6,
-        14,
-        15
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-004:dd04Act000000002",
-      "nome": "minotauro da manada",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000002",
-      "pack_destino_hierarquico": "rt20-004-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        5,
-        7,
-        8,
-        9,
-        14,
-        15
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-004:dd04Act000000003",
-      "nome": "minotauro da manada adolescente",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000003",
-      "pack_destino_hierarquico": "rt20-004-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        5,
-        7,
-        8,
-        9,
-        14,
-        15
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-004:dd04Act000000004",
-      "nome": "frisiano",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000004",
-      "pack_destino_hierarquico": "rt20-004-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        8,
-        9,
-        10,
-        15,
-        16
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-004:dd04Act000000005",
-      "nome": "serpe branca",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000005",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.1xvtqAKYRjcmX80q",
       "pack_destino_hierarquico": "rt20-004-ameacas",
       "paginas_pdf": [
         2,
@@ -125,14 +26,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-004:dd04Act000000006",
-      "nome": "zumbi",
+      "artefato_id": "actor:rt20-004:8RU8k7QtxELNr0NG",
+      "nome": "Zumbi",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000006",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.8RU8k7QtxELNr0NG",
       "pack_destino_hierarquico": "rt20-004-ameacas",
       "paginas_pdf": [
         2,
@@ -148,14 +49,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-004:dd04Act000000007",
-      "nome": "turba zumbi",
+      "artefato_id": "actor:rt20-004:990n4x0HJt1EaRnO",
+      "nome": "Turba Zumbi",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.dd04Act000000007",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.990n4x0HJt1EaRnO",
       "pack_destino_hierarquico": "rt20-004-ameacas",
       "paginas_pdf": [
         10,
@@ -169,14 +70,113 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-004:dd04Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 4",
+      "artefato_id": "actor:rt20-004:Ju70rvXSiZmptCGq",
+      "nome": "Minotauro da Manada",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.Ju70rvXSiZmptCGq",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-004:bsf0KhsFU9Taxd4p",
+      "nome": "Minotauro da Manada Adolescente",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.bsf0KhsFU9Taxd4p",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-004:ekruqLIiPNCFtcXG",
+      "nome": "Frisiano",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.ekruqLIiPNCFtcXG",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        8,
+        9,
+        10,
+        15,
+        16
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-004:jgXUDz8qjJYHTYtX",
+      "nome": "Borr",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-ameacas.Actor.jgXUDz8qjJYHTYtX",
+      "pack_destino_hierarquico": "rt20-004-ameacas",
+      "paginas_pdf": [
+        2,
+        6,
+        14,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-004:3J9GhdmCfgGN2p2J",
+      "nome": "Duelo de Dragões — Edição 4 — p. 13–22",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.dd04Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.3J9GhdmCfgGN2p2J",
       "pack_destino_hierarquico": "rt20-004-diarios",
       "paginas_pdf": [
         3,
@@ -192,38 +192,15 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:rt20-004:dd04Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 4",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-macros.Macro.dd04Mac000000001",
-      "pack_destino_hierarquico": "rt20-004-macros",
-      "paginas_pdf": [
-        3,
-        4,
-        6,
-        11,
-        12
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-004:dd04Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 4)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-004:TAlG4N03pyamUoox",
+      "nome": "Duelo de Dragões — Edição 4 — p. 23",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-tabelas.RollTable.dd04Tbl000000001",
-      "pack_destino_hierarquico": "rt20-004-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.TAlG4N03pyamUoox",
+      "pack_destino_hierarquico": "rt20-004-diarios",
       "paginas_pdf": [
         3,
         4,
@@ -238,7 +215,28 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-004:q0mk4bHbWnpVDPm5",
+      "nome": "UMA SEMANA TRANQUILA — Duelo de Dragões — Edição 4, p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-004-diarios.JournalEntry.q0mk4bHbWnpVDPm5",
+      "pack_destino_hierarquico": "rt20-004-diarios",
+      "paginas_pdf": [
+        2,
+        5,
+        6
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

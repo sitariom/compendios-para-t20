@@ -1,48 +1,14 @@
 {
   "material_id": "RT20-016",
-  "cobertura_pdf": "100% (10/10)",
-  "gerado_em": "2026-12-10T21:15:32.283Z",
+  "cobertura_pdf": "100% (9/9)",
+  "gerado_em": "2026-12-08T01:38:52.269Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-016:dd16Act000000001",
-      "nome": "Khirollandra",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.dd16Act000000001",
-      "pack_destino_hierarquico": "rt20-016-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        6,
-        7,
-        8,
-        9,
-        12,
-        14,
-        15,
-        16,
-        18,
-        19,
-        20,
-        21,
-        23,
-        24
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-016:dd16Act000000002",
+      "artefato_id": "actor:rt20-016:4oND4FWNFDSbs214",
       "nome": "Sckhar, Dragão-Rei do Fogo",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.dd16Act000000002",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.4oND4FWNFDSbs214",
       "pack_destino_hierarquico": "rt20-016-ameacas",
       "paginas_pdf": [
         2,
@@ -76,35 +42,45 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-016:dd16Act000000003",
-      "nome": "stridnix",
+      "artefato_id": "actor:rt20-016:Lf8MSXdA71fHtacY",
+      "nome": "Zannis",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.dd16Act000000003",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.Lf8MSXdA71fHtacY",
+      "pack_destino_hierarquico": "rt20-016-ameacas",
+      "paginas_pdf": [
+        2,
+        7,
+        8,
+        14,
+        24,
+        25
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-016:QslL2hDY5Lt1GYwU",
+      "nome": "Bando de Mestres Assassinos",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.QslL2hDY5Lt1GYwU",
       "pack_destino_hierarquico": "rt20-016-ameacas",
       "paginas_pdf": [
         2,
         3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        12,
-        13,
         14,
-        15,
-        16,
-        18,
-        19,
-        20,
-        21,
-        23,
-        24
+        24,
+        25
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
       "campos_mapeados": [
@@ -113,14 +89,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-016:dd16Act000000004",
+      "artefato_id": "actor:rt20-016:ZPTsy5z2wbyXwNZ3",
       "nome": "Vorgorr",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.dd16Act000000004",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.ZPTsy5z2wbyXwNZ3",
       "pack_destino_hierarquico": "rt20-016-ameacas",
       "paginas_pdf": [
         2,
@@ -137,14 +113,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-016:dd16Act000000005",
-      "nome": "Mestre assassino",
+      "artefato_id": "actor:rt20-016:ihXGvUxS0aOKSgqZ",
+      "nome": "Mestre Assassino",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.dd16Act000000005",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.ihXGvUxS0aOKSgqZ",
       "pack_destino_hierarquico": "rt20-016-ameacas",
       "paginas_pdf": [
         2,
@@ -162,45 +138,39 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-016:dd16Act000000006",
-      "nome": "Bando de mestres assassinos",
+      "artefato_id": "actor:rt20-016:xrwjQT9oGWmxvrWu",
+      "nome": "Sckhar, Dragão-Rei do Fogo",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.dd16Act000000006",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.xrwjQT9oGWmxvrWu",
       "pack_destino_hierarquico": "rt20-016-ameacas",
       "paginas_pdf": [
         2,
         3,
-        14,
-        24,
-        25
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-016:dd16Act000000007",
-      "nome": "Zannis",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-ameacas.Actor.dd16Act000000007",
-      "pack_destino_hierarquico": "rt20-016-ameacas",
-      "paginas_pdf": [
-        2,
+        4,
+        5,
+        6,
         7,
         8,
+        9,
+        10,
+        11,
+        12,
+        13,
         14,
-        24,
-        25
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
       "campos_mapeados": [
@@ -209,14 +179,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-016:dd16Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 16",
+      "artefato_id": "journalentry:rt20-016:UoXAEkMaSIWwtUTb",
+      "nome": "Duelo de Dragões — Edição 16 — p. 13–22",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-diarios.JournalEntry.dd16Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-diarios.JournalEntry.UoXAEkMaSIWwtUTb",
       "pack_destino_hierarquico": "rt20-016-diarios",
       "paginas_pdf": [
         2,
@@ -241,47 +211,15 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:rt20-016:dd16Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 16",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-macros.Macro.dd16Mac000000001",
-      "pack_destino_hierarquico": "rt20-016-macros",
-      "paginas_pdf": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        8,
-        9,
-        10,
-        12,
-        15,
-        17,
-        19,
-        21,
-        22
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-016:dd16Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 16)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-016:knFlgBBu0K1HwUwf",
+      "nome": "Duelo de Dragões — Edição 16 — p. 3–12",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-tabelas.RollTable.dd16Tbl000000001",
-      "pack_destino_hierarquico": "rt20-016-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-diarios.JournalEntry.knFlgBBu0K1HwUwf",
+      "pack_destino_hierarquico": "rt20-016-diarios",
       "paginas_pdf": [
         2,
         3,
@@ -305,7 +243,39 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-016:n0nGMlf4vehppJX3",
+      "nome": "Duelo de Dragões — Edição 16 — p. 23–29",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-016-diarios.JournalEntry.n0nGMlf4vehppJX3",
+      "pack_destino_hierarquico": "rt20-016-diarios",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        15,
+        17,
+        19,
+        21,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

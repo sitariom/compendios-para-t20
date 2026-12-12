@@ -1,0 +1,469 @@
+{
+  "material_id": "PUB-LIVRO-BASICO",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.28",
+    "packsCount": 327,
+    "packFoldersCount": 137
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-08T03:23:48.734Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Item:magia",
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "Item:magia": 3,
+      "JournalEntry:doc": 3
+    },
+    "total_amostras": 6,
+    "aprovadas": 6,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "item:pub-livro-basico:0BfkHfkClb8uEOH3",
+      "nome": "Reanimação Impura",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\Item_0BfkHfkClb8uEOH3.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Reanimação Impura",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-livro-basico:0f9SbZgRRbCKw017",
+      "nome": "Purificação",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\Item_0f9SbZgRRbCKw017.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 20,
+        "ignorados": 0,
+        "na_tela": 20,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Purificação",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:pub-livro-basico:17gFSD8yPYl2gnFP",
+      "nome": "Mata-Dragão",
+      "tipo": "Item",
+      "subtipo": "magia",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\Item_17gFSD8yPYl2gnFP.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.amount",
+          "consume.target",
+          "consume.type",
+          "duracao.special",
+          "range.value",
+          "alvo",
+          "efeito",
+          "resistencia.pericia",
+          "rolls",
+          "equipado2.type"
+        ],
+        "comparados": 22,
+        "ignorados": 0,
+        "na_tela": 22,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item magia:Mata-Dragão",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-livro-basico:0v8843i9TODKlOyX",
+      "nome": "Tormenta 20 — Livro Básico (JdA) — p. 216–217",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\JournalEntry_0v8843i9TODKlOyX.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 216",
+          "chars": 5925,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 217",
+          "chars": 5726,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-livro-basico:0WSCqTrW8r8AYj7B",
+      "nome": "ND 5 — Tormenta 20 — Livro Básico (JdA), p. 308–317",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\JournalEntry_0WSCqTrW8r8AYj7B.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 308",
+          "chars": 2282,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 309",
+          "chars": 4211,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 310",
+          "chars": 3650,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 311",
+          "chars": 2485,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 312",
+          "chars": 5024,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 313",
+          "chars": 3950,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 314",
+          "chars": 2450,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 315",
+          "chars": 3679,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 316",
+          "chars": 4073,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 317",
+          "chars": 4386,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-livro-basico:1AfqB1NMnHWYdxEj",
+      "nome": "SUBINDO DE NÍVEL — Tormenta 20 — Livro Básico (JdA), p. 41–50",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-LIVRO-BASICO\\playwright-evidencias\\JournalEntry_1AfqB1NMnHWYdxEj.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 41",
+          "chars": 3163,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 42",
+          "chars": 3401,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 43",
+          "chars": 4020,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 44",
+          "chars": 4333,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 45",
+          "chars": 3943,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 46",
+          "chars": 1833,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 47",
+          "chars": 3826,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 4184,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 3336,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 3880,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

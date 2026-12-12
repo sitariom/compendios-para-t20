@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.8.0 - 2026-12-12
+
+- **Reorganização hierárquica e limpeza estrutural de packs (`packs/`, `module.json`, `scripts/test-packs-coerencia.js`)**:
+  - Removidos 40 diretórios LevelDB órfãos, arquivos residuais `LOCK` e o diretório obsoleto `src/packs/`.
+  - Padronizados todos os compêndios com validação estrita (`npm run test:packs`: 6/6 suítes aprovadas) e conformidade OpenSpec (`14/14` specs válidas).
+- **Duelo de Dragões completo (`RT20-001`..`RT20-020`) (`scripts/remediar-duelo.js`, `scripts/validate-duelo-compliance.js`)**:
+  - Restauradas 1.432 subchaves (`!actors.items!`, `!actors.effects!`, `!actors.items.effects!`), deduplicados clones (142 atores canônicos e 1.286 subitens validados), corrigidas 19 defesas e mapeados tokens 2MTT (`assets/tokens/*.png`).
+  - Criados 6 packs de tabelas de rolagem (`rt20-002/007/008/012/014/016-tabelas`, 10 tabelas). Verificação: 970 checagens, 0 erros (`npm run validate:duelo`).
+- **Fúlgor dos Deuses completo (`RT20-021`..`RT20-033`) (`scripts/validate-fullgor25-compliance.js`, `package.json`)**:
+  - Cobertura validada para todas as edições `validate:fullgor21..33`, incluindo novo validador dedicado para `RT20-025` (41 checagens, 0 erros).
+- **Dragão Brasil T20 (`DB-0112`..`DB-0233`) (`scripts/digest-runner.js`, `scripts/remediar-db-novos.js`, `scripts/completar-vereditos-db.js`)**:
+  - Corrigido falso positivo de `RE_LEGADO` e separação por página; resgatadas 27 edições (`DB-0145`..`DB-0224`) e enriquecidos 78 atores com 232 subitens, biografias canônicas em duas vozes (`scripts/data/biografias-voz-e-reporte.json`), 25 itens culinários (`DB-0145`) e 3 packs de tabelas (`DB-0177`, `DB-0190`, `DB-0195`).
+  - Fila de vereditos e conformidade zeradas: `182/182` completos e `0` pendentes (`npm run vereditos -- --check` e `npm run validate:all`).
+
 ## v2.4.4 - em preparação
 
 - **Playwright passa a validar itens embutidos nas fichas (`scripts/validate-foundry-playwright.js`)**:

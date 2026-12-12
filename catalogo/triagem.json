@@ -1,0 +1,1703 @@
+{
+ "gerado_em": "2026-12-12T03:24:13.738Z",
+ "resumo": {
+  "atores": {
+   "ausente": 51,
+   "presente": 2,
+   "sem_extracao": 0
+  },
+  "itens": {
+   "ausente": 44,
+   "presente": 99,
+   "sem_extracao": 0
+  },
+  "tabelas": {
+   "ausente": 52,
+   "presente": 67,
+   "sem_extracao": 0
+  }
+ },
+ "materiais": {
+  "PUB-BESTIARIO-FOLCLORE": {
+   "itens": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "PUB-GHANOR-LIVRO-DAS-BUSCAS": {
+   "itens": {
+    "paginas_lidas": 99,
+    "paginas_marcadas": 2
+   }
+  },
+  "PUB-GHANOR-RPG": {
+   "atores": {
+    "paginas_lidas": 340,
+    "paginas_marcadas": 0
+   }
+  },
+  "PUB-SKYFALL-RPG": {
+   "atores": {
+    "paginas_lidas": 50,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 50,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0112": {
+   "atores": {
+    "paginas_lidas": 11,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 11,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 11,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0113": {
+   "atores": {
+    "paginas_lidas": 42,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 42,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 42,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0114": {
+   "atores": {
+    "paginas_lidas": 76,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 76,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 76,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0115": {
+   "atores": {
+    "paginas_lidas": 72,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 72,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 72,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0116": {
+   "atores": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0117": {
+   "atores": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0118": {
+   "atores": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0119": {
+   "atores": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0120": {
+   "atores": {
+    "paginas_lidas": 69,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 69,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 69,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0121": {
+   "atores": {
+    "paginas_lidas": 62,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 62,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 62,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "DB-0122": {
+   "atores": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0123": {
+   "atores": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0124": {
+   "atores": {
+    "paginas_lidas": 57,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 57,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 57,
+    "paginas_marcadas": 3,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "DB-0125": {
+   "atores": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0126": {
+   "atores": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0128": {
+   "atores": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0129": {
+   "atores": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 1
+   },
+   "itens": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0130": {
+   "atores": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0131": {
+   "atores": {
+    "paginas_lidas": 67,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 67,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 67,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0133": {
+   "atores": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0134": {
+   "atores": {
+    "paginas_lidas": 69,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 69,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 69,
+    "paginas_marcadas": 3,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0135": {
+   "atores": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0136": {
+   "atores": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0137": {
+   "atores": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0138": {
+   "atores": {
+    "paginas_lidas": 62,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 62,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 62,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0139": {
+   "atores": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0140": {
+   "atores": {
+    "paginas_lidas": 64,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 64,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 64,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0141": {
+   "atores": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 1
+   }
+  },
+  "DB-0143": {
+   "atores": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0144": {
+   "atores": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0145": {
+   "atores": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0146": {
+   "atores": {
+    "paginas_lidas": 52,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 52,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 52,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0148": {
+   "atores": {
+    "paginas_lidas": 51,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 51,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 51,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0149": {
+   "atores": {
+    "paginas_lidas": 50,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 50,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 50,
+    "paginas_marcadas": 3,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0150": {
+   "atores": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0151": {
+   "atores": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 3,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0152": {
+   "atores": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "DB-0153": {
+   "atores": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0154": {
+   "atores": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 60,
+    "paginas_marcadas": 0
+   }
+  },
+  "DB-0155": {
+   "atores": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0156": {
+   "atores": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 3,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0157": {
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0158": {
+   "atores": {
+    "paginas_lidas": 108,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 108,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 108,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0159": {
+   "itens": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0160": {
+   "itens": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0161": {
+   "itens": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 4
+   },
+   "tabelas": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0162": {
+   "itens": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0163": {
+   "atores": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 1
+   },
+   "itens": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0164": {
+   "itens": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0165": {
+   "atores": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0166": {
+   "itens": {
+    "paginas_lidas": 57,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 57,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0167": {
+   "atores": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0168": {
+   "itens": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 63,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0169": {
+   "itens": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0170": {
+   "itens": {
+    "paginas_lidas": 57,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 57,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0171": {
+   "itens": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 4
+   },
+   "tabelas": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0172": {
+   "itens": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 59,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0173": {
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0174": {
+   "itens": {
+    "paginas_lidas": 58,
+    "paginas_marcadas": 6
+   }
+  },
+  "DB-0175": {
+   "itens": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 61,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0176": {
+   "itens": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0177": {
+   "itens": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 56,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "DB-0178": {
+   "itens": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 4
+   },
+   "tabelas": {
+    "paginas_lidas": 53,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0179": {
+   "itens": {
+    "paginas_lidas": 52,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 52,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0180": {
+   "itens": {
+    "paginas_lidas": 51,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 51,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0181": {
+   "itens": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 6
+   },
+   "tabelas": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0182": {
+   "itens": {
+    "paginas_lidas": 132,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 132,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0184": {
+   "tabelas": {
+    "paginas_lidas": 54,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0185": {
+   "itens": {
+    "paginas_lidas": 148,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 148,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0186": {
+   "atores": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 65,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0187": {
+   "itens": {
+    "paginas_lidas": 134,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 134,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0188": {
+   "itens": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 5
+   },
+   "tabelas": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0189": {
+   "itens": {
+    "paginas_lidas": 124,
+    "paginas_marcadas": 5
+   },
+   "tabelas": {
+    "paginas_lidas": 124,
+    "paginas_marcadas": 3,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "DB-0190": {
+   "itens": {
+    "paginas_lidas": 127,
+    "paginas_marcadas": 3
+   }
+  },
+  "DB-0191": {
+   "itens": {
+    "paginas_lidas": 136,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 136,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0192": {
+   "itens": {
+    "paginas_lidas": 130,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 130,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0193": {
+   "itens": {
+    "paginas_lidas": 130,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 130,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0194": {
+   "itens": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0195": {
+   "itens": {
+    "paginas_lidas": 126,
+    "paginas_marcadas": 1
+   }
+  },
+  "DB-0196": {
+   "itens": {
+    "paginas_lidas": 126,
+    "paginas_marcadas": 6
+   }
+  },
+  "DB-0197": {
+   "itens": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 122,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0198": {
+   "itens": {
+    "paginas_lidas": 120,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 120,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0199": {
+   "itens": {
+    "paginas_lidas": 128,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 128,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0200": {
+   "itens": {
+    "paginas_lidas": 145,
+    "paginas_marcadas": 1
+   }
+  },
+  "DB-0201": {
+   "itens": {
+    "paginas_lidas": 123,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 123,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0202": {
+   "itens": {
+    "paginas_lidas": 147,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 147,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0203": {
+   "itens": {
+    "paginas_lidas": 141,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 141,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0204": {
+   "itens": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0205": {
+   "itens": {
+    "paginas_lidas": 147,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 147,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0206": {
+   "itens": {
+    "paginas_lidas": 133,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 133,
+    "paginas_marcadas": 5,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0207": {
+   "itens": {
+    "paginas_lidas": 127,
+    "paginas_marcadas": 1
+   }
+  },
+  "DB-0208": {
+   "itens": {
+    "paginas_lidas": 145,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 145,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0209": {
+   "itens": {
+    "paginas_lidas": 135,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 135,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0210": {
+   "itens": {
+    "paginas_lidas": 141,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 141,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0211": {
+   "itens": {
+    "paginas_lidas": 119,
+    "paginas_marcadas": 3
+   }
+  },
+  "DB-0212": {
+   "itens": {
+    "paginas_lidas": 137,
+    "paginas_marcadas": 1
+   }
+  },
+  "DB-0213": {
+   "itens": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 3,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0214": {
+   "itens": {
+    "paginas_lidas": 117,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 117,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0215": {
+   "itens": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0216": {
+   "itens": {
+    "paginas_lidas": 133,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 133,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0217": {
+   "itens": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 4
+   },
+   "tabelas": {
+    "paginas_lidas": 139,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0218": {
+   "itens": {
+    "paginas_lidas": 129,
+    "paginas_marcadas": 1
+   }
+  },
+  "DB-0219": {
+   "itens": {
+    "paginas_lidas": 148,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 148,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0220": {
+   "itens": {
+    "paginas_lidas": 116,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 116,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0221": {
+   "itens": {
+    "paginas_lidas": 117,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 117,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0222": {
+   "itens": {
+    "paginas_lidas": 117,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 117,
+    "paginas_marcadas": 4,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "DB-0223": {
+   "itens": {
+    "paginas_lidas": 129,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 129,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "DB-0224": {
+   "itens": {
+    "paginas_lidas": 129,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 129,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "DB-0225": {
+   "itens": {
+    "paginas_lidas": 125,
+    "paginas_marcadas": 1
+   }
+  },
+  "DB-0226": {
+   "itens": {
+    "paginas_lidas": 127,
+    "paginas_marcadas": 2
+   }
+  },
+  "DB-0227": {
+   "tabelas": {
+    "paginas_lidas": 119,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-001": {
+   "itens": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-002": {
+   "itens": {
+    "paginas_lidas": 24,
+    "paginas_marcadas": 1
+   }
+  },
+  "RT20-003": {
+   "itens": {
+    "paginas_lidas": 25,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 25,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-004": {
+   "itens": {
+    "paginas_lidas": 24,
+    "paginas_marcadas": 0
+   },
+   "tabelas": {
+    "paginas_lidas": 24,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-005": {
+   "itens": {
+    "paginas_lidas": 26,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 26,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-006": {
+   "itens": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-007": {
+   "itens": {
+    "paginas_lidas": 31,
+    "paginas_marcadas": 3
+   }
+  },
+  "RT20-008": {
+   "itens": {
+    "paginas_lidas": 32,
+    "paginas_marcadas": 0
+   }
+  },
+  "RT20-009": {
+   "itens": {
+    "paginas_lidas": 34,
+    "paginas_marcadas": 6
+   },
+   "tabelas": {
+    "paginas_lidas": 34,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-010": {
+   "itens": {
+    "paginas_lidas": 30,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 30,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-011": {
+   "itens": {
+    "paginas_lidas": 32,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 32,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-012": {
+   "itens": {
+    "paginas_lidas": 24,
+    "paginas_marcadas": 2
+   }
+  },
+  "RT20-013": {
+   "itens": {
+    "paginas_lidas": 28,
+    "paginas_marcadas": 5
+   },
+   "tabelas": {
+    "paginas_lidas": 28,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-014": {
+   "itens": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 3
+   }
+  },
+  "RT20-015": {
+   "itens": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-016": {
+   "itens": {
+    "paginas_lidas": 30,
+    "paginas_marcadas": 2
+   }
+  },
+  "RT20-017": {
+   "itens": {
+    "paginas_lidas": 32,
+    "paginas_marcadas": 3
+   },
+   "tabelas": {
+    "paginas_lidas": 32,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-018": {
+   "itens": {
+    "paginas_lidas": 30,
+    "paginas_marcadas": 2
+   },
+   "tabelas": {
+    "paginas_lidas": 30,
+    "paginas_marcadas": 1,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-019": {
+   "itens": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 29,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-020": {
+   "itens": {
+    "paginas_lidas": 34,
+    "paginas_marcadas": 1
+   },
+   "tabelas": {
+    "paginas_lidas": 34,
+    "paginas_marcadas": 2,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "RT20-021": {
+   "itens": {
+    "paginas_lidas": 31,
+    "paginas_marcadas": 0
+   }
+  },
+  "RT20-023": {
+   "itens": {
+    "paginas_lidas": 35,
+    "paginas_marcadas": 1
+   }
+  },
+  "RT20-025": {
+   "itens": {
+    "paginas_lidas": 31,
+    "paginas_marcadas": 0
+   }
+  },
+  "PUB-A-LIBERTACAO-DE-VALKARIA": {
+   "itens": {
+    "paginas_lidas": 198,
+    "paginas_marcadas": 7
+   }
+  },
+  "PUB-ATLAS-DE-ARTON": {
+   "atores": {
+    "paginas_lidas": 484,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 484,
+    "paginas_marcadas": 12
+   }
+  },
+  "PUB-BESTIARIO-DE-ARTON": {
+   "itens": {
+    "paginas_lidas": 190,
+    "paginas_marcadas": 17
+   }
+  },
+  "PUB-DUELO-DE-DRAGOES": {
+   "itens": {
+    "paginas_lidas": 581,
+    "paginas_marcadas": 40
+   },
+   "tabelas": {
+    "paginas_lidas": 581,
+    "paginas_marcadas": 20,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "PUB-ENCARTES-MUNDOS-DOS-DEUSES": {
+   "atores": {
+    "paginas_lidas": 42,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 42,
+    "paginas_marcadas": 0
+   }
+  },
+  "PUB-FAQ-123": {
+   "atores": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 9
+   },
+   "tabelas": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "PUB-FIM-DOS-TEMPOS-1": {
+   "itens": {
+    "paginas_lidas": 229,
+    "paginas_marcadas": 3
+   }
+  },
+  "PUB-FIM-DOS-TEMPOS-2": {
+   "itens": {
+    "paginas_lidas": 326,
+    "paginas_marcadas": 18
+   }
+  },
+  "PUB-FULLGOR-DOS-DEUSES": {
+   "itens": {
+    "paginas_lidas": 128,
+    "paginas_marcadas": 2
+   }
+  },
+  "PUB-GUIA-DE-DEUSES-MENORES": {
+   "atores": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0
+   },
+   "itens": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 5
+   },
+   "tabelas": {
+    "paginas_lidas": 68,
+    "paginas_marcadas": 0,
+    "paginas_com_estrutura": 0
+   }
+  },
+  "PUB-HEROIS-DE-ARTON": {
+   "atores": {
+    "paginas_lidas": 332,
+    "paginas_marcadas": 0
+   }
+  },
+  "PUB-LIVRO-BASICO": {
+   "tabelas": {
+    "paginas_lidas": 407,
+    "paginas_marcadas": 28,
+    "paginas_com_estrutura": 1
+   }
+  },
+  "PUB-UMA-VISITA-A-VECTORA": {
+   "tabelas": {
+    "paginas_lidas": 42,
+    "paginas_marcadas": 5,
+    "paginas_com_estrutura": 0
+   }
+  }
+ }
+}

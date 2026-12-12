@@ -1,0 +1,62 @@
+{
+  "material": "DB-0157",
+  "nota": "Bandos de Mercenários (Dragão Brasil #157, p. 42-44). Falas e reportes autorais; a descrição repete só o que a ficha impressa traz.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Soldado Mercenário",
+      "fala": "Pago por dia, luto por dia. Hoje o dia é seu, patrão.",
+      "reporte": "É a base da companhia e o motivo de ela ser perigosa: gente que veio de exército regular, de fazenda queimada, de nada. Falta treinamento marcial de elite, sobra ação. Um deles é fácil. O problema é que nunca tem um: tem fileira, e fileira treinada pela necessidade não recua porque o sargento gritou.",
+      "descricao": "Humano 4, Médio, ND 1, Defesa 16 e 20 pontos de vida. Alabarda +8 (1d10+9, x3). Combatente de base da companhia, de origens as mais diversas, que compensa com prática o que lhe falta de instrução formal.",
+      "fonte": "Dragão Brasil #157, p. 42."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Sargento Mercenário",
+      "fala": "Andar! Quem parar para respirar vira carga para os outros carregarem!",
+      "reporte": "Anão, durão e mal-humorado, que é exatamente o currículo necessário para transformar bando em companhia. Os gritos dele não são teatro: enquanto grita, todo aliado em alcance médio bate melhor e anda mais. Matar o sargento primeiro não é crueldade, é tática. E ele sabe disso, por isso fica atrás dos escudos.",
+      "descricao": "Anão 10, Médio, ND 3, Defesa 21 e 92 pontos de vida. Escudo pesado, machado anão e meia armadura reforçada. \"Lutem, infelizes!\" (Movimento, 1 PM): +1 em testes de ataque e dano dos aliados em alcance médio até o fim da cena. \"Mexam-se!\" (Movimento, 1 PM): +6m de deslocamento dos aliados por 1 rodada.",
+      "fonte": "Dragão Brasil #157, p. 42."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Guarda do Portão",
+      "fala": "Portão fechado. Você não passa. Não é pessoal, é contrato.",
+      "reporte": "Ogro de loriga segmentada e machado de guerra aumentado, plantado na única entrada do forte. Estúpido e ignorante, sim. Também grande, forte e resistente, que é o que importa numa porta. E tem o detalhe que mata: todo dano de corte, impacto e perfuração que ele sofre cai pela metade. Não tente derrubar o ogro; descubra outro jeito de entrar.",
+      "descricao": "Gigante (ogro) 14, Grande, ND 6, Defesa 23 e 122 pontos de vida. Machado de guerra +17 (3d6+13, x3). Penalidade de −5 em Intuição e Vontade (já contabilizada). \"...Para morrer!\": todo dano de corte, impacto e perfuração que o ogro sofre é reduzido à metade.",
+      "fonte": "Dragão Brasil #157, p. 42-43."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Carcereiro Mercenário",
+      "fala": "A cela é pequena, mas a brasa é grande. Escolha o que quer conhecer primeiro.",
+      "reporte": "O forte mercenário sempre tem hóspede: desertor, prisioneiro de guerra, refém que vale resgate. Quem mantém todos na linha é o osteon, e ele faz isso com ferro em brasa e gancho de carne. O medo não é efeito colateral do trabalho dele, é ferramenta: contra quem está amedrontado, ele bate melhor. Se você entrar na cela dele, entre sabendo que vai sair com marca.",
+      "descricao": "Osteon 11, Médio, ND 5, Defesa 22 e 55 pontos de vida. Ferro em brasa +13 (1d6+4 mais 1d6 de fogo) e gancho de carne +13 (1d6+4, x3). Essência do Medo (Padrão, 1+ PM): lança Amedrontar (CD 18). Saborear o Tormento: +2 nos ataques e no dano contra criaturas sob condição de medo.",
+      "fonte": "Dragão Brasil #157, p. 43."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Espião Mercenário",
+      "fala": "Não me viu entrar, não vai me ver sair. O relatório chega antes de mim.",
+      "reporte": "Homem-rato que faz o serviço que exército regular não confessa: descobre onde há trabalho, quem paga melhor e, quando precisa, planta a confusão que gera o contrato. Furtividade boa em esgoto e lixo urbano, o que explica onde ele costuma estar. E a mordida dele transmite febre do esgoto. Não é o dano que mata, é a doença depois.",
+      "descricao": "Homem-rato 9, Médio, ND 2, Defesa 20 e 72 pontos de vida. Espada curta +14 (1d6+6, 19) e mordida +14 (1d6+6 mais doença). Armadura de couro, besta leve e virotes. Mordida Infecciosa: febre do esgoto (Fortitude CD 19 evita). Acuado: +2 em resistências, ataques, dano e Defesa quando não tem mais como fugir.",
+      "fonte": "Dragão Brasil #157, p. 43."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Gorlogg de Estimação",
+      "fala": "GRRRRR... *e o rabo bate no chão de pedra, uma vez, antes do salto*",
+      "reporte": "Mascote é símbolo de status entre mercenários: quanto mais perigoso e raro, melhor. Este é um gorlogg adulto, de cota de malha, criado para ser cão de guarda e companheiro de batalha. Setenta pontos de vida e mordida que agarra. Não é animal de estimação, é declaração de poder com dentes. E ninguém mantém um desses se não quiser que a visita saiba.",
+      "descricao": "Animal 7, Grande, ND 2, Defesa 22 e 70 pontos de vida. Mordida +15 (1d8+6, x3). Agarrar Aprimorado (Livre): ao acertar a mordida, usa a manobra agarrar com bônus +17. Visão na penumbra, Atletismo +13, cota de malha.",
+      "fonte": "Dragão Brasil #157, p. 43."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "nome": "Capitão Mercenário",
+      "fala": "A companhia segue o mais forte. Eu sou o mais forte. Portanto, andem.",
+      "reporte": "Gigante de pedra liderando companhia: pense no que isso diz do bando. Um líder equivalente a arma de cerco, com 156 pontos de vida, machado de guerra e rocha arremessada a alcance médio. Comandar dá +1 em perícia para os aliados até o fim da cena; Durão corta um dano pela metade. E quando ele gira o machado, um ataque só acerta todo mundo em volta. Não cerque o capitão.",
+      "descricao": "Gigante de pedra 14, Grande, ND 8, Defesa 26, 156 pontos de vida e 14 PM. Machado de guerra +22 (3d6+21, x3) e rocha +13 (2d6+10, alcance médio). Comandar (Movimento, 1 PM): +1 em perícias dos aliados em alcance médio até o fim da cena. Durão (Reação, 2 PM): reduz à metade um dano sofrido. Tornado de Dor (Padrão, 2 PM): um ataque comparado à Defesa de cada inimigo adjacente, dano com +2 cumulativo por acerto.",
+      "fonte": "Dragão Brasil #157, p. 43-44."
+    }
+  ]
+}

@@ -1,0 +1,2699 @@
+{
+  "material_id": "PUB-HEROIS-DE-ARTON",
+  "cobertura_extracao": "96% (319/332)",
+  "gerado_em": "2026-12-01T16:25:46.857Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:oportunidade/rodada",
+      "nome": "Oportunidade/Rodada",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        299
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        5,
+        39,
+        86,
+        102,
+        108,
+        130,
+        167,
+        171,
+        187,
+        192,
+        193,
+        194,
+        207,
+        273,
+        302,
+        303
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        5,
+        12,
+        13,
+        20,
+        47,
+        69,
+        87,
+        88,
+        102,
+        103,
+        118,
+        133,
+        147,
+        149,
+        153,
+        166,
+        183,
+        184,
+        205,
+        207,
+        209,
+        229,
+        230,
+        232,
+        239,
+        247,
+        250,
+        254,
+        266,
+        267,
+        268,
+        270,
+        276,
+        279,
+        286,
+        301,
+        312,
+        314,
+        318,
+        330,
+        332
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:metamorfose",
+      "nome": "Metamorfose",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        11,
+        12,
+        38,
+        69,
+        155,
+        256
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        11,
+        12,
+        108,
+        116,
+        145,
+        153,
+        156,
+        157,
+        177,
+        194,
+        265,
+        319
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:enfeiticar",
+      "nome": "Enfeitiçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        17,
+        29,
+        61,
+        265
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:explosao-de-chamas",
+      "nome": "Explosão de Chamas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        90,
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        162,
+        174,
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        22,
+        108,
+        109,
+        137,
+        157,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:criar-elementos",
+      "nome": "Criar Elementos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        270
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:armamento-da-natureza",
+      "nome": "Armamento da Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:controlar-plantas",
+      "nome": "Controlar Plantas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        260,
+        268,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:voz-divina",
+      "nome": "Voz Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        37,
+        58,
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        149,
+        193,
+        267,
+        269,
+        272,
+        273
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:visao-mistica",
+      "nome": "Visão Mística",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        14,
+        265,
+        272,
+        277
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        128,
+        239,
+        258,
+        259,
+        261,
+        266,
+        309,
+        310
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        13,
+        40,
+        41,
+        42,
+        60,
+        62,
+        63,
+        69,
+        76,
+        86,
+        89,
+        119,
+        128,
+        131,
+        134,
+        137,
+        149,
+        158,
+        167,
+        179,
+        181,
+        188,
+        200,
+        229,
+        236,
+        237,
+        241,
+        245,
+        256,
+        258,
+        260,
+        261,
+        263,
+        265,
+        268,
+        272,
+        273,
+        284,
+        285,
+        286,
+        287,
+        288,
+        293,
+        302,
+        312,
+        315
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:banimento",
+      "nome": "Banimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        14,
+        49,
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        15,
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:hipnotismo",
+      "nome": "Hipnotismo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        38,
+        53,
+        187,
+        234,
+        250,
+        252,
+        264,
+        278,
+        293,
+        302,
+        306,
+        310,
+        311,
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:amedrontar",
+      "nome": "Amedrontar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        18,
+        50,
+        199,
+        215,
+        317,
+        329
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        18,
+        66,
+        112,
+        116,
+        156,
+        167,
+        177,
+        198,
+        204,
+        207,
+        272,
+        275,
+        276
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        20,
+        21,
+        57,
+        60,
+        113,
+        142,
+        164,
+        263,
+        265,
+        268,
+        276,
+        277,
+        324
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:enxame-de-pestes",
+      "nome": "Enxame de Pestes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        20,
+        277
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:compreensao",
+      "nome": "Compreensão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        24,
+        153,
+        172,
+        194,
+        241,
+        272,
+        277,
+        278
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:segunda-chance",
+      "nome": "Segunda Chance",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:primor-atletico",
+      "nome": "Primor Atlético",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        28,
+        111,
+        201,
+        202,
+        222,
+        276
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:refugio",
+      "nome": "Refúgio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        114,
+        115,
+        194,
+        207,
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:lendas-e-historias",
+      "nome": "Lendas e Histórias",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        35,
+        52,
+        269,
+        273
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:armadura-arcana",
+      "nome": "Armadura Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        37,
+        237
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:concentracao-de-combate",
+      "nome": "Concentração de Combate",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tranca-arcana",
+      "nome": "Tranca Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:erupcao-glacial",
+      "nome": "Erupção Glacial",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:profanar",
+      "nome": "Profanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38,
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:rogar-maldicao",
+      "nome": "Rogar Maldição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38,
+        270
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:ligacao-sombria",
+      "nome": "Ligação Sombria",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:roubar-a-alma",
+      "nome": "Roubar a Alma",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:servo-morto-vivo",
+      "nome": "Servo Morto-Vivo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38,
+        39
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        46,
+        103,
+        128,
+        141,
+        142,
+        143,
+        147,
+        170,
+        174,
+        265,
+        267,
+        268,
+        270,
+        313,
+        324
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:orientacao",
+      "nome": "Orientação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        53,
+        63,
+        107,
+        140,
+        156,
+        178,
+        278,
+        287,
+        306
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:runa-de-protecao",
+      "nome": "Runa de Proteção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        56
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        58,
+        90,
+        130,
+        136,
+        142,
+        204,
+        260,
+        272,
+        300
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:mapear",
+      "nome": "Mapear",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        58,
+        102
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:camuflagem-ilusoria",
+      "nome": "Camuflagem Ilusória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:vestimenta-da-fe",
+      "nome": "Vestimenta da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        58,
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:augurio",
+      "nome": "Augúrio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        58,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:fisico-divino",
+      "nome": "Físico Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:toque-chocante",
+      "nome": "Toque Chocante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        59,
+        122,
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:requiem",
+      "nome": "Réquiem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        60
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:alarme",
+      "nome": "Alarme",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:suporte-ambiental",
+      "nome": "Suporte Ambiental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63,
+        265,
+        270
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:detectar-ameacas",
+      "nome": "Detectar Ameaças",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:acalmar-animal",
+      "nome": "Acalmar Animal",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63,
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:abencoar-alimentos",
+      "nome": "Abençoar Alimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63,
+        142,
+        189,
+        270,
+        282
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:escudo-da-fe",
+      "nome": "Escudo da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        67,
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:consagrar",
+      "nome": "Consagrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        68,
+        269
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        68,
+        128,
+        259,
+        261,
+        266,
+        270,
+        272,
+        312,
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:bola-de-fogo",
+      "nome": "Bola de Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        84,
+        103,
+        154,
+        263,
+        268,
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:marionete",
+      "nome": "Marionete",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        101,
+        230,
+        233
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:dissipar-magia",
+      "nome": "Dissipar Magia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        113,
+        152,
+        268,
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tranquilidade",
+      "nome": "Tranquilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        121,
+        168,
+        207
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:forma-eterea",
+      "nome": "Forma Etérea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        122,
+        266
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:infligir-ferimentos",
+      "nome": "Infligir Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        122
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        122
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        125,
+        195,
+        278,
+        304
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:resistencia-a-energia",
+      "nome": "Resistência à Energia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        125
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:heroismo",
+      "nome": "Heroísmo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        136,
+        145,
+        163,
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:disfarce-ilusorio",
+      "nome": "Disfarce Ilusório",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        149,
+        176,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:campo-antimagia",
+      "nome": "Campo Antimagia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        152,
+        255,
+        270
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:desintegrar",
+      "nome": "Desintegrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        152
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:intervencao-divina",
+      "nome": "Intervenção Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        156,
+        270,
+        273,
+        302,
+        303
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:terremoto",
+      "nome": "Terremoto",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        167,
+        328
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:dispersar-as-trevas",
+      "nome": "Dispersar as Trevas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        179
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        184,
+        261,
+        262,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:salto-dimensional",
+      "nome": "Salto Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        194,
+        266
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:legiao",
+      "nome": "Legião",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        211,
+        212,
+        243,
+        277
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:queda-suave",
+      "nome": "Queda Suave",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        229,
+        266,
+        270
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:teletransporte",
+      "nome": "Teletransporte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        237,
+        266
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:conjurar-monstro",
+      "nome": "Conjurar Monstro",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        243,
+        263,
+        270
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:conjurar-mortos-vivos",
+      "nome": "Conjurar Mortos-Vivos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        243
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        243,
+        270,
+        291
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:transmutar-objetos",
+      "nome": "Transmutar Objetos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        244
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:area-escorregadia",
+      "nome": "Área Escorregadia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:sopro-das-uivantes",
+      "nome": "Sopro das Uivantes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        261,
+        262,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:controlar-terra",
+      "nome": "Controlar Terra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:flecha-acida",
+      "nome": "Flecha Ácida",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        263
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:mao-poderosa",
+      "nome": "Mão Poderosa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        263
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:controlar-fogo",
+      "nome": "Controlar Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        265,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:guardiao-divino",
+      "nome": "Guardião Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        265
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:controlar-agua",
+      "nome": "Controlar Água",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        266
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:viagem-planar",
+      "nome": "Viagem Planar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        266
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:raio-polar",
+      "nome": "Raio Polar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aprisionamento",
+      "nome": "Aprisionamento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:visao-da-verdade",
+      "nome": "Visão da Verdade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        268,
+        278
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:criar-ilusao",
+      "nome": "Criar Ilusão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        269,
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:imagem-espelhada",
+      "nome": "Imagem Espelhada",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        269
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:adaga-mental",
+      "nome": "Adaga Mental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:vitalidade-fantasma",
+      "nome": "Vitalidade Fantasma",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:campo-de-forca",
+      "nome": "Campo de Força",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:ligacao-telepatica",
+      "nome": "Ligação Telepática",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:desespero-esmagador",
+      "nome": "Desespero Esmagador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:circulo-da-justica",
+      "nome": "Círculo da Justiça",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:globo-da-verdade",
+      "nome": "Globo da Verdade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:raio-solar",
+      "nome": "Raio Solar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        272
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        319,
+        321,
+        324
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-11)",
+      "nome": "Tabela (p. 11)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-1",
+      "nome": "Capítulo 1",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-21)",
+      "nome": "Tabela (p. 21)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-27)",
+      "nome": "Tabela (p. 27)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-59)",
+      "nome": "Tabela (p. 59)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        59
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura.-o-mestre-define-exatamente-o-q",
+      "nome": "aventura. O mestre define exatamente o que você",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-69)",
+      "nome": "Tabela (p. 69)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-71)",
+      "nome": "Tabela (p. 71)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-81)",
+      "nome": "Tabela (p. 81)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-85)",
+      "nome": "Tabela (p. 85)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        85
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-91)",
+      "nome": "Tabela (p. 91)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        91
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-93)",
+      "nome": "Tabela (p. 93)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        93
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-119)",
+      "nome": "Tabela (p. 119)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        119
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-2",
+      "nome": "Capítulo 2",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        152
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:enjambracao",
+      "nome": "ENJAMBRAÇÃO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        161
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-167)",
+      "nome": "Tabela (p. 167)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        167
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-uma-quantidade-de-dados-de-aux",
+      "nome": "aventura, uma quantidade de dados de auxílio (d6)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        191
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-203)",
+      "nome": "Tabela (p. 203)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-3",
+      "nome": "Capítulo 3",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        220
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-3.000",
+      "nome": "T$ 3.000",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        221
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-241)",
+      "nome": "Tabela (p. 241)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        241
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-243)",
+      "nome": "Tabela (p. 243)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        243
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-245)",
+      "nome": "Tabela (p. 245)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        245
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-27.000",
+      "nome": "T$ 27.000",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-265)",
+      "nome": "Tabela (p. 265)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        265
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-269)",
+      "nome": "Tabela (p. 269)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        269
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-4",
+      "nome": "Capítulo 4",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        292
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-293)",
+      "nome": "Tabela (p. 293)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        293
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-301)",
+      "nome": "Tabela (p. 301)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-305)",
+      "nome": "Tabela (p. 305)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        305
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-309)",
+      "nome": "Tabela (p. 309)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-313)",
+      "nome": "Tabela (p. 313)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-319)",
+      "nome": "Tabela (p. 319)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        319
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-321)",
+      "nome": "Tabela (p. 321)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        321
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-desde-que-haja-pelo-menos-um-r",
+      "nome": "aventura, desde que haja pelo menos um regente no",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        325
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:tabela-(p.-329)",
+      "nome": "Tabela (p. 329)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        329
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:cdu-794.021",
+      "nome": "CDU 794.021",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-1:",
+      "nome": "Capitulo 1:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-2:",
+      "nome": "Capítulo 2:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-3:",
+      "nome": "Capítulo 3:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-4:",
+      "nome": "Capítulo 4:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-2:-distincoes",
+      "nome": "Capítulo 2: Distinções",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo",
+      "nome": "CAPÍTULO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-1",
+      "nome": "Capítulo 1",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        10
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:nova-classe",
+      "nome": "NOVA CLASSE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-1.500",
+      "nome": "T$ 1.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-do-cotidiano.-e-se-ele-precisa-mat",
+      "nome": "parte do cotidiano. E se ele precisa matar para obter",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:hahahahaha!”",
+      "nome": "HAHAHAHAHA!”",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        42
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-de-uma-verdadeira-congregacao-de-u",
+      "nome": "parte de uma verdadeira congregação de usurpadores:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        42
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-ou-ate-usar-esta-habilidade-no",
+      "nome": "aventura, ou até usar esta habilidade novamente, você",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura.-o-mestre-define-exatamente-o-q",
+      "nome": "aventura. O mestre define exatamente o que você",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura).-se-pas-",
+      "nome": "aventura). Se pas-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:quebra-magia",
+      "nome": "QUEBRA-MAGIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        66
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:novos-poderes-gerais",
+      "nome": "NOVOS PODERES GERAIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        80
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aterrorizante",
+      "nome": "ATERRORIZANTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        90
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-do-corpo",
+      "nome": "parte do corpo",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        100
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-2",
+      "nome": "Capítulo 2",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        106
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura.-entretanto,-em-alguns-casos,-a",
+      "nome": "aventura. Entretanto, em alguns casos, a tarefa pode",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        107
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-do-cotidiano-elfico.",
+      "nome": "parte do cotidiano élfico.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        120
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-inerente-dos-cacadores-de-cabecas.",
+      "nome": "parte inerente dos caçadores de cabeças. Alguns sen-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        126
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura.-cada-um-deles-e-o-melhor-aluno",
+      "nome": "aventura. Cada um deles é o melhor aluno de seu mestre,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        133
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-oeste-de-arton,-foi-dominado-pe-",
+      "nome": "parte oeste de Arton, foi dominado pe-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        135
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-de-um-grupo-de-aventureiros-podem-",
+      "nome": "parte de um grupo de aventureiros podem convencer",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        136
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-do-complexo.-o-interior-e-escuro-m",
+      "nome": "parte do complexo. O interior é escuro mas luxuoso.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        150
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-importante-da-familia,-assumindo-p",
+      "nome": "parte importante da família, assumindo papéis de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        156
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:enjambracao",
+      "nome": "ENJAMBRAÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        161
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-dela-apos-o-treinamento.-a-maioria",
+      "nome": "parte dela após o treinamento. A maioria apenas paga",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        163
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-do-contra-ataque-em-terra.",
+      "nome": "parte do contra-ataque em terra.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        168
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-fundamental-da-cultura-dos-ginetes",
+      "nome": "Parte fundamental da cultura dos ginetes",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        169
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-uma-quantidade-de-dados-de-aux",
+      "nome": "aventura, uma quantidade de dados de auxílio (d6)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        191
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:vertical!”",
+      "nome": "VERTICAL!”",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        191
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-3).-enquanto-voce",
+      "nome": "Capítulo 3). Enquanto você",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-do-corpo-docente-da-academia-arcan",
+      "nome": "parte do corpo docente da Academia Arcana, orgu-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        207
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-dos-deveres-destes-servos-do-povo.",
+      "nome": "parte dos deveres destes servos do povo. Na prática,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        210
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-3",
+      "nome": "Capítulo 3",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        218
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-3.000",
+      "nome": "T$ 3.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        221
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-1.200",
+      "nome": "T$ 1.200",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        226
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-4.500",
+      "nome": "T$ 4.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        226
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-5.500",
+      "nome": "T$ 5.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        226
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-10.000",
+      "nome": "T$ 10.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        231
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-do-tesouro.-um-contratante-rico-po",
+      "nome": "parte do tesouro. Um contratante rico pode pagar",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-1.000",
+      "nome": "T$ 1.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-6.000",
+      "nome": "T$ 6.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-1.-000",
+      "nome": "T$ 1. 000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-15.000",
+      "nome": "T$ 15.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-21.000",
+      "nome": "T$ 21.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-2.100",
+      "nome": "T$ 2.100",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-cada-residente-recebe-1d4-pm-t",
+      "nome": "aventura, cada residente recebe 1d4 PM temporários",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        248
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-voce-pode-escolher-dois-pratos",
+      "nome": "aventura, você pode escolher dois pratos especiais da",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        248
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:secao-alimentacao-(tormenta20,-p.-162).-",
+      "nome": "seção Alimentação (Tormenta20, p. 162). Os residentes",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        248
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura.-pre-requisito:-oficina-de-trab",
+      "nome": "aventura. Pré-requisito: oficina de trabalho.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        249
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-permite-rolar-dois-dados-em-um",
+      "nome": "aventura, permite rolar dois dados em um teste de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        252
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-aumenta-um-efeito-de-luz-em-+1",
+      "nome": "aventura, aumenta um efeito de luz em +1 por dado.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        253
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-especifica-do-seu-corpo.-voce-re-",
+      "nome": "parte específica do seu corpo. Você re-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        254
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-da-paisagem,-algo-perdido-na",
+      "nome": "parte da paisagem, algo perdido na",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        255
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-27.000",
+      "nome": "T$ 27.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-22.500",
+      "nome": "T$ 22.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-30.000",
+      "nome": "T$ 30.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-45.000",
+      "nome": "T$ 45.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-54.000",
+      "nome": "T$ 54.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-100.000",
+      "nome": "T$ 100.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-36.000",
+      "nome": "T$ 36.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-33.000",
+      "nome": "T$ 33.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-40.500",
+      "nome": "T$ 40.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:secao;-veja-acima).-a-descricao-de-cada-",
+      "nome": "seção; veja acima). A descrição de cada encanto indica",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        264
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-150.000",
+      "nome": "T$ 150.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        264
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-60.000",
+      "nome": "T$ 60.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        264
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-200.000",
+      "nome": "T$ 200.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        264
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-10.500",
+      "nome": "T$ 10.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-9.000",
+      "nome": "T$ 9.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-25.500",
+      "nome": "T$ 25.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-120.000",
+      "nome": "T$ 120.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-16.500",
+      "nome": "T$ 16.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-12.000",
+      "nome": "T$ 12.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-7.500",
+      "nome": "T$ 7.500",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-18.000",
+      "nome": "T$ 18.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:t$-24.000",
+      "nome": "T$ 24.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:capitulo-4",
+      "nome": "Capítulo 4",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        282
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura.-voce-pode-escolher-nao-receber",
+      "nome": "aventura. Você pode escolher não receber o benefício",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        294
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:parte-da-diversao-da-masmorra-esta-em-pl",
+      "nome": "parte da diversão da masmorra está em planejar a",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:niveis-de-dominio",
+      "nome": "NÍVEIS DE DOMÍNIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        316
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:popularidade",
+      "nome": "POPULARIDADE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        317
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:fortificacoes",
+      "nome": "FORTIFICAÇÕES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:construcoes",
+      "nome": "CONSTRUÇÕES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-um-item-a-sua-escolha-recebe-u",
+      "nome": "aventura, um item a sua escolha recebe uma melhoria",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        324
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:unidades-militares",
+      "nome": "UNIDADES MILITARES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        324
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-HEROIS-DE-ARTON:aventura,-desde-que-haja-pelo-menos-um-r",
+      "nome": "aventura, desde que haja pelo menos um regente no",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        325
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

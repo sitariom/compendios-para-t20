@@ -1,0 +1,182 @@
+{
+  "material_id": "DB-0204",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:38:21.807Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0204:1pqXbkSCj35u10jy",
+      "nome": "Dragão Brasil #204 — p. 5–6",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0204\\playwright-evidencias\\JournalEntry_1pqXbkSCj35u10jy.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 5",
+          "chars": 2309,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 1828,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0204:8Uu8WBOxkzEef6l2",
+      "nome": "RESENHA — Dragão Brasil #204, p. 8–17",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0204\\playwright-evidencias\\JournalEntry_8Uu8WBOxkzEef6l2.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 8",
+          "chars": 2012,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 2756,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 1884,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 2323,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 1957,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 13",
+          "chars": 2786,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 2745,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 2557,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 2797,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 2745,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

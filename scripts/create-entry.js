@@ -1142,7 +1142,7 @@ function buildNpcEquipmentItem({ name, qtd = 1, raw = '' }) {
 }
 
 function isWeaponClause(normName) {
-  return /^(adaga|azagaia|espada|machado|lanca|lança|arco|besta|cimitarra|foice|maca|maça|machadinha|clava|mangual|tridente|chicote|pistola|alabarda|tacape|montante|corrente|kum|armamento|braco|zipana)/.test(normName);
+  return /^(adaga|azagaia|espada|machado|lanca|lança|arco|besta|cimitarra|foice|maca|maça|machadinha|clava|mangual|tridente|chicote|pistola|alabarda|tacape|montante|corrente|kum|armamento|braco)/.test(normName);
 }
 
 function syncActorEquipmentItems(actorDoc, embeddedDocs = []) {
@@ -1231,6 +1231,8 @@ function buildWeaponItem({
   criticoMargem = 20,
   criticoMultiplicador = 2,
   alcance = '',
+  tipo = '',
+  proposito = '',
   preco = 0,
   espacos = 1,
   propriedades = [],
@@ -1259,7 +1261,9 @@ function buildWeaponItem({
       type: 'dano',
       parts: [
         [dano, tipoDano, ''],
-        [alcance ? '' : 'for', '', '']
+        // "padrao" faz o sistema trocar por @for/@des conforme proposito e acuidade.
+        // Um termo solto ("for") não é resolvido em rollDamage e quebra o cartão do item.
+        ['padrao', '', '']
       ],
       versatil: ''
     }
@@ -1283,6 +1287,8 @@ function buildWeaponItem({
         multiplicador: critX
       },
       alcance,
+      ...(tipo ? { tipo } : {}),
+      ...(proposito ? { proposito } : {}),
       preco: Number(preco),
       espacos: Number(espacos),
       propriedades: propriedades || [],
@@ -1542,6 +1548,25 @@ function buildCanonicalBiography({
     paragrafo,
     rodape
   ].filter(Boolean).join('');
+}
+
+/**
+ * O seletor "Papel" do sistema Tormenta20 só conhece `solo`, `lackey` e `special`.
+ * Gravar `padrao`/`lacaio` produzia valor fora do domínio: a ficha caía no primeiro item
+ * (`solo`) e o valor real nunca aparecia. Monstro padrão não tem papel → string vazia.
+ */
+const ROLE_MAP = {
+  solo: 'solo',
+  lacaio: 'lackey',
+  lackey: 'lackey',
+  padrao: '',
+  'padrão': '',
+  especial: 'special',
+  special: 'special'
+};
+function ROLE_SISTEMA(papel) {
+  const chave = String(papel ?? '').toLowerCase().trim();
+  return Object.prototype.hasOwnProperty.call(ROLE_MAP, chave) ? ROLE_MAP[chave] : '';
 }
 
 function buildNpcActor({
@@ -1836,7 +1861,7 @@ function buildNpcActor({
         resistencias: resistenciasTexto || rd || (typeof resistencias === 'string' ? resistencias : (resistencias.txt || resistencias.texto || '')),
         idiomas: idiomasStr,
         tesouro: tesouro || 'Nenhum',
-        role: papel,
+        role: ROLE_SISTEMA(papel),
         ataquescac: ataquescac || '',
         movimento: movStr,
         ataquesad: ataquesad || ''

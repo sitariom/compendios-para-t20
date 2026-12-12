@@ -1,0 +1,30 @@
+{
+  "_doc": "Decisões editoriais de ITEM, revisadas à mão com a fonte aberta. Cada entrada troca o veredito PENDENTE por AUSENTE_NA_FONTE apenas quando a página imprime PREÇO e NÃO imprime item: custo de construção, custo de manutenção, resposta sobre regra de fabrico. A prova cita o trecho verbatim e a página. Entrada aqui nunca sobrepõe CRIADO (documento no pack) nem FORA_DE_ESCOPO — só resolve PENDENTE com evidência.",
+  "gerado_em": "2026-12-08",
+  "materiais": {
+    "DB-0211": {
+      "veredito": "AUSENTE_NA_FONTE",
+      "prova": "p. 70 imprime custo de base e de manutenção (T$ 100/200/400/800/1.600), nenhuma ficha de item",
+      "pagina": 70,
+      "evidencia": "seu custo de manutenção é de T$ 800 e ela pode ter até 16 cômodos (uma base Grande normalmente teria 8 cômodos).",
+      "conferido_em": "2026-12-08",
+      "revisado_por": "auditoria de itens (5 formas do extrator sem item)"
+    },
+    "DB-0227": {
+      "veredito": "AUSENTE_NA_FONTE",
+      "prova": "p. 18 responde dúvida de custo de fabricação de poção (T$ 30 x PM), nenhuma ficha de item",
+      "pagina": 18,
+      "evidencia": "Se uma poção de 1 PM custa T$ 30, então o custo para fabricá-la deveria ser T$ 10. Porém, a regra de descrição de poções lista um preço de T$ 30!",
+      "conferido_em": "2026-12-08",
+      "revisado_por": "auditoria de itens (5 formas do extrator sem item)"
+    },
+    "DB-0181": {
+      "veredito": "AUSENTE_NA_FONTE",
+      "prova": "pp. 7, 37–40 e 48 citam custos de missa (T$ 25), componentes de fabricação da Distinção Arqueiro Arcano (T$ 100) e custo de construto em ficha de ameaça (T$ 35.110), sem fichas de item de loja",
+      "pagina": 38,
+      "evidencia": "CD para fabricá-los é 25. Para fins de fabricação, o preço de componentes é T$ 100.",
+      "conferido_em": "2026-12-12",
+      "revisado_por": "auditoria manual SDD (DB-0181)"
+    }
+  }
+}

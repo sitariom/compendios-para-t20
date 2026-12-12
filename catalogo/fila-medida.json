@@ -1,0 +1,2318 @@
+{
+ "gerado_em": "2026-12-07T23:31:48.944Z",
+ "totais": {
+  "atores_fichas": 343,
+  "itens_paginas": 530,
+  "materiais_pendentes": 89
+ },
+ "materiais": [
+  {
+   "id": "PUB-DUELO-DE-DRAGOES",
+   "titulo": "Duelo de Dragões",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 53,
+    "rejeitadas": 124,
+    "paginas": [
+     94,
+     119,
+     122,
+     148,
+     149,
+     150,
+     177,
+     178,
+     180,
+     210,
+     212,
+     213,
+     244,
+     245,
+     247,
+     248,
+     274,
+     275,
+     277,
+     279,
+     305,
+     307,
+     308,
+     309,
+     310,
+     311,
+     332,
+     333,
+     334,
+     360,
+     361,
+     362,
+     363,
+     384,
+     392,
+     415,
+     416,
+     418,
+     421,
+     447,
+     450,
+     451,
+     474,
+     478,
+     482,
+     483,
+     484,
+     510,
+     537,
+     539,
+     541,
+     542,
+     574
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 39,
+    "paginas": [
+     13,
+     17,
+     36,
+     66,
+     110,
+     116,
+     118,
+     151,
+     152,
+     163,
+     170,
+     182,
+     230,
+     231,
+     233,
+     234,
+     249,
+     263,
+     311,
+     322,
+     336,
+     351,
+     356,
+     357,
+     359,
+     363,
+     377,
+     382,
+     391,
+     405,
+     435,
+     441,
+     465,
+     483,
+     484,
+     504,
+     513,
+     528,
+     556
+    ]
+   }
+  },
+  {
+   "id": "PUB-AMEACAS-DE-ARTON",
+   "titulo": "Ameaças de Arton",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 50,
+    "rejeitadas": 369,
+    "paginas": [
+     47,
+     49,
+     50,
+     51,
+     52,
+     58,
+     67,
+     68,
+     71,
+     73,
+     76,
+     87,
+     89,
+     120,
+     123,
+     139,
+     140,
+     148,
+     152,
+     162,
+     167,
+     168,
+     172,
+     174,
+     177,
+     179,
+     237,
+     240,
+     241,
+     257,
+     262,
+     264,
+     265,
+     273,
+     274,
+     276,
+     277,
+     278,
+     283,
+     291,
+     304,
+     329,
+     332,
+     333,
+     334,
+     335,
+     339,
+     345,
+     347,
+     373
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 51,
+    "paginas": [
+     49,
+     50,
+     61,
+     63,
+     84,
+     85,
+     109,
+     111,
+     133,
+     135,
+     142,
+     150,
+     162,
+     163,
+     193,
+     201,
+     205,
+     207,
+     209,
+     222,
+     233,
+     238,
+     246,
+     247,
+     248,
+     250,
+     251,
+     253,
+     300,
+     310,
+     311,
+     313,
+     317,
+     320,
+     321,
+     324,
+     325,
+     327,
+     351,
+     352,
+     353,
+     363,
+     364,
+     365,
+     396,
+     397,
+     400,
+     402,
+     404,
+     405,
+     407
+    ]
+   }
+  },
+  {
+   "id": "PUB-BESTIARIO-DE-ARTON",
+   "titulo": "Bestiário de Arton",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 40,
+    "rejeitadas": 130,
+    "paginas": [
+     31,
+     32,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     50,
+     56,
+     63,
+     64,
+     67,
+     68,
+     70,
+     80,
+     82,
+     86,
+     89,
+     95,
+     99,
+     101,
+     105,
+     106,
+     108,
+     112,
+     120,
+     124,
+     135,
+     136,
+     140,
+     141,
+     161,
+     164,
+     165,
+     168,
+     169,
+     173,
+     174,
+     175
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 17,
+    "paginas": [
+     24,
+     29,
+     43,
+     58,
+     72,
+     75,
+     80,
+     82,
+     83,
+     87,
+     109,
+     119,
+     122,
+     138,
+     162,
+     170,
+     177
+    ]
+   }
+  },
+  {
+   "id": "PUB-GUIA-DE-NPCS",
+   "titulo": "Guia de NPCs",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 38,
+    "rejeitadas": 52,
+    "paginas": [
+     11,
+     12,
+     14,
+     16,
+     19,
+     22,
+     24,
+     25,
+     26,
+     29,
+     30,
+     32,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     49,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     63,
+     65,
+     66,
+     68,
+     71,
+     72,
+     74,
+     77,
+     78
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 12,
+    "paginas": [
+     19,
+     21,
+     28,
+     31,
+     43,
+     44,
+     57,
+     65,
+     71,
+     72,
+     75,
+     77
+    ]
+   }
+  },
+  {
+   "id": "PUB-DEUSES-DE-ARTON",
+   "titulo": "Deuses de Arton",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 29,
+    "rejeitadas": 46,
+    "paginas": [
+     157,
+     161,
+     169,
+     173,
+     181,
+     185,
+     189,
+     193,
+     205,
+     209,
+     217,
+     221,
+     255,
+     258,
+     269,
+     271,
+     275,
+     278,
+     279,
+     282,
+     284,
+     285,
+     286,
+     292,
+     293,
+     298,
+     301,
+     302,
+     306
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 24,
+    "paginas": [
+     25,
+     41,
+     44,
+     45,
+     46,
+     47,
+     50,
+     52,
+     57,
+     58,
+     59,
+     60,
+     61,
+     63,
+     65,
+     102,
+     153,
+     169,
+     235,
+     258,
+     263,
+     269,
+     270,
+     284
+    ]
+   }
+  },
+  {
+   "id": "PUB-GUERRA-ARTONIANA",
+   "titulo": "Guerra Artoniana",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 27,
+    "rejeitadas": 85,
+    "paginas": [
+     45,
+     73,
+     90,
+     91,
+     92,
+     93,
+     122,
+     144,
+     160,
+     169,
+     170,
+     171,
+     187,
+     188,
+     189,
+     211,
+     226,
+     227,
+     248,
+     265,
+     281,
+     285,
+     306,
+     329,
+     330,
+     341,
+     359
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 39,
+    "paginas": [
+     29,
+     40,
+     45,
+     64,
+     75,
+     83,
+     86,
+     97,
+     100,
+     102,
+     106,
+     139,
+     140,
+     144,
+     145,
+     194,
+     196,
+     198,
+     207,
+     208,
+     209,
+     210,
+     214,
+     223,
+     231,
+     236,
+     241,
+     242,
+     247,
+     249,
+     255,
+     281,
+     298,
+     309,
+     312,
+     313,
+     321,
+     337,
+     348
+    ]
+   }
+  },
+  {
+   "id": "PUB-BESTIARIO-FOLCLORE",
+   "titulo": "Bestiário do Folclore Brasileiro",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 15,
+    "rejeitadas": 15,
+    "paginas": [
+     41,
+     42,
+     43,
+     45,
+     47,
+     48,
+     49,
+     51,
+     55,
+     56,
+     57,
+     61,
+     63,
+     69,
+     70
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     20,
+     53,
+     117
+    ]
+   }
+  },
+  {
+   "id": "PUB-FIM-DOS-TEMPOS-2",
+   "titulo": "Fim dos Tempos — Arco 2",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 12,
+    "rejeitadas": 43,
+    "paginas": [
+     91,
+     99,
+     100,
+     115,
+     123,
+     124,
+     125,
+     135,
+     164,
+     230,
+     263,
+     267
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 18,
+    "paginas": [
+     44,
+     58,
+     63,
+     82,
+     92,
+     137,
+     139,
+     183,
+     197,
+     198,
+     201,
+     231,
+     240,
+     242,
+     277,
+     313,
+     316,
+     322
+    ]
+   }
+  },
+  {
+   "id": "DB-0201",
+   "titulo": "Dragão Brasil #201",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 11,
+    "rejeitadas": 3,
+    "paginas": [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     43,
+     44,
+     74
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     39,
+     70
+    ]
+   }
+  },
+  {
+   "id": "PUB-A-LIBERTACAO-DE-VALKARIA",
+   "titulo": "A Libertação de Valkária",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 10,
+    "rejeitadas": 49,
+    "paginas": [
+     61,
+     74,
+     97,
+     109,
+     115,
+     121,
+     122,
+     137,
+     148,
+     167
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 7,
+    "paginas": [
+     49,
+     71,
+     73,
+     115,
+     123,
+     143,
+     160
+    ]
+   }
+  },
+  {
+   "id": "PUB-SO-AVENTURAS-T20",
+   "titulo": "Só Aventuras T20",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 9,
+    "rejeitadas": 69,
+    "paginas": [
+     34,
+     52,
+     53,
+     69,
+     70,
+     89,
+     114,
+     115,
+     150
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 14,
+    "paginas": [
+     27,
+     31,
+     35,
+     53,
+     58,
+     100,
+     112,
+     114,
+     126,
+     142,
+     148,
+     149,
+     153,
+     160
+    ]
+   }
+  },
+  {
+   "id": "PUB-CORACAO-DE-RUBI",
+   "titulo": "Coração de Rubi",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 7,
+    "rejeitadas": 56,
+    "paginas": [
+     28,
+     46,
+     60,
+     62,
+     80,
+     127,
+     128
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 17,
+    "paginas": [
+     17,
+     18,
+     20,
+     28,
+     31,
+     35,
+     36,
+     44,
+     54,
+     61,
+     70,
+     73,
+     78,
+     102,
+     103,
+     104,
+     127
+    ]
+   }
+  },
+  {
+   "id": "PUB-LIVRO-BASICO",
+   "titulo": "Tormenta 20 — Livro Básico (JdA)",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 7,
+    "rejeitadas": 67,
+    "paginas": [
+     295,
+     305,
+     307,
+     311,
+     317,
+     318,
+     319
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 69,
+    "paginas": [
+     43,
+     44,
+     53,
+     64,
+     74,
+     75,
+     76,
+     77,
+     85,
+     92,
+     94,
+     97,
+     98,
+     99,
+     100,
+     105,
+     122,
+     126,
+     128,
+     137,
+     146,
+     150,
+     151,
+     157,
+     159,
+     160,
+     162,
+     163,
+     170,
+     171,
+     173,
+     184,
+     185,
+     186,
+     189,
+     192,
+     194,
+     196,
+     201,
+     202,
+     203,
+     205,
+     206,
+     208,
+     210,
+     211,
+     212,
+     214,
+     215,
+     216,
+     217,
+     277,
+     278,
+     284,
+     285,
+     293,
+     298,
+     299,
+     302,
+     314,
+     335,
+     338,
+     339,
+     340,
+     343,
+     346,
+     347,
+     348,
+     349
+    ]
+   }
+  },
+  {
+   "id": "PUB-FULLGOR-DOS-DEUSES",
+   "titulo": "Fúlgor dos Deuses (Compilado)",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 4,
+    "rejeitadas": 13,
+    "paginas": [
+     26,
+     27,
+     91,
+     123
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     88,
+     109
+    ]
+   }
+  },
+  {
+   "id": "DB-0180",
+   "titulo": "Dragão Brasil #180",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 3,
+    "rejeitadas": 4,
+    "paginas": [
+     36,
+     37,
+     46
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     23,
+     47
+    ]
+   }
+  },
+  {
+   "id": "DB-0205",
+   "titulo": "Dragão Brasil #205",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 3,
+    "rejeitadas": 5,
+    "paginas": [
+     35,
+     36,
+     38
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     35,
+     59
+    ]
+   }
+  },
+  {
+   "id": "PUB-UMA-VISITA-A-VECTORA",
+   "titulo": "Uma Visita a Vectora",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 3,
+    "rejeitadas": 3,
+    "paginas": [
+     39,
+     40,
+     41
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 11,
+    "paginas": [
+     7,
+     9,
+     12,
+     13,
+     22,
+     23,
+     25,
+     26,
+     30,
+     31,
+     37
+    ]
+   }
+  },
+  {
+   "id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
+   "titulo": "A Lenda de Ghanor — O Livro das Buscas",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 2,
+    "rejeitadas": 45,
+    "paginas": [
+     31,
+     32
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 0,
+    "paginas": []
+   }
+  },
+  {
+   "id": "DB-0174",
+   "titulo": "Dragão Brasil #174",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 2,
+    "rejeitadas": 7,
+    "paginas": [
+     44,
+     45
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 6,
+    "paginas": [
+     6,
+     14,
+     24,
+     26,
+     33,
+     39
+    ]
+   }
+  },
+  {
+   "id": "DB-0179",
+   "titulo": "Dragão Brasil #179",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 2,
+    "rejeitadas": 7,
+    "paginas": [
+     38,
+     48
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     25,
+     31
+    ]
+   }
+  },
+  {
+   "id": "DB-0183",
+   "titulo": "Dragão Brasil #183",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 2,
+    "rejeitadas": 7,
+    "paginas": [
+     70,
+     75
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 6,
+    "paginas": [
+     48,
+     49,
+     50,
+     51,
+     52,
+     72
+    ]
+   }
+  },
+  {
+   "id": "DB-0220",
+   "titulo": "Dragão Brasil #220",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 2,
+    "rejeitadas": 8,
+    "paginas": [
+     63,
+     68
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     60
+    ]
+   }
+  },
+  {
+   "id": "PUB-FIM-DOS-TEMPOS-1",
+   "titulo": "Fim dos Tempos — Arco 1",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 2,
+    "rejeitadas": 22,
+    "paginas": [
+     92,
+     161
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     61,
+     75,
+     110
+    ]
+   }
+  },
+  {
+   "id": "DB-0182",
+   "titulo": "Dragão Brasil #182",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 4,
+    "paginas": [
+     104
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     50,
+     51,
+     57
+    ]
+   }
+  },
+  {
+   "id": "DB-0184",
+   "titulo": "Dragão Brasil #184",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 12,
+    "paginas": [
+     29
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     20,
+     28,
+     34
+    ]
+   }
+  },
+  {
+   "id": "DB-0187",
+   "titulo": "Dragão Brasil #187",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 3,
+    "paginas": [
+     89
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     86,
+     88
+    ]
+   }
+  },
+  {
+   "id": "DB-0196",
+   "titulo": "Dragão Brasil #196",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 8,
+    "paginas": [
+     71
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 6,
+    "paginas": [
+     64,
+     66,
+     68,
+     77,
+     79,
+     80
+    ]
+   }
+  },
+  {
+   "id": "DB-0198",
+   "titulo": "Dragão Brasil #198",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 8,
+    "paginas": [
+     87
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     74,
+     90
+    ]
+   }
+  },
+  {
+   "id": "DB-0200",
+   "titulo": "Dragão Brasil #200",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 5,
+    "paginas": [
+     120
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     73
+    ]
+   }
+  },
+  {
+   "id": "DB-0209",
+   "titulo": "Dragão Brasil #209",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 7,
+    "paginas": [
+     90
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     53
+    ]
+   }
+  },
+  {
+   "id": "DB-0212",
+   "titulo": "Dragão Brasil #212",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 4,
+    "paginas": [
+     79
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 0,
+    "paginas": []
+   }
+  },
+  {
+   "id": "DB-0213",
+   "titulo": "Dragão Brasil #213",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 2,
+    "paginas": [
+     103
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     80,
+     82,
+     103
+    ]
+   }
+  },
+  {
+   "id": "DB-0214",
+   "titulo": "Dragão Brasil #214",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 1,
+    "rejeitadas": 4,
+    "paginas": [
+     60
+    ]
+   },
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     56,
+     75
+    ]
+   }
+  },
+  {
+   "id": "PUB-GHANOR-RPG",
+   "titulo": "A Lenda de Ghanor RPG",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     100
+    ]
+   }
+  },
+  {
+   "id": "PUB-SKYFALL-RPG",
+   "titulo": "Skyfall RPG",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 6,
+    "paginas": [
+     21,
+     25,
+     34,
+     37,
+     46,
+     47
+    ]
+   }
+  },
+  {
+   "id": "DB-0115",
+   "titulo": "Dragão Brasil #115",
+   "pendentes": [
+    "tabelas"
+   ]
+  },
+  {
+   "id": "DB-0119",
+   "titulo": "Dragão Brasil #119",
+   "pendentes": [
+    "tabelas"
+   ]
+  },
+  {
+   "id": "DB-0123",
+   "titulo": "Dragão Brasil #123",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     49
+    ]
+   }
+  },
+  {
+   "id": "DB-0131",
+   "titulo": "Dragão Brasil #131",
+   "pendentes": [
+    "tabelas"
+   ]
+  },
+  {
+   "id": "DB-0138",
+   "titulo": "Dragão Brasil #138",
+   "pendentes": [
+    "tabelas"
+   ]
+  },
+  {
+   "id": "DB-0157",
+   "titulo": "Dragão Brasil #157",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 8,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     6
+    ]
+   }
+  },
+  {
+   "id": "DB-0169",
+   "titulo": "Dragão Brasil #169",
+   "pendentes": [
+    "atores"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 0,
+    "paginas": []
+   }
+  },
+  {
+   "id": "DB-0173",
+   "titulo": "Dragão Brasil #173",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 2,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     28
+    ]
+   }
+  },
+  {
+   "id": "DB-0175",
+   "titulo": "Dragão Brasil #175",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 10,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     34
+    ]
+   }
+  },
+  {
+   "id": "DB-0178",
+   "titulo": "Dragão Brasil #178",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 5,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 4,
+    "paginas": [
+     24,
+     30,
+     31,
+     46
+    ]
+   }
+  },
+  {
+   "id": "DB-0185",
+   "titulo": "Dragão Brasil #185",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 4,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     66
+    ]
+   }
+  },
+  {
+   "id": "DB-0188",
+   "titulo": "Dragão Brasil #188",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 9,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 5,
+    "paginas": [
+     20,
+     34,
+     36,
+     39,
+     68
+    ]
+   }
+  },
+  {
+   "id": "DB-0191",
+   "titulo": "Dragão Brasil #191",
+   "pendentes": [
+    "atores",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 2,
+    "paginas": []
+   }
+  },
+  {
+   "id": "DB-0199",
+   "titulo": "Dragão Brasil #199",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 7,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     84,
+     95,
+     97
+    ]
+   }
+  },
+  {
+   "id": "DB-0202",
+   "titulo": "Dragão Brasil #202",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 2,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     61,
+     63,
+     66
+    ]
+   }
+  },
+  {
+   "id": "DB-0204",
+   "titulo": "Dragão Brasil #204",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 4,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     73
+    ]
+   }
+  },
+  {
+   "id": "DB-0206",
+   "titulo": "Dragão Brasil #206",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 7,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     65
+    ]
+   }
+  },
+  {
+   "id": "DB-0207",
+   "titulo": "Dragão Brasil #207",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 18,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     69
+    ]
+   }
+  },
+  {
+   "id": "DB-0208",
+   "titulo": "Dragão Brasil #208",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 5,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     68
+    ]
+   }
+  },
+  {
+   "id": "DB-0210",
+   "titulo": "Dragão Brasil #210",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     64,
+     65
+    ]
+   }
+  },
+  {
+   "id": "DB-0211",
+   "titulo": "Dragão Brasil #211",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     70,
+     71,
+     75
+    ]
+   }
+  },
+  {
+   "id": "DB-0215",
+   "titulo": "Dragão Brasil #215",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 4,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     35,
+     80,
+     81
+    ]
+   }
+  },
+  {
+   "id": "DB-0217",
+   "titulo": "Dragão Brasil #217",
+   "pendentes": [
+    "atores",
+    "itens"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 4,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 4,
+    "paginas": [
+     16,
+     60,
+     75,
+     81
+    ]
+   }
+  },
+  {
+   "id": "DB-0218",
+   "titulo": "Dragão Brasil #218",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 2,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     67
+    ]
+   }
+  },
+  {
+   "id": "DB-0221",
+   "titulo": "Dragão Brasil #221",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 3,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     60
+    ]
+   }
+  },
+  {
+   "id": "DB-0222",
+   "titulo": "Dragão Brasil #222",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 2,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     90
+    ]
+   }
+  },
+  {
+   "id": "DB-0223",
+   "titulo": "Dragão Brasil #223",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 4,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     66
+    ]
+   }
+  },
+  {
+   "id": "DB-0225",
+   "titulo": "Dragão Brasil #225",
+   "pendentes": [
+    "atores",
+    "itens",
+    "tabelas"
+   ],
+   "atores": {
+    "fichas": 0,
+    "rejeitadas": 3,
+    "paginas": []
+   },
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     70
+    ]
+   }
+  },
+  {
+   "id": "DB-0226",
+   "titulo": "Dragão Brasil #226",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     55,
+     83
+    ]
+   }
+  },
+  {
+   "id": "DB-0227",
+   "titulo": "Dragão Brasil #227",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     18,
+     72,
+     76
+    ]
+   }
+  },
+  {
+   "id": "RT20-001",
+   "titulo": "Duelo de Dragões — Edição 1",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     13,
+     17
+    ]
+   }
+  },
+  {
+   "id": "RT20-002",
+   "titulo": "Duelo de Dragões — Edição 2",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     7
+    ]
+   }
+  },
+  {
+   "id": "RT20-003",
+   "titulo": "Duelo de Dragões — Edição 3",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     13
+    ]
+   }
+  },
+  {
+   "id": "RT20-005",
+   "titulo": "Duelo de Dragões — Edição 5",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     8,
+     14,
+     16
+    ]
+   }
+  },
+  {
+   "id": "RT20-006",
+   "titulo": "Duelo de Dragões — Edição 6",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     23,
+     24
+    ]
+   }
+  },
+  {
+   "id": "RT20-007",
+   "titulo": "Duelo de Dragões — Edição 7",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     6,
+     13,
+     25
+    ]
+   }
+  },
+  {
+   "id": "RT20-008",
+   "titulo": "Duelo de Dragões — Edição 8",
+   "pendentes": [
+    "tabelas"
+   ]
+  },
+  {
+   "id": "RT20-009",
+   "titulo": "Duelo de Dragões — Edição 9",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 5,
+    "paginas": [
+     10,
+     11,
+     13,
+     14,
+     29
+    ]
+   }
+  },
+  {
+   "id": "RT20-010",
+   "titulo": "Duelo de Dragões — Edição 10",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     9
+    ]
+   }
+  },
+  {
+   "id": "RT20-011",
+   "titulo": "Duelo de Dragões — Edição 11",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     27
+    ]
+   }
+  },
+  {
+   "id": "RT20-012",
+   "titulo": "Duelo de Dragões — Edição 12",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     6,
+     20
+    ]
+   }
+  },
+  {
+   "id": "RT20-013",
+   "titulo": "Duelo de Dragões — Edição 13",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 5,
+    "paginas": [
+     11,
+     16,
+     17,
+     19,
+     23
+    ]
+   }
+  },
+  {
+   "id": "RT20-014",
+   "titulo": "Duelo de Dragões — Edição 14",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     9,
+     14,
+     23
+    ]
+   }
+  },
+  {
+   "id": "RT20-015",
+   "titulo": "Duelo de Dragões — Edição 15",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     8
+    ]
+   }
+  },
+  {
+   "id": "RT20-016",
+   "titulo": "Duelo de Dragões — Edição 16",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     9,
+     15
+    ]
+   }
+  },
+  {
+   "id": "RT20-017",
+   "titulo": "Duelo de Dragões — Edição 17",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 3,
+    "paginas": [
+     9,
+     27,
+     28
+    ]
+   }
+  },
+  {
+   "id": "RT20-018",
+   "titulo": "Duelo de Dragões — Edição 18",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 2,
+    "paginas": [
+     16,
+     25
+    ]
+   }
+  },
+  {
+   "id": "RT20-019",
+   "titulo": "Duelo de Dragões — Edição 19",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     10
+    ]
+   }
+  },
+  {
+   "id": "RT20-020",
+   "titulo": "Duelo de Dragões — Edição 20",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     9
+    ]
+   }
+  },
+  {
+   "id": "RT20-023",
+   "titulo": "Fúlgor dos Deuses — Edição 23",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 1,
+    "paginas": [
+     27
+    ]
+   }
+  },
+  {
+   "id": "PUB-ATLAS-DE-ARTON",
+   "titulo": "Atlas de Arton",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 12,
+    "paginas": [
+     171,
+     280,
+     322,
+     472,
+     473,
+     474,
+     476,
+     477,
+     478,
+     479,
+     480,
+     481
+    ]
+   }
+  },
+  {
+   "id": "PUB-FAQ-123",
+   "titulo": "Tormenta 20 FAQ 1.2 (v3)",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 9,
+    "paginas": [
+     9,
+     20,
+     24,
+     25,
+     27,
+     34,
+     37,
+     40,
+     41
+    ]
+   }
+  },
+  {
+   "id": "PUB-GUIA-DE-DEUSES-MENORES",
+   "titulo": "Guia de Deuses Menores",
+   "pendentes": [
+    "itens"
+   ],
+   "itens": {
+    "paginas_com_tabela": 5,
+    "paginas": [
+     10,
+     22,
+     24,
+     34,
+     42
+    ]
+   }
+  },
+  {
+   "id": "PUB-HEROIS-DE-ARTON",
+   "titulo": "Heróis de Arton",
+   "pendentes": [
+    "itens",
+    "tabelas"
+   ],
+   "itens": {
+    "paginas_com_tabela": 41,
+    "paginas": [
+     21,
+     26,
+     33,
+     38,
+     44,
+     45,
+     50,
+     51,
+     52,
+     53,
+     54,
+     72,
+     77,
+     90,
+     110,
+     122,
+     137,
+     143,
+     152,
+     161,
+     190,
+     194,
+     220,
+     221,
+     225,
+     226,
+     230,
+     231,
+     235,
+     236,
+     241,
+     244,
+     248,
+     252,
+     253,
+     254,
+     259,
+     261,
+     264,
+     289,
+     309
+    ]
+   }
+  }
+ ]
+}
