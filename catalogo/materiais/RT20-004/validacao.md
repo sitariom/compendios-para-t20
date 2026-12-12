@@ -1,29 +1,24 @@
 # Validação — Duelo de Dragões — Edição 4 (RT20-004)
 
-- **Status:** `VALIDADO`
+- **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
-- **Hash Fonte:** `sha256:3a074e6d9d2efe66e60c65f6936012914cc4f23fb83a7dcd0cb6cd3db1eb80ea`
-- **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
-- **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
-- **Total de Artefatos:** 15
+- **Hash Fonte:** `N/A`
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
+- **Total de Artefatos:** 10
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `APROVADO`
 
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-004:dd04Act000000001` | borr | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-004:dd04Act000000002` | minotauro da manada | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-004:dd04Act000000003` | minotauro da manada adolescente | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-004:dd04Act000000004` | frisiano | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-004:dd04Act000000005` | serpe branca | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-004:dd04Act000000006` | zumbi | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-004:dd04Act000000007` | turba zumbi | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:rt20-004:dd04Jrn000000001` | Duelo de Dragões — Edição 4 | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-004:dd04Mac000000001` | Rastreador: Duelo de Dragões — Edição 4 | Macro | script | 0 | `VALIDADO` |
-| `rolltable:rt20-004:dd04Tbl000000001` | Duelo de Dragões — Encontros (Edição 4) | RollTable | doc | 0 | `VALIDADO` |
-| `item:rt20-004:dwa0400000000001` | Machado de batalha | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-004:dwa0400000000002` | Clava | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-004:dwa0400000000003` | Adaga | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-004:dwe0400000000001` | Gibão de peles | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-004:dwe0400000000002` | Armadura de couro | Item | equipamento | 0 | `VALIDADO` |
+| `actor:rt20-004:1xvtqAKYRjcmX80q` | Serpe Branca | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-004:8RU8k7QtxELNr0NG` | Zumbi | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-004:990n4x0HJt1EaRnO` | Turba Zumbi | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-004:Ju70rvXSiZmptCGq` | Minotauro da Manada | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-004:bsf0KhsFU9Taxd4p` | Minotauro da Manada Adolescente | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-004:ekruqLIiPNCFtcXG` | Frisiano | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-004:jgXUDz8qjJYHTYtX` | Borr | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:rt20-004:3J9GhdmCfgGN2p2J` | Duelo de Dragões — Edição 4 — p. 13–22 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:rt20-004:TAlG4N03pyamUoox` | Duelo de Dragões — Edição 4 — p. 23 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:rt20-004:q0mk4bHbWnpVDPm5` | UMA SEMANA TRANQUILA — Duelo de Dragões — Edição 4, p. 3–12 | JournalEntry | doc | 0 | `PUBLICADO` |

@@ -1,0 +1,202 @@
+{
+  "material_id": "DB-0178",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:36:53.954Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0178:GKGVoNW7aqm441Va",
+      "nome": "D I C A S D E M E S T R E — Dragão Brasil #178, p. 11–16",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0178\\playwright-evidencias\\JournalEntry_GKGVoNW7aqm441Va.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 11",
+          "chars": 3425,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 510,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 13",
+          "chars": 6213,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 6766,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 6426,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 1966,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0178:TqSSM1BUfV198D3O",
+      "nome": "DICAS DE MESTRE — Dragão Brasil #178, p. 1–10",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0178\\playwright-evidencias\\JournalEntry_TqSSM1BUfV198D3O.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 1",
+          "chars": 1034,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 2",
+          "chars": 1024,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 3",
+          "chars": 4688,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 4",
+          "chars": 4672,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 5",
+          "chars": 6154,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 2758,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 7047,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 6971,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 5325,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 7482,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

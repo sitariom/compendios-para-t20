@@ -1,0 +1,5866 @@
+{
+ "gerado_em": "2026-12-12T04:19:49.304Z",
+ "resumo": {
+  "materiais": 182,
+  "completos": 182,
+  "pendentes": 0,
+  "porTipo": {
+   "atores": {
+    "CRIADO": 125,
+    "AUSENTE_NA_FONTE": 53,
+    "FORA_DE_ESCOPO": 4,
+    "PENDENTE": 0
+   },
+   "itens": {
+    "CRIADO": 36,
+    "AUSENTE_NA_FONTE": 142,
+    "FORA_DE_ESCOPO": 4,
+    "PENDENTE": 0
+   },
+   "diarios": {
+    "CRIADO": 142,
+    "AUSENTE_NA_FONTE": 36,
+    "FORA_DE_ESCOPO": 4,
+    "PENDENTE": 0
+   },
+   "tabelas": {
+    "CRIADO": 60,
+    "AUSENTE_NA_FONTE": 118,
+    "FORA_DE_ESCOPO": 4,
+    "PENDENTE": 0
+   },
+   "macros": {
+    "CRIADO": 15,
+    "AUSENTE_NA_FONTE": 163,
+    "FORA_DE_ESCOPO": 4,
+    "PENDENTE": 0
+   }
+  }
+ },
+ "materiais": [
+  {
+   "id": "PUB-BESTIARIO-FOLCLORE",
+   "titulo": "Bestiário do Folclore Brasileiro",
+   "serie": "Cenários Compatíveis (T20 JdA)",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 122 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "17 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 122 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
+   "titulo": "A Lenda de Ghanor — O Livro das Buscas",
+   "serie": "Cenários Compatíveis (T20 JdA)",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 99 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "12 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-GHANOR-RPG",
+   "titulo": "A Lenda de Ghanor RPG",
+   "serie": "Cenários Compatíveis (T20 JdA)",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 340 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "45 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "40 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-GHANOR-SO-AVENTURAS",
+   "titulo": "A Lenda de Ghanor — Só Aventuras",
+   "serie": "Cenários Compatíveis (T20 JdA)",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "27 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "16 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-SKYFALL-RPG",
+   "titulo": "Skyfall RPG",
+   "serie": "Cenários Compatíveis (T20 JdA)",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 50 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "12 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0112",
+   "titulo": "Dragão Brasil #112",
+   "serie": "Dragão Brasil",
+   "edicao": 112,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0113",
+   "titulo": "Dragão Brasil #113",
+   "serie": "Dragão Brasil",
+   "edicao": 113,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0114",
+   "titulo": "Dragão Brasil #114",
+   "serie": "Dragão Brasil",
+   "edicao": 114,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0115",
+   "titulo": "Dragão Brasil #115",
+   "serie": "Dragão Brasil",
+   "edicao": 115,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 72 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 72 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0116",
+   "titulo": "Dragão Brasil #116",
+   "serie": "Dragão Brasil",
+   "edicao": 116,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0117",
+   "titulo": "Dragão Brasil #117",
+   "serie": "Dragão Brasil",
+   "edicao": 117,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0118",
+   "titulo": "Dragão Brasil #118",
+   "serie": "Dragão Brasil",
+   "edicao": 118,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0119",
+   "titulo": "Dragão Brasil #119",
+   "serie": "Dragão Brasil",
+   "edicao": 119,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 65 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 65 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0120",
+   "titulo": "Dragão Brasil #120",
+   "serie": "Dragão Brasil",
+   "edicao": 120,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0121",
+   "titulo": "Dragão Brasil #121",
+   "serie": "Dragão Brasil",
+   "edicao": 121,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0122",
+   "titulo": "Dragão Brasil #122",
+   "serie": "Dragão Brasil",
+   "edicao": 122,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0123",
+   "titulo": "Dragão Brasil #123",
+   "serie": "Dragão Brasil",
+   "edicao": 123,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 58 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0124",
+   "titulo": "Dragão Brasil #124",
+   "serie": "Dragão Brasil",
+   "edicao": 124,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0125",
+   "titulo": "Dragão Brasil #125",
+   "serie": "Dragão Brasil",
+   "edicao": 125,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0126",
+   "titulo": "Dragão Brasil #126",
+   "serie": "Dragão Brasil",
+   "edicao": 126,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0127",
+   "titulo": "Dragão Brasil #127",
+   "serie": "Dragão Brasil",
+   "edicao": 127,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "TORMENTA_RPG_3.5",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "itens": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "diarios": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "tabelas": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "macros": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0128",
+   "titulo": "Dragão Brasil #128",
+   "serie": "Dragão Brasil",
+   "edicao": 128,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 65 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 65 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 65 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0129",
+   "titulo": "Dragão Brasil #129",
+   "serie": "Dragão Brasil",
+   "edicao": 129,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0130",
+   "titulo": "Dragão Brasil #130",
+   "serie": "Dragão Brasil",
+   "edicao": 130,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0131",
+   "titulo": "Dragão Brasil #131",
+   "serie": "Dragão Brasil",
+   "edicao": 131,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 67 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 67 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0132",
+   "titulo": "Dragão Brasil #132",
+   "serie": "Dragão Brasil",
+   "edicao": 132,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "TORMENTA_RPG_3.5",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "itens": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "diarios": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "tabelas": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "macros": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0133",
+   "titulo": "Dragão Brasil #133",
+   "serie": "Dragão Brasil",
+   "edicao": 133,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0134",
+   "titulo": "Dragão Brasil #134",
+   "serie": "Dragão Brasil",
+   "edicao": 134,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0135",
+   "titulo": "Dragão Brasil #135",
+   "serie": "Dragão Brasil",
+   "edicao": 135,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 59 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 59 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 59 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0136",
+   "titulo": "Dragão Brasil #136",
+   "serie": "Dragão Brasil",
+   "edicao": 136,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0137",
+   "titulo": "Dragão Brasil #137",
+   "serie": "Dragão Brasil",
+   "edicao": 137,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0138",
+   "titulo": "Dragão Brasil #138",
+   "serie": "Dragão Brasil",
+   "edicao": 138,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 62 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 62 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0139",
+   "titulo": "Dragão Brasil #139",
+   "serie": "Dragão Brasil",
+   "edicao": 139,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0140",
+   "titulo": "Dragão Brasil #140",
+   "serie": "Dragão Brasil",
+   "edicao": 140,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0141",
+   "titulo": "Dragão Brasil #141",
+   "serie": "Dragão Brasil",
+   "edicao": 141,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0142",
+   "titulo": "Dragão Brasil #142",
+   "serie": "Dragão Brasil",
+   "edicao": 142,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "TORMENTA_RPG_3.5",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "itens": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "diarios": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "tabelas": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "macros": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0143",
+   "titulo": "Dragão Brasil #143",
+   "serie": "Dragão Brasil",
+   "edicao": 143,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0144",
+   "titulo": "Dragão Brasil #144",
+   "serie": "Dragão Brasil",
+   "edicao": 144,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0145",
+   "titulo": "Dragão Brasil #145",
+   "serie": "Dragão Brasil",
+   "edicao": 145,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 53 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "25 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0146",
+   "titulo": "Dragão Brasil #146",
+   "serie": "Dragão Brasil",
+   "edicao": 146,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0147",
+   "titulo": "Dragão Brasil #147",
+   "serie": "Dragão Brasil",
+   "edicao": 147,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "TORMENTA_RPG_3.5",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "itens": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "diarios": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "tabelas": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    },
+    "macros": {
+     "veredito": "FORA_DE_ESCOPO",
+     "prova": "era Tormenta RPG 3.5 (D2)"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0148",
+   "titulo": "Dragão Brasil #148",
+   "serie": "Dragão Brasil",
+   "edicao": 148,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0149",
+   "titulo": "Dragão Brasil #149",
+   "serie": "Dragão Brasil",
+   "edicao": 149,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0150",
+   "titulo": "Dragão Brasil #150",
+   "serie": "Dragão Brasil",
+   "edicao": 150,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0151",
+   "titulo": "Dragão Brasil #151",
+   "serie": "Dragão Brasil",
+   "edicao": 151,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0152",
+   "titulo": "Dragão Brasil #152",
+   "serie": "Dragão Brasil",
+   "edicao": 152,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0153",
+   "titulo": "Dragão Brasil #153",
+   "serie": "Dragão Brasil",
+   "edicao": 153,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 63 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 63 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 63 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0154",
+   "titulo": "Dragão Brasil #154",
+   "serie": "Dragão Brasil",
+   "edicao": 154,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 60 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 60 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0155",
+   "titulo": "Dragão Brasil #155",
+   "serie": "Dragão Brasil",
+   "edicao": 155,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0156",
+   "titulo": "Dragão Brasil #156",
+   "serie": "Dragão Brasil",
+   "edicao": 156,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 61 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 3 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0157",
+   "titulo": "Dragão Brasil #157",
+   "serie": "Dragão Brasil",
+   "edicao": 157,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0158",
+   "titulo": "Dragão Brasil #158",
+   "serie": "Dragão Brasil",
+   "edicao": 158,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0159",
+   "titulo": "Dragão Brasil #159",
+   "serie": "Dragão Brasil",
+   "edicao": 159,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 53 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0160",
+   "titulo": "Dragão Brasil #160",
+   "serie": "Dragão Brasil",
+   "edicao": 160,
+   "status": "VALIDADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 59 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 59 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0161",
+   "titulo": "Dragão Brasil #161",
+   "serie": "Dragão Brasil",
+   "edicao": 161,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 63 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0162",
+   "titulo": "Dragão Brasil #162",
+   "serie": "Dragão Brasil",
+   "edicao": 162,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "16 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 68 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0163",
+   "titulo": "Dragão Brasil #163",
+   "serie": "Dragão Brasil",
+   "edicao": 163,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0164",
+   "titulo": "Dragão Brasil #164",
+   "serie": "Dragão Brasil",
+   "edicao": 164,
+   "status": "VALIDADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 58 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 58 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0165",
+   "titulo": "Dragão Brasil #165",
+   "serie": "Dragão Brasil",
+   "edicao": 165,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0166",
+   "titulo": "Dragão Brasil #166",
+   "serie": "Dragão Brasil",
+   "edicao": 166,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 57 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 57 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0167",
+   "titulo": "Dragão Brasil #167",
+   "serie": "Dragão Brasil",
+   "edicao": 167,
+   "status": "SEM_CONTEUDO_T20",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0168",
+   "titulo": "Dragão Brasil #168",
+   "serie": "Dragão Brasil",
+   "edicao": 168,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 63 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0169",
+   "titulo": "Dragão Brasil #169",
+   "serie": "Dragão Brasil",
+   "edicao": 169,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 56 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 56 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0170",
+   "titulo": "Dragão Brasil #170",
+   "serie": "Dragão Brasil",
+   "edicao": 170,
+   "status": "VALIDADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 57 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0171",
+   "titulo": "Dragão Brasil #171",
+   "serie": "Dragão Brasil",
+   "edicao": 171,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 53 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 53 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0172",
+   "titulo": "Dragão Brasil #172",
+   "serie": "Dragão Brasil",
+   "edicao": 172,
+   "status": "VALIDADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 59 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0173",
+   "titulo": "Dragão Brasil #173",
+   "serie": "Dragão Brasil",
+   "edicao": 173,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 61 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0174",
+   "titulo": "Dragão Brasil #174",
+   "serie": "Dragão Brasil",
+   "edicao": 174,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 58 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0175",
+   "titulo": "Dragão Brasil #175",
+   "serie": "Dragão Brasil",
+   "edicao": 175,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0176",
+   "titulo": "Dragão Brasil #176",
+   "serie": "Dragão Brasil",
+   "edicao": 176,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 54 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 54 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0177",
+   "titulo": "Dragão Brasil #177",
+   "serie": "Dragão Brasil",
+   "edicao": 177,
+   "status": "VALIDADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 56 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0178",
+   "titulo": "Dragão Brasil #178",
+   "serie": "Dragão Brasil",
+   "edicao": 178,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 53 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0179",
+   "titulo": "Dragão Brasil #179",
+   "serie": "Dragão Brasil",
+   "edicao": 179,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 52 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 52 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0180",
+   "titulo": "Dragão Brasil #180",
+   "serie": "Dragão Brasil",
+   "edicao": 180,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 51 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0181",
+   "titulo": "Dragão Brasil #181",
+   "serie": "Dragão Brasil",
+   "edicao": 181,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "pp. 7, 37–40 e 48 citam custos de missa (T$ 25), componentes de fabricação da Distinção Arqueiro Arcano (T$ 100) e custo de construto em ficha de ameaça (T$ 35.110), sem fichas de item de loja"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 54 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0182",
+   "titulo": "Dragão Brasil #182",
+   "serie": "Dragão Brasil",
+   "edicao": 182,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 132 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "11 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 132 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0183",
+   "titulo": "Dragão Brasil #183",
+   "serie": "Dragão Brasil",
+   "edicao": 183,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "15 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0184",
+   "titulo": "Dragão Brasil #184",
+   "serie": "Dragão Brasil",
+   "edicao": 184,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0185",
+   "titulo": "Dragão Brasil #185",
+   "serie": "Dragão Brasil",
+   "edicao": 185,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 148 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "12 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0186",
+   "titulo": "Dragão Brasil #186",
+   "serie": "Dragão Brasil",
+   "edicao": 186,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 65 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 65 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 65 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0187",
+   "titulo": "Dragão Brasil #187",
+   "serie": "Dragão Brasil",
+   "edicao": 187,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 134 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "17 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0188",
+   "titulo": "Dragão Brasil #188",
+   "serie": "Dragão Brasil",
+   "edicao": 188,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 122 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0189",
+   "titulo": "Dragão Brasil #189",
+   "serie": "Dragão Brasil",
+   "edicao": 189,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 124 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 3 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0190",
+   "titulo": "Dragão Brasil #190",
+   "serie": "Dragão Brasil",
+   "edicao": 190,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 127 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0191",
+   "titulo": "Dragão Brasil #191",
+   "serie": "Dragão Brasil",
+   "edicao": 191,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 136 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "16 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0192",
+   "titulo": "Dragão Brasil #192",
+   "serie": "Dragão Brasil",
+   "edicao": 192,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 130 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0193",
+   "titulo": "Dragão Brasil #193",
+   "serie": "Dragão Brasil",
+   "edicao": 193,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "11 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 130 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 130 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0194",
+   "titulo": "Dragão Brasil #194",
+   "serie": "Dragão Brasil",
+   "edicao": 194,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 122 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0195",
+   "titulo": "Dragão Brasil #195",
+   "serie": "Dragão Brasil",
+   "edicao": 195,
+   "status": "VALIDADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 126 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0196",
+   "titulo": "Dragão Brasil #196",
+   "serie": "Dragão Brasil",
+   "edicao": 196,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 126 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0197",
+   "titulo": "Dragão Brasil #197",
+   "serie": "Dragão Brasil",
+   "edicao": 197,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0198",
+   "titulo": "Dragão Brasil #198",
+   "serie": "Dragão Brasil",
+   "edicao": 198,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 120 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 120 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0199",
+   "titulo": "Dragão Brasil #199",
+   "serie": "Dragão Brasil",
+   "edicao": 199,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 128 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "14 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 128 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0200",
+   "titulo": "Dragão Brasil #200",
+   "serie": "Dragão Brasil",
+   "edicao": 200,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 145 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "12 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0201",
+   "titulo": "Dragão Brasil #201",
+   "serie": "Dragão Brasil",
+   "edicao": 201,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 123 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 123 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0202",
+   "titulo": "Dragão Brasil #202",
+   "serie": "Dragão Brasil",
+   "edicao": 202,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 147 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "15 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 147 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0203",
+   "titulo": "Dragão Brasil #203",
+   "serie": "Dragão Brasil",
+   "edicao": 203,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "diarios": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "digesto: 0 página Tormenta 20"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0204",
+   "titulo": "Dragão Brasil #204",
+   "serie": "Dragão Brasil",
+   "edicao": 204,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0205",
+   "titulo": "Dragão Brasil #205",
+   "serie": "Dragão Brasil",
+   "edicao": 205,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 147 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "14 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0206",
+   "titulo": "Dragão Brasil #206",
+   "serie": "Dragão Brasil",
+   "edicao": 206,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 133 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "12 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 5 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0207",
+   "titulo": "Dragão Brasil #207",
+   "serie": "Dragão Brasil",
+   "edicao": 207,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "17 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 127 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0208",
+   "titulo": "Dragão Brasil #208",
+   "serie": "Dragão Brasil",
+   "edicao": 208,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 145 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "14 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 145 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0209",
+   "titulo": "Dragão Brasil #209",
+   "serie": "Dragão Brasil",
+   "edicao": 209,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 135 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "15 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0210",
+   "titulo": "Dragão Brasil #210",
+   "serie": "Dragão Brasil",
+   "edicao": 210,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 141 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 141 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0211",
+   "titulo": "Dragão Brasil #211",
+   "serie": "Dragão Brasil",
+   "edicao": 211,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "p. 70 imprime custo de base e de manutenção (T$ 100/200/400/800/1.600), nenhuma ficha de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0212",
+   "titulo": "Dragão Brasil #212",
+   "serie": "Dragão Brasil",
+   "edicao": 212,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 137 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0213",
+   "titulo": "Dragão Brasil #213",
+   "serie": "Dragão Brasil",
+   "edicao": 213,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "12 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 3 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0214",
+   "titulo": "Dragão Brasil #214",
+   "serie": "Dragão Brasil",
+   "edicao": 214,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 117 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0215",
+   "titulo": "Dragão Brasil #215",
+   "serie": "Dragão Brasil",
+   "edicao": 215,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 139 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0216",
+   "titulo": "Dragão Brasil #216",
+   "serie": "Dragão Brasil",
+   "edicao": 216,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 133 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0217",
+   "titulo": "Dragão Brasil #217",
+   "serie": "Dragão Brasil",
+   "edicao": 217,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 139 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 139 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0218",
+   "titulo": "Dragão Brasil #218",
+   "serie": "Dragão Brasil",
+   "edicao": 218,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 129 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0219",
+   "titulo": "Dragão Brasil #219",
+   "serie": "Dragão Brasil",
+   "edicao": 219,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 148 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0220",
+   "titulo": "Dragão Brasil #220",
+   "serie": "Dragão Brasil",
+   "edicao": 220,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 116 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 116 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0221",
+   "titulo": "Dragão Brasil #221",
+   "serie": "Dragão Brasil",
+   "edicao": 221,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 117 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "11 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0222",
+   "titulo": "Dragão Brasil #222",
+   "serie": "Dragão Brasil",
+   "edicao": 222,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 117 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 4 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0223",
+   "titulo": "Dragão Brasil #223",
+   "serie": "Dragão Brasil",
+   "edicao": 223,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 129 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "17 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0224",
+   "titulo": "Dragão Brasil #224",
+   "serie": "Dragão Brasil",
+   "edicao": 224,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 129 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0225",
+   "titulo": "Dragão Brasil #225",
+   "serie": "Dragão Brasil",
+   "edicao": 225,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 125 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "14 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0226",
+   "titulo": "Dragão Brasil #226",
+   "serie": "Dragão Brasil",
+   "edicao": 226,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 127 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0227",
+   "titulo": "Dragão Brasil #227",
+   "serie": "Dragão Brasil",
+   "edicao": 227,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "38 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0228",
+   "titulo": "Dragão Brasil #228",
+   "serie": "Dragão Brasil",
+   "edicao": 228,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "20 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0229",
+   "titulo": "Dragão Brasil #229",
+   "serie": "Dragão Brasil",
+   "edicao": 229,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0230",
+   "titulo": "Dragão Brasil #230",
+   "serie": "Dragão Brasil",
+   "edicao": 230,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "14 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0231",
+   "titulo": "Dragão Brasil #231",
+   "serie": "Dragão Brasil",
+   "edicao": 231,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "18 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0232",
+   "titulo": "Dragão Brasil #232",
+   "serie": "Dragão Brasil",
+   "edicao": 232,
+   "status": "PUBLICADO",
+   "sistema_era": "INDEFINIDO",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "15 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "DB-0233",
+   "titulo": "Dragão Brasil #233",
+   "serie": "Dragão Brasil",
+   "edicao": 233,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "94 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-001",
+   "titulo": "Duelo de Dragões — Edição 1",
+   "serie": "Revista Tormenta 20",
+   "edicao": 1,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 29 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-002",
+   "titulo": "Duelo de Dragões — Edição 2",
+   "serie": "Revista Tormenta 20",
+   "edicao": 2,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 24 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-003",
+   "titulo": "Duelo de Dragões — Edição 3",
+   "serie": "Revista Tormenta 20",
+   "edicao": 3,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 25 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 25 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-004",
+   "titulo": "Duelo de Dragões — Edição 4",
+   "serie": "Revista Tormenta 20",
+   "edicao": 4,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 24 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 24 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-005",
+   "titulo": "Duelo de Dragões — Edição 5",
+   "serie": "Revista Tormenta 20",
+   "edicao": 5,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 26 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-006",
+   "titulo": "Duelo de Dragões — Edição 6",
+   "serie": "Revista Tormenta 20",
+   "edicao": 6,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-007",
+   "titulo": "Duelo de Dragões — Edição 7",
+   "serie": "Revista Tormenta 20",
+   "edicao": 7,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 31 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-008",
+   "titulo": "Duelo de Dragões — Edição 8",
+   "serie": "Revista Tormenta 20",
+   "edicao": 8,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 32 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-009",
+   "titulo": "Duelo de Dragões — Edição 9",
+   "serie": "Revista Tormenta 20",
+   "edicao": 9,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 34 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-010",
+   "titulo": "Duelo de Dragões — Edição 10",
+   "serie": "Revista Tormenta 20",
+   "edicao": 10,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 30 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 30 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-011",
+   "titulo": "Duelo de Dragões — Edição 11",
+   "serie": "Revista Tormenta 20",
+   "edicao": 11,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 32 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 32 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-012",
+   "titulo": "Duelo de Dragões — Edição 12",
+   "serie": "Revista Tormenta 20",
+   "edicao": 12,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 24 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-013",
+   "titulo": "Duelo de Dragões — Edição 13",
+   "serie": "Revista Tormenta 20",
+   "edicao": 13,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 28 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 28 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-014",
+   "titulo": "Duelo de Dragões — Edição 14",
+   "serie": "Revista Tormenta 20",
+   "edicao": 14,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-015",
+   "titulo": "Duelo de Dragões — Edição 15",
+   "serie": "Revista Tormenta 20",
+   "edicao": 15,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-016",
+   "titulo": "Duelo de Dragões — Edição 16",
+   "serie": "Revista Tormenta 20",
+   "edicao": 16,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 30 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-017",
+   "titulo": "Duelo de Dragões — Edição 17",
+   "serie": "Revista Tormenta 20",
+   "edicao": 17,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 32 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 32 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-018",
+   "titulo": "Duelo de Dragões — Edição 18",
+   "serie": "Revista Tormenta 20",
+   "edicao": 18,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 30 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-019",
+   "titulo": "Duelo de Dragões — Edição 19",
+   "serie": "Revista Tormenta 20",
+   "edicao": 19,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-020",
+   "titulo": "Duelo de Dragões — Edição 20",
+   "serie": "Revista Tormenta 20",
+   "edicao": 20,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 34 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-021",
+   "titulo": "Fúlgor dos Deuses — Edição 21",
+   "serie": "Revista Tormenta 20",
+   "edicao": 21,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 31 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-022",
+   "titulo": "Fúlgor dos Deuses — Edição 22",
+   "serie": "Revista Tormenta 20",
+   "edicao": 22,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-023",
+   "titulo": "Fúlgor dos Deuses — Edição 23",
+   "serie": "Revista Tormenta 20",
+   "edicao": 23,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 35 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-024",
+   "titulo": "Fúlgor dos Deuses — Edição 24",
+   "serie": "Revista Tormenta 20",
+   "edicao": 24,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-025",
+   "titulo": "Fúlgor dos Deuses — Edição 25",
+   "serie": "Revista Tormenta 20",
+   "edicao": 25,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 31 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-026",
+   "titulo": "Fúlgor dos Deuses — Edição 26: Forja da Vingança",
+   "serie": "Revista Tormenta 20",
+   "edicao": 26,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "17 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-027",
+   "titulo": "Fúlgor dos Deuses — Edição 27: Dia e Noite",
+   "serie": "Revista Tormenta 20",
+   "edicao": 27,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-028",
+   "titulo": "Fúlgor dos Deuses — Edição 28: Aço e Arcano",
+   "serie": "Revista Tormenta 20",
+   "edicao": 28,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-029",
+   "titulo": "Fúlgor dos Deuses — Edição 29: Dor Profunda",
+   "serie": "Revista Tormenta 20",
+   "edicao": 29,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-030",
+   "titulo": "Fúlgor dos Deuses — Edição 30: Guerra e Paz",
+   "serie": "Revista Tormenta 20",
+   "edicao": 30,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-031",
+   "titulo": "Fúlgor dos Deuses — Edição 31: Pecados do Pai",
+   "serie": "Revista Tormenta 20",
+   "edicao": 31,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-032",
+   "titulo": "Fúlgor dos Deuses — Edição 32: Como um Deus",
+   "serie": "Revista Tormenta 20",
+   "edicao": 32,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "RT20-033",
+   "titulo": "Fúlgor dos Deuses — Edição 33: Visita à Memória",
+   "serie": "Revista Tormenta 20",
+   "edicao": 33,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-A-LIBERTACAO-DE-VALKARIA",
+   "titulo": "A Libertação de Valkária",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 198 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "27 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-AMEACAS-DE-ARTON",
+   "titulo": "Ameaças de Arton",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "42 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "17 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "49 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-ATLAS-DE-ARTON",
+   "titulo": "Atlas de Arton",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 484 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 484 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "62 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-BESTIARIO-DE-ARTON",
+   "titulo": "Bestiário de Arton",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "35 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 190 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "22 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-COLECAO-ARTON-ENCARTES",
+   "titulo": "Coleção Arton — Encartes",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "11 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-CORACAO-DE-RUBI",
+   "titulo": "Coração de Rubi",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "10 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "11 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "16 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-DEUSES-DE-ARTON",
+   "titulo": "Deuses de Arton",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "28 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "19 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "37 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-DUELO-DE-DRAGOES",
+   "titulo": "Duelo de Dragões",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "24 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 581 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "64 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 20 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-ENCARTES-MUNDOS-DOS-DEUSES",
+   "titulo": "Encartes Mundos dos Deuses",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 42 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 42 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-FAQ-123",
+   "titulo": "Tormenta 20 FAQ 1.2 (v3)",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 68 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 68 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 68 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-FIM-DOS-TEMPOS-1",
+   "titulo": "Fim dos Tempos — Arco 1",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 229 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "33 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-FIM-DOS-TEMPOS-2",
+   "titulo": "Fim dos Tempos — Arco 2",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 326 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "39 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-FULLGOR-DOS-DEUSES",
+   "titulo": "Fúlgor dos Deuses (Compilado)",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 128 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-GUERRA-ARTONIANA",
+   "titulo": "Guerra Artoniana",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "31 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "42 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-GUIA-DE-DEUSES-MENORES",
+   "titulo": "Guia de Deuses Menores",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 68 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 68 página(s) lidas, nenhuma linha com preço de item"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 68 página(s) com marcador de tabelas"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-GUIA-DE-NPCS",
+   "titulo": "Guia de NPCs",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "24 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-HEROIS-DE-ARTON",
+   "titulo": "Heróis de Arton",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "triagem: 0 de 332 página(s) com marcador de atores"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "51 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "35 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-LIVRO-BASICO",
+   "titulo": "Tormenta 20 — Livro Básico (JdA)",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "201 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "49 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 28 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-SO-AVENTURAS-T20",
+   "titulo": "Só Aventuras T20",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "21 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS",
+   "titulo": "Tormenta_20_JdA_Torre-dos-Pesadelos",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-UMA-VISITA-A-VECTORA",
+   "titulo": "Uma Visita a Vectora",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": true,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "15 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "varredura: 5 página(s) com rolagem em prosa, nenhuma tabela impressa"
+    },
+    "macros": {
+     "veredito": "AUSENTE_NA_FONTE",
+     "prova": "macro é automação de Foundry; não há macro impressa na fonte"
+    }
+   },
+   "pendentes": 0
+  },
+  {
+   "id": "PUB-VOZ-DAS-MARES",
+   "titulo": "A Voz das Marés",
+   "serie": "Tormenta 20 — Livros & Aventuras",
+   "edicao": null,
+   "status": "PUBLICADO",
+   "sistema_era": "T20",
+   "digesto": false,
+   "tipos": {
+    "atores": {
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
+    },
+    "itens": {
+     "veredito": "CRIADO",
+     "prova": "15 documento(s) no pack"
+    },
+    "diarios": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    },
+    "tabelas": {
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
+    },
+    "macros": {
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
+    }
+   },
+   "pendentes": 0
+  }
+ ]
+}

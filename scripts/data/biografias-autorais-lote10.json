@@ -1,0 +1,38 @@
+{
+  "material": "DB-0200",
+  "nota": "Kobolds, Rokshmi e o Dragão-de-Aço (Dragão Brasil #200, p. 96-97 e 119-120). Falas e reportes autorais.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "nome": "Patrulha Kobold",
+      "fala": "Achei! Achei! Pega, pega, pega!",
+      "reporte": "Um kobold é piada. Cinco kobolds com funda são outra coisa: o ataque em bando acerta com +17 e, se exceder a Defesa por 10 ou mais, causa o dobro. O que me fez anotar com letra grande é a Peste Oportunista: contra quem já levou dano na rodada, os ataques causam +1d4. Ou seja, bata em um e os outros viram chacina. Mate o ferido primeiro, ou espalhe o dano.",
+      "descricao": "Monstro (kobold) Médio, ND 4, Defesa 23 e 30 pontos de vida. [Bando] Lança +17 (1d6+1) e [Bando] Funda +17 (1d4+6). Peste Oportunista: +1d4 de dano contra inimigos que já sofreram dano na rodada. Sensibilidade à luz, visão no escuro, Furtividade +8. Equipamento: funda, lança e pedras.",
+      "fonte": "Dragão Brasil #200, p. 96."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "nome": "Mercenário Bêbado",
+      "fala": "Paga a rodada e eu... eu... peraí, quantos de vocês são?",
+      "reporte": "Oito pontos de vida e uma noite de ganância nas costas. O Estupor Alcoólico é o que define: sempre que faz um teste, rola dois dados e usa o PIOR; só recupera o juízo normal gastando uma ação completa. Contratar essa gente é barato e sai caro. Contra o grupo, é um turno de alívio. A favor do grupo, é um turno de comédia.",
+      "descricao": "Humanoide (humano) Médio, ND ½, Defesa 14 e 8 pontos de vida. Espada longa +9 (1d8+7, 19) e arco longo +9 (1d8, x3). Estupor Alcoólico: rola dois dados e usa o pior em qualquer teste; uma ação completa devolve a rolagem normal. Equipamento: arco longo, cota de malha, espada longa e flechas.",
+      "fonte": "Dragão Brasil #200, p. 97."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "nome": "Rokshmi (especialista)",
+      "fala": "Moleque insolente! Eu sou Rokshmi, e você está atrasado para o meu experimento.",
+      "reporte": "Humano mago de 4º nível, e o problema não é a magia: é a Metamorfose Dracônica. A cada rodada ímpar ele ganha uma característica nova: RD 5 e imunidade a fogo, depois voo, depois um sopro de cone 6m. Ou seja, o combate piora sozinho com o tempo. Quem deixa Rokshmi chegar à sétima rodada está enfrentando outra criatura. Pressão, não paciência.",
+      "descricao": "Humanoide (humano) Médio, ND 4, Defesa 22, 95 pontos de vida e 28 PM. Metamorfose Dracônica: na 3ª rodada ganha RD 5 e imunidade a fogo; na 5ª, voo 9m; na 7ª, Sopro (cone de 6m, 4d6+4 de fogo, Reflexos CD 20). Magias como mago de 4º nível (CD 20), incluindo Campo de Força (Reação, 4 PM: RD 30 contra o dano) e Conjurar Monstro (Padrão, 4 PM).",
+      "fonte": "Dragão Brasil #200, p. 97."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "nome": "Dragão-de-Aço",
+      "fala": "*o som de engrenagem gigante se ajustando, e depois nada: ele não respira*",
+      "reporte": "Um drolem: golem feito à imagem dos filhos de Kallyadranoch, com uma crueldade de projeto: não tem asas. Um dragão que não voa, mas pensa. Foi construído num laboratório nas Montanhas Sanguinárias e só caiu diante do paladino Taskan Skylander. Mil e cinquenta pontos de vida e quatro garras. Se o grupo encontrar o laboratório, o problema não é o construto acordado: é o que ele aprendeu esperando.",
+      "descricao": "Construto Enorme, ND 17, Defesa 43 e 1.050 pontos de vida. Quatro garras +42 (4d8+15, 18). Drolem criado por um mago nas Montanhas Sanguinárias à imagem dos dragões, porém sem asas e com intelecto próprio; derrotado pelo paladino Taskan Skylander.",
+      "fonte": "Dragão Brasil #200, p. 119-120."
+    }
+  ]
+}

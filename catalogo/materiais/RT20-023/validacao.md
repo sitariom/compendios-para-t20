@@ -1,23 +1,26 @@
-# Validação — Fúlgor dos Deuses — Edição 23: Glória à Humanidade (RT20-023)
+# Validação — Fúlgor dos Deuses — Edição 23 (RT20-023)
 
-- **Status:** `VALIDADO`
+- **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `sha256:dc0b6f811ce539c869b40197e75c0461abd1757b61a3d21e520d4ebc50244993`
-- **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
-- **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
-- **Total de Artefatos:** 9
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
+- **Total de Artefatos:** 12
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `APROVADO`
 
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-023:fld23AcolitoPure` | Acólito da Pureza Divina | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld23CarvarelEnf` | Carvarel Enfraquecido | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld23CarvarelFul` | Carvarel Fullgori | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld23CultistaPur` | Cultista da Pureza Divina | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld23EspiaoPuris` | Espião Purista | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-023:fld23IdoloFullgo` | Ídolo Fullgori | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:rt20-023:fld23DiarioGlori` | Fúlgor dos Deuses — Edição 23: Glória à Humanidade | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-023:fld23MacroGloria` | Rastreador: Ídolo Fullgori & Gema da Purificação (Edição 23) | Macro | script | 0 | `VALIDADO` |
-| `rolltable:rt20-023:fld23TabIzmorraP` | Izmorra — Patrulhas & Ritos Puristas (Edição 23) | RollTable | doc | 0 | `VALIDADO` |
+| `actor:rt20-023:fld023AcolPurist` | Acólito da Pureza Divina | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023CarvEnfraq` | Carvarel Enfraquecido | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023CarvFullgo` | Carvarel fullgori | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023CultPurist` | Cultista da Pureza Divina | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023EspiPurist` | Espião Purista | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023GemaPurifi` | Gema da Purificação de Velmira (Desafio com Contagem Regressiva) | Actor | hazard | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023IdoloFullg` | Ídolo Fullgori | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-023:fld023RitualPuri` | Ritual Purista (Perigo Complexo ND 4) | Actor | hazard | 0 | `PUBLICADO` |
+| `journalentry:rt20-023:fld023DiarioGlor` | Fúlgor dos Deuses — Edição 23: Glória à Humanidade | JournalEntry | doc | 0 | `PUBLICADO` |
+| `macro:rt20-023:fld023MacroGlori` | Glória à Humanidade — Ritual, Gema e Ídolo (Edição 23) | Macro | script | 0 | `PUBLICADO` |
+| `rolltable:rt20-023:fld023TabCacaPur` | Encontros Aleatórios (1d6) — Caça aos Puristas (Edição 23) | RollTable | doc | 0 | `PUBLICADO` |
+| `rolltable:rt20-023:fld023TabJornada` | Encontros Aleatórios (1d6) — Jornada Suspeita (Edição 23) | RollTable | doc | 0 | `PUBLICADO` |

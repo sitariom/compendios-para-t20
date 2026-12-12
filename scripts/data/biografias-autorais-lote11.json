@@ -1,0 +1,46 @@
+{
+  "material": "DB-0209",
+  "nota": "Atores que a limpeza de cascas destravou em DB-0209 (p. 67, 73, 90 e 91). Falas e reportes autorais; a descrição repete a ficha impressa.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "nome": "Trog Encrenqueiro",
+      "fala": "Carne... carne que já sangrou é melhor.",
+      "reporte": "Trinta e cinco pontos de vida, Defesa 19, e um cheiro que resolve combate sozinho: o Mau Cheiro enjooa por 1d6 rodadas em alcance curto (Fortitude CD 14 evita, e quem passa fica imune por um dia). O detalhe cruel é o Gosto por Tripas: +2 de dano contra quem ele já feriu na cena. Ele não ataca para matar rápido, ataca para deixar todo mundo ferido. Aí o bônus aparece.",
+      "descricao": "Monstro (trog) Médio, ND 1, Defesa 19 e 35 pontos de vida. Duas garras +9 (1d6+3) e mordida +9 (1d6+3). Gosto por Tripas: +2 em rolagens de dano contra criaturas que ele já feriu na cena. Mau Cheiro (Padrão): gás fétido, enjoado por 1d6 rodadas (Fortitude CD 14 evita; quem passa fica imune por um dia). Visão no escuro, Furtividade +8.",
+      "fonte": "Dragão Brasil #209, p. 67."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "nome": "Bandido Ligeiro",
+      "fala": "Bolsos ou dentes. Escolhe rápido que eu tenho pressa.",
+      "reporte": "Nove pontos de vida: um golpe resolve. O problema nunca foi o bandido, foi a quantidade e a fuga: Furtividade +6 e um ataque à distância com funda que ele usa para abrir o combate de longe. Bando de ligeiros não trava luta, cerca e foge. Se você matar o líder, os outros somem; se não matar, eles voltam na próxima estrada.",
+      "descricao": "Humanoide (humano) Médio, ND ½, Defesa 15 e 9 pontos de vida. Clava +9 (1d6+5) e funda +9 (1d6+1). Equipamento: clava, funda e pedras. Furtividade +6.",
+      "fonte": "Dragão Brasil #209, p. 67."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "nome": "Mestre Luriel",
+      "fala": "Sente-se. Vou explicar exatamente onde você errou, e vou começar pelo começo.",
+      "reporte": "Elfo, noventa pontos de vida e a arma mais desagradável que já anotei: o Elfo Falante. Ele começa a falar e não para, e qualquer criatura inteligente em alcance médio fica PASMA por 1d4 rodadas (Vontade CD 25 evita; uma vez por cena por criatura). Não é dano, é tempo. Em combate, tempo é a única coisa que o grupo não pode comprar. Imune a efeitos mentais e medo, então não tente devolver na mesma moeda.",
+      "descricao": "Humanoide (elfo) Médio, ND 5, Defesa 21 e 90 pontos de vida. Bordão x2 +13 (1d6+9). Elfo Falante (Padrão): criaturas inteligentes em alcance médio ficam pasmas por 1d4 rodadas (Vontade CD 25 evita, uma vez por cena cada). Imunidade a efeitos mentais e medo; ignora terreno difícil natural; Percepção +20.",
+      "fonte": "Dragão Brasil #209, p. 73."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "nome": "Ferrugem",
+      "fala": "*o rangido de metal velho, e então o impacto de duas pancadas*",
+      "reporte": "Construto Grande, trezentos pontos de vida, Defesa 31 e RD 5. A armadilha está no nome: Ferrugem tem Fonte Elemental, então dano de eletricidade em vez de machucar CURA metade do valor. Se o grupo tem mago de raio, o mago é a pior escolha para esse combate. Parceiro guardião veterano, o que também quer dizer que alguém confia nele. Duas pancadas +25 resolvem a discussão.",
+      "descricao": "Construto Grande, ND 7, Defesa 31 e 300 pontos de vida. Duas pancadas +25 (2d10+18). Fonte Elemental: dano de eletricidade cura metade em vez de ferir. Imunidade a eletricidade, RD 5, visão no escuro. Parceiro guardião veterano.",
+      "fonte": "Dragão Brasil #209, p. 90."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "nome": "Dacilda",
+      "fala": "Anã, maga e sóbria. Três coisas que você não esperava juntas.",
+      "reporte": "Maga de 2º nível com 14 PM e uma qualidade que muda a conta: Arcano de Batalha soma a Inteligência (+3) no dano das magias. Seta Infalível vira 1d4+4 e a segunda seta recebe o mesmo bônus. Não é dano de dragão, é dano que nunca erra, e ela tem 50 pontos de vida para aguentar enquanto repete. Contra Dacilda, cobertura não vale nada.",
+      "descricao": "Humanoide (anã) Médio, ND 2, Defesa 17, 50 pontos de vida e 14 PM. Bastões +9 (1d6+6). Arcano de Batalha: soma Inteligência (+3) nas rolagens de dano com magias. Magias como maga de 2º nível (CD 18): Seta Infalível de Talude (Padrão, 1 PM: 2 setas, 1d4+1 de essência cada, uma com +3) e Visão Mística (Padrão, 1 PM).",
+      "fonte": "Dragão Brasil #209, p. 91."
+    }
+  ]
+}

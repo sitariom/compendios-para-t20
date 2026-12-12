@@ -1,0 +1,29 @@
+{
+  "_doc": "Vozes autorais do lote 4 (DB-0178). Fala e reporte de Grunk são autorais; o parágrafo descritivo usa só o que a ficha imprime.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "nome": "Tropa de Soldados Minotauros",
+      "fala": "Um de nós é pouco. Nós somos a parede que anda, e parede não recua porque você gritou.",
+      "reporte": "Eles não correram para o combate, avançaram em passo de marcha, ombro a ombro. Quando o primeiro errou o golpe, o segundo acertou em dobro. Anotei: contra tropa de minotauros, errar a defesa é pior que errar o ataque.",
+      "descricao": "Minotauro Grande, ND 2, Defesa 16 e 40 pontos de vida. Ataque corpo a corpo espada curta +16 (2d6+6, 19) e chifres +16 (2d6+6). Ataque em Bando: se um ataque da tropa exceder a Defesa do inimigo por 10 ou mais, causa o dobro do dano; mesmo errando, ainda causa dano.",
+      "fonte": "Dragão Brasil #178, p. 31."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "nome": "Soldado Minotauro",
+      "fala": "Eu subo a montanha se me mandarem. Só não me peça para olhar para baixo no caminho.",
+      "reporte": "O soldado marchava com a espada curta na mão e os chifres baixos, e parou de avançar quando o caminho estreitou sobre o desfiladeiro. Não é covardia: é altura. Anotei a fraqueza antes de qualquer golpe.",
+      "descricao": "Minotauro Médio, ND 1/3, Defesa 16 e 8 pontos de vida. Ataque corpo a corpo espada curta +6 (1d6+3, 19) e chifres +6 (1d6+3). Medo de Altura: adjacente a uma queda de 3m ou mais, o soldado fica abalado.",
+      "fonte": "Dragão Brasil #178, p. 31."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "nome": "Arqueiro Élfico",
+      "fala": "Você já perdeu. Só ainda não ouviu a flecha, porque ela sai antes do som que você espera.",
+      "reporte": "Não vi o arqueiro na primeira flecha, nem na segunda. Só na terceira, quando o clarão da penumbra revelou a silhueta entre duas pedras. Anotei a distância: se ele está longe, ele quer estar.",
+      "descricao": "Elfo Médio, ND 1/4, Defesa 15 e 6 pontos de vida; visão na penumbra. Ataque à distância arco longo +5 (1d8+1, x3, alcance médio).",
+      "fonte": "Dragão Brasil #178, p. 31."
+    }
+  ]
+}

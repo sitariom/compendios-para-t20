@@ -1,0 +1,462 @@
+{
+ "resumo": {
+  "gerado_em": "2026-12-07T05:27:18.437Z",
+  "fichas_extraidas": 363,
+  "fichas_unicas": 362,
+  "fichas_completas": 182,
+  "casaram_com_legado": 175,
+  "pv_ok": 171,
+  "defesa_ok": 164,
+  "nd_ok": 160,
+  "tudo_ok": 149,
+  "divergencias": 26
+ },
+ "divergencias": [
+  {
+   "pagina": 35,
+   "nome": "Orc Rei",
+   "pdf": {
+    "pv": 210,
+    "defesa": 25,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 210,
+    "defesa": 25,
+    "nd": "5"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 40,
+   "nome": "Trog Combatente",
+   "pdf": {
+    "pv": 11,
+    "defesa": 16,
+    "nd": "2"
+   },
+   "legado": {
+    "pv": 11,
+    "defesa": 16,
+    "nd": "1"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 45,
+   "nome": "Jagunço",
+   "pdf": {
+    "pv": 21,
+    "defesa": 18,
+    "nd": "2"
+   },
+   "legado": {
+    "pv": 21,
+    "defesa": 15,
+    "nd": "2"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 100,
+   "nome": "Pamgra",
+   "pdf": {
+    "pv": 280,
+    "defesa": 31,
+    "nd": "11"
+   },
+   "legado": {
+    "pv": 280,
+    "defesa": 31,
+    "nd": "7"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 118,
+   "nome": "Gnoll Filibusteiro",
+   "pdf": {
+    "pv": 60,
+    "defesa": 19,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 60,
+    "defesa": 19,
+    "nd": "2"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 129,
+   "nome": "Golem de Bronze",
+   "pdf": {
+    "pv": 350,
+    "defesa": 34,
+    "nd": "7"
+   },
+   "legado": {
+    "pv": 350,
+    "defesa": 34,
+    "nd": "9"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 130,
+   "nome": "Golem de Espelhos",
+   "pdf": {
+    "pv": 350,
+    "defesa": 32,
+    "nd": "9"
+   },
+   "legado": {
+    "pv": 310,
+    "defesa": 32,
+    "nd": "8"
+   },
+   "diverge": [
+    "PV",
+    "ND"
+   ]
+  },
+  {
+   "pagina": 164,
+   "nome": "Oni",
+   "pdf": {
+    "pv": 200,
+    "defesa": 24,
+    "nd": "4"
+   },
+   "legado": {
+    "pv": 200,
+    "defesa": 24,
+    "nd": "5"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 175,
+   "nome": "Legionário",
+   "pdf": {
+    "pv": 12,
+    "defesa": 19,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 35,
+    "defesa": 19,
+    "nd": "2"
+   },
+   "diverge": [
+    "PV",
+    "ND"
+   ]
+  },
+  {
+   "pagina": 181,
+   "nome": "Cão de Kally",
+   "pdf": {
+    "pv": 21,
+    "defesa": 18,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 21,
+    "defesa": 18,
+    "nd": "2"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 201,
+   "nome": "Cocatriz",
+   "pdf": {
+    "pv": 98,
+    "defesa": 22,
+    "nd": "3"
+   },
+   "legado": {
+    "pv": 98,
+    "defesa": 17,
+    "nd": "3"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 202,
+   "nome": "Cocatriz-Real",
+   "pdf": {
+    "pv": 250,
+    "defesa": 32,
+    "nd": "7"
+   },
+   "legado": {
+    "pv": 250,
+    "defesa": 25,
+    "nd": "7"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 202,
+   "nome": "Harpia saqueadora",
+   "pdf": {
+    "pv": 32,
+    "defesa": 18,
+    "nd": "4"
+   },
+   "legado": {
+    "pv": 32,
+    "defesa": 14,
+    "nd": "4"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 205,
+   "nome": "Mantor",
+   "pdf": {
+    "pv": 200,
+    "defesa": 24,
+    "nd": "5"
+   },
+   "legado": {
+    "pv": 200,
+    "defesa": 19,
+    "nd": "5"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 209,
+   "nome": "tigre-de-Hyninn",
+   "pdf": {
+    "pv": 165,
+    "defesa": 25,
+    "nd": "11"
+   },
+   "legado": {
+    "pv": 165,
+    "defesa": 25,
+    "nd": "5"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 231,
+   "nome": "Carniçal",
+   "pdf": {
+    "pv": 33,
+    "defesa": 15,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 17,
+    "defesa": 17,
+    "nd": "2"
+   },
+   "diverge": [
+    "PV",
+    "Defesa",
+    "ND"
+   ]
+  },
+  {
+   "pagina": 236,
+   "nome": "Garra-Zumbi",
+   "pdf": {
+    "pv": 5,
+    "defesa": 10,
+    "nd": "5"
+   },
+   "legado": {
+    "pv": 5,
+    "defesa": 10,
+    "nd": "1/4"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 236,
+   "nome": "Garra-Zumbi Gigante",
+   "pdf": {
+    "pv": 200,
+    "defesa": 25,
+    "nd": "1/4"
+   },
+   "legado": {
+    "pv": 200,
+    "defesa": 25,
+    "nd": "5"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 248,
+   "nome": "Galhada Macho",
+   "pdf": {
+    "pv": 17,
+    "defesa": 19,
+    "nd": "3"
+   },
+   "legado": {
+    "pv": 17,
+    "defesa": 19,
+    "nd": "2"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 259,
+   "nome": "Homem-Piranha",
+   "pdf": {
+    "pv": 68,
+    "defesa": 17,
+    "nd": "2"
+   },
+   "legado": {
+    "pv": 68,
+    "defesa": 15,
+    "nd": "2"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 268,
+   "nome": "Pteros Ceifador",
+   "pdf": {
+    "pv": 21,
+    "defesa": 16,
+    "nd": "2"
+   },
+   "legado": {
+    "pv": 21,
+    "defesa": 13,
+    "nd": "2"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 271,
+   "nome": "Voracis Caçadora",
+   "pdf": {
+    "pv": 64,
+    "defesa": 30,
+    "nd": "8"
+   },
+   "legado": {
+    "pv": 64,
+    "defesa": 23,
+    "nd": "8"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 272,
+   "nome": "Voracis Rainha",
+   "pdf": {
+    "pv": 530,
+    "defesa": 41,
+    "nd": "11"
+   },
+   "legado": {
+    "pv": 530,
+    "defesa": 34,
+    "nd": "11"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  },
+  {
+   "pagina": 311,
+   "nome": "Razza’Kham",
+   "pdf": {
+    "pv": 1,
+    "defesa": 54,
+    "nd": "17"
+   },
+   "legado": {
+    "pv": 1010,
+    "defesa": 54,
+    "nd": "17"
+   },
+   "diverge": [
+    "PV"
+   ]
+  },
+  {
+   "pagina": 325,
+   "nome": "Mega-Selako",
+   "pdf": {
+    "pv": 630,
+    "defesa": 38,
+    "nd": "6"
+   },
+   "legado": {
+    "pv": 630,
+    "defesa": 38,
+    "nd": "12"
+   },
+   "diverge": [
+    "ND"
+   ]
+  },
+  {
+   "pagina": 350,
+   "nome": "Carcaju",
+   "pdf": {
+    "pv": 26,
+    "defesa": 15,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 26,
+    "defesa": 13,
+    "nd": "1"
+   },
+   "diverge": [
+    "Defesa"
+   ]
+  }
+ ]
+}

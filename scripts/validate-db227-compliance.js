@@ -1,4 +1,5 @@
 const { ClassicLevel } = require('classic-level');
+const { abrirDoMaterial } = require('./lib/packs');
 
 async function validateCompliance() {
   console.log('================================================================');
@@ -8,7 +9,7 @@ async function validateCompliance() {
   let passed = true;
 
   // 1. Validar Ameaças
-  const dbActors = new ClassicLevel('packs/Ameacas_T20', { valueEncoding: 'json' });
+  const dbActors = await abrirDoMaterial('DB-0227', 'Actor');
   const threatIds = [
     { id: '6jcy63pS6TLhCoHm', name: 'Lynel', nd: '12', cd: 33, pv: 600, def: 43 },
     { id: 'KnUyjOaSBfGcl48v', name: 'Oxxdon', nd: '2', cd: 16, pv: 72, def: 20 },
@@ -17,7 +18,7 @@ async function validateCompliance() {
     { id: 'po00j60czLdn1eu5', name: 'Inumano', nd: '6', cd: 22, pv: 48, def: 26 }
   ];
 
-  console.log('\n--- 1. Ameaças (Ameacas_T20) ---');
+  console.log('\n--- 1. Ameaças (db-0227-ameacas) ---');
   for (const t of threatIds) {
     try {
       const actor = await dbActors.get(`!actors!${t.id}`);
@@ -27,7 +28,6 @@ async function validateCompliance() {
         continue;
       }
 
-      // Validar atributos e cálculo
       const sys = actor.system;
       const attr = sys.attributes;
       const pericias = sys.pericias;
@@ -45,12 +45,10 @@ async function validateCompliance() {
         passed = false;
       }
 
-      // Validar 34 perícias
       const pCount = Object.keys(pericias || {}).length;
       if (pCount !== 34) { console.error(`❌ Perícias incompletas: ${pCount} !== 34`); passed = false; }
       if (!pericias.inic.treinado || !pericias.perc.treinado) { console.error(`❌ Inic ou Perc não treinadas em ${t.name}`); passed = false; }
 
-      // Validar traços (resistencias, ic, idiomas)
       const tracos = sys.tracos;
       if (!tracos) {
         console.error(`❌ sys.tracos ausente em ${t.name}!`);
@@ -70,14 +68,12 @@ async function validateCompliance() {
         }
       }
 
-      // Validar biografia (formato canônico de 2 citações + lore descritivo)
       const bio = sys.detalhes?.biography?.value || '';
       if (!bio.includes('blockquote') || !bio.includes('Grunk Ferroforja')) {
         console.error(`❌ Biografia fora do padrão de citações duplas em ${t.name}`);
         passed = false;
       }
 
-      // Validar itens embutidos e rolagens
       if (!actor.items || actor.items.length === 0) {
         console.error(`❌ ${t.name} não possui itens embutidos!`);
         passed = false;
@@ -91,7 +87,6 @@ async function validateCompliance() {
           passed = false;
           continue;
         }
-
         if (item.type === 'arma') {
           if (!item.system.rolls || item.system.rolls.length === 0) {
             console.error(`❌ Arma ${item.name} em ${t.name} não tem rolagens (rolls vazio)!`);
@@ -109,29 +104,25 @@ async function validateCompliance() {
     }
   }
 
-  // Verificar se o Oxxdon duplicado sumiu de verdade
-  try {
-    const dup = await dbActors.get('!actors!LN8RlwsnDhqnpdLg');
-    if (dup !== undefined) {
-      console.error('❌ Oxxdon duplicado LN8RlwsnDhqnpdLg ainda existe no banco!');
-      passed = false;
-    } else {
-      console.log('✅ Oxxdon duplicado incorreto confirmado como removido.');
-    }
-  } catch {
+  const dup = await dbActors.get('!actors!LN8RlwsnDhqnpdLg').catch(() => undefined);
+  if (dup !== undefined) {
+    console.error('❌ Oxxdon duplicado LN8RlwsnDhqnpdLg ainda existe no banco!');
+    passed = false;
+  } else {
     console.log('✅ Oxxdon duplicado incorreto confirmado como removido.');
   }
 
   await dbActors.close();
 
-  // 2. Validar Poderes em Itens_T20
-  console.log('\n--- 2. Poderes de Combate (Itens_T20) ---');
-  const dbItems = new ClassicLevel('packs/Itens_T20', { valueEncoding: 'json' });
+  // 2. Validar Poderes em db-0227-poderes
+  console.log('\n--- 2. Poderes de Combate (db-0227-poderes) ---');
+  const dbItems = await abrirDoMaterial('DB-0227', 'Item');
   let powersCount = 0;
   let powersWithEffects = 0;
   let powersWithRolls = 0;
 
-  for await (const [, val] of dbItems.iterator()) {
+  for await (const [key, val] of dbItems.iterator()) {
+    if (!key.startsWith('!items!') || key.includes('.')) continue;
     if (val.system?.source?.includes('DB #227') || val.system?.source?.includes('Caverna do Saber: Poderes')) {
       powersCount++;
       const sys = val.system;
@@ -165,8 +156,12 @@ async function validateCompliance() {
     console.log('   100% em conformidade com as regras de T20, macros e schemas!');
   } else {
     console.log('❌ FALHA: Foram encontrados erros de conformidade.');
+    process.exit(1);
   }
   console.log('================================================================');
 }
 
-validateCompliance().catch(console.error);
+validateCompliance().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

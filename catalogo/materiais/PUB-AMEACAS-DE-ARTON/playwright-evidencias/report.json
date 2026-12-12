@@ -1,0 +1,453 @@
+{
+  "material_id": "PUB-AMEACAS-DE-ARTON",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.29",
+    "packsCount": 353,
+    "packFoldersCount": 148
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-08T04:32:46.579Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 3,
+      "RollTable:doc": 3
+    },
+    "total_amostras": 6,
+    "aprovadas": 6,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-ameacas-de-arton:1iHeHDEkAqYbt45K",
+      "nome": "ND 10 — Ameaças de Arton, p. 353–362",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_1iHeHDEkAqYbt45K.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 353",
+          "chars": 3157,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 354",
+          "chars": 3037,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 355",
+          "chars": 4436,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 356",
+          "chars": 3217,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 357",
+          "chars": 1245,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 358",
+          "chars": 1852,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 359",
+          "chars": 3133,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 360",
+          "chars": 4363,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 361",
+          "chars": 5784,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 362",
+          "chars": 4376,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-ameacas-de-arton:1Q845v27DOy26NTm",
+      "nome": "POVOS-TROVÃO — Ameaças de Arton, p. 263–272",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_1Q845v27DOy26NTm.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 263",
+          "chars": 3383,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 264",
+          "chars": 3341,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 265",
+          "chars": 3137,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 266",
+          "chars": 4235,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 267",
+          "chars": 2535,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 268",
+          "chars": 3581,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 269",
+          "chars": 4180,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 270",
+          "chars": 2669,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 271",
+          "chars": 4975,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 272",
+          "chars": 2858,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-ameacas-de-arton:1ybuHhj973Dp9sgl",
+      "nome": "ND 17 — Ameaças de Arton, p. 283–292",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\JournalEntry_1ybuHhj973Dp9sgl.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 283",
+          "chars": 4224,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 284",
+          "chars": 2685,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 285",
+          "chars": 1593,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 286",
+          "chars": 4336,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 287",
+          "chars": 3090,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 288",
+          "chars": 2840,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 289",
+          "chars": 2141,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 290",
+          "chars": 2670,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 291",
+          "chars": 3400,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 292",
+          "chars": 2152,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-ameacas-de-arton:3uMFgEIGP9ZwIjDN",
+      "nome": "Tabela — Ameaças de Arton, p. 64 (Ameaças de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\RollTable_3uMFgEIGP9ZwIjDN.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 64. Role 1d6. 1d6 1d6 5 5 5 Pesadelos Reais. Cada criatura Pesadelos Reais. Cada criatura na área deve fazer um teste de Vontade (CD 52). Se falhar, enxerga seu maior pesadelo e fica apavorada. Enquanto estiver sob essa condição, a vítima deve fazer um novo teste de Vontade no início de cada um de seus turnos. Se falhar, sofre 6d8 pontos de dan",
+          "resultado": [
+            "Pesadelos Reais. Cada criatura"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-ameacas-de-arton:gH8j4hgStfjGKqf3",
+      "nome": "Tabela — Ameaças de Arton, p. 84 (Ameaças de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\RollTable_gH8j4hgStfjGKqf3.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 4,
+        "sorteados": 4,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 84. Role 1d4. 1d4 1d4 4 4 4 Gera um efeito semelhante ao d Gera um efeito semelhante ao da magia Névoa, centrada no alvo, com o aprimoramento de cheiro horrível (Fort CD 18 evita). Grand Finale (Reação) Quando o goblin-bomba chegar a 0 PV, role 1d6: um resultado 1 ou 2 significa que todas as granadas explodem; o goblin e seu equipamento são des",
+          "resultado": [
+            "Gera um efeito semelhante ao d"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-ameacas-de-arton:gJP2S73yerYaiq7g",
+      "nome": "Tabela — Ameaças de Arton, p. 342 (Ameaças de Arton)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-AMEACAS-DE-ARTON\\playwright-evidencias\\RollTable_gJP2S73yerYaiq7g.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Ameaças de Arton , p. 342. Role 1d6. 1d6 1d6 5 5 5 Pólipos (Movimento). Uma vez p Pólipos (Movimento). Uma vez por cena, o defeituoso expele uma nuvem de pólipos venenosos. Criaturas em um raio de 9m ao redor dele perdem 4d12 PV e ficam enjoadas por veneno por 1 rodada (Fort CD 22 reduz a perda de vida à metade e evita a condição). Cada enxerto adicional permite usa",
+          "resultado": [
+            "Pólipos (Movimento). Uma vez p"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

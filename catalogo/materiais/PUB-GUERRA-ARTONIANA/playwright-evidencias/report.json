@@ -1,0 +1,357 @@
+{
+  "material_id": "PUB-GUERRA-ARTONIANA",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.29",
+    "packsCount": 353,
+    "packFoldersCount": 148
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-08T04:33:57.841Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc",
+      "RollTable:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 3,
+      "RollTable:doc": 1
+    },
+    "total_amostras": 4,
+    "aprovadas": 4,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:pub-guerra-artoniana:1lWMry1G0Je6BSZN",
+      "nome": "Guerra Artoniana — p. 68–77",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_1lWMry1G0Je6BSZN.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 68",
+          "chars": 4556,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 69",
+          "chars": 1864,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 70",
+          "chars": 4394,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 71",
+          "chars": 4043,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 72",
+          "chars": 3646,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 73",
+          "chars": 4649,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 74",
+          "chars": 4353,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 75",
+          "chars": 2681,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 76",
+          "chars": 549,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 77",
+          "chars": 4185,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-guerra-artoniana:3HRquUkjELedffB2",
+      "nome": "A TRINCA — Guerra Artoniana, p. 130–139",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_3HRquUkjELedffB2.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 130",
+          "chars": 1800,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 131",
+          "chars": 4161,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 132",
+          "chars": 2202,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 133",
+          "chars": 4370,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 134",
+          "chars": 4524,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 135",
+          "chars": 2863,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 136",
+          "chars": 3319,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 137",
+          "chars": 4835,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 138",
+          "chars": 4149,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 139",
+          "chars": 3954,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:pub-guerra-artoniana:7D4X000O0BkRY2iI",
+      "nome": "O FALSO CLÃ DA LÓTUS — Guerra Artoniana, p. 88–97",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\JournalEntry_7D4X000O0BkRY2iI.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 88",
+          "chars": 2810,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 89",
+          "chars": 1676,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 90",
+          "chars": 3764,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 91",
+          "chars": 4494,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 92",
+          "chars": 2651,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 93",
+          "chars": 3525,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 94",
+          "chars": 516,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 95",
+          "chars": 4381,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 96",
+          "chars": 4687,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 97",
+          "chars": 4520,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "rolltable:pub-guerra-artoniana:LaGBGJ6JBcdK99T7",
+      "nome": "Tabela — Guerra Artoniana, p. 358 (Guerra Artoniana)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\PUB-GUERRA-ARTONIANA\\playwright-evidencias\\RollTable_LaGBGJ6JBcdK99T7.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 13,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": {
+        "total": 6,
+        "sorteados": 6,
+        "naoSorteados": [],
+        "copia": true,
+        "erros": [],
+        "chat": {
+          "criado": true,
+          "cartao": true,
+          "texto": "Tabela de rolagem transcrita de Guerra Artoniana , p. 358. Role 1d6. 1d6 1d6 4 4 4 Um animal fofinho se materiali Um animal fofinho se materializa em pleno ar e abraça o avatar, que recupera 100 PV e cura uma condição.",
+          "resultado": [
+            "Um animal fofinho se materiali"
+          ]
+        }
+      },
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

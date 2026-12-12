@@ -1,0 +1,212 @@
+{
+  "material_id": "DB-0169",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:36:33.279Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0169:xjSFuMktMt3jLh41",
+      "nome": "Dragão Brasil #169 — p. 32–39",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0169\\playwright-evidencias\\JournalEntry_xjSFuMktMt3jLh41.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 32",
+          "chars": 6619,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 33",
+          "chars": 4353,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 34",
+          "chars": 336,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 6730,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 36",
+          "chars": 7193,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 37",
+          "chars": 4930,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 38",
+          "chars": 6242,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 39",
+          "chars": 6333,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0169:y0rhunjnxCHlmCtv",
+      "nome": "Dragão Brasil #169 — p. 22–31",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0169\\playwright-evidencias\\JournalEntry_y0rhunjnxCHlmCtv.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 22",
+          "chars": 2992,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 23",
+          "chars": 2975,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 3127,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 3139,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 3411,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 3305,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 3170,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 2854,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 6382,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 6773,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

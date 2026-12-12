@@ -1,41 +1,25 @@
 # Validação — Duelo de Dragões — Edição 5 (RT20-005)
 
-- **Status:** `VALIDADO`
+- **Status:** `PUBLICADO`
 - **Origem:** `CRIADO_AGENTE`
-- **Hash Fonte:** `sha256:579cfc277784acf24d71a32698ab8a9ccb6ba5a962774a902f2fa45d5664a316`
-- **Tormenta20 v14:** `1.6.7` (C:/Users/simoe/OneDrive/Documentos/t20/Tormenta20)
-- **Tormenta20 v13:** `1.5.015` (C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master)
-- **Total de Artefatos:** 27
+- **Hash Fonte:** `N/A`
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
+- **Total de Artefatos:** 11
 - **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `APROVADO`
 
 ## Artefatos
 | ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
 |---|---|---|---|---:|---|
-| `actor:rt20-005:dd05Act000000001` | arcano de guerra adepto | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-005:dd05Act000000002` | mineiros bêbados | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-005:dd05Act000000003` | corcel de comando | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-005:dd05Act000000004` | dame Lia | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-005:dd05Act000000005` | ogra escravizada | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-005:dd05Act000000006` | recruta purista | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-005:dd05Act000000007` | sargento-mor purista | Actor | npc | 0 | `VALIDADO` |
-| `actor:rt20-005:dd05Act000000008` | soldado purista | Actor | npc | 0 | `VALIDADO` |
-| `journalentry:rt20-005:dd05Jrn000000001` | Duelo de Dragões — Edição 5 | JournalEntry | doc | 0 | `VALIDADO` |
-| `macro:rt20-005:dd05Mac000000001` | Rastreador: Duelo de Dragões — Edição 5 | Macro | script | 0 | `VALIDADO` |
-| `rolltable:rt20-005:dd05Tbl000000001` | Duelo de Dragões — Encontros (Edição 5) | RollTable | doc | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000001` | Adaga | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000002` | Machado anão | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000003` | Mangual certeiro | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000004` | Tacape aumentado | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000005` | Alabarda | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000006` | Besta leve | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000007` | Besta pesada | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000008` | Espada bastarda aumentada certeira | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwa0500000000009` | Espada bastar - da | Item | arma | 0 | `VALIDADO` |
-| `item:rt20-005:dwe0500000000001` | Armadura completa | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-005:dwe0500000000002` | Tomo de guerra | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-005:dwe0500000000003` | Escudo pesado | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-005:dwe0500000000004` | Meia arma - dura | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-005:dwe0500000000005` | Cota de malha | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-005:dwe0500000000006` | Virotes | Item | equipamento | 0 | `VALIDADO` |
-| `item:rt20-005:dwe0500000000007` | Meia armadura | Item | equipamento | 0 | `VALIDADO` |
+| `actor:rt20-005:3tBgWEzO9G8BojKG` | Dame Lia | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-005:HDHdQSzXQ98VVdTU` | Ogra Escravizada | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-005:OERHZ75JVrGwhYg1` | Arcano de Guerra Adepto | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-005:RGErGt5t1cZ3GfXh` | Soldado Purista | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-005:TUanFH4JhrvdZohC` | Recruta Purista | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-005:n535KhyyXbEKRSdb` | Bando de Mineiros Bêbados | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-005:pkt8xGMx8NPZKJfN` | Corcel de Comando | Actor | npc | 0 | `PUBLICADO` |
+| `actor:rt20-005:qrzPQ1w4SzT4f1vJ` | Sargento-Mor Purista | Actor | npc | 0 | `PUBLICADO` |
+| `journalentry:rt20-005:Nsstur4BtIIORPmO` | Duelo de Dragões — Edição 5 — p. 3–12 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:rt20-005:nwHxIn5T74JS9PcI` | Duelo de Dragões — Edição 5 — p. 13–22 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:rt20-005:pZZ4AWsWYE4bGAda` | Duelo de Dragões — Edição 5 — p. 23–25 | JournalEntry | doc | 0 | `PUBLICADO` |

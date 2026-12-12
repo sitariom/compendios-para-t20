@@ -1,0 +1,805 @@
+{
+  "material_id": "RT20-011",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.24",
+    "packsCount": 316,
+    "packFoldersCount": 135
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-08T00:27:05.804Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/claw.svg"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/claw.svg"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 3,
+    "atores_aprovados": 3,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:npc",
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "Actor:npc": 3,
+      "JournalEntry:doc": 3
+    },
+    "total_amostras": 6,
+    "aprovadas": 6,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "actor:rt20-011:0oQzDFeiEh5fMQpY",
+      "nome": "Trishantyr",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\Actor_0oQzDFeiEh5fMQpY.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O preço da liberdade é o sangue dos inimigos. Melhor morrer de pé… do que viver de joelhos.\"— Trishantyr",
+          "corpo": "\"O preço da liberdade é o sangue dos inimigos. Melhor morrer de pé… do que viver de joelhos.\"",
+          "autor": "— Trishantyr"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"A fumaça cobriu a rua num piscar de olhos. Eu mal podia ver minha própria mão! E de repente, de dentro da bruma, surgiram duas lâminas como presas de uma serpente, silenciosas e letais. O Dragão-Rei que se cuide... há veneno correndo solto nas sombras do próprio reino.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"A fumaça cobriu a rua num piscar de olhos. Eu mal podia ver minha própria mão! E de repente, de dentro da bruma, surgiram duas lâminas como presas de uma serpente, silenciosas e letais. O Dragão-Rei que se cuide... há veneno correndo solto nas sombras do próprio reino.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\Actor_0oQzDFeiEh5fMQpY_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 649,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.ofic.bonus",
+          "pericias.ofic.label",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 86,
+        "ignorados": 0,
+        "na_tela": 86,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:rt20-011:3iihWA3IdAPkD0pY",
+      "nome": "Rebelde da Bruma",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\Actor_3iihWA3IdAPkD0pY.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"A tirania termina hoje, mesmo que custe meu sangue!\"— Rebelde da Bruma",
+          "corpo": "\"A tirania termina hoje, mesmo que custe meu sangue!\"",
+          "autor": "— Rebelde da Bruma"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Eu vi um desses sujeitos de capuz no beco. Pensei que era só um batedor de carteiras, até ele piscar, jogar uma bolota no chão e a rua inteira sumir numa fumaça fedida. Quando a névoa baixou, o guarda tava no chão com dois furos de virote! Anota aí: nunca confie no que está escondido na neblina de Sckharshantallas.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Eu vi um desses sujeitos de capuz no beco. Pensei que era só um batedor de carteiras, até ele piscar, jogar uma bolota no chão e a rua inteira sumir numa fumaça fedida. Quando a névoa baixou, o guarda tava no chão com dois furos de virote! Anota aí: nunca confie no que está escondido na neblina de Sckharshantallas.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\Actor_3iihWA3IdAPkD0pY_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 383,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.inic.bonus",
+          "pericias.fort.bonus",
+          "pericias.refl.bonus",
+          "pericias.vont.bonus",
+          "pericias.perc.bonus",
+          "pericias.acro.bonus",
+          "pericias.enga.bonus",
+          "pericias.furt.bonus",
+          "pericias.luta.bonus",
+          "pericias.pont.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 48,
+        "ignorados": 0,
+        "na_tela": 48,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:rt20-011:A1TPF2wxQrRLin5V",
+      "nome": "Ginete de Serpe",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\Actor_A1TPF2wxQrRLin5V.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": true,
+        "falhas": [],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O céu de Sckharshantallas pertence ao Dragão-Rei, e nós somos suas garras voadoras!\"— Ginete de Serpe",
+          "corpo": "\"O céu de Sckharshantallas pertence ao Dragão-Rei, e nós somos suas garras voadoras!\"",
+          "autor": "— Ginete de Serpe"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Eu estava espremido num beco quando olhei pra cima. Não era um bando de pássaros... era uma nuvem de escamas, dentes e chicotes! E os caras montados naquelas feras pareciam gostar de ver as coisas queimarem!\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Eu estava espremido num beco quando olhei pra cima. Não era um bando de pássaros... era uma nuvem de escamas, dentes e chicotes! E os caras montados naquelas feras pareciam gostar de ver as coisas queimarem!\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\Actor_A1TPF2wxQrRLin5V_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 355,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "attributes.sentidos.custom",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.inic.bonus",
+          "pericias.fort.bonus",
+          "pericias.refl.bonus",
+          "pericias.vont.bonus",
+          "pericias.perc.bonus",
+          "pericias.cava.bonus",
+          "pericias.inti.bonus",
+          "pericias.luta.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 44,
+        "ignorados": 0,
+        "na_tela": 44,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-011:bKGd0gEL1rFKPTFd",
+      "nome": "Duelo de Dragões — Edição 11 — p. 23–31",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\JournalEntry_bKGd0gEL1rFKPTFd.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 23",
+          "chars": 5341,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 5093,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 5379,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 3716,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 27",
+          "chars": 3883,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 28",
+          "chars": 4362,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 29",
+          "chars": 7252,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 30",
+          "chars": 7192,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 31",
+          "chars": 6736,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-011:Hc2X3nuY5oZHzvpY",
+      "nome": "Duelo de Dragões — Edição 11 — p. 13–22",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\JournalEntry_Hc2X3nuY5oZHzvpY.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 13",
+          "chars": 3274,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 4382,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 3880,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 4068,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 3592,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 18",
+          "chars": 4455,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 19",
+          "chars": 4161,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 20",
+          "chars": 4532,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 3000,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 4486,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:rt20-011:OVOslPDiSy6IEDId",
+      "nome": "Duelo de Dragões — Edição 11 — p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-011\\playwright-evidencias\\JournalEntry_OVOslPDiSy6IEDId.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 3",
+          "chars": 4208,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 4",
+          "chars": 2960,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 5",
+          "chars": 2406,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 6",
+          "chars": 4492,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 7",
+          "chars": 4264,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 8",
+          "chars": 4557,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 9",
+          "chars": 4456,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 4455,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 4483,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 4063,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

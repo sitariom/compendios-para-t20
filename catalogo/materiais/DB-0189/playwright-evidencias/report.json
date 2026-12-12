@@ -1,0 +1,187 @@
+{
+  "material_id": "DB-0189",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:42:02.755Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0189:XPFxXjLQEDusaG01",
+      "nome": "Dragão Brasil #189 — p. 93–95",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0189\\playwright-evidencias\\JournalEntry_XPFxXjLQEDusaG01.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 93",
+          "chars": 3041,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 94",
+          "chars": 4332,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 95",
+          "chars": 2260,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0189:ZlS7OwsAJgIoogei",
+      "nome": "NÃO É O FIM — Dragão Brasil #189, p. 83–92",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0189\\playwright-evidencias\\JournalEntry_ZlS7OwsAJgIoogei.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 83",
+          "chars": 4185,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 84",
+          "chars": 1873,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 85",
+          "chars": 3833,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 86",
+          "chars": 2186,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 87",
+          "chars": 1976,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 88",
+          "chars": 4135,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 89",
+          "chars": 2165,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 90",
+          "chars": 2860,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 91",
+          "chars": 1994,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 92",
+          "chars": 4205,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

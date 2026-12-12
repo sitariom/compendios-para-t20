@@ -1,0 +1,69 @@
+{
+ "resumo": {
+  "pdf": "C:/Users/simoe/OneDrive/Documentos/t20/T20/T20_valido/Tormenta_20_JdA_compativel_Bestiario_do_folclore_brasileiro.pdf",
+  "fichas": 6,
+  "completas": 1,
+  "incompletas": 5,
+  "paginas_com_ficha": 6
+ },
+ "fichas": [
+  {
+   "pagina": 9,
+   "nome": "Abati Caçador",
+   "tipo_linha": "Humanoide (abati) Médio (lacaio)",
+   "nd": "ND 1/2",
+   "texto": "Defesa 15, For +3, Ref +5, Von +0, imune a condição cego\nPontos de Vida 9\nDeslocamento 6m (4q), natação 12m (8q)\nCorpo a Corpo Garras +7 (2d6+2 corte) ou lança +7 \n(2d6+2 perfuração).\nAtaque à Distância Lança +6 (2d6+2).\nAnfíbio Pode respirar debaixo d’água.\nEscorregadio O abati recebe +5 para resistir a todos \nos testes de manobra.\nSonar O abati caçador pode se orientar na água ao \nemitir ondas sonoras e é capaz de encontrar o cami-\nnho mesmo nos locais mais escuros e turvos. Como \nresultado, o abati caçador é imune à condição cego \ne ganha bônus de +2 em Percepção (já calculado). \nMagias, efeitos mágicos ou condições que negam o \nsom não afetam esta característica.\nFor 2, Des 3, Con 2, Int 1, Sab 0, Car 0\nAbati Caçador \n (ND 1/2)",
+   "faltando": []
+  },
+  {
+   "pagina": 10,
+   "nome": "Abati Sacerdotisa",
+   "tipo_linha": "Humanoide (abati) Médio (lacaio)",
+   "nd": "ND 1",
+   "texto": "Defesa 15, For +3, Ref +5, Von +10, imune à condição cego\nPontos de Vida 9\nDeslocamento 6m (4q), natação 12m (8q)\nCorpo a Corpo Garras x2 +11 (1d6+5 corte).\nAnfíbio Pode respirar debaixo d’água.\nArrasto (Padrão) A abati sacerdotisa emite uma \nonda de força de arrasto que varre tudo a partir \ndela. Cada criatura em um cubo de 4,5 metros \noriginado a partir da abati sacerdotisa sofre 4d8 \npontos de dano de impacto e é empurrada 3 me-\ntros para longe da abati sacerdotisa (Fortitude \nCD 15 reduz o dano e movimento pela meta-\nde). Além disso, objetos soltos que estejam \ncompletamente dentro da área de efeito são \nautomaticamente empurrados.\nCrista Cromática (Padrão) Uma vez por cena, \nabati sacerdotisa emite uma variedade de lu-\nzes ofuscantes e coloridas a partir de sua crista. \nCriaturas em um cone de 4,5 metros com origem \nna abati sacerdotisa ficam cegas por 1d4 \nrodadas (Fortitude CD 15 nega).\nAbati Sacerdotisa \n(ND 1)",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 11,
+   "nome": "Abati Sentinela",
+   "tipo_linha": "Humanoide (abati) Médio (lacaio)",
+   "nd": "ND 1/4",
+   "texto": "Defesa 10, For +0, Ref +2, Von -1, imune à condição cego\nPontos de Vida 4\nDeslocamento 9m (6q), natação 15m (10q)\nCorpo a Corpo Garras x2 +7 (1d4+2 corte) ou azagaia \n+5 (1d6+2 perfuração, mais Substância Urticante).\nAtaque à Distância Azagaia +6 (1d6+2 perfuração, \nmais Substância Urticante).\nAnfíbio Pode respirar debaixo d’água.\nEscorregadio O abati recebe +5 para resistir a todos \nos testes de manobra.\nManto das Águas O abati recebe +5 para testes de \nFurtividade realizados debaixo d’água.\nRedemoinho Quando em conjunto, o abati sentinela tem \nacesso a essa habilidade especial. Se um número sufi-\nciente de sentinelas usar a ação Corrida em seu turno \npara nadar em círculos, cria-se um turbilhão que pode \nvirar embarcações. Dois sentinelas são necessários para \nvirar uma canoa, quatro para virar um barco pesqueiro \ne oito para um veleiro. O condutor deve passar em um \nteste de Pilotagem (CD 16) para continuar navegando.\nAbati Sentinela \n(ND 1/4)",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 12,
+   "nome": "Aboiguaçu",
+   "tipo_linha": "Espírito Colossal (solo)",
+   "nd": "ND 20",
+   "texto": "Iniciativa +22, Percepção +19, percepção às cegas 18m\nDefesa 60, For +34, Ref +28, Von +20, redução de \ndano 10, resistência a magia +4\nPontos de Vida 1250\nDeslocamento 15m (10q), escavar 9m (6q), natação \n21m (12q)\nCorpo a Corpo Mordida x2 +54 (16d12+56 perfuração)\nAgarrar Aprimorado (Livre) Quando o aboiguaçu \nacerta um ataque de mordida, pode usar a manobra \nagarrar (teste +64).\nBocarra (Padrão) Quando está na água, o aboiguaçu \nabre a boca e suga a água e tudo o mais que estiver \na até 9 metros. Qualquer criatura pega no influxo do \nminhocão precisa passar em um teste de Atletismo \npara natação CD 49 ou será engolida.\nEngolir (Livre) Se o aboiguaçu começar seu turno \nagarrando uma criatura Grande ou menor pode-\nrá fazer um teste de agarrar contra ela. Se vencer, \nengole a criatura. Uma criatura engolida continua \nagarrada e sofre 12d6+56 pontos de dano de ácido \nno início de cada turno do aboiguaçu. Uma criatura \nengolida pode escapar causando 80 pontos de dano \nao estômago do aboiguaçu (Defesa 10). Isso faz com \nque a criatura seja regurgitada e fique caída na frente \ndo aboiguaçu.\nAboiguaçu \n(ND 20)",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 14,
+   "nome": "Alamoa",
+   "tipo_linha": "Morto-vivo Médio (solo)",
+   "nd": "ND 2",
+   "texto": "Iniciativa +10, Percepção +4, visão no escuro\nDefesa 20, For +12, Ref +8, Von +7, incorpóreo\nPontos de Vida 35\nPontos de Mana 6\nDeslocamento 9m (6q), voo 9m (6q)\nCorpo a Corpo Toque da Morte x2 +12 (1d8+5 trevas).\nAtaque à Distância Impulso Telecinético +12 (4d4+8 \npsíquico).\nFacho de Luz A alamoa emite um facho de luz que ilu-\nmina como um lampião.\nImpulso Telecinético (Padrão) A alamoa dispara um \nimpulso contra uma criatura ou objeto que não está \nsendo carregado em alcance curto. A criatura precisa \npassar em um teste de Fortitude CD 15 ou é arremes-\nsada 9m em qualquer direção (inclusive para cima, \nsofrendo dano por queda). Pode ser usado em um \nobjeto para atacar à distância (veja acima).\nMagia Inerente 1º — Enfeitiçar. CD 15\nMorto-Vivo Imunidade a efeitos de cansaço, metabó-\nlicos, de trevas e de veneno; sofrem dano por efeitos \nmágicos de cura de luz (Vontade CD do efeito reduz \nà metade) e recuperam PV com dano de trevas.\nAlamoa \n(ND 2)",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 16,
+   "nome": "Anhangá",
+   "tipo_linha": "Espírito Grande (solo)",
+   "nd": "ND 13",
+   "texto": "Defesa 42, For +28, Ref +28, Von +25, redução de \ndano 10, resistência a magia +5, cura acelerada 10, \nimune às condições mentais, de paralisia e de medo\nPontos de Vida 630\nPontos de Mana 99\nDeslocamento todos da forma animal +3m (2q)\nCorpo a Corpo Arma natural x2 +37 (6d8+50 de tipo a \nescolha).\nAtaque à Distância Raio de fogo infernal (maligno) \n+37 (6d8+50 fogo mais 6d8+50 trevas). Caso use\n15\nAnhangá \n(ND 13)",
+   "faltando": [
+    "atributos"
+   ]
+  }
+ ]
+}

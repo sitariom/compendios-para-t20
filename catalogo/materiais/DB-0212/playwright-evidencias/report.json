@@ -1,0 +1,182 @@
+{
+  "material_id": "DB-0212",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:39:37.181Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0212:0LoX6zESzdKbcLlV",
+      "nome": "O FESTIVAL DE ARKSTOCK — Dragão Brasil #212, p. 89–98",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0212\\playwright-evidencias\\JournalEntry_0LoX6zESzdKbcLlV.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 89",
+          "chars": 2575,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 90",
+          "chars": 1161,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 91",
+          "chars": 2072,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 92",
+          "chars": 1465,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 93",
+          "chars": 1994,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 94",
+          "chars": 2542,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 95",
+          "chars": 2347,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 96",
+          "chars": 1604,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 97",
+          "chars": 2303,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 98",
+          "chars": 2191,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0212:2F8WOLU8LyD5HwQ9",
+      "nome": "Dragão Brasil #212 — p. 109–110",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0212\\playwright-evidencias\\JournalEntry_2F8WOLU8LyD5HwQ9.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 109",
+          "chars": 2159,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 110",
+          "chars": 1630,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

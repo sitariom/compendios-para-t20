@@ -1,0 +1,29 @@
+{
+  "_doc": "Vozes autorais do lote 2 (DB-0174, DB-0208, DB-0217). Fala e reporte de Grunk são autorais (a ficha impressa não traz fala) e ficam registrados para o gate B2; o parágrafo descritivo usa só o que a ficha imprime.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-174/db-0174-ameacas",
+      "nome": "Colosso Supremo",
+      "fala": "Eu fui feito para durar mais que a cidade que me encomendou. Não tenho pressa, e vocês têm pouca.",
+      "reporte": "O colosso não se mexeu quando entrei no pátio, e isso foi pior do que se tivesse avançado. Contei duas balistas nos ombros e um cheiro de óleo velho no ar. Anotei a espada titânica: quando ela sobe, não há escudo que resolva.",
+      "descricao": "Construto 20, Colossal, ND 14, Defesa 46 e 675 pontos de vida; cura acelerada 20, redução de dano 10 e resistência a magia +5. Corpo a corpo espada titânica +39 (4d12+30, 19). Balistas (Livre), Fumos Tóxicos e Goblins Consertadores. For 40, Des 8, Con 30, Int —, Sab 10, Car 1.",
+      "fonte": "Dragão Brasil #174, p. 39."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-208/db-0208-ameacas",
+      "nome": "Texugo",
+      "fala": "Passa longe do buraco. Eu cavo aqui, durmo aqui, e não divido o que é meu com ninguém.",
+      "reporte": "O texugo saiu da toca de lado, com a pelagem eriçada e sem nenhum aviso. Acertei uma flecha e ele ficou mais bravo, não mais lento. Anotei: quando ele sangra, ataca melhor, então não vale provocar de longe.",
+      "descricao": "Animal Pequeno, ND 1/2, Defesa 14 e 16 pontos de vida; faro e visão na penumbra. Corpo a corpo garras +6 (1d6+1) e mordida +6 (1d4+1). Esguio (+5 contra efeitos de movimento) e Retaliação Furiosa (+2 em ataque e dano até o fim do próximo turno quando sofre dano). For –1, Des 3, Con 2, Int –4, Sab 1, Car 0.",
+      "fonte": "Dragão Brasil #208, p. 56."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-217/db-0217-ameacas",
+      "nome": "Bandoleiro Sátiro",
+      "fala": "Guardem o ouro e escutem a flauta. Se a música pegar vocês, nem vão lembrar por que estavam com pressa.",
+      "reporte": "Os sátiros cercaram a estrada sem pressa nenhuma, como quem já sabe o resultado. Um deles tocou a flauta antes de qualquer flecha, e o nosso guia sentou no chão sorrindo. Registro que a música vem primeiro e o arco depois.",
+      "descricao": "Espírito (sátiro) Médio, ND 1/2, Defesa 13 e 6 pontos de vida; visão na penumbra. Corpo a corpo chifres +7 (1d6+4); à distância arco curto +9 (1d6+6). Flautista Mágico (Padrão): lança Amedrontar, Enfeitiçar, Hipnotismo ou Sono como um bardo, sem gastar PM (CD 13). For 1, Des 3, Con 1, Int 0, Sab –1, Car 2.",
+      "fonte": "Dragão Brasil #217, p. 76."
+    }
+  ]
+}

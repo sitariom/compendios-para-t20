@@ -1,0 +1,38 @@
+{
+  "material": "DB-0201",
+  "nota": "Dragões de outras mídias (Dragão Brasil #201, p. 34-44). Falas e reportes autorais; a descrição repete só o que a ficha impressa traz.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Banguela",
+      "fala": "KRRRSSH... *não há rugido: há o silêncio de asas que você não viu chegar*",
+      "reporte": "Preto como a noite, olhos felinos, e o corpo se ajusta para voar melhor do que qualquer coisa que eu já vi. Enquanto está no ar, rola dois dados e escolhe o melhor, em ataque e em resistência. Não tente acertá-lo no céu. O sopro é eletricidade em linha, e cada dado no máximo soma outro. O que me assusta não é a força: é que se acreditava que a espécie estava extinta.",
+      "descricao": "Monstro (dragão) Grande, ND 7, Defesa 31 e 280 pontos de vida. Mordida +25 (2d6+14, 19) e duas garras +25 (1d8+14, 19). Fúria da Noite: enquanto voa, rola dois dados e escolhe o melhor em testes de ataque e de resistência. Sopro (Padrão): linha de 12m, 6d12 de eletricidade e ofuscado por 1d4 rodadas (Reflexos CD 24); cada dado no valor máximo soma um dado extra. Imunidade a dano de luz, RD 10, resistência a magia +3 e vulnerabilidade a trevas.",
+      "fonte": "Dragão Brasil #201, p. 34-35."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Dragonite",
+      "fala": "WROOOOON! *e o som atravessa a costa inteira antes de ele pousar*",
+      "reporte": "Benevolente até você provocar. Já houve relato de dragonite resgatando afogado e guiando náufrago para a praia; também já houve ilha arrasada por um deles em fúria. Dá a volta ao mundo em dezesseis horas e, se for o primeiro a agir, ganha uma ação padrão extra. Com todos os pontos de vida, todo dano contra ele cai pela metade. Não é um dragão que se desgasta: é um dragão que se vence de uma vez ou não se vence.",
+      "descricao": "Monstro (dragão) Médio, ND 11, Defesa 41 e 550 pontos de vida. Pancada x2 +34 (4d12+10) e duas asas +34 (4d8+10). Dança do Dragão (Movimento): recupera 5d12 PV e rola 2d20 escolhendo o melhor nos ataques até o fim da rodada (recarga: acerto crítico). Hiper Raio (Padrão): linha de 15m, 12d12 de essência, Reflexos CD 31. Multiescama: com todos os PV, o dano sofrido é reduzido à metade. Velocidade Extrema: agindo primeiro, recebe uma ação padrão adicional. Redução de ácido 20 e de fogo 20, vulnerabilidade a frio.",
+      "fonte": "Dragão Brasil #201, p. 36."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Lockheed",
+      "fala": "Sim.",
+      "reporte": "Pequeno, roxo, e do tamanho de um gato. Engana. Entende todos os idiomas e, uma vez por cena, diz uma palavra, e foi assim que respondi à pergunta errada. É predador natural dos devoradores da Ninhada: o sopro dele causa dano dobrado contra bandos e enxames. Num mundo que mede ameaça por tamanho, ele é a exceção que morde. Não é familiar de estimação: é veterano de guerra com cara de filhote.",
+      "descricao": "Monstro (dragão) Minúsculo, ND 7, Defesa 31 e 280 pontos de vida. Inimigo da Ninhada: o sopro causa dano dobrado contra bandos e enxames. Onmilíngue: entende todos os idiomas mas não fala, exceto uma palavra por cena. Sopro (Padrão): cone de 12m, 6d12 de fogo e em chamas (Reflexos CD 25); cada dado no valor máximo soma um dado extra. Parceiro veterano: +4 em Vontade e redução psíquica 10, ou dragão familiar.",
+      "fonte": "Dragão Brasil #201, p. 40-41."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "nome": "Spyro",
+      "fala": "Hehe! *o som curto e presunçoso de quem já sabe que vai dar certo*",
+      "reporte": "Roxo, pequeno e muito mais forte do que o tamanho sugere. Trata dragões como sociedade cooperativa, não como reino de tiranos, e é exatamente isso que o mete em encrenca em Arton. A cabeçada é a surpresa: na investida, troca a mordida por 4d6+14 de impacto e atordoa por 1d4 rodadas. Um garoto de meio metro que atordoa um gigante é o tipo de coisa que aparece em relatório e ninguém acredita.",
+      "descricao": "Monstro (dragão) Pequeno, ND 8, Defesa 31 e 280 pontos de vida. Mordida +26 (2d6+14, 19) e duas garras +26 (1d8+14, 19). Cabeçada: na investida, ataca com 4d6+14 de impacto no lugar da mordida e deixa a criatura atordoada por 1d4 rodadas (Fortitude CD 26 evita, com −5 se a cabeçada foi crítico). Sopro (Padrão): linha de 12m, 6d12 de fogo e em chamas (Reflexos CD 26); cada dado no valor máximo soma um dado extra.",
+      "fonte": "Dragão Brasil #201, p. 44."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "material_id": "DB-0196",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:37:50.074Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0196:c7V1DRV1PSQ4vaTX",
+      "nome": "ESTUDIOSO PREPARA JORNADA — Dragão Brasil #196, p. 45–50",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0196\\playwright-evidencias\\JournalEntry_c7V1DRV1PSQ4vaTX.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 45",
+          "chars": 1677,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 46",
+          "chars": 3351,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 47",
+          "chars": 272,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 4620,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 4318,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 3757,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0196:gqS4r7xAUuTVfHq2",
+      "nome": "Dragão Brasil #196 — p. 52–61",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0196\\playwright-evidencias\\JournalEntry_gqS4r7xAUuTVfHq2.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 52",
+          "chars": 2471,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 53",
+          "chars": 2940,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 54",
+          "chars": 2599,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 55",
+          "chars": 2796,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 56",
+          "chars": 2268,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 57",
+          "chars": 3103,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 58",
+          "chars": 2700,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 59",
+          "chars": 2394,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 60",
+          "chars": 2688,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 61",
+          "chars": 1677,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

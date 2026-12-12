@@ -1,0 +1,61 @@
+{
+  "_doc": "Vozes autorais do lote 3 (DB-0173, DB-0198, DB-0202, DB-0218, DB-0225). Fala e reporte de Grunk são autorais; o parágrafo descritivo usa só o que a ficha imprime.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-173/db-0173-ameacas",
+      "nome": "Efígie Animada",
+      "fala": "Eu fico onde me deixaram. Anos, séculos, o que for. Só não me peça para assistir calado.",
+      "reporte": "Passei três vezes pela estátua antes de notar que ela respirava em pedra. Não se moveu enquanto eu estava de frente; o barulho veio quando virei as costas. Registro que a paciência aqui é maior que a minha.",
+      "descricao": "Construto 5, Grande, ND 2, Defesa 17 e 45 pontos de vida; redução de dano 5. Corpo a corpo 2 pancadas +12 (1d8+6). Imobilidade: pode permanecer completamente imóvel e passar por estátua.",
+      "fonte": "Dragão Brasil #173, p. 37."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "nome": "Capitão Corrompido",
+      "fala": "A tropa me obedece porque ainda reconhece o posto, não porque ainda reconhece o homem.",
+      "reporte": "O capitão ainda usava a insígnia e ainda dava ordens com a voz firme. A alabarda, porém, cresceu da carne dele, e o que escorria da lâmina não era sangue. Anotei o que importa: quem já foi oficial não pede licença para atacar.",
+      "descricao": "Humanoide (humano) Médio, ND 2, Defesa 18 e 80 pontos de vida; resistência a magia divina +5, visão no escuro. Corpo a corpo alabarda grotesca +10 (1d10+5, x3, mais 1d6 de matéria vermelha), arma orgânica feita do próprio corpo do capitão.",
+      "fonte": "Dragão Brasil #198, p. 75."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "nome": "Soldado vampírico",
+      "fala": "Não sinto fome como vocês imaginam. Sinto ordem. E a minha ordem é a última que me deram.",
+      "reporte": "O soldado marchava em linha reta, sozinho, com a espada longa na mão e o passo de quem ainda está em formatura. Atacou antes de me ver. Anotei a cura acelerada e a fraqueza à luz: é o único intervalo que ele respeita.",
+      "descricao": "Morto-vivo Médio, ND 6, Defesa 26 e 50 pontos de vida; cura acelerada 10, redução de dano 5/luz, visão no escuro. Corpo a corpo espada longa x2 +25 (1d10+8, 19, mais 1d10 trevas) e garra +25 (1d8+8 mais 1d10 trevas). Agarrar Aprimorado (Livre).",
+      "fonte": "Dragão Brasil #198, p. 85."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "nome": "Taverneiro Traiçoeiro",
+      "fala": "Senta, bebe, paga. A casa é minha e a última palavra sobre o que você leva daqui também.",
+      "reporte": "A taverna estava limpa demais para um lugar de estrada. O taverneiro sorria com os olhos errados e servia todo mundo antes de perguntar o nome. Registro que a cauda fica escondida sob o avental até o primeiro que reclama.",
+      "descricao": "Humanoide (humano) Médio, ND 12, Defesa 41 e 420 pontos de vida; 75 pontos de mana, evasão aprimorada, imunidade a veneno, visão no escuro. Corpo a corpo presa inoculadora x3 +34 (1d6+20 mais veneno). Agarrar Aprimorado (Livre, cauda com teste +39) e Ataque Furtivo +6d6.",
+      "fonte": "Dragão Brasil #198, p. 87."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-202/db-0202-ameacas",
+      "nome": "Ossada",
+      "fala": "Não tenho carne para cortar, nem sangue para derramar. Você vai gastar a lâmina até entender isso.",
+      "reporte": "A ossada estava de pé no meio do corredor, sem nada prendendo os ossos uns aos outros. Um golpe bem dado a desmontou em pilha, e foi aí que ela ficou perigosa. Registro que derrubar não é vencer.",
+      "descricao": "Morto-vivo Médio, ND 1/2, Defesa 14 e 6 pontos de vida; redução de dano 5 contra corte, frio e perfuração, visão no escuro. Corpo a corpo duas pancadas +9 (1d6+4). Monte de Ossos: ao sofrer um acerto crítico, a ossada se desfaz em pilha, ficando caída e vulnerável.",
+      "fonte": "Dragão Brasil #202, p. 80."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-218/db-0218-ameacas",
+      "nome": "Pirata",
+      "fala": "Pode ficar com o baú. O que eu quero é ver você abrir.",
+      "reporte": "O pirata não atacou primeiro, o que já é informação. Ficou encostado na amurada olhando o baú como quem espera a explosão. Anotei: a cimitarra é a segunda arma dessa gente, a primeira é a paciência.",
+      "descricao": "Humanoide (humano) Médio, ND 1/2, Defesa 14 e 8 pontos de vida. Corpo a corpo cimitarra +9 (1d6+6, 18). Perícias Acrobacia +6 e Atletismo +4; equipamento cimitarra. For 0, Des 0, Con 1, Int 0, Sab 1, Car –1.",
+      "fonte": "Dragão Brasil #218, p. 67."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-225/db-0225-ameacas",
+      "nome": "Iniciado Ceifeiro",
+      "fala": "Cada corvo que eu carrego já foi alguém que pediu para não morrer sozinho. Eu atendo pedidos.",
+      "reporte": "Ele andava com os corvos empalhados nas costas como quem carrega ferramenta. Não gritou, não correu: escolheu um dos nossos e esperou o primeiro corte. Anotei a gadanha e o gosto por dividir dor.",
+      "descricao": "Humanoide (humano) Médio, ND 1, Defesa 14 e 25 pontos de vida; 7 pontos de mana, visão no escuro. Corpo a corpo gadanho +7 (2d4+5, x4, mais 1d6 trevas). Dividir a Dor (reação, 1 PM): uma vez por rodada, ao sofrer dano sacrifica um de seus empalhados corvos em alcance curto para reduzir esse dano a 0.",
+      "fonte": "Dragão Brasil #225, p. 72."
+    }
+  ]
+}

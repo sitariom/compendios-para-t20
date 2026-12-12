@@ -1,0 +1,85 @@
+{
+  "_doc": "Vozes autorais do lote 1 das Breves Jornadas / revistas (DB-0169, DB-0179, DB-0188, DB-0196). A ficha impressa não traz fala de personagem: a fala e o reporte de Grunk são autorais e ficam aqui registrados para o gate B2. O parágrafo descritivo usa apenas o que a ficha imprime (tipo, tamanho, ND, Defesa, PV, ataques) — nada de lore inventada.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-169/db-0169-ameacas",
+      "nome": "Magatixa",
+      "fala": "Meu ninho fica onde vocês jogam fora o que não presta. Pergaminho, poção, tudo tem gosto de magia, e magia é casa.",
+      "reporte": "Achei o ninho atrás do beco dos alquimistas: três bichos pequenos de escamas claras roendo um pergaminho pela metade. Não fugiram, ficaram me olhando com cara de quem já sabe onde eu guardo a bolsa.",
+      "descricao": "Monstro 2, Minúsculo, ND 1/2, Defesa 15 e 22 pontos de vida. Praga urbana que surge em locais com alta concentração de lixo mágico: devoradora de magia, gosta de comer pergaminhos encantados e beber poções, e fareja magia a distância. Corpo a corpo crista +0 (1d4−1, 19–20).",
+      "fonte": "Dragão Brasil #169, p. 35."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-169/db-0169-ameacas",
+      "nome": "Pua’Kai",
+      "fala": "A montanha me deu o corpo e o fogo me deu a paciência. Quem chega até aqui já desistiu duas vezes no caminho.",
+      "reporte": "Encontrei o rastro na encosta ainda quente. A criatura não corre, ela espera. Vi a barba de fumaça subir antes de qualquer garra e a lava do cuspe abrir uma trilha no basalto.",
+      "descricao": "Monstro 18, Médio, ND 12, Defesa 28 e 324 pontos de vida. Corpo a corpo 2 garras +23 (2d6+14 e 2d6+14 de fogo), 2 caudas +23 (2d8+14 e 2d6+14 de fogo) e mordida +23 (2d6+14); à distância cuspe de lava +17 (3d8+8 de fogo). Barba de Fumaça (Completa).",
+      "fonte": "Dragão Brasil #169, p. 36."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-179/db-0179-ameacas",
+      "nome": "Mesmerizador",
+      "fala": "Não durma. Se as minhas lentes começarem a girar, o que você lembra de ser já não serve para nada.",
+      "reporte": "O construto ficou parado no corredor por um minuto inteiro, e nesse minuto dois dos nossos esqueceram o próprio nome. Anotei a ordem das lentes: quando a terceira gira, é hora de virar o rosto.",
+      "descricao": "Construto 6, Médio, ND 6, Defesa 24 e 200 pontos de vida. Autômato de lentes que atua sobre a memória de quem o encara; For 10, Des 12.",
+      "fonte": "Dragão Brasil #179, p. 48."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-188/db-0188-ameacas",
+      "nome": "Íris, Duelista Mercenária",
+      "fala": "Eu cobro por duelo, não por morte. Se você quiser as duas coisas, o preço dobra.",
+      "reporte": "Íris aceitou o desafio antes de eu terminar a frase. Limpou a lâmina na manga, contou as moedas na mesa e pediu que eu ficasse fora da linha. É o tipo de gente que a Gazeta paga para não entrevistar.",
+      "descricao": "Humanoide (humana) Médio, ND 4, Defesa 19 e 60 pontos de vida; For 1, Des 4. Antes do combate é possível fazer um apelo final: Diplomacia para mudar a atitude dela, ou prestígio por outra via.",
+      "fonte": "Dragão Brasil #188, p. 70."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "nome": "Carter Timont",
+      "fala": "A carruagem vai partir com ou sem você. Eu já perdi tempo demais esperando gente que jurou que vinha.",
+      "reporte": "Carter estava com a mão no freio da carruagem e o mapa aberto no joelho. Não levantou os olhos quando cheguei; só perguntou quantos éramos e se alguém sabia cuidar de cavalo. Anotei o caminho para Aslothia.",
+      "descricao": "Humanoide (humano) Médio, ND 2, Defesa 19 e 70 pontos de vida; For 1, Des 4. Guia a carruagem na rota para Aslothia.",
+      "fonte": "Dragão Brasil #196, p. 67."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "nome": "Turba de Assaltantes",
+      "fala": "Larga a bolsa e ninguém precisa se machucar. Somos muitos, e vocês são poucos e cansados.",
+      "reporte": "Eles saíram do mato sem grito nenhum, o que é pior. Contei nove, talvez dez com o que ficou atrás da árvore. A turba avança junto e recua junto: quem se separa do grupo é que apanha.",
+      "descricao": "Humanoide Grande, ND 4, Defesa 23 e 35 pontos de vida; For 3, Des 1. Bando de assaltantes que ataca em conjunto na estrada.",
+      "fonte": "Dragão Brasil #196, p. 67."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "nome": "Leillian Timont",
+      "fala": "Eu não preciso de espada. O fogo vem quando eu chamo, e ele não pergunta quem é parente.",
+      "reporte": "Leillian lançou a Explosão de Chamas sem levantar a voz. O cone de seis metros torrou a cerca e deixou a carruagem intacta por dois dedos. Ela pediu desculpas à família e continuou andando.",
+      "descricao": "Humanoide (humana) Médio, ND 2, Defesa 12 e 40 pontos de vida; For 1, Des 4. Lança magias como uma feiticeira de 4º nível, incluindo Explosão de Chamas (Padrão, 3 PM): cone de 6m, 3d6 de fogo e alvos em chamas.",
+      "fonte": "Dragão Brasil #196, p. 67."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "nome": "Subhi de Azgher",
+      "fala": "O sol não julga, ele só queima. Eu sou só a mão que aponta para onde a luz deve cair.",
+      "reporte": "Subhi esperou o meio-dia para falar comigo, e escolheu a sombra mais curta do pátio. Não ameaçou uma vez sequer. Disse que a devoção se prova em obediência, não em sermão, e voltou a rezar.",
+      "descricao": "Espírito Médio, ND 5, Defesa 24 e 200 pontos de vida; For 0, Des 4. Devoto de Azgher, o Deus-Sol.",
+      "fonte": "Dragão Brasil #196, p. 68."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "nome": "Grakko Timont",
+      "fala": "Sou pequeno, mas enxergo longe. Enquanto vocês discutem o caminho, eu já contei quantos vêm atrás da gente.",
+      "reporte": "Grakko subiu no teto da carruagem sem pedir licença e de lá avisou dos cavaleiros antes de qualquer um de nós ouvir casco. Pequeno, rápido e com opinião sobre tudo.",
+      "descricao": "Humanoide (goblin) Pequeno, ND 2, Defesa 18 e 49 pontos de vida; For 0, Des 2. Vigia e batedor do grupo na estrada.",
+      "fonte": "Dragão Brasil #196, p. 68."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "nome": "Danim Ancião",
+      "fala": "Já enterrei metade desta vila. Você acha mesmo que eu vou ter medo de você no meu quintal?",
+      "reporte": "O velho abriu a porta com a espada curta já na mão e o arco pendurado nas costas. Andava devagar até a metade do quintal, e depois não andava mais: ficava parado, esperando que eu chegasse perto.",
+      "descricao": "Humanoide Pequeno, ND 1, Defesa 17 e 30 pontos de vida; For 0, Des 0. Corpo a corpo espada curta x2 +9 (1d6, 19, mais 1d6 trevas); à distância arco curto x2 +9 (1d6, x3, mais 1d6 trevas).",
+      "fonte": "Dragão Brasil #196, p. 71."
+    }
+  ]
+}

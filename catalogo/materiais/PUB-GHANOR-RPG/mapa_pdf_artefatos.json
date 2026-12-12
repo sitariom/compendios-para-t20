@@ -1,0 +1,4461 @@
+{
+  "material_id": "PUB-GHANOR-RPG",
+  "cobertura_extracao": "95% (324/340)",
+  "gerado_em": "2026-12-01T16:25:37.858Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:sofre-depende-do-nivel-ou-nd-dela.",
+      "nome": "sofre depende do nível ou ND dela.",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:combatente-iniciante",
+      "nome": "comBatente iniciante",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        214
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:especialista-iniciante",
+      "nome": "especialista iniciante",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        215
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:iniciante",
+      "nome": "iniciante",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        216
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:agulha-envenenada-1-ponto-de-dano-de-per",
+      "nome": "agulha envenenaDa 1 ponto de dano de perfuração e perde",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        229
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:durante-2d4-rodadas;-fortitude-cd-20-red",
+      "nome": "durante 2d4 rodadas; Fortitude CD 20 reduz à metade;",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        230
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:igual-ao-nd-da-criatura-multiplicado-pel",
+      "nome": "igual ao ND da criatura multiplicado pela quantidade",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        244
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aranha-gigante",
+      "nome": "aranha GIGanTe",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        247
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:bandidos",
+      "nome": "bandIdOs",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        248
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:bruxa-dos-ermos",
+      "nome": "bruxa dOs ermOs",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        249
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:cavalo-de-guerra",
+      "nome": "CavalO de Guerra",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        250
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:crocodilo",
+      "nome": "CrOCOdIlO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        251
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:zombeteiro",
+      "nome": "zomBeteiro",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        252
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:horda-demoniaca",
+      "nome": "horda demoníaca",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        253
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:dragao",
+      "nome": "draGãO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        254
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:esqueletos",
+      "nome": "esqueleTOs",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        255
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:furia-do-fogo",
+      "nome": "fúrIa dO fOGO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        256
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:gigante-predador",
+      "nome": "GIGanTe PredadOr",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        257
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:goblin-selvagem",
+      "nome": "goBlin selvagem",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        258
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:grifo",
+      "nome": "GrIfO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        259
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:horror-centenario",
+      "nome": "hOrrOr CenTenárIO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        260
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:leao",
+      "nome": "leãO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:lobo",
+      "nome": "lObO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:minotauro",
+      "nome": "mInOTaurO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        263
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:rato-gigante",
+      "nome": "raTO GIGanTe",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        264
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:soldados",
+      "nome": "sOldadOs",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        265
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:troll",
+      "nome": "TrOll",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        266
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:vibora-rochosa",
+      "nome": "víbOra rOChOsa",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:vitral-guardiao",
+      "nome": "vITral GuardIãO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:zumbi",
+      "nome": "zUmBi",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        269
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:heroismo",
+      "nome": "Heroísmo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        36,
+        137,
+        138,
+        158,
+        280,
+        314,
+        316,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        15,
+        36,
+        37,
+        41,
+        43,
+        44,
+        46,
+        54,
+        69,
+        73,
+        74,
+        115,
+        121,
+        123,
+        124,
+        128,
+        130,
+        134,
+        137,
+        138,
+        140,
+        141,
+        143,
+        145,
+        147,
+        148,
+        151,
+        152,
+        153,
+        155,
+        158,
+        161,
+        165,
+        167,
+        169,
+        171,
+        173,
+        190,
+        219,
+        224,
+        230,
+        236,
+        240,
+        241,
+        248,
+        249,
+        250,
+        252,
+        253,
+        254,
+        256,
+        257,
+        259,
+        266,
+        267,
+        271,
+        280,
+        286,
+        290,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22,
+        33,
+        77,
+        134,
+        137,
+        139,
+        140,
+        153,
+        159,
+        261,
+        270,
+        280,
+        319,
+        322,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tranquilidade",
+      "nome": "Tranquilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23,
+        52,
+        137,
+        138,
+        140,
+        174,
+        280,
+        318,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26,
+        51,
+        70,
+        137,
+        138,
+        165,
+        185,
+        202,
+        204,
+        249,
+        266,
+        278,
+        280,
+        295,
+        310,
+        335,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:disfarce-ilusorio",
+      "nome": "Disfarce Ilusório",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        54,
+        137,
+        139,
+        140,
+        155,
+        163,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:metamorfose",
+      "nome": "Metamorfose",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        133,
+        139,
+        140,
+        163,
+        189,
+        252,
+        254,
+        259,
+        261,
+        271,
+        280,
+        333,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:armadura-arcana",
+      "nome": "Armadura Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:concentracao-de-combate",
+      "nome": "Concentração de Combate",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        137,
+        138,
+        148,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:imagem-espelhada",
+      "nome": "Imagem Espelhada",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        137,
+        140,
+        159,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:vitalidade-fantasma",
+      "nome": "Vitalidade Fantasma",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        138,
+        139,
+        175,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:primor-atletico",
+      "nome": "Primor Atlético",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        137,
+        138,
+        139,
+        140,
+        166,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:detectar-ameacas",
+      "nome": "Detectar Ameaças",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        137,
+        138,
+        140,
+        154,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:orientacao",
+      "nome": "Orientação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        137,
+        138,
+        140,
+        165,
+        280,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:visao-mistica",
+      "nome": "Visão Mística",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        137,
+        138,
+        139,
+        140,
+        175,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        34,
+        81,
+        247,
+        262,
+        271,
+        288,
+        307
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:lendas-e-historias",
+      "nome": "Lendas e Histórias",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        35,
+        137,
+        140,
+        160,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:amedrontar",
+      "nome": "Amedrontar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        38,
+        139,
+        142,
+        249,
+        261,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        39,
+        55,
+        73,
+        75,
+        84,
+        137,
+        138,
+        139,
+        140,
+        167,
+        174,
+        225,
+        228,
+        255,
+        280,
+        283,
+        284,
+        287,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:caminhos-da-natureza",
+      "nome": "Caminhos da Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        41,
+        137,
+        139,
+        140,
+        146,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        47,
+        73,
+        137,
+        138,
+        140,
+        146,
+        165,
+        169,
+        249,
+        280,
+        315,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:abencoar-alimentos",
+      "nome": "Abençoar Alimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        137,
+        138,
+        139,
+        141,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:compreensao",
+      "nome": "Compreensão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        70,
+        121,
+        133,
+        137,
+        138,
+        140,
+        147,
+        148,
+        280,
+        291,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        51,
+        133,
+        138,
+        139,
+        150,
+        153,
+        159,
+        169,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        56,
+        133,
+        139,
+        140,
+        155,
+        159,
+        168,
+        169,
+        191,
+        280,
+        283,
+        284,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        56,
+        60,
+        140,
+        171,
+        298,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:dissipar-magia",
+      "nome": "Dissipar Magia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        57,
+        136,
+        137,
+        138,
+        139,
+        140,
+        155,
+        229,
+        255,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:enfeiticar",
+      "nome": "Enfeitiçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63,
+        136,
+        137,
+        140,
+        155,
+        255,
+        280,
+        291,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        74,
+        117,
+        123,
+        137,
+        140,
+        141,
+        143,
+        152,
+        164,
+        171,
+        230,
+        231,
+        260,
+        279,
+        280,
+        283,
+        291,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:acalmar-animal",
+      "nome": "Acalmar Animal",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        81,
+        137,
+        139,
+        140,
+        141,
+        234,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:bola-de-fogo",
+      "nome": "Bola de Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        97,
+        133,
+        135,
+        136,
+        139,
+        146,
+        149,
+        155,
+        164,
+        168,
+        188,
+        196,
+        231,
+        255,
+        269,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117,
+        123,
+        137,
+        139,
+        140,
+        151,
+        152,
+        158,
+        164,
+        172,
+        183,
+        223,
+        224,
+        279,
+        280,
+        287,
+        311,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        130,
+        137,
+        138,
+        140,
+        159,
+        161,
+        162,
+        190,
+        216,
+        238,
+        280,
+        282,
+        283,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:terremoto",
+      "nome": "Terremoto",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        134,
+        139,
+        159,
+        173,
+        260,
+        270,
+        306,
+        313,
+        318,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:banimento",
+      "nome": "Banimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        135,
+        138,
+        140,
+        145,
+        280,
+        317,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        136,
+        137,
+        139,
+        156,
+        157,
+        161,
+        162,
+        175,
+        189,
+        190,
+        198,
+        230,
+        244,
+        252,
+        280,
+        286,
+        309,
+        315,
+        332,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:alarme",
+      "nome": "Alarme",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        141,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tranca-arcana",
+      "nome": "Tranca Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        168,
+        173,
+        174,
+        186,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:criar-ilusao",
+      "nome": "Criar Ilusão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        152,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:leque-cromatico",
+      "nome": "Leque Cromático",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        160,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:queda-suave",
+      "nome": "Queda Suave",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        167,
+        175,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:ligacao-telepatica",
+      "nome": "Ligação Telepática",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        161,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        141,
+        145,
+        154,
+        160,
+        161,
+        162,
+        238,
+        239,
+        280,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:mapear",
+      "nome": "Mapear",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        162,
+        221,
+        280,
+        309,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:salto-dimensional",
+      "nome": "Salto Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        164,
+        169,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:desespero-esmagador",
+      "nome": "Desespero Esmagador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        154,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:sussurros-insanos",
+      "nome": "Sussurros Insanos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        140,
+        172,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aparencia-perfeita",
+      "nome": "Aparência Perfeita",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        143,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:camuflagem-ilusoria",
+      "nome": "Camuflagem Ilusória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        146,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:esculpir-sons",
+      "nome": "Esculpir Sons",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        156,
+        287,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:dificultar-deteccao",
+      "nome": "Dificultar Detecção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        154,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:contato-extraplanar",
+      "nome": "Contato Extraplanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        140,
+        150,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:convocacao-instantanea",
+      "nome": "Convocação Instantânea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        152,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:ilusao-lacerante",
+      "nome": "Ilusão Lacerante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        158,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:miragem",
+      "nome": "Miragem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        153,
+        163,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:telecinesia",
+      "nome": "Telecinésia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        172,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:alterar-memoria",
+      "nome": "Alterar Memória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        142,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:marionete",
+      "nome": "Marionete",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        162,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:duplicata-ilusoria",
+      "nome": "Duplicata Ilusória",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        155,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:explosao-caleidoscopica",
+      "nome": "Explosão Caleidoscópica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        157,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:forma-eterea",
+      "nome": "Forma Etérea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        157,
+        167,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:alterar-destino",
+      "nome": "Alterar Destino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        142,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aprisionamento",
+      "nome": "Aprisionamento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        143,
+        160,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:legiao",
+      "nome": "Legião",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        160,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:possessao",
+      "nome": "Possessão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        166,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:escudo-da-fe",
+      "nome": "Escudo da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        156,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        169,
+        172,
+        280,
+        295,
+        297,
+        298,
+        301,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:suporte-ambiental",
+      "nome": "Suporte Ambiental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        171,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        147,
+        149,
+        160,
+        170,
+        249,
+        280,
+        286,
+        287,
+        291,
+        302,
+        316,
+        319,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:despedacar",
+      "nome": "Despedaçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        154,
+        174,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:circulo-da-justica",
+      "nome": "Círculo da Justiça",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        147,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:augurio",
+      "nome": "Augúrio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        144,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:voz-divina",
+      "nome": "Voz Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        175,
+        280,
+        318,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aliado-animal",
+      "nome": "Aliado Animal",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        140,
+        141,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        156,
+        170,
+        171,
+        228,
+        280,
+        301,
+        318,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:protecao-contra-magia",
+      "nome": "Proteção Contra Magia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        167,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:servo-divino",
+      "nome": "Servo Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        170,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:viagem-arborea",
+      "nome": "Viagem Arbórea",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        174,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:missao-divina",
+      "nome": "Missão Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        163,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:cupula-de-repulsao",
+      "nome": "Cúpula de Repulsão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        153,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:premonicao",
+      "nome": "Premonição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        166,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:conceder-milagre",
+      "nome": "Conceder Milagre",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        148,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aura-divina",
+      "nome": "Aura Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        145,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:projetar-consciencia",
+      "nome": "Projetar Consciência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        166,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:intervencao-divina",
+      "nome": "Intervenção Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        159,
+        321,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:resistencia-a-energia",
+      "nome": "Resistência à Energia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        168,
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        139,
+        140,
+        141,
+        145,
+        319,
+        329,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        153,
+        159,
+        171,
+        175,
+        237,
+        280,
+        284,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:imobilizar",
+      "nome": "Imobilizar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        159,
+        280,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:selo-de-mana",
+      "nome": "Selo de Mana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        140,
+        170,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:manto-de-sombras",
+      "nome": "Manto de Sombras",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        161,
+        252,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        160,
+        280,
+        283,
+        288,
+        309,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:visao-da-verdade",
+      "nome": "Visão da Verdade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        138,
+        139,
+        140,
+        175,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:palavra-primordial",
+      "nome": "Palavra Primordial",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        137,
+        140,
+        165,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:transmutar-objetos",
+      "nome": "Transmutar Objetos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        174,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:campo-de-forca",
+      "nome": "Campo de Força",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        140,
+        146,
+        254,
+        262,
+        280,
+        286,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:refugio",
+      "nome": "Refúgio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        168,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:amarras-etereas",
+      "nome": "Amarras Etéreas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        140,
+        142,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:servos-invisiveis",
+      "nome": "Servos Invisíveis",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        168,
+        170,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:alterar-tamanho",
+      "nome": "Alterar Tamanho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        142,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:globo-de-invulnerabilidade",
+      "nome": "Globo de Invulnerabilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        158,
+        255,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:ancora-dimensional",
+      "nome": "Âncora Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:campo-antimagia",
+      "nome": "Campo Antimagia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        140,
+        146,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:animar-objetos",
+      "nome": "Animar Objetos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        142,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:requiem",
+      "nome": "Réquiem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        168,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:arma-espiritual",
+      "nome": "Arma Espiritual",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        143,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:consagrar",
+      "nome": "Consagrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        150,
+        166,
+        222,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:infligir-ferimentos",
+      "nome": "Infligir Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        159,
+        267,
+        288,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        146,
+        165,
+        258,
+        267,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:vestimenta-da-fe",
+      "nome": "Vestimenta da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        174,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        163,
+        167,
+        280,
+        319,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:rogar-maldicao",
+      "nome": "Rogar Maldição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        168,
+        239,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:controlar-madeira",
+      "nome": "Controlar Madeira",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        151,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:dispersar-as-trevas",
+      "nome": "Dispersar as Trevas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        143,
+        155,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:sopro-da-salvacao",
+      "nome": "Sopro da Salvação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        171,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:anular-a-luz",
+      "nome": "Anular a Luz",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        143,
+        155,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:potencia-divina",
+      "nome": "Potência Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        166,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:guardiao-divino",
+      "nome": "Guardião Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        158,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:circulo-da-restauracao",
+      "nome": "Círculo da Restauração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        147,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:engenho-de-mana",
+      "nome": "Engenho de Mana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        156,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:segunda-chance",
+      "nome": "Segunda Chance",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        170,
+        255,
+        282,
+        283,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        140,
+        144,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:runa-de-protecao",
+      "nome": "Runa de Proteção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        140,
+        169,
+        229,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:marca-da-obediencia",
+      "nome": "Marca da Obediência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        162,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:invulnerabilidade",
+      "nome": "Invulnerabilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        138,
+        139,
+        140,
+        158,
+        160,
+        255,
+        280,
+        335,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:conjurar-monstro",
+      "nome": "Conjurar Monstro",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        149,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:area-escorregadia",
+      "nome": "Área Escorregadia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        143,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:explosao-de-chamas",
+      "nome": "Explosão de Chamas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        157,
+        231,
+        257,
+        258,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:toque-chocante",
+      "nome": "Toque Chocante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        149,
+        173,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:raio-do-enfraquecimento",
+      "nome": "Raio do Enfraquecimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        167,
+        255,
+        258,
+        269,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:flecha-acida",
+      "nome": "Flecha Ácida",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        157,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:cranio-voador",
+      "nome": "Crânio Voador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        152,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:toque-vampirico",
+      "nome": "Toque Vampírico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        173,
+        261,
+        262,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:teletransporte",
+      "nome": "Teletransporte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        143,
+        169,
+        172,
+        280,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:erupcao-glacial",
+      "nome": "Erupção Glacial",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        156,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:muralha-elemental",
+      "nome": "Muralha Elemental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        164,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tentaculos-de-trevas",
+      "nome": "Tentáculos de Trevas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        173,
+        262,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:conjurar-elemental",
+      "nome": "Conjurar Elemental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        148,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:raio-polar",
+      "nome": "Raio Polar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        167,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:assassino-fantasmagorico",
+      "nome": "Assassino Fantasmagórico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        144,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:desintegrar",
+      "nome": "Desintegrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        154,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:chuva-de-meteoros",
+      "nome": "Chuva de Meteoros",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        146,
+        254,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:barragem-elemental",
+      "nome": "Barragem Elemental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        145,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:sombra-assassina",
+      "nome": "Sombra Assassina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        171,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:criar-elementos",
+      "nome": "Criar Elementos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        152,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:profanar",
+      "nome": "Profanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        150,
+        166,
+        222,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:armamento-da-natureza",
+      "nome": "Armamento da Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        144,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:controlar-plantas",
+      "nome": "Controlar Plantas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        151,
+        267,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:enxame-de-pestes",
+      "nome": "Enxame de Pestes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        156,
+        249,
+        267,
+        280,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:controlar-fogo",
+      "nome": "Controlar Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        150,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:comunhao-com-a-natureza",
+      "nome": "Comunhão com a Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        148,
+        280,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:despertar-consciencia",
+      "nome": "Despertar Consciência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        154,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:controlar-terra",
+      "nome": "Controlar Terra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        151,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:controlar-agua",
+      "nome": "Controlar Água",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        150,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:ligacao-sombria",
+      "nome": "Ligação Sombria",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        161,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:controlar-o-clima",
+      "nome": "Controlar o Clima",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        151,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:conjurar-mortos-vivos",
+      "nome": "Conjurar Mortos-Vivos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        149,
+        335
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:servo-morto-vivo",
+      "nome": "Servo Morto-Vivo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        170,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:pele-de-pedra",
+      "nome": "Pele de Pedra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        165,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:muralha-de-ossos",
+      "nome": "Muralha de Ossos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        164,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:toque-da-morte",
+      "nome": "Toque da Morte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        139,
+        140,
+        173,
+        262,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:adaga-mental",
+      "nome": "Adaga Mental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        140,
+        141,
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:hipnotismo",
+      "nome": "Hipnotismo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        140,
+        158,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:seta-infalivel",
+      "nome": "Seta Infalível",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        140,
+        170,
+        191,
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:mao-poderosa",
+      "nome": "Mão Poderosa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        140,
+        162,
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:controlar-a-gravidade",
+      "nome": "Controlar a Gravidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        140
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:semiplano",
+      "nome": "Semiplano",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        143
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:viagem-planar",
+      "nome": "Viagem Planar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        143
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:montaria-arcana",
+      "nome": "Montaria Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        163
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:roubar-a-alma",
+      "nome": "Roubar a Alma",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:introducao",
+      "nome": "INTRODUÇÃO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        13
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-um",
+      "nome": "CAPÍTULO UM",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:criacao-de-personagem",
+      "nome": "CRIAÇÃO DE PERSONAGEM",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:pericias-&-poderes",
+      "nome": "PERÍCIAS & PODERES",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:equipamento",
+      "nome": "EQUIPAMENTO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        103
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-tres",
+      "nome": "CAPÍTULO TRÊS",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        104
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-quatro",
+      "nome": "CAPÍTULO QUATRO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        142
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-145)",
+      "nome": "Tabela (p. 145)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        145
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-147)",
+      "nome": "Tabela (p. 147)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        147
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-149)",
+      "nome": "Tabela (p. 149)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        149
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-151)",
+      "nome": "Tabela (p. 151)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        151
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:30.000-pp.",
+      "nome": "30.000 PP.",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        153
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-155)",
+      "nome": "Tabela (p. 155)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        155
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-157)",
+      "nome": "Tabela (p. 157)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:30.000-pp",
+      "nome": "30.000 PP",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        159
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-163)",
+      "nome": "Tabela (p. 163)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        163
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-165)",
+      "nome": "Tabela (p. 165)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        165
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-171)",
+      "nome": "Tabela (p. 171)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        171
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-175)",
+      "nome": "Tabela (p. 175)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        175
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-cinco",
+      "nome": "CAPÍTULO CINCO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        182
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-183)",
+      "nome": "Tabela (p. 183)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        183
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:tabela-(p.-191)",
+      "nome": "Tabela (p. 191)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        191
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:o-mestre",
+      "nome": "O MESTRE",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        215
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-seis",
+      "nome": "CAPÍTULO SEIS",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        216
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:bestiario-de-ghanor",
+      "nome": "BESTIÁRIO DE GHANOR",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        247
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-sete",
+      "nome": "CAPÍTULO SETE",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        248
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:recompensas",
+      "nome": "RECOMPENSAS",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-oito",
+      "nome": "CAPÍTULO OITO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        276
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:lista-de-condicoes",
+      "nome": "LISTA DE CONDIÇÕES",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        332
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:cdu-794:681.31",
+      "nome": "CDU 794:681.31",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-1:-criacao",
+      "nome": "capítUlo 1: criação",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-2:",
+      "nome": "capítUlo 2:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-3:",
+      "nome": "capítUlo 3:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-4:-magia-......-129",
+      "nome": "capítUlo 4: magia ...... 129",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-5:-jogando-....173",
+      "nome": "capítUlo 5: jogando ....173",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-6:",
+      "nome": "capítUlo 6:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-7:",
+      "nome": "capítUlo 7:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-8:",
+      "nome": "capítUlo 8:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-9:",
+      "nome": "capítUlo 9:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:introducao",
+      "nome": "INTRODUÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-5:-jogando.",
+      "nome": "CAPítUlo 5: JoGAnDo.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura.-uma-historia-completa,-com",
+      "nome": "AventurA. Uma história completa, com",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-1",
+      "nome": "Capítulo 1",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-explica-como-fazer-isso-de",
+      "nome": "capítulo explica como fazer isso de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-um",
+      "nome": "CAPÍTULO UM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo.-pense-em-combinacoes-que-parec",
+      "nome": "capítulo. Pense em combinações que pareçam",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-2.",
+      "nome": "CAPítUlo 2.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:criacao-de-personagem",
+      "nome": "CRIAÇÃO DE PERSONAGEM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        19
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:parte-de-seus-ferimentos.-voce-recebe-re",
+      "nome": "parte de seus ferimentos. Você recebe redução de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:20),-400-pp-(cd-25),-800-pp-(cd-30),-1.6",
+      "nome": "20), 400 PP (CD 25), 800 PP (CD 30), 1.600 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-voce-recebe-20-po-por-nivel-(re",
+      "nome": "aventura você recebe 20 PO por nível (rendimentos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:parte,-muitos-nobres-nao-se",
+      "nome": "parte, muitos nobres não se",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-2",
+      "nome": "CaPíTulO 2",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-dois",
+      "nome": "CAPÍTULO DOIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        80
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:pericias-&-poderes",
+      "nome": "PERÍCIAS & PODERES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-3",
+      "nome": "CaPíTulO 3",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        99
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-tres",
+      "nome": "CAPÍTULO TRÊS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        100
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:equipamento",
+      "nome": "EQUIPAMENTO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        101
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:3.000-pp",
+      "nome": "3.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        113
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:1.000-pp",
+      "nome": "1.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        116
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:1.500-pp",
+      "nome": "1.500 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:+3.000-pp",
+      "nome": "+3.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        126
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:+9.000-pp",
+      "nome": "+9.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        126
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:+18.000-pp",
+      "nome": "+18.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        126
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:3.630-pp",
+      "nome": "3.630 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:4.320-pp",
+      "nome": "4.320 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:5.070-pp",
+      "nome": "5.070 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:5.880-pp",
+      "nome": "5.880 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:6.750-pp",
+      "nome": "6.750 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:1.080-pp",
+      "nome": "1.080 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:7.680-pp",
+      "nome": "7.680 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:1.470-pp",
+      "nome": "1.470 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:8.670-pp",
+      "nome": "8.670 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:1.920-pp",
+      "nome": "1.920 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:9.720-pp",
+      "nome": "9.720 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:2.430-pp",
+      "nome": "2.430 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:10.830-pp",
+      "nome": "10.830 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:12.000-pp",
+      "nome": "12.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-4",
+      "nome": "CaPíTulO 4",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        133
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-quatro",
+      "nome": "CAPÍTULO QUATRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        134
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:30.000-pp.",
+      "nome": "30.000 PP.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        153
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:30.000-pp",
+      "nome": "30.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        159
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-5",
+      "nome": "CaPíTulO 5",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        177
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-cinco",
+      "nome": "CAPÍTULO CINCO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        178
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:parte-tambem,-entao-deixe-que-o-mestre-d",
+      "nome": "parte também, então deixe que o mestre decida o teste",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        178
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:parte-do-dano-que-sofre.-por-exemplo,-se",
+      "nome": "parte do dano que sofre. Por exemplo, se uma",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        190
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-6",
+      "nome": "CaPíTulO 6",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        201
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-seis",
+      "nome": "CAPÍTULO SEIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        202
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-—-uma-historia-com-inicio,-meio",
+      "nome": "aventura — uma história com início, meio e fim. Por",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        202
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:o-mestre",
+      "nome": "O MESTRE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-relacionada-a-trama-—-de-prefer",
+      "nome": "aventura relacionada à trama — de preferência, com",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-(ou-grupo-de-aventuras)-da-camp",
+      "nome": "aventura (ou grupo de aventuras) da campanha como",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura,-eles-investigam-e-descobrem-o-",
+      "nome": "aventura, eles investigam e descobrem o que está",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:parte-do-grupo-e-merece-se-divertir-tant",
+      "nome": "parte do grupo e merece se divertir tanto quanto os",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        210
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura.-por-serem-fechadas,",
+      "nome": "aventura. Por serem fechadas,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        221
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:20;-nd-1/4.",
+      "nome": "20; ND 1/4.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        229
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:20;-nd-1/2.",
+      "nome": "20; ND 1/2.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        229
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:cd-30;-nd-8.",
+      "nome": "CD 30; ND 8.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        230
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-normal-esta-no-nivel-de-detalha",
+      "nome": "aventura normal está no nível de detalhamento.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        235
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-7",
+      "nome": "CaPíTulO 7",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        243
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-sete",
+      "nome": "CAPÍTULO SETE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        244
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-com-apenas-um-combate,-aumente-",
+      "nome": "aventura com apenas um combate, aumente o ND",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        244
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:bestiario-de-ghanor",
+      "nome": "BESTIÁRIO DE GHANOR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        245
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:parte-de-uma-vidraca.",
+      "nome": "parte de uma vidraça.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        268
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-8",
+      "nome": "CaPíTulO 8",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        273
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:parte.-um-nivel-a-cada-tres-ou-quatro-se",
+      "nome": "parte. Um nível a cada três ou quatro sessões",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        273
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-oito",
+      "nome": "CAPÍTULO OITO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        274
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:recompensas",
+      "nome": "RECOMPENSAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:8.000-pp",
+      "nome": "8.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:9.000-pp",
+      "nome": "9.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:13.000-pp",
+      "nome": "13.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:17.000-pp",
+      "nome": "17.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:22.000-pp",
+      "nome": "22.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:2.000-pp",
+      "nome": "2.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:40.000-pp",
+      "nome": "40.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:50.000-pp",
+      "nome": "50.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:60.000-pp",
+      "nome": "60.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:6.000-pp",
+      "nome": "6.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:72.000-pp",
+      "nome": "72.000 PP",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:secao-“quebrando-objetos”,-na-pagina-195",
+      "nome": "seção “Quebrando Objetos”, na página 195, e use as",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        281
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura,-o-item-perde-sua-magia-e-se-tr",
+      "nome": "aventura, o item perde sua magia e se transforma",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        291
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-—-a-ascensao-de-um-personagem-a",
+      "nome": "aventura — a ascensão de um personagem a regente",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        292
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura,-uma-criatura-em-alcance-curto-",
+      "nome": "aventura, uma criatura em alcance curto sofre –5 em",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        300
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura,-desde-que-haja-pelo-menos-um-r",
+      "nome": "aventura, desde que haja pelo menos um regente",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        303
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-para-impedir-os-efeitos-deste-e",
+      "nome": "aventura para impedir os efeitos deste evento. Porém,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        306
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-9",
+      "nome": "CaPíTulO 9",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:capitulo-nove",
+      "nome": "CAPÍTULO NOVE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        310
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:mundo-de-ghanor",
+      "nome": "MUNDO DE GHANOR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        311
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:lista-de-condicoes",
+      "nome": "LISTA DE CONDIÇÕES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        332
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:indice-remissivo",
+      "nome": "ÍNDICE REMISSIVO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:aventura-..............................-",
+      "nome": "aventura .............................. 8, 199",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        334
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:npc-..........10,-208,-210,-211,-212",
+      "nome": "NPC ..........10, 208, 210, 211, 212",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        336
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:rpg-....................................",
+      "nome": "RPG ............................................ 8",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        337
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:open-game-license",
+      "nome": "OPEN GAME LICENSE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:15.-copyright-notice",
+      "nome": "15. COPYRIGHT NOTICE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        338
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:inexistente-manutencao-0-lo",
+      "nome": "INEXISTENTE MANUTENÇÃO 0 LO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:conselheiro",
+      "nome": "CONSELHEIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:manutencao-1-lo",
+      "nome": "MANUTENÇÃO 1 LO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:manutencao-3-lo",
+      "nome": "MANUTENÇÃO 3 LO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:manutencao-5-lo",
+      "nome": "MANUTENÇÃO 5 LO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:popularidade",
+      "nome": "POPULARIDADE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:fortificacao",
+      "nome": "FORTIFICAÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:potencial",
+      "nome": "POTENCIAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:construcoes",
+      "nome": "CONSTRUÇÕES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        339
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:personagem",
+      "nome": "PERSONAGEM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:jogador(a)",
+      "nome": "JOGADOR(A)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:habilidades-&-magias",
+      "nome": "HABILIDADES & MAGIAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:pericias",
+      "nome": "PERÍCIAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:proficiencias-&",
+      "nome": "PROFICIÊNCIAS &",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:outras-caracteristicas",
+      "nome": "OUTRAS CARACTERÍSTICAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-RPG:armadura-&-escudo",
+      "nome": "ARMADURA & ESCUDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        340
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

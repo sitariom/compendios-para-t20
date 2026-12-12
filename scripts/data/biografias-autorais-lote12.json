@@ -1,0 +1,70 @@
+{
+  "material": "DB-0220",
+  "nota": "Vampiros e aliados de DB #220 (p. 63-72). Falas e reportes autorais; a descrição repete a ficha impressa.",
+  "verbetes": [
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Líder Mercenário",
+      "fala": "De pé, preguiçoso! Ainda não acabou, e você ainda me deve a soldada.",
+      "reporte": "Tácitus, osteon, 65 pontos de vida e uma habilidade que estraga plano de combate: De Pé, Preguiçoso reanima em alcance curto um aliado vivo com 0 PV ou menos, que volta estável com 2d6 PV. Uma vez por cena por criatura. Ou seja, derrubar um mercenário não é derrubar: é adiar. Inescrupuloso ainda dá +2 nos ataques e +1d6 de dano contra quem já está ferido. Foque o líder, sempre.",
+      "descricao": "Morto-vivo (osteon) Médio, ND 2, Defesa 20 e 65 pontos de vida. Espada curta +12 (1d6+6, 19) e chifres +12 (1d6+6). Redução de corte, frio e perfuração 5; resistência a magia arcana e medo +5. \"De Pé, Preguiçoso!\" (Movimento): reanima um aliado vivo a 0 PV ou menos em alcance curto, que acorda estável com 2d6 PV, uma vez por cena. Inescrupuloso: +2 em ataques e +1d6 de dano contra criaturas já feridas.",
+      "fonte": "Dragão Brasil #220, p. 63."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Inexperientes",
+      "fala": "Ninguém disse que ia ter dragão!",
+      "reporte": "Dez mercenários contados como uma criatura Grande, 14 pontos de vida, e o ataque em bando que já conheço: se exceder a Defesa por 10 ou mais, dobra o dano; se errar, ainda causa metade. Imunes a manobras de combate e a efeitos que afetam uma criatura só. É o oposto do herói: sozinhos não valem nada, juntos seguram uma estrada. E fogem na primeira baixa real.",
+      "descricao": "Humanoide (humano) Grande, ND 2, Defesa 18 e 14 pontos de vida. Lança x2 +14 (2d6+5). Bando: se exceder a Defesa do inimigo por 10 ou mais, causa o dobro do dano; errando, ainda causa metade. Imune a manobras de combate e a efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de área.",
+      "fonte": "Dragão Brasil #220, p. 63."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Lobisomem Aldeão",
+      "fala": "A lua não me perguntou se eu queria. Por que você pergunta?",
+      "reporte": "Setenta pontos de vida, cura acelerada 20 e uma fraqueza que decide o combate: prata. Sem prata, você não vence, você cansa. Derrubar (Livre) na mordida coloca o alvo no chão, e no chão a garra acerta com vantagem. Líder da Matilha melhora a atitude de cães e lobos em um passo, então o aldeão raramente luta sozinho. Ele não é monstro de masmorra: é vizinho.",
+      "descricao": "Humanoide (humano) Médio, ND 2, Defesa 19 e 70 pontos de vida. Duas garras +12 (2d6+6) e mordida +12 (1d6+6). Cura acelerada 20 (anulada por prata). Derrubar (Livre): ao acertar a mordida, faz a manobra derrubar com +12. Líder da Matilha: melhora em um passo a atitude inicial de cães e lobos e permite usar Adestramento com eles.",
+      "fonte": "Dragão Brasil #220, p. 64."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Soldado Vampírico",
+      "fala": "Não sinta nada. É mais rápido assim.",
+      "reporte": "Cinquenta pontos de vida, Defesa 26, cura acelerada 10 e RD 5 contra luz. O que assusta não é o número, é o deslocamento: 15m andando e 15m escalando. Ele sobe parede como você anda no corredor. Espada longa x2 +22 (1d10+10). Soldado não negocia, não foge e não se distrai: é o tipo de inimigo que existe para gastar recurso do grupo antes do chefe.",
+      "descricao": "Morto-vivo Médio, ND 6, Defesa 26 e 50 pontos de vida. Espada longa x2 +22 (1d10+10, 19). Cura acelerada 10 e redução de dano 5/luz. Deslocamento 15m e escalada 15m. Visão no escuro.",
+      "fonte": "Dragão Brasil #220, p. 64."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Vampiro Neófito",
+      "fala": "Fique quieto. Eu só quero lembrar como era ter um coração.",
+      "reporte": "O mais novo da linhagem e o mais perigoso de conversar: Dominação Vampírica (Von CD 20) deixa a vítima confusa, enfeitiçada ou fascinada até o fim da cena, ou apaga a última hora de memória. Uma vez por criatura. Cento e quarenta pontos de vida, cura acelerada 5 e RD 5/luz. Um neófito não vence o grupo na espada, vence na memória: ninguém consegue relatar o que esqueceu.",
+      "descricao": "Morto-vivo Médio, ND 5, Defesa 27 e 140 pontos de vida. Duas garras +17 (1d8+10 mais 1d10 de trevas). Cura acelerada 5 e redução de dano 5/luz. Dominação Vampírica (Padrão): humanoide em alcance curto fica confuso, enfeitiçado ou fascinado até o fim da cena, ou perde as memórias da última hora (Vontade CD 20 evita, uma vez por criatura).",
+      "fonte": "Dragão Brasil #220, p. 68."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Vampiro Fidalgo",
+      "fala": "Você me oferece o pescoço com essa educação toda. É quase comovente.",
+      "reporte": "Duzentos e oitenta pontos de vida, Defesa 34 e Reflexos +21: não dá para cercar, ele sai de qualquer cerco. A espada longa causa 1d8+18 mais 2d10 de trevas, e a garra idem. Dominação Vampírica com Von CD 20 continua sendo a ameaça real, porque fidalgo não luta para matar, luta para colecionar. Se ele conversar em vez de atacar, é pior: já está escolhendo quem vai ficar.",
+      "descricao": "Morto-vivo Médio, ND 8, Defesa 34 e 280 pontos de vida. Espada longa +26 (1d8+18, 18, mais 2d10 de trevas) e garra +26 (1d8+18 mais 2d10 de trevas). Cura acelerada 5, RD 5/luz. Dominação Vampírica (Padrão): humanoide em alcance curto fica confuso, enfeitiçado ou fascinado, ou perde a memória da última hora (Vontade CD 20 evita).",
+      "fonte": "Dragão Brasil #220, p. 68."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Vampiro Príncipe da Noite",
+      "fala": "Vocês vieram até aqui. Deixem que eu decida se voltam.",
+      "reporte": "Setecentos e cinquenta pontos de vida, Defesa 54, Reflexos +30 e cura acelerada 10. Deslocamento 18m, escalando 18m. Cada ataque que acerta soma 2d10 de trevas, e ele tem quatro por rodada entre espada e garra. Contra o príncipe não existe atrito: existe uma decisão, tomada antes do combate, sobre quem vai morrer primeiro. Dominação com Vontade CD 20 tira do grupo uma ação por cena.",
+      "descricao": "Morto-vivo Médio, ND 16, Defesa 54 e 750 pontos de vida. Espada longa x2 +46 (2d8+25, 17, mais 2d10 de trevas) e garra x2 +46 (2d6+25 mais 2d10 de trevas). Cura acelerada 10, RD 10/luz. Deslocamento 18m e escalada 18m. Dominação Vampírica (Padrão): humanoide em alcance curto fica confuso, enfeitiçado ou fascinado, ou perde a memória da última hora (Vontade CD 20 evita).",
+      "fonte": "Dragão Brasil #220, p. 70."
+    },
+    {
+      "pack": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "nome": "Condessa Sirissa Tarvela",
+      "fala": "Aparência apaixonante é um verbo, meu caro. Eu a exerço.",
+      "reporte": "Quatrocentos pontos de vida, Defesa 42, evasão aprimorada e 2d10 de trevas em cada ataque. O problema começa antes do primeiro golpe: Aparência Apaixonante exige Vontade CD 36 da primeira criatura inteligente que a atacar em cada cena, e quem falha perde a ação e fica enfeitiçada. Ou seja, o grupo pode perder o turno de abertura inteiro, de graça, por educação. Contra a condessa, ataque de longe e em silêncio.",
+      "descricao": "Morto-vivo Médio, ND 16, Defesa 42 e 400 pontos de vida. Adaga x2 +44 (2d4+40, 17, mais 2d10 de trevas) e garra +44 (2d6+40, mais 2d10 de trevas). Aparência Apaixonante: a primeira criatura inteligente que a atacar em cada cena faz Vontade CD 36; falhando, perde a ação e fica enfeitiçada. Cura acelerada 10, evasão aprimorada, RD 10/luz, deslocamento 18m.",
+      "fonte": "Dragão Brasil #220, p. 72."
+    }
+  ]
+}

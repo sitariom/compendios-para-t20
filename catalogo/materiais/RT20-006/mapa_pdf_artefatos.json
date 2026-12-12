@@ -1,33 +1,14 @@
 {
   "material_id": "RT20-006",
-  "cobertura_pdf": "100% (11/11)",
-  "gerado_em": "2026-12-10T21:14:21.807Z",
+  "cobertura_pdf": "100% (18/18)",
+  "gerado_em": "2026-12-08T01:32:27.192Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-006:dd06Act000000001",
-      "nome": "sir ae goro n",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000001",
-      "pack_destino_hierarquico": "rt20-006-ameacas",
-      "paginas_pdf": [
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-006:dd06Act000000002",
+      "artefato_id": "actor:rt20-006:4ZHhym26khxE9Piv",
       "nome": "Cavaleiro Iniciante",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000002",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.4ZHhym26khxE9Piv",
       "pack_destino_hierarquico": "rt20-006-ameacas",
       "paginas_pdf": [
         2,
@@ -57,14 +38,152 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-006:dd06Act000000003",
-      "nome": "dame Lia",
+      "artefato_id": "actor:rt20-006:5heGzdI5yJ7T07F9",
+      "nome": "Sir Aegoron",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000003",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.5heGzdI5yJ7T07F9",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        19,
+        20,
+        22,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:8n4KE3MCFMLfRtuL",
+      "nome": "Serpe Jovem",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.8n4KE3MCFMLfRtuL",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        9,
+        24
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:E0FBOsxhVwYQwHYt",
+      "nome": "Hanalendariana",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.E0FBOsxhVwYQwHYt",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        14,
+        15,
+        21,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:JkwfrmIQn9NSx5Wy",
+      "nome": "Cavaleiro Iniciante",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.JkwfrmIQn9NSx5Wy",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:Sq0VN5g6hVbq2jD1",
+      "nome": "Hanalendariana",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.Sq0VN5g6hVbq2jD1",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        14,
+        15,
+        21,
+        22
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:YBhU0MWwNwsMnMz0",
+      "nome": "Dame Lia",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.YBhU0MWwNwsMnMz0",
       "pack_destino_hierarquico": "rt20-006-ameacas",
       "paginas_pdf": [
         2,
@@ -89,14 +208,67 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-006:dd06Act000000004",
-      "nome": "Dennis stramm",
+      "artefato_id": "actor:rt20-006:bMJaAbndibgBw7Nt",
+      "nome": "Dame Lia",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000004",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.bMJaAbndibgBw7Nt",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        19,
+        20,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:e2nDiy25oAvipQv2",
+      "nome": "Serpe Jovem",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.e2nDiy25oAvipQv2",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        9,
+        24
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:fjOZT4LGrn1MOjtA",
+      "nome": "Dennis Stramm",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.fjOZT4LGrn1MOjtA",
       "pack_destino_hierarquico": "rt20-006-ameacas",
       "paginas_pdf": [
         2,
@@ -119,21 +291,32 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-006:dd06Act000000005",
-      "nome": "Hanalendariana",
+      "artefato_id": "actor:rt20-006:qell3ra0YwlmBzjF",
+      "nome": "Sir Aegoron",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000005",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.qell3ra0YwlmBzjF",
       "pack_destino_hierarquico": "rt20-006-ameacas",
       "paginas_pdf": [
         2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
         14,
-        15,
-        21,
-        22
+        16,
+        18,
+        19,
+        20,
+        22,
+        23
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
       "campos_mapeados": [
@@ -142,14 +325,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-006:dd06Act000000006",
+      "artefato_id": "actor:rt20-006:rPA3BTWWDyvqtBBg",
       "nome": "Sir Jann Marlinor",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000006",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.rPA3BTWWDyvqtBBg",
       "pack_destino_hierarquico": "rt20-006-ameacas",
       "paginas_pdf": [
         2,
@@ -173,35 +356,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-006:dd06Act000000007",
-      "nome": "serpe jovem",
+      "artefato_id": "actor:rt20-006:rny78Lf7tMAZjyEU",
+      "nome": "Dame Lia",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000007",
-      "pack_destino_hierarquico": "rt20-006-ameacas",
-      "paginas_pdf": [
-        2,
-        9,
-        24
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-006:dd06Act000000008",
-      "nome": "SOLDADO PURISTA",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.dd06Act000000008",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.rny78Lf7tMAZjyEU",
       "pack_destino_hierarquico": "rt20-006-ameacas",
       "paginas_pdf": [
         2,
@@ -212,9 +374,12 @@
         7,
         8,
         9,
+        10,
+        12,
+        14,
+        19,
         20,
-        21,
-        24
+        21
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
       "campos_mapeados": [
@@ -223,14 +388,78 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-006:dd06Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 6",
+      "artefato_id": "actor:rt20-006:z5BoxM9rqGAdlK5j",
+      "nome": "Dame Lia",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.z5BoxM9rqGAdlK5j",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        19,
+        20,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-006:zwaQH7ZxUdEagZyn",
+      "nome": "Dame Lia",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-ameacas.Actor.zwaQH7ZxUdEagZyn",
+      "pack_destino_hierarquico": "rt20-006-ameacas",
+      "paginas_pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        19,
+        20,
+        21
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-006:KNlvuXGqugEDkWEG",
+      "nome": "Duelo de Dragões — Edição 6 — p. 13–22",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-diarios.JournalEntry.dd06Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-diarios.JournalEntry.KNlvuXGqugEDkWEG",
       "pack_destino_hierarquico": "rt20-006-diarios",
       "paginas_pdf": [
         4,
@@ -244,36 +473,15 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:rt20-006:dd06Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 6",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-macros.Macro.dd06Mac000000001",
-      "pack_destino_hierarquico": "rt20-006-macros",
-      "paginas_pdf": [
-        4,
-        6,
-        24
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-006:dd06Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 6)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-006:p8nhmKn7skvHFHi0",
+      "nome": "Duelo de Dragões — Edição 6 — p. 3–12",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-tabelas.RollTable.dd06Tbl000000001",
-      "pack_destino_hierarquico": "rt20-006-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-diarios.JournalEntry.p8nhmKn7skvHFHi0",
+      "pack_destino_hierarquico": "rt20-006-diarios",
       "paginas_pdf": [
         4,
         6,
@@ -286,7 +494,28 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-006:r2S9i77LLi6DeEmN",
+      "nome": "Duelo de Dragões — Edição 6 — p. 23–28",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-006-diarios.JournalEntry.r2S9i77LLi6DeEmN",
+      "pack_destino_hierarquico": "rt20-006-diarios",
+      "paginas_pdf": [
+        4,
+        6,
+        24
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

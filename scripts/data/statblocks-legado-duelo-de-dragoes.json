@@ -1,0 +1,1591 @@
+{
+ "resumo": {
+  "pdf": "C:/Users/simoe/OneDrive/Documentos/t20/T20/T20_valido/Tormenta_20_JdA_Duelo_De_Dragoes.pdf",
+  "fichas": 167,
+  "completas": 52,
+  "incompletas": 115,
+  "paginas_com_ficha": 109
+ },
+ "fichas": [
+  {
+   "pagina": 24,
+   "nome": "(machadinhas)",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1/4",
+   "texto": "saqueador das uivantes \n(machadinhas) \nHumanoide (humano) Médio \nIniciativa +2, Percepção +1\nDefesa 10, Fort +2, Ref +2, Von –1\nPontos de Vida 4\nDeslocamento 9m (6q)\nCorpo a Corpo Machadinha x2 +7 (1d6+2, x3)\nÀ Distância Machadinha x2 +7 (1d6+2, x3)\nFor 0, Des 2, Con 2, Int –1, Sab 1, Car –1\nEquipamento Gibão de peles, machadinha x4. Tesouro\nND 1/4",
+   "faltando": []
+  },
+  {
+   "pagina": 24,
+   "nome": "(escudo)",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1/4",
+   "texto": "saqueador das uivantes \n(escudo) \nHumanoide (humano) Médio \nIniciativa +0, Percepção +1\nDefesa 12, Fort +2, Ref –1, Von +0\nPontos de Vida 6\nDeslocamento 9m (6q)\nCorpo a Corpo Lança +7 (1d6+3).\nÀ Distância Lança +7 (1d6+3).\nFor 0, Des 2, Con 2, Int –1, Sab 1, Car –1\nEquipamento Escudo pesado, gibão de peles, lança x2.\nND 1/4",
+   "faltando": []
+  },
+  {
+   "pagina": 47,
+   "nome": "golem de nor",
+   "tipo_linha": "Construto médio",
+   "nd": "ND 1",
+   "texto": "Iniciativa +3, Percepção +6, visão no escuro\nDefesa 17, Fort +11, Ref –1, Von +5, imunidade a frio,\nredução de fogo 10\nPontos de Vida 35\nDeslocamento 6m (4q)\nCorpo a Corpo Espada longa +9 (1d8+8, 19).\nEscudo de Gelo (Padrão) Uma vez por cena, o golem de\nNor recebe 25 PV temporários. Se uma criatura acertar um \nataque corpo a corpo contra o golem enquanto ele tiver \nestes PV temporários, ela fica enredada (Fort CD 14 evita).\nFor 3, Des 0, Con 3, Int —, Sab 0, Car –5\nEquipamento Escudo pesado, espada longa. Tesouro\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 48,
+   "nome": "thalassa",
+   "tipo_linha": "Humanoide (sereia) médio",
+   "nd": "ND 5",
+   "texto": "Iniciativa +12, Percepção +6, visão no escuro\nDefesa 24, Fort +5, Ref +11, Von +17, redução de frio 30\nPontos de Vida 200\nDeslocamento 9m (6q)\nPontos de Mana 25\nCorpo a Corpo ou À Distância Tridente certeiro x2 +17\n(1d8+5 mais 2d10 frio, 18)\nArmas Árticas (Movimento) Thalassa pode criar uma arma\nsimples ou marcial de uma mão com uma melhoria, feita \nde gelo. A arma dura até o final da cena, conta como uma \narma mágica e causa 2d10 pontos de dano adicionais de \nfrio, além de seu dano normal. Ela costuma optar por um \ntridente certeiro. e\nMagia Gélida Thalassa soma seu Carisma no dano de magias\nque causem dano de frio (já contabilizado).\nDurona (Reação) Sempre que sofre dano, Thalassa pode\nreduzir esse dano à metade. Recarga (fazer um acerto \ncrítico com o tridente ou outra arma ártica).\nEspecialista em Conchas Thalassa sempre pode escolher\n10 quando joga conchas e recebe +4 em seus testes de \nJogatina quando faz isso.\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 48,
+   "nome": "kallyadranoch",
+   "tipo_linha": "Humanoide Médio",
+   "nd": "ND 1/2",
+   "texto": "Iniciativa +4, Percepção +2, faro, visão no escuro\nDefesa 13, Fort +3, Ref +0, Von +5\nPontos de Vida 6\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga cruel x2 +9 (1d4+3, 19).\nSopro de Dragão (Padrão) Criaturas em um cone de 6m\nsofrem 2d10 pontos de dano de frio, e ficam lentas por 1d4\nCultistas: por que \nCultistas: por que\ntão fanáticos?\ntão fanáticos?\nND 1/2",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 48,
+   "nome": "lobo branco",
+   "tipo_linha": "Animal médio",
+   "nd": "ND 1/2",
+   "texto": "Iniciativa +5, Percepção +6, faro, visão na penumbra\nDefesa 14, Fort +6, Ref +3, Von +1\nND 1/2",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 69,
+   "nome": "carcaju",
+   "tipo_linha": "Animal Pequeno",
+   "nd": "ND 1",
+   "texto": "Iniciativa +6, Percepção +5, faro, visão na penumbra\nDefesa 15, Fort +10, Ref +5, Von +0, evasão\nPontos de Vida 26\nDeslocamento 12m (8q), escalar 9m (6q)\nCorpo a Corpo Duas garras +9 (1d4+2, 18) e mordida +9\n(1d6+2).\nFerocidade Quando sofre dano, o carcaju recebe +2 em\ntestes de ataque e rolagens de dano até o fim de seu \npróximo turno.\nResiliência O carcaju não fica inconsciente quando é\nreduzido a 0 PV ou menos. Quando é reduzido a -13 PV, \nmorre — ou fica inconsciente no caso de dano não letal.\nFor 2, Des 2, Con 3, Int –4, Sab 1, Car 0\nPerícias Atletismo +6, Intimidação +4, Sobrevivência +8.\nTesouro Nenhum.\nCerise, Acólita \nde Kallyadranoch\nCerise nasceu em uma das muitas tribos humanas\ndas Uivantes. Desde cedo sabia que havia algo de \ndiferente — sua família compartilhava da pele clara, \ndos olhos azuis e do cabelo loiro, mas somente Cerise \ntinha uma cauda coberta pelas mesmas escamas bran-\ncas que se espalhavam por seus ombros, cotovelos, \ncostas e pela parte de trás de suas pernas. Sempre \nque o assunto surgia, seus pais evitavam dar maiores \nexplicações. Ela nunca soube exatamente a origem \ndo sangue de dragão que corria em suas veias, mas\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 69,
+   "nome": "cerise",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 3",
+   "texto": "Iniciativa +4, Percepção +7, visão no escuro\nDefesa 19, Fort +10, Ref +3, Von +14, redução de frio 10\nPontos de Vida 60\nDeslocamento 9m (6q)\nPontos de Mana 29\nCorpo a Corpo Cauda +13 (1d8+3)\nAura de Medo (Livre, 2 PM) Cerise gera uma aura de medo\nde 9m de raio que dura até o fim da cena. Todos os inimi-\ngos que entrarem na aura ficam abalados até o fim da cena \n(Von CD 19 evita e a criatura fica imune a esta habilidade \npor um dia). e\nServos do Dragão (Completa, 2 PM) Cerise invoca 2d4+1\nkobolds, que surgem em espaços desocupados em alcance \ncurto. Quando são invocados, e no início de cada turno \nda acólita, cada kobold pode se mover 9m ou causar\nND 3",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 70,
+   "nome": "hip higgarin",
+   "tipo_linha": "Humanoide (hynne) Pequeno",
+   "nd": "ND 5",
+   "texto": "hip higgarin \nHumanoide (hynne) Pequeno \nIniciativa +9, Percepção +8\nDefesa 27, Fort +5, Ref +17, Von +11\nPontos de Vida 140\nDeslocamento 6m (4q)\nCorpo a Corpo Machadinha precisa x2 +17 (1d6+7 corte,\n19/x3).\nÀ Distância Bola de neve x4 +17 (2d6+4 frio, alcance médio).\nCampeão de Arremesso Hip guarda e saca bolas de neve e\narmas de arremesso como uma ação livre, e o alcance de \nseus ataques com essas armas aumenta em uma categoria \n(já contabilizado). Ele também pode fazer ataques à dis-\ntância contra oponentes envolvidos em combate corpo a \ncorpo sem sofrer a penalidade de –5 no teste de ataque.\nSaraivada Congelante Uma criatura atingida na mesma\nrodada por duas ou mais bolas de neve arremessadas por \nHip fica lenta por 1 rodada (Fort CD 20 evita).\nSorte Salvadora Uma vez por cena, quando faz um teste de\nresistência, Hip pode rolar este teste novamente.\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 71,
+   "nome": "superior",
+   "tipo_linha": "Espírito Grande",
+   "nd": "ND 3",
+   "texto": "Iniciativa +1, Percepção +5, visão no escuro\nDefesa 22, Fort +15, Ref +10, Von +2, imunidade a frio,\nvulnerabilidade a fogo\nPontos de Vida 100\nDeslocamento 12m (8q)\nCorpo a Corpo Garras x2 +14 (1d10+5) ou mordida +14\n(2d12+8).\nCaminhada Ártica O kallyagrai do frio superior ignora terreno\ndifícil em terreno ártico ou em outros terrenos quando o \nsolo está coberto de neve ou gelo.\nForma de Névoa (Completa) O kallyagrai se transforma\nem uma pequena nuvem gélida. Nessa forma, seu deslo-\ncamento se torna voo 6m, ele recebe imunidade a dano \nnão mágico de corte, impacto e perfuração, e pode passar \npor qualquer fresta por onde ar poderia passar, mas não \npode carregar itens (ao se transformar, ele larga quaisquer \nobjetos que esteja segurando). Além disso, nessa forma \nele pode ocupar o mesmo espaço que outras criaturas e \nqualquer criatura que comece seu próprio turno no mesmo \nespaço que ele sofre 3d8 pontos de dano de frio (Fort CD \n17 evita). Recarga (devorar o coração de um humanoide).\nSopro Gelado (Padrão) O kallyagrai sopra ar gélido em\num cone de 9m, causando 4d10 pontos de dano de frio \n(Fort CD 17 reduz à metade). Criaturas de tamanho Grande \nou menor que falhem na resistência ficam caídas e são \nempurradas 6m na direção oposta. Recarga (movimento).\nND 3",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 71,
+   "nome": "inferior",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 1",
+   "texto": "Iniciativa +3, Percepção +1, visão no escuro\nDefesa 16, Fort +11, Ref +5, Von +0, imunidade a frio,\nvulnerabilidade a fogo\nPontos de Vida 36\nDeslocamento 9m (6q)\nCorpo a Corpo Garras x2 +9 (1d8+3) ou mordida (1d10+3).\nMaldição Álgida\nND 1",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 72,
+   "nome": "kobold patrulheiro",
+   "tipo_linha": "Monstro (kobold) Pequeno",
+   "nd": "ND 1/2",
+   "texto": "Defesa 14, Fort +3, Ref +5, Von +0\nPontos de Vida 6\nDeslocamento 9m (6q)\nCorpo a Corpo Lança +9 (1d6+1).\nÀ Distância Funda +9 (1d4+6).\nCovarde Oportunista Os ataques do kobold patrulheiro\ncausam +1d4 pontos de dano contra inimigos que já \nsofreram dano na rodada.\nFor 1, Des 2, Con 0, Int –1, Sab 0, Car –1\nPerícias Furtividade +8.\nEquipamento Balas x10, funda, lança. Tesouro Metade.\nkobold corajoso \nMonstro (kobold) Pequeno\nIniciativa +4, Percepção +0, sensibilidade a luz, visão no\nescuro.\nDefesa 15, Fort +0, Ref +5, Von +11, resistência a medo +2\nPontos de Vida 45\nDeslocamento 9m (6q)\nCorpo a Corpo Cimitarra cruel precisa x2 +9 (1d6+4, 17).\nAqui Tem Coragem (Reação) Quando o kobold corajoso\nfizer um acerto crítico, pode fazer um ataque com \nsua cimitarra.\nND 1/2",
+   "faltando": []
+  },
+  {
+   "pagina": 72,
+   "nome": "kobold corajoso",
+   "tipo_linha": "Monstro (kobold) Pequeno",
+   "nd": "ND 1",
+   "texto": "Defesa 15, Fort +0, Ref +5, Von +11, resistência a medo +2\nPontos de Vida 45\nDeslocamento 9m (6q)\nCorpo a Corpo Cimitarra cruel precisa x2 +9 (1d6+4, 17).\nAqui Tem Coragem (Reação) Quando o kobold corajoso\nfizer um acerto crítico, pode fazer um ataque com \nsua cimitarra.\nPequeno, Mas Ruim Quando faz uma investida, o ko-\nbold não sofre penalidade na Defesa e não precisa \npercorrer uma linha reta.\nFor 1, Des 3, Con 2, Int –1, Sab 0, Car 2\nPerícias Furtividade +4\nEquipamento Brunea, cimitarra cruel preci-\nsa, escudo grande. Tesouro Nenhum.\nOrendir \nNomarion\nEsse caravaneiro humano é\nambicioso e ousado. Não teme \ninvestir em negócios arriscados \nnem arriscar a própria pele para conse-\nguir maximizar os lucros. Muitos de seus \ncompatriotas o consideram imprudente, \nmas ele não se importa.\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 118,
+   "nome": "guerra adepto",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 4",
+   "texto": "Iniciativa +7, Percepção +5\nDefesa 22, Fort +6, Ref +11, Von +16, resistência a magia +2\nPontos de Vida 82\nDeslocamento 6m (4q)\nVíbora Enjaulada\nND 4",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 119,
+   "nome": "mineiros bêbados",
+   "tipo_linha": "Humanoide (bando, humano) Grande",
+   "nd": "ND 3",
+   "texto": "Iniciativa –1, Percepção –2\nDefesa 19, Fort +13, Ref +0, Von +5\nPontos de Vida 70\nDeslocamento 9m (6q)\nCorpo a Corpo [bando] Pancadaria +12 (5d6+1)\nBando Se um ataque do bando de mineiros bêbados exceder\na Defesa do inimigo por 10 ou mais, ele causa o dobro \ndo dano. Se um ataque do bando errar, ele ainda assim \ncausa metade do dano. Um bando é imune a manobras \nde combate e efeitos que afetam apenas uma criatura e \nnão causam dano, mas tem vulnerabilidade a dano de \nárea (sofre 50% a mais de dano). Um personagem com o \npoder Trespassar que acerte a criatura pode usá-lo para \nfazer um ataque adicional contra ela (mas apenas uma \nvez por turno).\nBêbados De Cair O bando sofre –2 em testes de perícias\nbaseadas em Destreza e Sabedoria (já contabilizado).\nFor 1, Des 0, Con 2, Int 0, Sab 0, Car 0\nTesouro Nenhum.\nND 3",
+   "faltando": []
+  },
+  {
+   "pagina": 119,
+   "nome": "corcel de comando",
+   "tipo_linha": "Construto Grande",
+   "nd": "ND 3",
+   "texto": "Iniciativa +5, Percepção +3, visão no escuro\nDefesa 19, Fort +13, Ref +9, Von +5, redução de corte,\nimpacto e perfuração 5\nPontos de Vida 82\nDeslocamento 15m (10q), sem redução por terreno difícil\nCorpo a Corpo Duas pancadas +12 (1d10+5).\nMagia para matar!\nMagia para matar!\nND 3",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 120,
+   "nome": "trança-castanha",
+   "tipo_linha": "Humanoide (anão) Médio",
+   "nd": "ND 4",
+   "texto": "Defesa 23, Fort +16, Ref +4, Von +10, resistência a encan-\ntamento +2\nND 4",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 122,
+   "nome": "dame Lia",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 27, Fort +6, Ref +12, Von +18, resistência a veneno +5\nPontos de Vida 244\nDeslocamento 6m (4q)\nPontos de Mana 18\nCorpo a Corpo Mangual certeiro x2 +18 (2d8+10 mais\nveneno).\nBaluarte (Reação, 1 PM) Quando Dame Lia sofre um ataque\nou faz um teste de resistência, ela recebe +2 na Defesa e \nnos testes de resistência até o início do seu próximo turno.\nDuelo (Livre, 2 PM) Lia recebe +2 em testes de ataque e\nrolagens de dano contra um oponente a sua escolha em \nalcance curto. Este bônus dura até o fim da cena ou até \nela atacar outro oponente.\nNascida na Sela Lia passa automaticamente em testes de\nCavalgar para não cair da montaria quando sofre dano, e \nnão sofre penalidades para atacar à distância enquanto \nmontada. Além disso, quando faz uma investida monta-\nda, ela pode fazer dois ataques com seu mangual, causa \n+2d8 pontos de dano em cada um deles e pode continuar \nse movendo depois do ataque. Ela deve se mover em \nlinha reta e seu movimento máximo ainda é o dobro do \nseu deslocamento.\nOlhar Atordoante (Movimento, 1 PM) Uma criatura em\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 122,
+   "nome": "ogra escravizada",
+   "tipo_linha": "Humanoide (gigante) Grande",
+   "nd": "ND 4",
+   "texto": "Iniciativa +3, Percepção +1, visão na penumbra\nDefesa 23, Fort +16, Ref +10, Von +0, resistência a mental +2\nPontos de Vida 126\nDeslocamento 9m (6q)\nND 4",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 123,
+   "nome": "sargento-mor purista",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 3",
+   "texto": "sargento-mor purista \nHumanoide (humano) Médio \nIniciativa +4, Percepção +3\nDefesa 24, Fort +14, Ref +9, Von +5\nPontos de Vida 105\nDeslocamento 6m (4q)\nCorpo a Corpo Espada bastarda +14 (1d12+15, 19).\nÀ Distância Besta pesada +12 (1d12+10, 19).\nLutar em Formação Se o sargento-mor purista estiver\nadjacente a um aliado que também possua este poder, \nrecebe +2 em testes de ataque e Defesa.\nVarrer (Livre) Uma vez por rodada, quando o sargento-mor\nfaz um ataque corpo a corpo e reduz os pontos de vida do \nalvo para 0 ou menos, pode realizar um ataque adicional \ncontra outra criatura em seu alcance.\nFor 4, Des 1, Con 4, Int 0, Sab 0, Car 0\nEquipamento Armadura completa, besta pesada, escudo\nND 3",
+   "faltando": []
+  },
+  {
+   "pagina": 123,
+   "nome": "soldado purista",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1/2",
+   "texto": "soldado purista \nHumanoide (humano) Médio \nIniciativa +4, Percepção +1\nDefesa 20, Fort +10, Ref +4, Von +1\nPontos de Vida 20\nDeslocamento 6m (4q)\nCorpo a Corpo Espada bastarda +9 (1d10+9, 19).\nÀ Distância Besta pesada +7 (1d12+4, 19).\nLutar em Formação Se o soldado estiver adjacente a um\naliado que também possua este poder, recebe +2 em testes \nde ataque e Defesa.\nFor 3, Des 1, Con 3, Int 0, Sab –1, Car 0\nEquipamento Besta pesada, escudo pesado, espada bastar-\nND 1/2",
+   "faltando": []
+  },
+  {
+   "pagina": 123,
+   "nome": "recruta purista",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1",
+   "texto": "Iniciativa +3, Percepção +0\nDefesa 16, Fort +6, Ref +2, Von +0\nPontos de Vida 10\nDeslocamento 6m (4q)\nCorpo a Corpo Alabarda +8 (1d10+5, x3).\nÀ Distância Besta leve +7 (1d8, 19).\nLutar em Formação Se o recruta estiver adjacente a um\naliado que também possua este poder, recebe +2 em testes \nde ataque e Defesa.\nFor 2, Des 1, Con 2, Int –1, Sab –1, Car 0\nEquipamento Alabarda, besta leve, cota de malha. Tesouro\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 147,
+   "nome": "Cavaleiro Iniciante",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 3",
+   "texto": "Iniciativa +3, Percepção +3\nDefesa 22, Fort +16, Ref +3, Von +8, resistência a medo +2\nPontos de Vida 100\nDeslocamento 6m (4q)\nCorpo a Corpo Espada longa x2 +12 (1d8+6, 19).\nCavaleiro Iniciante O cavaleiro iniciante passa automati-\ncamente em testes de Cavalgar para não cair da montaria \nquando sofre dano, e não sofre penalidades para atacar \nà distância enquanto montado.\nCorcel de Batalha O cavaleiro cavalga um cavalo de guerra\n(veja Tormenta20, p. 262). Enquanto ele estiver montado, \nseu deslocamento se torna 15m, ele recebe uma ação de \nmovimento extra por turno (apenas para se deslocar) e \n+2 nos testes de ataque corpo a corpo.\nDuelo (Livre) Uma vez por rodada, o cavaleiro escolhe\num oponente em alcance curto e recebe +2 em testes de \nataque e rolagens de dano contra ele até o fim da cena ou \naté atacar outro oponente.\nFor 3, Des 1, Con 3, Int 0, Sab 1, Car 3\nPerícias Atletismo +6, Cavalgar +4, Diplomacia +6, Guerra\n+3, Nobreza +3.\nEquipamento Cavalo de guerra, escudo pesado, espada\nND 3",
+   "faltando": []
+  },
+  {
+   "pagina": 147,
+   "nome": "sir aegoron",
+   "tipo_linha": "Humanoide (elfo) Médio",
+   "nd": "ND 13",
+   "texto": "Iniciativa +18, Percepção +13, visão no escuro\nDefesa 44, Fort +26, Ref +26, Von +13, resistência a encan-\ntamento e paralisia +5, redução de dano 10\nPontos de Vida 650\nDeslocamento 6m (4q), voo 12m (8q)\nCorpo a Corpo Cimitarra ameaçadora precisa de mitral x3\n+37 (4d8+25, 13).\nCavaleiro Cerúleo Aegoron passa automaticamente em\ntestes de Cavalgar para não cair da montaria quando sofre \ndano, e não sofre penalidades para atacar à distância \nenquanto montado. Além disso, quando faz uma investida \nmontada, ele pode fazer três ataques com sua cimitarra, \ncausando +2d8 pontos de dano em cada um deles e \npodendo continuar se movendo depois do ataque. Ele \ndeve se mover em linha reta e seu movimento máximo \nainda é o dobro do seu deslocamento.\nCéu É Tudo Aquilo Acima do Chão (Movimento) Aegoron\npode fazer um teste de Acrobacia com CD igual à Defesa \nde um inimigo em alcance curto. Caso tenha sucesso, até o \nfinal da rodada, todos os seus ataques contra esse inimigo \nrecebem os benefícios de uma investida, sem que precise \nusar a ação investida. Recarga (movimento).\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 148,
+   "nome": "dame Lia",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 27, Fort +6, Ref +12, Von +18, resistência a veneno +5\nPontos de Vida 240\nDeslocamento 6m (4q)\nPontos de Mana 18\nCorpo a Corpo Mangual certeiro x2 +18 (2d8+10 mais\nveneno).\nBaluarte (Reação, 1 PM) Quando Dame Lia sofre um ataque\nou faz um teste de resistência, ela recebe +2 na Defesa e \nnos testes de resistência até o início do seu próximo turno.\nDuelo (Livre, 2 PM) Lia recebe +2 em testes de ataque e\nrolagens de dano contra um oponente a sua escolha em \nalcance curto. Este bônus dura até o fim da cena ou até \nela atacar outro oponente.\nNascida na Sela Lia passa automaticamente em testes de\nCavalgar para não cair da montaria quando sofre dano, e \nnão sofre penalidades para atacar à distância enquanto \nmontada. Além disso, quando faz uma investida monta-\nda, ela pode fazer dois ataques com seu mangual, causa \n+2d8 pontos de dano em cada um deles e pode continuar \nse movendo depois do ataque. Ela deve se mover em \nlinha reta e seu movimento máximo ainda é o dobro do \nseu deslocamento.\nOlhar Atordoante (Movimento, 1 PM) Uma criatura em\nalcance curto fica atordoada por 1 rodada (apenas uma \nvez por cena; Fort CD 22 evita).\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 149,
+   "nome": "Dennis stramm",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 7",
+   "texto": "Iniciativa +8, Percepção +8\nDefesa 31, Fort +20, Ref +7, Von +14, resistência a medo +6\nPontos de Vida 280\nDeslocamento 6m (4q)\nCorpo a Corpo Espada longa x3 +24 (3d8+6, 19).\nÀ Distância Besta leve +20 (2d8, 19).\nDurão (Reação) Quando sofre dano, Dennis Stramm reduz\nesse dano à metade. Recarga (fazer um acerto crítico).\nInstruir (Movimento) Dennis faz um teste de Guerra para\najudar (veja Tormenta20, p. 221) o próximo teste de ataque, \nfeito em até uma rodada, de um aliado em alcance curto \nque possa ouvi-lo.\nFor 3, Des 1, Con 6, Int 0, Sab 1, Car 1\nPerícias Guerra +22, Intimidação +18.\nEquipamento Armadura completa, besta leve, escudo\npesado, espada longa. Tesouro Padrão.\nParceiro (Veterano) Dennis fornece +1 na Defesa e permite\nque você use a habilidade Durão (como na classe guerrei-\nro). Se já a possui, o custo para usá-la diminui em –1 PM.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 151,
+   "nome": "Sir Jann Marlinor",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +8, Percepção +8\nDefesa 27, Fort +18, Ref +6, Von +12, resistência a medo +6\nPontos de Vida 240\nDeslocamento 9m (6q).\nPontos de Mana 0\nCorpo a Corpo Lança montada +20 (6d8+14, x3, alcance\n3m) ou espada longa +20 (1d8+14, 19).\nPoder Usurpado (Padrão) Uma criatura em alcance curto\nsofre 10d8 pontos de dano de fogo (Ref CD 22 reduz à \nmetade). Com uma ação de movimento, Sir Jann Marlinor \npode trocar esse dano para ácido, eletricidade ou frio.\nProdígio da Cavalaria Sir Jann Marlinor passa automati-\ncamente em testes de Cavalgar para não cair da montaria \nquando sofre dano, e não sofre penalidades para atacar \nà distância enquanto montado. Além disso, quando faz \numa investida montada, causa +2d8 pontos de dano e \npode continuar se movendo depois do ataque. Ele deve \nse mover em linha reta e seu movimento máximo ainda \né o dobro do seu deslocamento.\nMontaria Sem Nome Sir Jann Marlinor cavalga uma serpe\n(Tormenta20, p. 293). Enquanto está montado tem des-\nlocamento de voo 18m e recebe +1d12 em rolagens de \ndano corpo a corpo.\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 152,
+   "nome": "serpe jovem",
+   "tipo_linha": "Monstro Médio",
+   "nd": "ND 3",
+   "texto": "Iniciativa +5, Percepção +5, faro, visão no escuro\nDefesa 20, Fort +9, Ref +15, Von +3, imunidade a\nparalisia\nPontos de Vida 120\nDeslocamento 9m (6q), voo 18m (12q)\nCorpo a Corpo Mordida +14 (2d6+5) e ferrão +14 (1d8+5\nmais veneno).\nAgarrar Aprimorado (Livre) Mordida (teste +14).\nVeneno Peçonha concentrada (perde 1d12 pontos de\nvida por rodada durante 3 rodadas, Fort CD 17 reduz \na duração para uma rodada).\nFor 4, Des 2, Con 4, Int –2, Sab 1, Car –1\nTesouro 1d4 doses de peçonha concentrada (CD 18 para \nextrair).\ntropas puristas \nna garganta do troll\nND 3",
+   "faltando": []
+  },
+  {
+   "pagina": 152,
+   "nome": "SOLDADO PURISTA",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1",
+   "texto": "Iniciativa +4, Percepção +1\nDefesa 20, Fort +10, Ref +4, Von +1\nPontos de Vida 20\nDeslocamento 6m (4q)\nCorpo a Corpo Espada bastarda +9 (1d10+9, 19).\nÀ Distância Besta pesada +7 (1d12+4, 19).\nLutar em Formação Se o soldado purista estiver adjacente\na um aliado que também possua este poder, recebe +2 \nem testes de ataque e em Defesa.\nFor 3, Des 1, Con 3, Int 0, Sab –1, Car 0\nEquipamento Besta pesada, escudo pesado, espada bastarda\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 176,
+   "nome": "sir aegoron",
+   "tipo_linha": "Humanoide (elfo) Médio",
+   "nd": "ND 13",
+   "texto": "Iniciativa +18, Percepção +13, visão no escuro\nDefesa 44, Fort +26, Ref +26, Von +13, resistência a encan-\ntamento e paralisia +5, redução de dano 10\nPontos de Vida 650\nDeslocamento 6m (4q), voo 12m (8q)\nCorpo a Corpo Cimitarra ameaçadora precisa de mitral x3\n+37 (4d8+25, 13).\nCavaleiro Cerúleo Aegoron passa automaticamente em\ntestes de Cavalgar para não cair da montaria quando sofre \ndano, e não sofre penalidades para atacar à distância \nenquanto montado. Além disso, quando faz uma investida \nmontada, ele pode fazer três ataques com sua cimitarra, \ncausando +2d8 pontos de dano em cada um deles e \npodendo continuar se movendo depois do ataque. Ele \ndeve se mover em linha reta e seu movimento máximo \nainda é o dobro do seu deslocamento.\nCéu É Tudo Aquilo Acima do Chão (Movimento) Aegoron\npode fazer um teste de Acrobacia com CD igual à Defesa \nde um inimigo em alcance curto. Caso tenha sucesso, até o \nfinal da rodada, todos os seus ataques contra esse inimigo \nrecebem os benefícios de uma investida, sem que precise \nusar a ação investida. Recarga (movimento).\nProteger Sempre Quando Aegoron encerra seu turno a até\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 177,
+   "nome": "Cavaleiro Iniciante",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 1/2",
+   "texto": "Iniciativa +3, Percepção +3\nDefesa 22, Fort +16, Ref +3, Von +8, resistência a medo +2\nPontos de Vida 100\nDeslocamento 6m (4q)\nCorpo a Corpo Espada longa x2 +12 (1d8+6, 19).\nCavaleiro Iniciante O cavaleiro iniciante passa automati-\ncamente em testes de Cavalgar para não cair da montaria \nquando sofre dano, e não sofre penalidades para atacar \nà distância enquanto montado.\nCorcel de Batalha O cavaleiro cavalga um cavalo de guerra\n(veja Tormenta20, p. 262). Enquanto ele estiver montado, \nseu deslocamento se torna 15m, ele recebe uma ação de \nmovimento extra por turno (apenas para se deslocar) e \n+2 nos testes de ataque corpo a corpo.\nDuelo (Livre) Uma vez por rodada, o cavaleiro escolhe\num oponente em alcance curto e recebe +2 em testes de \nataque e rolagens de dano contra ele até o fim da cena ou \naté atacar outro oponente.\nFor 3, Des 1, Con 3, Int 0, Sab 1, Car 3\nPerícias Atletismo +6, Cavalgar +4, Diplomacia +6, Guerra\nND 1/2",
+   "faltando": []
+  },
+  {
+   "pagina": 178,
+   "nome": "dame Lia",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 27, Fort +6, Ref +12, Von +18, resistência a veneno +5\nPontos de Vida 240\nDeslocamento 6m (4q)\nPontos de Mana 18\nCorpo a Corpo Mangual certeiro x2 +18 (2d8+10 mais\nveneno).\nBaluarte (Reação, 1 PM) Quando Dame Lia sofre um ataque\nou faz um teste de resistência, ela recebe +2 na Defesa e \nnos testes de resistência até o início do seu próximo turno.\nDuelo (Livre, 2 PM) Lia recebe +2 em testes de ataque e\nrolagens de dano contra um oponente a sua escolha em \nalcance curto. Este bônus dura até o fim da cena ou até \nela atacar outro oponente.\nNascida na Sela Lia passa automaticamente em testes de\nCavalgar para não cair da montaria quando sofre dano, e \nnão sofre penalidades para atacar à distância enquanto \nmontada. Além disso, quando faz uma investida monta-\nda, ela pode fazer dois ataques com seu mangual, causa \n+2d8 pontos de dano em cada um deles e pode continuar \nse movendo depois do ataque. Ela deve se mover em \nlinha reta e seu movimento máximo ainda é o dobro do \nseu deslocamento.\nOlhar Atordoante (Movimento, 1 PM) Uma criatura em\nalcance curto fica atordoada por 1 rodada (apenas uma \nvez por cena; Fort CD 22 evita).\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 179,
+   "nome": "veneno pequeno",
+   "tipo_linha": "Espírito (elemental) Pequeno",
+   "nd": "ND 2",
+   "texto": "Iniciativa +3, Percepção +5, percepção às cegas\nDefesa 17, Fort +13, Ref +2, Von +7, imunidade a acertos\ncríticos, atordoado, caído, efeitos de cansaço, metabolis-\nmo, paralisia e veneno\nPontos de Vida 49\nDeslocamento voo 6m (4q)\nÀ Distância Pústula asquerosa +12 (enjoado por 1d4 rodadas,\nalcance médio).\nCorpo Nocivo Quando o elemental do veneno pequeno sofre\ndano por um ataque corpo a corpo, o atacante perde 1d6 \npontos de vida por veneno, a menos que esteja usando \numa arma alongada.\nServo do Deus Dragão O elemental ignora imunidade a\nveneno de todas as criaturas, exceto servos e devotos de \nKallyadranoch.\nNão deve\nNão deve\nter um\nter um\ncheiro bom...\ncheiro bom...\nND 2",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 180,
+   "nome": "Hanalendariana",
+   "tipo_linha": "Humanoide (elfo) Médio",
+   "nd": "ND 17",
+   "texto": "Defesa 55, Fort +20, Ref +17, Von +24, cura acelerada 5,\nimunidade a efeitos de atordoamento, cansaço, dano \nde eletricidade, metamorfose e paralisia, resistência a \nmagia +5\nPontos de Vida 1.000\nDeslocamento 12m (8q), voo 24m (16q)\nCorpo a Corpo Espada enigma de mitral precisa elétrica\nmagnífica x4 +47 (6d6+10, 15, mais 4d6 eletricidade, \nalcance 3m).\nAsas da Tempestade (Padrão) Todas as criaturas em alcance\ncurto sofrem 6d6 pontos de dano de impacto e ficam caí-\ndas devido aos ventos fortes (Ref CD 44 reduz à metade e \nevita a condição). Recarga (passar uma rodada sem voar).\nMestra dos Enigmas Hana passa automaticamente em tes-\ntes de Conhecimento para mudar a forma de uma espada \nenigma. Ela pode mudar as formas como uma ação livre \ne, quando a arremessa em forma de lua crescente, a arma \nretorna para a sua mão imediatamente depois do ataque.\nReflexos Perfeitos (Reação) Quando sofre dano de um\nataque corpo a corpo, Hana evita esse dano e faz com \nque o atacante seja considerado desprevenido contra o \npróximo ataque dela, desde que feito em até 1 rodada. \nRecarga (fazer um acerto crítico).\nND 17",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 181,
+   "nome": "veneno inferior",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 1",
+   "texto": "Defesa 17, Fort +5, Ref +11, Von +0, imunidade a veneno\nPontos de Vida 35\nDeslocamento 12m (8q), escalada 6m (4q), natação 6m (4q)\nCorpo a Corpo Garras x2 +9 (1d8) e cauda +9 (2d8).\nAura Venenosa Criaturas que comecem seus turnos a\n1,5m do kallyagrai do veneno inferior perdem 1d12 \npontos de vida por veneno e ficam fracas (Fort CD 14 \nreduz a perda de vida à metade e evita a condição).\nCuspe pegajoso (Padrão) Uma criatura em alcance curto\nfica enredada por 1d4 rodadas (Ref CD 14 evita).\nExplosão de Esporos (Padrão) Todas as criaturas em\nalcance curto do kallyagrai perdem 2d12 pontos de vida \npor veneno e ficam fracas (Fort CD 14 reduz a perda de \nvida à metade e evita a condição). Recarga (usar uma ação \ncompleta para devorar o coração de um humanoide).\nFim Tóxico Quando um kallyagrai é reduzido a 0 PV, seu\ncorpo explode em uma nuvem venenosa. Criaturas em \num raio de 9m perdem 2d12 pontos de vida por veneno \ne ficam fracas (Fort CD 14 reduz a perda de vida à metade \ne evita a condição).\nFor 0, Des 5, Con 3, Int 0, Sab 1, Car –2\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 181,
+   "nome": "kobold corajoso",
+   "tipo_linha": "Monstro (kobold) Pequeno",
+   "nd": "ND 1",
+   "texto": "Defesa 15, Fort +0, Ref +5, Von +11, resistência a medo +2\nPontos de Vida 45\nDeslocamento 9m (6q)\nCorpo a Corpo Cimitarra cruel precisa x2 +9 (1d6+4, 17).\nAqui Tem Coragem (Reação) Quando o kobold corajoso faz\num acerto crítico, pode fazer um ataque com sua cimitarra.\nPequeno, Mas Ruim Quando faz uma investida, o kobold\ncorajoso não sofre penalidade na Defesa e não precisa \npercorrer uma linha reta.\nFor 1, Des 3, Con 2, Int –1, Sab 0, Car 2\nPerícias Furtividade +4\nEquipamento Brunea, cimitarra cruel precisa, escudo\ngrande. Tesouro Nenhum.\nParceiro (Iniciante) O kobold corajoso é um parceiro que\nfornece resistência a medo +2. Além disso, quando faz \num ataque você pode gastar 1 PM para rolar dois dados e \nusar o melhor resultado. Se esse ataque acertar e os dois \ndados mostrarem o mesmo número, o ataque se torna \num acerto crítico com multiplicador aumentado em 1.\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 181,
+   "nome": "kobold patrulheiro",
+   "tipo_linha": "Monstro (kobold) Pequeno",
+   "nd": "ND 1/2",
+   "texto": "Defesa 14, Fort +3, Ref +5, Von +0\nPontos de Vida 6\nDeslocamento 9m (6q)\nCorpo a Corpo Lança +9 (1d6+1).\nND 1/2",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 182,
+   "nome": "patrulha kobold",
+   "tipo_linha": "Monstro (kobold) Médio",
+   "nd": "ND 4",
+   "texto": "Defesa 23, Fort +10, Ref +15, Von +5\nPontos de Vida 30\nDeslocamento 9m (6q)\nCorpo a Corpo [bando] Lança +17 (1d6+1).\nÀ Distância [bando] Funda +17 (1d4+6).\nPeste Oportunista Os ataques da patrulha kobold causam\n+1d4 pontos de dano contra inimigos que já sofreram dano \nna rodada.\nFor 1, Des 2, Con 0, Int –1, Sab 0, Car –1\nPerícias Furtividade +8.\nEquipamento Funda, lança, pedras x20 (1d8 de cada).\nTesouro Metade.\nND 4",
+   "faltando": []
+  },
+  {
+   "pagina": 182,
+   "nome": "serpe jovem",
+   "tipo_linha": "Monstro Médio",
+   "nd": "ND 3",
+   "texto": "Iniciativa +5, Percepção +5, faro, visão no escuro\nDefesa 20, Fort +9, Ref +15, Von +3, imunidade a\nparalisia\nPontos de Vida 120\nDeslocamento 9m (6q), voo 18m (12q)\nCorpo a Corpo Mordida +14 (2d6+5) e ferrão +14 (1d8+5\nmais veneno).\nAgarrar Aprimorado (Livre) Mordida (teste +14).\nVeneno Peçonha concentrada (perde 1d12 pontos de\nvida por rodada durante 3 rodadas, Fort CD 17 reduz \na duração para uma rodada).\nFor 4, Des 2, Con 4, Int –2, Sab 1, Car –1\nTesouro 1d4 doses de peçonha concentrada (CD 18 para extrair).\nserpe \nMonstro Grande\nND 3",
+   "faltando": []
+  },
+  {
+   "pagina": 182,
+   "nome": "uriel D’ohr Vousharr",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 23, Fort +12, Ref +6, Von +18, imunidade a veneno,\nredução de trevas 10\nPontos de Vida 250\nDeslocamento 9m (6q), voo 18m (12q)\nPontos de Mana 42\nCorpo a Corpo Lança do guerreiro dragão +20 (2d6+6 mais\n2d6 trevas).\nÀ Distância Lança do guerreiro dragão +20 (2d6+6 mais\n2d6 trevas).\nContramágica Superior (Reação) Uma vez por rodada,\nquando vê uma magia ser lançada, Uriel faz uma con-\nSombra do Deus Dragão\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 182,
+   "nome": "serpe",
+   "tipo_linha": "Monstro Grande",
+   "nd": "ND 5",
+   "texto": "Iniciativa +5, Percepção +7, faro, visão no escuro\nDefesa 24, Fort +10, Ref +16, Von +5, imunidade a paralisia\nND 5",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 210,
+   "nome": "Acácia",
+   "tipo_linha": "Humanoide (dahllan) Média",
+   "nd": "ND 5",
+   "texto": "Iniciativa +7, Percepção +3\nDefesa 24, Fort +17, Ref +11, Von +6, resistência a efeitos \nmentais e a medo\nPontos de Vida 205\nDeslocamento 9m (6q)\nCorpo a Corpo Ataque desarmado x2 +17 (2d6+13, 19/x3).\nAmiga das Plantas Uma vez por cena, Acácia pode lançar a \nmagia Controlar Plantas (CD 20) e.\nArmadura de Allihanna (Movimento) Acácia transfor- \nma sua pele em casca de árvore, recebendo +2 na Defe- \nsa até o fim da cena.\nAté Acertar Se Acácia errar um ataque desarmado, recebe \num bônus cumulativo de +2 em testes de ataque e \nrolagens de dano desarmado contra o mes-\nmo oponente. Os bônus terminam quando \nacertar um ataque ou no fim da cena, o \nque vier primeiro.\nPunhos de Adamante Os ataques \ndesarmados de Acácia ignoram 10 \npontos de redução de dano.\nValentona Acácia recebe +2 em testes \nde ataque e rolagens de dano contra opo-\nnentes caídos, desprevenidos, flanqueados \nou indefesos.\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 211,
+   "nome": "alvolis",
+   "tipo_linha": "Espírito (aggelus) Médio",
+   "nd": "ND 5",
+   "texto": "Iniciativa +7, Percepção +3, visão no escuro\nDefesa 22, Fort +5, Ref +11, Von +17, resistência a efeitos \nmentais e a medo +5\nPontos de Vida 145\nDeslocamento 9m (6q)\nPontos de Mana 25\nCorpo a Corpo Adaga +15 (1d4+4, 19).\nInspiração (Movimento, 3 PM) Alvolis inspira a si mesmo \ne a todos os seus aliados em alcance curto com a música \nde sua harpa, concedendo +2 em testes de perícia até o \nfim da cena.\nLuz Sagrada Alvolis pode lançar Luz como uma magia \ndivina (CD 22).\nPesquisa Abençoada Se passar uma hora pesquisando \nlivros e anotações, Alvolis pode rolar novamente um tes-\nte de perícia baseada em Inteligência ou Sabedoria que\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 212,
+   "nome": "Ária /Aranzirius",
+   "tipo_linha": "Monstro (dragão) Médio",
+   "nd": "ND 8",
+   "texto": "Defesa 31, Fort +21, Ref +8, Von +15, imunidade a atordo-\namento, cansaço, eletricidade, metamorfose e paralisia, \nRD 5, resistência a magia +2, vulnerabilidade a ácido\nPontos de Vida 320\nDeslocamento 9m (6q)\nPontos de Mana 54\nCorpo a Corpo Florete x2 +24 (2d6+7, 17/x3).\nFintar (Movimento) Ária faz um teste de Enganação oposto \nao teste de Reflexos de uma criatura em alcance curto. \nSe passar, a criatura fica desprevenida contra o próximo \nataque de Ária, mas apenas até o fim de seu próximo turno.\nForma Dracônica Quando Ária é reduzida a 0 PV, se trans-\nforma em Aranzirius, a sua forma dracônica verdadeira, \ncom PV e PM restaurados. Nesta forma, Ária se torna uma \ncriatura Grande e perde seu ataque de florete, mas recebe \nas habilidades abaixo.\n• Deslocamento 12m (8q), natação 24m (16q) \n• Corpo a Corpo Mordida +24 (3d6+30, 19) e duas garras \n+24 (1d8+10, 19). \n• Sopro (Padrão) Todas as criaturas em uma linha de 12m \nsofrem 6d12 pontos de dano de eletricidade e ficam \nofuscadas por 1d4 rodadas (Ref CD 28 reduz à metade e \nevida a condição). Cada vez que rolar o valor máximo em \num dado de dano do sopro, rola um dado extra e some \nao dano total dessa habilidade. Recarga (movimento).\nND 8",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 212,
+   "nome": "bárbaro púrpura",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 2",
+   "texto": "bárbaro púrpura \nHumanoide (humano) Médio \nIniciativa +3, Percepção +3\nDefesa 15, Fort +12, Ref +7, Von +3\nPontos de Vida 21\nDeslocamento 9m (6q)\nCorpo a Corpo Machado de guerra +14 (2d12+8, x3).\nFúria Púrpura (Movimento) O bárbaro púrpura recebe 10 \nPV temporários e +2 em testes de ataque e rolagens de \ndano até o final da cena. Se passar uma rodada sem fazer \num ataque ou ser alvo de uma habilidade ofensiva, a fúria \nse encerra. Recarga (fazer um acerto crítico).\nND 2\nFor 4, Des 0, Con 2, Int –1, Sab 0, Car –1\nPerícias Sobrevivência +7.\nEquipamento Gibão de peles, machado de guerra. Tesouro \nMetade.\nCapitão Tabalin “pelado” \ntrança-castanha\nA teimosia e o afinco dos anões podem parecer \nestranhos no Reinado, mas são uma tradição cultural \nem Doherimm. Lá, espera-se dos jovens trabalho duro, \nlealdade e muitos resmungos.\nDesses pilares culturais, o filho mais jovem da \nfamília Trança-Castanha só tinha a lealdade. Menino \nsonhador e preguiçoso, Tabalinn passava mais tempo \nenfurnado em seu quarto lendo literatura de cobrel \ntrazida da superfície do que aprendendo ofícios manu-\nais. Lia todo tipo de história, mas suas favoritas eram \naquelas sobre piratas.",
+   "faltando": []
+  },
+  {
+   "pagina": 213,
+   "nome": "Capitão tabalinn",
+   "tipo_linha": "Humanoide (anão) Médio",
+   "nd": "ND 8",
+   "texto": "Defesa 31, Fort +20, Ref +14, Von +7\nPontos de Vida 360\nDeslocamento 6m (4q)\nCorpo a Corpo Machadinha x2 +26 (3d8+20, x4).\nCoragem Ribeirinha Quando Tabalinn faz um acerto críti- \nco ou reduz um inimigo a 0 PV, ele recebe 20 PV temporá-\nrios, além de +2 em seus testes de ataque e rolagens de \ndano até o fim da cena.\nInvestida Acrobática (Completa) Tabalinn faz uma inves- \ntida. Ele não precisa se mover em linha reta e pode fazer \nseus dois ataques de machadinha contra o alvo. Como \nparte dessa investida, ele faz um teste oposto de Acrobacia \ncontra Reflexos do alvo. Se passar, Tabalinn recebe +5 na \nrolagem de dano de cada ataque dessa investida.\nMestre das Águas Taballin pode escolher 10 em testes de \nPilotagem independente da situação.\nFor 3, Des 4, Con 4, Int 0, Sab 0, Car 3\nPerícias Acrobacia +12, Diplomacia +11, Intimidação +10, \nPilotagem +12.\nEquipamento Armadura de couro reforçada ajustada, ma-\nchadinhas de adamante maciça x2. Tesouro Padrão.\nND 8",
+   "faltando": []
+  },
+  {
+   "pagina": 214,
+   "nome": "dame lia",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 27, Fort +6, Ref +12, Von +18, resistência a veneno +5\nPontos de Vida 240\nDeslocamento 6m (4q)\nPontos de Mana 18\nCorpo a Corpo Mangual x2 +18 (2d8+10 mais veneno).\nBaluarte (Reação, 1 PM) Quando Lia sofre um ataque ou \nfaz um teste de resistência, ela recebe +2 na Defesa e nos \ntestes de resistência até o início do seu próximo turno.\nDuelo (Livre, 2 PM) Lia recebe +2 em testes de ataque e \nrolagens de dano contra um oponente a sua escolha em \nalcance curto. Este bônus dura até o fim da cena ou até \nela atacar outro oponente.\nNascida na Sela Lia passa automaticamente em testes de \nCavalgar para não cair da montaria quando sofre dano e\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 215,
+   "nome": "homem-piranha",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 2",
+   "texto": "Iniciativa +5, Percepção +3\nDefesa 17, Fort +4, Ref +11, Von +7\nPontos de Vida 68\nDeslocamento 9m (6q)\nCorpo a Corpo Adagas x2 +13 (1d4+7, 19).\nDentes Afiados (Reação) Uma vez por rodada, quando uma \ncriatura adjacente erra um ataque contra o homem-pira-\nnha por 5 ou mais, sofre 1d4+4 pontos de dano de corte.\nFor 2, Des 2, Con 2, Int –1, Sab 0, Car –1\nPerícias Acrobacia +5, Atletismo +7.\nEquipamento Adaga x2. Tesouro Metade.\nHomens-piranha, \nHomens-piranha, \npiratas famosos nas \npiratas famosos nas \naguas fluviais de \naguas fluviais de \nCallistia\nCallistia\nND 2",
+   "faltando": []
+  },
+  {
+   "pagina": 216,
+   "nome": "veskaranda",
+   "tipo_linha": "Humanoide (meio-orc) Médio",
+   "nd": "ND 6",
+   "texto": "Defesa 26, Fort +19, Ref +10, Von +7\nPontos de Vida 250\nDeslocamento 9m (6q)\nCorpo a Corpo Espada longa x2 +20 (2d8+14, 19).\nAtaque Furtivo Uma vez por rodada, quando atinge uma \ncriatura desprevenida com um ataque corpo a corpo ou \nem alcance curto, ou uma criatura que esteja flanqueando, \nVeskaranda causa 3d6 pontos de dano extra.\nCutucar Vespeiro (Padrão) Veskaranda grita ordens para \n seus aliados em alcance médio. Eles recebem +5 em testes \nde ataque e +1d10 de dano por 1 rodada.\nFerrão da Vespa (Reação) Quando Veskaranda acerta um \nataque furtivo, o alvo fica enjoado por 1 rodada (Fort CD \n22 evita). Recarga (usar Cutucar Vespeiro).\nFor 5, Des 2, Con 4, Int 1, Sab 0, Car 1\nPerícias Conhecimento +7, Intimidação +7, Guerra +7, \nSobrevivência +8.\nEquipamento Couraça, espada longa. Tesouro Padrão.\nND 6",
+   "faltando": []
+  },
+  {
+   "pagina": 216,
+   "nome": "serpe",
+   "tipo_linha": "Monstro Grande",
+   "nd": "ND 5",
+   "texto": "Iniciativa +5, Percepção +7, faro, visão no escuro\nDefesa 24, Fort +10, Ref +16, Von +5, imunidade a paralisia\nPontos de Vida 200\nDeslocamento 9m (6q), voo 18m (12q)\nCorpo a Corpo Mordida +17 (2d6+12) e ferrão +17 (1d8+12 \nmais veneno).\nAgarrar Aprimorado (Livre) Se a serpe acerta um ataque \nde mordida, pode fazer a manobra agarrar (teste +19).\nVeneno Peçonha concentrada (perde 1d12 pontos de vida \npor rodada durante 3 rodadas, Fort CD 20 reduz a duração \npara 1 rodada).\nFor 6, Des 1, Con 6, Int –2, Sab 1, Car –1\nTesouro 1d4 doses de peçonha concentrada (CD 20 para \nextrair).\nAventura Oito\nND 5",
+   "faltando": []
+  },
+  {
+   "pagina": 241,
+   "nome": "Acácia",
+   "tipo_linha": "Humanoide (dahllan) Média",
+   "nd": "ND 5",
+   "texto": "Iniciativa +7, Percepção +3\nDefesa 24, Fort +17, Ref +11, Von +6, resistência a efeitos \nmentais e a medo\nPontos de Vida 205\nDeslocamento 9m (6q)\nCorpo a Corpo Ataque desarmado x2 +17 (2d6+13, 19/x3).\nAmiga das Plantas Uma vez por cena, Acácia pode lançar a \nmagia Controlar Plantas (CD 20) e.\nArmadura de Allihanna (Movimento) Acácia transfor- \nma sua pele em casca de árvore, recebendo +2 na Defe- \nsa até o fim da cena.\nO Último Sorriso\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 242,
+   "nome": "alvolis",
+   "tipo_linha": "Espírito (aggelus) Médio",
+   "nd": "ND 5",
+   "texto": "alvolis \nEspírito (aggelus) Médio \nIniciativa +7, Percepção +3, visão no escuro\nDefesa 22, Fort +5, Ref +11, Von +17, resistência a efeitos \nmentais e a medo +5\nND 5\nPontos de Vida 145\nDeslocamento 9m (6q)\nPontos de Mana 25\nCorpo a Corpo Adaga +15 (1d4+4, 19).\nInspiração (Movimento, 3 PM) Alvolis inspira a si mesmo \ne a todos os seus aliados em alcance curto com a música \nde sua harpa, concedendo +2 em testes de perícia até o \nfim da cena.\nLuz Sagrada Alvolis pode lançar Luz como uma magia \ndivina (CD 22).\nPesquisa Abençoada Se passar uma hora pesquisando \nlivros e anotações, Alvolis pode rolar novamente um tes-\nte de perícia baseada em Inteligência ou Sabedoria que \ntenha feito desde a última cena. Se tiver acesso a mais \nlivros, recebe um bônus no teste: +2 para uma coleção \nparticular ou biblioteca pequena e +5 para a biblioteca \nde um templo ou universidade. O Tritão Sorridente tem \numa biblioteca pequena.\nMagias Como um bardo de 5º nível (CD 22).\n• Bola de Fogo (Padrão, 5 PM) Alvolis causa 8d6 pontos de \ndano de fogo em todas as criaturas em um raio de 6m em \nalcance médio (Ref reduz à metade).\n• Campo de Força (Reação, 4 PM) Quando sofre dano, Alvolis \nrecebe redução de dano 30 contra este dano.\n• Despedaçar (Padrão, 5 PM) Um alvo em alcance curto sofre \n3d8+6 pontos de dano de impacto se for uma criatura, ou \no dobro disso sem aplicar RD se for um construto ou um \nobjeto mundano Pequeno, e fica atordoado (Fort reduz \nà metade e evita a condição). Uma criatura só pode ficar \natordoada por esta magia uma vez por cena.\n• Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone \nde 6m sofrem 3d6 pontos de dano de fogo e ficam em \nchamas (Ref reduz dano à metade e evita a condição).\n• Sussurros Insanos (Padrão, 3 PM) Palavras desconexas \nproferidas por Alvolis deixam um humanoide em alcance \ncurto confuso (Von evita a condição).",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 243,
+   "nome": "Ária /Aranzirius",
+   "tipo_linha": "Monstro (dragão) Médio",
+   "nd": "ND 1",
+   "texto": "Defesa 31, Fort +21, Ref +8, Von +15, imunidade a atordo-\namento, cansaço, eletricidade, metamorfose e paralisia, \nRD 5, resistência a magia +2, vulnerabilidade a ácido\nPontos de Vida 320\nDeslocamento 9m (6q)\nPontos de Mana 54\nCorpo a Corpo Florete x2 +24 (2d6+7, 17/x3).\nFintar (Movimento) Ária faz um teste de Enganação oposto \nao teste de Reflexos de uma criatura em alcance curto. \nSe passar, a criatura fica desprevenida contra o próximo \nataque de Ária, mas apenas até o fim de seu próximo turno.\nForma Dracônica Quando Ária é reduzida a 0 PV, se trans-\nforma em Aranzirius, a sua forma dracônica verdadeira, \ncom PV e PM restaurados. Nesta forma, Ária se torna uma \ncriatura Grande e perde seu ataque de florete, mas recebe \nas habilidades abaixo.\n• Deslocamento 12m (8q), natação 24m (16q) \n• Corpo a Corpo Mordida +24 (3d6+30, 19) e duas garras \n+24 (1d8+10, 19). \n• Sopro (Padrão) Todas as criaturas em uma linha de 12m \nsofrem 6d12 pontos de dano de eletricidade e ficam \nofuscadas por 1d4 rodadas (Ref CD 28 reduz à metade e \nevida a condição). Cada vez que rolar o valor máximo em \num dado de dano do sopro, rola um dado extra e some \nao dano total dessa habilidade. Recarga (movimento).\nND 1",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 243,
+   "nome": "amarthanaradan",
+   "tipo_linha": "Humanoide (elfo) Médio",
+   "nd": "ND 1",
+   "texto": "Iniciativa +5, Percepção +2, visão na penumbra\nDefesa 14, Fort +0, Ref +5, Von +11\nPontos de Vida 24\nDeslocamento 12m (8q)\nCorpo a Corpo Adaga +7 (1d4, 19).\nAtaque Furtivo Uma vez por rodada, quando atinge uma \ncriatura desprevenida com um ataque corpo a corpo ou \nem alcance curto, ou uma criatura que esteja flanqueando, \nAmarthanaradan causa 3d6 pontos de dano extra.\nFor 0, Des 3, Con –1, Int 2, Sab 0, Car 4\nPerícias Atletismo +2, Atuação +6, Intuição +2.\nEquipamento Adaga, alaúde élfico. Tesouro Metade.\nÁria/aranzirius\nA elfa espadachim Ária chegou faz pouco tempo \nno Tritão Sorridente, mas conquistou rapidamente \na atenção e confiança do capitão Tabalinn. Ambos \npassam muito tempo discutindo literatura de cobrel, \numa paixão em comum dos dois que tem resultado em \numa crescente paixão um pelo outro. No demais, ela é \ndiscreta e silenciosa; muitas vezes passa despercebida.\nSem que qualquer tripulante do Tritão desconfie, \nporém, Ária não é de fato uma elfa. É Aranzirius, uma \ndragoa das correntezas jovem. Fascinada pela literatura \nde cobrel, assumiu esta forma humanoide — a imagem \nperfeita de uma protagonista de cobrel: espadachim e \nmaga, inteligente e ousada.\nND 1",
+   "faltando": []
+  },
+  {
+   "pagina": 244,
+   "nome": "Sacerdote de hyninn",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 2",
+   "texto": "Iniciativa +6, Percepção +6\nDefesa 17, Fort +5, Ref +7, Von +12, imunidade a efeitos \nmentais\nPontos de Vida 49\nDeslocamento 9m (6q)\nPontos de Mana 28\nCorpo a Corpo Adaga x2 +10 (1d4+5, 18).\nBênção do Gatuno (Livre) Uma vez por cena, o sacerdote \nde Hyninn lança uma magia como uma ação livre, pagando \nseu custo normal.\nForma de Macaco (Completa, 2 PM) O sacerdote se trans-\nforma em um macaco. Ele adquire tamanho Minúsculo (+5 \nem Furtividade e –5 em testes de manobra). Seu equipa-\nmento desaparece (e ele perde seus benefícios) até voltar \nao normal, mas suas outras estatísticas não são alteradas. \nA transformação dura indefinidamente, mas termina caso \nele faça um ataque, lance uma magia ou sofra dano. e\nMalandragem Divina (Livre, 1 PM) Quando faz um teste \nde perícia, o sacerdote usa Enganação no lugar da perícia \noriginal.\nMagias Como um clérigo de Hyninn de 2º nível (CD 18).\n• Arma Espiritual (Padrão, 2 PM) Até o fim da cena, o sacer-\ndote recebe +1 na Defesa e, uma vez por rodada, quando \nsofre um ataque corpo a corpo, pode usar uma reação \npara causar 2d6 pontos de dano de corte no atacante.\n• Curar Ferimentos (Padrão, 2 PM) Uma criatura adjacente \ncura 3d8+3 PV.\n• Despedaçãr (Padrão, 1 PM) Um alvo em alcance curto sofre \n1d8+2 pontos de dano de impacto se for uma criatura, ou \no dobro disso sem aplicar RD se for um construto ou um \nobjeto mundano Pequeno, e fica atordoado por 1 rodada \n(Fort reduz à metade e evita a condição). Uma criatura só \npode ficar atordoada por esta magia uma vez por cena.\nND 2",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 244,
+   "nome": "Jagunço",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 2",
+   "texto": "Iniciativa +7, Percepção +3\nDefesa 18, Fort +8, Ref +9, Von +5, imunidade a medo\nPontos de Vida 21\nDeslocamento 9m (6q)\nCorpo a Corpo Espada longa x2 +14 (1d8+6, 19).\nÀ Distância Pistola +14 (2d6+6, 19/x3).\nSaque Rápido O jagunço pode sacar ou guardar itens como \numa ação livre e recarregar sua pistola como uma ação \nde movimento.\nFor 2, Des 3, Con 2, Int –1, Sab 0, Car –1\nPerícias Intimidação +6, Sobrevivência +5.\nEquipamento Balas x20, couro batido, espada longa, pistola. \nTesouro Metade.\ngatuno mestre \nHumanoide (humano) Médio\nND 3\nIniciativa +8, Percepção +3\nDefesa 19, Fort +3, Ref +15, Von +9, evasão, resistência a \nefeitos de movimento +3\nPontos de Vida 68\nDeslocamento 9m (6q), escalada 6m (4q)\nCorpo a Corpo Porrete +14 x2 (1d6+7 não letal).\nAtaque Furtivo Uma vez por rodada, quando atinge uma \ncriatura desprevenida com um ataque corpo a corpo ou \nem alcance curto, ou uma criatura que esteja flanqueando, \no gatuno causa 3d6 pontos de dano extra.\nND 2",
+   "faltando": []
+  },
+  {
+   "pagina": 244,
+   "nome": "gatuno mestre",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 3",
+   "texto": "Iniciativa +8, Percepção +3\nDefesa 19, Fort +3, Ref +15, Von +9, evasão, resistência a \nefeitos de movimento +3\nPontos de Vida 68\nDeslocamento 9m (6q), escalada 6m (4q)\nCorpo a Corpo Porrete +14 x2 (1d6+7 não letal).\nAtaque Furtivo Uma vez por rodada, quando atinge uma \ncriatura desprevenida com um ataque corpo a corpo ou \nem alcance curto, ou uma criatura que esteja flanqueando, \no gatuno causa 3d6 pontos de dano extra.\nBomba de Fumaça (Padrão) O gatuno mestre prepara e \narremessa uma bomba de fumaça em um ponto em al-\ncance curto. A bomba libera uma fumaça espessa em um \nraio de 6m a partir do impacto; a fumaça obscurece toda\nO Último Sorriso\nND 3",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 245,
+   "nome": "Capitão tabalinn",
+   "tipo_linha": "Humanoide (anão) Médio",
+   "nd": "ND 8",
+   "texto": "Defesa 31, Fort +20, Ref +14, Von +7\nPontos de Vida 360\nDeslocamento 6m (4q)\nCorpo a Corpo Machadinha x2 +26 (3d8+20, x4).\nCoragem Ribeirinha Quando Tabalinn faz um acerto críti- \nco ou reduz um inimigo a 0 PV, ele recebe 20 PV temporá-\nrios, além de +2 em seus testes de ataque e rolagens de \ndano até o fim da cena.\nInvestida Acrobática (Completa) Tabalinn faz uma inves- \ntida. Ele não precisa se mover em linha reta e pode fazer \nseus dois ataques de machadinha contra o alvo. Como \nparte dessa investida, ele faz um teste oposto de Acrobacia \ncontra Reflexos do alvo. Se passar, Tabalinn recebe +5 na \nrolagem de dano de cada ataque dessa investida.\nMestre das Águas Taballin pode escolher 10 em testes de \nPilotagem independente da situação.\nFor 3, Des 4, Con 4, Int 0, Sab 0, Car 3\nPerícias Acrobacia +12, Diplomacia +11, Intimidação +10, \nPilotagem +12.\nO Último Sorriso\nND 8",
+   "faltando": []
+  },
+  {
+   "pagina": 246,
+   "nome": "dame lia",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 27, Fort +6, Ref +12, Von +18, resistência a veneno +5\nPontos de Vida 240\nDeslocamento 6m (4q)\nPontos de Mana 18\nCorpo a Corpo Mangual x2 +18 (2d8+10 mais veneno).\nBaluarte (Reação, 1 PM) Quando Lia sofre um ataque ou \nfaz um teste de resistência, ela recebe +2 na Defesa e nos \ntestes de resistência até o início do seu próximo turno.\nDuelo (Livre, 2 PM) Lia recebe +2 em testes de ataque e \nrolagens de dano contra um oponente a sua escolha em \nalcance curto. Este bônus dura até o fim da cena ou até \nela atacar outro oponente.\nNascida na Sela Lia passa automaticamente em testes de \nCavalgar para não cair da montaria quando sofre dano e \nnão sofre penalidades para atacar à distância enquanto \nmontada. Além disso, quando faz uma investida montada, \nela pode fazer dois ataques com seu mangual (causa +2d8 \npontos de dano em cada um deles) e pode continuar se \nmovendo depois do ataque. Ela deve se mover em linha \nreta e seu movimento máximo ainda é o dobro do seu \ndeslocamento.\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 247,
+   "nome": "Moggo Navalha",
+   "tipo_linha": "Humanoide (hynne) Pequeno",
+   "nd": "ND 7",
+   "texto": "Iniciativa +12, Percepção +5\nDefesa 29, Fort +14, Ref +20, Von +14, evasão\nPontos de Vida 200\nDeslocamento 6m (4q)\nCorpo a Corpo Navalha x2 +22 (2d4+6, 17).\nÀ Distância Mosquete +22 (3d8+13, 18/x4). \nAtaque Furtivo Uma vez por rodada, quando atinge uma \ncriatura desprevenida com um ataque corpo a corpo ou \nem alcance curto, ou uma criatura que esteja flanqueando, \nMoggo causa 10d6 pontos de dano extra.\nDedos Rápidos e Precisos Moggo não sofre a penalidade \npadrão de –5 em ataques à distância contra alvos envol-\nvidos em combate corpo a corpo. Também pode sacar e \nguardar itens, além de recarregar suas armas de disparo, \ncomo uma ação livre.\nGolpe Baixo Quando faz um acerto crítico com sua Nava-\nlha, Moggo pode fazer a manobra derrubar, desarmar ou \nempurrar como uma ação livre (teste +24).\nOrdens (movimento) Moggo dá ordens para seus aliados \nem alcance médio, que recebem +2 em testes de perícia \naté o fim da cena.\nSorte Salvadora (reação) Quando falha em um teste de \nresistência, Moggo pode, uma vez por rodada, fazer esse \nteste novamente.\nTropas Dispensáveis (reação) Uma vez por rodada, quando \né afetado por um ataque ou efeito, Moggo faz com que um \naliado adjacente seja o alvo em seu lugar.\nND 7",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 248,
+   "nome": "Trina",
+   "tipo_linha": "Humanoide (sereia) Médio",
+   "nd": "ND 7",
+   "texto": "Iniciativa +15, Percepção +13\nDefesa 29, Fort +7, Ref +20, Von +20\nPontos de Vida 195\nDeslocamento 9m (6q), natação 12m (8q)\nPontos de Mana 34\nCorpo a Corpo Adaga +22 (4d4+17, 19).\nÀ Distância Adaga +22 (4d4+17, 19).\nAtaque Furtivo Uma vez por rodada, quando atinge uma \ncriatura desprevenida com um ataque corpo a corpo ou \nem alcance curto, ou uma criatura que esteja flanqueando, \nTrina causa 10d6 pontos de dano extra.\nAmbição Obstinada (3 PM) Trina rola novamente um teste \nrecém realizado (apenas uma vez por teste).\nMagias Como uma barda de 7º nível (CD 26).\n• Amedrontar (Padrão, 3 PM) Um animal ou humanoide em \nalcance curto fica apavorado por 1d4+1 rodadas e depois \nabalado (Von reduz para abalado por 1d4 rodadas).\n• Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre \n4d8+8 pontos de dano de impacto se for uma criatura, ou \no dobro disso sem aplicar RD se for um construto ou um \nobjeto mundano Pequeno, e fica atordoado (Fort reduz \nà metade e evita a condição). Uma criatura só pode ficar \natordoada por esta magia uma vez por cena.\nFor 0, Des 4, Con 2, Int 2, Sab 2, Car 6\nPerícias Acrobacia +13, Atletismo +11, Furtividade +15, \nGuerra +8, Intimidação +11.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 249,
+   "nome": "Zakkrad",
+   "tipo_linha": "Humanoide (hobgoblin) Médio",
+   "nd": "ND 7",
+   "texto": "Iniciativa +15, Percepção +10, visão no escuro\nDefesa 31, Fort +13, Ref +20, Von +10, resistência a medo \n+5, redução de dano 5\nPontos de Vida 285\nDeslocamento 9m (6q)\nCorpo a Corpo Pistola-punhal x2 +24 (2d6+20, 17).\nÀ Distância Pistola-punhal +24 (3d6+20, 19/x3).\nApertar o Gatilho Quando ataca em corpo a corpo com \nsua pistola-punhal, Zakkrad pode disparar sua bala para \ncausar +3d6 pontos de dano de perfuração. Esse dano é \nmultiplicado em acertos críticos.\nCorrentes da Guerra (Reação) Uma vez por rodada, \nquando é alvo de um ataque corpo a corpo, Zakkrad faz \num teste de ataque oposto ao resultado desse ataque. Se \nvencer, ele bloqueia o golpe com as correntes do braço, \nevitando o dano, e usa a manobra derrubar (teste +24) \ncontra o atacante.\nEncontrar Brecha (Reação) Uma vez por rodada, quando \numa criatura a até 1,5m de Zakkrad fica desprevenida ou \nse move voluntariamente para fora desse alcance, ele faz \num ataque corpo a corpo contra ela.\nMãos Firmes Zakkrad não sofre a penalidade padrão de –5 \nem ataques por disparar contra oponentes envolvidos em \ncombate corpo a corpo, e pode sacar ou guardar itens, além \nde recarregar suas armas de fogo, como uma ação livre.\nND 7",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 274,
+   "nome": "kallyadranoch",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 8",
+   "texto": "Iniciativa +9, Percepção +14\nDefesa 29, Fort +15, Ref +8, Von +21\nPontos de Vida 224\nDeslocamento 9m (6q)\nPontos de Mana 51\nCorpo a Corpo Maça x2 +24 (1d8+17).\nÀ Distância Azagaia +24 (1d6+17).\nAura de Medo (Livre, 2 PM) A clériga de Kallyadranoch \ngera uma aura de medo de 9m de raio que dura até o fim \nda cena. Todos os inimigos que entrarem na aura ficam \nabalados até o fim da cena (Von CD 28 evita e a criatura \nfica imune a esta habilidade por um dia). e\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, a clériga muda a execução dela para livre.\nServos do Dragão (Completa, 2 PM) A clériga invoca 2d4+1 \nkobolds em espaços desocupados em alcance curto. \nEles agem a partir da próxima rodada da clériga, têm \ndeslocamento 9m e podem gastar uma ação padrão para \ncausar 1d6–1 pontos de dano de corte em uma criatura \nadjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 \nPV, falham automaticamente em qualquer teste oposto \nou de resistência e desaparecem quando mortos ou ao \nfim da cena. e\nND 8",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 275,
+   "nome": "dame lia",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +7, Percepção +6, visão no escuro\nDefesa 27, Fort +6, Ref +12, Von +18, resistência a veneno +5\nPontos de Vida 240\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 276,
+   "nome": "dracomante",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 5",
+   "texto": "Iniciativa +8, Percepção +5\nDefesa 18, Fort +5, Ref +11, Von +17, redução de fogo 10\nPontos de Vida 112\nDeslocamento 9m (6q)\nPontos de Mana 40\nArcano de Batalha O dracomante soma sua Inteligência \nnas rolagens de dano quando lança magias ou usa seu \nraio arcano (já contabilizado).\nDracomancia Quando lança uma magia ou usa Raio Arcano, \no dracomante recebe redução de dano 5 e resistência a \nmagia +5 até o início de seu próximo turno.\nPresença Aterradora (Padrão, 1 PM) O dracomante faz \num teste de Intimidação oposto à Vontade de criaturas \nem alcance curto. Aquelas que falharem no teste ficam \nabaladas até o fim da cena; se falharem por 10 ou mais \ntambém ficam apavoradas por 1 rodada.\nRaio Arcano (Padrão, 1 PM) Uma criatura em alcance médio \nsofre 2d12+6 pontos de dano de fogo e fica em chamas \n(Ref CD 22 reduz à metade e evita a condição). e\nMagias Como um mago de 5º nível (CD 22).\n• Armadura Arcana (Padrão, 3 PM) O dracomante recebe +5 \nna Defesa por um dia.\n• Bola de Fogo (Padrão, 5 PM) O dracomante causa 8d6+6 \npontos de dano de fogo em todas as criaturas e objetos \nlivres numa esfera de 6m em alcance médio (Ref reduz à \nmetade).\n• Campo de Força (Reação, 4 PM) Quando sofre dano, o \ndracomante recebe redução de dano 30 contra este dano.\n• Explosão de Chamas (Padrão, 4 PM) O dracomante causa \n5d6+6 pontos de dano de fogo a criaturas em um cone de \n6m (Ref reduz à metade).\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 276,
+   "nome": "fogo inferior",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 3",
+   "texto": "Iniciativa +6, Percepção +2, visão no escuro\nDefesa 21, Fort +9, Ref +3, Von +15, imunidade a fogo\nPontos de Vida 105\nDeslocamento 9m (6q)\nCorpo a Corpo Chicote de chamas x2 +14 (2d6 fogo), alcance \n4,5m ou garras +14 (1d6+4)\nAura Ardente Criaturas que comecem seus turnos a 1,5m \ndo kallyagrai do fogo inferior sofrem 2d6 pontos de dano \nde fogo (Ref CD 17 reduz o dano à metade).\nChicote de Chamas O kallyagrai pode usar seu chicote \npara derrubar ou agarrar seus inimigos (bônus +16). Se o \nkallyagrai tiver um oponente agarrado pelo chicote, pode \nusar uma ação de movimento para arrastá-lo até 1,5m de \nsi. Um oponente agarrado pelo chicote sofre 1d6 pontos\nND 3",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 276,
+   "nome": "duplo cultista",
+   "tipo_linha": "Humanoide (duplo) Médio",
+   "nd": "ND 10",
+   "texto": "Iniciativa +9, Percepção +6\nDefesa 34, Fort +10, Ref +22, Von +16, cura acelerada 10, re-\ndução de fogo 20, imunidade a adivinhação e efeitos mentais\nPontos de Vida 280\nDeslocamento 12m (8q)\nCorpo a Corpo Garra x2 +27 (3d6+8 e 3d6 de fogo)\nAtaque Furtivo +6d6\nDetectar Pensamentos O duplo detecta constantemente \nos pensamentos superficiais de todas as criaturas inteli-\nO Último Sorriso\nND 10",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 277,
+   "nome": "fogo superior",
+   "tipo_linha": "Espírito Grande",
+   "nd": "ND 7",
+   "texto": "Iniciativa +10, Percepção +12, visão no escuro\nDefesa 31, Fort +14, Ref +7, Von +20, imunidade a fogo\nPontos de Vida 280\nDeslocamento 12m (8q)\nCorpo a Corpo Chicote de chamas x2 +24 (4d6+2 fogo), al- \ncance 6m ou garras +14 (2d6+6)\nAura Ardente Criaturas que comecem seus turnos a 1,5m \ndo kallyagrai do fogo superior sofrem 4d6 pontos de dano \npor fogo (Ref CD 24 reduz o dano à metade).\nChicote de Chamas O kallyagrai pode usar seu chicote \npara derrubar ou agarrar seus inimigos (bônus +27). Se \no kallyagrai tiver um oponente agarrado pelo chicote, \npode usar uma ação de movimento para arrastá-lo até \n1,5m de si. Um oponente agarrado pelo chicote sofre 2d6 \npontos de dano por fogo no começo de cada turno do \nkallyagrai. O kallyagrai só pode agarrar um oponente \npor vez e, enquanto tem um oponente agarrado, não \npode atacar com seu chicote.\nSopro de Chamas (Padrão) Todas as criaturas em cone \nde 9m a partir do kallyagrai sofrem 12d6 pontos \nde dano por fogo (Ref CD 24 reduz o dano à \nmetade). Recarga (devorar o coração de \num humanoide).\nND 7",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 278,
+   "nome": "kann’drazu",
+   "tipo_linha": "Morto-vivo Enorme",
+   "nd": "ND 9",
+   "texto": "Defesa 36, Fort +22, Ref +10, Von +16, incorpóreo, imuni-\ndade a trevas e fogo, redução de dano 10, resistência a \nmagia +3, vulnerabilidade a luz\nPontos de Vida 500\nDeslocamento voo 12m (8q)\nCorpo a Corpo Mordida espectral +30 (4d12 trevas, x3) e \nduas garras espectrais +30 (4d10+8 trevas, 18)\nAura Aterradora Vontade CD 30 evita.\nOlhar Fantasmagórico (Livre) Uma vez por rodada, depois \nde fazer uma ação agredir, Kann’drazu pode focar seu \nolhar em uma criatura em alcance curto que não tenha \nsido alvo de seus ataques. A criatura sofre 3d6 pontos de \ndano de fogo, 3d10 pontos de dano psíquico e fica aba-\nlada por 1d4 rodadas (Von CD 30 reduz à metade e evita \na condição). Medo.\nSopro Espectral (Padrão) Criaturas em uma linha de 18m \nsofrem 6d6 pontos de dano de fogo, 3d12 pontos de dano \nde trevas e ficam abaladas por 1d4 rodadas (Ref CD 30 \nreduz à metade e evita a condição). Recarga (movimento).\nFor —, Des 3, Con 8, Int 4, Sab 4, Car 4\nPerícias Intimidação +13, Misticismo +13.\nTesouro Dobro.\nMari Labareda\nND 9",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 278,
+   "nome": "Mari labareda",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 9",
+   "texto": "Iniciativa +10, Percepção +10\nDefesa 34, Fort +21, Ref +16, Von +9, redução de fogo 10, \nimunidade a magias de adivinhação e efeitos de medo.\nPontos de Vida 360\nDeslocamento 6m (4q)\nPontos de Mana 27\nCorpo a Corpo Alabarda maciça pungente formidável x2 \n+27 (4d10+10, 19)\nDanificar as Asas Quando faz um ataque, Mari pode gastar \n5 PM para machucar as asas, pernas ou qualquer outro \nmembro locomotor do seu alvo. Se ela acertar o ataque, \no alvo fica fraco e lento até o fim da cena. Se errar, porém, \no alvo fica imune a esse poder até o fim da cena.\nDestemor Inflamado Mari é imune a efeitos de medo, \nmas faz testes de resistência contra eles normalmente. \nSe passar, recebe +3 em testes de perícia e rolagens de \ndano por 1 rodada.\nEntortar Escamas Quando Mari faz um acerto crítico, além \ndos efeitos normais, ela danifica as defesas. A criatura \nsofre –3 na Defesa e sua redução de dano diminui em 10.\nTatuagem Mística Mari pode lançar a magia Primor Atlético. \nEla frequentemente usa um aprimoramento para, ao cus-\nto de 2 PM e uma ação de movimento, saltar muito alto \ne pousar em alcance corpo a corpo de uma criatura em \nalcance curto. Se fizer um ataque corpo a corpo contra essa \ncriatura neste turno, recebe os benefícios e penalidades \nde uma investida e sua alabarda causa dois dados extras \nde dano do mesmo tipo durante este ataque. e\nND 9",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 279,
+   "nome": "Sorriso",
+   "tipo_linha": "Humanoide (hynne) Pequeno",
+   "nd": "ND 4",
+   "texto": "Iniciativa +5, Percepção +3\nDefesa 22, Fort +5, Ref +15, Von +10, resistência a medo \n+5, redução de psíquico 20.\nPontos de Vida 28\nND 4",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 305,
+   "nome": "revoada de serpes",
+   "tipo_linha": "Monstro Enorme",
+   "nd": "ND 9",
+   "texto": "INICIATIVA +7, PERCEPÇÃO +9, faro, visão no escuro\nDEFESA 34, FORT +15, REF +21, VON +9, imunidade a paralisia\nPONTOS DE VIDA 1.000\nDESLOCAMENTO 9m (6q), voo 18m (12q)\nCORPO A CORPO [BANDO] Mordida +27 (4d6+24) e ferrão +27 \n(2d8+24 mais veneno).\nAGARRAR APRIMORADO (LIVRE) Mordida (teste +32).\nVENENO Peçonha concentrada (perde 1d12 pontos de vida \npor rodada durante 3 rodadas, Fortitude CD 20 reduz a \nduração para uma rodada).\nFOR 7, DES 1, CON 6, INT –2, SAB 1, CAR –1\nTESOURO 8d4 doses de peçonha concentrada (CD 24 para \nextrair).\nND 9",
+   "faltando": []
+  },
+  {
+   "pagina": 305,
+   "nome": "ginete de serpe",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 9",
+   "texto": "INICIATIVA +13, PERCEPÇÃO +9\nDEFESA 33, FORT +20, REF +15, VON +10\nPONTOS DE VIDA 72\nDESLOCAMENTO 6m (4q)\nCORPO A CORPO Mangual x2 +29 (2d10+20, 19, mais 1d12 \nperfurante).\nESCUDO DE ESCAMAS (REAÇÃO) Uma vez por rodada, quando \né afetado por um ataque ou efeito, o ginete de serpe faz \ncom que uma revoada de serpes em alcance curto sofra \ntodos os efeitos em seu lugar.\nMONTARIA FEROZ O ginete monta uma serpe (Tormenta20, \np. 293), um parceiro montaria Grande. Enquanto \nestiver montado, seu deslocamento muda para 9m \ne ele recebe deslocamento de voo 18m e +1d12 em \nrolagens de dano corpo a corpo (já contabilizado).\nFOR 6, DES 2, CON 6, INT 0, SAB 0, CAR 1\nPERÍCIAS Cavalgar +13, Intimidação +13.\nEQUIPAMENTO Cota de malha, escudo pesado, mangual \ncerteiro. TESOURO Padrão.\nND 9",
+   "faltando": []
+  },
+  {
+   "pagina": 306,
+   "nome": "rebelde da bruma",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 3",
+   "texto": "rebelde da bruma \nHumanoide (humano) Médio \nINICIATIVA +10, PERCEPÇÃO +7, visão na penumbra\nDEFESA 20, FORT +5, REF +14, VON +8. \nPONTOS DE VIDA 25\nDESLOCAMENTO 12m (8q)\nCORPO A CORPO Katar x2 +16 (1d6+6, 19).\nA DISTÂNCIA Besta leve x2 +16 (1d8, 19).\nATAQUE FURTIVO Uma vez por rodada, o rebelde causa +3d6 \npontos de dano com ataques corpo a corpo, ou à distância \nem alcance curto, contra alvos desprevenidos ou que ele \nesteja flanqueando.\nND 3\nBOMBA DE FUMAÇA (MOVIMENTO) O rebelde prepara e arre-\nmessa uma bomba de fumaça em um ponto em alcance \ncurto. A bomba libera uma fumaça espessa em um raio de \n6m a partir do impacto; a fumaça obscurece toda a visão, \nfornece camuflagem para criaturas a até 1,5m e camuflagem \ntotal para criaturas a partir de 3m e dura até o fim da cena.\nOLHOS TREINADOS O rebelde ignora camuflagem leve por \nnuvens de fumaça.\nSAQUE RÁPIDO O rebelde pode sacar ou guardar itens e re-\ncarregar sua besta leve como uma ação livre.\nFOR 1, DES 3, CON 1, INT 0, SAB 1, CAR 1\nPERÍCIAS Acrobacia +7, Enganação +7, Furtividade +10.\nEQUIPAMENTO Armadura de couro, besta leve, bomba de \nfumaça x3 (p. 27), katar x2, virotes x20. TESOURO Metade.\nIgreja de \nKallyadranoch\nKallyadranoch ficou ausente de Arton por sécu-\nlos, punido por sua participação na Revolta dos Três. \nRetornou há mais ou menos quinze anos, inspirando \nalguns grandes heróis e muitos tiranos cruéis. Sua \nigreja é fragmentada, individualista. Muitos agem de \nforma independente, com apenas os mais próximos ao \nsumo-sacerdote seguindo suas ordens à risca.",
+   "faltando": []
+  },
+  {
+   "pagina": 306,
+   "nome": "bando de rebeldes",
+   "tipo_linha": "Humanoide (humano) Grande",
+   "nd": "ND 7",
+   "texto": "INICIATIVA +12, PERCEPÇÃO +10, visão na penumbra \nDEFESA 30, FORT +9, REF +19, VON +13. \nPONTOS DE VIDA 60\nDESLOCAMENTO 12m (8q)\nCORPO A CORPO [BANDO] Katar x2 +26 (3d6+13, 19).\nA DISTÂNCIA Besta leve x2 +26 (3d8, 19).\nATAQUE FURTIVO Uma vez por rodada, o bando de rebeldes \ncausa +3d6 pontos de dano com ataques corpo a corpo, ou \nà distância em alcance curto, contra alvos desprevenidos \nou que ele esteja flanqueando.\nBOMBA DE FUMAÇA (MOVIMENTO) O bando prepara e arremessa \numa bomba de fumaça em um ponto em alcance curto. \nA bomba libera uma fumaça espessa em um raio de 6m a \npartir do impacto; a fumaça obscurece toda a visão, fornece \ncamuflagem para criaturas a até 1,5m e camuflagem total \npara criaturas a partir de 3m e dura até o fim da cena.\nOLHOS TREINADOS O bando de rebeldes ignora camuflagem \nleve por nuvens de fumaça.\nSAQUE RÁPIDO O bando de rebeldes pode sacar ou guardar \nitens e recarregar sua besta leve como uma ação livre.\nBruma Ardente\nND 7",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 306,
+   "nome": "kallyadranoch",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 8",
+   "texto": "clériga de \nkallyadranoch \nHumanoide (humano) Médio \nINICIATIVA +9, PERCEPÇÃO +14\nDEFESA 29, FORT +15, REF +8, VON +21\nPONTOS DE VIDA 224\nDESLOCAMENTO 9m (6q)\nPONTOS DE MANA 51\nCORPO A CORPO Maça x2 +24 (1d8+17).\nÀ DISTÂNCIA Azagaia +24 (1d6+17).\nAURA DE MEDO (LIVRE, 2 PM) A clériga de Kallyadranoch gera \numa aura de medo de 9m de raio que dura até o fim da \ncena. Todos os inimigos que entrem na aura ficam abalados \naté o fim da cena (Von CD 28 evita e a criatura fica imune \na esta habilidade por um dia). e\nND 8",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 307,
+   "nome": "fogo inferior",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 3",
+   "texto": "Kallyagrai do \nfogo inferior \nEspírito Médio \nINICIATIVA +6, PERCEPÇÃO +2, visão no escuro\nDEFESA 21, FORT +9, REF +3, VON +15, imunidade a fogo\nPONTOS DE VIDA 105\nDESLOCAMENTO 9m (6q)\nCORPO A CORPO Chicote de chamas x2 +14 (2d6 fogo), alcance \n4,5m ou garras +14 (1d6+4).\nND 3\nAURA ARDENTE Criaturas que comecem seus turnos a 1,5m \ndo kallyagrai do fogo inferior sofrem 2d6 pontos de dano \nde fogo (Ref CD 17 reduz o dano à metade).\nCHICOTE DE CHAMAS O kallyagrai pode usar seu chicote \npara derrubar ou agarrar seus inimigos (bônus +16). Se o \nkallyagrai tiver um oponente agarrado pelo chicote, pode \nusar uma ação de movimento para arrastá-lo até 1,5m de \nsi. Um oponente agarrado pelo chicote sofre 1d6 pontos \nde dano de fogo no começo de cada turno do kallyagrai. \nO kallyagrai só pode agarrar um oponente por vez e, \nenquanto tem um oponente agarrado, não pode atacar \ncom seu chicote.\nSOPRO DE CHAMAS (PADRÃO) Todas as criaturas em cone de \n9m a partir do kallyagrai sofrem 6d6 pontos de dano de \nfogo (Ref CD 17 reduz o dano à metade). Recarga (devorar \no coração de um humanoide).\nFOR 4, DES 0, CON 4, INT 0, SAB 2, CAR 0\nPERÍCIAS Atletismo +9, Intimidação +10.\nTESOURO Nenhum.",
+   "faltando": []
+  },
+  {
+   "pagina": 307,
+   "nome": "Kallyanach ceifador",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 9",
+   "texto": "Kallyanach ceifador \nMonstro (kallyanach) Médio \nINICIATIVA +14, PERCEPÇÃO +9, faro, visão no escuro\nDEFESA 32, FORT +9, REF +21, VON +15, evasão, redução de \nfogo 10\nND 9\nPONTOS DE VIDA 340\nDESLOCAMENTO 9m (6q), voo 9m (6q)",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 308,
+   "nome": "fogo superior",
+   "tipo_linha": "Espírito Grande",
+   "nd": "ND 7",
+   "texto": "Kallyagrai do \nfogo superior \nEspírito Grande \nINICIATIVA +10, PERCEPÇÃO +12, visão no escuro\nDEFESA 31, FORT +14, REF +7, VON +20, imunidade a fogo\nPONTOS DE VIDA 280\nDESLOCAMENTO 12m (8q)\nCORPO A CORPO Chicote de chamas x2 +24 (4d6+2 fogo), al- \ncance 6m ou garras +14 (2d6+6).\nND 7\nAURA ARDENTE Criaturas que comecem seus turnos a 1,5m \ndo kallyagrai do fogo superior sofrem 4d6 pontos de dano \npor fogo (Ref CD 24 reduz o dano à metade).\nCHICOTE DE CHAMAS O kallyagrai pode usar seu chicote \npara derrubar ou agarrar seus inimigos (bônus +27). Se o \nkallyagrai tiver um oponente agarrado pelo chicote, pode \nusar uma ação de movimento para arrastá-lo até 1,5m de \nsi. Um oponente agarrado pelo chicote sofre 2d6 pontos \nde dano por fogo no começo de cada turno do kallyagrai. \nO kallyagrai só pode agarrar um oponente por vez e, \nenquanto tem um oponente agarrado, não pode atacar \ncom seu chicote.\nSOPRO DE CHAMAS (PADRÃO) Todas as criaturas em um cone \nde 9m a partir do kallyagrai sofrem 12d6 pontos de dano \npor fogo (Ref CD 24 reduz o dano à metade). Recarga \n(devorar o coração de um humanoide).\nURRO DE COMANDO Todos os aliados do kallyagrai no alcance \ncurto que possam ouvi-lo ganham uma ação de movimen-\nto. Recarga (fazer um acerto crítico).\nFOR 6, DES 0, CON 6, INT 0, SAB 2, CAR 2\nPERÍCIAS Atletismo +16, Intimidação +12.\nTESOURO Nenhum.\nKallyagrai do \nveneno superior \nEspírito Médio \nINICIATIVA +12, PERCEPÇÃO +6, percepção às cegas, visão \nno escuro",
+   "faltando": []
+  },
+  {
+   "pagina": 308,
+   "nome": "veneno superior",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 6",
+   "texto": "DEFESA 28, FORT +12, REF +18, VON +6; imunidade a veneno\nPONTOS DE VIDA 220\nDESLOCAMENTO 12m (8q), escalada 6m (4q), natação 6m (4q)\nCORPO A CORPO Garras x2 +20 (2d8+7) ou cauda +20 (4d8+7).\nAURA VENENOSA Criaturas que comecem seus turnos a 1,5m \ndo kallyagrai perdem 4d12 pontos de vida por veneno e \nficam fracos (Fort CD 22 reduz a perda de vida à metade \ne evita a condição).\nCUSPE PEGAJOSO (PADRÃO) Uma criatura em alcance curto \nfica enredada por 1d4 rodadas (Ref CD 22 evita).\nEXPLOSÃO DE ESPOROS (PADRÃO) Todas as criaturas no al-\ncance curto do kallyagrai perdem 6d12 pontos de vida por \nveneno e ficam fracas (Fort CD 22 reduz a perda de vida \nà metade e evita a condição). Recarga (devorar o coração \nde um humanoide).\nDERRUBAR (LIVRE) Se o kallyagrai acerta um ataque de cauda, \npode fazer a manobra derrubar (teste +20).\nFIM TÓXICO Quando um kallyagrai do veneno é reduzido a 0 \npontos de vida, seu corpo explode em uma nuvem vene-\nnosa. Criaturas em um raio de 9m ao redor dele perdem \n8d12 pontos de vida por veneno e ficam fracos (Fort CD \n22 reduz a perda de vida à metade e evita a condição).\nBruma Ardente\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 308,
+   "nome": "Khirollandra",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 7",
+   "texto": "Khirollandra \nMonstro (kallyanach) Média \nINICIATIVA +10, PERCEPÇÃO +9, faro, visão no escuro\nDEFESA 31, FORT +7, REF +16, VON +18, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +2\nND 7\nPONTOS DE VIDA 330",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 309,
+   "nome": "mari labareda",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 9",
+   "texto": "mari labareda \nHumanoide (qareen) Médio \nINICIATIVA +10, PERCEPÇÃO +10\nDEFESA 34, FORT +21, REF +16, VON +9, redução de fogo 10, \nimunidade a magias de adivinhação e efeitos de medo\nND 9",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 310,
+   "nome": "stridnix",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 7",
+   "texto": "INICIATIVA +7, PERCEPÇÃO +9, faro, visão no escuro\nDEFESA 27, FORT +18, REF +7, VON +16, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +2\nPONTOS DE VIDA 330\nDESLOCAMENTO 9m (6q)\nCORPO A CORPO Adaga x2 +24 (2d4+10, 19).\nFORMA DRACÔNICA (MOVIMENTO) Stridnix se transforma em um \ndragão do fogo. Nessa forma, suas estatísticas mudam para \nDefesa 35; deslocamento 12m (8q), voo 18m (12q); corpo a \ncorpo: mordida +27 (2d6+16, 19) e duas garras +27 (1d8+16, \n19); For 7. Além disso, ela recebe a habilidade a seguir.\n• Sopro (Padrão) Todas as criaturas em um cone de 9m \nsofrem 6d12+6 pontos de dano de fogo e ficam em chamas \n(Ref CD 26 reduz à metade e evita a condição). Recarga \n(movimento).\nStridnix pode voltar à forma kallyanach com uma ação de \nmovimento. Contudo, ela ainda não controla totalmente \nsua transformação. Se rolar 1 natural em qualquer teste \nenquanto estiver na forma dracônica, ela reverte à \nforma kallyanach no final do turno e não pode se \ntransformar novamente na mesma cena.\nFOR 2, DES 0, CON 4, INT 3, SAB 2, CAR 5\nPERÍCIAS Atuação +12, Diplomacia +12, Guerra \n+10, Intimidação +12, Nobreza +10.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 311,
+   "nome": "Trishantyr",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 9",
+   "texto": "INICIATIVA +15, PERCEPÇÃO +11, visão na penumbra\nDEFESA 34, FORT +9, REF +22, VON +14, evasão \nPONTOS DE VIDA 365\nDESLOCAMENTO 15m (10q), escalada 9m (6q)\nCORPO A CORPO Katar certeiro guarda tesoura x2 +27 (3d6+18 \nmais veneno, x4).\nA DISTÂNCIA Adaga x2 +27 (3d4+18 mais veneno, 19).\nATAQUE FURTIVO Uma vez por rodada, Trishantyr causa +6d6 \npontos de dano com ataques corpo a corpo, ou à distância \nem alcance curto, contra alvos desprevenidos ou que ele \nesteja flanqueando.\nBOMBA DE FUMAÇA (MOVIMENTO) Trishantyr prepara e arre-\nmessa uma bomba de fumaça em um ponto em alcance \ncurto. A bomba libera uma fumaça espessa em um raio \nde 6m a partir do impacto; a fumaça obscurece toda a \nvisão, fornece camuflagem para criaturas a até 1,5m e \ncamuflagem total para criaturas a partir de 3m e dura até \no fim da cena.\nESCORREGADIO Trishantyr pode se mover 6m (4q) como uma \nação livre depois de acertar um ataque corpo a corpo.\nMESTRE DA BRUMA Trishantyr ignora camuflagem leve.\nSAQUE RÁPIDO Trishantyr pode sacar ou guardar itens como \numa ação livre.\nVENENO Peçonha concentrada (perde 1d12 pontos de vida \npor rodada durante 3 rodadas, Fort CD 28 reduz a duração \npara 1 rodada).\nND 9",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 332,
+   "nome": "açucena de allihanna",
+   "tipo_linha": "Humanoide (dahllan) Médio",
+   "nd": "ND 5",
+   "texto": "Iniciativa +10, Percepção +10\nDefesa 22, Fort +5, Ref +11, Von +17, evasão\nPontos de Vida 147\nDeslocamento 9m (6q)\nPontos de Mana 24\nCorpo a Corpo Duas foices +15 (1d6+14, 19/x3).\nAtaque Furtivo Uma vez por rodada, Açucena causa +3d6 \npontos de dano com ataques corpo a corpo, ou à distância \nem alcance curto, contra alvos desprevenidos ou que ela \nesteja flanqueando.\nFinta Aprimorada Açucena pode fintar como uma ação de \nmovimento.\nGestos Marciais Açucena pode lançar magias mesmo com \nas mãos ocupadas, desde que esteja empunhando armas. \nAlém disso, uma vez por rodada, quando faz um acerto \ncrítico com um ataque corpo a corpo, ela pode lançar uma \nmagia como uma ação livre.\nVelocidade Ladina (2 PM) Uma vez por rodada, Açucena faz \numa ação de movimento adicional.\nMagias Como uma druida de Allihanna de 5º nível (CD 22).\n• Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m \nde vegetação em alcance curto se torna terreno difícil. \nCriaturas na área quando a magia é lançada ou no início \nde seus próprios turnos ficam enredadas e imóveis (Ref \nevita). Uma vítima pode se libertar com uma ação padrão \ne um teste de Acrobacia ou Atletismo.\n• Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente \ncura 6d8+6 PV.\n• Raio Solar (Padrão, 5 PM) Criaturas em uma linha de 30m \nsofrem 5d8 pontos de dano de luz (ou 5d12, se forem \nmortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz \nà metade e evita a condição).\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 333,
+   "nome": "kallyadranoch",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 12",
+   "texto": "Iniciativa +16, Percepção +14, faro, visão no escuro\nDefesa 40, Fort +13, Ref +26, Von +20, evasão, redução \nde ácido 20\nPontos de Vida 607\nDeslocamento 12m (6q), voo 9m (4q)\nPontos de Mana 48\nCorpo a Corpo Duas foices +36 (2d6+23 corte mais 2d8 \nácido, 19/x3).\nAtaque Furtivo Uma vez por rodada, Açucena causa +6d6 \npontos de dano com ataques corpo a corpo, ou à distância \nem alcance curto, contra alvos desprevenidos ou que ela \nesteja flanqueando.\nFinta Aprimorada Açucena pode fintar como uma ação de \nmovimento.\nOportunista Açucena recebe +10 em rolagens de dano \ncontra inimigos que tenham sofrido dano nesta rodada.\nPasso do Pântano Açucena ignora terreno difícil em pântanos.\nSopro (Padrão, 4 PM) Criaturas em uma linha de 9m sofrem \n12d12 pontos de dano de ácido e ficam desprevenidas por \n1d4 rodadas (Ref CD 33 reduz à metade e evita a condição). \nSe acertar seus dois ataques de foice no mesmo turno, \nAçucena pode usar seu sopro como ação livre. Recarga \n(movimento).\nVelocidade Ladina (2 PM) Uma vez por rodada, Açucena faz \numa ação de movimento adicional.\nND 12",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 333,
+   "nome": "Clérigo de Kally",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 8",
+   "texto": "Iniciativa +9, Percepção +14\nDefesa 29, Fort +15, Ref +8, Von +21\nPontos de Vida 224\nDeslocamento 9m (6q)\nPontos de Mana 51\nCorpo a Corpo Maça x2 +24 (1d8+17).\nÀ Distância Azagaia +24 (1d6+17).\nAura de Medo (Livre, 2 PM) O clérigo de Kally gera uma \naura de medo de 9m de raio que dura até o fim da cena. \nTodos os inimigos que entrem na aura ficam abalados até \no fim da cena (Von CD 28 evita e a criatura fica imune a \nesta habilidade por um dia). e\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, o clérigo muda a execução dela para livre.\nServos do Dragão (Completa, 2 PM) O clérigo invoca 2d4+1 \nkobolds em espaços desocupados em alcance curto. \nEles agem a partir da próxima rodada do clérigo, têm \ndeslocamento 9m e podem gastar uma ação padrão para \ncausar 1d6–1 pontos de dano de corte em uma criatura \nadjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 \nPV, falham automaticamente em qualquer teste oposto \nou de resistência e desaparecem quando mortos ou ao \nfim da cena. e\nMagias Como um clérigo de Kallyadranoch de 9º nível (CD \n28, limite de PM 9).\n• Coluna de Chamas (Padrão, 9 PM) Um cilindro de fogo \nsagrado com 3m de raio e 30m de altura desce dos céus \nem alcance longo, causando 9d6 pontos de dano de fogo \nmais 6d6 pontos de dano de luz nas criaturas e objetos \nlivres na área.\n• Comando (Padrão, 4 PM) No início do seu próximo turno, \nduas criaturas em alcance curto ficam caídas e não podem \nlevantar-se até o início do seu turno seguinte (Von evita).\nND 8",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 333,
+   "nome": "cavaleiro de kally",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 8",
+   "texto": "Iniciativa +12, Percepção +8\nDefesa 35, Fort +19, Ref +17, Von +8, redução de fogo 20, \nredução de dano 5, resistência a magia +5\nPontos de Vida 250\nDeslocamento 6m (4q)\nCorpo a Corpo Lança montada x2 +26 (1d12+15, x3) ou \nespada bastarda x2 +26 (1d12+15, 19).\nAgarrar Aprimorado (Livre) Quando o cavaleiro acerta \num ataque de lança montada ou espada bastarda, pode\nND 8",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 334,
+   "nome": "fogo superior",
+   "tipo_linha": "Espírito Grande",
+   "nd": "ND 7",
+   "texto": "Iniciativa +10, Percepção +12, visão no escuro\nDefesa 31, Fort +14, Ref +7, Von +20, imunidade a fogo\nPontos de Vida 280\nDeslocamento 12m (8q)\nCorpo a Corpo Chicote de chamas x2 +24 (4d6+2 fogo), al- \ncance 6m ou garras +14 (2d6+6).\nAura Ardente Criaturas que comecem seus turnos a 1,5m \ndo kallyagrai do fogo superior sofrem 4d6 pontos de dano \npor fogo (Ref CD 24 reduz à metade).\nChicote de Chamas O kallyagrai pode usar seu chicote \npara derrubar ou agarrar seus inimigos (bônus +27). Se o \nkallyagrai tiver um oponente agarrado pelo chicote, pode \nusar uma ação de movimento para arrastá-lo até 1,5m de \nsi. Um oponente agarrado pelo chicote sofre 2d6 pontos \nde dano por fogo no começo de cada turno do kallyagrai. \nO kallyagrai só pode agarrar um oponente por vez e, \nenquanto tem um oponente agarrado, não pode atacar \ncom seu chicote.\nSopro de Chamas (Padrão) Todas as criaturas em um cone \nde 9m a partir do kallyagrai sofrem 12d6 pontos de dano \nde fogo (Ref CD 24 reduz à metade). Recarga (devorar o \ncoração de um humanoide).\nUrro de Comando Todos os aliados do kallyagrai em alcance \ncurto que possam ouvi-lo ganham uma ação de movimen-\nto. Recarga (fazer um acerto crítico).\nND 7",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 334,
+   "nome": "ácido superior",
+   "tipo_linha": "Espírito Pequeno",
+   "nd": "ND 6",
+   "texto": "Defesa 25, Fort +18, Ref +12, Von +6; imunidade a ácido\nPontos de Vida 170\nDeslocamento 9m (6q), natação 9m (6q)\nA Casa Oculta\nND 6",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 334,
+   "nome": "veneno superior",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 6",
+   "texto": "Defesa 28, Fort +12, Ref +18, Von +6; imunidade a veneno\nND 6",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 336,
+   "nome": "violeta",
+   "tipo_linha": "Humanoide (dahllan) Médio",
+   "nd": "ND 10",
+   "texto": "Iniciativa +17, Percepção +20\nDefesa 34, Fort +10, Ref +16, Von +22, redução de frio 5\nPontos de Vida 286\nDeslocamento 9m (6q)\nPontos de Mana 46\nCorpo a Corpo Foice x2 +27 (1d8+20, 19/x3).\nArma Tradicional (Livre) Quando ataca com uma foice, \nVioleta pode gastar +2 PM para lançar Dardo Gélido ou \nSopro das Uivantes.\nAspecto do Inverno Violeta tem redução de frio 5 e suas \nmagias que causam dano de frio causam +1 ponto de \ndano por dado (já contabilizado).\nConjuradora com Foice Violeta pode lançar magias mesmo \ncom as mãos ocupadas, desde que esteja empunhando \na sua foice.\nMagias Como um druida de Allihanna de 10º nível (CD 32).\n• Concentração de Combate (Padrão, 8 PM) Até o fim da \ncena, quando faz um ataque, Violeta rola dois dados e \nusa o melhor resultado, e quando um oponente a ataca, \nrola dois dados e usa o pior resultado.\n• Controlar Água (Padrão, 6 PM) Até o fim da cena, Violeta \ncontrola a água em uma esfera de 30m em alcance longo \n(veja Tormenta20, p. 186).\n• Curar Ferimentos (Padrão, 9 PM) Uma criatura em alcance \ncurto cura 10d8+10 pontos de vida.\n• Dardo Gélido (Padrão, 3 PM) Uma criatura em alcance \ncurto sofre 4d6+4 pontos de dano de frio e fica lento por \n1 rodada. (Ref reduz à metade e evita a condição). Veja \nAmeaças de Arton, p. 404, para saber mais sobre a magia.\n• Oração (Padrão, 7 PM, sustentada) Violeta e seus aliados em \nalcance curto recebem +4 em testes de perícia e rolagens \nde dano, e todos os inimigos em alcance curto recebem \n–4 em testes de perícia e rolagens de dano.\n• Sopro das Uivantes (Padrão, 8 PM) Criaturas em um cone \nde 9m sofrem 10d6+10 pontos de dano de frio e, se forem \nMédias ou menores, ficam caídas e são empurradas 6m \nna direção oposta. Se houver uma parede ou outro objeto \nsólido (mas não uma criatura) no caminho, a criatura para \nde se mover, mas sofre +2d6 pontos de dano de impacto \n(Fort reduz à metade e evita a condição e o empurrão).\nND 10",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 336,
+   "nome": "opala",
+   "tipo_linha": "Monstro Grande",
+   "nd": "ND 4",
+   "texto": "Iniciativa +7, Percepção +4, visão na penumbra\nDefesa 23, Fort +16, Ref +10, Von +4\nPontos de Vida 143\nDeslocamento 12m (8q), natação 9m (6q)\nCorpo a Corpo Língua +16 (2d6+6 impacto mais veneno, \nalcance 3m).\nAgarrar Aprimorado (Livre) Quando Opala acerta um \nataque de língua, pode usar a manobra agarrar (teste +21).\nBoca de Sapo (Livre) No início de cada um de seus turnos, o \nsapo atroz causa 3d6+8 pontos de dano de impacto, mais \nveneno, em cada criatura que estiver agarrando.\nSalto Esmagador (Padrão) O sapo pula e cai sobre um \noponente menor que ele em alcance curto. O alvo sofre \n3d6+12 pontos de dano de impacto e fica caído (Ref CD \n22 reduz à metade e evita a condição).\nVeneno Perde 1d12 PV e fica paralisado por 1 rodada (Fort \nCD 18 evita a paralisia e reduz a perda de vida para 1d6).\nFor 6, Des 1, Con 3, Int –2, Sab 1, Car –1\nPerícias Atletismo +11 (+21 para saltar), Furtividade +8.\nTesouro 1d4 doses de veneno batráquio (CD 18 para extrair) \ne pedaço de língua (CD 18 para extrair).\nND 4",
+   "faltando": []
+  },
+  {
+   "pagina": 358,
+   "nome": "alzeras",
+   "tipo_linha": "Morto-vivo Médio",
+   "nd": "ND 11",
+   "texto": "Iniciativa +18, Percepção +16, visão no escuro\nDefesa 29, Fort +11, Ref +18, Von +24, imunidade a atordo-\nado e medo, incorpóreo, resistência a magia +5\nPontos de Vida 385\nDeslocamento voo 12m (8q)\nPontos de Mana 130\nContramágica Aprimorada (Reação) Uma vez por rodada, \no alzeras faz uma contramágica.\nConjuração Odiosa (Livre, 2 PM) Quando lança uma magia, \no alzeras pode impregná-la com ódio. Criaturas que falhem \nna resistência contra a magia sofrem 4d8+4 pontos de dano \nde corte, impacto ou perfuração (à escolha do alzeras).\nMagias Como um mago de 13º nível (CD 33).\n• Amarras Etéreas (Padrão, 6 PM) Três laços de energia sur-\ngem e se enroscam em uma criatura em alcance médio, \ndeixando-a agarrada (Ref evita). A vítima pode tentar se \nlivrar, gastando uma ação padrão para fazer um teste \nde Atletismo. Se passar, destrói um laço, mais um laço \nadicional para cada 5 pontos pelos quais superou a CD. \nCada laço também pode ser atacado e destruído (Defesa \n10, 10 PV, RD 5 e imunidade a dano mágico). Um laço \ndestruído causa 1d8+1 pontos de dano de essência na \ncriatura amarrada. Se todos os laços forem destruídos, a \nmagia é dissipada. Os laços afetam criaturas incorpóreas.\n• Armadura Arcana (Reação, 10 PM) Quando sofre um ataque, \no alzeras recebe +9 na Defesa contra esse ataque.\n• Dissipar Magia (Padrão, 3 PM) O alzeras escolhe uma cria-\ntura, objeto ou esfera de 3m em alcance médio e faz um\nND 11",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 359,
+   "nome": "golem de bronze",
+   "tipo_linha": "Construto Grande",
+   "nd": "ND 9",
+   "texto": "Iniciativa +4, Percepção +10, visão no escuro\nDefesa 34, Fort +21, Ref +10, Von +15, redução de dano 10 \nPontos de Vida 350\nDeslocamento 9m (6q)\nCorpo a Corpo Duas pancadas +27 (2d10+23).\nImunidade a Magia O golem de bronze é imune a efeitos \nmágicos, com as seguintes exceções. Efeitos mágicos \nde eletricidade o deixam lento por 1d6 rodadas. Efeitos \nmágicos de fogo removem a condição lento e curam PV \nem quantidade igual à metade do dano que causariam.\nSoar os Sinos (Padrão) O golem bate em seu peito e emite \num som alto e retumbante. Todas as criaturas em alcance \ncurto perdem 6d6+10 pontos de vida, ficam surdas por \n1d4 rodadas e atordoadas por 1 rodada (Fort CD 28 reduz \na perda à metade e evita as condições). Uma criatura só \npode ser atordoada por esta habilidade uma vez por cena. \nRecarga (movimento).\nFor 7, Des 0, Con 5, Int —, Sab 0, Car –5\nTesouro Nenhum.\nKallyagrai\nND 9",
+   "faltando": []
+  },
+  {
+   "pagina": 359,
+   "nome": "Kallyagrai da luz",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +8, Percepção +12, visão no escuro\nDefesa 25, Fort +12, Ref +6, Von +18, imunidade a luz, \nvulnerabilidade a trevas.\nPontos de Vida 170\nDeslocamento 12m (8q)\nCorpo a Corpo Pancada +18 (3d6+8, 19) e cauda +18 (3d8+8, x3).\nLuz do Dragão Quando um kallyagrai da luz morre, explode \nem uma onda de luz sagrada de Kallyadranoch. Todos os \ndevotos de Kallyadranoch, kallyagrai e dragões em alcance \ncurto curam 8d8+16 pontos de vida. e\nNévoa Mental Quando faz um teste, com um resultado 1, o \nkallyagrai fica confuso por 1d4 rodadas.\nOlhar Restaurador (Padrão) Uma criatura em alcance \ncurto cura 6d8+12 pontos de vida. Recarga (devorar o \ncoração de um humanoide). e\nFor 3, Des 3, Con 5, Int 0, Sab 2, Car 2\nTesouro Nenhum.\nKallyagrai das trevas \nEspírito Médio\nND 6",
+   "faltando": []
+  },
+  {
+   "pagina": 359,
+   "nome": "Kallyagrai das trevas",
+   "tipo_linha": "Espírito Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +8, Percepção +12, visão no escuro\nDefesa 26, Fort +12, Ref +17, Von +7, imunidade a trevas, \nvulnerabilidade a luz.\nPontos de Vida 48\nDeslocamento 12m (8q)\nCorpo a Corpo Garras x2 +25 (3d12+11, 19, x3).\nSombra do Dragão Quando um kallyagrai das trevas \nmorre, explode em uma onda de trevas profanas de \nKallyadranoch. Todas as criaturas (exceto devotos de \nKallyadranoch, kallyagrai e dragões) em alcance curto \nsofrem 10d10+20 pontos de dano de trevas (Reflexos CD \n24 reduz à metade). e\nNévoa Mental Quando faz um teste, com um resultado 1, o \nkallyagrai fica confuso por 1d4 rodadas.\nRaio Necromântico (Padrão) Uma criatura em alcance \ncurto sofre 10d8+20 pontos de dano de trevas e não pode \nrecuperar PV durante 1 rodada (Ref CD 24 reduz à metade e \nevita a não recuperação de PV). Recarga (devorar o coração \nde um humanoide). e\nFor 6, Des 6, Con 2, Int 0, Sab 2, Car 0\nTesouro Nenhum.\nND 6",
+   "faltando": []
+  },
+  {
+   "pagina": 360,
+   "nome": "Khirollandra",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 9",
+   "texto": "Iniciativa +10, Percepção +9, faro, visão no escuro\nDefesa 31, Fort +7, Ref +16, Von +18, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +2\nPontos de Vida 330\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga x2 +24 (2d4+23, 19).\nAtaque Furtivo Uma vez por rodada, Khirollandra causa \n+6d6 pontos de dano com ataques corpo a corpo, ou à \ndistância em alcance curto, contra alvos desprevenidos \nou que ele esteja flanqueando.\nNinho Cálido\nND 9",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 360,
+   "nome": "mari labareda",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 9",
+   "texto": "Iniciativa +10, Percepção +10\nDefesa 34, Fort +21, Ref +16, Von +9, redução de fogo 10, \nimunidade a magias de adivinhação e efeitos de medo\nPontos de Vida 360\nDeslocamento 6m (4q)\nPontos de Mana 27\nCorpo a Corpo Alabarda x2 +27 (4d10+10, 19)\nND 9",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 361,
+   "nome": "adulta das estrelas",
+   "tipo_linha": "Monstro (dragão) Enorme",
+   "nd": "ND 13",
+   "texto": "Defesa 44, Fort +20, Ref +13, Von +26, imunidade a trevas \ne luz, redução de dano 10, resistência a magia +3, vulne-\nrabilidade a psíquico\nPontos de Vida 650\nDeslocamento 12m (8q), voo 24m (16q)\nPontos de Mana 93\nCorpo a Corpo Mordida +35 (3d12+24, 18) e duas garras \n+37 (2d12+24, 18).\nAura Aterradora Vontade CD 35 evita.\nEstrela da Verdade Mojo’sarindi está permanentemente \nsob o efeito básico da magia Visão da Verdade.\nEscrito nas Estrelas (Movimento) Mojo’sarindi pode gastar \n3 PM para ler o futuro de uma criatura em alcance curto. \nDurante uma rodada, quando a criatura fizer um teste, deve \nrolar duas vezes e ficar com o resultado escolhido por Mojo.\nMagia Ampliada (Livre, +2 PM) Quando lança uma magia, \nMojo aumenta seu alcance em um passo (de curto para \nmédio, de médio para longo) ou dobra sua área de efeito.\nSopro (Padrão) Inimigos em um cone de 9m sofrem 12d12 \npontos de dano de trevas e ficam enjoadas por 1d4 rodadas \n(Ref CD 35 reduz à metade e evita a condição). Aliados \nno mesmo cone curam pontos de vida iguais à metade \ndo dano causado e removem uma condição (este é um \nefeito de luz). Uma criatura só pode ficar enjoada por \nesta habilidade uma vez por cena. Recarga (movimento).\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 362,
+   "nome": "stridnix",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 7",
+   "texto": "Iniciativa +7, Percepção +9, faro, visão no escuro\nDefesa 27, Fort +18, Ref +7, Von +16, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +2\nPontos de Vida 330\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga x2 +24 (2d4+10, 19).\nForma Dracônica (Movimento) Stridnix se transforma em um \ndragão do fogo. Nessa forma, suas estatísticas mudam para \nDefesa 35; deslocamento 12m (8q), voo 18m (12q); corpo a \ncorpo: mordida +27 (2d6+16, 19) e duas garras +27 (1d8+16, \n19); For 7. Além disso, ela recebe a habilidade a seguir.\n• Sopro (Padrão) Todas as criaturas em um cone de 9m \nsofrem 6d12+6 pontos de dano de fogo e ficam em chamas \n(Ref CD 26 reduz à metade e evita a condição). Recarga \n(movimento).\nStridnix pode voltar à forma kallyanach com uma ação de \nmovimento. Contudo, ela ainda não controla totalmente \nsua transformação. Se rolar 1 natural em qualquer teste \nenquanto estiver na forma dracônica, ela reverte à forma \nkallyanach no final do turno e não pode se transformar \nnovamente na mesma cena.\nFor 2, Des 0, Con 4, Int 3, Sab 2, Car 5\nPerícias Atuação +12, Diplomacia +12, Guerra +10, Intimi-\ndação +12, Nobreza +10.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 363,
+   "nome": "Xendarezzi",
+   "tipo_linha": "Humanoide (elfo) Médio",
+   "nd": "ND 11",
+   "texto": "Iniciativa +15, Percepção +9, visão no escuro\nDefesa 39, Fort +11, Ref +18, Von +24, imunidade a mental, \nresistência a magia +5.\nPontos de Vida 385\nDeslocamento 9m (6q)\nPontos de Mana 85\nCorpo a Corpo Chicote +32 (1d3+20, 19).\nContramágica Aprimorada (Reação) Uma vez por rodada, \nXendarezzi faz uma contramágica.\nEncantamento Persistente (Livre) Quando Xendarezzi lança \nmagias de encantamento com duração cena, a duração \nmuda para um dia. Se o alvo tiver cinco níveis ou menos, ele \npode gastar +2 PM para mudar a duração para uma semana.\nND 11",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 384,
+   "nome": "capanga de elite",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 9",
+   "texto": "Iniciativa +20, Percepção +10 \nDefesa 33, Fort +15, Ref +20, Von +10, evasão. \nPontos de Vida 72\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga x2 +29 (4d4+12 mais veneno, 19).\nAtaque Furtivo Uma vez por rodada, o capanga causa +6d6 \npontos de dano com ataques corpo a corpo, ou à distância \nem alcance curto, contra alvos desprevenidos ou que ele \nesteja flanqueando.\nVeneno Peçonha potente (perde 2d12 pontos de vida durante \n3 rodadas, Fort CD 28 reduz a duração para 1 rodada).\nFor 4, Des 4, Con 2, Int 2, Sab 2, Car 2\nPerícias Acrobacia +16, Atletismo +16, Furtividade +16, \nIntimidação +19, Nobreza +15, Sobrevivência +15.\nEquipamento Adaga x4, couro batido reforçado sob medida, \npeçonha potente x4. Tesouro Nenhum.\nND 9",
+   "faltando": []
+  },
+  {
+   "pagina": 385,
+   "nome": "hassaram/kazirim",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 12",
+   "texto": "Iniciativa +16, Percepção +12 \nDefesa 43, Fort +13, Ref +26, Von +20, evasão, resistência \na mental e movimento +5.\nPontos de Vida 650\nDeslocamento 9m (6q)\nPontos de Mana 56\nCorpo a Corpo Florete x2 +36 (4d6+46, 18, x3).\nAtaque Furtivo Uma vez por rodada, Hassaram/Kazirim \ncausa +6d6 pontos de \ndano com ataques \ncorpo a corpo, ou \nà distância em al-\ncance curto, contra \nalvos despreveni-\ndos ou que ele es-\nteja flanqueando.\n“Encrenca \n“Encrenca \nem dobro!”\nem dobro!”\n— Kazirim\n— Kazirim\nND 12",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 387,
+   "nome": "khaltass",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +10, Percepção +9, faro, visão no escuro\nDefesa 27, Fort +6, Ref +18, Von +12, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +1\nPontos de Vida 250\nDeslocamento 12m (8q)\nCorpo a Corpo Cimitarra x2 +20 (3d6+10 e 3d6 fogo, 18).\nAgilidade Ígnea Khaltass pode fazer uma ação de movimento \nadicional por rodada.\nArco Ardente (Movimento) Todas as criaturas a até 1,5m \nde Khaltass sofrem 6d6 pontos de dano de fogo e ficam \nem chamas (Ref CD 22 reduz o dano à metade e evita a \ncondição).\nFinta Aprimorada Khaltass pode fintar como uma ação de \nmovimento.\nEsfera de Fogo (Padrão) Uma criatura em alcance curto \nsofre 6d12 pontos de dano de fogo (Ref CD 22 reduz o \ndano à metade e evita a condição). Recarga (movimento).\nPresença Real (Movimento) Uma criatura em alcance curto \nfica atordoada (Von CD 22 evita). Essa habilidade só pode ser \nusada enquanto Khaltass tiver todos seus pontos de vida.\nFor 2, Des 4, Con 2, Int 3, Sab 3, Car 4\nPerícias Acrobacia +10, Diplomacia +15, Enganação +10, \nGuerra +9, Intimidação +9, Nobreza +9.\nND 6",
+   "faltando": []
+  },
+  {
+   "pagina": 387,
+   "nome": "lorde seyrus",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 13",
+   "texto": "Iniciativa +12, Percepção +12\nDefesa 42, Fort +12, Ref +19, Von +28, redução de fogo 15\nPontos de Vida 455\nDeslocamento 9m (6q)\nPontos de Mana 83\nCorpo a Corpo Adaga +35 (1d4+10, 19).\nArcano de Batalha Seyrus soma sua Inteligência nas rola-\ngens de dano quando lança magias ou usa seu raio arcano \n(já contabilizado).\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 387,
+   "nome": "lorde zayrrenn",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 13",
+   "texto": "Iniciativa +19, Percepção +11, faro, visão no escuro\nDefesa 46, Fort +20, Ref +26, Von +13, evasão, redução de \neletricidade 10\nPontos de Vida 650\nDeslocamento 12m (8q)\nContos de Durtras\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 388,
+   "nome": "mari labareda",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 9",
+   "texto": "mari labareda \nHumanoide (qareen) Médio \nIniciativa +10, Percepção +10\nDefesa 34, Fort +21, Ref +16, Von +9, imunidade a magias \nde adivinhação e efeitos de medo, redução de fogo 10\nND 9\nPontos de Vida 360\nDeslocamento 6m (4q)\nPontos de Mana 27\nCorpo a Corpo Alabarda x2 +27 (4d10+10, 19)\nDanificar as Asas Quando faz um ataque, Mari pode gastar \n5 PM para machucar as asas, pernas ou qualquer outro \nmembro locomotor do seu alvo. Se ela acertar o ataque, \no alvo fica fraco e lento até o fim da cena. Se errar, porém, \no alvo fica imune a esse poder até o fim da cena.\nDestemor Inflamado Mari é imune a efeitos de medo, \nmas faz testes de resistência contra eles normalmente. \nSe passar, recebe +3 em testes de perícia e rolagens de \ndano por 1 rodada.\nEntortar Escamas Quando Mari faz um acerto crítico, além \ndos efeitos normais, ela danifica as defesas. A criatura \nsofre –3 na Defesa e sua redução de dano diminui em 10.\nTatuagem Mística Mari pode lançar a magia Primor Atlético. \nEla frequentemente usa um aprimoramento para, ao cus-\nto de 2 PM e uma ação de movimento, saltar muito alto \ne pousar em alcance corpo a corpo de uma criatura em \nalcance curto. Se fizer um ataque corpo a corpo contra esta \ncriatura neste turno, recebe os benefícios e penalidades \nde uma investida e sua alabarda causa dois dados extras \nde dano do mesmo tipo durante este ataque. e",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 388,
+   "nome": "mari lanceira",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 13",
+   "texto": "mari lanceira \nHumanoide (qareen) Médio \nIniciativa +14, Percepção +14 \nDefesa 44, Fort +26, Ref +20, Von +13, imunidade a magias \nde adivinhação e efeitos de medo, redução de fogo 20\nND 13",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 389,
+   "nome": "serpe de fogo",
+   "tipo_linha": "Monstro Grande",
+   "nd": "ND 7",
+   "texto": "Iniciativa +9, Percepção +9, faro, visão no escuro\nDefesa 31, Fort +14, Ref +20, Von +7, imunidade a paralisia \ne fogo\nPontos de Vida 280\nDeslocamento 12m (8q), voo 24m (16q)\nCorpo a Corpo Mordida +24 (2d6+14 e 2d6 de fogo) e ferrão \n+24 (1d8+22 mais veneno).\nAgarrar Aprimorado (Livre) Mordida (teste +26).\nSangue Ardente Quando a serpe de fogo sofre dano por um \nataque corpo a corpo, o atacante sofre 1d12 pontos de dano \nde fogo, a menos que esteja usando uma arma alongada.\nVeneno Peçonha flamejante (perde 1d12 pontos de vida e \nfica em chamas por rodada durante 3 rodadas, Fort CD 24 \nreduz a duração para 1 rodada e evita a condição).\nFor 7, Des 2, Con 7, Int –1, Sab 2, Car –1\nTesouro 1d4 doses de peçonha flamejante (CD 24 para extrair).\nParceiro A serpe de fogo é um parceiro montaria (Grande) \nque fornece os benefícios a seguir. Iniciante: seu desloca-\nmento muda para 12m e você recebe deslocamento de \nvoo 12m. Veterano: Seu deslocamento de voo muda para \n18m e você também pode fazer uma ação de movimento \nextra por turno (apenas para se deslocar). Mestre: seu \ndeslocamento de voo muda para 24m e você pode gastar \n1 PM e uma reação para usar a habilidade Sangue Ardente.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 390,
+   "nome": "sir daran jamak",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 14",
+   "texto": "Iniciativa +14, Percepção +13 \nDefesa 50, Fort +28, Ref +14, Von +22, imunidade a efeitos \nde medo, redução de dano 10, redução de fogo 30, resis-\ntência a magia +5.\nPontos de Vida 700\nDeslocamento 9m (6q)\nPontos de Mana 56\nCorpo a Corpo Lança x2 +40 (5d8+50 mais 1d6 fogo, 19).\nBaluarte (Reação, 4 PM) Quando sofre um ataque ou faz \num teste de resistência, Daran \npode gastar 1 PM para receber \n+8 na Defesa e nos testes de \nresistência até o início do seu \npróximo turno.\nCódigo de Honra Caso Daran se rebaixe ao \nnível dos covardes, se beneficiando \ndo bônus de flanquear ou\nSir Daran Jamak \nSir Daran Jamak \nmontado em uma \nmontado em uma \nserpe de fogo\nserpe de fogo\nND 14",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 391,
+   "nome": "stridnix",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 7",
+   "texto": "Iniciativa +7, Percepção +9, faro, visão no escuro\nDefesa 27, Fort +18, Ref +7, Von +16, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +2\nPontos de Vida 330\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga x2 +24 (2d4+10, 19).\nForma Dracônica (Movimento) Stridnix se transforma em um \ndragão do fogo. Nessa forma, suas estatísticas mudam para \nDefesa 35; deslocamento 12m (8q), voo 18m (12q); corpo a \ncorpo: mordida +27 (2d6+16, 19) e duas garras +27 (1d8+16, \n19); For 7. Além disso, ela recebe a habilidade a seguir.\n• Sopro (Padrão) Todas as criaturas em um cone de 9m \nsofrem 6d12+6 pontos de dano de fogo e ficam em chamas \n(Ref CD 26 reduz à metade e evita a condição). Recarga \n(movimento).\nStridnix pode voltar à forma kallyanach com uma ação de \nmovimento. Contudo, ela ainda não controla totalmente \nsua transformação. Se rolar 1 natural em qualquer teste \nenquanto estiver na forma dracônica, ela reverte à forma \nkallyanach no final do turno e não pode se transformar \nnovamente na mesma cena.\nFor 2, Des 0, Con 4, Int 3, Sab 2, Car 5\nPerícias Atuação +12, Diplomacia +12, Guerra +10, Intimi-\ndação +12, Nobreza +10.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 392,
+   "nome": "Teluris",
+   "tipo_linha": "Monstro (medusa) Médio",
+   "nd": "ND 13",
+   "texto": "Defesa 42, Fort +13, Ref +20, Von +26, imunidade às con-\ndições atordoada e enfeitiçada, resistência a magia +3, \nresistência a veneno +5\nPontos de Vida 455\nDeslocamento 9m (6q)\nPontos de Mana 82\nCorpo a Corpo Espada curta +35 (1d6+20, 18, mais veneno).\nA Distância Arco curto +35 (1d6+20, 19/x3, mais veneno).\nMagia Acelerada (Livre, +4 PM) Uma \nvez por rodada, quando lança uma \nmagia com execução de ação com-\npleta ou menor, Teluris muda a \nexecução dela para livre.\nOlhar Atordoante (Movimen-\nto, 1 PM) Uma criatura em alcan-\nce curto à escolha de Teluris fica \natordoada por uma rodada \n(Fort evita a condição, CD \n37). Uma criatura só pode \nser atordoada dessa forma \numa vez por cena.\nSopro (Padrão) Criaturas \nem uma linha de 9m perdem \n6d12 pontos de vida por ve-\nneno e ficam envenenadas \n(perde 2d12 PV) por 1d4 \nrodadas (Fort CD 37 reduz a \nperda de vida à metade e \nevita a condição). Recar-\nga (movimento).\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 392,
+   "nome": "amazona de pedra",
+   "tipo_linha": "Construto Médio",
+   "nd": "ND 10",
+   "texto": "Iniciativa +19, Percepção +11 \nDefesa 34, Fort +22, Ref +10, Von +16, imunidade a ator-\ndoado, redução de dano 20\nPontos de Vida 100\nDeslocamento 6m (4q)\nCorpo a Corpo Espada de pedra x2 +34 (4d8+32 impacto, \n19).\nAtaque Atordoante Uma vítima atingida duas vezes pela \nespada de pedra na mesma rodada fica atordoada por 1 \nrodada (Fort CD 30 evita a condição). Uma criatura só pode \nser atordoada dessa forma uma vez por cena.\nImobilidade Uma amazona de pedra pode permanecer com-\npletamente imóvel. Se ela estiver assim, um personagem \ndeve passar num teste de Percepção (CD 40) para perceber \nque ela é uma criatura e não uma estátua.\nFor 4, Des –1, Con 3, Int —, Sab 0, Car –5\nTesouro Nenhum.\nND 10",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 415,
+   "nome": "Açucena Arcanista",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 14",
+   "texto": "Iniciativa +20, Percepção +18, faro, visão no escuro\nDefesa 44, Fort +14, Ref +28, Von +22, evasão, redução \nde ácido 20\nPontos de Vida 495\nDeslocamento 12m (6q), voo 9m (4q)\nPontos de Mana 112\nCorpo a Corpo Duas foices +37 (2d6+30 corte mais 4d8 \nácido, 19/x3).\nAtaque Furtivo Uma vez por rodada, Açucena causa +8d6 \npontos de dano com ataques corpo a corpo, ou à distância \nem alcance curto, contra alvos desprevenidos ou que ela \nesteja flanqueando.\nFortaleza Sanguinária\nND 14",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 416,
+   "nome": "akennaris",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 13",
+   "texto": "Iniciativa +10, Percepção +17\nDefesa 40, Fort +20, Ref +13, Von +26\nPontos de Vida 455\nDeslocamento 6m (4q), voo 6m (4q)\nPontos de Mana 72\nCorpo a Corpo Lança x2 +35 (1d6+23, 19, mais 1d6 fogo).\nÀ Distância Lança +35 (1d6+23, 19, mais 1d6 fogo).\nAura de Medo (Livre, 2 PM) Akennaris gera uma aura de \nmedo de 9m de raio que dura até o fim da cena. Todos \nos inimigos que entrem na aura ficam abalados até o fim \nda cena (Von CD 37 evita e a criatura fica imune a esta \nhabilidade por um dia). e\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, Akennaris muda a execução dela para livre.\nPoder Ilimitado! (Livre, 3 PM) Quando lança uma magia \nsustentada, Akennaris muda a duração dela para cena.\nServos do Dragão (Completa, 2 PM) Akennaris invoca \n2d6+2 kobolds em espaços desocupados em alcance curto. \nEles agem a partir da próxima rodada da alta clériga, têm \ndeslocamento 9m e podem gastar uma ação padrão para \ncausar 1d6-1 pontos de dano de corte em uma criatura \nadjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 \nPV, falham automaticamente em qualquer teste oposto \nou de resistência e desaparecem quando mortos ou ao \nfim da cena. e\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 416,
+   "nome": "alastor Vert",
+   "tipo_linha": "Morto-vivo (osteon) Médio",
+   "nd": "ND 14",
+   "texto": "Iniciativa +18, Percepção +16, visão no escuro\nDefesa 33, Fort +12, Ref +20, Von +28, redução de dano 5\nPontos de Vida 500\nDeslocamento 9m (6q)\nPontos de Mana 112\nCorpo a Corpo Adaga +30 (1d4+15, 19).\nArcano de Batalha Alastor soma sua Inteligência nas rola-\ngens de dano quando lança magias ou usa seu raio arcano \n(já contabilizado).\nDracomancia Quando lança uma magia ou usa Raio Arcano, \nAlastor recebe redução de dano 5 e resistência a magia +5 \naté o início de seu próximo turno.\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, \nquando usa seu Raio Arcano ou lança uma magia com \nexecução de ação completa ou menor, Alastor muda a \nexecução dela para livre.\nFortaleza Sanguinária\nND 14",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 417,
+   "nome": "dragão bicéfalo",
+   "tipo_linha": "Monstro (dragão) Enorme",
+   "nd": "ND 12",
+   "texto": "Defesa 44, Fort +26, Ref +12, Von +20, imunidade a ácido e \neletricidade, redução de dano 10, resistência a magia +3\nPontos de Vida 650\nDeslocamento 12m (8q), voo 24m (16q)\nCorpo a Corpo Mordida +36 (4d10+26, 18) e garra +36 \n(3d10+26, 18).\nAura Aterradora Vontade CD 33 evita.\nDuas Mentes O dragão bicéfalo faz uma ação padrão adicional \npor rodada. Além disso, quando faz um teste de Vontade, \nrola dois dados e escolhe o melhor resultado.\nSopro (Padrão) O dragão usa um dos sopros abaixo.\n• Esfera Elétrica. O dragão dispara raios em uma esfera de \n9m em alcance médio. Criaturas nessa área sofrem 12d12 \npontos de dano de eletricidade e ficam ofuscadas por 1d4 \nrodadas (Ref CD 33 reduz à metade e evita a condição). \nRecarga (movimento).\n• Nuvem Cáustica. Uma nuvem de ácido cobre um cubo de \n9m por 2 rodadas. Criaturas que comecem seus turnos \nna área sofrem 12d6 pontos de dano de ácido e ficam \nvulneráveis por 1d4 rodadas (Fort CD 33 reduz à metade \ne evita a condição). Recarga (movimento).\nFor 11, Des 1, Con 8, Int 3, Sab 5, Car 4\nND 12",
+   "faltando": []
+  },
+  {
+   "pagina": 417,
+   "nome": "galvanizado",
+   "tipo_linha": "Morto-vivo Grande",
+   "nd": "ND 12",
+   "texto": "Defesa 42, Fort +25, Ref +13, Von +20, imunidade a ator-\ndoado, eletricidade, metamorfose e paralisia, redução de \ncorte frio e perfuração 10, redução de dano 10\nND 12",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 418,
+   "nome": "Ullgrivizztan",
+   "tipo_linha": "Monstro (dragão) Enorme",
+   "nd": "ND 15",
+   "texto": "Defesa 52, Fort +28, Ref +15, Von +22, imunidade a dano \nde eletricidade, redução de dano 15, resistência a magia \n+4, vulnerabilidade a ácido\nPontos de Vida 800\nDeslocamento 12m (8q), voo 24m (16q)\nPontos de Mana 97\nCorpo a Corpo Mordida +44 (4d12+40, 17) e duas garras \n+44 (3d12+40, 17).\nAura Aterradora Vontade CD 40 evita.\nArco Voltaico Quando usa seu sopro ou lança uma magia \nque causa dano de eletricidade, Ullgrivizztan pode gastar \n1 PM para escolher uma criatura dentro do seu alcance \ncurto e fora da área do sopro ou da magia. Essa criatura \nsofre o efeito do sopro ou da magia. e\nDigo-te não (Reação) Uma vez por rodada, Ullgrivizztan faz \numa contramágica lançando Dissipar Magia. Se a magia \nfor um efeito de eletricidade, Ullgrivizztan recebe +10 no \nteste de Misticismo.\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, o dragão muda a execução dela para livre.\nSopro (Padrão) Todas as criaturas em uma linha de 15m \nsofrem 16d12 pontos de dano de eletricidade e ficam \nofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e \nevita a condição). Recarga (movimento).\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 418,
+   "nome": "golem de kallyagrai",
+   "tipo_linha": "Construto Grande",
+   "nd": "ND 15",
+   "texto": "Defesa 47, Fort +28, Ref +22, Von +15, evasão, imunidade \na ácido, eletricidade, fogo, frio, metabolismo, luz, trevas \ne veneno, cura acelerada 100, redução de dano 20, resis-\ntência a magia +5\nPontos de Vida 750\nDeslocamento 15m (10q), escalada 15m (10q)\nCorpo a Corpo Garras x4 +43 (4d12+23 e 3d6 essência, 18).\nAgarrar Aprimorado (Livre) Quando o golem acerta um \nataque de garras, pode usar a manobra agarrar (teste +45).\nCoração de Dragão Quatro corações de dragão implantados \nnas costas blindadas do golem concedem um fluxo cons-\nFortaleza Sanguinária\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 419,
+   "nome": "eletricidade",
+   "tipo_linha": "Espírito (kallyagrai) Médio",
+   "nd": "ND 6",
+   "texto": "Iniciativa +10, Percepção +5, visão no escuro\nDefesa 26, Fort +12, Ref +17, Von +7, imunidade a eletrici-\ndade, vulnerabilidade a ácido\nPontos de Vida 48\nDeslocamento 9m (6q), voo 15m (10q)\nCorpo a Corpo Mordida +25 (4d10+12 e 8d6 eletricidade).\nAgarrar Aprimorado Quando o kallyagrai acerta um ataque \nde mordida, pode usar a manobra agarrar (teste +27).\nFim Voltaico Quando um kallyagrai da eletricidade morre, \nexplode em uma onda de eletricidade. Todos as criaturas \nno alcance curto sofrem 8d6+12 pontos de dano de eletri-\ncidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 22 \nreduz o dano à metade e evita a condição). e\nInvestida Relampejante (Movimento) O kallyagrai se desloca \npara qualquer ponto em uma linha de 9m. Todas as criaturas \nna área percorrida sofrem 8d6+12 pontos de dano de ele-\ntricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD \n24 reduz à metade e evita a condição). Se atacar no mesmo \nturno, o kallyagrai recebe os benefícios de uma investida. \nRecarga (devorar o coração de um humanoide). e\nFor 3, Des 5, Con 5, Int –2, Sab –2, Car –2\nTesouro Nenhum.\nND 6",
+   "faltando": []
+  },
+  {
+   "pagina": 420,
+   "nome": "mari lanceira",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 13",
+   "texto": "mari lanceira \nHumanoide (qareen) Médio \nIniciativa +14, Percepção +14 \nDefesa 44, Fort +26, Ref +20, Von +13, imunidade a magias \nde adivinhação e efeitos de medo, redução de fogo 20\nND 13\nPontos de Vida 650\nDeslocamento 6m (4q)\nPontos de Mana 44\nCorpo a Corpo Alabarda x2 +37 (4d10+18 e 6d6 fogo, 19/x3).\nDanificar as Asas Quando faz um ataque, Mari pode gastar \n5 PM para machucar as asas, pernas ou qualquer outro \nmembro locomotor do seu alvo. Se ela acertar o ataque, \no alvo fica fraco e lento até o fim da cena. Se errar, porém, \no alvo fica imune a esse poder até o fim da cena.\nDestemor Inflamado Mari é imune a efeitos de medo, \nmas faz testes de resistência contra eles normalmente. \nSe passar, recebe +3 em testes de perícia e rolagens de \ndano por 1 rodada.\nEsfera de Fogo Um alvo no alcance curto sofre 10d6 pontos \nde dano de fogo e fica em chamas (Ref CD 35 reduz o dano \nà metade e evita a condição). Recarga (movimento).\nEntortar Escamas Quando Mari faz um acerto crítico, além \ndos efeitos normais, ela danifica as defesas. A criatura \nsofre –3 na Defesa e sua redução de dano diminui em 10.\nTatuagem Mística Mari pode lançar a magia Primor Atlético. \nEla frequentemente usa um aprimoramento para, ao cus-\nto de 2 PM e uma ação de movimento, saltar muito alto \ne pousar em alcance corpo a corpo de uma criatura em \nalcance curto. Se fizer um ataque corpo a corpo contra essa \ncriatura neste turno, recebe os benefícios e penalidades \nde uma investida e sua alabarda causa dois dados extras \nde dano do mesmo tipo durante este ataque. e",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 420,
+   "nome": "mari labareda",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 9",
+   "texto": "mari labareda \nHumanoide (qareen) Médio \nIniciativa +10, Percepção +10\nDefesa 34, Fort +21, Ref +16, Von +9, imunidade a magias \nde adivinhação e efeitos de medo, redução de fogo 10\nND 9\nPontos de Vida 360\nDeslocamento 6m (4q)\nPontos de Mana 27\nCorpo a Corpo Alabarda x2 +27 (4d10+10, 19)\nDanificar as Asas Quando faz um ataque, Mari pode gastar \n5 PM para machucar as asas, pernas ou qualquer outro \nmembro locomotor do seu alvo. Se ela acertar o ataque, \no alvo fica fraco e lento até o fim da cena. Se errar, porém, \no alvo fica imune a este poder até o fim da cena.\nDestemor Inflamado Mari é imune a efeitos de medo, \nmas faz testes de resistência contra eles normalmente. \nSe passar, recebe +3 em testes de perícia e rolagens de \ndano por 1 rodada.\nEntortar Escamas Quando Mari faz um acerto crítico, além \ndos efeitos normais, ela danifica as defesas. A criatura \nsofre –3 na Defesa e sua redução de dano diminui em 10.\nTatuagem Mística Mari pode lançar a magia Primor Atlético. \nEla frequentemente usa um aprimoramento para, ao cus-\nto de 2 PM e uma ação de movimento, saltar muito alto \ne pousar em alcance corpo a corpo de uma criatura em \nalcance curto. Se fizer um ataque corpo a corpo contra esta \ncriatura neste turno, recebe os benefícios e penalidades \nde uma investida e sua alabarda causa dois dados extras \nde dano do mesmo tipo durante este ataque. e",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 421,
+   "nome": "adulta das estrelas",
+   "tipo_linha": "Monstro (dragão) Enorme",
+   "nd": "ND 13",
+   "texto": "Defesa 44, Fort +20, Ref +13, Von +26, imunidade a trevas \ne luz, redução de dano 10, resistência a magia +3, vulne-\nrabilidade a psíquico\nPontos de Vida 650\nDeslocamento 12m (8q), voo 24m (16q)\nPontos de Mana 93\nCorpo a Corpo Mordida +35 (3d12+24, 18) e duas garras \n+37 (2d12+24, 18).\nAura Aterradora Vontade CD 35 evita.\nEstrela da Verdade Mojo’sarindi está permanentemente \nsob o efeito básico da magia Visão da Verdade.\nEscrito nas Estrelas (Movimento) Mojo’sarindi pode gastar \n3 PM para ler o futuro de uma criatura em alcance curto. \nDurante uma rodada, quando a criatura fizer um teste, deve \nrolar duas vezes e ficar com o resultado escolhido por Mojo.\nMagia Ampliada (Livre, +2 PM) Quando lança uma magia, \nMojo aumenta seu alcance em um passo (de curto para \nmédio, de médio para longo) ou dobra sua área de efeito.\nSopro (Padrão) Inimigos em um cone de 9m sofrem 12d12 \npontos de dano de trevas e ficam enjoadas por 1d4 rodadas \n(Ref CD 35 reduz à metade e evita a condição). Aliados \nno mesmo cone curam pontos de vida iguais à metade \ndo dano causado e removem uma condição (este é um \nefeito de luz). Uma criatura só pode ficar enjoada por \nesta habilidade uma vez por cena. Recarga (movimento).\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 421,
+   "nome": "sir daran jamak",
+   "tipo_linha": "Humanoide (qareen) Médio",
+   "nd": "ND 14",
+   "texto": "sir daran jamak \nHumanoide (qareen) Médio \nIniciativa +14, Percepção +13 \nDefesa 50, Fort +28, Ref +14, Von +22, imunidade a efeitos \nde medo, redução de dano 10, redução de fogo 30, resis-\ntência a magia +5.\nND 14\nPontos de Vida 700\nDeslocamento 9m (6q)",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 447,
+   "nome": "Khirollandra",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 7",
+   "texto": "Iniciativa +10, Percepção +9, faro, visão no escuro\nDefesa 31, Fort +7, Ref +16, Von +18, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +2\nPontos de Vida 330\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga x2 +24 (2d4+23, 19).\nAtaque Furtivo Uma vez por rodada, Khirollandra causa \n+6d6 pontos de dano com ataques corpo a corpo, ou à \ndistância em alcance curto, contra alvos desprevenidos \nou que ele esteja flanqueando.\nInvisibilidade (Padrão) Ao colocar seu anel mágico, Khi-\nrollandra fica sob efeito de Invisibilidade. O efeito termina \nse ela fizer uma ação agressiva, mas ela pode tirar e reco-\nlocar o anel (uma ação padrão) para que volte a funcionar.\nFor 0, Des 3, Con 2, Int 4, Sab 2, Car 5\nPerícias Conhecimento +11, Diplomacia +12, Enganação +12, \nFurtividade +10, Guerra +11, Intimidação +12, Nobreza +11.\nEquipamento Adaga formidável, Anel de Invisibilidade, traje \nda corte. Tesouro Dobro.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 448,
+   "nome": "Sckhar,",
+   "tipo_linha": "Dragão-Rei do Fogo",
+   "nd": null,
+   "texto": "Defesa 71, Fort +38, Ref +25, Von +33, imunidade a encan-\ntamento e fogo, redução de dano 20, resistência a magia \n+5, vulnerabilidade a frio\nPontos de Vida 4.000\nCoroa de Fogo",
+   "faltando": [
+    "ND",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 449,
+   "nome": "stridnix",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 7",
+   "texto": "Iniciativa +7, Percepção +9, faro, visão no escuro\nDefesa 27, Fort +18, Ref +7, Von +16, imunidade a atordo-\namento, cansaço, fogo, metamorfose e paralisia, redução \nde dano 5, resistência a magia +2\nPontos de Vida 330\nDeslocamento 9m (6q)\nCorpo a Corpo Adaga x2 +24 (2d4+10, 19).\nForma Dracônica (Movimento) Stridnix se transforma em um \ndragão do fogo. Nesta forma, suas estatísticas mudam para \nDefesa 35; deslocamento 12m (8q), voo 18m (12q); corpo a \ncorpo: mordida +27 (2d6+16, 19) e duas garras +27 (1d8+16, \n19); For 7. Além disso, ela recebe a habilidade a seguir.\n• Sopro (Padrão) Todas as criaturas em um cone de 9m sofrem \n6d12+6 pontos de dano de fogo e ficam em chamas (Ref CD \n26 reduz à metade e evita a condição). Recarga (movimento).\nStridnix pode voltar à forma kallyanach com uma ação de \nmovimento. Contudo, ela ainda não controla totalmente \nsua transformação. Se rolar 1 natural em qualquer teste \nenquanto estiver na forma dracônica, ela reverte à forma \nkallyanach no final do turno e não pode se transformar \nnovamente na mesma cena.\nFor 2, Des 0, Con 4, Int 3, Sab 2, Car 5\nPerícias Atuação +12, Diplomacia +12, Guerra +10, Intimi-\ndação +12, Nobreza +10.\nND 7",
+   "faltando": []
+  },
+  {
+   "pagina": 450,
+   "nome": "Vorgorr",
+   "tipo_linha": "Humanoide (anão) Médio",
+   "nd": "ND 16",
+   "texto": "Defesa 53, Fort +30, Ref +16, Von +24, cura acelerada 5, \nfortificação 50%, redução de dano 10\nPontos de Vida 800\nDeslocamento 9m (6q)\nCorpo a Corpo Machado táurico maciço de adamante x3 \n+46 (3d8+60, x4).\nDurão (Reação) Quando sofre dano, Vorgorr reduz o dano \nà metade. Recarga (fazer um acerto crítico).\nGinete de Serpe Vorgorr cavalga uma serpe do fogo. \nEnquanto está montado, seu deslocamento muda \npara 12m (voo 36m) e recebe também uma ação \nde movimento extra por turno (apenas para \nse deslocar). Além disso, quando sofre dano \npor um ataque corpo a corpo adjacente, o \natacante sofre 10 pontos de dano de fogo.\nInvestida Aérea Quando faz uma investida \nmontada, Vorgorr causa +12d8 pontos de \ndano e pode continuar se movendo após o \nataque, até o limite de seu deslocamento.\nMestre do Céu Vorgorr não gasta o dobro do movi-\nmento para subir (Tormenta20, p. 238). Além disso, caso \ncaia de qualquer altura enquanto pode realizar ações,\nND 16",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 451,
+   "nome": "Mestre assassino",
+   "tipo_linha": "Humanoide (elfo) Médio",
+   "nd": "ND 9",
+   "texto": "Iniciativa +16, Percepção +11, visão na penumbra\nDefesa 32, Fort +15, Ref +21, Von +9, evasão aprimorada\nPontos de Vida 152\nDeslocamento 12m (8q)\nCorpo a Corpo Duas cimitarras +25 (2d6+12, 17, mais veneno).\nÀ Distância Besta pesada +25 (3d6+9, 19, mais veneno).\nAssassinar (Movimento) O mestre assassino analisa uma \ncriatura em alcance curto. Até o fim de seu próximo turno, \nele dobra os dados de dano extras por Ataque Furtivo \nem seu primeiro Ataque Furtivo que causar dano contra \nesta criatura.\nAtaque Furtivo Uma vez por rodada, o bando de mestres \nassassinos causa +9d8 pontos de dano com ataques corpo \na corpo, ou à distância em alcance curto, contra alvos \ndesprevenidos ou que ele esteja flanqueando.\nDança da Morte (Movimento) Uma vez por cena, o mestre \nassassino se movimenta com tanta velocidade que de-\nsaparece da visão. Ele fica invisível por 1d4+1 rodadas.\nMão na Boca O mestre assassino recebe +2 em testes de \nagarrar (modificador total +27). Quando faz um ataque \nfurtivo contra uma criatura desprevenida, ele pode fazer \num teste de agarrar como uma ação livre. A criatura não \npoderá falar enquanto estiver agarrada dessa forma.\nVeneno Peçonha potente (perde 2d12 pontos de vida durante \n3 rodadas, Fort CD 30 reduz a duração para 1 rodada).\nND 9",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 451,
+   "nome": "Zannis",
+   "tipo_linha": "Humanoide (elfa) Média",
+   "nd": "ND 15",
+   "texto": "Iniciativa +15, Percepção +13, visão na penumbra\nDefesa 48, Fort +15, Ref +28, Von +22, evasão aprimorada\nPontos de Vida 525\nDeslocamento 12m (8q)\nCorpo a Corpo Florete certeiro cruel congelante x2 +41 \n(3d6+30 e 3d6+30 frio, 19).\nÀ Distância Arco longo preciso x2 +41 (2d10+30 e veneno, 19, x4).\nAtaque Furtivo Uma vez por rodada, Zannis causa +10d6 \npontos de dano com ataques corpo a corpo, ou à distância \nem alcance curto, contra alvos desprevenidos ou que ele \nesteja flanqueando.\nLetargia Gelada Se uma criatura lenta é atingida por dois \ngolpes do florete de Zannis no mesmo turno, fica paralisada \npor 1 rodada (Fort CD 42 evita a condição).\nNévoa da Violência Quando reduz uma criatura a 0 pontos \nde vida, Zannis fica invisível. e\nSopro (Padrão) Todas as criaturas em um cone de 9m \nsofrem 10d6+20 pontos de dano de frio e ficam lentas \n(Ref CD 42 reduz à metade e evita a condição). Recarga \n(movimento). e\nValsa do Inverno (Movimento) Uma vez por cena, Zannis \nescolhe um espaço dentro de alcance curto e se teleporta \npara lá. Criaturas à escolha dela a até 9m desse ponto sofrem \ndano por um ataque de florete e ficam lentas até o final \nda cena (Ref CD 42 reduz à metade e evita a condição). e\nVeneno Peçonha potente (perde 2d12 PV por rodada durante \n3 rodadas, Fort CD 42 reduz a duração para 1 rodada).\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 451,
+   "nome": "mestres assassinos",
+   "tipo_linha": "Humanoide (elfo) Grande",
+   "nd": "ND 14",
+   "texto": "Iniciativa +16, Percepção +11, visão na penumbra\nDefesa 44, Fort +22, Ref +28, Von +14, evasão aprimorada\nPontos de Vida 490\nDeslocamento 12m (8q)\nCorpo a Corpo [Bando] Duas cimitarras +37 (4d6+24, 17, \nmais veneno).\nÀ Distância [Bando] Besta pesada +37 (6d6+18, 19, mais \nveneno).\nAssassinar (Movimento) O bando de mestres assassinos \nanalisa uma criatura em alcance curto. Até o fim de seu \npróximo turno, ele dobra os dados de dano extras por \nAtaque Furtivo em seu primeiro Ataque Furtivo que causar \ndano contra essa criatura.\nND 14",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 474,
+   "nome": "de Kallyadranoch",
+   "tipo_linha": "Monstro (kallyanach) Médio",
+   "nd": "ND 13",
+   "texto": "Iniciativa +10, Percepção +17\nDefesa 40, Fort +20, Ref +13, Von +26\nPontos de Vida 455\nDeslocamento 6m (4q), voo 6m (4q)\nPontos de Mana 72\nCorpo a Corpo Lança x2 +35 (1d6+23, 19, mais 1d6 fogo).\nÀ Distância Lança +35 (1d6+23, 19, mais 1d6 fogo).\nAura de Medo (Livre, 2 PM) O alto clérigo de Kally gera uma \naura de medo de 9m de raio que dura até o fim da cena. \nTodos os inimigos na aura ficam abalados até o fim da cena \n(Von CD 37 evita e a criatura fica imune a esta habilidade \npor um dia). e\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, \nquando lança uma magia com execução de ação completa \nou menor, o alto clérigo muda sua execução para livre.\nPoder Ilimitado! (Livre, 3 PM) Quando lança uma magia \nsustentada, o alto clérigo muda sua duração para cena.\nServos do Dragão (Completa, 2 PM) O alto clérigo invoca \n2d6+2 kobolds em espaços desocupados em alcance cur-\nto. Eles agem a partir da próxima rodada do acólito, têm \ndeslocamento 9m e podem gastar uma ação padrão para \ncausar 1d6-1 pontos de dano de corte em uma criatura \nadjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 \nPV, falham automaticamente em qualquer teste oposto \nou de resistência e desaparecem quando mortos, ou ao \nfim da cena. e\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 474,
+   "nome": "Dracomante Superior",
+   "tipo_linha": "Humanoide (elfo) Médio",
+   "nd": "ND 14",
+   "texto": "Iniciativa +18, Percepção +16, visão na penumbra\nDefesa 33, Fort +12, Ref +20, Von +28, redução de fogo 15\nPontos de Vida 500\nDeslocamento 12m (8q)\nPontos de Mana 112\nCorpo a Corpo Adaga +30 (1d4+15, 19).\nArcano de Batalha O dracomante superior soma sua Inte-\nligência nas rolagens de dano quando lança magias ou \nusa seu raio arcano (já contabilizado).\nDracomancia Quando lança uma magia ou usa Raio Arcano, \no dracomante recebe redução de dano 5 e resistência a \nmagia +5 até o início de seu próximo turno.\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo usa seu Raio Arcano ou lança uma magia com execução \nde ação completa ou menor, o dracomante superior muda \na execução dela para livre.\nPresença Aterradora (Padrão, 1 PM) O dracomante faz \num teste de Intimidação oposto à Vontade de criaturas \nem alcance curto. Aquelas que falharem no teste ficam \nabaladas até o fim da cena; se que falharem por 10 ou \nmais também ficam apavoradas por 1 rodada.\n“PRESENCIEM O VERDADEIRO PODER!” (Reação, 23 PM)\nQuando reduzido a 300 PV ou menos, o dracomante lança \na magia Transformação em Dragão (veja adiante).\nRaio Arcano (Padrão, 1 PM) Uma criatura em alcance médio \nsofre 4d12+8 pontos de dano de fogo e fica em chamas \n(Ref CD 38 reduz à metade e evita a condição). e\nND 14",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 475,
+   "nome": "Venerável do Gelo",
+   "tipo_linha": "Monstro (dragão) Enorme",
+   "nd": "ND 15",
+   "texto": "Defesa 52, Fort +28, Ref +15, Von +22, imunidade a dano \nde frio, redução de dano 15, resistência a magia +4, vul-\nnerabilidade a fogo\nPontos de Vida 820\nDeslocamento 12m (8q), voo 24m (16q)\nPontos de Mana 95\nCorpo a Corpo Mordida +44 (4d12+40, 17) e duas garras \n+44 (3d12+40, 17).\nAlimentar-se do Pavor Quando uma criatura em alcance \ncurto sob efeito de uma condição de medo morre, o dragão \nrecebe 30 pontos de vida temporários, que duram até o \nfim da cena.\nAura Aterradora Vontade CD 40 evita.\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, o dragão muda a execução dela para livre.\nPresença Congelante Quando uma criatura começa seu \nturno em alcance curto, sofre 10d6 pontos de dano de frio \ne fica lenta (Fort CD 40 reduz à metade e evita a condição). \nSe uma criatura lenta ficar lenta novamente devido a este \nefeito, fica petrificada (congelada) por 1d4 rodadas. Essa \npetrificação pode ser desfeita causando pelo menos 30 \npontos de dano de fogo à criatura congelada.\nSopro (Padrão) Todas as criaturas em um cone de 15m \nsofrem 16d12 pontos de dano de frio e ficam lentas por \n1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). \nRecarga (movimento).\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 478,
+   "nome": "Simulacro de Edauros",
+   "tipo_linha": "Construto Médio",
+   "nd": "ND 17",
+   "texto": "Defesa 54, Fort +24, Ref +30, Von +17, imunidade a fogo, \nredução de dano 15, resistência a magia +4, vulnerabili-\ndade a frio\nPontos de Vida 1.020\nDeslocamento 12m (8q), voo 12m (8q)\nPontos de Mana 118\nCorpo a Corpo Espada curta precisa ameaçadora x2 +47 \n(4d6+56, 16) e garra +47 (3d8+56).\nAparar Magia (Reação, 2 PM) Uma vez por rodada, quando falha \nem um teste de resistência contra uma habilidade mágica, \nEdauros pode fazer um teste de ataque e usar seu resultado \ncomo seu teste de resistência. Se passar por 10 ou mais, em \nvez disso, evita totalmente o efeito da habilidade e reflete \ncontra sua fonte, que passa a ser afetada em seu lugar. e\nAura de Pavor (Livre, 2 PM) Edauros gera uma aura de medo \ncom 9m de raio que dura até o fim da cena. Todos os inimigos \nna aura ficam apavorados até o fim da cena (Von CD 44 reduz \npara abalado). e\nAutoridade Divina Sempre que aplica uma condição de medo \na um inimigo, Edauros recupera 1d4 PM.\nContramágica Dracônica (Reação) Uma vez por rodada, \nquando vê uma magia ser conjurada, Edauros faz uma \ncontramágica. Se usar Dissipar Magia para isso, ele rola dois \ndados e usa o melhor resultado.\nND 17",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 479,
+   "nome": "Gigantes do Gelo",
+   "tipo_linha": "Humanoide (gigante) Colossal",
+   "nd": "ND 17",
+   "texto": "Iniciativa +6, Percepção +5\nDefesa 54, Fort +30, Ref +17, Von +23, imunidade a frio, \nredução de dano 15\nPontos de Vida 1.040\nDeslocamento 12m (8q)\nCorpo a Corpo [Bando] Machado de batalha x4 +46 \n(8d12+16, x3, mais 2d6 gelo).\nArremessar Geleira (Completa) O pelotão arremessa um \npedaço de geleira em um quadrado de 4,5m em alcance \ncurto. Criaturas na área sofrem 32d12 pontos de dano \nde frio e ficam lentas (Ref CD 44 reduz à metade e evita \na condição).\nBarril Gigante de Vinho (Completa) O pelotão usa \numa dose da bebida de seu barril gigante e \nrecebe Cura Acelerada 5, mas sofre –5 \nem Vontade, até o final da cena.\nND 17",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 480,
+   "nome": "Lyuba",
+   "tipo_linha": "Morto-vivo Enorme",
+   "nd": "ND 13",
+   "texto": "Iniciativa +11, Percepção +13, faro, visão na penumbra\nDefesa 45, Fort +31, Ref +15, Von +19, redução de dano 10, \nvulnerabilidade a fogo\nPontos de Vida 715\nDeslocamento 12m (8q)\nCorpo a Corpo Presas +39 (2d12+35 perfuração, 18) e tromba \n+39 (2d12+30 mais doença).\nAtropelamento (Completa) O lyuba percorre até o dobro \nde seu deslocamento. Pode passar pelo espaço ocupado \nde quaisquer inimigos menores que ele, mas não pode \npassar duas vezes pelo mesmo espaço. Criaturas atro-\npeladas desta forma sofrem 4d8+35 pontos de dano de \nimpacto e ficam caídas (Ref CD 38 reduz à metade e evita \na condição). Recarga (movimento).\nCaçador de Caçadores O lyuba causa +1d12 pontos de dano \ncontra criaturas não nativas das Uivantes.\nConstrição (Livre) No início de cada um de seus turnos, \no lyuba causa 4d12+30 pontos de dano de impacto na \ncriatura que estiver agarrando com a tromba.\nDefinhamento Uma criatura atingida pela tromba do lyuba \né exposta à doença podridão da múmia.\nDesespero Uma criatura que comece seu turno vendo o lyuba \nfica apavorada (Von CD 38 evita e a criatura não pode ser \napavorada por esta habilidade até o fim da cena).\nND 13",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 480,
+   "nome": "Manada de Minotauros",
+   "tipo_linha": "Humanoide (minotauro) Colossal",
+   "nd": "ND 13",
+   "texto": "Iniciativa +8, Percepção +9, faro\nDefesa 43, Fort +24, Ref +19, Von +14\nPontos de Vida 132\nDeslocamento 9m (6q)\nCorpo a Corpo [Bando] Machado de batalha +38 (8d8+20, \nx3) e chifres +38 (4d6+20).\nCapturar A manada recebe +2 em testes de agarrar (total \n+50) e pode se deslocar normalmente enquanto arrasta \numa criatura. Uma criatura arrastada desta forma sofre 4d4 \npontos de dano de impacto para cada 3m que for arrastada.\nVer Vermelho Se tiver sido alvo de um efeito hostil (ataque, \nhabilidade, magia…) desde o fim de seu último turno, a \nmanada recebe +2 em testes de perícia.\nFor 4, Des 0, Con 3, Int 0, Sab 1, Car –2\nPerícias Atletismo +15, Intimidação +14.\nEquipamento Gibão de peles x100, machado de batalha \nx100. Tesouro Padrão.\nPequenos\nMuitos dos hynne da Terra dos Pequenos se re-\nfugiaram nas cavernas de Thalassa diante da ameaça \ndo exército de Kallyadranoch e seu inverno eterno. \nEles continuam animados, vestidos quase todos em \nverde ou vermelho, brincando de arremessar bolas \nde neve. Seu líder ainda é Hip Higgarin — respeitado \npela boa vontade, coração enorme e pontaria perfeita \ncom bolas de neve. Parou de competir nos torneios \nlocais alegando o peso da idade, mas a verdade é que \npreferiu dar espaço para a nova geração.\nND 13",
+   "faltando": []
+  },
+  {
+   "pagina": 480,
+   "nome": "Hip Higgarin",
+   "tipo_linha": "Humanoide (hynne) Pequeno",
+   "nd": "ND 5",
+   "texto": "Iniciativa +9, Percepção +8\nDefesa 27, Fort +5, Ref +17, Von +11\nPontos de Vida 140\nDeslocamento 6m (4q)\nCorpo a Corpo Machadinha precisa x2 +17 (1d6+7 corte, 19/x3).\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 482,
+   "nome": "Vitrúvio",
+   "tipo_linha": "Construto Grande",
+   "nd": "ND 11",
+   "texto": "Iniciativa +11, Percepção +10, visão no escuro\nDefesa 43, Fort +11, Ref +18, Von +24, redução de fogo 20\nPontos de Vida 550\nDeslocamento 9m (6q)\nCorpo a Corpo Duas espadas +34 (3d10+50, 17).\nAfiadíssimo Quando Vitrúvio faz um acerto crítico com suas \nespadas, a vítima fica sangrando.\nFintar Aprimorado Vitrúvio pode fintar como uma ação \nde movimento.\nMãos de Vidro Vitrúvio pode transformar suas mãos em \ninstrumentos para usar a perícia Ofício (vidreiro), sem \nprecisar de uma oficina ou um kit de ofícios. Além disso, \npode transformá-las em espadas para lutas. Quando \nusa Ofício (vidreiro) para fazer itens de vidro selentino, \nVitrúvio pode fazer todas as categorias de itens, com até \nquatro melhorias.\nO Rei, A Rainha e O Intruso\nND 11",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 483,
+   "nome": "Tannara",
+   "tipo_linha": "Monstro (kallyanach) Média",
+   "nd": "ND 12",
+   "texto": "Iniciativa +15, Percepção +13, faro, visão no escuro\nDefesa 43, Fort +23, Ref +20, Von +15, imunidade a atordo-\namento, cansaço, frio, metamorfose e paralisia, redução \nde dano 5, resistência a magia +1\nPontos de Vida 590\nDeslocamento 9m (6q), ignora terreno difícil natural\nCorpo a Corpo Arpão x2 +36 (2d10+50, x4, mais 2 frio).\nÀ Distância Arco longo x2 +36 (2d8+50, 19/x3, mais 2 frio).\nEmboscar (Livre) Tannara executa uma ação padrão adi-\ncional em seu turno. Ela só pode usar esta habilidade na \nprimeira rodada de um combate.\nFilha do Gelo Enquanto está em terreno ártico, Tannara \nrecebe +6 na Defesa e testes de Acrobacia, Atletismo, \nFurtividade, Percepção e Sobrevivência, e seus ataques \ncorpo a corpo causam +2d6 pontos de dano de frio.\nKatja Tannara cavalga Katja, uma égua glacial veterana \n(Ameaças de Arton, p. 213). Enquanto Tannara está mon-\ntada, recebe deslocamento de natação 12m e, uma vez \npor rodada, +2d8 em uma rolagem de dano corpo a corpo.\nMarca da Presa (Livre) Uma vez por rodada, Tannara analisa \numa criatura em alcance longo. Até o fim da cena, recebe \n+3 em testes de perícia e +1d12 em rolagens de dano contra \nessa criatura (o bônus em dano é dobrado contra criaturas \nnão nativas das Uivantes).\nND 12",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 483,
+   "nome": "Thalassa",
+   "tipo_linha": "Humanoide (sereia) médio",
+   "nd": "ND 5",
+   "texto": "Iniciativa +12, Percepção +6, visão no escuro\nDefesa 24, Fort +5, Ref +11, Von +17, redução de frio 30\nPontos de Vida 200\nDeslocamento 9m (6q)\nPontos de Mana 25\nCorpo a Corpo Tridente certeiro x2 +17 (1d8+5 mais 2d10 \nfrio, 18)\nArmas Árticas (Movimento) Thalassa pode criar uma arma \nsimples ou marcial de uma mão com uma melhoria, feita \nde gelo. A arma dura até o final da cena, conta como uma \narma mágica e causa 2d10 pontos de dano adicionais de \nfrio, além de seu dano normal. Ela costuma optar por um \ntridente certeiro. e\nO Rei, A Rainha e O Intruso\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 484,
+   "nome": "Verme do Gelo Larva",
+   "tipo_linha": "Monstro Enorme",
+   "nd": "ND 10",
+   "texto": "Defesa 36, Fort +22, Ref +16, Von +10, imunidade a frio, \nredução de dano 5, vulnerabilidade a fogo\nPontos de Vida 400\nDeslocamento 12m (8q), escavação 15m (10q)\nCorpo a Corpo Mordida +29 (4d8+52 mais 4d6 frio).\nAgarrar Aprimorado (Livre) Mordida (teste +34).\nEngolir (Padrão) No início de cada um dos turnos do verme do \ngelo larva, a criatura engolida sofre 2d6+20 pontos de dano \nde impacto mais 4d6+10 pontos de dano de frio. Ela pode \nescapar causando um total de 25 pontos de dano (Defesa \n15, redução de dano 0).\nEspasmo Mortal Quando o verme é morto, seu corpo explode, \nfazendo com que estacas de gelo se projetem do chão em um \nraio de 6m. Criaturas nessa área sofrem 4d6 pontos de dano \nde corte mais 4d6 pontos de dano de frio e ficam caídas (Ref \nCD 30 evita). A área afetada se torna terreno difícil e concede \ncobertura leve para criaturas dentro dela. Causar dano de \nfogo mágico a qualquer parte dessa área destrói as estacas \nnos espaços correspondentes.\nSopro Glacial (Padrão) Todas as criaturas em um cone de \n12m sofrem 8d10 pontos de dano de frio e ficam lentas (Ref \nCD 30 reduz o dano à metade e evita a condição). Recarga \n(movimento).\nND 10",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 507,
+   "nome": "Benthos,",
+   "tipo_linha": "Dragão-Rei dos Mares",
+   "nd": null,
+   "texto": "Defesa 66, Fort +22, Ref +36, Von +30, imunidade a ácido, \neletricidade, encantamento e precipitações (veja Tormen-\nta20, p. 267), redução de dano 20, resistência a magia +5\nPontos de Vida 3.200\nDeslocamento 12m (8q), natação 36m (24q), voo 36m (24q)\nCorpo a Corpo Mordida +57 (6d20+55, 16), duas garras +57 \n(6d20+55, 16) e cauda +57 (6d20+55, 16).\nAgarrar Aprimorado (Livre) Mordida (teste +67).\nAura Aterradora Vontade CD 51 evita. Uma criatura que fa-\nlhe no teste de Vontade sofre 4d6 pontos de dano psíquico.",
+   "faltando": [
+    "ND",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 509,
+   "nome": "de kallyadranoch",
+   "tipo_linha": "Humanoide (humano) Médio",
+   "nd": "ND 8",
+   "texto": "Iniciativa +12, Percepção +8\nDefesa 35, Fort +19, Ref +17, Von +8, redução de fogo 20, \nredução de dano 5, resistência a magia +5\nPontos de Vida 250\nDeslocamento 6m (4q)\nCorpo a Corpo Lança montada x2 +26 (1d12+15, x3) ou \nespada bastarda x2 +26 (1d12+15, 19).\nAgarrar Aprimorado (Livre) Lança montada ou espada \nbastarda (teste +28). O cavaleiro de Kally só pode usar \nesta habilidade se estiver montado, pode manter uma \ncriatura agarrada por vez e não ocupa sua arma para isso.\nCavaleiro Dracônico (Reação) Uma vez por rodada, quan-\ndo é alvo de um ataque corpo a corpo, o cavaleiro pode \nfazer um teste de Cavalgar oposto à Luta do atacante. Se \nvencer, ele evita o dano e pode fazer um ataque corpo a \ncorpo contra o atacante.\nDespertar o Poder (Movimento) Se o cavaleiro não estiver \nmontado, invoca uma fúria terrível que fornece +5 em \ntestes de ataque e rolagens de dano, redução de dano 5 \ne resistência a magia +2 até o fim da cena.\nGinete de Corcel de Kallyadranoch O cavaleiro possui um \ncorcel de Kallyadranoch, um parceiro montaria Grande. \nEnquanto estiver montado, seu deslocamento muda para \n12m e ele recebe deslocamento de voo 12m e +1d8 em \nrolagens de dano corpo a corpo.\nND 8",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 509,
+   "nome": "da ruína",
+   "tipo_linha": "Monstro (dragão) Enorme",
+   "nd": "ND 15",
+   "texto": "Defesa 51, Fort +28, Ref +15, Von +22, imunidade a dano \nde essência, redução de dano 15, resistência a magia +4, \nvulnerabilidade a luz\nPontos de Vida 760\nDeslocamento 12m (8q), voo 24m (16q)\nPontos de Mana 95\nCorpo a Corpo Mordida +44 (4d12+30, 17) e duas garras \n+44 (3d12+30, 17).\nAura de Ruína Qualquer criatura a 1,5m do dragão sofre –2 \nem seus testes de perícia.\nAura Aterradora Vontade CD 40 evita.\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, o dragão muda a execução dela para livre.\nCausar Catástrofe (Reação) Quando uma criatura dentro\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 510,
+   "nome": "da eletricidade",
+   "tipo_linha": "Espírito Grande",
+   "nd": "ND 12",
+   "texto": "Iniciativa +15, Percepção +8, visão no escuro\nDefesa 42, Fort +20, Ref +25, Von +13, imunidade a eletri-\ncidade, vulnerabilidade a ácido.\nPontos de Vida 120\nDeslocamento 9m (6q), voo 15m (10q)\nCorpo a Corpo [Bando] Mordida x2 +37 (4d10+12 e 8d6 \neletricidade).\nAgarrar Aprimorado Mordida (teste +40).\nBando A horda é formada por um grupo de dez kallyagrai da \neletricidade. Se um ataque da horda exceder a Defesa do \ninimigo por 10 ou mais, ela causa o dobro do dano. Se um \nataque da horda errar, ela ainda assim causa metade do \ndano. A horda é imune a manobras de combate e efeitos \nque afetam apenas uma criatura e não causam dano, mas \ntem vulnerabilidade a dano de área. Um personagem com \no poder Trespassar que acerte a horda pode usá-lo para \nfazer um ataque adicional contra ela (mas apenas uma \nvez por turno).\nFim Voltaico Quando uma horda de kallyagrai morre, explode \nem uma onda de eletricidade. Todos as criaturas no alcance \ncurto sofrem 8d6+12 pontos de dano de eletricidade e \nficam ofuscadas por 1d4 rodadas (Reflexos CD 33 reduz \no dano à metade e evita a condição). e\nInvestida Relampejante (Movimento) A horda de kallyagrai \nse teleporta para qualquer ponto em uma linha de 9m de \ncomprimento e 3m de largura. Todas as criaturas na linha \nsofrem 8d6+12 pontos de dano de eletricidade e ficam \nofuscadas por 1d4 rodadas (Reflexos CD 33 reduz o dano \nà metade e evita a condição). Se atacar no mesmo turno, \na horda recebe os benefícios de uma investida. Recarga: \ndevorar o coração de um humanoide. e\nND 12",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 511,
+   "nome": "Hydora,",
+   "tipo_linha": "Dragão-Rei das Nuvens",
+   "nd": null,
+   "texto": "Defesa 68, Fort +30, Ref +36, Von +22, evasão aprimorada, \nimunidade a eletricidade, encantamento e condições de \nmovimento, redução de dano 20, resistência a magia +5, \nvulnerabilidade a ácido\nPontos de Vida 3.000\nDeslocamento 15m (10q), voo 45m (30q)\nPontos de Mana 277\nCorpo a Corpo Mordida +57 (6d20+55, 16), duas garras +57 \n(6d20+55, 16) e cauda +57 (6d20+55, 16).\nAgarrar Aprimorado (Livre) Mordida (teste +67).\nAura Aterradora Vontade CD 51 evita. Uma criatura que fa-\nlhe no teste de Vontade sofre 4d6 pontos de dano psíquico.\nCoração da Tempestade (Movimento) Hydora gera uma \naura de 180m de raio com os mesmos efeitos de uma \ntempestade (veja Tormenta20, p. 267) que dura até o fim \nda cena ou até ele dissipá-la (uma ação livre).\nDilacerar Se Hydora acerta os dois ataques de garra em uma \nmesma criatura na mesma rodada, causa mais 1d100+55 \npontos de dano.\nPresença Livre Aliados a até 90m de Hydora recebem re-\nsistência +5 a efeitos de movimento e magias da escola \nde encantamento.\nNão Pisque Hydora não sofre penalidades em testes de \nFurtividade por tamanho. Além disso, enquanto está \nvoando, não precisa de camuflagem nem cobertura para \nesconder-se e sofre apenas –5 (em vez de –20) no teste \ncaso tenha realizado ações chamativas.",
+   "faltando": [
+    "ND",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 512,
+   "nome": "Colosso Supremo",
+   "tipo_linha": "Construto Colossal",
+   "nd": "ND 15",
+   "texto": "Iniciativa +8, Percepção +9, visão no escuro\nDefesa 46, Fort +31, Ref +19, Von +20, cura acelerada 20, \nredução de dano 10, resistência a magia +5\nPontos de Vida 675\nDeslocamento 12m (8q)\nCorpo a Corpo Espada titânica +39 (4d12+30, 19).\nBalistas (Livre) O colosso possui duas balistas, uma em \ncada ombro. Cada balista é tripulada por soldados que \na carregam e a disparam em rodadas alternadas (ataque \n+39, 6d8 pontos de dano de perfuração, crítico 19, alcance \nmédio). É possível atacar as tripulações para impedir os \ndisparos. Cada tripulação possui Defesa 26, 50 PV e usa \nos testes de resistência do colosso.\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 512,
+   "nome": "lauss",
+   "tipo_linha": "Humanoide (hynne) Médio",
+   "nd": "ND 15",
+   "texto": "Iniciativa +16, Percepção +7 \nDefesa 43, Fort +22, Ref +28, Von +15, redução de trevas \n10, resistência a magia +2.\nPontos de Vida 720\nDeslocamento 6m (4q), natação 6m (4q)\nPontos de Mana 36\nCorpo a Corpo Lamento de Dagara x3 +43 (2d6+38 e 1d6 \nfrio, 18).\nA Distância Azagaia certeira e cruel x2 +40 (2d8+36, 18).\nAzagaia de Água (Padrão, 2 PM) Dispara uma linha de água \nsalgada de 9m. Lauss faz um teste de ataque à distância\nDas nuvens para o mar\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 513,
+   "nome": "mega-selakos",
+   "tipo_linha": "Animal Colossal",
+   "nd": "ND 18",
+   "texto": "Iniciativa +25, Percepção +13, faro, percepção às cegas\nDefesa 51, Fort +32, Ref +24, Von +14, redução de dano 10\nPontos de Vida 630\nDeslocamento natação 18m (12q)\nCorpo a Corpo [Bando] Mordida x4 +47 (4d12+40, 17/x3).\nBando O cardume é formado por um grupo de dez selakos. \nSe um ataque do cardume exceder a Defesa do inimigo \npor 10 ou mais, ele causa o dobro do dano. Se um ataque \ndo cardume errar, ele ainda assim causa metade do dano. \nO cardume é imune a manobras de combate e efeitos que \nafetam apenas uma criatura e não causam dano, mas tem \nvulnerabilidade a dano de área. Um personagem com o \npoder Trespassar que acerte o cardume pode usá-lo para \nfazer um ataque adicional contra o cardume (mas apenas \numa vez por turno).\nBote de Mandíbula (Completa) O mega-selako faz uma \ninvestida contra uma criatura. Se acertar esse ataque, ele \ncausa +6d12 pontos de dano e a vítima fica sangrando.\nDentes Afiados Os ataques do mega-selako ignoram 5 pontos \nde redução de dano de seus alvos.\nDevorar (Livre) Quando acerta um ataque em uma criatura \nEnorme ou menor com seu Bote de Mandíbula, um dos \nmega-selakos no cardume a engole. Uma criatura engolida \nfica agarrada e sofre 8d12+40 pontos de dano de impacto \nno início de cada turno do cardume de mega-selakos. O \ncardume de mega-selakos pode manter até dez criaturas \nengolidas por vez. Uma criatura engolida pode escapar \ncausando 50 pontos de dano ao estômago do mega-selako \n(Defesa 10). Isso faz com que a criatura seja regurgitada \nna frente do monstro.\nND 18",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 536,
+   "nome": "Koivus",
+   "tipo_linha": "Humanoide (minotauro) Médio",
+   "nd": "ND 15",
+   "texto": "Iniciativa +13, Percepção +22, faro\nDefesa 48, Fort +22, Ref +15, Von +28\nPontos de Vida 530\nDeslocamento 9m (6q)\nPontos de Mana 79\nCorpo a Corpo Duas garras +41 (6d6+43, 18/x3) e chifres \n+41 (6d6+43).\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, Koivus muda a execução dela para livre.\nNatureza Gloriosa (Livre, 2 PM) Koivus transforma par-\ntes de seu corpo em uma forma animalesca até ele ficar \ninconsciente ou escolher voltar ao normal (uma ação \nlivre). Quando faz isso, ele recebe dois benefícios entre \nos seguintes:\n* Braços de Gorila. +5 em Atletismo e Fortitude.\n* Couro de Rinoceronte. +2 na Defesa.\n* Nadadeiras. deslocamento de natação 9m.\n* Pernas de Gazela. +6m de deslocamento.\nMagias Como um clérigo de Zadbblein (CD 42, ou 43 para \nefeitos de medo).\n• Comunhão com a Natureza (Completa, 6 PM) Koivus recebe \n6d4 dados de auxílio que duram pelo dia ou até serem gastos. \nSempre que faz um teste de perícia na natureza, ele pode \ngastar dois desses dados para receber +2d4 no teste.\n• Concentração de Combate (Padrão, 8 PM) Até o fim da \ncena, quando faz um ataque, Koivus rola dois dados e usa \no melhor resultado, e quando um oponente ataca Koivus, \nrola dois dados e usa o pior resultado.\n• Controlar Água (Padrão, 6 PM) Até o fim da cena, Koivus \ncontrola a água em uma esfera de 30m em alcance longo \n(veja Tormenta20, p. 186).\n• Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m \nde vegetação em alcance curto se torna terreno difícil. \nCriaturas na área quando a magia é lançada ou no início \nde seus próprios turnos ficam enredadas e imóveis (Fort \nevita). Uma vítima pode se libertar com uma ação padrão \ne um teste de Acrobacia ou Atletismo.\n• Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente \ncura 16d8+16 PV.\n• Escudo da Fé (Reação, 8 PM) Quando uma criatura em alcance \ncurto sofre um ataque, ela recebe camuflagem leve contra \nataques à distância e +5 na Defesa por 1 turno.\nND 15",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 537,
+   "nome": "Contato, CD 15, vítima fica fraca/enjoada/morre. Uma",
+   "tipo_linha": "criatura morta por ela retorna como um carniçal na",
+   "nd": "ND 14",
+   "texto": "Iniciativa +17, Percepção +18, visão no escuro\nDefesa 45, Fort +22, Ref +27, Von +15, imunidade a trevas, \nvulnerabilidade a luz\nPontos de Vida 140\nDeslocamento 12m (8q)\nCorpo a Corpo Garras x2 +43 (6d12+22, 19, x3).\nSombra do Dragão (Reação) Quando a horda de kallyagrai \né atingida, explode em uma onda de trevas profanas de \nKallyadranoch. Todas as criaturas em um raio de 9m so-\nfrem 20d10+40 pontos de dano de trevas (Ref CD 38 reduz \nà metade). Recarga (perder 70 PV). e\nRaio Necromântico (Padrão) O kallyagrai dispara um \nraio púrpura em um inimigo em alcance curto, que sofre \n20d8+40 pontos de dano de trevas e não pode recuperar \npontos de vida por 1 rodada (Ref CD 38 reduz à metade e \npermite recuperar pontos de vida normalmente). Recarga \n(devorar o coração de um humanoide). e\nFor 6, Des 6, Con 2, Int 0, Sab 2, Car 0\nTesouro Nenhum.\nND 14",
+   "faltando": []
+  },
+  {
+   "pagina": 537,
+   "nome": "Horda de lacedons",
+   "tipo_linha": "Morto-vivo Colossal",
+   "nd": "ND 14",
+   "texto": "Iniciativa +14, Percepção +12, faro, visão no escuro\nDefesa 45, Fort +15, Ref +22, Von +27\nPontos de Vida 140\nDeslocamento 9m (6q), natação 9m (6q)\nCorpo a Corpo [Bando] Mordida +43 (6d6+36 mais doença) \ne duas garras +12 (6d4+36).\nDoença Uma criatura mordida por uma horda de lacedons \né exposta à doença febre do carniçal (veja mais adiante).\nLamento dos Afogados (Reação) Quando morre, a horda de \nlacedons emite um último lamento. Criaturas em alcance \nmédio perdem 1d8+2 PM (Von CD 38 evita).\nParalisia Uma criatura atingida pela mordida da horda \nde lacedons fica paralisada por 1d4 rodadas (Fort CD 38 \nevita e a criatura não pode mais ser paralisada por esta \nhabilidade até o fim da cena).\nFor 2, Des 3, Con 0, Int –2, Sab 1, Car 0\nND 14",
+   "faltando": []
+  },
+  {
+   "pagina": 538,
+   "nome": "Mzzileyn,",
+   "tipo_linha": "Dragão-Rei das Trevas",
+   "nd": "ND 20",
+   "texto": "Defesa 63, Fort +34, Ref +20, Von +28, imunidade a \ntrevas, redução de dano 20, resistência a magia +5, \nvulnerabilidade a luz\nPontos de Vida 1.950\nDeslocamento 12m (8q), voo 36m (24q)\nPontos de Mana 140\nCorpo a Corpo Mordida +54 (4d20+40, 18), duas garras +54 \n(4d20+40, 18) e cauda +54 (4d20+40, 18).\nAura Aterradora Vontade CD 50 evita. Uma criatura que fa-\nlhe no teste de Vontade sofre 4d6 pontos de dano psíquico.\nFluxo de Mana Mzzileyn pode manter duas magias susten-\ntadas simultaneamente com apenas uma ação livre (mas \npagando o custo de cada uma).\nMagia Acelerada (livre, 4 PM) Uma vez por rodada, quando \nlança uma magia com execução de ação completa ou \nmenor, Mzzileyn muda a execução dela para livre.\nPujança Necromântica Mzzileyn soma sua Inteligência nas \nrolagens de dano quando lança magias (já contabilizado).\nSopro (Padrão) Uma nuvem de trevas cobre um cubo de \n15m de lado por 15m de altura por 2 rodadas. Criaturas \nque comecem o turno na área sofrem 20d6 dano de trevas \ne ficam enjoadas por 1d4 rodadas (apenas uma vez por \ncena) (Fort CD 50 reduz à metade e evita a condição). \nRecarga (movimento).\nND 20",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 539,
+   "nome": "Razza’kham",
+   "tipo_linha": "Monstro Enorme",
+   "nd": "ND 17",
+   "texto": "Defesa 54, Fort +30, Ref +24, Von +17, redução de dano 15, \nredução de ácido, eletricidade, fogo e frio 20\nPontos de Vida 1.010\nDeslocamento 15m (10q)\nCorpo a Corpo Duas garras +47 (6d10+36, 18) e mordida \n+47 (10d10+36, x3).\nBrutalidade Incontida Sempre que o razza’kham rola um \nresultado máximo em um dado de dano, rola um dado \nextra de dano do mesmo tipo.\nDilacerar Se o razza’kham acerta os dois ataques de garra \nem uma mesma criatura no mesmo turno, causa mais \n8d6 pontos de dano.\nVarrer (Livre) Uma vez por rodada, quando o razza’kham \nfaz um ataque corpo a corpo e reduz os pontos de vida do \nalvo para 0 ou menos, pode realizar um ataque adicional \ncontra outra criatura dentro do seu alcance.\nFor 14, Des 2, Con 7, Int –5, Sab 2, Car 0\nTesouro Três peças de quitina razza (CD 32 para extrair).\nND 17",
+   "faltando": []
+  },
+  {
+   "pagina": 540,
+   "nome": "Saragi Dokuzawa",
+   "tipo_linha": "Espírito (sulfure) Médio",
+   "nd": "ND 17",
+   "texto": "Iniciativa +27, Percepção +19, visão no escuro\nDefesa 52, Fort +16, Ref +30, Von +25, evasão aprimorada\nPontos de Vida 715\nDeslocamento 12m (8q)\nPontos de Mana 93\nCorpo a Corpo Clemência x2 +45 (4d10+58, 18/x3, mais 3d6 \nácido) e garra +41 (6d6+43).\nÀ Distância Shuriken x4 +45 (4d4+22 mais veneno).\nAtaque Furtivo +9d8 (+9d10 contra humanoides).\nAssassino Em Série (Livre, 2 PM) Saragi pode usar Ataque \nFurtivo uma segunda vez na mesma rodada.\nEnganar os Olhos Quando Saragi faz um teste de Acroba-\ncia para passar por um inimigo, esse inimigo o considera \ninvisível por 1 rodada (Ref CD 46 evita).\nFinta Acrobática Saragi soma sua Destreza em testes de \nEn ganação para fintar (já contabilizado) e pode fintar \ncomo uma ação de movimento.\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quan-\ndo lança uma magia com execução de ação completa ou \nmenor, Saragi muda a execução dela para livre.\nVelocidade Ladina (Livre, 2 PM) Uma vez por rodada, Saragi \nfaz uma ação de movimento adicional.\nVeneno Peçonha potente (perde 2d12 pontos de vida durante \n3 rodadas, Fort CD 46 reduz a duração para 1 rodada).\nND 17",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 541,
+   "nome": "do Pântano",
+   "tipo_linha": "Monstro Colossal",
+   "nd": "ND 14",
+   "texto": "Iniciativa +13, Percepção +14, visão no escuro\nDefesa 52, Fort +29, Ref +24, Von +17\nPontos de Vida 160\nDeslocamento 9m (6q), natação 15m (10q)\nCorpo a Corpo [Bando] Mordida x2 +43 (4d8+48).\nAgarrar Aprimorado (Livre) Mordida +45.\nFome Tremedálica (Padrão) Se o bando de vermes do \npântano começar seu turno agarrando uma criatura \nMédia ou menor, poderá fazer um teste de manobra \nagarrar contra ela. Se vencer, um dos vermes engole \na criatura e o bando recupera 8d8+8 PV. Uma criatura \nengolida continua agarrada e sofre 4d10+12 pontos de \ndano de impacto e 8d6+8 pontos de dano de ácido no \ninício de cada turno do verme. O bando de vermes só pode \nmanter vinte criaturas engolidas por vez. Uma criatura \nengolida pode escapar causando 20 pontos de dano ao \nestômago do verme (Defesa 10). Isso faz com que ela seja \nregurgitada e fique caída na frente dele.\nFor 7, Des 1, Con 8, Int –4, Sab 1, Car –2\nTesouro Nenhum.\nZadbblein\nND 14",
+   "faltando": []
+  },
+  {
+   "pagina": 541,
+   "nome": "Verme do Pântano",
+   "tipo_linha": "Monstro Enorme",
+   "nd": "ND 8",
+   "texto": "Iniciativa +9, Percepção +10, visão no escuro\nDefesa 28, Fort +21, Ref +15, Von +10\nPontos de Vida 64\nDeslocamento 9m (6q), natação 15m (10q)\nCorpo a Corpo Mordida +27 (4d8+48).\nAgarrar Aprimorado (Livre) Mordida (teste +29).\nFome Tremedálica (Padrão) Se o verme do pântano começar \nseu turno agarrando uma criatura Média ou menor, poderá\nND 8",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 542,
+   "nome": "Rainha das Florestas",
+   "tipo_linha": "Monstro (dragão) Colossal",
+   "nd": "ND 20",
+   "texto": "Defesa 62, Fort +28, Ref +20, Von +34, imunidade a veneno, \nredução de dano 20, resistência a magia +5, vulnerabilidade \na dano psíquico\nPontos de Vida 2.200\nDeslocamento 12m (8q), voo 36m (24q)\nPontos de Mana 128\nCorpo a Corpo Mordida +54 (4d20+40, 18), duas garras +54 \n(4d20+40, 18) e cauda +54 (4d20+40, 18).\nAura Aterradora Vontade CD 50 evita. Uma criatura que fa-\nlhe no teste de Vontade sofre 4d6 pontos de dano psíquico.\nEspírito dos Equinócios Sempre que rola um dado, \nZadbblein pode rolar novamente qualquer resultado 1.\nFluxo de Mana Zadbblein pode manter duas magias susten-\ntadas simultaneamente com apenas uma ação livre (mas \npagando o custo de cada uma).\nMagia Acelerada (livre, 4 PM) Uma vez por rodada, quando \nlança uma magia com execução de ação completa ou menor, \nZadbblein muda a execução dela para livre.\nAs Trevas Jazem Além da Floresta\nND 20",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 570,
+   "nome": "a Dragoa-Rainha do Gelo",
+   "tipo_linha": "Monstro (dragão, deus menor) Colossal",
+   "nd": null,
+   "texto": "Defesa 66, Fort +22, Ref +36, Von +30, imunidade a encan-\ntamento e frio, redução de dano 20, resistência a magia \n+5, vulnerabilidade a fogo\nPontos de Vida 2.400\nDeslocamento 12m (8q), escavação (apenas em gelo e neve) \n12m (8q), voo 36m (24q)\nPontos de Mana 274\nCorpo a Corpo Mordida +57 (6d20+55, 16) e duas garras \n+57 (6d20+55, 16).\nAura Aterradora Vontade CD 51 evita. Uma criatura que \nfalhe no teste de Vontade contra a Aura Aterradora de \nBeluhga sofre 6d6 pontos de dano psíquico.\nEscamas Refletoras Sempre que Beluhga passa em um \nteste de resistência contra um efeito mágico que tenha \nela como um de seus alvos, o efeito é refletido para seu \nusuário. O efeito mantém suas características originais \ne afeta os demais alvos normalmente. O novo alvo tem \ndireito a um teste de resistência como normal, se aplicável.\nFluxo de Mana Beluhga pode manter dois efeitos sustentados \nsimultaneamente com apenas uma ação livre (mas pagando \no custo de cada um).\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, \nquando lança uma magia com execução de ação completa \nou menor, Beluhga muda a execução dela para livre.",
+   "faltando": [
+    "ND",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 571,
+   "nome": "de Kallyadranoch",
+   "tipo_linha": "Espírito (dragão, deus menor) Médio",
+   "nd": null,
+   "texto": "Defesa 71, Fort +25, Ref +38, Von +33, imunidade a ácido, \natordoamento, cansaço, dano de luz, eletricidade, en-\ncantamento, essência, fogo, frio, metamorfose, paralisia, \ntrevas e veneno, redução de dano 30, resistência a magia \n+5, vulnerabilidade a fogo\nPontos de Vida 4.000\nDeslocamento 12m (8q), escavação 12m (8q), voo 36m (24q)\nPontos de Mana 300\nCorpo a Corpo Mordida +65 (10d20+65, 16) e duas garras \n+65 (10d20+65, 16).\nAlcance Divino Apesar de ser Média, Beluhga tem alcance \nnatural de 9m.\nAura Aterradora Vontade CD 55 evita. Uma criatura que \nfalhe no teste de Vontade contra a Aura Aterradora de \nBeluhga sofre 6d6 pontos de dano psíquico.\nEscamas Refletoras Sempre que Beluhga passa em um \nteste de resistência contra um efeito mágico que tenha \nela como um de seus alvos, o efeito é refletido para seu \nusuário. O efeito mantém suas características originais \ne afeta os demais alvos normalmente. O novo alvo tem \ndireito a um teste de resistência como normal, se aplicável.\nFluxo de Mana Beluhga pode manter dois efeitos sustenta-\ndos simultaneamente com apenas uma ação livre (mas \npagando o custo de cada um).\nMagia Acelerada (Livre, +4 PM) Uma vez por rodada, quando \nlança uma magia com execução de ação completa ou menor, \nBeluhga muda a execução dela para livre.",
+   "faltando": [
+    "ND",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 572,
+   "nome": "do Gelo e da Luz",
+   "tipo_linha": "Monstro (dragão, deus menor) Colossal",
+   "nd": null,
+   "texto": "Defesa 68, Fort +25, Ref +38, Von +33, imunidade a dano de \nluz, encantamento e frio, redução de dano 20, resistência \na magia +5, vulnerabilidade a fogo e trevas\nPontos de Vida 4.000\nDeslocamento 12m (8q), escavação (apenas em gelo e neve) \n12m (8q), voo 36m (24q)\nPontos de Mana 304\nCorpo a Corpo Mordida +65 (9d20+60, 16) e duas garras \n+65 (9d20+60, 16).\nAura Aterradora Vontade CD 55 evita. Uma criatura que \nfalhe no teste de Vontade contra a Aura Aterradora de \nBeluhga sofre 8d6 pontos de dano psíquico.\nEscamas Refletoras Sempre que Beluhga passa em um \nteste de resistência contra um efeito mágico que tenha \nela como um de seus alvos, o efeito é refletido para seu \nusuário. O efeito mantém suas características originais \ne afeta os demais alvos normalmente. O novo alvo tem \ndireito a um teste de resistência como normal, se aplicável.\nFluxo de Mana Beluhga pode manter dois efeitos sustentados \nsimultaneamente com apenas uma ação livre (mas pagando \no custo de cada um).\nLuz da Aurora Quando Beluhga usa um efeito de luz para \ncurar, o resultado é maximizado.",
+   "faltando": [
+    "ND",
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 574,
+   "nome": "de Kallyadranoch",
+   "tipo_linha": "Monstro (dragão) Enorme",
+   "nd": "ND 20",
+   "texto": "Defesa 61, Fort +28, Ref +34, Von +20, imunidade a fogo, \nredução de dano 10, resistência a magia +3, vulnerabili-\ndade a frio\nPontos de Vida 1.200\nDeslocamento 12m (8q), voo 24m (16q)\nPontos de Mana 126\nCorpo a Corpo Duas garras +54 (8d12+56, 17) e mordida \n+54 (8d12+56, 17).\nAparar Magia (Reação, 2 PM) Uma vez por rodada, quando \nfalha em um teste de resistência contra uma habilidade \nmágica, Edauros faz um teste de ataque e usar seu resul-\ntado como seu teste de resistência. Se passar nesse teste \npor 10 ou mais, em vez disso, ele evita totalmente o efeito \nda habilidade e o reflete contra a fonte dela, que passa a \nser afetada em seu lugar. e\nArcano de Batalha Edauros soma seu Carisma (+6) nas \nrolagens de dano com magias (já contabilizado).\nAura de Medo (Livre, 2 PM) Edauros gera uma aura de \nmedo de 9m de raio que dura até o fim da cena. Todos \nos inimigos que entrem na aura ficam abalados até o fim \nda cena (Von CD 49 evita e a criatura fica imune a esta \nhabilidade por um dia). e\nAutoridade Divina Sempre que aplica uma condição de \nmedo a um ou mais inimigos, Edauros recupera 1d4 PM.\nND 20",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 575,
+   "nome": "o Dragão-Rei do Fogo",
+   "tipo_linha": "Monstro (dragão, deus menor) Colossal",
+   "nd": null,
+   "texto": "Defesa 71, Fort +38, Ref +25, Von +33, imunidade a encan-\ntamento e fogo, redução de dano 20, resistência a magia \n+5, vulnerabilidade a frio\nPontos de Vida 4.000\nDeslocamento 12m (8q), voo 36m (24q)\nPontos de Mana 287\nCorpo a Corpo Mordida +66 (10d20+60, 16) e duas garras \n+61 (10d20+60, 16).\nAqui Está, Aqui Pertence Uma criatura em alcance longo \nque use habilidades de transporte planar (como Tele-\ntransporte) deve fazer um teste de Vontade (CD 55). Se \nfalhar, a habilidade não tem efeito, mas os PM são gastos \nmesmo assim.\nAura Aterradora Vontade CD 55 evita. Uma criatura que \nfalhe no teste de Vontade contra a Aura Aterradora de \nSckhar sofre 8d6 pontos de dano psíquico.\nDeus das Chamas As magias de fogo de Sckhar estão sob \nefeito de Magia Ampliada e seus dados de dano aumentam, \ncada um, em dois passos (já contabilizado). Todo dano de \nfogo causado por Sckhar ignora redução de dano e, contra \ncriaturas imunes a fogo, ainda causa metade do dano.\nEgo (Reação, 5 PM) Uma vez por rodada, quando Sckhar faz \num teste de perícia (exceto de ataque), passa automati-\ncamente nesse teste.",
+   "faltando": [
+    "ND",
+    "atributos"
+   ]
+  }
+ ]
+}

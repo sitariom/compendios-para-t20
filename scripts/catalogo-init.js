@@ -22,7 +22,6 @@ const CATALOGO_DIR = path.join(ROOT_DIR, 'catalogo');
 const MATERIAIS_DIR = path.join(CATALOGO_DIR, 'materiais');
 
 const SOURCE_PATHS = {
-  duelo: process.env.T20_DUELO_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/Duelo_de_dragoes',
   fullgor: process.env.T20_FULLGOR_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/Fullgor_dos_Deuses',
   dbEdicoes: process.env.T20_DB_EDICOES_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/dragao_brasil/Edicoes_Completas',
   dbAcervo: process.env.DB_ACERVO_PATH || 'C:/Users/simoe/OneDrive/Documentos/t20/T20/DB_Acervo_Completo',
@@ -70,7 +69,14 @@ const SUBTYPE_LABELS = {
   playlists: 'Playlists'
 };
 
+// Materiais cujos packs não seguem `<id do material>-`: sem o alias, os documentos caem
+// em `LEGADO-RAIZ` e o material perde os próprios artefatos no catálogo.
+const PACK_PREFIX_ALIASES = {
+  'PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS': ['pub-torre-pesadelos']
+};
+
 const EDITION_METADATA = {
+  'DB-0233': { serie: 'Dragão Brasil', campanha: null, edicao: 233, titulo: 'Dragão Brasil #233', pdfMatch: /233/ },
   'DB-0226': { serie: 'Dragão Brasil', campanha: null, edicao: 226, titulo: 'Dragão Brasil #226', pdfMatch: /226/ },
   'DB-0227': { serie: 'Dragão Brasil', campanha: null, edicao: 227, titulo: 'Dragão Brasil #227', pdfMatch: /227/ },
   'DB-0228': { serie: 'Dragão Brasil', campanha: null, edicao: 228, titulo: 'Dragão Brasil #228', pdfMatch: /228/ },
@@ -78,16 +84,12 @@ const EDITION_METADATA = {
   'DB-0230': { serie: 'Dragão Brasil', campanha: null, edicao: 230, titulo: 'Dragão Brasil #230', pdfMatch: /230/ },
   'DB-0231': { serie: 'Dragão Brasil', campanha: null, edicao: 231, titulo: 'Dragão Brasil #231', pdfMatch: /231/ },
   'DB-0232': { serie: 'Dragão Brasil', campanha: null, edicao: 232, titulo: 'Dragão Brasil #232', pdfMatch: /232/ },
-  'DB-0233': { serie: 'Dragão Brasil', campanha: null, edicao: 233, titulo: 'Dragão Brasil #233', pdfMatch: /233/ },
-  ...Object.fromEntries(Array.from({ length: 20 }, (_, i) => {
-    const n = i + 1;
-    const id = `RT20-${String(n).padStart(3, '0')}`;
-    return [id, { serie: 'Revista Tormenta 20', campanha: 'Duelo de Dragões', edicao: n, titulo: `Duelo de Dragões — Edição ${n}`, pdfMatch: new RegExp(`(?:#|-)${n}(?:\\.pdf|$)`, 'i') }];
-  })),
-  'RT20-021': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 21, titulo: 'Fúlgor dos Deuses — Edição 21: A Cripta de Keenn', pdfMatch: /#21|RT20-21/i },
-  'RT20-022': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 22, titulo: 'Fúlgor dos Deuses — Edição 22: Promessa de Cinzas', pdfMatch: /#22|RT20-22/i },
-  'RT20-023': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 23, titulo: 'Fúlgor dos Deuses — Edição 23: Glória à Humanidade', pdfMatch: /#23|RT20-23/i },
-  'RT20-024': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 24, titulo: 'Fúlgor dos Deuses — Edição 24: O Jardim e o Tumor', pdfMatch: /#24|RT20-24/i },
+  'DB-0210': { serie: 'Dragão Brasil', campanha: null, edicao: 210, titulo: 'Dragão Brasil #210', pdfMatch: /210/ },
+  'DB-0211': { serie: 'Dragão Brasil', campanha: null, edicao: 211, titulo: 'Dragão Brasil #211', pdfMatch: /211/ },
+  'RT20-021': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 21, titulo: 'Fúlgor dos Deuses — Edição 21', pdfMatch: /RT20-21/i },
+  'RT20-022': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 22, titulo: 'Fúlgor dos Deuses — Edição 22', pdfMatch: /RT20-22/i },
+  'RT20-023': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 23, titulo: 'Fúlgor dos Deuses — Edição 23', pdfMatch: /RT20-23/i },
+  'RT20-024': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 24, titulo: 'Fúlgor dos Deuses — Edição 24', pdfMatch: /RT20-24/i },
   'RT20-025': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 25, titulo: 'Fúlgor dos Deuses — Edição 25', pdfMatch: /RT20-25/i },
   'RT20-026': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 26, titulo: 'Fúlgor dos Deuses — Edição 26: Forja da Vingança', pdfMatch: /RT20-26/i },
   'RT20-027': { serie: 'Revista Tormenta 20', campanha: 'Fúlgor dos Deuses', edicao: 27, titulo: 'Fúlgor dos Deuses — Edição 27: Dia e Noite', pdfMatch: /RT20-27/i },
@@ -127,6 +129,17 @@ const T20_VALIDO_CATALOG = [
   { id: 'PUB-DEUSES-DE-ARTON', scriptSlug: 'deuses-de-arton', packPrefix: 'pub-deuses-art', tipo_publicacao: 'livro', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Deuses de Arton', file: 'Tormenta_20_JdA_Deuses_de_Arton.pdf' },
   { id: 'PUB-DUELO-DE-DRAGOES', scriptSlug: 'duelo-de-dragoes', packPrefix: 'pub-duelo-drag', tipo_publicacao: 'campanha', serie: 'Tormenta 20 — Livros & Aventuras', titulo: 'Duelo de Dragões', file: 'Tormenta_20_JdA_Duelo_De_Dragoes.pdf' }
 ];
+
+// O prefixo de pack declarado no próprio catálogo é a fonte da verdade do nome: `PUB-LIVRO-BASICO`
+// mora em `pub-livro-base-*` e `PUB-AMEACAS-DE-ARTON` em `pub-ameacas-art-*`. Sem esta derivação,
+// quem resolve pack pelo id não enxerga o conteúdo — e o veredito `CRIADO` nunca aparece, mesmo com
+// os documentos gravados.
+for (const def of T20_VALIDO_CATALOG) {
+  const prefixo = String(def.packPrefix || '');
+  if (!prefixo || prefixo === String(def.id).toLowerCase()) continue;
+  const atuais = PACK_PREFIX_ALIASES[def.id] || [];
+  if (!atuais.includes(prefixo)) PACK_PREFIX_ALIASES[def.id] = [...atuais, prefixo];
+}
 
 // Entidades de DB #226 e RT20 #25 criadas antes da padronização por prefixo de ID
 const EXPLICIT_EDITION_IDS = {
@@ -168,6 +181,36 @@ function sha256File(filePath) {
   return `sha256:${hash.digest('hex')}`;
 }
 
+// `--dry-run`: reconcilia tudo em memória e NÃO escreve nada (nem em `catalogo/`,
+// nem em `catalogo/materiais/<ID>/`) — usado para provar que o init não regride campos.
+const DRY_RUN = process.argv.includes('--dry-run');
+const arquivosNaoEscritos = [];
+
+function escrever(destino, dados) {
+  if (DRY_RUN) {
+    arquivosNaoEscritos.push(destino);
+    return;
+  }
+  fs.writeFileSync(destino, dados);
+}
+
+/**
+ * Merge de reconciliação: o material anterior (`prev`) é a base e apenas os
+ * campos efetivamente recalculados por esta execução sobrescrevem.
+ *
+ * Sem isso, o init reescrevia a entrada a partir de uma whitelist e apagava
+ * qualquer campo gravado por outro passo — foi assim que `sistema_era`
+ * (gravado pelo `catalogo-intake`) desaparecia do `catalogo.json` no init seguinte.
+ */
+function preservarCamposDesconhecidos(prev, novo) {
+  if (!prev) return novo;
+  const saida = { ...novo };
+  for (const [campo, valor] of Object.entries(prev)) {
+    if (!(campo in saida)) saida[campo] = valor;
+  }
+  return saida;
+}
+
 function collectScriptIdMap() {
   const map = new Map(Object.entries(EXPLICIT_EDITION_IDS));
   const scriptsDir = __dirname;
@@ -183,11 +226,9 @@ function collectScriptIdMap() {
   for (const file of files) {
     let matId = null;
     const dbMatch = file.match(/db(22[6-9]|23[0-9])/i);
-    const flMatch = file.match(/fullgor(2[1-9]|3[0-9])/i);
-    const ddMatch = file.match(/duelo(0?[1-9]|1[0-9]|20)/i);
+    const flMatch = file.match(/fullgor(2[5-9]|3[0-9])/i);
     if (dbMatch) matId = `DB-0${dbMatch[1]}`;
     else if (flMatch) matId = `RT20-0${flMatch[1]}`;
-    else if (ddMatch) matId = `RT20-${String(parseInt(ddMatch[1], 10)).padStart(3, '0')}`;
     else {
       const pubEntry = T20_VALIDO_CATALOG.find(p => file.includes(`pub-${p.scriptSlug}`));
       if (pubEntry) matId = pubEntry.id;
@@ -226,25 +267,6 @@ function collectPdfsRecursive(dir, results = []) {
 
 function discoverPdfFiles() {
   const byId = new Map();
-
-  if (fs.existsSync(SOURCE_PATHS.duelo)) {
-    for (const full of collectPdfsRecursive(SOURCE_PATHS.duelo)) {
-      const f = path.basename(full);
-      const m1 = f.match(/(?:#|-)(\d+)(?:\.pdf|$)/i);
-      const edNum = m1 ? parseInt(m1[1], 10) : null;
-      const id = edNum ? `RT20-${String(edNum).padStart(3, '0')}` : `MAT-${slugify(f)}`;
-      if (!byId.has(id)) {
-        byId.set(id, {
-          id,
-          serie: 'Revista Tormenta 20',
-          campanha: 'Duelo de Dragões',
-          edicao: edNum,
-          titulo: `Duelo de Dragões — Edição ${edNum || f}`,
-          arquivo: full
-        });
-      }
-    }
-  }
 
   if (fs.existsSync(SOURCE_PATHS.fullgor)) {
     for (const full of collectPdfsRecursive(SOURCE_PATHS.fullgor)) {
@@ -352,6 +374,7 @@ async function scanAllPacks() {
         documentType: packDef.type,
         subtype: v.type || 'doc',
         pack: packDef.name,
+        packPath: packDef.path,
         packLabel: packDef.label,
         folderPath: chain.join(' / ') || '(raiz)',
         topFolder: chain[0] || '(raiz)',
@@ -366,6 +389,7 @@ async function scanAllPacks() {
 }
 
 function ensureMaterialSkeleton(material, artifacts) {
+  if (DRY_RUN) return; // dry-run não cria/atualiza `catalogo/materiais/<ID>/`
   const dir = path.join(MATERIAIS_DIR, material.id);
   fs.mkdirSync(dir, { recursive: true });
 
@@ -460,12 +484,14 @@ function ensureMaterialSkeleton(material, artifacts) {
 }
 
 async function main() {
-  fs.mkdirSync(MATERIAIS_DIR, { recursive: true });
+  if (!DRY_RUN) fs.mkdirSync(MATERIAIS_DIR, { recursive: true });
 
   const idToEdition = collectScriptIdMap();
   const pdfFiles = discoverPdfFiles();
   const pdfById = new Map(pdfFiles.map(p => [p.id, p]));
-  const allDocs = await scanAllPacks();
+  // `--dry-run` não abre LevelDB: abrir um pack grava LOG/MANIFEST dentro de `packs/`
+  // (comprovado) e o init não pode tocar em `packs/`. O legado é herdado do catálogo anterior.
+  const allDocs = DRY_RUN ? [] : await scanAllPacks();
 
   const existingCatalogoPath = path.join(CATALOGO_DIR, 'catalogo.json');
   let existingCatalogo = { materiais: {} };
@@ -481,8 +507,83 @@ async function main() {
   const artefatosList = [];
   const now = new Date().toISOString();
 
+  if (DRY_RUN) {
+    // Sem varredura de packs, o acervo legado (que só existe por causa dos docs dos packs)
+    // é herdado do catálogo anterior para que o resumo continue comparável.
+    for (const [id, prevMat] of Object.entries(existingCatalogo.materiais || {})) {
+      if (prevMat && prevMat.origem_tipo === 'LEGADO_MANUAL') materiaisMap.set(id, { ...prevMat });
+    }
+  }
+
   // 1. Registrar todas as edições e publicações criadas/processadas pelo agente
   const activePublications = new Map(Object.entries(EDITION_METADATA));
+
+  // Materiais processados pelo `scripts/digest-runner.js` (revistas e livros em lote): o
+  // relatório de digesto é a prova de que o agente gerou compêndio a partir da fonte.
+  const digestConcluidos = new Set();
+  // Digesto concluído sem nenhum artigo Tormenta20 (revista de outro sistema): estado
+  // terminal, para o material não ficar eternamente em `EM_DIGESTAO`.
+  const digestVazios = new Set();
+  const DIR_DIGESTO = path.join(CATALOGO_DIR, 'materiais');
+  if (fs.existsSync(DIR_DIGESTO)) {
+    for (const dir of fs.readdirSync(DIR_DIGESTO, { withFileTypes: true })) {
+      if (!dir.isDirectory()) continue;
+      const rel = path.join(DIR_DIGESTO, dir.name, 'digest-report.json');
+      if (!fs.existsSync(rel)) continue;
+      try {
+        const r = JSON.parse(fs.readFileSync(rel, 'utf8'));
+        if ((r.diarios || 0) > 0) digestConcluidos.add(dir.name);
+        else if (r.concluido) digestVazios.add(dir.name);
+      } catch {}
+    }
+  }
+  // Materiais com prefixo de pack próprio (alias): o pack não segue `<id do material>-`,
+  // então o vínculo precisa ser declarado. Sem isso os docs caem em `LEGADO-RAIZ`.
+  for (const [matId, prefixos] of Object.entries(PACK_PREFIX_ALIASES)) {
+    if (activePublications.has(matId)) continue;
+    const prev = existingCatalogo.materiais?.[matId];
+    if (!prev) continue;
+    activePublications.set(matId, {
+      serie: prev.serie,
+      campanha: prev.campanha || null,
+      edicao: prev.edicao || null,
+      tipo_publicacao: prev.tipo_publicacao || 'livro',
+      titulo: prev.titulo,
+      packPrefix: prefixos[0]
+    });
+  }
+
+  // Material já criado por script de injeção (`CRIADO_AGENTE`) segue sendo do agente mesmo
+  // que não esteja em `T20_VALIDO_CATALOG` — sem isso o init perde o vínculo pack -> material.
+  for (const [id, prev] of Object.entries(existingCatalogo.materiais || {})) {
+    // Material legado que foi reorganizado ou reparado também é conteúdo do agente: sem isso o
+    // init apagou RT20-001..004/015 (sem digesto) e mandou 39 atores para LEGADO-RAIZ.
+    const preservado = ['CRIADO_AGENTE', 'LEGADO_REORGANIZADO'].includes(prev?.origem_tipo);
+    if (!preservado || activePublications.has(id)) continue;
+    activePublications.set(id, {
+      serie: prev.serie,
+      campanha: prev.campanha || null,
+      edicao: prev.edicao || null,
+      tipo_publicacao: prev.tipo_publicacao || 'livro',
+      titulo: prev.titulo,
+      packPrefix: id.toLowerCase()
+    });
+  }
+
+  for (const matId of digestConcluidos) {
+    if (activePublications.has(matId)) continue;
+    const prev = existingCatalogo.materiais?.[matId];
+    if (!prev) continue;
+    activePublications.set(matId, {
+      serie: prev.serie,
+      campanha: prev.campanha || null,
+      edicao: prev.edicao || null,
+      tipo_publicacao: prev.tipo_publicacao || 'revista',
+      titulo: prev.titulo,
+      packPrefix: matId.toLowerCase()
+    });
+  }
+
   for (const pub of T20_VALIDO_CATALOG) {
     const injectScriptPath = path.join(__dirname, `inject-pub-${pub.scriptSlug}.js`);
     const prevMat = existingCatalogo.materiais?.[pub.id];
@@ -507,9 +608,20 @@ async function main() {
 
     let initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     if (hashChanged) initialStatus = 'DESATUALIZADO';
+    // Digesto concluído sem conteúdo T20 é estado terminal — inclusive para material que já
+    // estava publicado com uma versão anterior, mais permissiva, do gate de era.
+    else if (digestVazios.has(matId)) initialStatus = 'SEM_CONTEUDO_T20';
+    else if (
+      digestConcluidos.has(matId) &&
+      ['EM_DIGESTAO', 'REGISTRADO', 'SEM_CONTEUDO_T20'].includes(prev?.status)
+    )
+      // Digesto concluído COM diários promove material que estava esperando ou marcado como sem
+      // conteúdo: foi o caso de RT20 #1–#4 e #15, que ganharam diários quando a era passou a ser
+      // decidida pela série, mas seguiam travadas em `SEM_CONTEUDO_T20`.
+      initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     else if (prev?.status && prev.status !== 'REGISTRADO') initialStatus = prev.status;
 
-    materiaisMap.set(matId, {
+    materiaisMap.set(matId, preservarCamposDesconhecidos(prev, {
       id: matId,
       titulo: meta.titulo,
       serie: meta.serie,
@@ -520,30 +632,36 @@ async function main() {
       hierarquia: meta.campanha
         ? [meta.serie, meta.campanha, `Edição ${meta.edicao}`]
         : (meta.edicao ? [meta.serie, `Edição ${meta.edicao}`] : [meta.serie, meta.titulo]),
-      arquivo_fonte: pdf ? pdf.arquivo : null,
-      hash_fonte: hash,
+      arquivo_fonte: pdf ? pdf.arquivo : (prev?.arquivo_fonte || null),
+      hash_fonte: hash || prev?.hash_fonte || null,
       status: initialStatus,
       auditoria_cega: prev?.auditoria_cega || 'PENDENTE',
       playwright_status: prev?.playwright_status || 'PENDENTE',
       cobertura_pdf: prev?.cobertura_pdf || 'PENDENTE_MAPA',
       iteracoes_loop: prev?.iteracoes_loop || 0,
+      ...(prev?.cobertura_extracao ? { cobertura_extracao: prev.cobertura_extracao } : {}),
+      ...(prev?.contagem_candidatos ? { contagem_candidatos: prev.contagem_candidatos } : {}),
       atualizado_em: now
-    });
+    }));
   }
 
   // Mapa rápido pack hierárquico -> material_id (prioritário para evitar falso vínculo por citação em scripts)
   const packPrefixToMatId = new Map();
   for (const matId of activePublications.keys()) {
     const pubMeta = T20_VALIDO_CATALOG.find(p => p.id === matId);
-    packPrefixToMatId.set(pubMeta ? `${pubMeta.packPrefix}-` : `${matId.toLowerCase()}-`, matId);
+    const prefixos = new Set([pubMeta ? `${pubMeta.packPrefix}-` : `${matId.toLowerCase()}-`]);
+    for (const alt of PACK_PREFIX_ALIASES[matId] || []) prefixos.add(`${alt}-`);
+    for (const pfx of prefixos) packPrefixToMatId.set(pfx, matId);
   }
+  // Prefixo mais longo primeiro: `pub-torre-pesadelos-` não pode perder para um prefixo curto.
+  const prefixosOrdenados = [...packPrefixToMatId.entries()].sort((a, b) => b[0].length - a[0].length);
   const LEGACY_ROOT_NAMES = new Set(['Ameacas_T20', 'Itens_T20', 'Macros_T20', 'Tabelas_T20', 'Diarios_T20', 'Playlist_T20']);
 
   // 2. Classificar todos os documentos reais em packs/
   for (const doc of allDocs) {
     let matId = null;
     if (!LEGACY_ROOT_NAMES.has(doc.pack)) {
-      for (const [pfx, mId] of packPrefixToMatId.entries()) {
+      for (const [pfx, mId] of prefixosOrdenados) {
         if (doc.pack.startsWith(pfx)) {
           matId = mId;
           break;
@@ -560,6 +678,16 @@ async function main() {
       matId = 'LEGADO-RT20-FULLGOR-PRE25';
     }
 
+    // Acervo legado reorganizado por publicação (v2.7.23): o pack vive em
+    // `packs/legado/<material>/<material>-{ameacas,itens}` e o documento perdeu a pasta
+    // (`folder: null`). Sem esta regra o init colapsa 4.560 documentos em `LEGADO-(raiz)` e
+    // apaga 49 materiais do catálogo.
+    if (!matId) {
+      const caminhoPack = String(doc.packPath || '').split(String.fromCharCode(92)).join('/');
+      const doLegado = caminhoPack.startsWith('packs/legado/') ? caminhoPack.split('/')[2] : null;
+      if (doLegado) matId = doLegado.toUpperCase();
+    }
+
     if (!matId) {
       const slug = slugify(doc.topFolder);
       matId = `LEGADO-${slug.toUpperCase()}`;
@@ -567,7 +695,7 @@ async function main() {
 
     if (!materiaisMap.has(matId)) {
       const isFulgorLegacy = matId === 'LEGADO-RT20-FULLGOR-PRE25';
-      materiaisMap.set(matId, {
+      materiaisMap.set(matId, preservarCamposDesconhecidos(existingCatalogo.materiais?.[matId], {
         id: matId,
         titulo: isFulgorLegacy
           ? 'Revista Tormenta 20 — Fúlgor dos Deuses (#21–#24 Legado Manual)'
@@ -588,7 +716,7 @@ async function main() {
         cobertura_pdf: 'N/A (Legado Manual)',
         iteracoes_loop: 0,
         atualizado_em: now
-      });
+      }));
     }
 
     const mat = materiaisMap.get(matId);
@@ -610,7 +738,9 @@ async function main() {
       pack_destino_hierarquico: targetPack,
       uuid: doc.uuid,
       uuid_destino_hierarquico: `Compendium.compendios-para-t20.${targetPack}.${doc.documentType}.${doc._id}`,
-      status: isAgentCreated ? mat.status : 'LEGADO_MANUAL',
+      status: isAgentCreated
+        ? (['PUBLICADO', 'VALIDADO'].includes(mat.status) ? mat.status : 'PROCESSADO_VALIDACAO_PENDENTE')
+        : 'LEGADO_MANUAL',
       iteracoes_loop: 0,
       divergencias_abertas: 0,
       auditoria_cega: mat.auditoria_cega,
@@ -629,7 +759,10 @@ async function main() {
       statInfo = { tamanho_bytes: st.size, modificado_em: st.mtime.toISOString() };
     } catch {}
     const hash = hashAll ? sha256File(pdf.arquivo) : null;
-    materiaisMap.set(pdf.id, {
+    // Preserva o estado de intake (EM_DIGESTAO e derivados) já registrado pelo
+    // `scripts/catalogo-intake.js` — o init não pode regredir material processado.
+    const prevIntake = existingCatalogo.materiais?.[pdf.id];
+    materiaisMap.set(pdf.id, preservarCamposDesconhecidos(prevIntake, {
       id: pdf.id,
       titulo: pdf.titulo,
       serie: pdf.serie,
@@ -642,14 +775,20 @@ async function main() {
         : [pdf.serie, pdf.edicao ? `Edição ${pdf.edicao}` : pdf.titulo],
       arquivo_fonte: pdf.arquivo,
       ...(statInfo || {}),
-      hash_fonte: hash,
-      status: 'REGISTRADO',
-      auditoria_cega: 'PENDENTE',
-      playwright_status: 'PENDENTE',
-      cobertura_pdf: '0%',
-      iteracoes_loop: 0,
+      hash_fonte: hash || prevIntake?.hash_fonte || null,
+      status: digestVazios.has(pdf.id)
+        ? 'SEM_CONTEUDO_T20'
+        : prevIntake?.status && prevIntake.status !== 'REGISTRADO'
+          ? prevIntake.status
+          : 'REGISTRADO',
+      auditoria_cega: prevIntake?.auditoria_cega || 'PENDENTE',
+      playwright_status: prevIntake?.playwright_status || 'PENDENTE',
+      cobertura_pdf: prevIntake?.cobertura_pdf || '0%',
+      iteracoes_loop: prevIntake?.iteracoes_loop || 0,
+      ...(prevIntake?.cobertura_extracao ? { cobertura_extracao: prevIntake.cobertura_extracao } : {}),
+      ...(prevIntake?.contagem_candidatos ? { contagem_candidatos: prevIntake.contagem_candidatos } : {}),
       atualizado_em: now
-    });
+    }));
   }
 
   // Contagens por material
@@ -673,6 +812,10 @@ async function main() {
       else if (a.tipo === 'Playlist') counts.playlists++;
       if (a.magiasEmbutidas) counts.magias_embutidas += a.magiasEmbutidas;
     }
+    if (mat.contagem_candidatos) {
+      const cc = mat.contagem_candidatos;
+      counts.candidatos = cc.total ?? ['atores', 'itens', 'magias', 'diarios', 'tabelas', 'macros'].reduce((s, k) => s + (cc[k] || 0), 0);
+    }
     mat.contagem = counts;
     materiaisObj[id] = mat;
 
@@ -689,20 +832,32 @@ async function main() {
     legado_manual: artefatosList.filter(a => a.origem_tipo === 'LEGADO_MANUAL').length,
     materiais_processados_pendentes_validacao: Object.values(materiaisObj).filter(m => m.status === 'PROCESSADO_VALIDACAO_PENDENTE').length,
     materiais_legado_manual: Object.values(materiaisObj).filter(m => m.origem_tipo === 'LEGADO_MANUAL').length,
-    materiais_registrados_a_processar: Object.values(materiaisObj).filter(m => m.status === 'REGISTRADO').length
+    materiais_registrados_a_processar: Object.values(materiaisObj).filter(m => m.status === 'REGISTRADO').length,
+    materiais_em_digestao: Object.values(materiaisObj).filter(m => m.status === 'EM_DIGESTAO').length,
+    materiais_sem_conteudo_t20: Object.values(materiaisObj).filter(m => m.status === 'SEM_CONTEUDO_T20').length,
+    materiais_extracao_insuficiente: Object.values(materiaisObj).filter(
+      m => m.status === 'EM_DIGESTAO' && /^\s*([0-5]?\d)%/.test(String(m.cobertura_extracao || ''))
+    ).length
   };
 
-  fs.writeFileSync(
+  escrever(
     path.join(CATALOGO_DIR, 'catalogo.json'),
     JSON.stringify({ versao: '2.0.0', resumo, fontes: SOURCE_PATHS, materiais: materiaisObj }, null, 2)
   );
-  fs.writeFileSync(
+  escrever(
     path.join(CATALOGO_DIR, 'artefatos.json'),
     JSON.stringify({ versao: '2.0.0', gerado_em: now, total: artefatosList.length, artefatos: artefatosList }, null, 2)
   );
 
   const descobertasPubs = Object.values(materiaisObj).filter(m => m.origem_tipo === 'FONTE_DESCOBERTA' && m.id.startsWith('PUB-'));
   const descobertasRevistas = Object.values(materiaisObj).filter(m => m.origem_tipo === 'FONTE_DESCOBERTA' && !m.id.startsWith('PUB-'));
+  const emDigestao = Object.values(materiaisObj)
+    .filter(m => m.status === 'EM_DIGESTAO')
+    .sort((a, b) => a.id.localeCompare(b.id));
+  const linhaDigestao = (m) =>
+    `| \`${m.id}\` | ${m.titulo} | ${m.serie}${m.edicao ? ` #${m.edicao}` : ''} | ${m.cobertura_extracao || '—'} | ${m.contagem?.candidatos ?? (m.contagem_candidatos ? ['atores', 'itens', 'magias', 'diarios', 'tabelas', 'macros'].reduce((s, k) => s + (m.contagem_candidatos[k] || 0), 0) : 0)} | \`${m.auditoria_cega}\` |`;
+  const digestaoPubs = emDigestao.filter(m => m.id.startsWith('PUB-'));
+  const digestaoRevistas = emDigestao.filter(m => !m.id.startsWith('PUB-'));
 
   const md = [
     '# Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT',
@@ -713,7 +868,8 @@ async function main() {
     `- **Total de Artefatos nos Compêndios:** ${resumo.total_artefatos} (**${resumo.criados_agente}** processados pelo agente em compêndios hierárquicos; **${resumo.legado_manual}** no acervo legado manual)`,
     `- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** ${resumo.materiais_processados_pendentes_validacao}`,
     `- **Publicações / Coleções Legado Manual (catalogadas retroativamente):** ${resumo.materiais_legado_manual}`,
-    `- **Fontes Descobertas a Processar (\`REGISTRADO\`):** ${resumo.materiais_registrados_a_processar} (**${descobertasPubs.length}** em \`T20_valido\`; **${descobertasRevistas.length}** revistas)`,
+    `- **Fontes Descobertas a Processar (\`REGISTRADO\`):** ${resumo.materiais_registrados_a_processar}`,
+    `- **Materiais com Intake Concluído (\`EM_DIGESTAO\`):** ${resumo.materiais_em_digestao} (extração + digesto + mapa de candidatos; **${resumo.materiais_extracao_insuficiente}** com \`EXTRACAO_INSUFICIENTE\`)`,
     '',
     '## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)',
     '| ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |',
@@ -729,14 +885,23 @@ async function main() {
       .filter(m => m.origem_tipo === 'LEGADO_MANUAL')
       .map(m => `| \`${m.id}\` | ${m.titulo} | ${m.contagem.atores} | ${m.contagem.itens} | ${m.contagem.magias} | ${m.contagem.diarios} | ${m.contagem.tabelas} | ${m.contagem.macros} | ${m.contagem.playlists} | \`${m.status}\` |`),
     '',
-    '## 3. Fila de Materiais Descobertos a Processar (`REGISTRADO`)',
+    '## 3. Materiais com Intake Concluído (`EM_DIGESTAO`) — extração, digesto e candidatos',
     '',
-    '### 3.1 Publicações Individuais & Livros (`T20_valido`)',
+    '> Extração por página em `catalogo/materiais/<ID>/extracao.json.gz`, digesto em `digest.md` e candidatos em `mapa_pdf_artefatos.json` (`CANDIDATO_INTAKE`). Candidato **não** é artefato: a adaptação e a validação pertencem ao motor micro (`catalogo-runner`) e aos gates.',
+    '',
+    '| ID | Material | Série | Cobertura de extração | Candidatos | Auditoria Cega |',
+    '|---|---|---|---:|---:|---|',
+    ...digestaoPubs.map(linhaDigestao),
+    ...digestaoRevistas.map(linhaDigestao),
+    '',
+    '## 4. Fila de Materiais Descobertos a Processar (`REGISTRADO`)',
+    '',
+    '### 4.1 Publicações Individuais & Livros (`T20_valido`)',
     '| ID | Material | Hierarquia Prevista | Status |',
     '|---|---|---|---|',
     ...descobertasPubs.map(m => `| \`${m.id}\` | ${m.titulo} | ${m.hierarquia.join(' → ')} | \`${m.status}\` |`),
     '',
-    '### 3.2 Dragão Brasil & Revistas',
+    '### 4.2 Dragão Brasil & Revistas',
     '| ID | Material | Hierarquia Prevista | Status |',
     '|---|---|---|---|',
     ...descobertasRevistas
@@ -747,11 +912,11 @@ async function main() {
       : []),
     ''
   ];
-  fs.writeFileSync(path.join(CATALOGO_DIR, 'CATALOGO.md'), md.join('\n'));
+  escrever(path.join(CATALOGO_DIR, 'CATALOGO.md'), md.join('\n'));
 
   const auditLogPath = path.join(CATALOGO_DIR, 'auditoria.jsonl');
   if (!fs.existsSync(auditLogPath)) {
-    fs.writeFileSync(
+    escrever(
       auditLogPath,
       JSON.stringify({
         timestamp: now,
@@ -765,8 +930,25 @@ async function main() {
     );
   }
 
-  console.log('✅ Catálogo inicializado/reconciliado com sucesso:');
+  const prevComEra = Object.values(existingCatalogo.materiais || {}).filter(m => m && m.sistema_era).length;
+  const novoComEra = Object.values(materiaisObj).filter(m => m.sistema_era).length;
+  const erasPerdidas = Object.values(materiaisObj)
+    .filter(m => existingCatalogo.materiais?.[m.id]?.sistema_era && !m.sistema_era)
+    .map(m => m.id);
+
+  if (DRY_RUN) {
+    console.log('🔎 [--dry-run] nada foi escrito — catálogo reconciliado só em memória:');
+    console.log(`   arquivos que seriam gravados: ${[...new Set(arquivosNaoEscritos.map(p => path.relative(ROOT_DIR, p)))].join(', ') || '(nenhum)'}`);
+    console.log('   packs/ não foi aberto (abrir LevelDB grava LOG/MANIFEST dentro de packs/); legado herdado do catálogo anterior.');
+  } else {
+    console.log('✅ Catálogo inicializado/reconciliado com sucesso:');
+  }
   console.log(JSON.stringify(resumo, null, 2));
+  console.log(
+    `sistema_era — antes: ${prevComEra} | depois: ${novoComEra} | apagados pelo init: ${erasPerdidas.length}${
+      erasPerdidas.length ? ` (${erasPerdidas.slice(0, 10).join(', ')}${erasPerdidas.length > 10 ? ', …' : ''})` : ''
+    }`
+  );
 }
 
 if (require.main === module) {
@@ -776,4 +958,11 @@ if (require.main === module) {
   });
 }
 
-module.exports = { main, resolveTargetPack, EDITION_METADATA, SUBTYPE_LABELS };
+module.exports = {
+  main,
+  resolveTargetPack,
+  EDITION_METADATA,
+  PACK_PREFIX_ALIASES,
+  SUBTYPE_LABELS,
+  preservarCamposDesconhecidos
+};

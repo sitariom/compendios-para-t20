@@ -1,0 +1,2846 @@
+{
+ "gerado_em": "2026-12-07T08:16:09.105Z",
+ "aplicar": true,
+ "origem": "Ameacas_T20",
+ "edicoes": [
+  {
+   "edicao": 1,
+   "material": "RT20-001",
+   "name": "rt20-001-ameacas",
+   "label": "Ameaças & Perigos (RT20-001)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+   "atores": 5
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "name": "rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "atores": 9
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "name": "rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "atores": 8
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "name": "rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "atores": 7
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "name": "rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "atores": 9
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "name": "rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "atores": 15
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "name": "rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "atores": 9
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "name": "rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "atores": 11
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "name": "rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "atores": 7
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "name": "rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "atores": 14
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "name": "rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "atores": 13
+  },
+  {
+   "edicao": 12,
+   "material": "RT20-012",
+   "name": "rt20-012-ameacas",
+   "label": "Ameaças & Perigos (RT20-012)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+   "atores": 5
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "name": "rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "atores": 7
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "name": "rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "atores": 10
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "name": "rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "atores": 10
+  },
+  {
+   "edicao": 16,
+   "material": "RT20-016",
+   "name": "rt20-016-ameacas",
+   "label": "Ameaças & Perigos (RT20-016)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+   "atores": 6
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "name": "rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "atores": 10
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "name": "rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "atores": 11
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "name": "rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "atores": 9
+  },
+  {
+   "edicao": 20,
+   "material": "RT20-020",
+   "name": "rt20-020-ameacas",
+   "label": "Ameaças & Perigos (RT20-020)",
+   "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+   "atores": 4
+  }
+ ],
+ "sem_edicao": [
+  {
+   "_id": "6yTkndDhRz7037vn",
+   "nome": "Primus, centurião de outrora",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "LNsZfDoaTTqaRBLK",
+   "nome": "Filiononteratus",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "LVkSaQ18GALFwhYv",
+   "nome": "Coronel Durgalinn Trança-Castanha",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "bR50WKEGV9sU8rPA",
+   "nome": "Cassian",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "dBiGGdbyd0RQjc9z",
+   "nome": "Iniciado Ceifeiro",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "h4QAzk6oxuM99s1J",
+   "nome": "Xanthia",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "jidExBkM3lgK6Euj",
+   "nome": "Dame Michiko",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "kFOmZtvnQEurao9R",
+   "nome": "Dame Lírio",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "lc26HaBQcCeGxMwS",
+   "nome": "Dame Siena",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "n7DZtoh1dJoxzr9p",
+   "nome": "Sir Vornak",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "q5DtpeIRcFBHvmbV",
+   "nome": "Sir Mármore",
+   "motivo": "nome não aparece em página de ficha"
+  },
+  {
+   "_id": "rh1hflFplm6n5toq",
+   "nome": "Sir Kanne",
+   "motivo": "nome não aparece em página de ficha"
+  }
+ ],
+ "plano": [
+  {
+   "edicao": 1,
+   "material": "RT20-001",
+   "pack": "rt20-001-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+   "label": "Ameaças & Perigos (RT20-001)",
+   "_id": "7Y8L8bqJIYM3wf8K",
+   "nome": "Saqueador das Uivantes (Machadinhas)",
+   "pv": 4,
+   "pagina": 24,
+   "edicoes": [
+    1
+   ]
+  },
+  {
+   "edicao": 1,
+   "material": "RT20-001",
+   "pack": "rt20-001-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+   "label": "Ameaças & Perigos (RT20-001)",
+   "_id": "NS3wqSNdEJCYKJyf",
+   "nome": "Kallyagrai do Frio Inferior",
+   "pv": 36,
+   "pagina": 25,
+   "edicoes": [
+    1,
+    3
+   ]
+  },
+  {
+   "edicao": 1,
+   "material": "RT20-001",
+   "pack": "rt20-001-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+   "label": "Ameaças & Perigos (RT20-001)",
+   "_id": "QRyZXa7zJNIZnSxc",
+   "nome": "Saqueador das Uivantes (Escudo)",
+   "pv": 6,
+   "pagina": 24,
+   "edicoes": [
+    1
+   ]
+  },
+  {
+   "edicao": 1,
+   "material": "RT20-001",
+   "pack": "rt20-001-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+   "label": "Ameaças & Perigos (RT20-001)",
+   "_id": "U28jBFp9rCIA1TMe",
+   "nome": "Glop de Gelo",
+   "pv": 15,
+   "pagina": 24,
+   "edicoes": [
+    1
+   ]
+  },
+  {
+   "edicao": 1,
+   "material": "RT20-001",
+   "pack": "rt20-001-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-1/rt20-001-ameacas",
+   "label": "Ameaças & Perigos (RT20-001)",
+   "_id": "qLWk7UH2EdOeCb5D",
+   "nome": "Kallyagrai do Frio",
+   "pv": 36,
+   "pagina": 25,
+   "edicoes": [
+    1,
+    3
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "2zh8cUDsgvVsXsyn",
+   "nome": "Cultista de Kallyadranoch",
+   "pv": 6,
+   "pagina": 19,
+   "edicoes": [
+    2
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "3EIft5pLkUu3dgnw",
+   "nome": "Capanga",
+   "pv": 7,
+   "pagina": 18,
+   "edicoes": [
+    2
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "CkVwALJuZV784HAH",
+   "nome": "Cultista de Kallyadranoch",
+   "pv": 6,
+   "pagina": 19,
+   "edicoes": [
+    2
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "QZnshYDC4bPvDruH",
+   "nome": "Carcaju",
+   "pv": 26,
+   "pagina": 18,
+   "edicoes": [
+    2,
+    3
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "Taabn9QoN0rHSPkh",
+   "nome": "Lobo Branco",
+   "pv": 14,
+   "pagina": 19,
+   "edicoes": [
+    2
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "WPPdXUy1RW9oFB9J",
+   "nome": "Thalassa",
+   "pv": 200,
+   "pagina": 19,
+   "edicoes": [
+    2,
+    17
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "dYxFEqNfgEZNrOal",
+   "nome": "Thalassa",
+   "pv": 200,
+   "pagina": 19,
+   "edicoes": [
+    2,
+    17
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "g9kqo0sDxBdYXPhm",
+   "nome": "Carcaju",
+   "pv": 26,
+   "pagina": 18,
+   "edicoes": [
+    2,
+    3
+   ]
+  },
+  {
+   "edicao": 2,
+   "material": "RT20-002",
+   "pack": "rt20-002-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-2/rt20-002-ameacas",
+   "label": "Ameaças & Perigos (RT20-002)",
+   "_id": "ifG1keE0vKbFjxBV",
+   "nome": "Golem de Nor",
+   "pv": 35,
+   "pagina": 18,
+   "edicoes": [
+    2
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "3W1A27k3OXFo2STa",
+   "nome": "Kobold Corajoso",
+   "pv": 45,
+   "pagina": 19,
+   "edicoes": [
+    3,
+    7
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "Finf9oglaLU68Qqy",
+   "nome": "Kobold Patrulheiro",
+   "pv": 6,
+   "pagina": 19,
+   "edicoes": [
+    3,
+    7
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "HNEepHhasEAlyO9E",
+   "nome": "Hip Higgarin",
+   "pv": 140,
+   "pagina": 17,
+   "edicoes": [
+    3,
+    17
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "TN7FJ4wItGZFXis2",
+   "nome": "Cerise",
+   "pv": 60,
+   "pagina": 16,
+   "edicoes": [
+    3
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "WHtVfF4TgUDFmtdB",
+   "nome": "Hip Higgarin",
+   "pv": 140,
+   "pagina": 17,
+   "edicoes": [
+    3,
+    17
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "lXWUs1YC5oui5hMV",
+   "nome": "Kallyagrai do Frio Superior",
+   "pv": 100,
+   "pagina": 18,
+   "edicoes": [
+    3
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "yFJTrx0q49hfH9yz",
+   "nome": "Kobold Patrulheiro",
+   "pv": 6,
+   "pagina": 19,
+   "edicoes": [
+    3,
+    7
+   ]
+  },
+  {
+   "edicao": 3,
+   "material": "RT20-003",
+   "pack": "rt20-003-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-3/rt20-003-ameacas",
+   "label": "Ameaças & Perigos (RT20-003)",
+   "_id": "zzRpSWJrfadVQ8Qd",
+   "nome": "Kobold Corajoso",
+   "pv": 45,
+   "pagina": 19,
+   "edicoes": [
+    3,
+    7
+   ]
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "pack": "rt20-004-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "_id": "1xvtqAKYRjcmX80q",
+   "nome": "Serpe Branca",
+   "pv": 140,
+   "pagina": 16,
+   "edicoes": [
+    4
+   ]
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "pack": "rt20-004-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "_id": "8RU8k7QtxELNr0NG",
+   "nome": "Zumbi",
+   "pv": 20,
+   "pagina": 16,
+   "edicoes": [
+    4
+   ]
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "pack": "rt20-004-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "_id": "990n4x0HJt1EaRnO",
+   "nome": "Turba Zumbi",
+   "pv": 100,
+   "pagina": 16,
+   "edicoes": [
+    4
+   ]
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "pack": "rt20-004-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "_id": "Ju70rvXSiZmptCGq",
+   "nome": "Minotauro da Manada",
+   "pv": 16,
+   "pagina": 15,
+   "edicoes": [
+    4
+   ]
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "pack": "rt20-004-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "_id": "bsf0KhsFU9Taxd4p",
+   "nome": "Minotauro da Manada Adolescente",
+   "pv": 6,
+   "pagina": 15,
+   "edicoes": [
+    4
+   ]
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "pack": "rt20-004-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "_id": "ekruqLIiPNCFtcXG",
+   "nome": "Frisiano",
+   "pv": 25,
+   "pagina": 15,
+   "edicoes": [
+    4
+   ]
+  },
+  {
+   "edicao": 4,
+   "material": "RT20-004",
+   "pack": "rt20-004-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-4/rt20-004-ameacas",
+   "label": "Ameaças & Perigos (RT20-004)",
+   "_id": "jgXUDz8qjJYHTYtX",
+   "nome": "Borr",
+   "pv": 70,
+   "pagina": 14,
+   "edicoes": [
+    4
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "3tBgWEzO9G8BojKG",
+   "nome": "Dame Lia",
+   "pv": 244,
+   "pagina": 20,
+   "edicoes": [
+    5
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "HDHdQSzXQ98VVdTU",
+   "nome": "Ogra Escravizada",
+   "pv": 126,
+   "pagina": 20,
+   "edicoes": [
+    5
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "OERHZ75JVrGwhYg1",
+   "nome": "Arcano de Guerra Adepto",
+   "pv": 82,
+   "pagina": 16,
+   "edicoes": [
+    5
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "RGErGt5t1cZ3GfXh",
+   "nome": "Soldado Purista",
+   "pv": 20,
+   "pagina": 21,
+   "edicoes": [
+    5,
+    6
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "TUanFH4JhrvdZohC",
+   "nome": "Recruta Purista",
+   "pv": 10,
+   "pagina": 21,
+   "edicoes": [
+    5
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "YRis341SCO8ojTyS",
+   "nome": "Soldado Purista",
+   "pv": 20,
+   "pagina": 21,
+   "edicoes": [
+    5,
+    6
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "n535KhyyXbEKRSdb",
+   "nome": "Bando de Mineiros Bêbados",
+   "pv": 70,
+   "pagina": 17,
+   "edicoes": [
+    5
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "pkt8xGMx8NPZKJfN",
+   "nome": "Corcel de Comando",
+   "pv": 82,
+   "pagina": 16,
+   "edicoes": [
+    5
+   ]
+  },
+  {
+   "edicao": 5,
+   "material": "RT20-005",
+   "pack": "rt20-005-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-5/rt20-005-ameacas",
+   "label": "Ameaças & Perigos (RT20-005)",
+   "_id": "qrzPQ1w4SzT4f1vJ",
+   "nome": "Sargento-Mor Purista",
+   "pv": 105,
+   "pagina": 21,
+   "edicoes": [
+    5
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "4ZHhym26khxE9Piv",
+   "nome": "Cavaleiro Iniciante",
+   "pv": 100,
+   "pagina": 19,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "5heGzdI5yJ7T07F9",
+   "nome": "Sir Aegoron",
+   "pv": 650,
+   "pagina": 19,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "8n4KE3MCFMLfRtuL",
+   "nome": "Serpe Jovem",
+   "pv": 120,
+   "pagina": 24,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "E0FBOsxhVwYQwHYt",
+   "nome": "Hanalendariana",
+   "pv": 1000,
+   "pagina": 22,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "JkwfrmIQn9NSx5Wy",
+   "nome": "Cavaleiro Iniciante",
+   "pv": 100,
+   "pagina": 19,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "Sq0VN5g6hVbq2jD1",
+   "nome": "Hanalendariana",
+   "pv": 1000,
+   "pagina": 22,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "YBhU0MWwNwsMnMz0",
+   "nome": "Dame Lia",
+   "pv": 240,
+   "pagina": 20,
+   "edicoes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "bMJaAbndibgBw7Nt",
+   "nome": "Dame Lia",
+   "pv": 240,
+   "pagina": 20,
+   "edicoes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "e2nDiy25oAvipQv2",
+   "nome": "Serpe Jovem",
+   "pv": 120,
+   "pagina": 24,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "fjOZT4LGrn1MOjtA",
+   "nome": "Dennis Stramm",
+   "pv": 280,
+   "pagina": 21,
+   "edicoes": [
+    6
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "qell3ra0YwlmBzjF",
+   "nome": "Sir Aegoron",
+   "pv": 650,
+   "pagina": 19,
+   "edicoes": [
+    6,
+    7
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "rPA3BTWWDyvqtBBg",
+   "nome": "Sir Jann Marlinor",
+   "pv": 240,
+   "pagina": 23,
+   "edicoes": [
+    6
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "rny78Lf7tMAZjyEU",
+   "nome": "Dame Lia",
+   "pv": 240,
+   "pagina": 20,
+   "edicoes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "z5BoxM9rqGAdlK5j",
+   "nome": "Dame Lia",
+   "pv": 240,
+   "pagina": 20,
+   "edicoes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "edicao": 6,
+   "material": "RT20-006",
+   "pack": "rt20-006-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-6/rt20-006-ameacas",
+   "label": "Ameaças & Perigos (RT20-006)",
+   "_id": "zwaQH7ZxUdEagZyn",
+   "nome": "Dame Lia",
+   "pv": 240,
+   "pagina": 20,
+   "edicoes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "0j3PfGta6ftnW9Mt",
+   "nome": "Kallyagrai do Veneno Superior",
+   "pv": 220,
+   "pagina": 24,
+   "edicoes": [
+    7,
+    11
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "60BSMXgRo7wv09AX",
+   "nome": "Serpe",
+   "pv": 200,
+   "pagina": 25,
+   "edicoes": [
+    7,
+    8
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "7QnL4nIC3JDtsvAd",
+   "nome": "Kallyagrai do Veneno Superior",
+   "pv": 220,
+   "pagina": 24,
+   "edicoes": [
+    7,
+    11
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "Ve1jJ7QPyxdIng2a",
+   "nome": "Kallyagrai do Veneno Inferior",
+   "pv": 35,
+   "pagina": 24,
+   "edicoes": [
+    7
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "i3Tx17ZNxbMnCPM9",
+   "nome": "Kallyagrai do Veneno Superior",
+   "pv": 220,
+   "pagina": 24,
+   "edicoes": [
+    7,
+    11
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "rgLqBNPZSjXtGxW0",
+   "nome": "Patrulha Kobold",
+   "pv": 30,
+   "pagina": 25,
+   "edicoes": [
+    7
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "try2whm8RVhWfWgL",
+   "nome": "Serpe",
+   "pv": 200,
+   "pagina": 25,
+   "edicoes": [
+    7,
+    8
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "ucM3J33d2FdHUJhL",
+   "nome": "Elemental do Veneno Pequeno",
+   "pv": 49,
+   "pagina": 22,
+   "edicoes": [
+    7
+   ]
+  },
+  {
+   "edicao": 7,
+   "material": "RT20-007",
+   "pack": "rt20-007-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-7/rt20-007-ameacas",
+   "label": "Ameaças & Perigos (RT20-007)",
+   "_id": "z1tHZjRZc1eUKwly",
+   "nome": "Uriel D'ohr Vousharr",
+   "pv": 250,
+   "pagina": 25,
+   "edicoes": [
+    7
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "52PiFx1spefw4hZk",
+   "nome": "Capitão Tabalinn",
+   "pv": 360,
+   "pagina": 25,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "9WiS3b86QchXBDu2",
+   "nome": "Alvolis",
+   "pv": 145,
+   "pagina": 23,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "O1amuWhTmr7UwlhO",
+   "nome": "Ária / Aranzirius",
+   "pv": 320,
+   "pagina": 24,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "ZDwEWioLkbUowAYC",
+   "nome": "Acácia",
+   "pv": 205,
+   "pagina": 22,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "bv4TIekhdbk0J8l0",
+   "nome": "Homem-Piranha",
+   "pv": 68,
+   "pagina": 27,
+   "edicoes": [
+    8
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "dNv7fHSkqgp9bqLS",
+   "nome": "Acácia",
+   "pv": 205,
+   "pagina": 22,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "mXU18CuOJzxtolgs",
+   "nome": "Ária / Aranzirius",
+   "pv": 320,
+   "pagina": 24,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "pZWBa5hLcjomNlCo",
+   "nome": "Capitão Tabalinn",
+   "pv": 360,
+   "pagina": 25,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "s1ZKSEQQQCHcYCbm",
+   "nome": "Alvolis",
+   "pv": 145,
+   "pagina": 23,
+   "edicoes": [
+    8,
+    9
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "udAtohzzWeLOvfQS",
+   "nome": "Veskaranda",
+   "pv": 250,
+   "pagina": 28,
+   "edicoes": [
+    8
+   ]
+  },
+  {
+   "edicao": 8,
+   "material": "RT20-008",
+   "pack": "rt20-008-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-8/rt20-008-ameacas",
+   "label": "Ameaças & Perigos (RT20-008)",
+   "_id": "xFOCi1b86fwY0DHR",
+   "nome": "Bárbaro Púrpura",
+   "pv": 21,
+   "pagina": 24,
+   "edicoes": [
+    8
+   ]
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "pack": "rt20-009-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "_id": "2dvaUM4ng8FLnSfp",
+   "nome": "Trina",
+   "pv": 195,
+   "pagina": 28,
+   "edicoes": [
+    9
+   ]
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "pack": "rt20-009-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "_id": "E67HZfEx78M69R0F",
+   "nome": "Sacerdote de Hyninn",
+   "pv": 49,
+   "pagina": 24,
+   "edicoes": [
+    9
+   ]
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "pack": "rt20-009-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "_id": "JI4P1Mxn3UZxOFjq",
+   "nome": "Gatuno Mestre",
+   "pv": 68,
+   "pagina": 24,
+   "edicoes": [
+    9
+   ]
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "pack": "rt20-009-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "_id": "jS5TZm1xSHDgSaqj",
+   "nome": "Zakkrad",
+   "pv": 285,
+   "pagina": 29,
+   "edicoes": [
+    9
+   ]
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "pack": "rt20-009-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "_id": "qXFzGWwJ2gWWPT4x",
+   "nome": "Moggo Navalha",
+   "pv": 200,
+   "pagina": 27,
+   "edicoes": [
+    9
+   ]
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "pack": "rt20-009-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "_id": "yFp2bRycmfhwHx5o",
+   "nome": "Jagunço",
+   "pv": 21,
+   "pagina": 24,
+   "edicoes": [
+    9
+   ]
+  },
+  {
+   "edicao": 9,
+   "material": "RT20-009",
+   "pack": "rt20-009-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-9/rt20-009-ameacas",
+   "label": "Ameaças & Perigos (RT20-009)",
+   "_id": "zgzxRjgdJBGYGOh3",
+   "nome": "Amarthanaradan",
+   "pv": 24,
+   "pagina": 23,
+   "edicoes": [
+    9
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "0MybNkrbpWAGlG7d",
+   "nome": "Kallyagrai do Fogo Superior",
+   "pv": 280,
+   "pagina": 23,
+   "edicoes": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "AlFdoFGF5VKRksSW",
+   "nome": "Sorriso",
+   "pv": 28,
+   "pagina": 25,
+   "edicoes": [
+    10
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "FIsclMW7HGvtGNKJ",
+   "nome": "Clérigo de Kally",
+   "pv": 224,
+   "pagina": 20,
+   "edicoes": [
+    10,
+    12
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "IXocZDszIO0R9njt",
+   "nome": "Kann’drazu",
+   "pv": 500,
+   "pagina": 24,
+   "edicoes": [
+    10
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "JcsrfOymc6eCiPh6",
+   "nome": "Clériga de Kallyadranoch",
+   "pv": 224,
+   "pagina": 20,
+   "edicoes": [
+    10,
+    11
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "PzRHphs8RfjRO95q",
+   "nome": "Mari Labareda",
+   "pv": 360,
+   "pagina": 24,
+   "edicoes": [
+    10,
+    11,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "ZJ7HrKzNxL0MbxPP",
+   "nome": "Mari Labareda",
+   "pv": 360,
+   "pagina": 24,
+   "edicoes": [
+    10,
+    11,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "be2E6wwAUdpfBjgM",
+   "nome": "Kallyagrai do Fogo Inferior",
+   "pv": 105,
+   "pagina": 22,
+   "edicoes": [
+    10,
+    11
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "bzRaHk7GxhE7DtR3",
+   "nome": "Duplo Cultista",
+   "pv": 280,
+   "pagina": 22,
+   "edicoes": [
+    10
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "dhqE3VxYNXtZKPkd",
+   "nome": "Mari Labareda",
+   "pv": 360,
+   "pagina": 24,
+   "edicoes": [
+    10,
+    11,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "eW6sfkLc7gwBkurs",
+   "nome": "Dracomante",
+   "pv": 112,
+   "pagina": 22,
+   "edicoes": [
+    10
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "f4u858AqUWR9WYN5",
+   "nome": "Mari Labareda",
+   "pv": 360,
+   "pagina": 24,
+   "edicoes": [
+    10,
+    11,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "h7oJ1sPb1zAU4fj1",
+   "nome": "Kallyagrai do Fogo Superior",
+   "pv": 280,
+   "pagina": 23,
+   "edicoes": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "edicao": 10,
+   "material": "RT20-010",
+   "pack": "rt20-010-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
+   "label": "Ameaças & Perigos (RT20-010)",
+   "_id": "w23P3Zd89R3IOAdo",
+   "nome": "Mari Labareda",
+   "pv": 360,
+   "pagina": 24,
+   "edicoes": [
+    10,
+    11,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "0oQzDFeiEh5fMQpY",
+   "nome": "Trishantyr",
+   "pv": 365,
+   "pagina": 27,
+   "edicoes": [
+    11
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "3iihWA3IdAPkD0pY",
+   "nome": "Rebelde da Bruma",
+   "pv": 25,
+   "pagina": 22,
+   "edicoes": [
+    11
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "A1TPF2wxQrRLin5V",
+   "nome": "Ginete de Serpe",
+   "pv": 72,
+   "pagina": 21,
+   "edicoes": [
+    11
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "CNK8pNvL6ZtRy7tW",
+   "nome": "Khirollandra",
+   "pv": 330,
+   "pagina": 24,
+   "edicoes": [
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "JYayHqf9oBPTPMMh",
+   "nome": "Kallyanach Ceifador",
+   "pv": 340,
+   "pagina": 23,
+   "edicoes": [
+    11
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "LtUKG6PXSish2S1X",
+   "nome": "Revoada de Serpes",
+   "pv": 1000,
+   "pagina": 21,
+   "edicoes": [
+    11
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "Lw211GiChnLkotAL",
+   "nome": "Khirollandra",
+   "pv": 330,
+   "pagina": 24,
+   "edicoes": [
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "NJmOjV4C3qWRX6bI",
+   "nome": "Stridnix",
+   "pv": 330,
+   "pagina": 24,
+   "edicoes": [
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "OhaNcyharmDfP5DI",
+   "nome": "Stridnix",
+   "pv": 330,
+   "pagina": 24,
+   "edicoes": [
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "XZWSatpi2V1rWFwG",
+   "nome": "Stridnix",
+   "pv": 330,
+   "pagina": 24,
+   "edicoes": [
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "dz8r8aIqjGt8bWCi",
+   "nome": "Bando de Rebeldes",
+   "pv": 60,
+   "pagina": 22,
+   "edicoes": [
+    11
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "qbGB3O4rAu049Qhg",
+   "nome": "Stridnix",
+   "pv": 330,
+   "pagina": 24,
+   "edicoes": [
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "edicao": 11,
+   "material": "RT20-011",
+   "pack": "rt20-011-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
+   "label": "Ameaças & Perigos (RT20-011)",
+   "_id": "uBOtitWaQKjXVdWz",
+   "nome": "Khirollandra",
+   "pv": 330,
+   "pagina": 24,
+   "edicoes": [
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "edicao": 12,
+   "material": "RT20-012",
+   "pack": "rt20-012-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+   "label": "Ameaças & Perigos (RT20-012)",
+   "_id": "L5fZZS6nrfa4pF91",
+   "nome": "Açucena de Kallyadranoch",
+   "pv": 607,
+   "pagina": 17,
+   "edicoes": [
+    12
+   ]
+  },
+  {
+   "edicao": 12,
+   "material": "RT20-012",
+   "pack": "rt20-012-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+   "label": "Ameaças & Perigos (RT20-012)",
+   "_id": "MYRUcjBEyjiOvXU1",
+   "nome": "Açucena",
+   "pv": 147,
+   "pagina": 16,
+   "edicoes": [
+    12
+   ]
+  },
+  {
+   "edicao": 12,
+   "material": "RT20-012",
+   "pack": "rt20-012-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+   "label": "Ameaças & Perigos (RT20-012)",
+   "_id": "NJRc7ViGjlYK2JFF",
+   "nome": "Violeta",
+   "pv": 286,
+   "pagina": 20,
+   "edicoes": [
+    12
+   ]
+  },
+  {
+   "edicao": 12,
+   "material": "RT20-012",
+   "pack": "rt20-012-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+   "label": "Ameaças & Perigos (RT20-012)",
+   "_id": "PreH1e23BU4np07c",
+   "nome": "Kallyagrai do Ácido Superior",
+   "pv": 170,
+   "pagina": 18,
+   "edicoes": [
+    12
+   ]
+  },
+  {
+   "edicao": 12,
+   "material": "RT20-012",
+   "pack": "rt20-012-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
+   "label": "Ameaças & Perigos (RT20-012)",
+   "_id": "TfawfvEiwgyyhtk3",
+   "nome": "Opala",
+   "pv": 143,
+   "pagina": 20,
+   "edicoes": [
+    12
+   ]
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "pack": "rt20-013-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "_id": "ChaCyeTcpYGnei5O",
+   "nome": "Kallyagrai da Luz",
+   "pv": 170,
+   "pagina": 19,
+   "edicoes": [
+    13
+   ]
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "pack": "rt20-013-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "_id": "JC02Taa0crhtJ0YT",
+   "nome": "Mojo'sarindi",
+   "pv": 650,
+   "pagina": 21,
+   "edicoes": [
+    13,
+    15
+   ]
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "pack": "rt20-013-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "_id": "LmW94mLFp5HZlDyl",
+   "nome": "Golem de Bronze",
+   "pv": 350,
+   "pagina": 19,
+   "edicoes": [
+    13
+   ]
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "pack": "rt20-013-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "_id": "Onv1wb9uWAs6PECr",
+   "nome": "Kallyagrai das Trevas",
+   "pv": 48,
+   "pagina": 19,
+   "edicoes": [
+    13
+   ]
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "pack": "rt20-013-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "_id": "QNV2pkyb1Kye65Rh",
+   "nome": "Alzeras",
+   "pv": 385,
+   "pagina": 18,
+   "edicoes": [
+    13
+   ]
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "pack": "rt20-013-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "_id": "b2cEek2HBTs3kPQa",
+   "nome": "Xendarezzi",
+   "pv": 385,
+   "pagina": 23,
+   "edicoes": [
+    13
+   ]
+  },
+  {
+   "edicao": 13,
+   "material": "RT20-013",
+   "pack": "rt20-013-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
+   "label": "Ameaças & Perigos (RT20-013)",
+   "_id": "hCYXTdUJdMwAI4yR",
+   "nome": "Mojo'sarindi",
+   "pv": 650,
+   "pagina": 21,
+   "edicoes": [
+    13,
+    15
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "BhXQLqpi1jhrmfMK",
+   "nome": "Sir Daran Jamak",
+   "pv": 700,
+   "pagina": 22,
+   "edicoes": [
+    14,
+    15
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "C7tq9ePAwb6QMdYX",
+   "nome": "Sir Daran Jamak",
+   "pv": 700,
+   "pagina": 22,
+   "edicoes": [
+    14,
+    15
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "KSlmG6iSx7QQ0fzc",
+   "nome": "Capanga de Elite",
+   "pv": 72,
+   "pagina": 16,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "S8gEJpkbKKrsfQpC",
+   "nome": "Serpe de Fogo",
+   "pv": 280,
+   "pagina": 21,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "TvefafVQ1DI448pD",
+   "nome": "Amazona de Pedra",
+   "pv": 100,
+   "pagina": 24,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "bMdg224IoZTK0AJh",
+   "nome": "Lorde Zayrrenn",
+   "pv": 650,
+   "pagina": 19,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "cGmcN8XrCvA1Zw7w",
+   "nome": "Khaltass",
+   "pv": 250,
+   "pagina": 19,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "gFttokjWqlaa2Bhz",
+   "nome": "Hassaram / Kazirim",
+   "pv": 650,
+   "pagina": 17,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "kyf3XhWuORPMeesF",
+   "nome": "Lorde Seyrus",
+   "pv": 455,
+   "pagina": 19,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 14,
+   "material": "RT20-014",
+   "pack": "rt20-014-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
+   "label": "Ameaças & Perigos (RT20-014)",
+   "_id": "wfKbUhc21mE433DG",
+   "nome": "Teluris",
+   "pv": 455,
+   "pagina": 24,
+   "edicoes": [
+    14
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "1Nr8CHO1BGeJVHI0",
+   "nome": "Golem de Kallyagrai",
+   "pv": 750,
+   "pagina": 21,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "ABaCndKZCWoGUrrf",
+   "nome": "Ullgrivizztan",
+   "pv": 800,
+   "pagina": 21,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "BqHMQUPn4C1lu0Iu",
+   "nome": "Kallyagrai da Eletricidade",
+   "pv": 48,
+   "pagina": 22,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "avplmGlntj9mrsE9",
+   "nome": "Açucena Arcanista",
+   "pv": 495,
+   "pagina": 18,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "eTGC2O2hRhKfItes",
+   "nome": "Mari Lanceira",
+   "pv": 650,
+   "pagina": 23,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "gCaOLswcgGUDHzGg",
+   "nome": "Alastor Vert",
+   "pv": 500,
+   "pagina": 19,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "gTLwUKFdd2TX0Zdw",
+   "nome": "Mari Lanceira",
+   "pv": 650,
+   "pagina": 23,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "niM6zSHriyLXbimK",
+   "nome": "Akennaris",
+   "pv": 455,
+   "pagina": 19,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "yLzIpx5c9wT933ln",
+   "nome": "Necrodraco Galvanizado",
+   "pv": 125,
+   "pagina": 21,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 15,
+   "material": "RT20-015",
+   "pack": "rt20-015-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
+   "label": "Ameaças & Perigos (RT20-015)",
+   "_id": "z4CfDHS4QL9HJq7r",
+   "nome": "Dragão Bicéfalo",
+   "pv": 650,
+   "pagina": 20,
+   "edicoes": [
+    15
+   ]
+  },
+  {
+   "edicao": 16,
+   "material": "RT20-016",
+   "pack": "rt20-016-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+   "label": "Ameaças & Perigos (RT20-016)",
+   "_id": "4oND4FWNFDSbs214",
+   "nome": "Sckhar, Dragão-Rei do Fogo",
+   "pv": 4000,
+   "pagina": 22,
+   "edicoes": [
+    16,
+    20
+   ]
+  },
+  {
+   "edicao": 16,
+   "material": "RT20-016",
+   "pack": "rt20-016-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+   "label": "Ameaças & Perigos (RT20-016)",
+   "_id": "Lf8MSXdA71fHtacY",
+   "nome": "Zannis",
+   "pv": 525,
+   "pagina": 25,
+   "edicoes": [
+    16
+   ]
+  },
+  {
+   "edicao": 16,
+   "material": "RT20-016",
+   "pack": "rt20-016-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+   "label": "Ameaças & Perigos (RT20-016)",
+   "_id": "QslL2hDY5Lt1GYwU",
+   "nome": "Bando de Mestres Assassinos",
+   "pv": 490,
+   "pagina": 25,
+   "edicoes": [
+    16
+   ]
+  },
+  {
+   "edicao": 16,
+   "material": "RT20-016",
+   "pack": "rt20-016-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+   "label": "Ameaças & Perigos (RT20-016)",
+   "_id": "ZPTsy5z2wbyXwNZ3",
+   "nome": "Vorgorr",
+   "pv": 800,
+   "pagina": 24,
+   "edicoes": [
+    16
+   ]
+  },
+  {
+   "edicao": 16,
+   "material": "RT20-016",
+   "pack": "rt20-016-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+   "label": "Ameaças & Perigos (RT20-016)",
+   "_id": "ihXGvUxS0aOKSgqZ",
+   "nome": "Mestre Assassino",
+   "pv": 152,
+   "pagina": 25,
+   "edicoes": [
+    16
+   ]
+  },
+  {
+   "edicao": 16,
+   "material": "RT20-016",
+   "pack": "rt20-016-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
+   "label": "Ameaças & Perigos (RT20-016)",
+   "_id": "xrwjQT9oGWmxvrWu",
+   "nome": "Sckhar, Dragão-Rei do Fogo",
+   "pv": 4000,
+   "pagina": 22,
+   "edicoes": [
+    16,
+    20
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "5igT9eDqgahwIGeO",
+   "nome": "Simulacro de Edauros",
+   "pv": 1020,
+   "pagina": 22,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "8HptxiQv3zKzqXYG",
+   "nome": "Verme do Gelo Larva",
+   "pv": 400,
+   "pagina": 28,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "CRcybiymSx3zy5US",
+   "nome": "Manada de Minotauros",
+   "pv": 132,
+   "pagina": 24,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "P4TOhQxQcnorymJl",
+   "nome": "Dracomante Superior",
+   "pv": 500,
+   "pagina": 18,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "PbnbEYGrGP7v36Jn",
+   "nome": "Lyuba",
+   "pv": 715,
+   "pagina": 24,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "TVxk4L0HWGDbWXvM",
+   "nome": "Vitrúvio",
+   "pv": 550,
+   "pagina": 26,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "b8CM7VWNtEsNfvT3",
+   "nome": "Tannara",
+   "pv": 590,
+   "pagina": 27,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "l2cYICdQbWQm1qEs",
+   "nome": "Pelotão de Gigantes do Gelo",
+   "pv": 1040,
+   "pagina": 23,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "lphCaJApl8keTR3w",
+   "nome": "Dragão Venerável do Gelo",
+   "pv": 820,
+   "pagina": 19,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 17,
+   "material": "RT20-017",
+   "pack": "rt20-017-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
+   "label": "Ameaças & Perigos (RT20-017)",
+   "_id": "qHZ7y08NYLeYJqRd",
+   "nome": "Alto Clérigo de Kallyadranoch",
+   "pv": 455,
+   "pagina": 18,
+   "edicoes": [
+    17
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "45Hxzle0glPoXra8",
+   "nome": "Lauss",
+   "pv": 720,
+   "pagina": 24,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "8E33hHJRQgkfucRd",
+   "nome": "Benthos",
+   "pv": 3200,
+   "pagina": 19,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "9ycDWMQqlFQOiXAo",
+   "nome": "Cavaleiro de Kallyadranoch",
+   "pv": 250,
+   "pagina": 21,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "I6p6dRpRAOoaKfnZ",
+   "nome": "Dragão Venerável da Ruína",
+   "pv": 760,
+   "pagina": 21,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "JWYS8J9dMIX3zStJ",
+   "nome": "Soldado Superior",
+   "pv": 1080,
+   "pagina": 25,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "VSWP6dtoxPd36n6S",
+   "nome": "Hydora, Dragão-Rei das Nuvens",
+   "pv": 3000,
+   "pagina": 23,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "cHbUJnRmRTZLafn3",
+   "nome": "Colosso Supremo",
+   "pv": 675,
+   "pagina": 24,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "fOGWMEXooATNT2W1",
+   "nome": "Cardume de Mega-selakos",
+   "pv": 630,
+   "pagina": 25,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "maxBHrsj7ftX2gFn",
+   "nome": "Cavaleiro de Kallyadranoch",
+   "pv": 250,
+   "pagina": 21,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "p3VApjQnPplJ6lpO",
+   "nome": "Horda de Kallyagrai da Eletricidade",
+   "pv": 120,
+   "pagina": 22,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 18,
+   "material": "RT20-018",
+   "pack": "rt20-018-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
+   "label": "Ameaças & Perigos (RT20-018)",
+   "_id": "vGd6p8wGssN1DZ6U",
+   "nome": "Dragão Venerável dos Recifes",
+   "pv": 790,
+   "pagina": 21,
+   "edicoes": [
+    18
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "Fzg5aEzzQOfZ6dbs",
+   "nome": "Horda de Lacedons",
+   "pv": 140,
+   "pagina": 19,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "LF9BSA3GE3RsX3ti",
+   "nome": "Verme do Pântano",
+   "pv": 64,
+   "pagina": 23,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "MzaQDViSQFtccV2H",
+   "nome": "Zadbblein",
+   "pv": 2200,
+   "pagina": 24,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "gTo5yptUJ12HVTNJ",
+   "nome": "Saragi Dokuzawa",
+   "pv": 715,
+   "pagina": 22,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "jiToBq1tNPbssmVX",
+   "nome": "Razza'kham",
+   "pv": 1010,
+   "pagina": 21,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "jk8zbFu08Zc5BxRv",
+   "nome": "Mzzileyn, Dragão-Rei das Trevas",
+   "pv": 1950,
+   "pagina": 20,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "lkhH7gdHj0Jap8JM",
+   "nome": "Horda de Kallyagrai das Trevas",
+   "pv": 140,
+   "pagina": 19,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "uYszq64t3erILKEr",
+   "nome": "Bando de Vermes do Pântano",
+   "pv": 160,
+   "pagina": 23,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 19,
+   "material": "RT20-019",
+   "pack": "rt20-019-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
+   "label": "Ameaças & Perigos (RT20-019)",
+   "_id": "zkx243XCfPjlZj7X",
+   "nome": "Koivus",
+   "pv": 530,
+   "pagina": 18,
+   "edicoes": [
+    19
+   ]
+  },
+  {
+   "edicao": 20,
+   "material": "RT20-020",
+   "pack": "rt20-020-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+   "label": "Ameaças & Perigos (RT20-020)",
+   "_id": "WMzLKlqZTzkZXiEe",
+   "nome": "Edauros",
+   "pv": 1200,
+   "pagina": 27,
+   "edicoes": [
+    20
+   ]
+  },
+  {
+   "edicao": 20,
+   "material": "RT20-020",
+   "pack": "rt20-020-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+   "label": "Ameaças & Perigos (RT20-020)",
+   "_id": "ithehvYS7Mq0zYYV",
+   "nome": "Beluhga, a Dragoa-Rainha do Gelo",
+   "pv": 2400,
+   "pagina": 23,
+   "edicoes": [
+    20
+   ]
+  },
+  {
+   "edicao": 20,
+   "material": "RT20-020",
+   "pack": "rt20-020-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+   "label": "Ameaças & Perigos (RT20-020)",
+   "_id": "rr2b1P6Pn8emwI4T",
+   "nome": "Beluhga, a Voz de Kallyadranoch",
+   "pv": 4000,
+   "pagina": 24,
+   "edicoes": [
+    20
+   ]
+  },
+  {
+   "edicao": 20,
+   "material": "RT20-020",
+   "pack": "rt20-020-ameacas",
+   "pack_path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
+   "label": "Ameaças & Perigos (RT20-020)",
+   "_id": "x1onTK7j0yxwcJLp",
+   "nome": "Beluhga, a Dragoa-Rainha do Gelo e da Luz",
+   "pv": 4000,
+   "pagina": 25,
+   "edicoes": [
+    20
+   ]
+  }
+ ]
+}

@@ -1,127 +1,14 @@
 {
   "material_id": "RT20-002",
-  "cobertura_pdf": "100% (9/9)",
-  "gerado_em": "2026-12-10T21:13:59.944Z",
+  "cobertura_pdf": "100% (12/12)",
+  "gerado_em": "2026-12-08T01:54:33.262Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-002:dd02Act000000001",
-      "nome": "carcaju",
+      "artefato_id": "actor:rt20-002:2zh8cUDsgvVsXsyn",
+      "nome": "Cultista de Kallyadranoch",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.dd02Act000000001",
-      "pack_destino_hierarquico": "rt20-002-ameacas",
-      "paginas_pdf": [
-        2,
-        8,
-        9,
-        18,
-        20
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-002:dd02Act000000002",
-      "nome": "capanga",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.dd02Act000000002",
-      "pack_destino_hierarquico": "rt20-002-ameacas",
-      "paginas_pdf": [
-        2,
-        9,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-002:dd02Act000000003",
-      "nome": "golem de nor",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.dd02Act000000003",
-      "pack_destino_hierarquico": "rt20-002-ameacas",
-      "paginas_pdf": [
-        2,
-        9,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-002:dd02Act000000004",
-      "nome": "thalassa",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.dd02Act000000004",
-      "pack_destino_hierarquico": "rt20-002-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        10,
-        11,
-        12,
-        13,
-        14,
-        18,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-002:dd02Act000000005",
-      "nome": "lobo branco",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.dd02Act000000005",
-      "pack_destino_hierarquico": "rt20-002-ameacas",
-      "paginas_pdf": [
-        2,
-        14,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-002:dd02Act000000006",
-      "nome": "cultista de kallyadranoch",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.dd02Act000000006",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.2zh8cUDsgvVsXsyn",
       "pack_destino_hierarquico": "rt20-002-ameacas",
       "paginas_pdf": [
         2,
@@ -141,14 +28,244 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-002:dd02Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 2",
+      "artefato_id": "actor:rt20-002:3EIft5pLkUu3dgnw",
+      "nome": "Capanga",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.3EIft5pLkUu3dgnw",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        9,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-002:CkVwALJuZV784HAH",
+      "nome": "Cultista de Kallyadranoch",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.CkVwALJuZV784HAH",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        9,
+        11,
+        15,
+        16,
+        17,
+        19,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-002:QZnshYDC4bPvDruH",
+      "nome": "Carcaju",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.QZnshYDC4bPvDruH",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        8,
+        9,
+        18,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-002:Taabn9QoN0rHSPkh",
+      "nome": "Lobo Branco",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.Taabn9QoN0rHSPkh",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        14,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-002:WPPdXUy1RW9oFB9J",
+      "nome": "Thalassa",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.WPPdXUy1RW9oFB9J",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-002:dYxFEqNfgEZNrOal",
+      "nome": "Thalassa",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.dYxFEqNfgEZNrOal",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-002:g9kqo0sDxBdYXPhm",
+      "nome": "Carcaju",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.g9kqo0sDxBdYXPhm",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        8,
+        9,
+        18,
+        20
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-002:ifG1keE0vKbFjxBV",
+      "nome": "Golem de Nor",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-ameacas.Actor.ifG1keE0vKbFjxBV",
+      "pack_destino_hierarquico": "rt20-002-ameacas",
+      "paginas_pdf": [
+        2,
+        9,
+        18
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-002:3ITRDXucDLn9L5vy",
+      "nome": "CÉU NUBLADO — Duelo de Dragões — Edição 2, p. 3–12",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-diarios.JournalEntry.dd02Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-diarios.JournalEntry.3ITRDXucDLn9L5vy",
+      "pack_destino_hierarquico": "rt20-002-diarios",
+      "paginas_pdf": [
+        2,
+        5
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-002:kjdnPILbvTKTdEpQ",
+      "nome": "A VILA SEM VIDA — Duelo de Dragões — Edição 2, p. 13–22",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-diarios.JournalEntry.kjdnPILbvTKTdEpQ",
+      "pack_destino_hierarquico": "rt20-002-diarios",
+      "paginas_pdf": [
+        2,
+        15
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-002:q2RWIqcHxYy8eOj8",
+      "nome": "Duelo de Dragões — Edição 2 — p. 23",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-diarios.JournalEntry.q2RWIqcHxYy8eOj8",
       "pack_destino_hierarquico": "rt20-002-diarios",
       "paginas_pdf": [
         3,
@@ -165,55 +282,7 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "macro:rt20-002:dd02Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 2",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-macros.Macro.dd02Mac000000001",
-      "pack_destino_hierarquico": "rt20-002-macros",
-      "paginas_pdf": [
-        3,
-        4,
-        6,
-        9,
-        12,
-        16
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-002:dd02Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 2)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-002-tabelas.RollTable.dd02Tbl000000001",
-      "pack_destino_hierarquico": "rt20-002-tabelas",
-      "paginas_pdf": [
-        3,
-        4,
-        6,
-        9,
-        12,
-        16
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

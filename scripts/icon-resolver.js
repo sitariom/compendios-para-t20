@@ -187,12 +187,26 @@ function isVerifiedIconPath(img) {
   return false;
 }
 
+/**
+ * Candidato só conta se for verificável. O mapa de remediação aponta para caminhos do sistema que
+ * nem sempre existem na instalação do dono (os `.webp` de `poderes/classes/*` não estão no índice
+ * local): trocar um caminho quebrado por outro quebrado só esconde o defeito do `audit`.
+ */
+function _candidatoVerificado(caminho) {
+  return caminho && isVerifiedIconPath(caminho) ? caminho : null;
+}
+
 function repairBrokenIconPath(img, { name = '', type = 'poder' } = {}) {
   if (!img) return resolveIcon({ name, type });
-  if (BROKEN_ICON_REMEDIATION_MAP[img]) return BROKEN_ICON_REMEDIATION_MAP[img];
+  if (BROKEN_ICON_REMEDIATION_MAP[img]) {
+    const alvo = _candidatoVerificado(BROKEN_ICON_REMEDIATION_MAP[img]);
+    if (alvo) return alvo;
+    return resolveIcon({ name, type });
+  }
   if (img.startsWith('systems/tormenta20/') && VALID_SYSTEM_ICONS.size > 0 && !VALID_SYSTEM_ICONS.has(img)) {
     const base = img.split('/').pop();
-    if (VALID_SYSTEM_BY_BASENAME.has(base)) return VALID_SYSTEM_BY_BASENAME.get(base);
+    const porNome = VALID_SYSTEM_BY_BASENAME.has(base) ? _candidatoVerificado(VALID_SYSTEM_BY_BASENAME.get(base)) : null;
+    if (porNome) return porNome;
     return resolveIcon({ name, type });
   }
   if (img.startsWith('modules/compendios-para-t20/')) {

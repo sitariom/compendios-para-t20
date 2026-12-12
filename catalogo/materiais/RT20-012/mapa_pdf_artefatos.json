@@ -1,48 +1,14 @@
 {
   "material_id": "RT20-012",
-  "cobertura_pdf": "100% (11/11)",
-  "gerado_em": "2026-12-10T21:15:04.195Z",
+  "cobertura_pdf": "100% (8/8)",
+  "gerado_em": "2026-12-08T01:35:05.599Z",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-012:dd12Act000000001",
-      "nome": "açucena de allihanna",
+      "artefato_id": "actor:rt20-012:L5fZZS6nrfa4pF91",
+      "nome": "Açucena de Kallyadranoch",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000001",
-      "pack_destino_hierarquico": "rt20-012-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        5,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        19,
-        20
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-012:dd12Act000000002",
-      "nome": "Açucena de kallyadranoch",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000002",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.L5fZZS6nrfa4pF91",
       "pack_destino_hierarquico": "rt20-012-ameacas",
       "paginas_pdf": [
         2,
@@ -68,19 +34,26 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-012:dd12Act000000003",
-      "nome": "cavaleiro de kally",
+      "artefato_id": "actor:rt20-012:MYRUcjBEyjiOvXU1",
+      "nome": "Açucena",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000003",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.MYRUcjBEyjiOvXU1",
       "pack_destino_hierarquico": "rt20-012-ameacas",
       "paginas_pdf": [
         2,
+        4,
+        9,
+        10,
+        11,
+        12,
+        13,
         14,
         15,
+        16,
         17
       ],
       "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
@@ -90,96 +63,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-012:dd12Act000000004",
-      "nome": "Clérigo de Kally",
+      "artefato_id": "actor:rt20-012:NJRc7ViGjlYK2JFF",
+      "nome": "Violeta",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000004",
-      "pack_destino_hierarquico": "rt20-012-ameacas",
-      "paginas_pdf": [
-        2,
-        13,
-        14,
-        16,
-        17,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-012:dd12Act000000005",
-      "nome": "Kallyagrai do ácido superior",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000005",
-      "pack_destino_hierarquico": "rt20-012-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        7,
-        8,
-        9,
-        11,
-        13,
-        14,
-        15,
-        18,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-012:dd12Act000000006",
-      "nome": "Kallyagrai do fogo superior",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000006",
-      "pack_destino_hierarquico": "rt20-012-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        7,
-        8,
-        9,
-        11,
-        13,
-        14,
-        15,
-        18,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "actor:rt20-012:dd12Act000000007",
-      "nome": "violeta",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000007",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.NJRc7ViGjlYK2JFF",
       "pack_destino_hierarquico": "rt20-012-ameacas",
       "paginas_pdf": [
         2,
@@ -204,14 +95,43 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-012:dd12Act000000008",
-      "nome": "opala",
+      "artefato_id": "actor:rt20-012:PreH1e23BU4np07c",
+      "nome": "Kallyagrai do Ácido Superior",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.dd12Act000000008",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.PreH1e23BU4np07c",
+      "pack_destino_hierarquico": "rt20-012-ameacas",
+      "paginas_pdf": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        11,
+        13,
+        14,
+        15,
+        18,
+        19
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-012:TfawfvEiwgyyhtk3",
+      "nome": "Opala",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-ameacas.Actor.TfawfvEiwgyyhtk3",
       "pack_destino_hierarquico": "rt20-012-ameacas",
       "paginas_pdf": [
         2,
@@ -229,14 +149,14 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "journalentry:rt20-012:dd12Jrn000000001",
-      "nome": "Duelo de Dragões — Edição 12",
+      "artefato_id": "journalentry:rt20-012:gZfyrxW34emsM6TD",
+      "nome": "Duelo de Dragões — Edição 12 — p. 23",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.dd12Jrn000000001",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.gZfyrxW34emsM6TD",
       "pack_destino_hierarquico": "rt20-012-diarios",
       "paginas_pdf": [
         3,
@@ -256,42 +176,34 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:rt20-012:dd12Mac000000001",
-      "nome": "Rastreador: Duelo de Dragões — Edição 12",
-      "tipo": "Macro",
-      "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-macros.Macro.dd12Mac000000001",
-      "pack_destino_hierarquico": "rt20-012-macros",
-      "paginas_pdf": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        10,
-        13,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "VALIDADO"
-    },
-    {
-      "artefato_id": "rolltable:rt20-012:dd12Tbl000000001",
-      "nome": "Duelo de Dragões — Encontros (Edição 12)",
-      "tipo": "RollTable",
+      "artefato_id": "journalentry:rt20-012:hNNokANVzCRBA3o2",
+      "nome": "ND 12 — Duelo de Dragões — Edição 12, p. 13–22",
+      "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-tabelas.RollTable.dd12Tbl000000001",
-      "pack_destino_hierarquico": "rt20-012-tabelas",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.hNNokANVzCRBA3o2",
+      "pack_destino_hierarquico": "rt20-012-diarios",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
+      "campos_mapeados": [
+        "_id",
+        "name",
+        "type",
+        "system"
+      ],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-012:wzJ8KiEMaSIdpdFW",
+      "nome": "Duelo de Dragões — Edição 12 — p. 3–12",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-012-diarios.JournalEntry.wzJ8KiEMaSIdpdFW",
+      "pack_destino_hierarquico": "rt20-012-diarios",
       "paginas_pdf": [
         3,
         4,
@@ -310,7 +222,7 @@
         "type",
         "system"
       ],
-      "status": "VALIDADO"
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

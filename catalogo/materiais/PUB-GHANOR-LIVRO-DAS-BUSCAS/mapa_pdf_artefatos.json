@@ -1,0 +1,2876 @@
+{
+  "material_id": "PUB-GHANOR-LIVRO-DAS-BUSCAS",
+  "cobertura_extracao": "94% (93/99)",
+  "gerado_em": "2026-12-01T16:25:35.365Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:agesandro",
+      "nome": "AGESANDRO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:flutuante",
+      "nome": "FLUTUANTE",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:maloquio,-o-ciclope",
+      "nome": "MALÓQUIO, O CICLOPE",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:dunn",
+      "nome": "dUnn",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:de-utteria,-a",
+      "nome": "DE UTTERIA, A",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:e-acrobacia-cd-20-para-escapar);-reflexo",
+      "nome": "e Acrobacia CD 20 para escapar); Reflexos CD 20",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:(subjugando-ou-furtando-os-bandidos),-po",
+      "nome": "(subjugando ou furtando os bandidos), podem rolar",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        65
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bandoleiro",
+      "nome": "BANDOLEIRO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bradwarden",
+      "nome": "BRADWARDEN",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        70
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:capitao-torquil",
+      "nome": "CAPITÃO TORQUIL",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:cavaleiro-jovem",
+      "nome": "CAVALEIRO JOVEM",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        72
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:mercenario",
+      "nome": "MERCENÁRIO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:trevor-firexian",
+      "nome": "TREVOR FIREXIAN",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        74
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-fera-de-gedevan",
+      "nome": "A FERA DE GEDEVAN",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        75
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:encontram-um-bau-esquecido,-contendo-tes",
+      "nome": "encontram um baú esquecido, contendo tesouro de",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        80
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:dores-podem-rolar-duas-vezes-na-tabela-d",
+      "nome": "dores podem rolar duas vezes na tabela de tesouros,",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ajudante-de-coveiro",
+      "nome": "AJUDANTE DE COVEIRO",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        94
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ossos-de-sammelen",
+      "nome": "OSSOS DE SAMMELEN",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:gargula-mutante",
+      "nome": "GÁRGULA MUTANTE",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        5,
+        7,
+        44,
+        48,
+        61,
+        65,
+        69,
+        72,
+        74,
+        77,
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        5,
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        7,
+        33,
+        75
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:metamorfose",
+      "nome": "Metamorfose",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        7,
+        33,
+        75
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        8,
+        49,
+        64
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        8,
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:terremoto",
+      "nome": "Terremoto",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        8,
+        16,
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:refugio",
+      "nome": "Refúgio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        9,
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        9,
+        23,
+        58,
+        64,
+        70,
+        80,
+        88,
+        92
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        10,
+        16,
+        42,
+        54,
+        60,
+        61,
+        83,
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        11,
+        19,
+        38,
+        99
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:abencoar-alimentos",
+      "nome": "Abençoar Alimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        11,
+        19,
+        91
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        13,
+        42,
+        43,
+        44,
+        54,
+        59,
+        63,
+        64,
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:tranca-arcana",
+      "nome": "Tranca Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        35,
+        36,
+        37,
+        39,
+        53,
+        60,
+        72
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:transmutar-objetos",
+      "nome": "Transmutar Objetos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:profanar",
+      "nome": "Profanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        52,
+        55,
+        67
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:visao-mistica",
+      "nome": "Visão Mística",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:queda-suave",
+      "nome": "Queda Suave",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:primor-atletico",
+      "nome": "Primor Atlético",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        19
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:compreensao",
+      "nome": "Compreensão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        19
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:alarme",
+      "nome": "Alarme",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:tranquilidade",
+      "nome": "Tranquilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:miragem",
+      "nome": "Miragem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        29,
+        30,
+        33,
+        74,
+        96,
+        98
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        31,
+        52,
+        70,
+        74,
+        80,
+        87,
+        91,
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:explosao-de-chamas",
+      "nome": "Explosão de Chamas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:raio-do-enfraquecimento",
+      "nome": "Raio do Enfraquecimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        43,
+        80
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        44,
+        49,
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:consagrar",
+      "nome": "Consagrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        49,
+        91
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:voz-divina",
+      "nome": "Voz Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:area-escorregadia",
+      "nome": "Área Escorregadia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:amedrontar",
+      "nome": "Amedrontar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        54,
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:enxame-de-pestes",
+      "nome": "Enxame de Pestes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        66
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:despedacar",
+      "nome": "Despedaçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        66
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:possessao",
+      "nome": "Possessão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:caminhos-da-natureza",
+      "nome": "Caminhos da Natureza",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:adaga-mental",
+      "nome": "Adaga Mental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        74
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:cranio-voador",
+      "nome": "Crânio Voador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:toque-vampirico",
+      "nome": "Toque Vampírico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-um",
+      "nome": "AVENTURA UM",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:por-um-punhado-de-prata",
+      "nome": "POR UM PUNHADO DE PRATA",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:em-pele-de-lobo",
+      "nome": "EM PELE DE LOBO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-dois",
+      "nome": "AVENTURA DOIS",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        52
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ossos-de-sammelen",
+      "nome": "OSSOS DE SAMMELEN",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-tres",
+      "nome": "AVENTURA TRÊS",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:cdu-794:681.31",
+      "nome": "CDU 794:681.31",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:creditos",
+      "nome": "CRÉDITOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sumario-e-introducao",
+      "nome": "SUMÁRIO E INTRODUÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-1:",
+      "nome": "aventUra 1:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-1:-jornada-a-santa-sicaria-.......",
+      "nome": "Parte 1: Jornada a Santa Sicária ....................................7",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-2:-os-cinco-trabalhos-............",
+      "nome": "Parte 2: Os Cinco Trabalhos .....................................12",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3:-o-maligno-.....................",
+      "nome": "Parte 3: O Maligno ....................................................21",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-2:-em-pele-de-lobo-............",
+      "nome": "aventUra 2: em pele de loBo ............ 38",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-1:-o-mal-no-coracao-dos-homens-...",
+      "nome": "Parte 1: O Mal no Coração dos Homens ..................42",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-2:-estrada-para-a-danacao-........",
+      "nome": "Parte 2: Estrada para a Danação .................................49",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3:-o-clamor-das-trevas-...........",
+      "nome": "Parte 3: O Clamor das Trevas ...................................60",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-3:-ossos-de-sammelen-........-7",
+      "nome": "aventUra 3: ossos de sammelen ........ 74",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-1:-interceptacao-.................",
+      "nome": "Parte 1: Interceptação .................................................76",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-2:-pela-estrada-afora-............",
+      "nome": "Parte 2: Pela Estrada Afora .........................................81",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3:-confrontando-o-alem-...........",
+      "nome": "Parte 3: Confrontando o Além ..................................84",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:apendice:-npcs-&-criaturas-.............",
+      "nome": "Apêndice: NPCs & Criaturas .....................................92",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-1",
+      "nome": "AVENTURA 1",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:da-aventura",
+      "nome": "DA AVENTURA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:introducao",
+      "nome": "INTRODUÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-um",
+      "nome": "AVENTURA UM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:por-um-punhado-de-prata",
+      "nome": "POR UM PUNHADO DE PRATA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:esta-luz-que-te-ilumina",
+      "nome": "ESTA LUZ QUE TE ILUMINA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:oucam,-oucam!",
+      "nome": "OUÇAM, OUÇAM!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-1:-jornada-a-santa-sicaria",
+      "nome": "Parte 1: Jornada a Santa Sicária",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:voce-acredita",
+      "nome": "VOCÊ ACREDITA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        10
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:em-santa-crysnia?",
+      "nome": "EM SANTA CRYSNIA?",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        10
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:doencas-infectas",
+      "nome": "DOENÇAS INFECTAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:acho-que-o",
+      "nome": "ACHO QUE O",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:barco-vai-afundar!",
+      "nome": "BARCO VAI AFUNDAR!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:nao-alego-inocencia",
+      "nome": "NÃO ALEGO INOCÊNCIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bebida-nao-faltara",
+      "nome": "BEBIDA NÃO FALTARÁ",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        13
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:nos-por-nos",
+      "nome": "NÓS POR NÓS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte.",
+      "nome": "parte.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-2:-os-cinco-trabalhos",
+      "nome": "Parte 2: Os Cinco Trabalhos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:os-cinco-trabalhos",
+      "nome": "OS CINCO TRABALHOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:boas-vindas",
+      "nome": "BOAS-VINDAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ao-cemiterio",
+      "nome": "AO CEMITÉRIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-da-recompensa:-1.000-pp,-para-sere",
+      "nome": "parte da recompensa: 1.000 PP, para serem divididos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:caverna-de-monstro",
+      "nome": "CAVERNA DE MONSTRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:duble-de-bandido",
+      "nome": "DUBLÊ DE BANDIDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:engrenagem-da-dor",
+      "nome": "ENGRENAGEM DA DOR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3,-cena-1).",
+      "nome": "Parte 3, Cena 1).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sangue-no-calice",
+      "nome": "SANGUE NO CÁLICE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3:-o-maligno",
+      "nome": "Parte 3: O Maligno",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        23
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:vejam-me",
+      "nome": "VEJAM-ME",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        23
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:enlouquecer!",
+      "nome": "ENLOUQUECER!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        23
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sons-na-ravina",
+      "nome": "SONS NA RAVINA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        23
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:levantem-se",
+      "nome": "LEVANTEM-SE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura).-eles-tambem-podem-ser-“conven",
+      "nome": "aventura). Eles também podem ser “convencidos” com",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:garganta-cortada",
+      "nome": "GARGANTA CORTADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:emboscada",
+      "nome": "EMBOSCADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        25
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:final-alternativo",
+      "nome": "FINAL ALTERNATIVO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:santa-sicaria",
+      "nome": "SANTA SICÁRIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-“meiuca”",
+      "nome": "A “MEIUCA”",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:barracas-dos-brejeiro",
+      "nome": "BARRACAS DOS BREJEIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:casa-da-ceifa",
+      "nome": "CASA DA CEIFA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:estatua-de-ymfrit",
+      "nome": "ESTÁTUA DE YMFRIT",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        29
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:morada-dos",
+      "nome": "MORADA DOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        29
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:irmaos-vacaria",
+      "nome": "IRMÃOS VACARIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        29
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sobrado-das-redes",
+      "nome": "SOBRADO DAS REDES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        29
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:praca-da-beata",
+      "nome": "PRAÇA DA BEATA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-catedral-caida",
+      "nome": "A CATEDRAL CAÍDA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bardo-lacustre",
+      "nome": "BARDO LACUSTRE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-ilha-de-santa-sicaria",
+      "nome": "A ILHA DE SANTA SICÁRIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:como-dominio",
+      "nome": "COMO DOMÍNIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:criaturas",
+      "nome": "CRIATURAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:agesandro",
+      "nome": "AGESANDRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:capitao-vananghar",
+      "nome": "CAPITÃO VANANGHAR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ceifadora-de-arroz",
+      "nome": "CEIFADORA DE ARROZ",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:didrik-e-heronspide",
+      "nome": "DIDRIK E HERONSPÍDE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:esqueletinhos",
+      "nome": "ESQUELETINHOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:flutuante",
+      "nome": "FLUTUANTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:goblin-pantaneiro",
+      "nome": "GOBLIN PANTANEIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:grundriss",
+      "nome": "GRUNDRISS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:vaccaria-nd-1",
+      "nome": "VACCARIA ND 1",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:maloquio,-o-ciclope",
+      "nome": "MALÓQUIO, O CICLOPE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:pirata-de-rio",
+      "nome": "PIRATA DE RIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:maligno,-o",
+      "nome": "MALIGNO, O",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:primeira-lanca,-a",
+      "nome": "PRIMEIRA LANÇA, A",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sir-zendgraff",
+      "nome": "SIR ZENDGRAFF",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:terrivel-besta",
+      "nome": "TERRÍVEL BESTA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:de-utteria,-a",
+      "nome": "DE UTTERIA, A",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:velha-viuva",
+      "nome": "VELHA VIÚVA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:vovo-weiserbold",
+      "nome": "VOVÓ WEISERBOLD",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:(cd-16).",
+      "nome": "(CD 16).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:zumbi-de-remador",
+      "nome": "ZUMBI DE REMADOR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:2.-sir-zendgraff",
+      "nome": "2. SIR ZENDGRAFF",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:3.-a-dama-do-acude",
+      "nome": "3. A DAMA DO AÇUDE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:encontros",
+      "nome": "ENCONTROS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aleatorios",
+      "nome": "ALEATÓRIOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:1.-estamos-sendo",
+      "nome": "1. ESTAMOS SENDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:observados!",
+      "nome": "OBSERVADOS!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:o-grupo...",
+      "nome": "O GRUPO...",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:encontro",
+      "nome": "ENCONTRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:4.-a-teia-da-viuva",
+      "nome": "4. A TEIA DA VIÚVA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:6.-a-terrivel",
+      "nome": "6. A TERRÍVEL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:besta-de-utteria",
+      "nome": "BESTA DE UTTERIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:7.-primeira-lanca",
+      "nome": "7. PRIMEIRA LANÇA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:8.-agesandro",
+      "nome": "8. AGESANDRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:9.-jiboia",
+      "nome": "9. JIBÓIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:10.-fyrphax",
+      "nome": "10. FYRPHAX",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:memorias-do-fim-de-mundo",
+      "nome": "MEMÓRIAS DO FIM DE MUNDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        39
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-2",
+      "nome": "AVENTURA 2",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-dois",
+      "nome": "AVENTURA DOIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        42
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:em-pele-de-lobo",
+      "nome": "EM PELE DE LOBO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ambiente:",
+      "nome": "AMBIENTE:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:vale-da-neblina",
+      "nome": "VALE DA NEBLINA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-do-ano-desce-uma-nevoa-gelada-que-",
+      "nome": "parte do ano desce uma névoa gelada que nomeia",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sede-de-sangue",
+      "nome": "SEDE DE SANGUE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-1:-o-mal-no-coracao-dos-homens",
+      "nome": "Parte 1: O Mal No Coração dos Homens",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:responsabilidade",
+      "nome": "RESPONSABILIDADE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        46
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:mascaras-e-monstros",
+      "nome": "MÁSCARAS E MONSTROS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        48
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-da-adolescencia-enfurnado-na-bibli",
+      "nome": "parte da adolescência enfurnado na biblioteca de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        48
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:inimigos-entre-nos",
+      "nome": "INIMIGOS ENTRE NÓS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura,-caso-voce-sinta-que-os-persona",
+      "nome": "aventura, caso você sinta que os personagens precisam,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-2:-estrada-para-a-danacao",
+      "nome": "Parte 2: Estrada para a Danação",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-cacada",
+      "nome": "A CAÇADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:selvagem",
+      "nome": "SELVAGEM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura,-os-aventureiros-vao-conversar-",
+      "nome": "aventura, os aventureiros vão conversar com muitos",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-fera-ataca",
+      "nome": "A FERA ATACA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:1-2.-local-de-ataque",
+      "nome": "1-2. LOCAL DE ATAQUE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        52
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:3-4.-garotos-perdidos",
+      "nome": "3-4. GAROTOS PERDIDOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        52
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:5-6.-armadilha-de-caca",
+      "nome": "5-6. ARMADILHA DE CAÇA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:7.-malditas-aranhas",
+      "nome": "7. MALDITAS ARANHAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:8.-diabo-da-guarda",
+      "nome": "8. DIABO DA GUARDA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:9.-necrofagos",
+      "nome": "9. NECRÓFAGOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:10.-tia-margret",
+      "nome": "10. TIA MARGRET",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:o-destino-de-sir-fandral",
+      "nome": "O DESTINO DE SIR FANDRAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        55
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ocal-da-morte",
+      "nome": "OCAL DA MORTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        55
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:gritos-silenciosos",
+      "nome": "GRITOS SILENCIOSOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:acoes-autoritarias",
+      "nome": "AÇÕES AUTORITÁRIAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        59
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:fe-em-monstros",
+      "nome": "FÉ EM MONSTROS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        60
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:despertar-do-demonio",
+      "nome": "DESPERTAR DO DEMÔNIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        60
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:serpentes",
+      "nome": "SERPENTES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:da-destruicao",
+      "nome": "DA DESTRUIÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3:-o-clamor-das-trevas",
+      "nome": "Parte 3: O Clamor das Trevas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3-comeca.",
+      "nome": "Parte 3 começa.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-ultima-cacada",
+      "nome": "A ÚLTIMA CAÇADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:falha-no-teste-estendido:",
+      "nome": "FALHA NO TESTE ESTENDIDO:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        64
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bandoleiros-de-danna",
+      "nome": "BANDOLEIROS DE DANNA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        64
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:o-comeco-do-fim",
+      "nome": "O COMEÇO DO FIM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        64
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:no-inferno",
+      "nome": "NO INFERNO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        65
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:morte-em-familia",
+      "nome": "MORTE EM FAMÍLIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        66
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:confrontando-o-barao",
+      "nome": "CONFRONTANDO O BARÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        67
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:gedevan-&",
+      "nome": "GEDEVAN &",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:os-arredores",
+      "nome": "OS ARREDORES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:castelo-e-aldeia-de-hereot",
+      "nome": "CASTELO E ALDEIA DE HEREOT",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:floresta-de-gedevan",
+      "nome": "FLORESTA DE GEDEVAN",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:montanhas-da-neblina",
+      "nome": "MONTANHAS DA NEBLINA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bandoleiro",
+      "nome": "BANDOLEIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:baronesa-tessa",
+      "nome": "BARONESA TESSA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:barao-rugen",
+      "nome": "BARÃO RUGEN",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bradwarden",
+      "nome": "BRADWARDEN",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        70
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:capitao-torquil",
+      "nome": "CAPITÃO TORQUIL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:carnical",
+      "nome": "CARNIÇAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:cavaleiro-jovem",
+      "nome": "CAVALEIRO JOVEM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        72
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:mercenario",
+      "nome": "MERCENÁRIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:presciente,-o",
+      "nome": "PRESCIENTE, O",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:trevor-firexian",
+      "nome": "TREVOR FIREXIAN",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        74
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:turba-furiosa",
+      "nome": "TURBA FURIOSA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        74
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:(cd-20).",
+      "nome": "(CD 20).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        74
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-fera-de-gedevan",
+      "nome": "A FERA DE GEDEVAN",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        75
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-para-interceptar-a-proxima-carga.-",
+      "nome": "parte para interceptar a próxima carga. No ponto de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        77
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:aventura-tres",
+      "nome": "AVENTURA TRÊS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        78
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:peleja-nas-ruinas",
+      "nome": "PELEJA NAS RUÍNAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        78
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-1:-interceptacao",
+      "nome": "Parte 1: Interceptação",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        78
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ossos-de-sammelen",
+      "nome": "OSSOS DE SAMMELEN",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:explorando-as-ruinas",
+      "nome": "EXPLORANDO AS RUÍNAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:conhecendo-graal",
+      "nome": "CONHECENDO GRAAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        80
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:os-mortos-falam",
+      "nome": "OS MORTOS FALAM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:adeus,-graal",
+      "nome": "ADEUS, GRAAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:o-meio-da-jornada",
+      "nome": "O MEIO DA JORNADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:inicio-da-jornada",
+      "nome": "INÍCIO DA JORNADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-2:-pela-estrada-afora",
+      "nome": "Parte 2: Pela Estrada Afora",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:o-jardim-celestial",
+      "nome": "O JARDIM CELESTIAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:quase-la",
+      "nome": "QUASE LÁ",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-da-correnteza-e,-quando-ele-sai,-u",
+      "nome": "parte da correnteza e, quando ele sai, uma enxurrada",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        85
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:conhecendo-jazaleste",
+      "nome": "CONHECENDO JAZALESTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:parte-3:-confrontando-o-alem",
+      "nome": "Parte 3: Confrontando o Além",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:cemiterio,-1º-circulo",
+      "nome": "CEMITÉRIO, 1º CÍRCULO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        87
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:traco-de-personalidade",
+      "nome": "TRAÇO DE PERSONALIDADE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        87
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:traco-fisico",
+      "nome": "TRAÇO FÍSICO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        87
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:cemiterio,-2°-circulo",
+      "nome": "CEMITÉRIO, 2° CÍRCULO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        88
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:cemiterio,-3°-circulo",
+      "nome": "CEMITÉRIO, 3° CÍRCULO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        88
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:tunel-de-acesso",
+      "nome": "TÚNEL DE ACESSO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        90
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:a-cozinha",
+      "nome": "A COZINHA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        90
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:mutacoes-beneficas",
+      "nome": "MUTAÇÕES BENÉFICAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        91
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:mutacoes-prejudiciais",
+      "nome": "MUTAÇÕES PREJUDICIAIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        91
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:andares-superiores",
+      "nome": "ANDARES SUPERIORES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        92
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:o-laboratorio",
+      "nome": "O LABORATÓRIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        92
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:apendice:-npcs-&-criaturas",
+      "nome": "Apêndice: NPCs & Criaturas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        94
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:ajudante-de-coveiro",
+      "nome": "AJUDANTE DE COVEIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        94
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:arqueiro-elfico",
+      "nome": "ARQUEIRO ÉLFICO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        94
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:bando-de-corvos",
+      "nome": "BANDO DE CORVOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        94
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:contrabandista",
+      "nome": "CONTRABANDISTA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        94
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:chefe-contrabandista-nd-4",
+      "nome": "CHEFE CONTRABANDISTA ND 4",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:coveiro-zelador",
+      "nome": "COVEIRO ZELADOR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:demonio-de-sombras",
+      "nome": "DEMÔNIO DE SOMBRAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:esqueleto-bafejante",
+      "nome": "ESQUELETO BAFEJANTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:faustus,",
+      "nome": "FAUSTUS,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:coveiro-renegado",
+      "nome": "COVEIRO RENEGADO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:gargula-mutante",
+      "nome": "GÁRGULA MUTANTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:gigante-bandido",
+      "nome": "GIGANTE BANDIDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:sementes-de-aventuras",
+      "nome": "SEMENTES DE AVENTURAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        97
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:os-lordes-&",
+      "nome": "OS LORDES &",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        97
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:o-labirinto-da-lei",
+      "nome": "O LABIRINTO DA LEI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        97
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:tudo-por-um-cordeiro",
+      "nome": "TUDO POR UM CORDEIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        98
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-GHANOR-LIVRO-DAS-BUSCAS:insonia-maldita",
+      "nome": "INSÔNIA MALDITA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        98
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

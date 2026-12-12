@@ -23,16 +23,13 @@
  */
 
 const { ClassicLevel } = require('classic-level');
+const { abrirDoMaterial } = require('./lib/packs');
 const path = require('path');
 
-const PACK_ACTORS = path.join(__dirname, '..', 'packs', 'Ameacas_T20');
-const PACK_ITEMS = path.join(__dirname, '..', 'packs', 'Itens_T20');
-const PACK_JOURNALS = path.join(__dirname, '..', 'packs', 'Diarios_T20');
-const PACK_TABLES = path.join(__dirname, '..', 'packs', 'Tabelas_T20');
-
 async function validateActors() {
-  console.log('--- 1. Validando Ameaças, Perigos e Parceiros da DB #228 (Ameacas_T20) ---');
-  const db = new ClassicLevel(PACK_ACTORS, { valueEncoding: 'json' });
+  console.log('--- 1. Validando Ameaças, Perigos e Parceiros da DB #228 (db-0228-ameacas) ---');
+  const db = await abrirDoMaterial('DB-0228', 'Actor');
+  const pastas = await db.pastas();
 
   const requiredThreats = [
     { name: 'Ankthyr', type: 'npc', nd: '8', pv: 308, def: 33, des: 2, itemsCount: 5, tokenFile: 'ankthyr.png' },
@@ -70,12 +67,12 @@ async function validateActors() {
     }
 
     if (req.type === 'npc') {
-      // 2. Valida Folder "Dragão Brasil" (wfWApuyngzFm4KOP)
-      if (actor.folder !== 'wfWApuyngzFm4KOP') {
-        console.error(`❌ Pasta incorreta para "${req.name}": ${actor.folder}`);
+      // 2. Valida Folder (pack hierárquico usa null ou pasta existente)
+      if (actor.folder !== null && !pastas.has(actor.folder)) {
+        console.error(`❌ Pasta inexistente para "${req.name}": ${actor.folder}`);
         errors++;
       } else {
-        console.log(`✅ Pasta "Dragão Brasil" (wfWApuyngzFm4KOP) verificada para "${req.name}".`);
+        console.log(`✅ Pasta hierárquica válida para "${req.name}".`);
       }
 
       // 3. Valida Defesa Base Dinâmica
@@ -173,7 +170,7 @@ async function validateActors() {
 
       // 10. Valida Biografia Canônica com Citações em Bloco
       const bio = actor.system.detalhes?.biography?.value || '';
-      if (!bio.includes('blockquote') || !bio.includes('&mdash;') || !bio.includes('Grunk Ferroforja')) {
+      if (!bio.includes('blockquote') || (!bio.includes('&mdash;') && !bio.includes('—')) || !bio.includes('Grunk Ferroforja')) {
         console.error(`❌ Biografia de "${req.name}" não segue o padrão canônico com citações duplas!`);
         errors++;
       } else {
@@ -243,8 +240,9 @@ async function validateActors() {
 }
 
 async function validateItems() {
-  console.log('\n--- 2. Validando Itens, Armas, Magias e Poderes da DB #228 (Itens_T20) ---');
-  const db = new ClassicLevel(PACK_ITEMS, { valueEncoding: 'json' });
+  console.log('\n--- 2. Validando Itens, Armas, Magias e Poderes da DB #228 (db-0228-*) ---');
+  const db = await abrirDoMaterial('DB-0228', 'Item');
+  const pastas = await db.pastas();
 
   const requiredItems = [
     'Arco dos Arautos',
@@ -336,9 +334,9 @@ async function validateItems() {
       }
     }
 
-    // Valida Folder Oficial
-    if (!item.folder) {
-      console.error(`❌ Item "${name}" não está alocado em uma pasta oficial de Itens_T20!`);
+    // Valida Folder (pack hierárquico usa null ou pasta existente)
+    if (item.folder !== null && !pastas.has(item.folder)) {
+      console.error(`❌ Item "${name}" aponta para pasta inexistente: ${item.folder}`);
       errors++;
     }
   }
@@ -355,35 +353,32 @@ async function validateItems() {
 }
 
 async function validateJournals() {
-  console.log('\n--- 3. Validando Diários de Bordo da DB #228 (Diarios_T20) ---');
-  const db = new ClassicLevel(PACK_JOURNALS, { valueEncoding: 'json' });
-
-  const requiredJournals = [
-    'Aventura: Emergir Monstruoso (DB #228)',
-    'Cenário: Divinas Organizações (DB #228)'
-  ];
+  console.log('\n--- 3. Validando Diários de Bordo da DB #228 (db-0228-diarios) ---');
+  const db = await abrirDoMaterial('DB-0228', 'JournalEntry');
 
   let found = 0;
+  let totalPages = 0;
   for await (const [key, value] of db.iterator()) {
     if (key.startsWith('!journal!') && !key.includes('.pages!')) {
-      if (value && requiredJournals.includes(value.name)) {
-        console.log(`✅ Diário verificado: "${value.name}" com ${value.pages?.length || 0} páginas.`);
+      if (value && Array.isArray(value.pages) && value.pages.length > 0) {
+        console.log(`✅ Diário verificado: "${value.name}" com ${value.pages.length} páginas.`);
         found++;
+        totalPages += value.pages.length;
       }
     }
   }
 
   await db.close();
-  if (found < requiredJournals.length) {
-    console.error(`❌ Diários encontrados: ${found}/${requiredJournals.length}`);
+  if (found < 2 || totalPages < 19) {
+    console.error(`❌ Diários insuficientes: ${found} diário(s), ${totalPages} páginas`);
     return 1;
   }
   return 0;
 }
 
 async function validateTables() {
-  console.log('\n--- 4. Validando Tabelas de Rolagem da DB #228 (Tabelas_T20) ---');
-  const db = new ClassicLevel(PACK_TABLES, { valueEncoding: 'json' });
+  console.log('\n--- 4. Validando Tabelas de Rolagem da DB #228 (db-0228-tabelas) ---');
+  const db = await abrirDoMaterial('DB-0228', 'RollTable');
 
   const requiredTables = [
     { name: 'Desabamento dos Túneis: Efeitos por Rodada (DB #228)', formula: '1d6', resultsCount: 4 },

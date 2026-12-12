@@ -1,0 +1,1096 @@
+{
+  "material_id": "LEGADO-DUELO-DE-DRAGOES",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.7.18",
+    "confirmedDialog": false,
+    "versionAfter": "2.7.19",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.19",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "REPROVADO",
+  "executado_em": "2026-12-07T07:29:47.882Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [
+    {
+      "text": "Error: Failed data preparation for Compendium.compendios-para-t20.Ameacas_T20.Actor.0MybNkrbpWAGlG7d. Cannot read properties of undefined (reading 'value')\n    at Hooks.onError (https://lipesrpg.com.br/scripts/foundry.mjs:23854:24)\n    at ActorT20._safePrepareData (https://lipesrpg.com.br/scripts/foundry.mjs:32568:17)\n    at ActorT20._initialize (https://lipesrpg.com.br/scripts/foundry.mjs:32398:12)\n    at new DataModel (https://lipesrpg.com.br/scripts/foundry.mjs:11420:10)\n    at new ClientDocumentMixin (https://lipesrpg.com.br/scripts/foundry.mjs:32362:7)\n    at new Actor (https://lipesrpg.com.br/scripts/foundry.mjs:41217:15)\n    at new ActorT20 (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7627:1)\n    at ActorT20.fromSource (https://lipesrpg.com.br/scripts/foundry.mjs:11894:12)\n    at https://lipesrpg.com.br/scripts/foundry.mjs:58557:54\n    at Array.map (<anonymous>)",
+      "location": "https://lipesrpg.com.br/scripts/foundry.mjs"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/claw.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "text": "You may not update documents in the locked compendium \"compendios-para-t20.Ameacas_T20\". ",
+      "location": "https://lipesrpg.com.br/scripts/foundry.mjs"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    }
+  ],
+  "page_errors": [
+    "You may not update documents in the locked compendium \"compendios-para-t20.Ameacas_T20\"."
+  ],
+  "network_errors": [
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/claw.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    },
+    {
+      "status": 404,
+      "url": "https://lipesrpg.com.br/icons/svg/fire-breath.svg"
+    }
+  ],
+  "ui_errors": [
+    "You may not update documents in the locked compendium \"compendios-para-t20.Ameacas_T20\"."
+  ],
+  "biography_summary": {
+    "atores_verificados": 3,
+    "atores_aprovados": 0,
+    "atores_reprovados": 3,
+    "falhas": [
+      {
+        "nome": "Kallyagrai do Veneno Superior",
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ]
+      },
+      {
+        "nome": "Kallyagrai do Fogo Superior",
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ]
+      },
+      {
+        "nome": "Trishantyr",
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ]
+      }
+    ]
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Actor:npc",
+      "Item:poder"
+    ],
+    "amostras_por_tipo": {
+      "Actor:npc": 3,
+      "Item:poder": 3
+    },
+    "total_amostras": 6,
+    "aprovadas": 2,
+    "reprovadas": 4,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "actor:legado-duelo-de-dragoes:0j3PfGta6ftnW9Mt",
+      "nome": "Kallyagrai do Veneno Superior",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Actor_0j3PfGta6ftnW9Mt.png",
+      "ok": false,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": false,
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"Hissss... O veneno de Drashantyr corre em minhas veias. Respirem fundo, mortais, e sintam seus pulmões derreterem!\"— Kallyagrai do Veneno Superior",
+          "corpo": "\"Hissss... O veneno de Drashantyr corre em minhas veias. Respirem fundo, mortais, e sintam seus pulmões derreterem!\"",
+          "autor": "— Kallyagrai do Veneno Superior"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"Grunk achou que o cheiro de esgoto era do próprio Grunk, mas não! O demônio-lagarto espirra ácido e esporos venenosos para todo lado! Ele prendeu as pernas do guerreiro com uma gosma e depois explodiu em fumaça verde! Grunk prendeu a respiração e correu até ficar roxo!\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"Grunk achou que o cheiro de esgoto era do próprio Grunk, mas não! O demônio-lagarto espirra ácido e esporos venenosos para todo lado! Ele prendeu as pernas do guerreiro com uma gosma e depois explodiu em fumaça verde! Grunk prendeu a respiração e correu até ficar roxo!\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Actor_0j3PfGta6ftnW9Mt_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 649,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.biography.public",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.inic.bonus",
+          "pericias.fort.bonus",
+          "pericias.refl.bonus",
+          "pericias.vont.bonus",
+          "pericias.perc.bonus",
+          "pericias.furt.bonus",
+          "pericias.luta.bonus",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.guer.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.ofic.bonus",
+          "pericias.ofic.label",
+          "tracos.ic.custom",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 86,
+        "ignorados": 0,
+        "na_tela": 86,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Garras",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Garras",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Cauda",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Cauda",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Aura Venenosa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Aura Venenosa",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Cuspe Pegajoso",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Cuspe Pegajoso",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Explosão de Esporos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Explosão de Esporos",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Derrubar",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Derrubar",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Fim Tóxico",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Fim Tóxico",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:legado-duelo-de-dragoes:0MybNkrbpWAGlG7d",
+      "nome": "Kallyagrai do Fogo Superior",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Actor_0MybNkrbpWAGlG7d.png",
+      "ok": false,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": false,
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"*O som de brasa estalando e um rugido que cheira a enxofre e carne queimada.*.\"— Kallyagrai do Fogo Superior",
+          "corpo": "\"*O som de brasa estalando e um rugido que cheira a enxofre e carne queimada.*.\"",
+          "autor": "— Kallyagrai do Fogo Superior"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"O ar ficou tão quente que o meu pergaminho começou a enrolar e chamuscar nas bordas! Essa criatura gigante não caminhava, ela deixava um rastro de cinzas brutais. Quando estalou aquele chicote feito de puro fogo... bem, digamos que alguns aventureiros incautos aprenderam da pior maneira que certas feras devem ser evitadas a todo custo.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"O ar ficou tão quente que o meu pergaminho começou a enrolar e chamuscar nas bordas! Essa criatura gigante não caminhava, ela deixava um rastro de cinzas brutais. Quando estalou aquele chicote feito de puro fogo... bem, digamos que alguns aventureiros incautos aprenderam da pior maneira que certas feras devem ser evitadas a todo custo.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Actor_0MybNkrbpWAGlG7d_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 649,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.ofic.bonus",
+          "pericias.ofic.label",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 86,
+        "ignorados": 0,
+        "na_tela": 86,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Chicote de Chamas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Chicote de Chamas",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Garras",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Garras",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Aura Ardente",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Aura Ardente",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Chicote de Chamas (Habilidade)",
+          "ok": false,
+          "erro": "Cannot read properties of undefined (reading 'value')",
+          "pilha": "TypeError: Cannot read properties of undefined (reading 'value') |     at ItemT20.getAttackToHit (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:6492:59) |     at ItemT20._prepareLabels (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:7207:37) |     at ItemT20.prepareFinalAttributes (https://lipesrpg.com.br/systems/tormenta20/tormenta20.mjs:6456:8)",
+          "pendente": false,
+          "dialogo": null,
+          "dialogos": [],
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Sopro de Chamas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Sopro de Chamas",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:legado-duelo-de-dragoes:0oQzDFeiEh5fMQpY",
+      "nome": "Trishantyr",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Actor_0oQzDFeiEh5fMQpY.png",
+      "ok": false,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": {
+        "ok": false,
+        "falhas": [
+          "rodapé \"Fonte:\" ausente na aba de biografia"
+        ],
+        "fala": {
+          "cor": "rgb(128, 0, 0)",
+          "texto": "\"O preço da liberdade é o sangue dos inimigos. Melhor morrer de pé… do que viver de joelhos.\"— Trishantyr",
+          "corpo": "\"O preço da liberdade é o sangue dos inimigos. Melhor morrer de pé… do que viver de joelhos.\"",
+          "autor": "— Trishantyr"
+        },
+        "reporte": {
+          "cor": "rgb(0, 100, 0)",
+          "texto": "\"A fumaça cobriu a rua num piscar de olhos. Eu mal podia ver minha própria mão! E de repente, de dentro da bruma, surgiram duas lâminas como presas de uma serpente, silenciosas e letais. O Dragão-Rei que se cuide... há veneno correndo solto nas sombras do próprio reino.\"— Grunk Ferroforja, Goblin Escriba",
+          "corpo": "\"A fumaça cobriu a rua num piscar de olhos. Eu mal podia ver minha própria mão! E de repente, de dentro da bruma, surgiram duas lâminas como presas de uma serpente, silenciosas e letais. O Dragão-Rei que se cuide... há veneno correndo solto nas sombras do próprio reino.\"",
+          "autor": "— Grunk Ferroforja, Goblin Escriba"
+        },
+        "aba": {
+          "ativada": "journal",
+          "visivel": "journal",
+          "original": "effects"
+        }
+      },
+      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Actor_0oQzDFeiEh5fMQpY_biografia.png",
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 649,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.ofic.bonus",
+          "pericias.ofic.label",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "tracos.idiomas.value",
+          "tracos.profArmaduras.value",
+          "tracos.profArmas.value",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.value",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 86,
+        "ignorados": 0,
+        "na_tela": 86,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Katar certeiro (injeção alquímica, guarda, tesoura)",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Katar certeiro (injeção alquímica, guarda, tesoura)",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Adaga",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Adaga",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder consumivel:Peçonha Concentrada",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de consumivel: Peçonha Concentrada",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": [
+            "You may not update documents in the locked compendium \"compendios-para-t20.Ameacas_T20\"."
+          ]
+        },
+        {
+          "alvo": "poder poder:Ataque Furtivo",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Ataque Furtivo",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Veneno (Peçonha concentrada)",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Veneno (Peçonha concentrada)",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "3wor4k23cUuV4Aam",
+      "nome": "Sopro de Chamas (Kallyagrai do Fogo Superior)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Item_3wor4k23cUuV4Aam.png",
+      "ok": false,
+      "brokenImgs": [
+        "icons/svg/fire-breath.svg"
+      ],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "range.value",
+          "alcance",
+          "efeito",
+          "resistencia.atributo"
+        ],
+        "comparados": 16,
+        "ignorados": 1,
+        "na_tela": 21,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Sopro de Chamas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Sopro de Chamas",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "4CRnRFfJTdlp088Y",
+      "nome": "Explosão de Esporos (Kallyagrai do Veneno Superior)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Item_4CRnRFfJTdlp088Y.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.special",
+          "duracao.special",
+          "area",
+          "resistencia.atributo"
+        ],
+        "comparados": 16,
+        "ignorados": 1,
+        "na_tela": 23,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Explosão de Esporos",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Explosão de Esporos",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "78fJZsweQMqCp59i",
+      "nome": "Escorregadio (Trishantyr)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\LEGADO-DUELO-DE-DRAGOES\\playwright-evidencias\\Item_78fJZsweQMqCp59i.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "source",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "range.value",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Escorregadio",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

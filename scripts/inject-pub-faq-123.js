@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
+const { resolverPython } = require('./lib/packs');
 const { commitHierarchicalAndPurgeLegacy, VALID_STATS_AUTHOR } = require('./legacy-revalidator');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -89,7 +90,7 @@ async function run() {
     }
   }
   if (!parsedPages) {
-    const stdout = execFileSync('python', [path.join(ROOT_DIR, 'scripts', 'extract-db.py'), PDF_PATH], {
+    const stdout = execFileSync(resolverPython(), [path.join(ROOT_DIR, 'scripts', 'extract-db.py'), PDF_PATH], {
       cwd: ROOT_DIR,
       encoding: 'utf8',
       maxBuffer: 50 * 1024 * 1024

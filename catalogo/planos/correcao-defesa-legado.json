@@ -1,0 +1,894 @@
+{
+ "gerado_em": "2026-12-07T07:20:58.433Z",
+ "aplicar": true,
+ "total": 30,
+ "ignorados": 29,
+ "plano": [
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 69,
+   "nome": "Cerise",
+   "_id": "TN7FJ4wItGZFXis2",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 18,
+   "defesa_livro": 19,
+   "delta": 1,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 119,
+   "nome": "Corcel de Comando",
+   "_id": "pkt8xGMx8NPZKJfN",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 17,
+   "defesa_livro": 19,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 123,
+   "nome": "Sargento-Mor Purista",
+   "_id": "qrzPQ1w4SzT4f1vJ",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 23,
+   "defesa_livro": 24,
+   "delta": 1,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 123,
+   "nome": "Recruta Purista",
+   "_id": "TUanFH4JhrvdZohC",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 15,
+   "defesa_livro": 16,
+   "delta": 1,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 149,
+   "nome": "Dennis Stramm",
+   "_id": "fjOZT4LGrn1MOjtA",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 30,
+   "defesa_livro": 31,
+   "delta": 1,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 151,
+   "nome": "Sir Jann Marlinor",
+   "_id": "rPA3BTWWDyvqtBBg",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 26,
+   "defesa_livro": 27,
+   "delta": 1,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 182,
+   "nome": "Patrulha Kobold",
+   "_id": "rgLqBNPZSjXtGxW0",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 21,
+   "defesa_livro": 23,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 182,
+   "nome": "Uriel D'ohr Vousharr",
+   "_id": "z1tHZjRZc1eUKwly",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 21,
+   "defesa_livro": 23,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 215,
+   "nome": "Homem-Piranha",
+   "_id": "bv4TIekhdbk0J8l0",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 15,
+   "defesa_livro": 17,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 216,
+   "nome": "Veskaranda",
+   "_id": "udAtohzzWeLOvfQS",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 24,
+   "defesa_livro": 26,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 243,
+   "nome": "Amarthanaradan",
+   "_id": "zgzxRjgdJBGYGOh3",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 11,
+   "defesa_livro": 14,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 244,
+   "nome": "Sacerdote de Hyninn",
+   "_id": "E67HZfEx78M69R0F",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 14,
+   "defesa_livro": 17,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 244,
+   "nome": "Jagunço",
+   "_id": "yFp2bRycmfhwHx5o",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 15,
+   "defesa_livro": 18,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 244,
+   "nome": "Gatuno Mestre",
+   "_id": "JI4P1Mxn3UZxOFjq",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 15,
+   "defesa_livro": 19,
+   "delta": 4,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 247,
+   "nome": "Moggo Navalha",
+   "_id": "qXFzGWwJ2gWWPT4x",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 24,
+   "defesa_livro": 29,
+   "delta": 5,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 248,
+   "nome": "Trina",
+   "_id": "2dvaUM4ng8FLnSfp",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 25,
+   "defesa_livro": 29,
+   "delta": 4,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 249,
+   "nome": "Zakkrad",
+   "_id": "jS5TZm1xSHDgSaqj",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 25,
+   "defesa_livro": 31,
+   "delta": 6,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 276,
+   "nome": "Dracomante",
+   "_id": "eW6sfkLc7gwBkurs",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 14,
+   "defesa_livro": 18,
+   "delta": 4,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-GUERRA-ARTONIANA",
+   "pagina": 120,
+   "nome": "Lady Alyssa",
+   "_id": "q2IKgWQx5R90LFxN",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 23,
+   "defesa_livro": 29,
+   "delta": 6,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-GUERRA-ARTONIANA",
+   "pagina": 249,
+   "nome": "Manticora de Estimação",
+   "_id": "9GdnahYfwA40f9Py",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 39,
+   "defesa_livro": 41,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-GUERRA-ARTONIANA",
+   "pagina": 249,
+   "nome": "Assassino do Graath",
+   "_id": "x1ba30vvMc7cp1Os",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 34,
+   "defesa_livro": 41,
+   "delta": 7,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-GUERRA-ARTONIANA",
+   "pagina": 265,
+   "nome": "Thuvalinn Letra Fria",
+   "_id": "JikAGSdmvJKdpYGq",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 39,
+   "defesa_livro": 42,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-GUERRA-ARTONIANA",
+   "pagina": 265,
+   "nome": "Escolta de Elite",
+   "_id": "A1e2EfQ2O5K8yIMb",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 38,
+   "defesa_livro": 41,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-GUERRA-ARTONIANA",
+   "pagina": 285,
+   "nome": "Coronel Dietrich Kranz",
+   "_id": "nWOv5ztvqqqzvduL",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 34,
+   "defesa_livro": 36,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
+   "pagina": 9,
+   "nome": "Abati Caçador",
+   "_id": "cgIsGLKK5mXIs7Cw",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 12,
+   "defesa_livro": 15,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
+   "pagina": 10,
+   "nome": "Abati Sacerdotisa",
+   "_id": "C0M1FhUwCZG5MVfu",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 13,
+   "defesa_livro": 15,
+   "delta": 2,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
+   "pagina": 11,
+   "nome": "Abati Sentinela",
+   "_id": "dipLFD6MJn5ZdDmb",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 7,
+   "defesa_livro": 10,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
+   "pagina": 12,
+   "nome": "Aboiguaçu",
+   "_id": "j7Nn0efGumCVzyx9",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 57,
+   "defesa_livro": 60,
+   "delta": 3,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
+   "pagina": 14,
+   "nome": "Alamoa",
+   "_id": "ybCMywxYNQ6SkeLW",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 15,
+   "defesa_livro": 20,
+   "delta": 5,
+   "aplicar_em": "system.attributes.defesa.outros"
+  },
+  {
+   "material": "LEGADO-BESTIARIO-DO-FOLCLORE-BRASILEIRO",
+   "pagina": 16,
+   "nome": "Anhangá",
+   "_id": "EDiwPn4uJVQElBZP",
+   "pack": "Ameacas_T20",
+   "defesa_atual": 33,
+   "defesa_livro": 42,
+   "delta": 9,
+   "aplicar_em": "system.attributes.defesa.outros"
+  }
+ ],
+ "nao_aplicaveis": [
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 72,
+   "nome": "kobold patrulheiro",
+   "pdf": {
+    "pv": 6,
+    "defesa": 14,
+    "nd": "1/2"
+   },
+   "legado": {
+    "pv": 6,
+    "defesa": 12,
+    "nd": "1/2"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 72,
+   "nome": "kobold corajoso",
+   "pdf": {
+    "pv": 45,
+    "defesa": 15,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 45,
+    "defesa": 12,
+    "nd": "1"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 122,
+   "nome": "dame Lia",
+   "pdf": {
+    "pv": 244,
+    "defesa": 27,
+    "nd": "6"
+   },
+   "legado": {
+    "pv": 244,
+    "defesa": 25,
+    "nd": "6"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 6 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 123,
+   "nome": "soldado purista",
+   "pdf": {
+    "pv": 20,
+    "defesa": 20,
+    "nd": "1/2"
+   },
+   "legado": {
+    "pv": 20,
+    "defesa": 19,
+    "nd": "1"
+   },
+   "diverge": [
+    "Defesa",
+    "ND"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 147,
+   "nome": "Cavaleiro Iniciante",
+   "pdf": {
+    "pv": 100,
+    "defesa": 22,
+    "nd": "3"
+   },
+   "legado": {
+    "pv": 100,
+    "defesa": 21,
+    "nd": "3"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 147,
+   "nome": "sir aegoron",
+   "pdf": {
+    "pv": 650,
+    "defesa": 44,
+    "nd": "13"
+   },
+   "legado": {
+    "pv": 650,
+    "defesa": 39,
+    "nd": "13"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 148,
+   "nome": "dame Lia",
+   "pdf": {
+    "pv": 240,
+    "defesa": 27,
+    "nd": "6"
+   },
+   "legado": {
+    "pv": 240,
+    "defesa": 25,
+    "nd": "6"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 6 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 152,
+   "nome": "serpe jovem",
+   "pdf": {
+    "pv": 120,
+    "defesa": 20,
+    "nd": "3"
+   },
+   "legado": {
+    "pv": 120,
+    "defesa": 18,
+    "nd": "3"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 152,
+   "nome": "SOLDADO PURISTA",
+   "pdf": {
+    "pv": 20,
+    "defesa": 20,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 20,
+    "defesa": 19,
+    "nd": "1"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 176,
+   "nome": "sir aegoron",
+   "pdf": {
+    "pv": 650,
+    "defesa": 44,
+    "nd": "13"
+   },
+   "legado": {
+    "pv": 650,
+    "defesa": 39,
+    "nd": "13"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 177,
+   "nome": "Cavaleiro Iniciante",
+   "pdf": {
+    "pv": 100,
+    "defesa": 22,
+    "nd": "1/2"
+   },
+   "legado": {
+    "pv": 100,
+    "defesa": 21,
+    "nd": "3"
+   },
+   "diverge": [
+    "Defesa",
+    "ND"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 178,
+   "nome": "dame Lia",
+   "pdf": {
+    "pv": 240,
+    "defesa": 27,
+    "nd": "6"
+   },
+   "legado": {
+    "pv": 240,
+    "defesa": 25,
+    "nd": "6"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 6 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 180,
+   "nome": "Hanalendariana",
+   "pdf": {
+    "pv": 1000,
+    "defesa": 55,
+    "nd": "17"
+   },
+   "legado": {
+    "pv": 1000,
+    "defesa": 47,
+    "nd": "17"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 181,
+   "nome": "kobold corajoso",
+   "pdf": {
+    "pv": 45,
+    "defesa": 15,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 45,
+    "defesa": 12,
+    "nd": "1"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 181,
+   "nome": "kobold patrulheiro",
+   "pdf": {
+    "pv": 6,
+    "defesa": 14,
+    "nd": "1/2"
+   },
+   "legado": {
+    "pv": 6,
+    "defesa": 12,
+    "nd": "1/2"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 182,
+   "nome": "serpe jovem",
+   "pdf": {
+    "pv": 120,
+    "defesa": 20,
+    "nd": "3"
+   },
+   "legado": {
+    "pv": 120,
+    "defesa": 18,
+    "nd": "3"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 210,
+   "nome": "Acácia",
+   "pdf": {
+    "pv": 205,
+    "defesa": 24,
+    "nd": "5"
+   },
+   "legado": {
+    "pv": 205,
+    "defesa": 21,
+    "nd": "5"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 211,
+   "nome": "alvolis",
+   "pdf": {
+    "pv": 145,
+    "defesa": 22,
+    "nd": "5"
+   },
+   "legado": {
+    "pv": 145,
+    "defesa": 20,
+    "nd": "5"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 212,
+   "nome": "Ária /Aranzirius",
+   "pdf": {
+    "pv": 320,
+    "defesa": 31,
+    "nd": "8"
+   },
+   "legado": {
+    "pv": 320,
+    "defesa": 29,
+    "nd": "8"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 213,
+   "nome": "Capitão tabalinn",
+   "pdf": {
+    "pv": 360,
+    "defesa": 31,
+    "nd": "8"
+   },
+   "legado": {
+    "pv": 360,
+    "defesa": 27,
+    "nd": "8"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 214,
+   "nome": "dame lia",
+   "pdf": {
+    "pv": 240,
+    "defesa": 27,
+    "nd": "6"
+   },
+   "legado": {
+    "pv": 240,
+    "defesa": 25,
+    "nd": "6"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 6 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 216,
+   "nome": "serpe",
+   "pdf": {
+    "pv": 200,
+    "defesa": 24,
+    "nd": "5"
+   },
+   "legado": {
+    "pv": 200,
+    "defesa": 23,
+    "nd": "5"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 241,
+   "nome": "Acácia",
+   "pdf": {
+    "pv": 205,
+    "defesa": 24,
+    "nd": "5"
+   },
+   "legado": {
+    "pv": 205,
+    "defesa": 21,
+    "nd": "5"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 242,
+   "nome": "alvolis",
+   "pdf": {
+    "pv": 145,
+    "defesa": 22,
+    "nd": "5"
+   },
+   "legado": {
+    "pv": 145,
+    "defesa": 20,
+    "nd": "5"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 243,
+   "nome": "Ária /Aranzirius",
+   "pdf": {
+    "pv": 320,
+    "defesa": 31,
+    "nd": "1"
+   },
+   "legado": {
+    "pv": 320,
+    "defesa": 29,
+    "nd": "8"
+   },
+   "diverge": [
+    "Defesa",
+    "ND"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 245,
+   "nome": "Capitão tabalinn",
+   "pdf": {
+    "pv": 360,
+    "defesa": 31,
+    "nd": "8"
+   },
+   "legado": {
+    "pv": 360,
+    "defesa": 27,
+    "nd": "8"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 2 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 246,
+   "nome": "dame lia",
+   "pdf": {
+    "pv": 240,
+    "defesa": 27,
+    "nd": "6"
+   },
+   "legado": {
+    "pv": 240,
+    "defesa": 25,
+    "nd": "6"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 6 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 275,
+   "nome": "dame lia",
+   "pdf": {
+    "pv": 240,
+    "defesa": 27,
+    "nd": "6"
+   },
+   "legado": {
+    "pv": 240,
+    "defesa": 25,
+    "nd": "6"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "nome com 6 atores na publicação"
+  },
+  {
+   "material": "LEGADO-DUELO-DE-DRAGOES",
+   "pagina": 276,
+   "nome": "duplo cultista",
+   "pdf": {
+    "pv": 280,
+    "defesa": 34,
+    "nd": "10"
+   },
+   "legado": {
+    "pv": 280,
+    "defesa": 10,
+    "nd": "10"
+   },
+   "diverge": [
+    "Defesa"
+   ],
+   "motivo": "delta 24 acima do limite de 10"
+  }
+ ]
+}

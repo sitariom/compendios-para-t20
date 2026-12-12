@@ -1,176 +1,39 @@
 {
   "material_id": "DB-0233",
-  "cobertura_pdf": "96% (102/106)",
-  "gerado_em": "2026-12-10T05:44:39.960Z",
+  "cobertura_extracao": "88% (85/97)",
+  "gerado_em": "2026-12-01T16:25:06.965Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
   "artefatos": [
     {
-      "artefato_id": "actor:db-0233:gq8233AxelConstr",
-      "nome": "Axel",
+      "artefato_id": "candidato:DB-0233:braco-mecanico",
+      "nome": "BRAÇO MECÂNICO",
       "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233AxelConstr",
-      "pack_destino_hierarquico": "db-0233-ameacas",
       "paginas_pdf": [
-        51,
-        55,
-        56,
         57
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "actor:db-0233:gq8233BracoMecan",
-      "nome": "Braço Mecânico",
+      "artefato_id": "candidato:DB-0233:kharad-mecanizado",
+      "nome": "KHARAD MECANIZADO",
       "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233BracoMecan",
-      "pack_destino_hierarquico": "db-0233-ameacas",
       "paginas_pdf": [
-        54,
-        55,
-        57
+        58
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "actor:db-0233:gq8233GalpaoHaza",
-      "nome": "Atravessar o Galpão (Perigo Complexo ND 3)",
-      "tipo": "Actor",
-      "subtipo": "hazard",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233GalpaoHaza",
-      "pack_destino_hierarquico": "db-0233-ameacas",
+      "artefato_id": "candidato:DB-0233:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
       "paginas_pdf": [
+        3,
         5,
         7,
         9,
-        54
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:db-0233:gq8233GlopOleoAA",
-      "nome": "Glop de Óleo",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233GlopOleoAA",
-      "pack_destino_hierarquico": "db-0233-ameacas",
-      "paginas_pdf": [
-        53,
-        57
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:db-0233:gq8233KharadMeca",
-      "nome": "Kharad Mecanizado",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-ameacas.Actor.gq8233KharadMeca",
-      "pack_destino_hierarquico": "db-0233-ameacas",
-      "paginas_pdf": [
-        5,
-        51,
-        52,
-        55,
-        56,
-        58
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233ZipanaArmaA",
-      "nome": "Zipana",
-      "tipo": "Item",
-      "subtipo": "arma",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-armas.Item.i8233ZipanaArmaA",
-      "pack_destino_hierarquico": "db-0233-armas",
-      "paginas_pdf": [
-        2,
-        20,
-        21
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233ClasseMisti",
-      "nome": "Místico",
-      "tipo": "Item",
-      "subtipo": "classe",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-classes.Item.i8233ClasseMisti",
-      "pack_destino_hierarquico": "db-0233-classes",
-      "paginas_pdf": [
-        2,
-        11,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        44
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "journalentry:db-0233:j8233CoracaoAcoJ",
-      "nome": "Aventura: Coração de Aço (DB #233)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233CoracaoAcoJ",
-      "pack_destino_hierarquico": "db-0233-diarios",
-      "paginas_pdf": [
-        3,
         11,
         35,
         50,
@@ -178,2751 +41,2735 @@
         55,
         61,
         71,
-        84,
-        85
+        84
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "journalentry:db-0233:j8233Gazeta165AA",
-      "nome": "Gazeta do Reinado — Edição 165 (DB #233)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233Gazeta165AA",
-      "pack_destino_hierarquico": "db-0233-diarios",
+      "artefato_id": "candidato:DB-0233:profanar",
+      "nome": "Profanar",
+      "tipo": "Magia",
       "paginas_pdf": [
-        3,
-        11,
-        13,
-        14,
-        20,
-        21,
-        25,
-        27,
-        29,
-        35,
-        38,
-        40,
-        43,
-        46
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "journalentry:db-0233:j8233StrSumula11",
-      "nome": "Supremo Tribunal Regreiro — Súmula de 11/2026 (DB #233)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233StrSumula11",
-      "pack_destino_hierarquico": "db-0233-diarios",
-      "paginas_pdf": [
-        3,
-        44,
-        45,
-        46,
-        47,
-        48,
-        49
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "journalentry:db-0233:j8233UbaniAncest",
-      "nome": "Ancestral: Ubani (DB #233)",
-      "tipo": "JournalEntry",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-diarios.JournalEntry.j8233UbaniAncest",
-      "pack_destino_hierarquico": "db-0233-diarios",
-      "paginas_pdf": [
-        1,
-        2,
-        3,
-        10,
-        11,
-        12,
-        13,
-        14,
-        17,
-        19,
-        20,
-        21,
-        34,
-        38,
-        39,
-        41
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233ControlarAr",
-      "nome": "Controlar Ar",
-      "tipo": "Item",
-      "subtipo": "magia",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-magias.Item.i8233ControlarAr",
-      "pack_destino_hierarquico": "db-0233-magias",
-      "paginas_pdf": [
-        26,
-        27,
-        33,
-        91,
-        94
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000001",
-      "nome": "Marca: Comunhão Elétrica (Gêmeo do Trovão)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000001",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        23,
-        25,
-        29,
-        34,
-        35,
-        36,
-        37
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000002",
-      "nome": "Dínamo Vivo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000002",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        35,
-        37
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000003",
-      "nome": "Atração e Repulsão",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000003",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        37
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000004",
-      "nome": "Escudo Cintilante",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000004",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        28,
-        31,
-        37,
-        72,
-        88
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000005",
-      "nome": "Salto Trovejante",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000005",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        37
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000006",
-      "nome": "Super Choque",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000006",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        36,
-        37,
-        61
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000007",
-      "nome": "Marca: Instinto Assassino (Retalhador Panzajiri)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000007",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        5,
-        32,
-        38,
-        40
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000008",
-      "nome": "Talho Tenebroso",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000008",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        40
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000009",
-      "nome": "Ardil da Lâmina",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000009",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        21,
-        38,
-        40,
-        61,
-        84,
-        85,
-        89
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000010",
-      "nome": "Cortar Almas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000010",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        40
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000011",
-      "nome": "Mortalha Afiada",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000011",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        13,
-        40
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000012",
-      "nome": "Passo Instantâneo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000012",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        40
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000013",
-      "nome": "Marca: Abraço da Chama (Senhor das Chamas)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000013",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        20,
-        41,
-        43
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000014",
-      "nome": "Labaredas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000014",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        41,
-        43
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000015",
-      "nome": "Contos nas Cinzas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000015",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        13,
-        43
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000016",
-      "nome": "Em Chamas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000016",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        26,
-        27,
-        29,
-        31,
-        32,
-        33,
-        41,
-        43,
-        57
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000017",
-      "nome": "Moldar Fogo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000017",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        22,
-        23,
-        25,
-        29,
-        43
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Dist0000018",
-      "nome": "Obliterar",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Dist0000018",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        43
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233GuiaEl00001",
-      "nome": "Guia Elemental: Água",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00001",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        11,
-        17,
-        19,
-        21,
-        22,
-        23,
-        24,
-        26,
-        27,
-        28,
-        30,
-        31,
-        32,
-        51,
-        53
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233GuiaEl00002",
-      "nome": "Guia Elemental: Ar",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00002",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [],
-      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233GuiaEl00003",
-      "nome": "Guia Elemental: Fogo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00003",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        17,
-        19,
-        21,
-        22,
-        23,
-        24,
-        26,
-        27,
-        28,
-        29,
-        31,
-        32,
-        41,
-        43,
-        46,
-        52,
-        54,
-        55,
-        57,
-        73,
-        87,
-        88,
-        89,
-        93,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233GuiaEl00004",
-      "nome": "Guia Elemental: Luz",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00004",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [],
-      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233GuiaEl00005",
-      "nome": "Guia Elemental: Terra",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00005",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        3,
-        6,
-        13,
-        17,
-        18,
-        19,
-        22,
-        23,
-        24,
-        25,
-        27,
-        30,
-        31,
-        32,
-        62,
-        63,
-        65,
-        66,
-        67,
-        68,
-        69,
-        72,
-        73,
-        74,
-        93,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233GuiaEl00006",
-      "nome": "Guia Elemental: Trevas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233GuiaEl00006",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        11,
-        17,
-        21,
-        22,
-        23,
-        24,
-        26,
-        28,
-        29,
-        31,
-        32,
-        40,
-        89,
-        93,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Kip00000001",
-      "nome": "Linhagem Kipane: Água",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000001",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        11,
-        17,
-        19,
-        21,
-        22,
-        23,
-        24,
-        26,
-        27,
-        28,
-        30,
-        31,
-        32,
-        51,
-        53
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Kip00000002",
-      "nome": "Linhagem Kipane: Ar",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000002",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [],
-      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Kip00000003",
-      "nome": "Linhagem Kipane: Fogo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000003",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        17,
-        19,
-        21,
-        22,
-        23,
-        24,
-        26,
-        27,
-        28,
-        29,
-        31,
-        32,
-        41,
-        43,
-        46,
-        52,
-        54,
-        55,
-        57,
-        73,
-        87,
-        88,
-        89,
-        93,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Kip00000004",
-      "nome": "Linhagem Kipane: Luz",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000004",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [],
-      "origem_rastreavel": "PENDENTE_REVISAO_MANUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Kip00000005",
-      "nome": "Linhagem Kipane: Terra",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000005",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        3,
-        6,
-        13,
-        17,
-        18,
-        19,
-        22,
-        23,
-        24,
-        25,
-        27,
-        30,
-        31,
-        32,
-        62,
-        63,
-        65,
-        66,
-        67,
-        68,
-        69,
-        72,
-        73,
-        74,
-        93,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233Kip00000006",
-      "nome": "Linhagem Kipane: Trevas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233Kip00000006",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        11,
-        17,
-        21,
-        22,
-        23,
-        24,
-        26,
-        28,
-        29,
-        31,
-        32,
-        40,
-        89,
-        93,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00001",
-      "nome": "Afinidade Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00001",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00002",
-      "nome": "Magias (Místico)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00002",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        11,
-        17,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        33,
-        35,
-        37,
-        41,
-        43,
-        44,
-        46,
-        48,
-        50
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00003",
-      "nome": "Combate Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00003",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00004",
-      "nome": "Língua Primordial",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00004",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        17,
-        18,
-        25,
-        28,
-        29,
-        34,
-        48
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00005",
-      "nome": "Moldar Elemento",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00005",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        14,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        41,
-        43,
-        84,
-        85,
-        87,
-        92,
-        94,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00006",
-      "nome": "Tradição Oral",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00006",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        21,
-        25,
-        29,
-        41
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00007",
-      "nome": "Sexto Sentido",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00007",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        6,
         8,
-        17,
-        21,
-        25,
-        29,
-        46,
-        52,
-        80,
-        81
+        26
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "item:db-0233:i8233MisHab00008",
-      "nome": "Afinidade Evoluída",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00008",
-      "pack_destino_hierarquico": "db-0233-poderes",
+      "artefato_id": "candidato:DB-0233:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
       "paginas_pdf": [
-        21,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisHab00009",
-      "nome": "Comunhão Suprema",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisHab00009",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        19,
-        25,
-        29,
-        34,
-        35,
-        36,
-        60
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00001",
-      "nome": "Absorver Elemento",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00001",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        14,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        41,
-        84,
-        85,
-        87,
-        92,
-        94,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00002",
-      "nome": "Afinidade Maior",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00002",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        21,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00003",
-      "nome": "Andar pelas Paredes",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00003",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        25,
-        52
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00004",
-      "nome": "Armadura Rochosa",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00004",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        25,
-        37,
-        41,
-        55,
-        58,
-        61,
-        66,
-        72,
-        73,
-        84,
-        85,
-        88
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00005",
-      "nome": "Aumento de Atributo (Místico)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00005",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
         11,
-        17,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        33,
-        35,
-        37,
-        41,
-        43,
-        44,
-        48,
-        51,
-        84,
-        85,
-        91,
-        94
+        26
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "item:db-0233:i8233MisPod00006",
-      "nome": "Auréola Celeste",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00006",
-      "pack_destino_hierarquico": "db-0233-poderes",
+      "artefato_id": "candidato:DB-0233:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        13,
+        16
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        13,
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        15,
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        17,
+        23,
+        79,
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        20,
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        20,
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:compreensao",
+      "nome": "Compreensão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:criar-elementos",
+      "nome": "Criar Elementos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        24,
+        31,
+        35,
+        37,
+        43,
+        58,
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:area-escorregadia",
+      "nome": "Área Escorregadia",
+      "tipo": "Magia",
       "paginas_pdf": [
         26
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "item:db-0233:i8233MisPod00007",
-      "nome": "Busca Mágica",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00007",
-      "pack_destino_hierarquico": "db-0233-poderes",
+      "artefato_id": "candidato:DB-0233:explosao-de-chamas",
+      "nome": "Explosão de Chamas",
+      "tipo": "Magia",
       "paginas_pdf": [
-        3,
-        6,
-        13,
-        19,
-        22,
-        25,
         26,
-        30,
-        46,
-        51,
-        64,
-        76,
-        77,
-        84,
-        85,
-        88,
-        89,
-        91,
-        95
+        43
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "item:db-0233:i8233MisPod00008",
-      "nome": "Contramágica Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00008",
-      "pack_destino_hierarquico": "db-0233-poderes",
+      "artefato_id": "candidato:DB-0233:camuflagem-ilusoria",
+      "nome": "Camuflagem Ilusória",
+      "tipo": "Magia",
       "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:cranio-voador",
+      "nome": "Crânio Voador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:muralha-elemental",
+      "nome": "Muralha Elemental",
+      "tipo": "Magia",
+      "paginas_pdf": [
         26,
-        27,
-        28,
-        29,
-        30,
         31,
-        32,
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:consagrar",
+      "nome": "Consagrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26,
+        45
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26,
+        47
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:controlar-fogo",
+      "nome": "Controlar Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tempestade-divina",
+      "nome": "Tempestade Divina",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:miasma-mefitico",
+      "nome": "Miasma Mefítico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:sopro-da-salvacao",
+      "nome": "Sopro da Salvação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:anular-a-luz",
+      "nome": "Anular a Luz",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:controlar-agua",
+      "nome": "Controlar Água",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26,
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26,
+        40,
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:manto-de-sombras",
+      "nome": "Manto de Sombras",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:concentracao-de-combate",
+      "nome": "Concentração de Combate",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:primor-atletico",
+      "nome": "Primor Atlético",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:queda-suave",
+      "nome": "Queda Suave",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:salto-dimensional",
+      "nome": "Salto Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:teletransporte",
+      "nome": "Teletransporte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:transformacao-de-guerra",
+      "nome": "Transformação de Guerra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:augurio",
+      "nome": "Augúrio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:raio-solar",
+      "nome": "Raio Solar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:controlar-ar",
+      "nome": "Controlar Ar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:coluna-de-chamas",
+      "nome": "Coluna de Chamas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:controlar-terra",
+      "nome": "Controlar Terra",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:terremoto",
+      "nome": "Terremoto",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        72
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:controlar-o-clima",
+      "nome": "Controlar o Clima",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:viagem-planar",
+      "nome": "Viagem Planar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        30,
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:bola-de-fogo",
+      "nome": "Bola de Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        31,
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
         34,
-        35,
+        36,
         37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
+        73
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "item:db-0233:i8233MisPod00009",
-      "nome": "Contramágica Poderosa",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00009",
-      "pack_destino_hierarquico": "db-0233-poderes",
+      "artefato_id": "candidato:DB-0233:campo-de-forca",
+      "nome": "Campo de Força",
+      "tipo": "Magia",
       "paginas_pdf": [
-        5,
-        26,
-        47,
-        63,
-        84,
-        85,
-        87
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00010",
-      "nome": "Corpo Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00010",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
         37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
+        45
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "item:db-0233:i8233MisPod00011",
-      "nome": "Ditame Absoluto",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00011",
-      "pack_destino_hierarquico": "db-0233-poderes",
+      "artefato_id": "candidato:DB-0233:lendas-e-historias",
+      "nome": "Lendas e Histórias",
+      "tipo": "Magia",
       "paginas_pdf": [
-        8,
-        24,
-        26,
-        27
+        43
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "item:db-0233:i8233MisPod00012",
-      "nome": "Ditame do Breu",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00012",
-      "pack_destino_hierarquico": "db-0233-poderes",
+      "artefato_id": "candidato:DB-0233:imobilizar",
+      "nome": "Imobilizar",
+      "tipo": "Magia",
       "paginas_pdf": [
-        24,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00013",
-      "nome": "Ditame das Brumas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00013",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00014",
-      "nome": "Ditame das Chamas",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00014",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27,
-        29,
-        31,
-        32,
-        33,
-        41,
-        43,
-        57
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00015",
-      "nome": "Ditame da Chuva",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00015",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00016",
-      "nome": "Ditame do Crepúsculo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00016",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00017",
-      "nome": "Ditame da Cura",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00017",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00018",
-      "nome": "Ditame do Espadachim",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00018",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27,
-        39
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00019",
-      "nome": "Ditame da Manhã",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00019",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00020",
-      "nome": "Ditame da Montanha",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00020",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        7,
-        24,
-        26,
-        27,
-        31,
-        41,
-        65,
-        72,
-        87,
-        94
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00021",
-      "nome": "Ditame dos Portais",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00021",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00022",
-      "nome": "Ditame da Profecia",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00022",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27,
-        82,
-        83
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00023",
-      "nome": "Ditame dos Ventos",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00023",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        24,
-        26,
-        27,
-        31,
-        60
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00024",
-      "nome": "Disparo em Linha",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00024",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        27,
-        43,
-        87
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00025",
-      "nome": "Disparo Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00025",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        87,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00026",
-      "nome": "Elemento Indomável",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00026",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        14,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        41,
-        84,
-        85,
-        87,
-        92,
-        94,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00027",
-      "nome": "Elemento Penetrante",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00027",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        14,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        41,
-        84,
-        85,
-        87,
-        92,
-        94,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00028",
-      "nome": "Elemento Poderoso",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00028",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        14,
-        19,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        41,
-        71,
-        73,
-        84,
-        85,
-        87,
-        89,
-        92,
-        94,
-        95
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00029",
-      "nome": "Empuxo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00029",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00030",
-      "nome": "Escavadeira",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00030",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00031",
-      "nome": "Estabilidade Terrena",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00031",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00032",
-      "nome": "Escudo Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00032",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        72,
-        88,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00033",
-      "nome": "Familiar Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00033",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        41,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00034",
-      "nome": "Flagelo Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00034",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00035",
-      "nome": "Frenesi Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00035",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00036",
-      "nome": "Hidratação",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00036",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        28
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00037",
-      "nome": "Oito Nuvens",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00037",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        28,
-        69
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00038",
-      "nome": "Pacto Cooperativo",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00038",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        28
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00039",
-      "nome": "Pacto Elemental",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00039",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        2,
-        13,
-        21,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        35,
-        37,
-        38,
-        43,
-        51,
-        55,
-        56,
-        57,
-        93
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00040",
-      "nome": "Pacto Hábil",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00040",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        28
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00041",
-      "nome": "Perícia Mística",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00041",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        17,
-        20,
-        24,
-        25,
-        28,
-        29,
-        32,
-        45,
-        47,
-        48,
-        50,
-        52,
-        55,
-        57,
-        58,
-        69
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00042",
-      "nome": "Propulsão",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00042",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        28
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00043",
-      "nome": "Resistência Tenebrosa",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00043",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        8,
-        17,
-        26,
-        28,
-        32,
-        33,
-        43,
-        47,
-        58,
-        61,
-        72,
-        73,
-        74,
-        88
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00044",
-      "nome": "Supernova",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00044",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        29
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00045",
-      "nome": "Sustento Primordial",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00045",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        17,
-        25,
-        28,
-        29,
-        34
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233MisPod00046",
-      "nome": "Visão Noturna",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233MisPod00046",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        29
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233OrigAjudant",
-      "nome": "Origem: Ajudante Nato (Ubani)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigAjudant",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        1,
-        2,
-        3,
-        10,
-        11,
-        12,
-        13,
-        14,
-        17,
-        19,
-        20,
-        21,
-        32,
-        34,
-        38,
-        39,
-        41,
-        67,
-        71,
-        74
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233OrigBoriEnr",
-      "nome": "Origem: Bori Enredado (Ubani)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigBoriEnr",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        1,
-        2,
-        3,
-        10,
-        11,
-        12,
-        13,
-        14,
-        17,
-        19,
-        20,
-        21,
-        34,
-        38,
-        39,
-        41
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233OrigCelebra",
-      "nome": "Origem: Celebrante da Vida (Ubani)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigCelebra",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        1,
-        2,
-        3,
-        10,
-        11,
-        12,
-        13,
-        14,
-        17,
-        19,
-        20,
-        21,
-        34,
-        38,
-        39,
-        41
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233OrigVerdugo",
-      "nome": "Origem: Verdugo da Morte (Ubani)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigVerdugo",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        1,
-        2,
-        3,
-        10,
-        11,
-        12,
-        13,
-        14,
-        17,
-        19,
-        20,
-        21,
-        34,
-        38,
-        39,
-        41
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233ParcKharadA",
-      "nome": "Parceiro: Kharad (Especial — Coração de Aço)",
-      "tipo": "Item",
-      "subtipo": "poder",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-poderes.Item.i8233ParcKharadA",
-      "pack_destino_hierarquico": "db-0233-poderes",
-      "paginas_pdf": [
-        51,
-        52,
-        55,
-        56,
-        58
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:db-0233:i8233QareenUbanA",
-      "nome": "Qareen Ubaneri",
-      "tipo": "Item",
-      "subtipo": "race",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-racas.Item.i8233QareenUbanA",
-      "pack_destino_hierarquico": "db-0233-racas",
-      "paginas_pdf": [
-        2,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        19,
-        20,
-        21,
-        22,
-        30,
-        34,
-        35,
-        38,
-        41
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "rolltable:db-0233:t8233GalpaoFalha",
-      "nome": "Atravessar o Galpão — Tabela de Falhas (DB #233)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-tabelas.RollTable.t8233GalpaoFalha",
-      "pack_destino_hierarquico": "db-0233-tabelas",
-      "paginas_pdf": [
-        5,
-        7,
-        9,
         54
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "rolltable:db-0233:t8233NomesUbaner",
-      "nome": "Nomes Ubaneri (DB #233)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-tabelas.RollTable.t8233NomesUbaner",
-      "pack_destino_hierarquico": "db-0233-tabelas",
+      "artefato_id": "candidato:DB-0233:visao-da-verdade",
+      "nome": "Visão da Verdade",
+      "tipo": "Magia",
       "paginas_pdf": [
-        2,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        19,
-        20,
-        21,
-        22,
-        30,
-        34,
-        35,
-        38,
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:amedrontar",
+      "nome": "Amedrontar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        88,
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tabela:-o-mistico",
+      "nome": "TABELA: O MÍSTICO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        25
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:atracao-e-repulsao",
+      "nome": "ATRAÇÃO E REPULSÃO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:supremo-tribunal-regreiro",
+      "nome": "SUPREMO TRIBUNAL REGREIRO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        45
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:atravessar-o-galpao",
+      "nome": "ATRAVESSAR O GALPÃO",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:criaturas",
+      "nome": "CRIATURAS",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:edicao-233",
+      "nome": "EDIÇÃO 233",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:ancestral",
+      "nome": "ANCESTRAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:honre-os-seis-desvendando-as",
+      "nome": "HONRE OS SEIS DESVENDANDO AS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:maravilhas-da-grande-savana!",
+      "nome": "MARAVILHAS DA GRANDE SAVANA!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        1
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:com-um-leao",
+      "nome": "COM UM LEÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:—-thiago-rosa",
+      "nome": "— THIAGO ROSA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:novembro-2026",
+      "nome": "NOVEMBRO 2026",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:editor-chefe",
+      "nome": "EDITOR-CHEFE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:editor-executivo",
+      "nome": "EDITOR EXECUTIVO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:projeto-grafico",
+      "nome": "PROJETO GRÁFICO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:diretora-criativa",
+      "nome": "DIRETORA CRIATIVA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:diretor-geral",
+      "nome": "DIRETOR-GERAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:colaboradores",
+      "nome": "COLABORADORES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        2
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:dicas-de",
+      "nome": "DICAS DE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:para-todos-os-sistemas",
+      "nome": "PARA TODOS OS SISTEMAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tormenta-20",
+      "nome": "TORMENTA 20",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:daggerheart-compatible",
+      "nome": "DAGGERHEART COMPATIBLE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:fabula-ultima-mod",
+      "nome": "FABULA ULTIMA MOD",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:o-tempo-nao-para",
+      "nome": "O TEMPO NÃO PARA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:administrando-limites-de-tempo",
+      "nome": "ADMINISTRANDO LIMITES DE TEMPO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:em-suas-campanhas",
+      "nome": "EM SUAS CAMPANHAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:-por-jose-cerqueira",
+      "nome": " POR JOSÉ CERQUEIRA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        4
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tempo-como",
+      "nome": "TEMPO COMO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:ferramenta",
+      "nome": "FERRAMENTA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:narrativa",
+      "nome": "NARRATIVA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:dicas-de-mestre",
+      "nome": "DICAS DE MESTRE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:no-tempo-certo",
+      "nome": "NO TEMPO CERTO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:prazo-fixo",
+      "nome": "PRAZO FIXO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:contagem-de-progresso",
+      "nome": "CONTAGEM DE PROGRESSO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:janela-de-oportunidade",
+      "nome": "JANELA DE OPORTUNIDADE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:moeda-de-troca",
+      "nome": "MOEDA DE TROCA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:seja-transparente",
+      "nome": "SEJA TRANSPARENTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:sobre-tempo-e-urgencia",
+      "nome": "SOBRE TEMPO E URGÊNCIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:limites-de-tempo-na-pratica",
+      "nome": "LIMITES DE TEMPO NA PRÁTICA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:faca-o-cenario",
+      "nome": "FAÇA O CENÁRIO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:reagir-as-escolhas",
+      "nome": "REAGIR ÀS ESCOLHAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:aos-problemas",
+      "nome": "AOS PROBLEMAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:nao-da-para",
+      "nome": "NÃO DÁ PARA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:salvar-todo",
+      "nome": "SALVAR TODO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:-por-thiago-rosa",
+      "nome": " POR THIAGO ROSA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        10
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:-arte-por-janio-garcia-e-samuel-marceli",
+      "nome": " ARTE POR JANIO GARCIA E SAMUEL MARCELINO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        10
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:a-historia",
+      "nome": "A HISTÓRIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:da-savana",
+      "nome": "DA SAVANA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:parte-deve-segurar-o-antebraco",
+      "nome": "parte deve segurar o antebraço",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:religiao",
+      "nome": "RELIGIÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:a-familia-divina-ubaneri",
+      "nome": "A FAMÍLIA DIVINA UBANERI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        15
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tabela:-nomes-ubaneri",
+      "nome": "TABELA: NOMES UBANERI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        16
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:culto-de-kammapa",
+      "nome": "CULTO DE KAMMAPA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        16
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:organizacoes",
+      "nome": "ORGANIZAÇÕES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        16
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:irmandade-talabina",
+      "nome": "IRMANDADE TALABINA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        16
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:raca-variante:",
+      "nome": "RAÇA VARIANTE:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:qareen-ubaneri",
+      "nome": "QAREEN UBANERI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:frota-fantasma",
+      "nome": "FROTA FANTASMA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:circulo-de-pedra",
+      "nome": "CÍRCULO DE PEDRA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:locais-de",
+      "nome": "LOCAIS DE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:interesse",
+      "nome": "INTERESSE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:liceu-de-fogo-e-aco",
+      "nome": "LICEU DE FOGO E AÇO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        19
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:pontal-jengu",
+      "nome": "PONTAL JENGU",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        19
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:origens-regionais",
+      "nome": "ORIGENS REGIONAIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:de-ubani",
+      "nome": "DE UBANI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:ajudante-nato",
+      "nome": "AJUDANTE NATO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:bori-enredado",
+      "nome": "BORI ENREDADO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:celebrante-da-vida",
+      "nome": "CELEBRANTE DA VIDA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        20
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:nova-arma:-zipana",
+      "nome": "NOVA ARMA: ZIPANA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:verdugo-da-morte",
+      "nome": "VERDUGO DA MORTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:nova-classe:",
+      "nome": "NOVA CLASSE:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        22
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:habilidades-de-classe",
+      "nome": "HABILIDADES DE CLASSE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:caracteristicas",
+      "nome": "CARACTERÍSTICAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:de-classe",
+      "nome": "DE CLASSE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tabela:-o-mistico",
+      "nome": "TABELA: O MÍSTICO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        25
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:parte-da-mesma-acao.-essa-magia-nao-pode",
+      "nome": "parte da mesma ação. Essa magia não pode",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        28
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:guias-elementais",
+      "nome": "GUIAS ELEMENTAIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:expressao-natural-dos-elementos",
+      "nome": "EXPRESSÃO NATURAL DOS ELEMENTOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        31
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tabela:-os-seis-elementos",
+      "nome": "TABELA: OS SEIS ELEMENTOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:controlar-ar",
+      "nome": "CONTROLAR AR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:divina-2-(transmutacao)",
+      "nome": "DIVINA 2 (TRANSMUTAÇÃO)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        33
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:distincoes",
+      "nome": "DISTINÇÕES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:gemeo-do-trovao",
+      "nome": "GÊMEO DO TROVÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:admissao",
+      "nome": "ADMISSÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:marca-da-distincao",
+      "nome": "MARCA DA DISTINÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:comunhao-eletrica",
+      "nome": "COMUNHÃO ELÉTRICA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:poderes-da-distincao",
+      "nome": "PODERES DA DISTINÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:dinamo-vivo",
+      "nome": "DÍNAMO VIVO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:atracao-e-repulsao",
+      "nome": "ATRAÇÃO E REPULSÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:escudo-cintilante",
+      "nome": "ESCUDO CINTILANTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:salto-trovejante",
+      "nome": "SALTO TROVEJANTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:super-choque",
+      "nome": "SUPER CHOQUE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:retalhador-panzajiri",
+      "nome": "RETALHADOR PANZAJIRI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:instinto-assassino",
+      "nome": "INSTINTO ASSASSINO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:talho-tenebroso",
+      "nome": "TALHO TENEBROSO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:ardil-da-lamina",
+      "nome": "ARDIL DA LÂMINA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:cortar-almas",
+      "nome": "CORTAR ALMAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:mortalha-afiada",
+      "nome": "MORTALHA AFIADA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:passo-instantaneo",
+      "nome": "PASSO INSTANTÂNEO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        40
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:senhor-das-chamas",
+      "nome": "SENHOR DAS CHAMAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
         41
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     },
     {
-      "artefato_id": "rolltable:db-0233:t8233SeisElement",
-      "nome": "Os Seis Elementos do Místico (DB #233)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.db-0233-tabelas.RollTable.t8233SeisElement",
-      "pack_destino_hierarquico": "db-0233-tabelas",
+      "artefato_id": "candidato:DB-0233:abraco-da-chama",
+      "nome": "ABRAÇO DA CHAMA",
+      "tipo": "Diario",
       "paginas_pdf": [
-        2,
-        11,
-        14,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        34,
-        41,
-        44,
-        84,
-        85,
-        87,
-        92,
-        94
+        41
       ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:labaredas",
+      "nome": "LABAREDAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
       ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:contos-nas-cinzas",
+      "nome": "CONTOS NAS CINZAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:em-chamas",
+      "nome": "EM CHAMAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:moldar-fogo",
+      "nome": "MOLDAR FOGO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:obliterar",
+      "nome": "OBLITERAR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:sumula-de-11/2026",
+      "nome": "SÚMULA DE 11/2026",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tribunal",
+      "nome": "TRIBUNAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:regreiro",
+      "nome": "REGREIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        44
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:supremo-tribunal-regreiro",
+      "nome": "SUPREMO TRIBUNAL REGREIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        45
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:-por-daniel-duran--arte-por-dan-ramos",
+      "nome": " POR DANIEL DURAN  ARTE POR DAN RAMOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:resumo-da",
+      "nome": "RESUMO DA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:aventura",
+      "nome": "AVENTURA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:cade-a-chave?",
+      "nome": "CADÊ A CHAVE?",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:breves-jornadas",
+      "nome": "BREVES JORNADAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:portao-principal",
+      "nome": "PORTÃO PRINCIPAL",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        52
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:vazamento-de-oleo",
+      "nome": "VAZAMENTO DE ÓLEO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        52
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:esteiras-e-estilhacos",
+      "nome": "ESTEIRAS E ESTILHAÇOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:atravessar-o-galpao",
+      "nome": "ATRAVESSAR O GALPÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:avancar-(acrobacia-ou-reflexos-cd-15)",
+      "nome": "AVANÇAR (ACROBACIA OU REFLEXOS CD 15)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:carregar-outro-(atletismo-cd-20)",
+      "nome": "CARREGAR OUTRO (ATLETISMO CD 20)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:procurar-caminho-(percepcao-cd-15)",
+      "nome": "PROCURAR CAMINHO (PERCEPÇÃO CD 15)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:maos-da-obra",
+      "nome": "MÃOS DA OBRA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:+-1-por-teste-anterior,-5-sucessos).",
+      "nome": "+ 1 POR TESTE ANTERIOR, 5 SUCESSOS).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        55
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:coracao-da-maquina",
+      "nome": "CORAÇÃO DA MÁQUINA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        55
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:ferragem-retorcida",
+      "nome": "FERRAGEM RETORCIDA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        56
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:criaturas",
+      "nome": "CRIATURAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:glop-de-oleo",
+      "nome": "GLOP DE ÓLEO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:pontos-de-vida-15",
+      "nome": "PONTOS DE VIDA 15",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:braco-mecanico",
+      "nome": "BRAÇO MECÂNICO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:pontos-de-vida-35",
+      "nome": "PONTOS DE VIDA 35",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:defesa-23,-fort-+15,-ref-+5,-von-+10,",
+      "nome": "DEFESA 23, FORT +15, REF +5, VON +10,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:pontos-de-vida-140",
+      "nome": "PONTOS DE VIDA 140",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:kharad-mecanizado",
+      "nome": "KHARAD MECANIZADO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:pontos-de-vida-100",
+      "nome": "PONTOS DE VIDA 100",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:destruam-a-anfora-da-ganancia",
+      "nome": "DESTRUAM A ÂNFORA DA GANÂNCIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        60
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:imposto-de-sangue",
+      "nome": "IMPOSTO DE SANGUE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:em-maramorth",
+      "nome": "EM MARAMORTH",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:luto-e-silencio-na",
+      "nome": "LUTO E SILÊNCIO NA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:ordem-da-luz",
+      "nome": "ORDEM DA LUZ",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:-por-bruno-schlatter",
+      "nome": " POR BRUNO SCHLATTER",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:-arte-por-rafael-motta",
+      "nome": " ARTE POR RAFAEL MOTTA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:cacadores",
+      "nome": "CAÇADORES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:cace-as-criaturas",
+      "nome": "CACE AS CRIATURAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:titanicas-das",
+      "nome": "TITÂNICAS DAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:terras-convergidas!",
+      "nome": "TERRAS CONVERGIDAS!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        62
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:fragmentos",
+      "nome": "FRAGMENTOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:de-nacao",
+      "nome": "DE NAÇÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:o-incidente",
+      "nome": "O INCIDENTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        63
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:little-apple",
+      "nome": "LITTLE APPLE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        64
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:parte-dos-seus-habitantes-o-ama-do-mesmo",
+      "nome": "parte dos seus habitantes o ama do mesmo jeito.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        64
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:dos-cacadores",
+      "nome": "DOS CAÇADORES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        65
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:o-canion",
+      "nome": "O CÂNION",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        65
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:das-serpes",
+      "nome": "DAS SERPES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        65
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:novos-kits",
+      "nome": "NOVOS KITS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        66
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:nova-qualidade-de-artefato:-gigante-(20x",
+      "nome": "NOVA QUALIDADE DE ARTEFATO: GIGANTE (20XP).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        67
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:pequena-demais-para-nos-dois.",
+      "nome": "PEQUENA DEMAIS PARA NÓS DOIS.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:conflitos-titanicos",
+      "nome": "CONFLITOS TITÂNICOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tesouros",
+      "nome": "TESOUROS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:novos-desafios",
+      "nome": "NOVOS DESAFIOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:escamas-de-dragao-quimerico-(30-xp).",
+      "nome": "ESCAMAS DE DRAGÃO QUIMÉRICO (30 XP).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        73
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:encare-destinos-heroicos-e",
+      "nome": "ENCARE DESTINOS HERÓICOS E",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        76
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:repletos-de-reliquias-magicas",
+      "nome": "REPLETOS DE RELÍQUIAS MÁGICAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        76
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:em-campanhas-de-alta-fantasia!",
+      "nome": "EM CAMPANHAS DE ALTA FANTASIA!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        76
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:-por-jose-cerqueira--arte-por-anderson",
+      "nome": " POR JOSÉ CERQUEIRA  ARTE POR ANDERSON JACKAL E CZEPEKU",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        76
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:lendarios",
+      "nome": "LENDÁRIOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        76
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:motivacoes",
+      "nome": "MOTIVAÇÕES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        77
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:&-objetivos",
+      "nome": "& OBJETIVOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        77
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:parte-de-sua-progressao.-em-vez-de-esper",
+      "nome": "parte de sua progressão. Em vez de esperar",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        77
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:parte-importante-da-campanha.",
+      "nome": "parte importante da campanha.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        77
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:jogando-com",
+      "nome": "JOGANDO COM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        78
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:uma-lenda",
+      "nome": "UMA LENDA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        78
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:definindo-seu-destino",
+      "nome": "DEFININDO SEU DESTINO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:sobre-objetivos",
+      "nome": "SOBRE OBJETIVOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:marcos-narrativos",
+      "nome": "MARCOS NARRATIVOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        80
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:planejando-a-historia",
+      "nome": "PLANEJANDO A HISTÓRIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:gerenciando-os-niveis",
+      "nome": "GERENCIANDO OS NÍVEIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:conectando-os-destinos",
+      "nome": "CONECTANDO OS DESTINOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:exemplos-de-destinos-heroicos",
+      "nome": "EXEMPLOS DE DESTINOS HEROICOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:aventureiro",
+      "nome": "AVENTUREIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:curto-prazo",
+      "nome": "CURTO PRAZO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:longo-prazo",
+      "nome": "LONGO PRAZO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:herdeiro",
+      "nome": "HERDEIRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:predestinado",
+      "nome": "PREDESTINADO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:reliquias-de-mundos-magicos",
+      "nome": "RELÍQUIAS DE MUNDOS MÁGICOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:aurora,-a-espada-do-alvorecer",
+      "nome": "AURORA, A ESPADA DO ALVORECER",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:coracao-do-gigante",
+      "nome": "CORAÇÃO DO GIGANTE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:guiando-seu-rpg-de",
+      "nome": "GUIANDO SEU RPG DE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:guiando-seu-rpg-de-fire-emblem",
+      "nome": "GUIANDO SEU RPG DE FIRE EMBLEM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:fire-emblem",
+      "nome": "FIRE EMBLEM",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:com-o-sistema-de",
+      "nome": "COM O SISTEMA DE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:com-o-sistema-de-fabula-ultima",
+      "nome": "COM O SISTEMA DE FABULA ULTIMA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:fabula-ultima",
+      "nome": "FABULA ULTIMA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:estrategia-e",
+      "nome": "ESTRATÉGIA E",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:lideranca",
+      "nome": "LIDERANÇA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:cenarios",
+      "nome": "CENÁRIOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        87
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:artefatos",
+      "nome": "ARTEFATOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        88
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:emblema-de-fogo",
+      "nome": "EMBLEMA DE FOGO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        88
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:armadura-de-ebano",
+      "nome": "ARMADURA DE ÉBANO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        88
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:precisao",
+      "nome": "PRECISÃO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:(ast-+-ast)",
+      "nome": "(AST + AST)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:(des-+-des)",
+      "nome": "(DES + DES)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:(vig-+-vig)-+2",
+      "nome": "(VIG + VIG) +2",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:(des-+-vig)",
+      "nome": "(DES + VIG)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:(vig-+-vig)",
+      "nome": "(VIG + VIG)",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:(ast-+-ast)-+1",
+      "nome": "(AST + AST) +1",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:novas-armas",
+      "nome": "NOVAS ARMAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:mudanca-de-classe",
+      "nome": "MUDANÇA DE CLASSE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        90
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:novas-regras-e-mecanicas-opcionais",
+      "nome": "NOVAS REGRAS E MECÂNICAS OPCIONAIS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        90
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:triangulo-de-armas",
+      "nome": "TRIÂNGULO DE ARMAS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        92
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:e-pentagono-de-elementos",
+      "nome": "E PENTÁGONO DE ELEMENTOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        92
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:tropas-e-combate-em-massa",
+      "nome": "TROPAS E COMBATE EM MASSA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        93
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:montaria",
+      "nome": "MONTARIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:DB-0233:novas-peculiaridades",
+      "nome": "NOVAS PECULIARIDADES",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
     }
   ]
 }

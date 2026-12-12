@@ -1,0 +1,192 @@
+{
+  "material_id": "DB-0188",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.18",
+    "packsCount": 208,
+    "packFoldersCount": 114
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-07T04:37:39.309Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0188:281GywetyFQOEHth",
+      "nome": "T O O L B O X — Dragão Brasil #188, p. 43–52",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0188\\playwright-evidencias\\JournalEntry_281GywetyFQOEHth.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 43",
+          "chars": 351,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 44",
+          "chars": 1998,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 45",
+          "chars": 4558,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 46",
+          "chars": 2087,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 47",
+          "chars": 3772,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 5230,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 4193,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 50",
+          "chars": 3805,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 51",
+          "chars": 1733,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 52",
+          "chars": 2756,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0188:3oIBzhSKbbykKrXF",
+      "nome": "D I C A S D E M E S T R E — Dragão Brasil #188, p. 20–23",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0188\\playwright-evidencias\\JournalEntry_3oIBzhSKbbykKrXF.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 20",
+          "chars": 2055,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 3731,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 3397,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 23",
+          "chars": 3148,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

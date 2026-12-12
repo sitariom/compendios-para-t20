@@ -1,0 +1,40 @@
+{
+ "resumo": {
+  "pdf": "C:/Users/simoe/OneDrive/Documentos/t20/T20/Duelo_de_dragoes/Revista Tormenta20 #2.pdf",
+  "fichas": 3,
+  "completas": 1,
+  "incompletas": 2,
+  "paginas_com_ficha": 2
+ },
+ "fichas": [
+  {
+   "pagina": 18,
+   "nome": "capanga",
+   "tipo_linha": "Humanoide (humano) médio",
+   "nd": "ND 1/2",
+   "texto": "Iniciativa +3, Percepção +2\nDefesa 13, Fort +5, Ref +3, Von +0\nPontos de Vida 7\nDeslocamento 9m (6q)\nCorpo a Corpo Tacape +10 (1d10+5).\nÍmpeto Agressor O capanga recebe +1d10 na rolagem de\ndano de seu primeiro ataque na cena.\nFor 3, Des 1, Con 1, Int –1, Sab 0, Car –1\nEquipamento Tacape. Tesouro Metade.\nGOLEM DE NOR\nND 1/2",
+   "faltando": []
+  },
+  {
+   "pagina": 19,
+   "nome": "thalassa",
+   "tipo_linha": "Humanoide (sereia) médio",
+   "nd": "ND 5",
+   "texto": "Iniciativa +12, Percepção +6, visão no escuro\nDefesa 24, Fort +5, Ref +11, Von +17, redução de frio 30\nPontos de Vida 200\nDeslocamento 9m (6q)\nPontos de Mana 25\nCorpo a Corpo ou À Distância Tridente certeiro x2 +17\n(1d8+5 mais 2d10 frio, 18)\nArmas Árticas (Movimento) Thalassa pode criar uma arma\nsimples ou marcial de uma mão com uma melhoria, feita \nde gelo. A arma dura até o final da cena, conta como uma \narma mágica e causa 2d10 pontos de dano adicionais de \nfrio, além de seu dano normal. Ela costuma optar por um \ntridente certeiro. e\nMagia Gélida Thalassa soma seu Carisma no dano de magias\nque causem dano de frio (já contabilizado).\nDurona (Reação) Sempre que sofre dano, Thalassa pode\nreduzir esse dano à metade. Recarga (fazer um acerto \ncrítico com o tridente ou outra arma ártica).\nEspecialista em Conchas Thalassa sempre pode escolher\n10 quando joga conchas e recebe +4 em seus testes de \nJogatina quando faz isso.\nND 5",
+   "faltando": [
+    "atributos"
+   ]
+  },
+  {
+   "pagina": 19,
+   "nome": "lobo branco",
+   "tipo_linha": "Animal médio",
+   "nd": "ND 1/2",
+   "texto": "Iniciativa +5, Percepção +6, faro, visão na penumbra\nDefesa 14, Fort +6, Ref +3, Von +1\nND 1/2",
+   "faltando": [
+    "PV",
+    "atributos"
+   ]
+  }
+ ]
+}

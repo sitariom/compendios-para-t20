@@ -1,0 +1,222 @@
+{
+  "material_id": "DB-0203",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.7.14",
+    "packsCount": 212,
+    "packFoldersCount": 111
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-06T04:42:58.702Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0203:3fZ7ENBLx62GFnH7",
+      "nome": "O QUE É O LIVRO — Dragão Brasil #203, p. 84–93",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0203\\playwright-evidencias\\JournalEntry_3fZ7ENBLx62GFnH7.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 84",
+          "chars": 1848,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 85",
+          "chars": 2960,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 86",
+          "chars": 2267,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 87",
+          "chars": 1863,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 88",
+          "chars": 2383,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 89",
+          "chars": 2360,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 90",
+          "chars": 2882,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 91",
+          "chars": 2406,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 92",
+          "chars": 1542,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 93",
+          "chars": 2208,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0203:4g1bg1Hqb2FGBPvE",
+      "nome": "RESUMO DA AVENTURA — Dragão Brasil #203, p. 74–83",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0203\\playwright-evidencias\\JournalEntry_4g1bg1Hqb2FGBPvE.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 74",
+          "chars": 576,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 75",
+          "chars": 2604,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 76",
+          "chars": 2699,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 77",
+          "chars": 2608,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 78",
+          "chars": 2735,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 79",
+          "chars": 2420,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 80",
+          "chars": 1116,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 81",
+          "chars": 2249,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 82",
+          "chars": 293,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 83",
+          "chars": 2294,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

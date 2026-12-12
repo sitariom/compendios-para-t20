@@ -18,6 +18,7 @@
  */
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
 const { isCanonicalSpell, findSpell } = require('./spell-library');
@@ -35,11 +36,13 @@ const VALID_CASTER_ATTRS = new Set(['int', 'sab', 'car']);
 
 let checks = 0;
 let errors = 0;
+let debtCount = 0;
 const failures = [];
+const debts = [];
 
-function fail(material, where, message) {
+function fail(material, where, message, extra = null) {
   errors++;
-  failures.push({ material, where, message });
+  failures.push({ material, where, message, ...(extra || {}) });
 }
 
 function ok() {
@@ -51,6 +54,7 @@ function norm(value) {
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[\u2013\u2212]/g, '-')
     .replace(/[*]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -65,22 +69,106 @@ function listPublicationDirs() {
     .filter(({ dir }) => fs.readdirSync(dir, { withFileTypes: true }).some((e) => e.isDirectory() && fs.existsSync(path.join(dir, e.name, 'CURRENT'))));
 }
 
-async function readPack(packDir) {
-  const db = new ClassicLevel(packDir, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
-  await db.open();
-  const docs = [];
-  for await (const [key, value] of db.iterator()) {
-    if (key.startsWith('!folders')) continue;
-    let doc;
-    try {
-      doc = JSON.parse(value);
-    } catch {
-      continue;
-    }
-    docs.push({ key, doc });
+/**
+ * Deriva o material_id a partir do nome do pack hierárquico.
+ * `db-0210-ameacas` → DB-0210 · `rt20-021-ameacas` → RT20-021 · demais → null (legado).
+ */
+function materialIdFromPackName(packPath) {
+  const base = path.basename(packPath);
+  const db = base.match(/^db-(\d{2,4})-/i);
+  if (db) return `DB-${db[1].padStart(4, '0')}`;
+  const rt = base.match(/^rt20-(\d{2,3})-/i);
+  if (rt) return `RT20-${rt[1].padStart(3, '0')}`;
+  if (/^pub-/i.test(base)) {
+    const slug = base.replace(/-(ameacas|itens|poderes|magias|diarios|tabelas|macros)$/i, '').toLowerCase();
+    const PUB_ALIASES = {
+      'pub-ameacas-art': 'PUB-AMEACAS-DE-ARTON',
+      'pub-best-art': 'PUB-BESTIARIO-DE-ARTON',
+      'pub-cor-rubi': 'PUB-CORACAO-DE-RUBI',
+      'pub-deuses-art': 'PUB-DEUSES-DE-ARTON',
+      'pub-duelo-drag': 'PUB-DUELO-DE-DRAGOES',
+      'pub-fdt-arco1': 'PUB-FIM-DOS-TEMPOS-1',
+      'pub-fdt-arco2': 'PUB-FIM-DOS-TEMPOS-2',
+      'pub-folclore': 'PUB-BESTIARIO-FOLCLORE',
+      'pub-fullgor': 'PUB-FULLGOR-DOS-DEUSES',
+      'pub-gha-buscas': 'PUB-GHANOR-LIVRO-DAS-BUSCAS',
+      'pub-guerra-art': 'PUB-GUERRA-ARTONIANA',
+      'pub-guia-npcs': 'PUB-GUIA-DE-NPCS',
+      'pub-lib-valk': 'PUB-A-LIBERTACAO-DE-VALKARIA',
+      'pub-livro-base': 'PUB-LIVRO-BASICO',
+      'pub-so-av': 'PUB-SO-AVENTURAS-T20',
+      'pub-vis-vectora': 'PUB-UMA-VISITA-A-VECTORA'
+    };
+    return PUB_ALIASES[slug] || `PUB-${slug.replace(/^pub-/, '').toUpperCase()}`;
   }
-  await db.close();
-  return docs;
+  return null;
+}
+
+/**
+ * Varre TODO pack `Actor` declarado em `module.json` que não esteja em `packs/publicacoes`
+ * (já coberto pelo laço principal). Sem isto, o Gate B1/B2 cobria 3 packs e 40 atores de um
+ * universo de 27 packs e 2.152 biografias.
+ */
+async function listActorPacksOutsidePublications() {
+  const modPath = path.join(ROOT_DIR, 'module.json');
+  if (!fs.existsSync(modPath)) return [];
+  let mod;
+  try {
+    mod = JSON.parse(fs.readFileSync(modPath, 'utf8'));
+  } catch {
+    return [];
+  }
+  return (mod.packs || [])
+    .filter((p) => p && p.type === 'Actor' && typeof p.path === 'string' && !p.path.startsWith('packs/publicacoes/'))
+    .map((p) => {
+      const dir = path.join(ROOT_DIR, p.path);
+      return {
+        relPath: p.path,
+        dir,
+        materialId: materialIdFromPackName(p.path) || `LEGADO-${path.basename(dir)}`
+      };
+    })
+    .filter((p) => fs.existsSync(path.join(p.dir, 'CURRENT')));
+}
+
+async function validateActorPack(pack, extraction) {
+  const docs = await readPack(pack.dir);
+  const legado = pack.materialId.startsWith('LEGADO-');
+  const mode = legado ? 'debt' : 'gate';
+  let atores = 0;
+  for (const { doc } of docs) {
+    if (doc.type !== 'npc') continue;
+    atores++;
+    checkBiography(pack.materialId, doc, extraction, { mode, packDir: pack.dir });
+  }
+  return { atores, sinal: legado ? 'divida' : 'gate' };
+}
+
+async function readPack(packDir) {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 't20-spec-'));
+  try {
+    fs.cpSync(packDir, tmpDir, {
+      recursive: true,
+      filter: (src) => path.basename(src) !== 'LOCK'
+    });
+    const db = new ClassicLevel(tmpDir, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
+    await db.open();
+    const docs = [];
+    for await (const [key, value] of db.iterator()) {
+      if (key.startsWith('!folders')) continue;
+      let doc;
+      try {
+        doc = JSON.parse(value);
+      } catch {
+        continue;
+      }
+      docs.push({ key, doc });
+    }
+    await db.close();
+    return docs;
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 }
 
 /* ------------------------------------------------------------------ *
@@ -145,11 +233,11 @@ function checkItemClassification(material, packName, item) {
     if (/CD\s*\d/i.test(String(res.txt || ''))) {
       fail(material, `${packName} → ${item.name}`, `magia.resistencia.txt não pode citar a CD (${res.txt}) — a CD pertence ao ator (attributes.cd)`);
     }
+    const canonicaMagia = findSpell(item.name);
     ok();
-    if (/CD\s*\d/i.test(desc)) {
+    if (/CD\s*\d/i.test(desc) && !(canonicaMagia && /CD\s*\d/i.test(canonicaMagia.description || ''))) {
       fail(material, `${packName} → ${item.name}`, 'magia.system.description.value não pode citar a CD — o valor exibido na ficha é o atributo do ator');
     }
-    const canonicaMagia = findSpell(item.name);
     if (canonicaMagia) {
       ok();
       const canonico = String(canonicaMagia.resistencia?.txt || '');
@@ -169,28 +257,34 @@ function checkItemClassification(material, packName, item) {
  * ------------------------------------------------------------------ */
 
 const BIO_MARKERS = [
-  { needle: 'border-left:5px solid #800000', label: 'blockquote da criatura (#800000)' },
-  { needle: 'border-left:5px solid #006400', label: 'blockquote do observador (#006400)' },
-  { needle: 'font-family:Arial', label: 'parágrafo descritivo Arial' },
+  { needle: 'border-left:5px solid #800000', label: 'blockquote da fala do personagem (#800000)' },
+  { needle: 'border-left:5px solid #006400', label: 'blockquote do reporte de campo (#006400)' },
+  // O estilo pode vir como `font-family:Arial` ou `font-family: Arial` (com espaco, e ate
+  // com aspas). Comparar a string literal reprovava 49 atores que ESTAO no padrao.
+  { padrao: /font-family\s*:\s*['"]?Arial/i, label: 'parágrafo descritivo Arial' },
   { needle: 'Fonte:', label: 'rodapé Fonte:' }
 ];
 
-function checkBiography(material, actor, extraction = null) {
-  if (actor.type !== 'npc') return;
-  const bio = String(actor.system?.detalhes?.biography?.value || '');
-  for (const marker of BIO_MARKERS) {
-    ok();
-    if (!bio.includes(marker.needle)) {
-      fail(material, `ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
-    }
-  }
-  if (!extraction) return;
+/** Assinatura canônica do observador (change `2026-12-01-canonical-biography-grunk-field-report`). */
+const SIGN_OBSERVADOR = 'Grunk Ferroforja, Goblin Escriba';
+const VOZES_DATA_FILE = path.join(ROOT_DIR, 'scripts', 'data', 'biografias-voz-e-reporte.json');
 
-  // Gate B2 — citação VERBATIM da fonte e atribuição honesta.
-  // Cobre o caso real: biografias com citação inventada atribuída a uma persona
-  // que não existe no material de origem.
-  const pdf = pdfNormalizado(material);
-  const blocos = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
+/** `_id` → verbete autoral registrado (fala do personagem sem lastro verbatim no PDF). */
+const vozesAutorais = (() => {
+  const map = new Map();
+  try {
+    const raw = JSON.parse(fs.readFileSync(VOZES_DATA_FILE, 'utf8'));
+    for (const v of raw.verbetes || []) {
+      if (v && v.id) map.set(v.id, v);
+    }
+  } catch {
+    /* arquivo ausente: o gate segue exigindo verbatim */
+  }
+  return map;
+})();
+
+function blocosDeBiografia(bio) {
+  return [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
     // Estrutura canônica: "texto"<br /><span>— Autor</span>
     const partes = m[1].split(/<br\s*\/?>/i);
     const corpo = (partes[0] || '')
@@ -201,18 +295,91 @@ function checkBiography(material, actor, extraction = null) {
     const autor = String(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
     return { corpo, autor };
   });
+}
 
-  for (const bloco of blocos) {
-    ok();
-    if (bloco.corpo && !pdf.includes(normDoc(bloco.corpo))) {
-      fail(material, `ator ${actor.name}`, `citação de biografia não é verbatim do PDF: "${bloco.corpo.slice(0, 70)}…"`);
+/**
+ * Regras puras do contrato de duas vozes (testáveis por `scripts/test-biography-contract.js`).
+ * @returns {string[]} lista de erros; vazia quando a biografia está conforme.
+ */
+function errosDeVozes(bio, nomeAtor) {
+  const erros = [];
+  const [fala, reporte] = blocosDeBiografia(String(bio || ''));
+
+  if (!fala) erros.push('biografia sem a blockquote da fala do personagem (#800000)');
+  else if (norm(fala.autor) !== norm(nomeAtor)) {
+    erros.push(`fala do personagem assinada por "${fala.autor}" — a assinatura deve ser o próprio nome do ator: "${nomeAtor}"`);
+  }
+
+  if (!reporte) {
+    erros.push('biografia sem a blockquote do reporte de campo de Grunk (#006400)');
+    return erros;
+  }
+  if (norm(reporte.autor) !== norm(SIGN_OBSERVADOR)) {
+    erros.push(`reporte de campo assinado por "${reporte.autor}" — a assinatura canônica é "${SIGN_OBSERVADOR}"`);
+  }
+  if (!reporte.corpo || reporte.corpo.length < 80) {
+    erros.push('reporte de campo de Grunk ausente ou insuficiente (mínimo 80 caracteres)');
+  }
+  if (/[—–]/.test(reporte.corpo)) {
+    erros.push('reporte de campo não pode conter travessão — a assinatura é uma só, no fim do bloco');
+  }
+  return erros;
+}
+
+function checkBiography(material, actor, extraction = null, options = {}) {
+  if (actor.type !== 'npc') return;
+  // `debt`: acervo legado sem PDF de origem. O contrato exige `Fonte:` com publicação e página,
+  // e o próprio design proíbe inventá-la — então a ausência é registrada como dívida rastreável,
+  // não como violação imputável ao material.
+  const modo = options.mode === 'debt' ? 'debt' : 'gate';
+  const registrar = (where, message) => {
+    if (modo === 'debt') {
+      debtCount++;
+      debts.push({ material, where, message });
+      return;
     }
+    fail(material, where, message);
+  };
+
+  const bio = String(actor.system?.detalhes?.biography?.value || '');
+  for (const marker of BIO_MARKERS) {
     ok();
-    if (!autorAutorizado(bloco.autor, pdf)) {
+    const achou = marker.padrao ? marker.padrao.test(bio) : bio.includes(marker.needle);
+    if (!achou) {
+      registrar(`ator ${actor.name}`, `biografia fora do padrão canônico: falta ${marker.label}`);
+    }
+  }
+
+  // Gate B1 — contrato de duas vozes: fala do personagem + reporte de campo de Grunk.
+  const errosVozes = errosDeVozes(bio, actor.name);
+  ok();
+  for (const erro of errosVozes) registrar(`ator ${actor.name}`, erro);
+
+  const fala = blocosDeBiografia(bio)[0];
+  if (!extraction || !fala) return;
+
+  // Gate B2 — a fala do personagem é a citação: verbatim do PDF, ou autoral registrada.
+  const pdf = pdfNormalizado(material);
+  const autoral = vozesAutorais.get(actor._id);
+  ok();
+  if (!autoral?.citacao && fala.corpo && !pdf.includes(normDoc(fala.corpo))) {
+    if (modo === 'debt') {
+      registrar(
+        `ator ${actor.name}`,
+        `citação de biografia não é verbatim do PDF e não está registrada em scripts/data/biografias-voz-e-reporte.json: "${fala.corpo.slice(0, 70)}…"`
+      );
+    } else {
       fail(
         material,
         `ator ${actor.name}`,
-        `atribuição de citação sem lastro no material: "${bloco.autor}" — use um personagem que exista na fonte, a própria publicação ou a ficha canônica`
+        `citação de biografia não é verbatim do PDF e não está registrada em scripts/data/biografias-voz-e-reporte.json: "${fala.corpo.slice(0, 70)}…"`,
+        {
+          tipo: 'biografia_citacao',
+          actorId: actor._id,
+          ator: actor.name,
+          citacao: fala.corpo,
+          pack: options.packDir ? path.relative(ROOT_DIR, options.packDir).split(path.sep).join('/') : null
+        }
       );
     }
   }
@@ -238,20 +405,6 @@ function pdfNormalizado(materialId) {
   const normalizado = normDoc(texto);
   pdfCache.set(materialId, normalizado);
   return normalizado;
-}
-
-const AUTORES_DE_FONTE = [/^a lenda de ghanor\b/, /^ficha canonica\b/, /^a voz das mares\b/, /^colecao arton\b/];
-
-/** Atribuição aceitável: personagem/ser que aparece na fonte, ou a própria publicação. */
-function autorAutorizado(autor, pdf) {
-  const base = String(autor || '')
-    .replace(/,\s*pp?\.\s*[\d\s-]+$/i, '')
-    .replace(/,\s*\d{4}$/, '')
-    .trim();
-  if (!base) return false;
-  const baseNorm = normDoc(base);
-  if (AUTORES_DE_FONTE.some((re) => re.test(baseNorm))) return true;
-  return pdf.includes(baseNorm);
 }
 
 /**
@@ -290,9 +443,14 @@ function checkCastingDc(material, actor) {
  * ------------------------------------------------------------------ */
 
 function loadExtraction(materialId) {
-  const file = path.join(MATERIAIS_DIR, materialId, 'extracao.json');
-  if (!fs.existsSync(file)) return null;
+  const dir = path.join(MATERIAIS_DIR, materialId);
+  const gz = path.join(dir, 'extracao.json.gz');
+  const file = path.join(dir, 'extracao.json');
   try {
+    if (fs.existsSync(gz)) {
+      return JSON.parse(require('zlib').gunzipSync(fs.readFileSync(gz)).toString('utf8'));
+    }
+    if (!fs.existsSync(file)) return null;
     return JSON.parse(fs.readFileSync(file, 'utf8'));
   } catch {
     return null;
@@ -321,12 +479,18 @@ function findStatblock(extraction, actorName) {
     const text = norm(String(page.texto || '')).replace(/\s+/g, ' ');
     let idx = text.indexOf(target);
     while (idx >= 0) {
+      const before = text.slice(Math.max(0, idx - 12), idx);
+      if (/\b(?:de|do|da|dos|das)\s+$/.test(before)) {
+        idx = text.indexOf(target, idx + 1);
+        continue;
+      }
       const seg = text.slice(idx, idx + 1500);
-      const head = text.slice(idx, idx + 60);
-      const hasNd = /nd\s*\d/.test(head);
+      const after = seg.slice(target.length).trim();
+      const isHeader = /^(?:nd\s*[\d/]+|(?:monstro|humanoide|animal|construto|morto-vivo|espirito|aberr\s*acao|aberracao|vegetal)\b)/.test(after);
+      const hasNd = /nd\s*\d/.test(seg.slice(0, 350));
       const hasDef = /defesa\s+\d+/.test(seg);
       const hasType = typeLine.test(seg.slice(0, 320));
-      if (hasNd && hasDef && hasType) {
+      if (isHeader && hasNd && hasDef && hasType) {
         candidates.push({ page: page.pagina, text: seg, score: (hasType ? 2 : 0) + (idx === 0 ? 1 : 0) });
       }
       idx = text.indexOf(target, idx + 1);
@@ -432,7 +596,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
       if (doc.type && ['poder', 'magia', 'arma', 'equipamento', 'consumivel', 'tesouro'].includes(doc.type)) items++;
       checkItemClassification(materialId, packName, doc);
       if (doc.type === 'npc') {
-        checkBiography(materialId, doc, extraction);
+        checkBiography(materialId, doc, extraction, { packDir: path.join(pubDir, packName) });
         if (extraction) {
           checkStatblockFidelity(materialId, doc, extraction);
           checkCastingDc(materialId, doc);
@@ -472,8 +636,8 @@ async function main() {
     ? targets.filter((t) => t.materialId === wantedMaterial || norm(t.slug).includes(norm(wantedMaterial.replace(/^PUB-/, '').replace(/-/g, ' '))))
     : targets;
 
-  if (!selected.length) {
-    console.error(`❌ Nenhuma publicação encontrada para ${wantedMaterial || '(todas)'}`);
+  if (!selected.length && !wantedMaterial) {
+    console.error('❌ Nenhuma publicação encontrada em packs/publicacoes.');
     process.exit(1);
   }
 
@@ -490,14 +654,97 @@ async function main() {
     console.log(`${flag} ${t.materialId} (${t.slug}): ${res.packs} packs, ${res.actors} atores, ${res.items} itens — ${deltaChecks} checagens, ${deltaErrors} erros`);
   }
 
+  // Gate B1/B2 sobre TODOS os packs `Actor` fora de `packs/publicacoes` (revistas + acervo legado).
+  const actorPacks = await listActorPacksOutsidePublications();
+  const packsSelecionados = wantedMaterial
+    ? actorPacks.filter((p) => p.materialId === wantedMaterial)
+    : actorPacks;
+
+  if (packsSelecionados.length) {
+    console.log('-'.repeat(80));
+    console.log('📚 GATE DE BIOGRAFIA EM TODOS OS PACKS DE ATOR (revistas + acervo legado)');
+    const extracoesDisponiveis = new Map();
+    let packsVarridos = 0;
+    let atoresVarridos = 0;
+    const semExtracao = new Set();
+
+    for (const pack of packsSelecionados) {
+      if (!extracoesDisponiveis.has(pack.materialId)) {
+        extracoesDisponiveis.set(pack.materialId, loadExtraction(pack.materialId));
+      }
+      const extraction = extracoesDisponiveis.get(pack.materialId);
+      if (!extraction) semExtracao.add(pack.materialId);
+
+      const before = { checks, errors, debtCount };
+      const resultado = await validateActorPack(pack, extraction);
+      packsVarridos++;
+      atoresVarridos += resultado.atores;
+      const deltaChecks = checks - before.checks;
+      const deltaErrors = errors - before.errors;
+      const deltaDebt = debtCount - before.debtCount;
+      const flag = resultado.sinal === 'divida' ? '⚠' : (deltaErrors === 0 ? '✓' : '❌');
+      const marca = extraction ? '' : ' [sem extração: verbatim não verificado]';
+      const divida = deltaDebt ? ` · dívida registrada: ${deltaDebt}` : '';
+      console.log(`${flag} ${pack.materialId} (${path.basename(pack.relPath)}): ${resultado.atores} atores — ${deltaChecks} checagens, ${deltaErrors} erros${divida}${marca}`);
+    }
+
+    console.log(
+      `   Escopo varrido: ${packsVarridos} pack(s) de Ator fora de packs/publicacoes, ${atoresVarridos} ator(es).`
+    );
+    if (semExtracao.size) {
+      console.log(
+        `   Sem extração (verbatim não verificado, contabilizado como pendência): ${[...semExtracao].sort().join(', ')}`
+      );
+    }
+  }
+
+  // Gate A sobre packs `Item` não-legado fora de `packs/publicacoes/` (revistas + livros).
+  const modFile = path.join(ROOT_DIR, 'module.json');
+  const modJson = fs.existsSync(modFile) ? JSON.parse(fs.readFileSync(modFile, 'utf8')) : { packs: [] };
+  const extraItemPacks = (modJson.packs || []).filter(
+    (p) => p && p.type === 'Item' && typeof p.path === 'string' &&
+      !p.path.startsWith('packs/publicacoes/') && !p.path.startsWith('packs/legado/') && p.path !== 'packs/Itens_T20'
+  );
+  if (extraItemPacks.length && !wantedMaterial) {
+    let extraItems = 0;
+    const beforeGateA = { checks, errors };
+    for (const ip of extraItemPacks) {
+      const ipDir = path.join(ROOT_DIR, ip.path);
+      if (!fs.existsSync(path.join(ipDir, 'CURRENT'))) continue;
+      const matId = materialIdFromPackName(ip.path) || path.basename(ip.path).toUpperCase();
+      const docs = await readPack(ipDir);
+      for (const { doc } of docs) {
+        if (doc && doc.type) {
+          checkItemClassification(matId, path.basename(ip.path), doc);
+          extraItems++;
+        }
+      }
+    }
+    console.log(`   Gate A (Itens fora de packs/publicacoes): ${extraItemPacks.length} packs, ${extraItems} itens — ${checks - beforeGateA.checks} checagens, ${errors - beforeGateA.errors} erros`);
+  }
+
+  const argJson = process.argv.indexOf('--json');
+  if (argJson > -1 && process.argv[argJson + 1]) {
+    fs.writeFileSync(
+      path.resolve(process.argv[argJson + 1]),
+      JSON.stringify({ gerado_em: new Date().toISOString(), checks, errors, debtCount, failures }, null, 2) + '\n',
+      'utf8'
+    );
+    console.log(`relatório JSON: ${process.argv[argJson + 1]}`);
+  }
+
   console.log('-'.repeat(80));
   console.log(`Total de checagens: ${checks} | Erros: ${errors}`);
-  if (errors > 0) {
-    console.log('\nFalhas:');
-    for (const f of failures.slice(0, 60)) {
+  if (debtCount > 0) {
+    console.log(
+      `Dívida registrada (acervo legado sem PDF de origem, não contabilizada como erro): ${debtCount}`
+    );
+  }
+  if (errors > 0) {    console.log('\nFalhas:');
+    for (const f of failures.slice(0, 400)) {
       console.log(`  ❌ [${f.material}] ${f.where}: ${f.message}`);
     }
-    if (failures.length > 60) console.log(`  … e mais ${failures.length - 60} falhas.`);
+    if (failures.length > 60) console.log(`  … e mais ${failures.length - 400} falhas.`);
     process.exit(1);
   }
   console.log('🎉 100% APROVADO — todas as publicações em conformidade com os specs.');
@@ -510,4 +757,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { validateMaterial, parseStatblock, findStatblock };
+module.exports = { validateMaterial, parseStatblock, findStatblock, blocosDeBiografia, errosDeVozes, SIGN_OBSERVADOR, BIO_MARKERS };

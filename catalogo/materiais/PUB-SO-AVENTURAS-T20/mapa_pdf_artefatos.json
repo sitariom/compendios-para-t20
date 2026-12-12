@@ -1,0 +1,2167 @@
+{
+  "material_id": "PUB-SO-AVENTURAS-T20",
+  "cobertura_extracao": "91% (148/163)",
+  "gerado_em": "2026-12-01T16:25:55.859Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:ferimentos-(2d8+2),-1d4+1-essencias-de-m",
+      "nome": "ferimentos (2d8+2), 1d4+1 essências de mana",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:bandido",
+      "nome": "Bandido",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        34
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tuk-tuk",
+      "nome": "Tuk-tuk",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:molag,",
+      "nome": "Molag,",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        36
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:caius-&-ticius",
+      "nome": "Caius & Ticius",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        52
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:mevio",
+      "nome": "Mévio",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:&-sitarossz",
+      "nome": "& Sitarossz",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:enxame-de-salamandras",
+      "nome": "Enxame de Salamandras",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-tres",
+      "nome": "Aventura Três",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        70
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:bando-de-kobolds",
+      "nome": "Bando de Kobolds",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:2d12+15-pontos-de-dano-de-corte;-reflexo",
+      "nome": "2d12+15 pontos de dano de corte; Reflexos CD 25 evita;",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:recompensas-da-parte-1",
+      "nome": "Recompensas da Parte 1",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        83
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:esqueleto",
+      "nome": "Esqueleto",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        88
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:batalha-de-malpetrim",
+      "nome": "Batalha de Malpetrim",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tormenta-alfa",
+      "nome": "Tormenta Alfa",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        90
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:nevoa-viva",
+      "nome": "Névoa Viva",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        91
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:com-um-perigo-complexo.",
+      "nome": "com um perigo complexo.",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        106
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:norla-zinfraud",
+      "nome": "Norla Zinfraud",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        110
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:inigo,-espadachim-bandido",
+      "nome": "Inigo, Espadachim Bandido",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        111
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:capangas",
+      "nome": "Capangas",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:taerir-hordiggard",
+      "nome": "Taerir Hordiggard",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        114
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:astos-tivanor",
+      "nome": "Astos Tivanor",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:dos-gnolls-escravistas",
+      "nome": "dos Gnolls Escravistas",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        118
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:de-gorsengred",
+      "nome": "de Gorsengred",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        119
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:briga-em-familia",
+      "nome": "Briga em Família",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        121
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:escalar-o-vulcao",
+      "nome": "Escalar o Vulcão",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        144
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:de-galrasia",
+      "nome": "de Galrasia",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        146
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:para-extrair).",
+      "nome": "para extrair).",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        147
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:besouro-gigante",
+      "nome": "Besouro Gigante",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        148
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:luminescente",
+      "nome": "Luminescente",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        149
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:filha-do-oceano",
+      "nome": "Filha do Oceano",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        150
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tesouro-nenhum.",
+      "nome": "tesouro Nenhum.",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        151
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tarantuloide",
+      "nome": "Tarantuloide",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        152
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:voraci-guarda",
+      "nome": "Voraci Guarda",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        153
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:npc-&-criaturas",
+      "nome": "NPC & Criaturas",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:npcs-&-criaturas",
+      "nome": "NPCs & Criaturas",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        161
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        4,
+        5,
+        10,
+        26,
+        40,
+        47,
+        55,
+        56,
+        69,
+        73,
+        74,
+        109,
+        118,
+        119,
+        123,
+        137
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:bola-de-fogo",
+      "nome": "Bola de Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        9,
+        14,
+        15,
+        30,
+        31,
+        37,
+        71,
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:fisico-divino",
+      "nome": "Físico Divino",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        12,
+        69
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:imobilizar",
+      "nome": "Imobilizar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        13,
+        148
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        19,
+        20,
+        34,
+        36,
+        52,
+        62,
+        68,
+        69,
+        70,
+        71,
+        74,
+        81,
+        85,
+        89,
+        90,
+        95,
+        111,
+        114,
+        115,
+        117,
+        118,
+        121,
+        125,
+        136,
+        137,
+        142,
+        143,
+        147,
+        148,
+        152,
+        153,
+        161
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:queda-suave",
+      "nome": "Queda Suave",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23,
+        30,
+        47,
+        68,
+        79,
+        82,
+        84,
+        89,
+        90,
+        93,
+        118,
+        138,
+        139,
+        140,
+        142,
+        146
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        23,
+        27,
+        49,
+        61,
+        112,
+        135,
+        138
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        24,
+        47,
+        56,
+        104,
+        105
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:primor-atletico",
+      "nome": "Primor Atlético",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        27,
+        137
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        30,
+        36,
+        44,
+        49,
+        59,
+        60,
+        107,
+        127,
+        151
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        30,
+        67,
+        68,
+        77,
+        114
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        30,
+        57,
+        83,
+        121,
+        126,
+        130,
+        131,
+        142,
+        155
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        47,
+        56,
+        73,
+        76,
+        77,
+        102,
+        115,
+        137
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        39,
+        41,
+        45,
+        53,
+        67
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:legiao",
+      "nome": "Legião",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        43,
+        110,
+        148
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        43,
+        44,
+        45,
+        47,
+        48,
+        49,
+        51,
+        53,
+        131,
+        154
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        43,
+        46,
+        49,
+        53,
+        67,
+        68,
+        84,
+        88,
+        106,
+        117,
+        148,
+        150,
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:visao-mistica",
+      "nome": "Visão Mística",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:servo-morto-vivo",
+      "nome": "Servo Morto-Vivo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        45,
+        137,
+        148
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:abencoar-alimentos",
+      "nome": "Abençoar Alimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        46
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:toque-vampirico",
+      "nome": "Toque Vampírico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:suporte-ambiental",
+      "nome": "Suporte Ambiental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        49,
+        160,
+        161
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:conjurar-mortos-vivos",
+      "nome": "Conjurar Mortos-Vivos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:augurio",
+      "nome": "Augúrio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        50
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:profanar",
+      "nome": "Profanar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        51
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:infligir-ferimentos",
+      "nome": "Infligir Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        53,
+        69,
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:criar-ilusao",
+      "nome": "Criar Ilusão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        59
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:consagrar",
+      "nome": "Consagrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        62,
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        65,
+        78,
+        81,
+        82,
+        84,
+        85,
+        87,
+        91,
+        104,
+        118,
+        130,
+        131,
+        132,
+        135,
+        152
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:despedacar",
+      "nome": "Despedaçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        67,
+        69,
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:raio-do-enfraquecimento",
+      "nome": "Raio do Enfraquecimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:escudo-da-fe",
+      "nome": "Escudo da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:marca-da-obediencia",
+      "nome": "Marca da Obediência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        71,
+        119
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:seta-infalivel",
+      "nome": "Seta Infalível",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        77,
+        89,
+        147,
+        156,
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:campo-de-forca",
+      "nome": "Campo de Força",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        89,
+        112,
+        114,
+        146
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:amarras-etereas",
+      "nome": "Amarras Etéreas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        89,
+        111
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        89,
+        143
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:dissipar-magia",
+      "nome": "Dissipar Magia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        89,
+        114,
+        156,
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:dificultar-deteccao",
+      "nome": "Dificultar Detecção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        98
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:salto-dimensional",
+      "nome": "Salto Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        102
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:armadura-arcana",
+      "nome": "Armadura Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        111,
+        156,
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:flecha-acida",
+      "nome": "Flecha Ácida",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        112,
+        118
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:enfeiticar",
+      "nome": "Enfeitiçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        114,
+        117,
+        118,
+        148
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        114
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:globo-de-invulnerabilidade",
+      "nome": "Globo de Invulnerabilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        114
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:invulnerabilidade",
+      "nome": "Invulnerabilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        114
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:adaga-mental",
+      "nome": "Adaga Mental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:imagem-espelhada",
+      "nome": "Imagem Espelhada",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:ilusao-lacerante",
+      "nome": "Ilusão Lacerante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        117
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        118
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:teletransporte",
+      "nome": "Teletransporte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        126
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:enxame-de-pestes",
+      "nome": "Enxame de Pestes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        146
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:metamorfose",
+      "nome": "Metamorfose",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        147
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:ferver-sangue",
+      "nome": "Ferver Sangue",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        147
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:marionete",
+      "nome": "Marionete",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        148
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:sussurros-insanos",
+      "nome": "Sussurros Insanos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        149
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:miragem",
+      "nome": "Miragem",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        150
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:semiplano",
+      "nome": "Semiplano",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        154
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tranca-arcana",
+      "nome": "Tranca Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        155
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-13)",
+      "nome": "Tabela (p. 13)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        13
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-17)",
+      "nome": "Tabela (p. 17)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        17
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-o-submundo-de-vectora",
+      "nome": "Parte 2: o submundo de Vectora",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        19
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-21)",
+      "nome": "Tabela (p. 21)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        21
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-27)",
+      "nome": "Tabela (p. 27)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        27
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-um",
+      "nome": "Aventura Um",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:capitulo-6:-o-mestre).",
+      "nome": "Capítulo 6: O Mestre).",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-37)",
+      "nome": "Tabela (p. 37)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        37
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-dois",
+      "nome": "Aventura Dois",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        46
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-53)",
+      "nome": "Tabela (p. 53)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        53
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-tres",
+      "nome": "Aventura Três",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-da-aventura.",
+      "nome": "parte da aventura.",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        65
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-71)",
+      "nome": "Tabela (p. 71)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        71
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-quatro",
+      "nome": "Aventura Quatro",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        78
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:capitulo-6:-o-mestre),-nesse-caso,-odara",
+      "nome": "Capítulo 6: O Mestre), nesse caso, Odara começa a 30",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-89)",
+      "nome": "Tabela (p. 89)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-cinco",
+      "nome": "Aventura Cinco",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        100
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-121)",
+      "nome": "Tabela (p. 121)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        121
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-127)",
+      "nome": "Tabela (p. 127)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        127
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-em-busca-da-cura",
+      "nome": "parte 2: Em busca da cura",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        135
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-seis",
+      "nome": "Aventura Seis",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        140
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-143)",
+      "nome": "Tabela (p. 143)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        143
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-149)",
+      "nome": "Tabela (p. 149)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        149
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-151)",
+      "nome": "Tabela (p. 151)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        151
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-160)",
+      "nome": "Tabela (p. 160)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        160
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:tabela-(p.-161)",
+      "nome": "Tabela (p. 161)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        161
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-1:-sob-os-ceus-de-vectora-.....",
+      "nome": "Aventura 1: Sob os céus de vectora ......7",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-a-espada-de-sir-gorboduc-......",
+      "nome": "Parte 1: A Espada de Sir Gorboduc ..............................9",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-o-submundo-de-vectora-.........",
+      "nome": "Parte 2: O Submundo de Vectora ...............................17",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-3:-a-catedral-invertida-..........",
+      "nome": "Parte 3: A Catedral Invertida ......................................22",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-2:-casamento-sombrio-..........",
+      "nome": "Aventura 2: Casamento Sombrio ............37",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-um-estranho-jantar-............",
+      "nome": "Parte 1: Um Estranho Jantar ......................................39",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-bryann-&-yrene-................",
+      "nome": "Parte 2: Bryann & Yrene .............................................43",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-3:-a-ira-de-mevio-................",
+      "nome": "Parte 3: A Ira de Mévio ...............................................45",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-3:-o-covil-do-terceiro-........",
+      "nome": "Aventura 3: O Covil do Terceiro ........53",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-o-povoado-.....................",
+      "nome": "Parte 1: O Povoado .....................................................55",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-rumo-ao-covil-.................",
+      "nome": "Parte 2: Rumo ao Covil ...............................................59",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-3:-contra-a-mulher-dragao-........",
+      "nome": "Parte 3: Contra a Mulher-Dragão ...............................64",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-4:-dia-de-tormenta-............",
+      "nome": "Aventura 4: Dia de Tormenta .......................71",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-uma-s-.........................",
+      "nome": "Parte 1: Uma S ............................................................72",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-o-covil-rubro-.................",
+      "nome": "Parte 2: O Covil Rubro ...............................................82",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-5:-briga-em-familia-...........",
+      "nome": "Aventura 5: Briga em família ......................91",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-entrando-em-um-ninho-de-cobras-",
+      "nome": "Parte 1: Entrando em um Ninho de Cobras ...............93",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-cidade-da-traicao-.............",
+      "nome": "Parte 2: Cidade da Traição ........................................101",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-6:-expedicao-de-darvos-........",
+      "nome": "Aventura 6: Expedição de darvos .........121",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-para-galrasia!-................",
+      "nome": "Parte 1: Para Galrasia! ..............................................123",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-em-busca-da-cura-..............",
+      "nome": "Parte 2: Em Busca da Cura .......................................133",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        3
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:leia-o-livro",
+      "nome": "LEIA O LIVRO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-e-criar-os-personagens.-claro-q",
+      "nome": "aventura e criar os personagens. Claro que os joga-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-e-a-diversao-dos-outros-jogador",
+      "nome": "aventura e a diversão dos outros jogadores. Expli-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-um:",
+      "nome": "Aventura Um:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-dois:",
+      "nome": "Aventura Dois:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        6
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-tres:",
+      "nome": "Aventura Três:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-quatro:",
+      "nome": "Aventura Quatro:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-cinco:",
+      "nome": "Aventura Cinco:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-seis:",
+      "nome": "Aventura Seis:",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-um",
+      "nome": "Aventura Um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        8
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-a-espada-de-sir-gorboduc",
+      "nome": "Parte 1: A Espada de Sir Gorboduc",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-e-apenas-ser-vista,-mas-em-brev",
+      "nome": "aventura é apenas ser vista, mas em breve ela será",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        14
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-do-caminho-previsto-—-e",
+      "nome": "aventura do caminho previsto — e",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        18
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-o-submundo-de-vectora",
+      "nome": "Parte 2: o submundo de Vectora",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        19
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-da-aventura.",
+      "nome": "parte da aventura.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-3:-a-catedral-invertida",
+      "nome": "Parte 3: a catedral invertida",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        24
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:capitulo-6:-o-mestre).",
+      "nome": "Capítulo 6: O Mestre).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        35
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-dois",
+      "nome": "Aventura Dois",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-um-estranho-jantar",
+      "nome": "Parte 1: um estranho jantar",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        41
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:ate-que-tenham-partido!”",
+      "nome": "ATÉ QUE TENHAM PARTIDO!”",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        43
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-bryann-&-yrene",
+      "nome": "Parte 2: Bryann & Yrene",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        45
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-3:-a-ira-de-mevio",
+      "nome": "Parte 3: a ira de Mévio",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        47
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura,-recomenda-se-que-o-mestre",
+      "nome": "aventura, recomenda-se que o mestre",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        48
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:e-lugar-para-invasores,-saiam,-ou-farei",
+      "nome": "É LUGAR PARA INVASORES, SAIAM, OU FAREI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:das-catacumbas-o-seu-proximo-e-ultimo",
+      "nome": "DAS CATACUMBAS O SEU PRÓXIMO E ÚLTIMO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-tres",
+      "nome": "Aventura Três",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        54
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-o-povoado",
+      "nome": "Parte 1: o povoado",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        57
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-rumo-ao-covil",
+      "nome": "Parte 2: rumo ao covil",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-3:-contra-a-mulher-dragao",
+      "nome": "Parte 3: Contra a mulher-dragão",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        66
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:(cd-20).",
+      "nome": "(CD 20).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        68
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-quatro",
+      "nome": "Aventura Quatro",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        72
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-uma-suplica-a-galope",
+      "nome": "Parte 1: Uma súplica a Galope",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        74
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:capitulo-6:-o-mestre),-nesse-caso,-odara",
+      "nome": "Capítulo 6: O Mestre), nesse caso, Odara começa a 30",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-o-covil-rubro",
+      "nome": "Parte 2: O Covil rubro",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        84
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-cinco",
+      "nome": "Aventura Cinco",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        92
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2),-cujo-desenrolar-depende-mais-d",
+      "nome": "Parte 2), cujo desenrolar depende mais das escolhas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        93
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-entrando",
+      "nome": "Parte 1: entrando",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura,-pois-sem-participar-da-festa",
+      "nome": "aventura, pois sem participar da festa",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        99
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-cidade-da-traicao",
+      "nome": "Parte 2: Cidade da Traição",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        103
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-dos-estratagemas-de-norla,-lidando",
+      "nome": "parte dos estratagemas de Norla, lidando com os piratas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        110
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:capitulo-7:-ameacas.",
+      "nome": "Capítulo 7: Ameaças.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        119
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2-da-aventura,-e-apenas-caso-os-pe",
+      "nome": "parte 2 da aventura, e apenas caso os personagens",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        119
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-seis",
+      "nome": "Aventura seis",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        123
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-1:-para-galrasia!",
+      "nome": "parte 1: para Galrasia!",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        125
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-2:-em-busca-da-cura",
+      "nome": "parte 2: Em busca da cura",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        135
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:aventura-—-ou,-pelo-menos,",
+      "nome": "aventura — ou, pelo menos,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        141
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:t$-30.000",
+      "nome": "T$ 30.000",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        142
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:(cd-30).",
+      "nome": "(CD 30).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        148
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:parte-de-uma-campanha-maior,-para-um-gru",
+      "nome": "parte de uma campanha maior, para um grupo de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        158
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-SO-AVENTURAS-T20:15.-copyright-notice",
+      "nome": "15. COPYRIGHT NOTICE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        162
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

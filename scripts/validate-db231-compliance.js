@@ -197,7 +197,7 @@ async function validateActors() {
     // Validação da Biografia Canônica
     const bio = doc.system?.detalhes?.biography?.value || '';
     assert(bio.includes('#800000') && bio.includes('#006400'), `Citações duplas presentes na bio de ${req.name}`);
-    assert(bio.includes('font-style: italic;') && bio.includes('blockquote'), `Blockquotes em itálico presentes na bio de ${req.name}`);
+    assert(/font-style\s*:\s*italic/.test(bio) && bio.includes('blockquote'), `Blockquotes em itálico presentes na bio de ${req.name}`);
 
     console.log(`  ✓ Ator "${req.name}" (ND ${req.nd}) 100% canônico.`);
   }

@@ -6,7 +6,7 @@ The audit-validation-remediation-loop capability defines the authoritative speci
 ## Requirements
 
 ### Requirement: Zero-Tolerance Database Structural Audit Gate
-All 6 compendium packs (`Ameacas_T20`, `Itens_T20`, `Macros_T20`, `Tabelas_T20`, `Diarios_T20`, `Playlist_T20`) SHALL pass the automated structural audit suite `npm run audit` (`scripts/audit.js`) with zero errors prior to any branch merge or release generation. The audit MUST verify that every record parses cleanly as JSON, possesses a valid 16-character alphanumeric `_id`, belongs to an existing non-orphan folder, adheres to canonical ClassicLevel root namespaces (`!actors!`, `!items!`, `!macros!`, `!tables!`, `!journal!`, `!playlists!`, `!folders!`), and maintains intact composite keys for embedded subdocuments (`!actors.items!`, `!actors.items.effects!`, `!journal.pages!`, `!tables.results!`). Image sources MUST be inventoried and unbundled local dependencies flagged.
+All 6 compendium packs (`Ameacas_T20`, `Itens_T20`, `Macros_T20`, `Tabelas_T20`, `Diarios_T20`, `Playlist_T20`) SHALL pass the automated structural audit suite `npm run audit` (`scripts/audit.js`) with zero errors prior to any branch merge or release generation.
 
 #### Scenario: Running structural database audit
 - **GIVEN** compendium databases stored in `packs/`
@@ -17,8 +17,26 @@ All 6 compendium packs (`Ameacas_T20`, `Itens_T20`, `Macros_T20`, `Tabelas_T20`,
 - **AND** all subdocument keys correspond to valid parent documents
 - **AND** the process exits with status code 0
 
-### Requirement: Threat Sheet DataModel Fidelity and Semantic Validation
-All Actor documents in `packs/Ameacas_T20` SHALL pass the automated deep fidelity suite `npm run validate:fidelity` (`scripts/validate-threat-sheet-fidelity.js`) with 100% approval. The validation MUST enforce strict compatibility with the Tormenta20 Foundry VTT DataModel (`actor-npc.mjs`, `WeaponData`, `SpellData`). Attacks with missile or projectile weapons (Besta, Arco, Pistola, Espinhos) MUST define `system.proposito: "disparo"` and `system.tipo: "disparo"`, and thrown attacks MUST define `system.proposito: "arremesso"`, ensuring `i.ranged === true` and correct rendering on the threat combat sheet. Defense base MUST equal `defesa_ficha - destreza` to prevent duplicate Dexterity addition. All 34 skills MUST be present with `.value` reflecting the official statblock bonus and `.outros` storing the derived difference. Resistances MUST feature verbatim text in `system.detalhes.resistencias` alongside boolean flags in `system.tracos.resistencias`. Special abilities MUST be atomic items, spellcasters MUST have individual `magia` items, and prototype tokens MUST exclusively use 2-Minute Tabletop assets.
+### Requirement: Audit Coverage of Records and Identifiers
+The audit MUST verify that every record parses cleanly as JSON, possesses a valid 16-character alphanumeric `_id`, and belongs to an existing non-orphan folder.
+
+#### Scenario: Audit inspects record parsing, identifiers and folders
+- **GIVEN** a pack holding a malformed record, a document with a short `_id` and a document pointing at a deleted folder
+- **WHEN** `npm run audit` executes
+- **THEN** each of the three defects is reported with its document
+- **AND** the process exits non-zero until all of them are corrected
+
+### Requirement: Audit Coverage of Namespaces, Subdocument Keys and Images
+The audit MUST verify that every record adheres to canonical ClassicLevel root namespaces (`!actors!`, `!items!`, `!macros!`, `!tables!`, `!journal!`, `!playlists!`, `!folders!`) and maintains intact composite keys for embedded subdocuments (`!actors.items!`, `!actors.items.effects!`, `!journal.pages!`, `!tables.results!`). Image sources MUST be inventoried and unbundled local dependencies flagged.
+
+#### Scenario: Audit inspects namespaces, subdocument keys and image sources
+- **GIVEN** a pack containing a document under a wrong namespace, an orphan composite key and a local image outside the bundle
+- **WHEN** `npm run audit` executes
+- **THEN** the namespace violation, the orphan composite key and the unbundled image dependency are each reported
+- **AND** the process exits non-zero until all three are corrected
+
+### Requirement: Threat Sheet DataModel Fidelity Suite
+All Actor documents in `packs/Ameacas_T20` SHALL pass the automated deep fidelity suite `npm run validate:fidelity` (`scripts/validate-threat-sheet-fidelity.js`) with 100% approval, enforcing strict compatibility with the Tormenta20 Foundry VTT DataModel (`actor-npc.mjs`, `WeaponData`, `SpellData`).
 
 #### Scenario: Validating threat sheet DataModel fidelity
 - **GIVEN** threat actors in `packs/Ameacas_T20`
@@ -31,8 +49,39 @@ All Actor documents in `packs/Ameacas_T20` SHALL pass the automated deep fidelit
 - **AND** prototype tokens are verified as valid 2-Minute Tabletop PNG paths
 - **AND** 0 errors are found across all audited actors
 
+### Requirement: Attack Purpose and Defense Base Fidelity
+Attacks with missile or projectile weapons (Besta, Arco, Pistola, Espinhos) MUST define `system.proposito: "disparo"` and `system.tipo: "disparo"`, and thrown attacks MUST define `system.proposito: "arremesso"`, ensuring `i.ranged === true` and correct rendering on the threat combat sheet. Defense base MUST equal `defesa_ficha - destreza` to prevent duplicate Dexterity addition.
+
+#### Scenario: Verifying missile and thrown attack purposes
+- **GIVEN** threat actors carrying missile and thrown weapons in `packs/Ameacas_T20`
+- **WHEN** `npm run validate:fidelity` executes
+- **THEN** missile attacks are strictly verified as `proposito: 'disparo'` or `'arremesso'`
+- **AND** defense calculations are verified against `defesa.base + @des === defesa.value`
+
+### Requirement: Skills, Resistances, Atomic Powers and Token Fidelity
+All 34 skills MUST be present with `.value` reflecting the official statblock bonus and `.outros` storing the derived difference. Resistances MUST feature verbatim text in `system.detalhes.resistencias` alongside boolean flags in `system.tracos.resistencias`. Special abilities MUST be atomic items, spellcasters MUST have individual `magia` items, and prototype tokens MUST exclusively use 2-Minute Tabletop assets.
+
+#### Scenario: Verifying skills, resistances, powers and tokens
+- **GIVEN** threat actors in `packs/Ameacas_T20`
+- **WHEN** `npm run validate:fidelity` executes
+- **THEN** skill values and training statuses match official statblocks
+- **AND** resistance descriptions are verified as non-empty verbatim text
+- **AND** atomic power separation and individual spell items are validated
+- **AND** prototype tokens are verified as valid 2-Minute Tabletop PNG paths
+- **AND** 0 errors are found across all audited actors
+
 ### Requirement: Edition-Specific Canonical Compliance Verification
-Whenever materials from official Tormenta20 publications or Dragão Brasil editions (e.g. DB #227 through #232) are added or modified, they SHALL pass their respective dedicated compliance validator (`node scripts/validate-db<NUM>-compliance.js`). Each compliance suite MUST cross-check every published actor, item, journal page, and roll table against the primary source material, asserting ND, role, size, attributes, PV, PM, defense, speeds, full 34 skills, attack roll formulas, damage types, special abilities, spell DC, and journal subdocuments. Past compliance suites SHALL be executed as regression tests to prevent schema degradation.
+Whenever materials from official Tormenta20 publications or Dragão Brasil editions (e.g. DB #227 through #232) are added or modified, they SHALL pass their respective dedicated compliance validator (`node scripts/validate-db<NUM>-compliance.js`), which MUST cross-check every published actor, item, journal page, and roll table against the primary source material.
+
+#### Scenario: Running the edition compliance suite
+- **GIVEN** changes introduced to compendiums or injection scripts
+- **WHEN** the edition-specific validation script for the touched edition executes
+- **THEN** ND, role, size, attributes, PV, PM, defense, speeds and the full 34 skills are asserted per actor
+- **AND** attack roll formulas, damage types, special abilities, spell DC and journal subdocuments are asserted
+- **AND** every assertion completes successfully with 0 errors
+
+### Requirement: Regression Execution of Certified Editions
+Past compliance suites SHALL be executed as regression tests to prevent schema degradation of editions already certified.
 
 #### Scenario: Running regression and edition compliance suites
 - **GIVEN** changes introduced to compendiums or injection scripts
@@ -42,17 +91,26 @@ Whenever materials from official Tormenta20 publications or Dragão Brasil editi
 - **AND** no regression in previously certified editions is introduced
 
 ### Requirement: Automated Remediation and Correction Cycle
-When any phase of the audit or validation loop detects an error, anomaly, or schema non-compliance, the developer or agent SHALL execute the structured remediation protocol before repeating the audit. Remediations SHALL utilize dedicated tooling: `scripts/create-entry.js` and `scripts/icon-resolver.js` for icon harmonization and entity construction; dedicated injector/rebuilder scripts (`inject-db<NUM>-*.js`, `rebuild-*.js`) for atomic updates; and working tree hygiene routines (`git checkout -- packs/` and `git clean -fd packs/`) to discard ephemeral LevelDB lock or compaction artifacts when no substantive data mutation occurred. Re-validation MUST be performed after every remediation until 100% compliance is certified.
+When any phase of the audit or validation loop detects an error, anomaly, or schema non-compliance, the developer or agent SHALL execute the structured remediation protocol with the dedicated tooling before repeating the audit. Re-validation MUST be performed after every remediation until 100% compliance is certified.
 
 #### Scenario: Executing the remediation and revalidation cycle
 - **GIVEN** an audit or validation finding identifying an invalid property, unmapped icon, or missing subdocument
-- **WHEN** the appropriate rebuilder or remediation script is executed
+- **WHEN** the appropriate rebuilder or remediation script is executed (`scripts/create-entry.js` and `scripts/icon-resolver.js` for icon harmonization and entity construction, `inject-db<NUM>-*.js` or `rebuild-*.js` for atomic updates)
 - **THEN** the defect is surgically corrected in the LevelDB database or source files
 - **AND** `npm run audit` and `npm run validate:fidelity` are re-executed
 - **AND** the suite transitions to 100% passing state before any commit or release packaging
 
+### Requirement: Working Tree Hygiene for Ephemeral LevelDB Artifacts
+The remediation protocol SHALL include working tree hygiene routines to discard ephemeral LevelDB lock or compaction artifacts (`git checkout -- packs/` and `git clean -fd packs/`) when no substantive data mutation occurred.
+
+#### Scenario: Discarding lock and compaction noise
+- **GIVEN** an audit run that leaves only LevelDB lock or compaction artifacts in `packs/`
+- **WHEN** the working tree hygiene routines execute
+- **THEN** `packs/` returns to its committed state with no substantive data mutation
+- **AND** the audit is re-executed to confirm the result
+
 ### Requirement: CodeGraph AST Knowledge Graph Synchronization
-All scripts involved in the audit, validation, remediation, packing, unpacking, and injection processes SHALL be indexed in the CodeGraph semantic AST knowledge graph (`.codegraph/codegraph.db`). After any addition, refactoring, or modification of JavaScript scripts in `scripts/`, `codegraph sync` SHALL be executed to update file nodes, functions, constants, and dependency call edges. The CodeGraph database MUST be maintained clean and ready for semantic exploration (`codegraph explore`, `codegraph query`) by all sub-agents.
+All scripts involved in the audit, validation, remediation, packing, unpacking, and injection processes SHALL be indexed in the CodeGraph semantic AST knowledge graph (`.codegraph/codegraph.db`). After any addition, refactoring, or modification of JavaScript scripts in `scripts/`, `codegraph sync` SHALL be executed to update file nodes, functions, constants, and dependency call edges.
 
 #### Scenario: Synchronizing CodeGraph after script updates
 - **GIVEN** modified or newly created automation or validation scripts in `scripts/`
@@ -61,8 +119,18 @@ All scripts involved in the audit, validation, remediation, packing, unpacking, 
 - **AND** `npx codegraph status` reports the index as up to date
 - **AND** subsequent queries over validation functions return accurate source line references
 
-### Requirement: Iterative Multi-Pass Auto-Remediation Loop and Lifecycle Hooks
-The AVRL pipeline SHALL support multi-pass iterative execution (`scripts/avrl-runner.js`, `npm run avrl`) repeating audit and remediation passes until 100% convergence is attained (0 errors and 0 pending fixes) or maxRetries is reached. Entity generation tooling SHALL invoke automated lifecycle hooks upon creation of any Actor, Item, Journal, Table, or Macro prior to persistence. These hooks MUST inspect and enforce valid 2-Minute Tabletop token textures, dynamic defense base (`base = value - des`), 34 skills, ActiveEffects for numeric modifiers, weapon purposes, and LevelDB composite keys.
+### Requirement: CodeGraph Query Readiness
+The CodeGraph database MUST be maintained clean and ready for semantic exploration (`codegraph explore`, `codegraph query`) by all sub-agents.
+
+#### Scenario: Exploring the graph after a sync
+- **GIVEN** a synchronized CodeGraph database
+- **WHEN** a sub-agent issues `codegraph explore` or `codegraph query`
+- **THEN** validation functions resolve to current source line references
+- **AND** no stale node survives from a deleted or renamed script
+
+### Requirement: Iterative Multi-Pass Auto-Remediation Loop
+
+The AVRL pipeline SHALL support multi-pass iterative execution (`scripts/avrl-runner.js`, `npm run avrl`) repeating audit and remediation passes until 100% convergence is attained (0 errors and 0 pending fixes) or maxRetries is reached.
 
 #### Scenario: Running multi-pass auto-remediation loop
 - **GIVEN** compendiums with pending entity additions or potential schema discrepancies
@@ -71,9 +139,68 @@ The AVRL pipeline SHALL support multi-pass iterative execution (`scripts/avrl-ru
 - **AND** re-audits the database until 0 errors remain
 - **AND** terminates successfully upon full convergence
 
+### Requirement: Lifecycle Hooks Before Persistence
 
-### Requirement: Spell, Power and Roll Schema Fidelity Gate
-Every Actor-embedded `magia`, `poder`, `arma`, and `consumivel` created or adapted in the repository (`gq8*`, `fld*`, `STRICT_ACTOR_IDS`, and monitored editions) SHALL conform to the Tormenta20 DataModel (`module/dataModel/item/`, `CONFIG.T20`) and the canonical guides in `referencias_criacao_itens_atores_t20/`. `RollData.type` MUST be one of `ataque`, `dano` or `formula`; healing MUST be expressed as `type: "dano"` with damage type `curapv` (never `type: "cura"`). Damage types MUST use `CONFIG.T20` keys without accents (`perfuracao`, `acido`, `essencia`, `psiquico`). `duracao.units` MUST be one of `inst`, `scene`, `turn`, `round`, `sust`, `minute`, `hour`, `day`, `month`, `year`, `perm`, `special`. `alcance` and `range.units` MUST be one of `none`, `self`, `touch`, `short`, `medium`, `long`, `spec`, `any`, `m`, `km`. `ativacao.execucao` MUST be one of `passive`, `action`, `move`, `full`, `reaction`, `free`, `minute`, `hour`, `day`, `special`. `poder.system.tipo` MUST be a valid `T20.powerType` key (never `"poder"`), and `arma.system.equipado` MUST be numeric (`0 | 1 | 2`). Any `magia` or `poder` in `STRICT_ACTOR_IDS` whose description cites damage or healing dice MUST carry a non-empty `rolls[]`. Abilities with a saving throw MUST fill `resistencia.pericia`, `resistencia.atributo` and `resistencia.txt`, and the Actor `system.attributes.cd` MUST equal the official statblock CD (NPC items inherit it in `prepareFinalAttributes`). ActiveEffects MUST conform to `BaseEffect` (`type: "base"`, `img`, `system.identifier`, `targets`, `abilityUse`, `aura`, `upgrade`) and target valid Tormenta20 paths (`system.modificadores.ataque.geral`, `system.modificadores.dano.cac`, `system.modificadores.pericias.geral`, `system.modificadores.pericias.resistencia`, `system.tracos.resistencias.dano.bonus`, `system.attributes.defesa.bonus`).
+Entity generation tooling SHALL invoke automated lifecycle hooks upon creation of any Actor, Item, Journal, Table, or Macro prior to persistence. These hooks MUST inspect and enforce valid 2-Minute Tabletop token textures, dynamic defense base (`base = value - des`), 34 skills, ActiveEffects for numeric modifiers, weapon purposes, and LevelDB composite keys.
+
+#### Scenario: Hook blocks a tokenless or miscalculated entity
+- **GIVEN** a generated Actor without a 2-Minute Tabletop token or with `defesa.base` unequal to `value - des`
+- **WHEN** the creation hook runs before persistence
+- **THEN** the entity is corrected or rejected before it reaches LevelDB
+- **AND** the 34 skills, ActiveEffects and composite keys are verified in the same pass
+
+### Requirement: Power-to-Spell Reclassification Hook
+
+The remediation loop SHALL include a `poder→magia` classification hook driven by `scripts/spell-library.js`: when a `poder` name matches a canonical spell, AVRL rebuilds it as `magia` with the canonical schema, counts one correction and re-enters the loop until convergence. The conformance gate (`npm run validate:conformance`) is mandatory in `ci:quality` and in `validate:all`.
+
+#### Scenario: AVRL converges after reclassifying a spell
+
+- **GIVEN** a publication with four `poder` items named after canonical spells
+- **WHEN** `npm run avrl` runs
+- **THEN** iteration #1 reclassifies them to `magia` and counts four corrections
+- **AND** iteration #2 reports zero anomalies
+
+### Requirement: Schema Fidelity Scope for Embedded Items
+
+Every Actor-embedded `magia`, `poder`, `arma`, and `consumivel` created or adapted in the repository (`gq8*`, `fld*`, `STRICT_ACTOR_IDS`, and monitored editions) SHALL conform to the Tormenta20 DataModel (`module/dataModel/item/`, `CONFIG.T20`) and the canonical guides in `referencias_criacao_itens_atores_t20/`. Items of a monitored publication SHALL additionally satisfy the magia/poder classification gate.
+
+#### Scenario: Embedded item outside the DataModel is reported
+- **GIVEN** an embedded `poder` whose fields do not match `module/dataModel/item/`
+- **WHEN** `npm run validate:conformance` runs
+- **THEN** the item is reported with the offending field
+- **AND** the publication cannot be promoted to `PUBLICADO`
+
+### Requirement: Roll Type and Damage Type Conventions
+
+`RollData.type` MUST be one of `ataque`, `dano` or `formula`, and healing MUST be expressed as `type: "dano"` with damage type `curapv` (never `type: "cura"`). Damage types MUST use `CONFIG.T20` keys without accents (`perfuracao`, `acido`, `essencia`, `psiquico`).
+
+#### Scenario: Legacy roll type and accented damage type
+- **GIVEN** an item or embedded sub-item with `type: "cura"` and damage type `perfuração`
+- **WHEN** the AVRL hook or `create-entry.js` runs
+- **THEN** it rewrites the roll to `type: "dano"` with `curapv` / `perfuracao`
+
+### Requirement: Enum Conventions for Activation, Range and Duration
+
+`duracao.units` MUST be one of `inst`, `scene`, `turn`, `round`, `sust`, `minute`, `hour`, `day`, `month`, `year`, `perm`, `special`; `alcance` and `range.units` MUST be one of `none`, `self`, `touch`, `short`, `medium`, `long`, `spec`, `any`, `m`, `km`; and `ativacao.execucao` MUST be one of `passive`, `action`, `move`, `full`, `reaction`, `free`, `minute`, `hour`, `day`, `special`.
+
+#### Scenario: Portuguese enum values are normalized
+- **GIVEN** an item with `execucao: "padrao"`, `alcance: "médio"` or `duracao.units: "rodadas"`
+- **WHEN** the AVRL hook or `create-entry.js` runs
+- **THEN** it normalizes `execucao: "action"`, `alcance: "medium"` and `duracao.units: "round"`
+
+### Requirement: Power Type and Weapon Equipped Conventions
+
+`poder.system.tipo` MUST be a valid `T20.powerType` key (never `"poder"`), and `arma.system.equipado` MUST be numeric (`0 | 1 | 2`).
+
+#### Scenario: Power type and weapon equipped values are canonical
+- **GIVEN** a `poder` whose `system.tipo` is `"poder"` and an `arma` whose `system.equipado` is a string
+- **WHEN** the AVRL hook or `create-entry.js` runs
+- **THEN** `system.tipo` is rewritten to a valid `T20.powerType` key
+- **AND** `system.equipado` is rewritten to a numeric `0`, `1` or `2`
+
+### Requirement: Descriptive Dice Require Rolls
+
+Any `magia` or `poder` in `STRICT_ACTOR_IDS` whose description cites damage or healing dice MUST carry a non-empty `rolls[]`, and that entry MUST have `parts[1][0]` set to a canonical skill key for `ataque` rolls and to a canonical damage type for `dano` rolls.
 
 #### Scenario: Spell with dice in its description has no rolls
 - **GIVEN** an embedded `magia` whose description cites `4d8+4 pontos de dano de trevas` and whose `rolls[]` is empty
@@ -81,10 +208,31 @@ Every Actor-embedded `magia`, `poder`, `arma`, and `consumivel` created or adapt
 - **THEN** the hook generates a `dano` roll `4d8+4` / `trevas` and counts one fix
 - **AND** a second pass reports 0 anomalies
 
-#### Scenario: Legacy roll type, accented damage type, or Portuguese enum
-- **GIVEN** an item or embedded sub-item with `type: "cura"`, damage type `perfuração`, `execucao: "padrao"`, `alcance: "médio"`, or `duracao.units: "rodadas"`
-- **WHEN** the AVRL hook or `create-entry.js` runs
-- **THEN** it rewrites the roll to `type: "dano"` with `curapv` / `perfuracao`, and normalizes `execucao: "action"`, `alcance: "medium"`, and `duracao.units: "round"`
+#### Scenario: Spell with dice and no roll
+
+- **GIVEN** a newly reclassified `magia` citing `8d6 pontos de dano de fogo`
+- **WHEN** the conformance gate runs
+- **THEN** the item must expose a `dano` roll with `8d6` / `fogo`
+
+### Requirement: Saving Throw Fields and Actor CD
+
+Abilities with a saving throw MUST fill `resistencia.pericia`, `resistencia.atributo` and `resistencia.txt`, and the Actor `system.attributes.cd` MUST equal the official statblock CD (NPC items inherit it in `prepareFinalAttributes`).
+
+#### Scenario: Ability whose saving throw fields are incomplete
+- **GIVEN** an embedded `poder` declaring a saving throw with an empty `resistencia.txt`
+- **WHEN** the conformance gate runs
+- **THEN** the item is reported before publication
+- **AND** the actor CD is compared against the official statblock value
+
+### Requirement: Canonical ActiveEffect Schema and Targets
+
+ActiveEffects MUST conform to `BaseEffect` (`type: "base"`, `img`, `system.identifier`, `targets`, `abilityUse`, `aura`, `upgrade`) and target valid Tormenta20 paths (`system.modificadores.ataque.geral`, `system.modificadores.dano.cac`, `system.modificadores.pericias.geral`, `system.modificadores.pericias.resistencia`, `system.tracos.resistencias.dano.bonus`, `system.attributes.defesa.bonus`).
+
+#### Scenario: ActiveEffect pointing at an unknown key
+- **GIVEN** an embedded effect whose `changes` target a path outside the canonical list
+- **WHEN** the AVRL hook validates the effect
+- **THEN** the effect is reported as non-conforming
+- **AND** the path is rewritten to a canonical Tormenta20 key or the effect is rejected
 
 ### Requirement: Official Statblock CD Calibration
 Each NPC of a monitored edition SHALL declare the official CD in `MONITORED_CDS` (`scripts/avrl-runner.js`) and in the edition validator (`expectedCd`). AVRL MUST overwrite a divergent `system.attributes.cd`, and the validators MUST fail on divergence.
@@ -94,8 +242,17 @@ Each NPC of a monitored edition SHALL declare the official CD in `MONITORED_CDS`
 - **WHEN** AVRL or `npm run validate:fullgor27` runs
 - **THEN** AVRL corrects it to 22 and the validator fails until it is 22
 
-### Requirement: Strict 16-Char DocumentIdField and Global Orphan Purge
-All documents, folders, and embedded subdocuments across all 6 compendium packs SHALL possess strictly 16-character IDs (`DocumentIdField`), and all created/adapted entities (`gq8*`, `fld*`, `effAuto*`, folders) MUST match `/^[a-zA-Z0-9]{16}$/`. Injection scripts SHALL delete existing embedded subdocuments before writing, `scripts/audit.js` MUST fail on any invalid ID length or orphan subdocument, and `scripts/avrl-runner.js` MUST purge all orphaned subdocuments (`!actors.items!`, `!actors.items.effects!`, `!actors.effects!`, `!items.effects!`, `!tables.results!`, `!journal.pages!`).
+### Requirement: Strict 16-Char DocumentIdField
+All documents, folders, and embedded subdocuments across all 6 compendium packs SHALL possess strictly 16-character IDs (`DocumentIdField`), and all created/adapted entities (`gq8*`, `fld*`, `effAuto*`, folders) MUST match `/^[a-zA-Z0-9]{16}$/`. Injection scripts SHALL delete existing embedded subdocuments before writing, and `scripts/audit.js` MUST fail on any invalid ID length or orphan subdocument.
+
+#### Scenario: Invalid identifier length blocks the audit
+- **GIVEN** a document whose `_id` is shorter or longer than 16 characters
+- **WHEN** `npm run audit` executes
+- **THEN** the document is reported with its ID length
+- **AND** the audit exits non-zero until the ID is regenerated
+
+### Requirement: Global Orphan Subdocument Purge
+`scripts/avrl-runner.js` MUST purge all orphaned subdocuments under `!actors.items!`, `!actors.items.effects!`, `!actors.effects!`, `!items.effects!`, `!tables.results!` and `!journal.pages!`.
 
 #### Scenario: Re-injecting an actor or cleaning orphaned subdocuments
 - **GIVEN** an Actor, Item, Journal, or Table previously injected with different subdocument IDs
@@ -103,8 +260,8 @@ All documents, folders, and embedded subdocuments across all 6 compendium packs 
 - **THEN** no sub-document remains in LevelDB whose parent is missing or absent from the parent's ID array
 - **AND** `npm run audit` confirms 0 invalid ID lengths and 0 orphan subdocuments
 
-### Requirement: Automated Equipment Line Calibration and Item Creation Gate
-The AVRL loop (`scripts/avrl-runner.js`) and `buildNpcActor` (`scripts/create-entry.js`) SHALL enforce `MONITORED_EQUIPAMENTOS` on `system.detalhes.equipamento` and invoke `syncActorEquipmentItems` to automatically instantiate any missing embedded `equipamento`, `consumivel`, or `arma` items on the Actor with `equipado: false` for NPC armors/shields/gear and exact quantities (`qtd`). `npm run validate:fidelity` MUST verify that every equipment entry in `system.detalhes.equipamento` exists as an embedded item on the Actor.
+### Requirement: Automated Equipment Line Calibration
+The AVRL loop (`scripts/avrl-runner.js`) and `buildNpcActor` (`scripts/create-entry.js`) SHALL enforce `MONITORED_EQUIPAMENTOS` on `system.detalhes.equipamento` and invoke `syncActorEquipmentItems` to automatically instantiate any missing embedded `equipamento`, `consumivel`, or `arma` items on the Actor, with `equipado: false` for NPC armors, shields and gear, and exact quantities (`qtd`).
 
 #### Scenario: Actor with missing details.equipamento or missing embedded gear
 - **GIVEN** a monitored NPC actor whose `system.detalhes.equipamento` is blank or whose embedded items omit an armor, shield, tool, or ammunition listed in `Equipamento`
@@ -112,3 +269,84 @@ The AVRL loop (`scripts/avrl-runner.js`) and `buildNpcActor` (`scripts/create-en
 - **THEN** `system.detalhes.equipamento` is populated with the verbatim PDF line
 - **AND** missing items are created via `buildNpcEquipmentItem` and persisted under `!actors.items!` with `equipado: false`
 - **AND** a subsequent AVRL pass converges with 0 pending fixes and `npm run validate:fidelity` exits 0
+
+### Requirement: Equipment Entries Verified as Embedded Items
+`npm run validate:fidelity` MUST verify that every equipment entry in `system.detalhes.equipamento` exists as an embedded item on the Actor.
+
+#### Scenario: Equipment line without its embedded item
+- **GIVEN** an NPC whose `Equipamento` line lists a shield that has no embedded `equipamento` item
+- **WHEN** `npm run validate:fidelity` executes
+- **THEN** the missing entry is reported for that actor
+- **AND** the suite exits non-zero until `syncActorEquipmentItems` creates it
+
+### Requirement: PDF Statblock Numeric Fidelity Gate
+
+Every monitored publication SHALL compare its actors against the statblock parsed from `catalogo/materiais/<ID>/extracao.json`. For each creature whose block is found, `Defesa`, `Pontos de Vida`, `Pontos de Mana`, the six ability scores, `Iniciativa`, `Percepção`, `Fort`, `Ref`, `Von` and the statblock CD MUST equal the published values; missing fields are skipped, divergent fields are errors.
+
+#### Scenario: Defense divergence between statblock and document
+
+- **GIVEN** a creature published with `Defesa 57` stored as `defesa.value = 55`
+- **WHEN** the conformance gate runs with `--material <ID>`
+- **THEN** the gate fails naming `Defesa` and both values
+- **AND** the fix must come from the PDF, never from a heuristic in AVRL
+
+#### Scenario: Creature absent from the extraction
+
+- **GIVEN** an actor whose statblock paragraph was not extracted
+- **WHEN** the gate runs
+- **THEN** the check is skipped with a warning, not counted as an error
+
+### Requirement: Content Fidelity Gates Beyond Classification
+
+The audit loop SHALL verify, on every publication, not only the *classification* of documents but the *fidelity of the textual fields* that the sheet renders: spell resistance fields (`atributo`/`pericia`/`txt`), absence of spell DC in item text, actor `attributes.cd` against the PDF, and biography citations verbatim with grounded attribution. Each of these checks SHALL fail the pipeline (`validate:conformance` → `validate:all` → `ci:quality`).
+
+#### Scenario: Full pipeline after a content regression
+
+- **GIVEN** an injector that reintroduces `resistencia.txt = "Fortitude CD 24 reduz à metade"`
+- **WHEN** `npm run ci:quality` runs
+- **THEN** `validate:conformance` fails on Gate A2
+- **AND** `ci:quality` exits non-zero before publish
+
+### Requirement: Publication Biography Remediator
+
+The repository SHALL provide `scripts/normalize-biographies-from-pdf.js` (`npm run biography:normalize`) that rebuilds biographies from the publication's `extracao.json`, preserving the descriptive paragraph and writing only when the source entry is located. The tool MUST be idempotent and MUST NOT fabricate text when a verbete cannot be found.
+
+#### Scenario: Remediating a legacy publication
+
+- **GIVEN** a publication whose actors carry invented citations
+- **WHEN** `node scripts/normalize-biographies-from-pdf.js --material PUB-X --slug pub-x --apply` runs
+- **THEN** every located NPC receives verbatim citations and grounded attribution
+- **AND** NPCs whose verbete is not found are reported and left untouched
+- **AND** re-running the command produces no further changes
+
+#### Scenario: Spell DC remediation on legacy packs
+
+- **GIVEN** an actor with `attributes.cd = 13` while its PDF has no `Magias` line
+- **WHEN** the remediator runs with `--apply`
+- **THEN** `attributes.cd` becomes `0` and the change is reported
+
+### Requirement: Atomic One-by-One Artifact Gate and Append-Only Audit Log
+Todo artefato novo ou modificado sob controle do catálogo (`catalogo/artefatos.json`) SHALL ser processado individualmente pelo loop micro (Extração → Montagem → Estrutura → Completude PDF → Regras T20 contra DataModels reais → Auditoria Cega de 2ª Passagem), gravando cada iteração em `catalogo/auditoria.jsonl`. Um artefato com `divergencias_abertas > 0` MUST permanecer em `EM_VALIDAÇÃO` ou `REPROVADO` e bloquear o avanço para o próximo artefato.
+
+#### Scenario: Blocking progression on open artifact divergence
+- **GIVEN** an artifact undergoing micro-loop validation with 1 open divergence in `system.tracos.resistencias`
+- **WHEN** `scripts/catalogo-runner.js` evaluates the artifact gate
+- **THEN** it logs the failure iteration in `catalogo/auditoria.jsonl`
+- **AND** refuses to mark the artifact `VALIDADO` or advance to the next queued artifact until remediated and re-validated from structural checks
+
+### Requirement: Root-Cause Escalation and Mandatory Re-Entry Triggers
+Quando uma mesma divergência reaparecer **3 vezes** em iterações do loop micro, o fluxo SHALL interromper correções pontuais, abrir investigação de causa raiz em templates/specs/OpenSpec/referências/CodeGraph e marcar outros artefatos potencialmente afetados como `DESATUALIZADO`. Além disso, alterações no hash do PDF, atualização do sistema `Tormenta20` ou alteração em specs/templates MUST marcar os artefatos dependentes como `DESATUALIZADO` para reentrada obrigatória no loop.
+
+#### Scenario: Three consecutive occurrences trigger root-cause escalation
+- **GIVEN** an artifact failing the same schema or rule check 3 times in `catalogo/auditoria.jsonl`
+- **WHEN** the escalation threshold is reached
+- **THEN** `scripts/catalogo-runner.js` flags `ESCALONADO_CAUSA_RAIZ` and records the root-cause action required before resuming
+
+### Requirement: Live Foundry VTT Publication Validation via Playwright
+Ao concluir o processamento de uma publicação, `scripts/validate-foundry-playwright.js` SHALL acessar um mundo real do Foundry VTT via Playwright, abrir atores e cada tipo/subtipo de item criado, verificar renderização e ausência de erros, acionar rolagens e alternância de `ActiveEffect`, e gravar evidências em `catalogo/materiais/<ID>/playwright-evidencias/`.
+
+#### Scenario: Validating a completed publication in a live Foundry VTT world
+- **GIVEN** a publication whose artifacts passed the Node DataModel micro-loop and blind audit
+- **WHEN** `node scripts/validate-foundry-playwright.js --material <ID>` runs against a configured Foundry VTT world
+- **THEN** Playwright opens the sampled Actor and Item sheets, triggers weapon/skill/spell/table rolls and effect toggles
+- **AND** verifies 0 browser console errors, 0 Foundry `ui.notifications` errors, and valid chat card output before marking the publication `PUBLICADO`

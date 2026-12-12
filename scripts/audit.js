@@ -1,11 +1,15 @@
 #!/usr/bin/env node
 const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const { discoverPacksFromModuleJson } = require('./pack-discovery');
 const { isVerifiedIconPath } = require('./icon-resolver');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+
+// Arte importada de mundo legado: contada à parte, nunca somada a erro (ver gate de imagem).
+let arteImportadaNaoVerificada = 0;
 
 async function auditPack(packDef) {
   const packName = typeof packDef === 'string' ? packDef : packDef.name;
@@ -13,7 +17,12 @@ async function auditPack(packDef) {
   const expectedNs = typeof packDef === 'string' ? null : packDef.namespace;
   if (!fs.existsSync(packPath)) return null;
 
-  const db = new ClassicLevel(packPath, { valueEncoding: 'utf8' });
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 't20-audit-'));
+  fs.cpSync(packPath, tmpDir, {
+    recursive: true,
+    filter: (src) => path.basename(src) !== 'LOCK'
+  });
+  const db = new ClassicLevel(tmpDir, { valueEncoding: 'utf8' });
   await db.open();
 
   const folderIds = new Set();
@@ -121,7 +130,16 @@ async function auditPack(packDef) {
       invalidStatsIds++;
       console.error(`  ❌ [${packName}] Arma [${id}] "${doc.name}" possui system.alcance="${doc.system.alcance}" (proibido pois WeaponData não possui system.range).`);
     }
-    if (!packDef.isLegacyRoot && doc.img && !isVerifiedIconPath(doc.img)) {
+    // Gate de imagem: vale para o que este programa AUTOROU. Conteúdo importado de mundo legado
+    // (`legado-*`) e a linha antiga de revista (`rt20-*`) traz arte do acervo de origem
+    // (`tokenizer/...`, `moulinette/...`, ícones core do Foundry que o repo não tem) — repintar
+    // seria perda de proveniência, e verificar contra um acervo local que não é o deles só gera
+    // ruído (eram 244 avisos que escondiam os 20 de verdade).
+    const ARTE_IMPORTADA = /^(legado-|rt20-)/;
+    if (!packDef.isLegacyRoot && ARTE_IMPORTADA.test(packName) && doc.img && !isVerifiedIconPath(doc.img)) {
+      arteImportadaNaoVerificada++;
+    }
+    if (!packDef.isLegacyRoot && !ARTE_IMPORTADA.test(packName) && doc.img && !isVerifiedIconPath(doc.img)) {
       invalidStatsIds++;
       console.error(`  ❌ [${packName}] Doc [${id}] "${doc.name}" possui imagem não verificada/quebrada: "${doc.img}".`);
     }
@@ -196,6 +214,7 @@ async function auditPack(packDef) {
   }
 
   await db.close();
+  fs.rmSync(tmpDir, { recursive: true, force: true });
 
   return {
     packName,
@@ -249,6 +268,11 @@ async function main() {
     }
   }
 
+  if (arteImportadaNaoVerificada > 0) {
+    console.log(
+      `\nℹ️  Arte importada não verificada: ${arteImportadaNaoVerificada} documento(s) em packs legado-*/rt20-* — preservada como veio do acervo de origem, fora da conta de erro.`
+    );
+  }
   console.log(`\n${'='.repeat(80)}`);
   if (totalErrors === 0) {
     console.log('✅ Auditoria concluída com 100% de integridade.');

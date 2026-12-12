@@ -1,0 +1,16 @@
+# Validação — Dragão Brasil #131 (DB-0131)
+
+- **Status:** `PUBLICADO`
+- **Origem:** `CRIADO_AGENTE`
+- **Hash Fonte:** `sha256:757af0c60c26ffb87941cf4506b6887ce819058c2340870dbccaea74777bc84b`
+- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
+- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
+- **Total de Artefatos:** 2
+- **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
+- **Validação Playwright (Foundry Live):** `APROVADO`
+
+## Artefatos
+| ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
+|---|---|---|---|---:|---|
+| `journalentry:db-0131:RZwcFLxc96NwwSPA` | Dragão Brasil #131 — p. 11–12 | JournalEntry | doc | 0 | `PUBLICADO` |
+| `journalentry:db-0131:zywiM9dqE79Eqlm6` | TOOLBOX — Dragão Brasil #131, p. 1–10 | JournalEntry | doc | 0 | `PUBLICADO` |

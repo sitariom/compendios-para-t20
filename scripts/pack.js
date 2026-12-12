@@ -15,6 +15,24 @@ const PACK_TYPES = {
   Playlist_T20: 'playlists'
 };
 
+// O mapa acima só cobre os packs legados de nome fixo. Pack hierárquico (`db-0123-equipamentos`)
+// caía no default `documents` e a chave saía `!documents!<id>` num pack declarado como `Item` —
+// o audit acusa "namespace esperado !items!" e o Foundry não abre o documento. O tipo está no
+// module.json; é dele que o namespace tem de sair.
+const TIPO_PARA_COLECAO = {
+  Actor: 'actors',
+  Item: 'items',
+  JournalEntry: 'journal',
+  RollTable: 'tables',
+  Macro: 'macros',
+  Playlist: 'playlists'
+};
+
+function colecaoDoPack(packName, declared) {
+  if (PACK_TYPES[packName]) return PACK_TYPES[packName];
+  return TIPO_PARA_COLECAO[(declared && declared.type) || ''] || 'documents';
+}
+
 async function packDirectory(packName, srcDir, destDir) {
   const sourcePath = path.join(srcDir, packName);
   if (!fs.existsSync(sourcePath)) {
@@ -51,7 +69,7 @@ async function packDirectory(packName, srcDir, destDir) {
   }
 
   // 2. Pack docs
-  const defaultCollection = PACK_TYPES[packName] || 'documents';
+  const defaultCollection = colecaoDoPack(packName, declared);
   const files = fs.readdirSync(sourcePath).filter(f => f.endsWith('.json') && f !== '_folders.json');
 
   for (const f of files) {

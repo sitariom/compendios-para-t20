@@ -1,0 +1,2603 @@
+{
+  "material_id": "PUB-FIM-DOS-TEMPOS-2",
+  "cobertura_extracao": "94% (306/326)",
+  "gerado_em": "2026-12-01T16:25:33.723Z",
+  "origem": "HEURISTICA_INTAKE",
+  "aviso": "Candidatos de intake — NÃO são artefatos publicados. A adaptação e a validação pertencem ao motor micro (catalogo-runner) e aos gates.",
+  "artefatos": [
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:torgo",
+      "nome": "Torgo",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        72
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:bandido-descarado",
+      "nome": "Bandido Descarado",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        91
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:gargula-da-metropole",
+      "nome": "Gárgula da Metrópole",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        92
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:torzogh-meio-machado",
+      "nome": "Torzogh Meio-Machado",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        99
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:thurab",
+      "nome": "Thurab",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        100
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:madame-margebell",
+      "nome": "Madame Margebell",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        115
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:elyrionn",
+      "nome": "Elyrionn",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        123
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:rolthurr",
+      "nome": "Rolthurr",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        124
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:cavaleiro-corrompido",
+      "nome": "Cavaleiro Corrompido",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        125
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:e-das-montanhas",
+      "nome": "e das Montanhas",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        135
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:prisioneiro-bandido",
+      "nome": "Prisioneiro Bandido",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        163
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:turba-de-prisioneiros",
+      "nome": "Turba de Prisioneiros",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        164
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:o-benfeitor",
+      "nome": "O Benfeitor",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        165
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:dragao-do-esgoto",
+      "nome": "Dragão do Esgoto",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        202
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:dragoes-do-esgoto-alfa",
+      "nome": "Dragões do Esgoto Alfa",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:duquesa-alfraye",
+      "nome": "Duquesa Alfraye",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        230
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:guerreiro-capanga",
+      "nome": "Guerreiro Capanga",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        261
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:cobrador",
+      "nome": "Cobrador",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        263
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:irmao-da-companhia",
+      "nome": "Irmão da Companhia",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:penalidade-de--5.",
+      "nome": "penalidade de -5.",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        284
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:percorreu;-fortitude-cd-20-reduz-a-dista",
+      "nome": "percorreu; Fortitude CD 20 reduz a distância à metade;",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        286
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:pontos-de-dano-de-trevas;-investigacao/l",
+      "nome": "pontos de dano de trevas; Investigação/Ladinagem",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        300
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:um-ruido-barulhento).",
+      "nome": "um ruído barulhento).",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        302
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:ficam-confusas-permanentemente;-vontade-",
+      "nome": "ficam confusas permanentemente; Vontade CD 30",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        305
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:trilha-mirminoide",
+      "nome": "Trilha Mirminoide",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        308
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:metaliano",
+      "nome": "Metaliano",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aurumvorax",
+      "nome": "Aurumvorax",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        311
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:dragao-adulto",
+      "nome": "Dragão Adulto",
+      "tipo": "Actor",
+      "paginas_pdf": [
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:oracao",
+      "nome": "Oração",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        11,
+        21,
+        76,
+        86,
+        87,
+        108,
+        115,
+        145,
+        147,
+        170,
+        173,
+        206,
+        207,
+        208,
+        209,
+        212,
+        215,
+        217,
+        218,
+        220,
+        224,
+        225,
+        226,
+        227,
+        229,
+        258,
+        259,
+        273,
+        275,
+        277,
+        279,
+        280,
+        300,
+        309,
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:refugio",
+      "nome": "Refúgio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        15,
+        17,
+        20,
+        21,
+        83,
+        101,
+        108,
+        109,
+        172,
+        186,
+        234,
+        254
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:orientacao",
+      "nome": "Orientação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        18,
+        152,
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:sono",
+      "nome": "Sono",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        19,
+        28,
+        101,
+        156,
+        165,
+        185,
+        186,
+        187,
+        188,
+        257,
+        265,
+        277,
+        292
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tranquilidade",
+      "nome": "Tranquilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        21,
+        77,
+        78,
+        101,
+        146,
+        201,
+        227,
+        320
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:condicao",
+      "nome": "Condição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        21,
+        27,
+        28,
+        46,
+        50,
+        71,
+        72,
+        81,
+        92,
+        99,
+        113,
+        115,
+        124,
+        156,
+        164,
+        165,
+        167,
+        186,
+        187,
+        191,
+        203,
+        230,
+        231,
+        242,
+        246,
+        250,
+        261,
+        267,
+        309,
+        312,
+        322
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:heroismo",
+      "nome": "Heroísmo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        21,
+        34,
+        36,
+        106,
+        110,
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:sonho",
+      "nome": "Sonho",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        22,
+        168,
+        222,
+        289,
+        294,
+        316
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:comando",
+      "nome": "Comando",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        25,
+        28,
+        33,
+        34,
+        105,
+        124,
+        153,
+        205,
+        247,
+        265,
+        266,
+        269,
+        294
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:teia",
+      "nome": "Teia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        26,
+        30,
+        34,
+        77,
+        112,
+        128,
+        129,
+        160,
+        178,
+        193,
+        226,
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:compreensao",
+      "nome": "Compreensão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        29,
+        34,
+        109,
+        111,
+        167,
+        280,
+        288
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:localizacao",
+      "nome": "Localização",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        44,
+        61,
+        70,
+        73,
+        82,
+        86,
+        108,
+        130,
+        197,
+        199,
+        253,
+        263,
+        279
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aviso",
+      "nome": "Aviso",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        32,
+        52,
+        61,
+        252,
+        287
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:videncia",
+      "nome": "Vidência",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        35,
+        79,
+        97,
+        99,
+        143,
+        190,
+        207,
+        226,
+        228,
+        255,
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:bencao",
+      "nome": "Bênção",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        39,
+        59,
+        100,
+        102,
+        110,
+        115,
+        187,
+        208,
+        214,
+        216,
+        217,
+        219,
+        227,
+        229,
+        319,
+        323
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:velocidade",
+      "nome": "Velocidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        44,
+        160,
+        161,
+        247,
+        257,
+        299,
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:acalmar-animal",
+      "nome": "Acalmar Animal",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        45,
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:legiao",
+      "nome": "Legião",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        46
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:arma-espiritual",
+      "nome": "Arma Espiritual",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        46
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:purificacao",
+      "nome": "Purificação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        47
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:desejo",
+      "nome": "Desejo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        48,
+        70,
+        74,
+        100,
+        126,
+        319,
+        320
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:teletransporte",
+      "nome": "Teletransporte",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        55,
+        137,
+        144,
+        244,
+        245,
+        246,
+        247,
+        249,
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:silencio",
+      "nome": "Silêncio",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        56,
+        93,
+        97,
+        126,
+        131,
+        132,
+        186,
+        263,
+        273,
+        274,
+        290,
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:perdicao",
+      "nome": "Perdição",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        63,
+        298,
+        299,
+        300,
+        301,
+        305
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:libertacao",
+      "nome": "Libertação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        70,
+        273,
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:relampago",
+      "nome": "Relâmpago",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        72,
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:lendas-e-historias",
+      "nome": "Lendas e Histórias",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        80,
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:armadura-arcana",
+      "nome": "Armadura Arcana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        99,
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:adaga-mental",
+      "nome": "Adaga Mental",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        99,
+        164
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:campo-de-forca",
+      "nome": "Campo de Força",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        99,
+        123,
+        203,
+        267,
+        309,
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:controlar-plantas",
+      "nome": "Controlar Plantas",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        99,
+        226
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:manto-de-sombras",
+      "nome": "Manto de Sombras",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        99
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:curar-ferimentos",
+      "nome": "Curar Ferimentos",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        100,
+        115,
+        235,
+        261,
+        309,
+        312,
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:arma-magica",
+      "nome": "Arma Mágica",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        100
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:raio-solar",
+      "nome": "Raio Solar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        115
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:dissipar-magia",
+      "nome": "Dissipar Magia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        115,
+        181,
+        203,
+        242,
+        263,
+        287,
+        309,
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:invisibilidade",
+      "nome": "Invisibilidade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        131,
+        132,
+        198,
+        202,
+        203,
+        228,
+        298,
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:nevoa",
+      "nome": "Névoa",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        132,
+        267,
+        284,
+        285,
+        286
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aprisionamento",
+      "nome": "Aprisionamento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        145,
+        150
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:banimento",
+      "nome": "Banimento",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        149
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:escuridao",
+      "nome": "Escuridão",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        149,
+        164,
+        186,
+        187,
+        191,
+        242,
+        269,
+        274,
+        277,
+        280,
+        281,
+        284,
+        290,
+        298,
+        310,
+        322
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:enfeiticar",
+      "nome": "Enfeitiçar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        164
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aparencia-perfeita",
+      "nome": "Aparência Perfeita",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        164
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:erupcao-glacial",
+      "nome": "Erupção Glacial",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        164
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:amedrontar",
+      "nome": "Amedrontar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        165
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:visao-mistica",
+      "nome": "Visão Mística",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        180
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:mapear",
+      "nome": "Mapear",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:ligacao-telepatica",
+      "nome": "Ligação Telepática",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:sopro-da-salvacao",
+      "nome": "Sopro da Salvação",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:desespero-esmagador",
+      "nome": "Desespero Esmagador",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        203,
+        309,
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:metamorfose",
+      "nome": "Metamorfose",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        203,
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:ferver-sangue",
+      "nome": "Ferver Sangue",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        203
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:imobilizar",
+      "nome": "Imobilizar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        203,
+        263
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:visao-da-verdade",
+      "nome": "Visão da Verdade",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        213,
+        263,
+        323
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:santuario",
+      "nome": "Santuário",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        220,
+        225,
+        226,
+        227,
+        228,
+        316
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:terremoto",
+      "nome": "Terremoto",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        234,
+        241,
+        242
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:disfarce-ilusorio",
+      "nome": "Disfarce Ilusório",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        263
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:toque-chocante",
+      "nome": "Toque Chocante",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:salto-dimensional",
+      "nome": "Salto Dimensional",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:sopro-das-uivantes",
+      "nome": "Sopro das Uivantes",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        267
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:desintegrar",
+      "nome": "Desintegrar",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        271,
+        309,
+        316
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:bola-de-fogo",
+      "nome": "Bola de Fogo",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        274,
+        299
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:telecinesia",
+      "nome": "Telecinésia",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:toque-vampirico",
+      "nome": "Toque Vampírico",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:selo-de-mana",
+      "nome": "Selo de Mana",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        312
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:segunda-chance",
+      "nome": "Segunda Chance",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        317,
+        319,
+        320
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:escudo-da-fe",
+      "nome": "Escudo da Fé",
+      "tipo": "Magia",
+      "paginas_pdf": [
+        320
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-81)",
+      "nome": "Tabela (p. 81)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        81
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-99)",
+      "nome": "Tabela (p. 99)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        99
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-um",
+      "nome": "Aventura Um",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        100
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-dois",
+      "nome": "Aventura Dois",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        124
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-tem-um-recurso-que-o-mestre-pod",
+      "nome": "aventura tem um recurso que o mestre pode usar para",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        127
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-137)",
+      "nome": "Tabela (p. 137)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        137
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-161)",
+      "nome": "Tabela (p. 161)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        161
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-165)",
+      "nome": "Tabela (p. 165)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        165
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-181)",
+      "nome": "Tabela (p. 181)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        181
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte.-lembre-se-da-diretriz-basica:-se-",
+      "nome": "parte. Lembre-se da diretriz básica: se achar o",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-cinco",
+      "nome": "Aventura Cinco",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        198
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-199)",
+      "nome": "Tabela (p. 199)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        199
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-221)",
+      "nome": "Tabela (p. 221)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        221
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-de-sua-celebracao.-um-personagem-q",
+      "nome": "parte de sua celebração. Um personagem que faça",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        225
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-seis",
+      "nome": "Aventura Seis",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        226
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-227)",
+      "nome": "Tabela (p. 227)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        227
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura,-sem-saber-o-que-vai-acontecer-",
+      "nome": "aventura, sem saber o que vai acontecer ou como",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        238
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-239)",
+      "nome": "Tabela (p. 239)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        239
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-sete",
+      "nome": "Aventura Sete",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        240
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-241)",
+      "nome": "Tabela (p. 241)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        241
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-262)",
+      "nome": "Tabela (p. 262)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        262
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-275)",
+      "nome": "Tabela (p. 275)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        275
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-279)",
+      "nome": "Tabela (p. 279)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        279
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-286)",
+      "nome": "Tabela (p. 286)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        286
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-287)",
+      "nome": "Tabela (p. 287)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        287
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-291)",
+      "nome": "Tabela (p. 291)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        291
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-303)",
+      "nome": "Tabela (p. 303)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        303
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tabela-(p.-308)",
+      "nome": "Tabela (p. 308)",
+      "tipo": "Tabela",
+      "paginas_pdf": [
+        308
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:leonel-caldela",
+      "nome": "LEONEL CALDELA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:rafael-dei-svaldi",
+      "nome": "RAFAEL DEI SVALDI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:tacio-schaeppi",
+      "nome": "TÁCIO SCHAEPPI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:karen-soarele",
+      "nome": "KAREN SOARELE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:katiucha-barcelos",
+      "nome": "KATIUCHA BARCELOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:guilherme-dei-svaldi",
+      "nome": "GUILHERME DEI SVALDI",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        5
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-0:-valkaria",
+      "nome": "Aventura 0: Valkaria",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-1:-os-aventureiros",
+      "nome": "Aventura 1: Os Aventureiros",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-2:-conexao-vectora-............",
+      "nome": "Aventura 2: Conexão Vectora .......................114",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-3:-fuga-da-rocha-cinzenta-...13",
+      "nome": "Aventura 3: Fuga da Rocha Cinzenta ...136",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-4:-massacre",
+      "nome": "Aventura 4: Massacre",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-5:-tuneis-famintos-............",
+      "nome": "Aventura 5: Túneis Famintos ............................180",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-6:-baile-de",
+      "nome": "Aventura 6: Baile de",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-7:-o-ataque-do",
+      "nome": "Aventura 7: O Ataque do",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:cdu-794.021",
+      "nome": "CDU 794.021",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        7
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-isso-vai-possibilitar-que-voce",
+      "nome": "aventura. Isso vai possibilitar que você entenda como",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-e-muito-diferente-das-demais.",
+      "nome": "aventura é muito diferente das demais.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura,-eles-serao-apresentados-a-um-q",
+      "nome": "aventura, eles serão apresentados a um quadro de seis",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-2-pode-ser-ignorada-mesmo-que-o",
+      "nome": "Aventura 2 pode ser ignorada mesmo que o grupo queira",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-sem-preparacao.-depois-da-leitu",
+      "nome": "aventura sem preparação. Depois da leitura desse trecho,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        13
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-da-sessao-que-nao-depende-do-mestr",
+      "nome": "parte da sessão que não depende do mestre (no caso",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        13
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-das-areas.-quase-todas-as-ruas-sao",
+      "nome": "parte das áreas. Quase todas as ruas são estreitas",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        16
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-desde-entao.-axel-e-alto-e-fort",
+      "nome": "aventura desde então. Axel é alto e forte, treinou",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        30
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-do-regulamento-da-guarda-dita-que-",
+      "nome": "Parte do regulamento da Guarda dita que os de-",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        32
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-do-tempo-la,-inclusive-fazendo-sua",
+      "nome": "parte do tempo lá, inclusive fazendo suas refeições",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        38
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-de-algo-maior-que-ele-mesmo,",
+      "nome": "parte de algo maior que ele mesmo,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        49
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-das-outras-foram-locais,-nao-npcs.",
+      "nome": "parte das outras foram locais, não NPCs.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        58
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-deve-custar-o-mesmo-que",
+      "nome": "aventura deve custar o mesmo que",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        61
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura)-era-realmente-culpado-—-e",
+      "nome": "aventura) era realmente culpado — e",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        79
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-cada-atividade-demora-8-horas-",
+      "nome": "aventura. Cada atividade demora 8 horas e tem um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        80
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:t$-1.000.",
+      "nome": "T$ 1.000.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        82
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-0",
+      "nome": "Aventura 0",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        85
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-das-colinas:-a-parte-fundamental-e",
+      "nome": "parte das Colinas: a parte fundamental e mais esquisita,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-zero",
+      "nome": "Aventura Zero",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        86
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura,-os-personagens-receberao-um",
+      "nome": "aventura, os personagens receberão um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        89
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-1",
+      "nome": "Aventura 1",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        95
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-oeste-da-capital,-em-um-bairro-nao",
+      "nome": "parte oeste da capital, em um bairro não nomeado.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-deixe-que-eles-determinem",
+      "nome": "aventura. Deixe que eles determinem",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-um",
+      "nome": "Aventura Um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        96
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-para-grupos-diferentes.",
+      "nome": "aventura para grupos diferentes.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        97
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-da-cidade-as-casas-se-empilham-e-a",
+      "nome": "parte da cidade as casas se empilham e as ruas mal têm",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        101
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-do-dia-em-reunioes-e-encontros-com",
+      "nome": "parte do dia em reuniões e encontros com nobres,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        103
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:•-obedeca",
+      "nome": "• OBEDEÇA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:•-voce-e-igual-a-todos",
+      "nome": "• VOCÊ É IGUAL A TODOS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:•-conformidade-e-felicidade",
+      "nome": "• CONFORMIDADE É FELICIDADE",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:•-heroismo-e-sanguinolencia",
+      "nome": "• HEROÍSMO É SANGUINOLÊNCIA",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:•-aceite-seu-lugar",
+      "nome": "• ACEITE SEU LUGAR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:•-viva-e-morra-sem-ofender",
+      "nome": "• VIVA E MORRA SEM OFENDER",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        112
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-2",
+      "nome": "Aventura 2",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        119
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura,-5-ou-6-depois-da-segunda,-4,-5",
+      "nome": "aventura, 5 ou 6 depois da segunda, 4, 5 ou 6 depois",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        120
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-dois",
+      "nome": "Aventura Dois",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        120
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura,-mas-deve-ser-a-maior-incognita",
+      "nome": "aventura, mas deve ser a maior incógnita. É",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        122
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-tem-um-recurso-que-o-mestre-pod",
+      "nome": "aventura tem um recurso que o mestre pode usar para",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        127
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-pedir-apenas-um-teste-libera-t",
+      "nome": "aventura. Pedir apenas um teste libera tempo para que",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        131
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-fosse-um-filme-como-aqueles-que",
+      "nome": "aventura fosse um filme como aqueles que a inspiram,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        136
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-acontecer-em-outro-ponto-ou-de-",
+      "nome": "aventura acontecer em outro ponto ou de outra forma —",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        139
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-“diferente”.-desta-vez-trapacea",
+      "nome": "aventura “diferente”. Desta vez trapaceamos bastante,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        139
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-3",
+      "nome": "Aventura 3",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        141
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-a-nao-ser-ir-ate-o-escritorio-d",
+      "nome": "aventura a não ser ir até o escritório da Xerife Mathilda",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        142
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-tres",
+      "nome": "Aventura Três",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        142
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-6.-contudo,",
+      "nome": "Aventura 6. Contudo,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        151
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-mais-“realista”,-baseada-em-ide",
+      "nome": "aventura mais “realista”, baseada em ideias",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        156
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-sem-acao-nenhuma.-para-contorna",
+      "nome": "aventura sem ação nenhuma. Para contornar esse",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        157
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-4",
+      "nome": "Aventura 4",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        167
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-quatro",
+      "nome": "Aventura Quatro",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        168
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-a-“torcida”-esta-sempre-com-el",
+      "nome": "aventura. A “torcida” está sempre com eles, desde",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        178
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.",
+      "nome": "aventura.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        182
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:t$-32.000.",
+      "nome": "T$ 32.000.",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        183
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-5",
+      "nome": "Aventura 5",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        185
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-cinco",
+      "nome": "Aventura Cinco",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        186
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-a-investigacao-se-torna-mais-f",
+      "nome": "aventura. A investigação se torna mais fácil quando os",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        193
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:secao-labirintica,-atravessaram-uma-gale",
+      "nome": "seção labiríntica, atravessaram uma galeria ampla e",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        196
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-do-plano,-mas-ele-deve-tambem-cons",
+      "nome": "parte do plano, mas ele deve também consumir algum",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        196
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte.-lembre-se-da-diretriz-basica:-se-",
+      "nome": "parte. Lembre-se da diretriz básica: se achar o",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        197
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:secao-que-deveria-estar-desativada.-uma-",
+      "nome": "seção que deveria estar desativada. Uma grande galeria",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:\"esta-vivo!\"",
+      "nome": "\"ESTÁ VIVO!\"",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        200
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-os-herois-tem-chance-de-causar-",
+      "nome": "aventura os heróis têm chance de causar grandes",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        202
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-6",
+      "nome": "Aventura 6",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        205
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-das-aventuras,-aqui-a-fase-0-vai-a",
+      "nome": "parte das aventuras, aqui a fase 0 vai apresentar ao",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        206
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-seis",
+      "nome": "Aventura Seis",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        206
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-dos-jogadores-e-“improvavel”,-os",
+      "nome": "parte dos jogadores é “improvável”, os",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        213
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-aos-gostos-especificos-de-todos",
+      "nome": "aventura aos gostos específicos de todos no grupo. Se",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        220
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-de-sua-celebracao.-um-personagem-q",
+      "nome": "parte de sua celebração. Um personagem que faça",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        225
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-para-a-maior-parte-das-mesas,-",
+      "nome": "aventura. Para a maior parte das mesas, é melhor lidar",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        228
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-7",
+      "nome": "Aventura 7",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        233
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-sete",
+      "nome": "Aventura Sete",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        234
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-comecou-apos-o-ponto-em-que-o-a",
+      "nome": "aventura começou após o ponto em que o Arco 1 já",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        236
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-com-ligacao-com-a-trama-princip",
+      "nome": "aventura com ligação com a trama principal) tinha um",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        237
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura,-sem-saber-o-que-vai-acontecer-",
+      "nome": "aventura, sem saber o que vai acontecer ou como",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        238
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-superior.-isso-pode-ser-feito-tele",
+      "nome": "parte superior. Isso pode ser feito teletransportando-se,",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:rd-10,-500-pv).",
+      "nome": "RD 10, 500 PV).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        246
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-dessa-abordagem-envolve-fazer-sile",
+      "nome": "Parte dessa abordagem envolve fazer silêncio e",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        273
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-da-diversao-da-masmorra-esta-em-pl",
+      "nome": "parte da diversão da masmorra está em planejar a",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        277
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:some-grande-fogo",
+      "nome": "SOME GRANDE FOGO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:recuse-seus-primeiros",
+      "nome": "RECUSE SEUS PRIMEIROS",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        280
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:confessem-um-segredo",
+      "nome": "CONFESSEM UM SEGREDO",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        281
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:e-irao-prosseguir",
+      "nome": "E IRÃO PROSSEGUIR",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        281
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:10,-200-pv,-cd-35).",
+      "nome": "10, 200 PV, CD 35).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        289
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-da-masmorra-e-assim-nao",
+      "nome": "parte da masmorra e assim não",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        290
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:rd-5,-30-pv,-cd-20).",
+      "nome": "RD 5, 30 PV, CD 20).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        292
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-em-frente-e-trabalhe-na-solucao",
+      "nome": "aventura em frente e trabalhe na solução mais tarde ou",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        301
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:20-pv,-cd-20).",
+      "nome": "20 PV, CD 20).",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        305
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-de-mais-alto-nivel,-so-precisar",
+      "nome": "aventura de mais alto nível, só precisará",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        309
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-de-valkaria-permanentemente,-possu",
+      "nome": "parte de Valkaria permanentemente, possuindo uma",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        313
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura-—-e-necessario-para-a-proxima.-",
+      "nome": "aventura — e necessário para a próxima. Transforma",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        314
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-de-seus-lucros-para-a-pessoa-que-o",
+      "nome": "parte de seus lucros para a pessoa que o recrutou — com",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        316
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:parte-da-campanha,-tendo-um-historico-e-",
+      "nome": "parte da campanha, tendo um histórico e personalidade),",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        316
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    },
+    {
+      "artefato_id": "candidato:PUB-FIM-DOS-TEMPOS-2:aventura.-entretanto,-em-alguns-casos,-a",
+      "nome": "aventura. Entretanto, em alguns casos, a tarefa pode",
+      "tipo": "Diario",
+      "paginas_pdf": [
+        318
+      ],
+      "origem_rastreavel": "HEURISTICA_INTAKE",
+      "status": "CANDIDATO_INTAKE"
+    }
+  ]
+}

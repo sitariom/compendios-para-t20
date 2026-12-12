@@ -100,7 +100,6 @@ function isCreatedItem(itemDoc) {
     || id.startsWith('fld')
     || id.startsWith('i8231')
     || id.startsWith('i8232')
-    || id.startsWith('i8233')
     || itemDoc?.folder === 'fldItensFolder26'
     || /22[6-9]|23[0-9]|F[úu]lgor|Fullgor/i.test(src);
 }
@@ -447,17 +446,7 @@ const MONITORED_CDS = {
   'isco do fullgor': 33,
   'jardineiro dourado': 33,
   'lisandra deturpada': 35,
-  'eucharion do fullgor': 37,
-  'axel': 18,
-  'probo': 31,
-  'klunc o barbaro': 35,
-  'protetor fullgori': 16,
-  'slark': 14,
-  'slark fullgori': 14,
-  'idolo fullgori': 18,
-  'emissaria deturpada': 20,
-  'zumbis fullgori': 13,
-  'crianca do solo mudo': 13
+  'eucharion do fullgor': 37
 };
 
 const MONITORED_EQUIPAMENTOS = {
@@ -524,10 +513,7 @@ const MONITORED_EQUIPAMENTOS = {
   'lisandra deturpada': 'Símbolo sagrado de Allihanna.',
   // Fúlgor #32 (RT20 #32)
   'vigia da devolucao': 'Armadura completa reforçada, mangual equilibrado, símbolo sagrado de Eucharion.',
-  'lysenne de eucharion': 'Armadura completa delicada de mitral, espada longa precisa de mitral x2, símbolo sagrado de Eucharion.',
-  // Fúlgor #33 (RT20 #33)
-  'probo': 'Espada bastarda sagrada, loriga segmentada.',
-  'klunc o barbaro': 'Armadura completa de adamante defensora, machado de guerra aumentado energético magnífico.'
+  'lysenne de eucharion': 'Armadura completa delicada de mitral, espada longa precisa de mitral x2, símbolo sagrado de Eucharion.'
 };
 
 /**
@@ -543,12 +529,11 @@ const STRICT_ACTOR_IDS = new Set([
   'fld30ElanorLumVA', 'fld30DaliriaMara', 'fld30DevotoMarah', 'fld30CoralBranco', // Ed. 30
   'fld31IscoFullgor', 'fld31JardineiroD', 'fld31LisandraDet', // Ed. 31
   'fld32TurbaEnfure', 'fld32VigiaDevolu', 'fld32LysenneEuch', 'fld32EucharionFu', // Ed. 32
-  'gq8233GlopOleoAA', 'gq8233BracoMecan', 'gq8233AxelConstr', 'gq8233KharadMeca', // DB #233
-  'fld33ProboOrdemA', 'fld33KluncBarbar', // Ed. 33
-  'fld21GorloggRanc', 'fld21CicatrizKee', 'fld21GuardiaoCin', 'fld21ProtetorKee', 'fld21ProtetorFul', // Ed. 21
-  'fld22SlarkNormal', 'fld22SlarkFullgo', 'fld22AvatarProme', // Ed. 22
-  'fld23CarvarelEnf', 'fld23CarvarelFul', 'fld23CultistaPur', 'fld23EspiaoPuris', 'fld23AcolitoPure', 'fld23IdoloFullgo', // Ed. 23
-  'fld24EmissariaDe', 'fld24ZumbiFullgo', 'fld24CriancaSolo' // Ed. 24
+  'fld021GorloggRan', 'fld021CicatrizKe', 'fld021GuardiaoCi', 'fld021ProtetorKe', 'fld021ProtetorFu', // Ed. 21
+  'fld022SlarkMedio', 'fld022SlarkFullg', 'fld022AvatarProm', // Ed. 22
+  'fld023CarvEnfraq', 'fld023CarvFullgo', 'fld023CultPurist', 'fld023EspiPurist', 'fld023AcolPurist', 'fld023IdoloFullg', // Ed. 23
+  'fld24EmissariaDe', 'fld24ZumbisFullg', 'fld24CriancaSolo', // Ed. 24
+  'fld33ProboPatrul', 'fld33KluncBarbar' // Ed. 33
 ]);
 
 /**
@@ -578,7 +563,8 @@ function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVer
     anomalies.push(`Token corrigido para 2MTT: ${fixedToken}`);
     modified = true;
   }
-  if ((created || forceIconVerify) && (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img))) {
+  const artePendente = Boolean(actorDoc.flags?.compendios?.arte_pendente);
+  if ((created || (forceIconVerify && !artePendente)) && (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img))) {
     const fixedImg = repairBrokenIconPath(actorDoc.img, { name: actorDoc.name, type: 'npc' });
     if (fixedImg !== actorDoc.img) {
       actorDoc.img = fixedImg;
@@ -814,11 +800,12 @@ function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVer
     }
   }
 
-  // F. Resistências texto não-vazio
-  if (!actorDoc.system?.detalhes?.resistencias) {
+  // F. Resistências texto não-vazio (apenas para criação; não mutar silenciosamente atores existentes)
+  if (created && !actorDoc.system?.detalhes?.resistencias) {
     actorDoc.system = actorDoc.system || {};
     actorDoc.system.detalhes = actorDoc.system.detalhes || {};
     actorDoc.system.detalhes.resistencias = 'Nenhuma';
+    anomalies.push('detalhes.resistencias inicializado para "Nenhuma"');
     modified = true;
   }
 

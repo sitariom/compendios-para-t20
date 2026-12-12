@@ -1,0 +1,111 @@
+{
+  "material_id": "PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS",
+  "cobertura_extracao": "92% (11/12)",
+  "gerado_em": "2026-12-05T21:12:58.754Z",
+  "origem": "INJECAO_CANONICA",
+  "aviso": "Artefatos publicados nos compêndios pub-torre-pesadelos-*. Adaptação canônica do PDF, sem conteúdo herdado do acervo legado.",
+  "artefatos": [
+    {
+      "artefato_id": "actor:pubTorreCativo01",
+      "nome": "Cativo",
+      "tipo": "Actor",
+      "pack": "pub-torre-pesadelos-ameacas",
+      "paginas_pdf": [
+        9
+      ],
+      "origem_rastreavel": "CRIADO_AGENTE",
+      "status": "PUBLICADO_PACK"
+    },
+    {
+      "artefato_id": "actor:pubTorreCentro01",
+      "nome": "Centro Nervoso de Arquean",
+      "tipo": "Actor",
+      "pack": "pub-torre-pesadelos-ameacas",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "CRIADO_AGENTE",
+      "status": "PUBLICADO_PACK"
+    },
+    {
+      "artefato_id": "item:pubTorreTomo0001",
+      "nome": "Tomo do Pesadelo",
+      "tipo": "Item",
+      "pack": "pub-torre-pesadelos-itens",
+      "paginas_pdf": [
+        12
+      ],
+      "origem_rastreavel": "CRIADO_AGENTE",
+      "status": "PUBLICADO_PACK"
+    },
+    {
+      "artefato_id": "item:pubTorreCentelh1",
+      "nome": "Centelha Onírica Menor",
+      "tipo": "Item",
+      "pack": "pub-torre-pesadelos-itens",
+      "paginas_pdf": [
+        11
+      ],
+      "origem_rastreavel": "CRIADO_AGENTE",
+      "status": "PUBLICADO_PACK"
+    },
+    {
+      "artefato_id": "journal:pubTorreDiario01",
+      "nome": "Torre dos Pesadelos — Aventura Completa",
+      "tipo": "JournalEntry",
+      "pack": "pub-torre-pesadelos-diarios",
+      "paginas_pdf": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "origem_rastreavel": "CRIADO_AGENTE",
+      "status": "PUBLICADO_PACK"
+    },
+    {
+      "artefato_id": "table:pubTorreTabela01",
+      "nome": "Eventos do Pesadelo (1d4)",
+      "tipo": "RollTable",
+      "pack": "pub-torre-pesadelos-tabelas",
+      "paginas_pdf": [
+        6,
+        9,
+        11
+      ],
+      "origem_rastreavel": "CRIADO_AGENTE",
+      "status": "PUBLICADO_PACK"
+    },
+    {
+      "artefato_id": "macro:pubTorreMacro001",
+      "nome": "Painel do Mestre: Torre dos Pesadelos",
+      "tipo": "Macro",
+      "pack": "pub-torre-pesadelos-macros",
+      "paginas_pdf": [
+        7,
+        9,
+        11
+      ],
+      "origem_rastreavel": "CRIADO_AGENTE",
+      "status": "PUBLICADO_PACK"
+    }
+  ],
+  "contagem": {
+    "total": 7,
+    "atores": 2,
+    "itens": 2,
+    "magias": 0,
+    "magias_embutidas": 0,
+    "diarios": 1,
+    "tabelas": 1,
+    "macros": 1,
+    "playlists": 0,
+    "candidatos": 23
+  }
+}

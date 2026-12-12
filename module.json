@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "2.5.0",
+  "version": "2.8.0",
   "authors": [
     {
       "name": "sitariom",
@@ -26,6 +26,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "Diarios_T20",
+      "label": "Diários T20",
+      "path": "packs/Diarios_T20",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
       "name": "Itens_T20",
       "label": "Itens T20",
       "path": "packs/Itens_T20",
@@ -40,6 +47,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "Playlist_T20",
+      "label": "Playlist T20",
+      "path": "packs/Playlist_T20",
+      "type": "Playlist",
+      "system": "tormenta20"
+    },
+    {
       "name": "Tabelas_T20",
       "label": "Tabelas T20",
       "path": "packs/Tabelas_T20",
@@ -47,17 +61,1102 @@
       "system": "tormenta20"
     },
     {
-      "name": "Diarios_T20",
-      "label": "Diários T20",
-      "path": "packs/Diarios_T20",
+      "name": "db-0115-diarios",
+      "label": "Diários (DB-0115)",
+      "path": "packs/revistas/dragao-brasil/edicao-115/db-0115-diarios",
       "type": "JournalEntry",
       "system": "tormenta20"
     },
     {
-      "name": "Playlist_T20",
-      "label": "Playlist T20",
-      "path": "packs/Playlist_T20",
-      "type": "Playlist",
+      "name": "db-0119-diarios",
+      "label": "Diários (DB-0119)",
+      "path": "packs/revistas/dragao-brasil/edicao-119/db-0119-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0123-diarios",
+      "label": "Diários (DB-0123)",
+      "path": "packs/revistas/dragao-brasil/edicao-123/db-0123-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0123-equipamentos",
+      "label": "Equipamentos (DB-0123)",
+      "path": "packs/revistas/dragao-brasil/edicao-123/db-0123-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0128-diarios",
+      "label": "Diários (DB-0128)",
+      "path": "packs/revistas/dragao-brasil/edicao-128/db-0128-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0131-diarios",
+      "label": "Diários (DB-0131)",
+      "path": "packs/revistas/dragao-brasil/edicao-131/db-0131-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0135-diarios",
+      "label": "Diários (DB-0135)",
+      "path": "packs/revistas/dragao-brasil/edicao-135/db-0135-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0138-diarios",
+      "label": "Diários (DB-0138)",
+      "path": "packs/revistas/dragao-brasil/edicao-138/db-0138-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0141-tabelas",
+      "label": "Tabelas (DB-0141)",
+      "path": "packs/revistas/dragao-brasil/edicao-141/db-0141-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0145-consumiveis",
+      "label": "Consumíveis (DB-0145)",
+      "path": "packs/revistas/dragao-brasil/edicao-145/db-0145-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0145-diarios",
+      "label": "Diários (DB-0145)",
+      "path": "packs/revistas/dragao-brasil/edicao-145/db-0145-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0145-equipamentos",
+      "label": "Equipamentos (DB-0145)",
+      "path": "packs/revistas/dragao-brasil/edicao-145/db-0145-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0153-diarios",
+      "label": "Diários (DB-0153)",
+      "path": "packs/revistas/dragao-brasil/edicao-153/db-0153-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0154-diarios",
+      "label": "Diários (DB-0154)",
+      "path": "packs/revistas/dragao-brasil/edicao-154/db-0154-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0154-tabelas",
+      "label": "Tabelas (DB-0154)",
+      "path": "packs/revistas/dragao-brasil/edicao-154/db-0154-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0156-diarios",
+      "label": "Diários (DB-0156)",
+      "path": "packs/revistas/dragao-brasil/edicao-156/db-0156-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0157-ameacas",
+      "label": "Ameaças (DB-0157)",
+      "path": "packs/revistas/dragao-brasil/edicao-157/db-0157-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0157-diarios",
+      "label": "Diários (DB-0157)",
+      "path": "packs/revistas/dragao-brasil/edicao-157/db-0157-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0159-ameacas",
+      "label": "Ameaças (DB-0159)",
+      "path": "packs/revistas/dragao-brasil/edicao-159/db-0159-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0159-diarios",
+      "label": "Diários (DB-0159)",
+      "path": "packs/revistas/dragao-brasil/edicao-159/db-0159-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0160-ameacas",
+      "label": "Ameaças (DB-0160)",
+      "path": "packs/revistas/dragao-brasil/edicao-160/db-0160-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0160-diarios",
+      "label": "Diários (DB-0160)",
+      "path": "packs/revistas/dragao-brasil/edicao-160/db-0160-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0161-ameacas",
+      "label": "Ameaças (DB-0161)",
+      "path": "packs/revistas/dragao-brasil/edicao-161/db-0161-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0161-diarios",
+      "label": "Diários (DB-0161)",
+      "path": "packs/revistas/dragao-brasil/edicao-161/db-0161-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0162-ameacas",
+      "label": "Ameaças (DB-0162)",
+      "path": "packs/revistas/dragao-brasil/edicao-162/db-0162-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0162-diarios",
+      "label": "Diários (DB-0162)",
+      "path": "packs/revistas/dragao-brasil/edicao-162/db-0162-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0164-ameacas",
+      "label": "Ameaças (DB-0164)",
+      "path": "packs/revistas/dragao-brasil/edicao-164/db-0164-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0164-diarios",
+      "label": "Diários (DB-0164)",
+      "path": "packs/revistas/dragao-brasil/edicao-164/db-0164-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0166-ameacas",
+      "label": "Ameaças (DB-0166)",
+      "path": "packs/revistas/dragao-brasil/edicao-166/db-0166-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0166-diarios",
+      "label": "Diários (DB-0166)",
+      "path": "packs/revistas/dragao-brasil/edicao-166/db-0166-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0168-ameacas",
+      "label": "Ameaças (DB-0168)",
+      "path": "packs/revistas/dragao-brasil/edicao-168/db-0168-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0168-diarios",
+      "label": "Diários (DB-0168)",
+      "path": "packs/revistas/dragao-brasil/edicao-168/db-0168-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0169-ameacas",
+      "label": "Ameaças (DB-0169)",
+      "path": "packs/revistas/dragao-brasil/edicao-169/db-0169-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0169-diarios",
+      "label": "Diários (DB-0169)",
+      "path": "packs/revistas/dragao-brasil/edicao-169/db-0169-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0170-ameacas",
+      "label": "Ameaças (DB-0170)",
+      "path": "packs/revistas/dragao-brasil/edicao-170/db-0170-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0170-diarios",
+      "label": "Diários (DB-0170)",
+      "path": "packs/revistas/dragao-brasil/edicao-170/db-0170-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0171-ameacas",
+      "label": "Ameaças (DB-0171)",
+      "path": "packs/revistas/dragao-brasil/edicao-171/db-0171-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0171-diarios",
+      "label": "Diários (DB-0171)",
+      "path": "packs/revistas/dragao-brasil/edicao-171/db-0171-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0172-ameacas",
+      "label": "Ameaças (DB-0172)",
+      "path": "packs/revistas/dragao-brasil/edicao-172/db-0172-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0172-diarios",
+      "label": "Diários (DB-0172)",
+      "path": "packs/revistas/dragao-brasil/edicao-172/db-0172-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0173-ameacas",
+      "label": "Ameaças (DB-0173)",
+      "path": "packs/revistas/dragao-brasil/edicao-173/db-0173-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0173-diarios",
+      "label": "Diários (DB-0173)",
+      "path": "packs/revistas/dragao-brasil/edicao-173/db-0173-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0174-ameacas",
+      "label": "Ameaças (DB-0174)",
+      "path": "packs/revistas/dragao-brasil/edicao-174/db-0174-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0174-diarios",
+      "label": "Diários (DB-0174)",
+      "path": "packs/revistas/dragao-brasil/edicao-174/db-0174-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0174-tabelas",
+      "label": "Tabelas (DB-0174)",
+      "path": "packs/revistas/dragao-brasil/edicao-174/db-0174-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0175-ameacas",
+      "label": "Ameaças (DB-0175)",
+      "path": "packs/revistas/dragao-brasil/edicao-175/db-0175-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0175-diarios",
+      "label": "Diários (DB-0175)",
+      "path": "packs/revistas/dragao-brasil/edicao-175/db-0175-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0176-ameacas",
+      "label": "Ameaças (DB-0176)",
+      "path": "packs/revistas/dragao-brasil/edicao-176/db-0176-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0176-diarios",
+      "label": "Diários (DB-0176)",
+      "path": "packs/revistas/dragao-brasil/edicao-176/db-0176-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0177-ameacas",
+      "label": "Ameaças (DB-0177)",
+      "path": "packs/revistas/dragao-brasil/edicao-177/db-0177-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0177-diarios",
+      "label": "Diários (DB-0177)",
+      "path": "packs/revistas/dragao-brasil/edicao-177/db-0177-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0177-tabelas",
+      "label": "Tabelas (DB-0177)",
+      "path": "packs/revistas/dragao-brasil/edicao-177/db-0177-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0178-ameacas",
+      "label": "Ameaças (DB-0178)",
+      "path": "packs/revistas/dragao-brasil/edicao-178/db-0178-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0178-diarios",
+      "label": "Diários (DB-0178)",
+      "path": "packs/revistas/dragao-brasil/edicao-178/db-0178-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0179-ameacas",
+      "label": "Ameaças (DB-0179)",
+      "path": "packs/revistas/dragao-brasil/edicao-179/db-0179-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0179-diarios",
+      "label": "Diários (DB-0179)",
+      "path": "packs/revistas/dragao-brasil/edicao-179/db-0179-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0180-ameacas",
+      "label": "Ameaças (DB-0180)",
+      "path": "packs/revistas/dragao-brasil/edicao-180/db-0180-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0180-diarios",
+      "label": "Diários (DB-0180)",
+      "path": "packs/revistas/dragao-brasil/edicao-180/db-0180-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0181-ameacas",
+      "label": "Ameaças (DB-0181)",
+      "path": "packs/revistas/dragao-brasil/edicao-181/db-0181-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0181-diarios",
+      "label": "Diários (DB-0181)",
+      "path": "packs/revistas/dragao-brasil/edicao-181/db-0181-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0182-ameacas",
+      "label": "Ameaças (DB-0182)",
+      "path": "packs/revistas/dragao-brasil/edicao-182/db-0182-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0182-diarios",
+      "label": "Diários (DB-0182)",
+      "path": "packs/revistas/dragao-brasil/edicao-182/db-0182-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0183-ameacas",
+      "label": "Ameaças (DB-0183)",
+      "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0183-armas",
+      "label": "Armas (DB-0183)",
+      "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0183-diarios",
+      "label": "Diários (DB-0183)",
+      "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0183-tabelas",
+      "label": "Tabelas (DB-0183)",
+      "path": "packs/revistas/dragao-brasil/edicao-183/db-0183-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0184-ameacas",
+      "label": "Ameaças (DB-0184)",
+      "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0184-armas",
+      "label": "Armas (DB-0184)",
+      "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0184-diarios",
+      "label": "Diários (DB-0184)",
+      "path": "packs/revistas/dragao-brasil/edicao-184/db-0184-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0185-ameacas",
+      "label": "Ameaças (DB-0185)",
+      "path": "packs/revistas/dragao-brasil/edicao-185/db-0185-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0185-diarios",
+      "label": "Diários (DB-0185)",
+      "path": "packs/revistas/dragao-brasil/edicao-185/db-0185-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0186-diarios",
+      "label": "Diários (DB-0186)",
+      "path": "packs/revistas/dragao-brasil/edicao-186/db-0186-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0187-ameacas",
+      "label": "Ameaças (DB-0187)",
+      "path": "packs/revistas/dragao-brasil/edicao-187/db-0187-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0187-diarios",
+      "label": "Diários (DB-0187)",
+      "path": "packs/revistas/dragao-brasil/edicao-187/db-0187-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0188-ameacas",
+      "label": "Ameaças (DB-0188)",
+      "path": "packs/revistas/dragao-brasil/edicao-188/db-0188-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0188-diarios",
+      "label": "Diários (DB-0188)",
+      "path": "packs/revistas/dragao-brasil/edicao-188/db-0188-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0189-ameacas",
+      "label": "Ameaças (DB-0189)",
+      "path": "packs/revistas/dragao-brasil/edicao-189/db-0189-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0189-diarios",
+      "label": "Diários (DB-0189)",
+      "path": "packs/revistas/dragao-brasil/edicao-189/db-0189-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0190-ameacas",
+      "label": "Ameaças (DB-0190)",
+      "path": "packs/revistas/dragao-brasil/edicao-190/db-0190-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0190-diarios",
+      "label": "Diários (DB-0190)",
+      "path": "packs/revistas/dragao-brasil/edicao-190/db-0190-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0190-tabelas",
+      "label": "Tabelas (DB-0190)",
+      "path": "packs/revistas/dragao-brasil/edicao-190/db-0190-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0191-ameacas",
+      "label": "Ameaças (DB-0191)",
+      "path": "packs/revistas/dragao-brasil/edicao-191/db-0191-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0191-diarios",
+      "label": "Diários (DB-0191)",
+      "path": "packs/revistas/dragao-brasil/edicao-191/db-0191-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0192-ameacas",
+      "label": "Ameaças (DB-0192)",
+      "path": "packs/revistas/dragao-brasil/edicao-192/db-0192-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0192-diarios",
+      "label": "Diários (DB-0192)",
+      "path": "packs/revistas/dragao-brasil/edicao-192/db-0192-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0193-ameacas",
+      "label": "Ameaças (DB-0193)",
+      "path": "packs/revistas/dragao-brasil/edicao-193/db-0193-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0193-diarios",
+      "label": "Diários (DB-0193)",
+      "path": "packs/revistas/dragao-brasil/edicao-193/db-0193-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0194-ameacas",
+      "label": "Ameaças (DB-0194)",
+      "path": "packs/revistas/dragao-brasil/edicao-194/db-0194-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0194-diarios",
+      "label": "Diários (DB-0194)",
+      "path": "packs/revistas/dragao-brasil/edicao-194/db-0194-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0195-ameacas",
+      "label": "Ameaças (DB-0195)",
+      "path": "packs/revistas/dragao-brasil/edicao-195/db-0195-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0195-diarios",
+      "label": "Diários (DB-0195)",
+      "path": "packs/revistas/dragao-brasil/edicao-195/db-0195-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0195-tabelas",
+      "label": "Tabelas (DB-0195)",
+      "path": "packs/revistas/dragao-brasil/edicao-195/db-0195-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0196-ameacas",
+      "label": "Ameaças (DB-0196)",
+      "path": "packs/revistas/dragao-brasil/edicao-196/db-0196-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0196-diarios",
+      "label": "Diários (DB-0196)",
+      "path": "packs/revistas/dragao-brasil/edicao-196/db-0196-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0196-tabelas",
+      "label": "Tabelas (DB-0196)",
+      "path": "packs/revistas/dragao-brasil/edicao-196/db-0196-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0197-ameacas",
+      "label": "Ameaças (DB-0197)",
+      "path": "packs/revistas/dragao-brasil/edicao-197/db-0197-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0198-ameacas",
+      "label": "Ameaças (DB-0198)",
+      "path": "packs/revistas/dragao-brasil/edicao-198/db-0198-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0198-diarios",
+      "label": "Diários (DB-0198)",
+      "path": "packs/revistas/dragao-brasil/edicao-198/db-0198-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0199-ameacas",
+      "label": "Ameaças (DB-0199)",
+      "path": "packs/revistas/dragao-brasil/edicao-199/db-0199-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0199-diarios",
+      "label": "Diários (DB-0199)",
+      "path": "packs/revistas/dragao-brasil/edicao-199/db-0199-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0200-ameacas",
+      "label": "Ameaças (DB-0200)",
+      "path": "packs/revistas/dragao-brasil/edicao-200/db-0200-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0200-diarios",
+      "label": "Diários (DB-0200)",
+      "path": "packs/revistas/dragao-brasil/edicao-200/db-0200-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0200-tabelas",
+      "label": "Tabelas (DB-0200)",
+      "path": "packs/revistas/dragao-brasil/edicao-200/db-0200-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0201-ameacas",
+      "label": "Ameaças (DB-0201)",
+      "path": "packs/revistas/dragao-brasil/edicao-201/db-0201-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0201-diarios",
+      "label": "Diários (DB-0201)",
+      "path": "packs/revistas/dragao-brasil/edicao-201/db-0201-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0202-ameacas",
+      "label": "Ameaças (DB-0202)",
+      "path": "packs/revistas/dragao-brasil/edicao-202/db-0202-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0202-diarios",
+      "label": "Diários (DB-0202)",
+      "path": "packs/revistas/dragao-brasil/edicao-202/db-0202-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0203-ameacas",
+      "label": "Ameaças (DB-0203)",
+      "path": "packs/revistas/dragao-brasil/edicao-203/db-0203-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0204-ameacas",
+      "label": "Ameaças (DB-0204)",
+      "path": "packs/revistas/dragao-brasil/edicao-204/db-0204-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0204-diarios",
+      "label": "Diários (DB-0204)",
+      "path": "packs/revistas/dragao-brasil/edicao-204/db-0204-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0205-ameacas",
+      "label": "Ameaças (DB-0205)",
+      "path": "packs/revistas/dragao-brasil/edicao-205/db-0205-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0205-diarios",
+      "label": "Diários (DB-0205)",
+      "path": "packs/revistas/dragao-brasil/edicao-205/db-0205-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0206-ameacas",
+      "label": "Ameaças (DB-0206)",
+      "path": "packs/revistas/dragao-brasil/edicao-206/db-0206-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0206-diarios",
+      "label": "Diários (DB-0206)",
+      "path": "packs/revistas/dragao-brasil/edicao-206/db-0206-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0207-ameacas",
+      "label": "Ameaças (DB-0207)",
+      "path": "packs/revistas/dragao-brasil/edicao-207/db-0207-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0207-diarios",
+      "label": "Diários (DB-0207)",
+      "path": "packs/revistas/dragao-brasil/edicao-207/db-0207-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0207-tabelas",
+      "label": "Tabelas (DB-0207)",
+      "path": "packs/revistas/dragao-brasil/edicao-207/db-0207-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0208-ameacas",
+      "label": "Ameaças (DB-0208)",
+      "path": "packs/revistas/dragao-brasil/edicao-208/db-0208-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0208-diarios",
+      "label": "Diários (DB-0208)",
+      "path": "packs/revistas/dragao-brasil/edicao-208/db-0208-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0209-ameacas",
+      "label": "Ameaças (DB-0209)",
+      "path": "packs/revistas/dragao-brasil/edicao-209/db-0209-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0209-diarios",
+      "label": "Diários (DB-0209)",
+      "path": "packs/revistas/dragao-brasil/edicao-209/db-0209-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0210-ameacas",
+      "label": "Ameaças (DB-0210)",
+      "path": "packs/revistas/dragao-brasil/edicao-210/db-0210-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0210-diarios",
+      "label": "Diários (DB-0210)",
+      "path": "packs/revistas/dragao-brasil/edicao-210/db-0210-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0211-ameacas",
+      "label": "Ameaças (DB-0211)",
+      "path": "packs/revistas/dragao-brasil/edicao-211/db-0211-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0211-diarios",
+      "label": "Diários (DB-0211)",
+      "path": "packs/revistas/dragao-brasil/edicao-211/db-0211-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0211-tabelas",
+      "label": "Tabelas (DB-0211)",
+      "path": "packs/revistas/dragao-brasil/edicao-211/db-0211-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0212-ameacas",
+      "label": "Ameaças (DB-0212)",
+      "path": "packs/revistas/dragao-brasil/edicao-212/db-0212-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0212-diarios",
+      "label": "Diários (DB-0212)",
+      "path": "packs/revistas/dragao-brasil/edicao-212/db-0212-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0212-tabelas",
+      "label": "Tabelas (DB-0212)",
+      "path": "packs/revistas/dragao-brasil/edicao-212/db-0212-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0213-ameacas",
+      "label": "Ameaças (DB-0213)",
+      "path": "packs/revistas/dragao-brasil/edicao-213/db-0213-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0213-diarios",
+      "label": "Diários (DB-0213)",
+      "path": "packs/revistas/dragao-brasil/edicao-213/db-0213-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0214-ameacas",
+      "label": "Ameaças (DB-0214)",
+      "path": "packs/revistas/dragao-brasil/edicao-214/db-0214-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0214-diarios",
+      "label": "Diários (DB-0214)",
+      "path": "packs/revistas/dragao-brasil/edicao-214/db-0214-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0215-ameacas",
+      "label": "Ameaças (DB-0215)",
+      "path": "packs/revistas/dragao-brasil/edicao-215/db-0215-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0215-diarios",
+      "label": "Diários (DB-0215)",
+      "path": "packs/revistas/dragao-brasil/edicao-215/db-0215-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0216-ameacas",
+      "label": "Ameaças (DB-0216)",
+      "path": "packs/revistas/dragao-brasil/edicao-216/db-0216-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0216-diarios",
+      "label": "Diários (DB-0216)",
+      "path": "packs/revistas/dragao-brasil/edicao-216/db-0216-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0217-ameacas",
+      "label": "Ameaças (DB-0217)",
+      "path": "packs/revistas/dragao-brasil/edicao-217/db-0217-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0217-diarios",
+      "label": "Diários (DB-0217)",
+      "path": "packs/revistas/dragao-brasil/edicao-217/db-0217-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0218-ameacas",
+      "label": "Ameaças (DB-0218)",
+      "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0218-diarios",
+      "label": "Diários (DB-0218)",
+      "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0218-tabelas",
+      "label": "Tabelas (DB-0218)",
+      "path": "packs/revistas/dragao-brasil/edicao-218/db-0218-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0219-ameacas",
+      "label": "Ameaças (DB-0219)",
+      "path": "packs/revistas/dragao-brasil/edicao-219/db-0219-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0219-diarios",
+      "label": "Diários (DB-0219)",
+      "path": "packs/revistas/dragao-brasil/edicao-219/db-0219-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0220-ameacas",
+      "label": "Ameaças (DB-0220)",
+      "path": "packs/revistas/dragao-brasil/edicao-220/db-0220-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0220-diarios",
+      "label": "Diários (DB-0220)",
+      "path": "packs/revistas/dragao-brasil/edicao-220/db-0220-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0221-ameacas",
+      "label": "Ameaças (DB-0221)",
+      "path": "packs/revistas/dragao-brasil/edicao-221/db-0221-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0221-diarios",
+      "label": "Diários (DB-0221)",
+      "path": "packs/revistas/dragao-brasil/edicao-221/db-0221-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0222-ameacas",
+      "label": "Ameaças (DB-0222)",
+      "path": "packs/revistas/dragao-brasil/edicao-222/db-0222-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0222-diarios",
+      "label": "Diários (DB-0222)",
+      "path": "packs/revistas/dragao-brasil/edicao-222/db-0222-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0223-ameacas",
+      "label": "Ameaças (DB-0223)",
+      "path": "packs/revistas/dragao-brasil/edicao-223/db-0223-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0223-diarios",
+      "label": "Diários (DB-0223)",
+      "path": "packs/revistas/dragao-brasil/edicao-223/db-0223-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0224-ameacas",
+      "label": "Ameaças (DB-0224)",
+      "path": "packs/revistas/dragao-brasil/edicao-224/db-0224-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0224-diarios",
+      "label": "Diários (DB-0224)",
+      "path": "packs/revistas/dragao-brasil/edicao-224/db-0224-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0225-ameacas",
+      "label": "Ameaças (DB-0225)",
+      "path": "packs/revistas/dragao-brasil/edicao-225/db-0225-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0225-diarios",
+      "label": "Diários (DB-0225)",
+      "path": "packs/revistas/dragao-brasil/edicao-225/db-0225-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0225-tabelas",
+      "label": "Tabelas (DB-0225)",
+      "path": "packs/revistas/dragao-brasil/edicao-225/db-0225-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -75,10 +1174,31 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0226-tabelas",
+      "label": "Tabelas (DB-0226)",
+      "path": "packs/revistas/dragao-brasil/edicao-226/db-0226-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0227-ameacas",
       "label": "Ameaças (DB-0227)",
       "path": "packs/revistas/dragao-brasil/edicao-227/db-0227-ameacas",
       "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0227-diarios",
+      "label": "Diários (DB-0227)",
+      "path": "packs/revistas/dragao-brasil/edicao-227/db-0227-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0227-poderes",
+      "label": "Poderes (DB-0227)",
+      "path": "packs/revistas/dragao-brasil/edicao-227/db-0227-poderes",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -100,6 +1220,13 @@
       "label": "Consumíveis (DB-0228)",
       "path": "packs/revistas/dragao-brasil/edicao-228/db-0228-consumiveis",
       "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "db-0228-diarios",
+      "label": "Diários (DB-0228)",
+      "path": "packs/revistas/dragao-brasil/edicao-228/db-0228-diarios",
+      "type": "JournalEntry",
       "system": "tormenta20"
     },
     {
@@ -299,13 +1426,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "db-0233-armas",
-      "label": "Armas (DB-0233)",
-      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-armas",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
       "name": "db-0233-classes",
       "label": "Classes (DB-0233)",
       "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-classes",
@@ -320,6 +1440,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "db-0233-equipamentos",
+      "label": "Equipamentos (DB-0233)",
+      "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "db-0233-magias",
       "label": "Magias (DB-0233)",
       "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-magias",
@@ -328,7 +1455,7 @@
     },
     {
       "name": "db-0233-poderes",
-      "label": "Poderes & Parceiros (DB-0233)",
+      "label": "Poderes & Origens (DB-0233)",
       "path": "packs/revistas/dragao-brasil/edicao-233/db-0233-poderes",
       "type": "Item",
       "system": "tormenta20"
@@ -348,8 +1475,1016 @@
       "system": "tormenta20"
     },
     {
+      "name": "legado-a-libertacao-de-valkaria-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — A Libertação de Valkária)",
+      "path": "packs/legado/legado-a-libertacao-de-valkaria/legado-a-libertacao-de-valkaria-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-adaptado-para-t20-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Adaptado para T20)",
+      "path": "packs/legado/legado-adaptado-para-t20/legado-adaptado-para-t20-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-ameacas-de-arton-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Ameaças de Arton)",
+      "path": "packs/legado/legado-ameacas-de-arton/legado-ameacas-de-arton-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-animais-itens",
+      "label": "Itens & Poderes (Legado Manual — Animais)",
+      "path": "packs/legado/legado-animais/legado-animais-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-armadilhas-itens",
+      "label": "Itens & Poderes (Legado Manual — Armadilhas)",
+      "path": "packs/legado/legado-armadilhas/legado-armadilhas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-armas-itens",
+      "label": "Itens & Poderes (Legado Manual — Armas)",
+      "path": "packs/legado/legado-armas/legado-armas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-artefatos-itens",
+      "label": "Itens & Poderes (Legado Manual — Artefatos)",
+      "path": "packs/legado/legado-artefatos/legado-artefatos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-bestiario-de-ghanor-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Bestiário de Ghanor)",
+      "path": "packs/legado/legado-bestiario-de-ghanor/legado-bestiario-de-ghanor-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-bestiario-do-folclore-brasileiro-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Bestiário do Folclore Brasileiro)",
+      "path": "packs/legado/legado-bestiario-do-folclore-brasileiro/legado-bestiario-do-folclore-brasileiro-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-classe-itens",
+      "label": "Itens & Poderes (Legado Manual — Classe)",
+      "path": "packs/legado/legado-classe/legado-classe-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-comodo-itens",
+      "label": "Itens & Poderes (Legado Manual — Comodo)",
+      "path": "packs/legado/legado-comodo/legado-comodo-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-complicacoes-idade-itens",
+      "label": "Itens & Poderes (Legado Manual — Complicações idade)",
+      "path": "packs/legado/legado-complicacoes-idade/legado-complicacoes-idade-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-complicacoes-itens",
+      "label": "Itens & Poderes (Legado Manual — Complicações)",
+      "path": "packs/legado/legado-complicacoes/legado-complicacoes-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-consumivel-itens",
+      "label": "Itens & Poderes (Legado Manual — Consumível)",
+      "path": "packs/legado/legado-consumivel/legado-consumivel-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-coracao-de-rubi-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Coração de Rubi)",
+      "path": "packs/legado/legado-coracao-de-rubi/legado-coracao-de-rubi-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-deuses-de-arton-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Deuses de Arton)",
+      "path": "packs/legado/legado-deuses-de-arton/legado-deuses-de-arton-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-doencas-itens",
+      "label": "Itens & Poderes (Legado Manual — Doenças)",
+      "path": "packs/legado/legado-doencas/legado-doencas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-dragao-brasil-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Dragão Brasil)",
+      "path": "packs/legado/legado-dragao-brasil/legado-dragao-brasil-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-duelo-de-dragoes-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Duelo de Dragões)",
+      "path": "packs/legado/legado-duelo-de-dragoes/legado-duelo-de-dragoes-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-equipamento-de-aventura-itens",
+      "label": "Itens & Poderes (Legado Manual — Equipamento de Aventura)",
+      "path": "packs/legado/legado-equipamento-de-aventura/legado-equipamento-de-aventura-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-equipamentos-itens",
+      "label": "Itens & Poderes (Legado Manual — Equipamentos)",
+      "path": "packs/legado/legado-equipamentos/legado-equipamentos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-esoterico-itens",
+      "label": "Itens & Poderes (Legado Manual — Esotérico)",
+      "path": "packs/legado/legado-esoterico/legado-esoterico-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-familiares-itens",
+      "label": "Itens & Poderes (Legado Manual — Familiares)",
+      "path": "packs/legado/legado-familiares/legado-familiares-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fenomenos-rubros-itens",
+      "label": "Itens & Poderes (Legado Manual — Fenômenos Rubros)",
+      "path": "packs/legado/legado-fenomenos-rubros/legado-fenomenos-rubros-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fim-dos-tempos-arco-1-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Fim dos Tempos Arco 1)",
+      "path": "packs/legado/legado-fim-dos-tempos-arco-1/legado-fim-dos-tempos-arco-1-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fim-dos-tempos-arco-2-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Fim dos Tempos Arco 2)",
+      "path": "packs/legado/legado-fim-dos-tempos-arco-2/legado-fim-dos-tempos-arco-2-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-fundamentalistas-itens",
+      "label": "Itens & Poderes (Legado Manual — Fundamentalistas)",
+      "path": "packs/legado/legado-fundamentalistas/legado-fundamentalistas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-guerra-artoniana-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Guerra Artoniana)",
+      "path": "packs/legado/legado-guerra-artoniana/legado-guerra-artoniana-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-guia-de-npcs-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Guia de NPCS)",
+      "path": "packs/legado/legado-guia-de-npcs/legado-guia-de-npcs-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-indumentarias-itens",
+      "label": "Itens & Poderes (Legado Manual — Indumentárias)",
+      "path": "packs/legado/legado-indumentarias/legado-indumentarias-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-itens-ghanor-itens",
+      "label": "Itens & Poderes (Legado Manual — Itens Ghanor)",
+      "path": "packs/legado/legado-itens-ghanor/legado-itens-ghanor-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-itens-magicos-itens",
+      "label": "Itens & Poderes (Legado Manual — Itens  Mágicos)",
+      "path": "packs/legado/legado-itens-magicos/legado-itens-magicos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-itens-superiores-itens",
+      "label": "Itens & Poderes (Legado Manual — Itens Superiores)",
+      "path": "packs/legado/legado-itens-superiores/legado-itens-superiores-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-livro-base-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Livro Base)",
+      "path": "packs/legado/legado-livro-base/legado-livro-base-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-magias-itens",
+      "label": "Itens & Poderes (Legado Manual — Magias)",
+      "path": "packs/legado/legado-magias/legado-magias-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-maldicoes-itens",
+      "label": "Itens & Poderes (Legado Manual — Maldições)",
+      "path": "packs/legado/legado-maldicoes/legado-maldicoes-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-materiais-especiais-itens",
+      "label": "Itens & Poderes (Legado Manual — Materiais Especiais)",
+      "path": "packs/legado/legado-materiais-especiais/legado-materiais-especiais-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-meus-personagens-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Meus Personagens)",
+      "path": "packs/legado/legado-meus-personagens/legado-meus-personagens-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-mobilia-itens",
+      "label": "Itens & Poderes (Legado Manual — Mobilia)",
+      "path": "packs/legado/legado-mobilia/legado-mobilia-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-npcs-de-outras-racas-itens",
+      "label": "Itens & Poderes (Legado Manual — NPCs de Outras Raças)",
+      "path": "packs/legado/legado-npcs-de-outras-racas/legado-npcs-de-outras-racas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-o-livro-das-buscas-ghanor-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — O Livro das Buscas Ghanor)",
+      "path": "packs/legado/legado-o-livro-das-buscas-ghanor/legado-o-livro-das-buscas-ghanor-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-parceiros-itens",
+      "label": "Itens & Poderes (Legado Manual — Parceiros)",
+      "path": "packs/legado/legado-parceiros/legado-parceiros-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-perigos-complexos-itens",
+      "label": "Itens & Poderes (Legado Manual — Perigos complexos)",
+      "path": "packs/legado/legado-perigos-complexos/legado-perigos-complexos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-poderes-ameacas-itens",
+      "label": "Itens & Poderes (Legado Manual — Poderes ameaças)",
+      "path": "packs/legado/legado-poderes-ameacas/legado-poderes-ameacas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-poderes-idade-itens",
+      "label": "Itens & Poderes (Legado Manual — Poderes idade)",
+      "path": "packs/legado/legado-poderes-idade/legado-poderes-idade-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-poderes-itens",
+      "label": "Itens & Poderes (Legado Manual — Poderes)",
+      "path": "packs/legado/legado-poderes/legado-poderes-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-racas-itens",
+      "label": "Itens & Poderes (Legado Manual — Raças)",
+      "path": "packs/legado/legado-racas/legado-racas-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-so-aventuras-t20-ameacas",
+      "label": "Ameaças & Perigos (Legado Manual — Só Aventuras T20)",
+      "path": "packs/legado/legado-so-aventuras-t20/legado-so-aventuras-t20-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-tesouro-itens",
+      "label": "Itens & Poderes (Legado Manual — Tesouro)",
+      "path": "packs/legado/legado-tesouro/legado-tesouro-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "legado-truques-mercenarios-itens",
+      "label": "Itens & Poderes (Legado Manual — Truques Mercenários)",
+      "path": "packs/legado/legado-truques-mercenarios/legado-truques-mercenarios-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-ameacas",
+      "label": "Ameaças (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-armas",
+      "label": "Armas (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-diarios",
+      "label": "Diários (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-equipamentos",
+      "label": "Equipamentos (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-tabelas",
+      "label": "Tabelas (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-diarios",
+      "label": "Diários (PUB-ATLAS-DE-ARTON)",
+      "path": "packs/livros/pub-atlas-de-arton/pub-atlas-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-tabelas",
+      "label": "Tabelas (PUB-ATLAS-DE-ARTON)",
+      "path": "packs/livros/pub-atlas-de-arton/pub-atlas-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-ameacas",
+      "label": "Ameaças (PUB-BESTIARIO-DE-ARTON)",
+      "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-diarios",
+      "label": "Diários (PUB-BESTIARIO-DE-ARTON)",
+      "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-tabelas",
+      "label": "Tabelas (PUB-BESTIARIO-DE-ARTON)",
+      "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-ameacas",
+      "label": "Ameaças (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-consumiveis",
+      "label": "Consumíveis — Empório Purpúrea (Coleção Arton)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-diarios",
+      "label": "Diários (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-col-arton-tabelas",
+      "label": "Tabelas (Coleção Arton — Encartes)",
+      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-cor-rubi-ameacas",
+      "label": "Ameaças (PUB-CORACAO-DE-RUBI)",
+      "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-cor-rubi-diarios",
+      "label": "Diários (PUB-CORACAO-DE-RUBI)",
+      "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-cor-rubi-equipamentos",
+      "label": "Equipamentos (PUB-CORACAO-DE-RUBI)",
+      "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-cor-rubi-tabelas",
+      "label": "Tabelas (PUB-CORACAO-DE-RUBI)",
+      "path": "packs/livros/pub-coracao-de-rubi/pub-cor-rubi-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-ameacas",
+      "label": "Ameaças (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-diarios",
+      "label": "Diários (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-equipamentos",
+      "label": "Equipamentos (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-tabelas",
+      "label": "Tabelas (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-men-diarios",
+      "label": "Diários (PUB-GUIA-DE-DEUSES-MENORES)",
+      "path": "packs/livros/pub-guia-de-deuses-menores/pub-deuses-men-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-duelo-drag-ameacas",
+      "label": "Ameaças (PUB-DUELO-DE-DRAGOES)",
+      "path": "packs/livros/pub-duelo-de-dragoes/pub-duelo-drag-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-duelo-drag-diarios",
+      "label": "Diários (PUB-DUELO-DE-DRAGOES)",
+      "path": "packs/livros/pub-duelo-de-dragoes/pub-duelo-drag-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-enc-deuses-diarios",
+      "label": "Diários (Encartes Mundos dos Deuses)",
+      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-enc-deuses-tabelas",
+      "label": "Tabelas (Encartes Mundos dos Deuses)",
+      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-faq-123-diarios",
+      "label": "Diários (FAQ T20 1.2)",
+      "path": "packs/publicacoes/faq-123/pub-faq-123-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-faq-123-macros",
+      "label": "Macros (FAQ T20 1.2)",
+      "path": "packs/publicacoes/faq-123/pub-faq-123-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco1-ameacas",
+      "label": "Ameaças (PUB-FIM-DOS-TEMPOS-1)",
+      "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco1-diarios",
+      "label": "Diários (PUB-FIM-DOS-TEMPOS-1)",
+      "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco1-tabelas",
+      "label": "Tabelas (PUB-FIM-DOS-TEMPOS-1)",
+      "path": "packs/livros/pub-fim-dos-tempos-1/pub-fdt-arco1-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco2-ameacas",
+      "label": "Ameaças (PUB-FIM-DOS-TEMPOS-2)",
+      "path": "packs/livros/pub-fim-dos-tempos-2/pub-fdt-arco2-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco2-diarios",
+      "label": "Diários (PUB-FIM-DOS-TEMPOS-2)",
+      "path": "packs/livros/pub-fim-dos-tempos-2/pub-fdt-arco2-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fdt-arco2-tabelas",
+      "label": "Tabelas (PUB-FIM-DOS-TEMPOS-2)",
+      "path": "packs/livros/pub-fim-dos-tempos-2/pub-fdt-arco2-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-folclore-ameacas",
+      "label": "Ameaças (PUB-BESTIARIO-FOLCLORE)",
+      "path": "packs/livros/pub-bestiario-folclore/pub-folclore-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-folclore-diarios",
+      "label": "Diários (PUB-BESTIARIO-FOLCLORE)",
+      "path": "packs/livros/pub-bestiario-folclore/pub-folclore-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fullgor-ameacas",
+      "label": "Ameaças (PUB-FULLGOR-DOS-DEUSES)",
+      "path": "packs/livros/pub-fullgor-dos-deuses/pub-fullgor-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fullgor-diarios",
+      "label": "Diários (PUB-FULLGOR-DOS-DEUSES)",
+      "path": "packs/livros/pub-fullgor-dos-deuses/pub-fullgor-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-fullgor-tabelas",
+      "label": "Tabelas (PUB-FULLGOR-DOS-DEUSES)",
+      "path": "packs/livros/pub-fullgor-dos-deuses/pub-fullgor-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-ameacas",
+      "label": "Ameaças & Perigos (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-armas",
+      "label": "Armas (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-diarios",
+      "label": "Diários (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-equipamentos",
+      "label": "Equipamentos & Trajes (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-poderes",
+      "label": "Parceiros & Tatuagens (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-av-tabelas",
+      "label": "Tabelas (Ghanor — Só Aventuras)",
+      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-buscas-ameacas",
+      "label": "Ameaças (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
+      "path": "packs/livros/pub-ghanor-livro-das-buscas/pub-gha-buscas-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-buscas-diarios",
+      "label": "Diários (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
+      "path": "packs/livros/pub-ghanor-livro-das-buscas/pub-gha-buscas-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-gha-buscas-tabelas",
+      "label": "Tabelas (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
+      "path": "packs/livros/pub-ghanor-livro-das-buscas/pub-gha-buscas-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ghanor-rpg-armas",
+      "label": "Armas (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ghanor-rpg-diarios",
+      "label": "Diários (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ghanor-rpg-tabelas",
+      "label": "Tabelas (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guerra-art-ameacas",
+      "label": "Ameaças (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guerra-art-diarios",
+      "label": "Diários (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guerra-art-equipamentos",
+      "label": "Equipamentos (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guerra-art-tabelas",
+      "label": "Tabelas (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-ameacas",
+      "label": "Ameaças (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-diarios",
+      "label": "Diários (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-equipamentos",
+      "label": "Equipamentos (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-tabelas",
+      "label": "Tabelas (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-armas",
+      "label": "Armas (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-diarios",
+      "label": "Diários (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-equipamentos",
+      "label": "Equipamentos (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-tabelas",
+      "label": "Tabelas (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-lib-valk-ameacas",
+      "label": "Ameaças (PUB-A-LIBERTACAO-DE-VALKARIA)",
+      "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-lib-valk-diarios",
+      "label": "Diários (PUB-A-LIBERTACAO-DE-VALKARIA)",
+      "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-lib-valk-tabelas",
+      "label": "Tabelas (PUB-A-LIBERTACAO-DE-VALKARIA)",
+      "path": "packs/livros/pub-a-libertacao-de-valkaria/pub-lib-valk-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-ameacas",
+      "label": "Ameaças (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-armas",
+      "label": "Armas (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-diarios",
+      "label": "Diários (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-equipamentos",
+      "label": "Equipamentos (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-magias",
+      "label": "Magias (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-skyfall-armas",
+      "label": "Armas (PUB-SKYFALL-RPG)",
+      "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-skyfall-diarios",
+      "label": "Diários (PUB-SKYFALL-RPG)",
+      "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-so-av-ameacas",
+      "label": "Ameaças (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-so-av-diarios",
+      "label": "Diários (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-so-av-equipamentos",
+      "label": "Equipamentos (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-so-av-tabelas",
+      "label": "Tabelas (PUB-SO-AVENTURAS-T20)",
+      "path": "packs/livros/pub-so-aventuras-t20/pub-so-av-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-ameacas",
+      "label": "Ameaças & Perigos (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-diarios",
+      "label": "Diários (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-itens",
+      "label": "Itens & Artefatos (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-macros",
+      "label": "Macros (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-torre-pesadelos-tabelas",
+      "label": "Tabelas (Torre dos Pesadelos)",
+      "path": "packs/publicacoes/torre-dos-pesadelos/pub-torre-pesadelos-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-vis-vectora-ameacas",
+      "label": "Ameaças (PUB-UMA-VISITA-A-VECTORA)",
+      "path": "packs/livros/pub-uma-visita-a-vectora/pub-vis-vectora-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-vis-vectora-diarios",
+      "label": "Diários (PUB-UMA-VISITA-A-VECTORA)",
+      "path": "packs/livros/pub-uma-visita-a-vectora/pub-vis-vectora-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-vis-vectora-equipamentos",
+      "label": "Equipamentos (PUB-UMA-VISITA-A-VECTORA)",
+      "path": "packs/livros/pub-uma-visita-a-vectora/pub-vis-vectora-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-ameacas",
+      "label": "Ameaças & Perigos (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-armas",
+      "label": "Armas (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-consumiveis",
+      "label": "Consumíveis (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-diarios",
+      "label": "Diários (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-equipamentos",
+      "label": "Equipamentos & Relíquias (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-macros",
+      "label": "Macros (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-tabelas",
+      "label": "Tabelas (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-voz-mares-tesouros",
+      "label": "Tesouros (A Voz das Marés)",
+      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tesouros",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "rt20-001-ameacas",
-      "label": "Ameaças (RT20-001)",
+      "label": "Ameaças & Perigos (RT20-001)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -362,22 +2497,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-001-macros",
-      "label": "Macros (RT20-001)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-001-tabelas",
-      "label": "Tabelas (RT20-001)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-002-ameacas",
-      "label": "Ameaças (RT20-002)",
+      "label": "Ameaças & Perigos (RT20-002)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -390,13 +2511,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-002-macros",
-      "label": "Macros (RT20-002)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-002-tabelas",
       "label": "Tabelas (RT20-002)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-tabelas",
@@ -405,7 +2519,7 @@
     },
     {
       "name": "rt20-003-ameacas",
-      "label": "Ameaças (RT20-003)",
+      "label": "Ameaças & Perigos (RT20-003)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -418,22 +2532,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-003-macros",
-      "label": "Macros (RT20-003)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-003-tabelas",
-      "label": "Tabelas (RT20-003)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-004-ameacas",
-      "label": "Ameaças (RT20-004)",
+      "label": "Ameaças & Perigos (RT20-004)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -446,22 +2546,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-004-macros",
-      "label": "Macros (RT20-004)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-004-tabelas",
-      "label": "Tabelas (RT20-004)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-005-ameacas",
-      "label": "Ameaças (RT20-005)",
+      "label": "Ameaças & Perigos (RT20-005)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -474,22 +2560,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-005-macros",
-      "label": "Macros (RT20-005)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-005-tabelas",
-      "label": "Tabelas (RT20-005)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-006-ameacas",
-      "label": "Ameaças (RT20-006)",
+      "label": "Ameaças & Perigos (RT20-006)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -502,22 +2574,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-006-macros",
-      "label": "Macros (RT20-006)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-006-tabelas",
-      "label": "Tabelas (RT20-006)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-007-ameacas",
-      "label": "Ameaças (RT20-007)",
+      "label": "Ameaças & Perigos (RT20-007)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -530,13 +2588,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-007-macros",
-      "label": "Macros (RT20-007)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-007-tabelas",
       "label": "Tabelas (RT20-007)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-tabelas",
@@ -545,7 +2596,7 @@
     },
     {
       "name": "rt20-008-ameacas",
-      "label": "Ameaças (RT20-008)",
+      "label": "Ameaças & Perigos (RT20-008)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -558,13 +2609,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-008-macros",
-      "label": "Macros (RT20-008)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-008-tabelas",
       "label": "Tabelas (RT20-008)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-tabelas",
@@ -573,7 +2617,7 @@
     },
     {
       "name": "rt20-009-ameacas",
-      "label": "Ameaças (RT20-009)",
+      "label": "Ameaças & Perigos (RT20-009)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -586,22 +2630,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-009-macros",
-      "label": "Macros (RT20-009)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-009-tabelas",
-      "label": "Tabelas (RT20-009)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-010-ameacas",
-      "label": "Ameaças (RT20-010)",
+      "label": "Ameaças & Perigos (RT20-010)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -614,22 +2644,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-010-macros",
-      "label": "Macros (RT20-010)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-010-tabelas",
-      "label": "Tabelas (RT20-010)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-011-ameacas",
-      "label": "Ameaças (RT20-011)",
+      "label": "Ameaças & Perigos (RT20-011)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -642,22 +2658,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-011-macros",
-      "label": "Macros (RT20-011)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-011-tabelas",
-      "label": "Tabelas (RT20-011)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-012-ameacas",
-      "label": "Ameaças (RT20-012)",
+      "label": "Ameaças & Perigos (RT20-012)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -670,13 +2672,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-012-macros",
-      "label": "Macros (RT20-012)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-012-tabelas",
       "label": "Tabelas (RT20-012)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-tabelas",
@@ -685,7 +2680,7 @@
     },
     {
       "name": "rt20-013-ameacas",
-      "label": "Ameaças (RT20-013)",
+      "label": "Ameaças & Perigos (RT20-013)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -698,22 +2693,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-013-macros",
-      "label": "Macros (RT20-013)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-013-tabelas",
-      "label": "Tabelas (RT20-013)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-014-ameacas",
-      "label": "Ameaças (RT20-014)",
+      "label": "Ameaças & Perigos (RT20-014)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -726,13 +2707,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-014-macros",
-      "label": "Macros (RT20-014)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-014-tabelas",
       "label": "Tabelas (RT20-014)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-tabelas",
@@ -741,7 +2715,7 @@
     },
     {
       "name": "rt20-015-ameacas",
-      "label": "Ameaças (RT20-015)",
+      "label": "Ameaças & Perigos (RT20-015)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -754,22 +2728,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-015-macros",
-      "label": "Macros (RT20-015)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-015-tabelas",
-      "label": "Tabelas (RT20-015)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-016-ameacas",
-      "label": "Ameaças (RT20-016)",
+      "label": "Ameaças & Perigos (RT20-016)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -782,13 +2742,6 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-016-macros",
-      "label": "Macros (RT20-016)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-016-tabelas",
       "label": "Tabelas (RT20-016)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-tabelas",
@@ -797,7 +2750,7 @@
     },
     {
       "name": "rt20-017-ameacas",
-      "label": "Ameaças (RT20-017)",
+      "label": "Ameaças & Perigos (RT20-017)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -810,22 +2763,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-017-macros",
-      "label": "Macros (RT20-017)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-017-tabelas",
-      "label": "Tabelas (RT20-017)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-018-ameacas",
-      "label": "Ameaças (RT20-018)",
+      "label": "Ameaças & Perigos (RT20-018)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -838,22 +2777,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-018-macros",
-      "label": "Macros (RT20-018)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-018-tabelas",
-      "label": "Tabelas (RT20-018)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-019-ameacas",
-      "label": "Ameaças (RT20-019)",
+      "label": "Ameaças & Perigos (RT20-019)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -866,22 +2791,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-019-macros",
-      "label": "Macros (RT20-019)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-019-tabelas",
-      "label": "Tabelas (RT20-019)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-020-ameacas",
-      "label": "Ameaças (RT20-020)",
+      "label": "Ameaças & Perigos (RT20-020)",
       "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -894,22 +2805,8 @@
       "system": "tormenta20"
     },
     {
-      "name": "rt20-020-macros",
-      "label": "Macros (RT20-020)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-020-tabelas",
-      "label": "Tabelas (RT20-020)",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
       "name": "rt20-021-ameacas",
-      "label": "Ameaças (RT20-021)",
+      "label": "Ameaças & Perigos (RT20-021)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-21/rt20-021-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -937,16 +2834,9 @@
     },
     {
       "name": "rt20-022-ameacas",
-      "label": "Ameaças (RT20-022)",
+      "label": "Ameaças & Perigos (RT20-022)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-ameacas",
       "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-022-armas",
-      "label": "Armas (RT20-022)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-armas",
-      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -964,6 +2854,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "rt20-022-poderes",
+      "label": "Poderes & Parceiros (RT20-022)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "rt20-022-tabelas",
       "label": "Tabelas (RT20-022)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-22/rt20-022-tabelas",
@@ -972,7 +2869,7 @@
     },
     {
       "name": "rt20-023-ameacas",
-      "label": "Ameaças (RT20-023)",
+      "label": "Ameaças & Perigos (RT20-023)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-23/rt20-023-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -1000,7 +2897,7 @@
     },
     {
       "name": "rt20-024-ameacas",
-      "label": "Ameaças (RT20-024)",
+      "label": "Ameaças & Perigos (RT20-024)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -1017,6 +2914,13 @@
       "label": "Macros (RT20-024)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-macros",
       "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "rt20-024-poderes",
+      "label": "Poderes & Parceiros (RT20-024)",
+      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-24/rt20-024-poderes",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -1038,13 +2942,6 @@
       "label": "Diários (RT20-025)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-diarios",
       "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-025-macros",
-      "label": "Macros (RT20-025)",
-      "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-25/rt20-025-macros",
-      "type": "Macro",
       "system": "tormenta20"
     },
     {
@@ -1350,7 +3247,7 @@
     },
     {
       "name": "rt20-033-ameacas",
-      "label": "Ameaças (RT20-033)",
+      "label": "Ameaças & Perigos (RT20-033)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-ameacas",
       "type": "Actor",
       "system": "tormenta20"
@@ -1371,7 +3268,7 @@
     },
     {
       "name": "rt20-033-poderes",
-      "label": "Poderes & Parceiros (RT20-033)",
+      "label": "Poderes (RT20-033)",
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-poderes",
       "type": "Item",
       "system": "tormenta20"
@@ -1382,677 +3279,6 @@
       "path": "packs/revistas/revista-tormenta-20/fulgor-dos-deuses/edicao-33/rt20-033-tabelas",
       "type": "RollTable",
       "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-ameacas",
-      "label": "Ameaças & Perigos (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-armas",
-      "label": "Armas (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-armas",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-consumiveis",
-      "label": "Consumíveis (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-consumiveis",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-diarios",
-      "label": "Diários (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-equipamentos",
-      "label": "Equipamentos & Relíquias (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-equipamentos",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-macros",
-      "label": "Macros (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-tabelas",
-      "label": "Tabelas (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-voz-mares-tesouros",
-      "label": "Tesouros (A Voz das Marés)",
-      "path": "packs/publicacoes/a-voz-das-mares/pub-voz-mares-tesouros",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-faq-123-diarios",
-      "label": "Diários (FAQ T20 1.2)",
-      "path": "packs/publicacoes/faq-123/pub-faq-123-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-faq-123-macros",
-      "label": "Macros (FAQ T20 1.2)",
-      "path": "packs/publicacoes/faq-123/pub-faq-123-macros",
-      "type": "Macro",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-ameacas",
-      "label": "Ameaças (Coleção Arton — Encartes)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-consumiveis",
-      "label": "Consumíveis — Empório Purpúrea (Coleção Arton)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-consumiveis",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-diarios",
-      "label": "Diários (Coleção Arton — Encartes)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-col-arton-tabelas",
-      "label": "Tabelas (Coleção Arton — Encartes)",
-      "path": "packs/publicacoes/colecao-arton-encartes/pub-col-arton-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-ameacas",
-      "label": "Ameaças & Perigos (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-ameacas",
-      "type": "Actor",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-armas",
-      "label": "Armas (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-armas",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-equipamentos",
-      "label": "Equipamentos & Trajes (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-equipamentos",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-poderes",
-      "label": "Parceiros & Tatuagens (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-poderes",
-      "type": "Item",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-diarios",
-      "label": "Diários (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-gha-av-tabelas",
-      "label": "Tabelas (Ghanor — Só Aventuras)",
-      "path": "packs/publicacoes/ghanor-so-aventuras/pub-gha-av-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-enc-deuses-diarios",
-      "label": "Diários (Encartes Mundos dos Deuses)",
-      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-diarios",
-      "type": "JournalEntry",
-      "system": "tormenta20"
-    },
-    {
-      "name": "pub-enc-deuses-tabelas",
-      "label": "Tabelas (Encartes Mundos dos Deuses)",
-      "path": "packs/publicacoes/encartes-mundos-deuses/pub-enc-deuses-tabelas",
-      "type": "RollTable",
-      "system": "tormenta20"
-    },
-    {
-      "name": "rt20-001-armas",
-      "label": "RT20 #1 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-001-equipamentos",
-      "label": "RT20 #1 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-01/rt20-001-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-002-armas",
-      "label": "RT20 #2 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-002-equipamentos",
-      "label": "RT20 #2 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-02/rt20-002-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-003-armas",
-      "label": "RT20 #3 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-003-equipamentos",
-      "label": "RT20 #3 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-03/rt20-003-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-004-armas",
-      "label": "RT20 #4 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-004-equipamentos",
-      "label": "RT20 #4 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-04/rt20-004-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-005-armas",
-      "label": "RT20 #5 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-005-equipamentos",
-      "label": "RT20 #5 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-05/rt20-005-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-006-armas",
-      "label": "RT20 #6 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-006-equipamentos",
-      "label": "RT20 #6 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-06/rt20-006-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-007-armas",
-      "label": "RT20 #7 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-007-equipamentos",
-      "label": "RT20 #7 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-07/rt20-007-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-008-armas",
-      "label": "RT20 #8 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-008-equipamentos",
-      "label": "RT20 #8 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-08/rt20-008-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-009-armas",
-      "label": "RT20 #9 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-009-equipamentos",
-      "label": "RT20 #9 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-009-consumiveis",
-      "label": "RT20 #9 (Duelo de Dragões) - Consumíveis",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-09/rt20-009-consumiveis",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-010-armas",
-      "label": "RT20 #10 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-010-equipamentos",
-      "label": "RT20 #10 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-010-consumiveis",
-      "label": "RT20 #10 (Duelo de Dragões) - Consumíveis",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-10/rt20-010-consumiveis",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-011-armas",
-      "label": "RT20 #11 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-011-equipamentos",
-      "label": "RT20 #11 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-011-consumiveis",
-      "label": "RT20 #11 (Duelo de Dragões) - Consumíveis",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-11/rt20-011-consumiveis",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-012-armas",
-      "label": "RT20 #12 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-012-equipamentos",
-      "label": "RT20 #12 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-12/rt20-012-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-013-armas",
-      "label": "RT20 #13 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-013-equipamentos",
-      "label": "RT20 #13 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-013-consumiveis",
-      "label": "RT20 #13 (Duelo de Dragões) - Consumíveis",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-13/rt20-013-consumiveis",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-014-armas",
-      "label": "RT20 #14 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-014-equipamentos",
-      "label": "RT20 #14 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-14/rt20-014-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-015-armas",
-      "label": "RT20 #15 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-015-equipamentos",
-      "label": "RT20 #15 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-015-consumiveis",
-      "label": "RT20 #15 (Duelo de Dragões) - Consumíveis",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-15/rt20-015-consumiveis",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-016-armas",
-      "label": "RT20 #16 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-016-equipamentos",
-      "label": "RT20 #16 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-016-consumiveis",
-      "label": "RT20 #16 (Duelo de Dragões) - Consumíveis",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-16/rt20-016-consumiveis",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-017-armas",
-      "label": "RT20 #17 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-017-equipamentos",
-      "label": "RT20 #17 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-017-consumiveis",
-      "label": "RT20 #17 (Duelo de Dragões) - Consumíveis",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-17/rt20-017-consumiveis",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-018-armas",
-      "label": "RT20 #18 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-018-equipamentos",
-      "label": "RT20 #18 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-18/rt20-018-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-019-armas",
-      "label": "RT20 #19 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-019-equipamentos",
-      "label": "RT20 #19 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-19/rt20-019-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-020-armas",
-      "label": "RT20 #20 (Duelo de Dragões) - Armas",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-armas",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rt20-020-equipamentos",
-      "label": "RT20 #20 (Duelo de Dragões) - Equipamentos",
-      "path": "packs/revistas/revista-tormenta-20/duelo-de-dragoes/edicao-20/rt20-020-equipamentos",
-      "type": "Item",
-      "system": "tormenta20",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
     }
   ],
   "url": "https://github.com/sitariom/compendios-para-t20",
@@ -2072,109 +3298,361 @@
         "Tabelas_T20",
         "Diarios_T20",
         "Playlist_T20"
-      ]
-    },
-    {
-      "name": "Revista Tormenta 20",
-      "sorting": "a",
-      "color": "#7b1fa2",
-      "packs": [],
+      ],
       "folders": [
         {
-          "name": "Fúlgor dos Deuses",
-          "sorting": "m",
-          "color": "#b71c1c",
+          "name": "Legado Organizado por Fonte",
+          "sorting": "a",
           "packs": [],
           "folders": [
             {
-              "name": "Edição 26 — Forja da Vingança",
+              "name": "A Libertacao De Valkaria",
               "sorting": "m",
               "packs": [
-                "rt20-026-ameacas",
-                "rt20-026-diarios",
-                "rt20-026-equipamentos",
-                "rt20-026-macros",
-                "rt20-026-poderes",
-                "rt20-026-tabelas"
+                "legado-a-libertacao-de-valkaria-ameacas"
               ]
             },
             {
-              "name": "Edição 25",
+              "name": "Adaptado Para T20",
               "sorting": "m",
               "packs": [
-                "rt20-025-ameacas"
+                "legado-adaptado-para-t20-ameacas"
               ]
             },
             {
-              "name": "Edição 27 — Dia e Noite",
+              "name": "Ameacas De Arton",
               "sorting": "m",
               "packs": [
-                "rt20-027-ameacas",
-                "rt20-027-diarios",
-                "rt20-027-equipamentos",
-                "rt20-027-macros",
-                "rt20-027-poderes",
-                "rt20-027-tabelas"
+                "legado-ameacas-de-arton-ameacas"
               ]
             },
             {
-              "name": "Edição 28 — Aço e Arcano",
+              "name": "Animais",
               "sorting": "m",
               "packs": [
-                "rt20-028-ameacas",
-                "rt20-028-diarios",
-                "rt20-028-equipamentos",
-                "rt20-028-macros",
-                "rt20-028-poderes",
-                "rt20-028-tabelas"
+                "legado-animais-itens"
               ]
             },
             {
-              "name": "Edição 29 — Dor Profunda",
+              "name": "Armadilhas",
               "sorting": "m",
               "packs": [
-                "rt20-029-ameacas",
-                "rt20-029-diarios",
-                "rt20-029-equipamentos",
-                "rt20-029-macros",
-                "rt20-029-poderes",
-                "rt20-029-tabelas"
+                "legado-armadilhas-itens"
               ]
             },
             {
-              "name": "Edição 30 — Guerra e Paz",
+              "name": "Armas",
               "sorting": "m",
               "packs": [
-                "rt20-030-ameacas",
-                "rt20-030-diarios",
-                "rt20-030-equipamentos",
-                "rt20-030-macros",
-                "rt20-030-poderes",
-                "rt20-030-tabelas"
+                "legado-armas-itens"
               ]
             },
             {
-              "name": "Edição 31 — Pecados do Pai",
+              "name": "Artefatos",
               "sorting": "m",
               "packs": [
-                "rt20-031-ameacas",
-                "rt20-031-diarios",
-                "rt20-031-equipamentos",
-                "rt20-031-macros",
-                "rt20-031-poderes",
-                "rt20-031-tabelas"
+                "legado-artefatos-itens"
               ]
             },
             {
-              "name": "Edição 32 — Como um Deus",
+              "name": "Bestiario De Ghanor",
               "sorting": "m",
               "packs": [
-                "rt20-032-ameacas",
-                "rt20-032-diarios",
-                "rt20-032-equipamentos",
-                "rt20-032-macros",
-                "rt20-032-poderes",
-                "rt20-032-tabelas"
+                "legado-bestiario-de-ghanor-ameacas"
+              ]
+            },
+            {
+              "name": "Bestiario Do Folclore Brasileiro",
+              "sorting": "m",
+              "packs": [
+                "legado-bestiario-do-folclore-brasileiro-ameacas"
+              ]
+            },
+            {
+              "name": "Classe",
+              "sorting": "m",
+              "packs": [
+                "legado-classe-itens"
+              ]
+            },
+            {
+              "name": "Comodo",
+              "sorting": "m",
+              "packs": [
+                "legado-comodo-itens"
+              ]
+            },
+            {
+              "name": "Complicacoes Idade",
+              "sorting": "m",
+              "packs": [
+                "legado-complicacoes-idade-itens"
+              ]
+            },
+            {
+              "name": "Complicacoes",
+              "sorting": "m",
+              "packs": [
+                "legado-complicacoes-itens"
+              ]
+            },
+            {
+              "name": "Consumivel",
+              "sorting": "m",
+              "packs": [
+                "legado-consumivel-itens"
+              ]
+            },
+            {
+              "name": "Coracao De Rubi",
+              "sorting": "m",
+              "packs": [
+                "legado-coracao-de-rubi-ameacas"
+              ]
+            },
+            {
+              "name": "Deuses De Arton",
+              "sorting": "m",
+              "packs": [
+                "legado-deuses-de-arton-ameacas"
+              ]
+            },
+            {
+              "name": "Doencas",
+              "sorting": "m",
+              "packs": [
+                "legado-doencas-itens"
+              ]
+            },
+            {
+              "name": "Dragao Brasil",
+              "sorting": "m",
+              "packs": [
+                "legado-dragao-brasil-ameacas"
+              ]
+            },
+            {
+              "name": "Duelo De Dragoes",
+              "sorting": "m",
+              "packs": [
+                "legado-duelo-de-dragoes-ameacas"
+              ]
+            },
+            {
+              "name": "Equipamento De Aventura",
+              "sorting": "m",
+              "packs": [
+                "legado-equipamento-de-aventura-itens"
+              ]
+            },
+            {
+              "name": "Equipamentos",
+              "sorting": "m",
+              "packs": [
+                "legado-equipamentos-itens"
+              ]
+            },
+            {
+              "name": "Esoterico",
+              "sorting": "m",
+              "packs": [
+                "legado-esoterico-itens"
+              ]
+            },
+            {
+              "name": "Familiares",
+              "sorting": "m",
+              "packs": [
+                "legado-familiares-itens"
+              ]
+            },
+            {
+              "name": "Fenomenos Rubros",
+              "sorting": "m",
+              "packs": [
+                "legado-fenomenos-rubros-itens"
+              ]
+            },
+            {
+              "name": "Fim Dos Tempos Arco 1",
+              "sorting": "m",
+              "packs": [
+                "legado-fim-dos-tempos-arco-1-ameacas"
+              ]
+            },
+            {
+              "name": "Fim Dos Tempos Arco 2",
+              "sorting": "m",
+              "packs": [
+                "legado-fim-dos-tempos-arco-2-ameacas"
+              ]
+            },
+            {
+              "name": "Fundamentalistas",
+              "sorting": "m",
+              "packs": [
+                "legado-fundamentalistas-itens"
+              ]
+            },
+            {
+              "name": "Guerra Artoniana",
+              "sorting": "m",
+              "packs": [
+                "legado-guerra-artoniana-ameacas"
+              ]
+            },
+            {
+              "name": "Guia De Npcs",
+              "sorting": "m",
+              "packs": [
+                "legado-guia-de-npcs-ameacas"
+              ]
+            },
+            {
+              "name": "Indumentarias",
+              "sorting": "m",
+              "packs": [
+                "legado-indumentarias-itens"
+              ]
+            },
+            {
+              "name": "Itens Ghanor",
+              "sorting": "m",
+              "packs": [
+                "legado-itens-ghanor-itens"
+              ]
+            },
+            {
+              "name": "Itens Magicos",
+              "sorting": "m",
+              "packs": [
+                "legado-itens-magicos-itens"
+              ]
+            },
+            {
+              "name": "Itens Superiores",
+              "sorting": "m",
+              "packs": [
+                "legado-itens-superiores-itens"
+              ]
+            },
+            {
+              "name": "Livro Base",
+              "sorting": "m",
+              "packs": [
+                "legado-livro-base-ameacas"
+              ]
+            },
+            {
+              "name": "Magias",
+              "sorting": "m",
+              "packs": [
+                "legado-magias-itens"
+              ]
+            },
+            {
+              "name": "Maldicoes",
+              "sorting": "m",
+              "packs": [
+                "legado-maldicoes-itens"
+              ]
+            },
+            {
+              "name": "Materiais Especiais",
+              "sorting": "m",
+              "packs": [
+                "legado-materiais-especiais-itens"
+              ]
+            },
+            {
+              "name": "Meus Personagens",
+              "sorting": "m",
+              "packs": [
+                "legado-meus-personagens-ameacas"
+              ]
+            },
+            {
+              "name": "Mobilia",
+              "sorting": "m",
+              "packs": [
+                "legado-mobilia-itens"
+              ]
+            },
+            {
+              "name": "Npcs De Outras Racas",
+              "sorting": "m",
+              "packs": [
+                "legado-npcs-de-outras-racas-itens"
+              ]
+            },
+            {
+              "name": "O Livro Das Buscas Ghanor",
+              "sorting": "m",
+              "packs": [
+                "legado-o-livro-das-buscas-ghanor-ameacas"
+              ]
+            },
+            {
+              "name": "Parceiros",
+              "sorting": "m",
+              "packs": [
+                "legado-parceiros-itens"
+              ]
+            },
+            {
+              "name": "Perigos Complexos",
+              "sorting": "m",
+              "packs": [
+                "legado-perigos-complexos-itens"
+              ]
+            },
+            {
+              "name": "Poderes Ameacas",
+              "sorting": "m",
+              "packs": [
+                "legado-poderes-ameacas-itens"
+              ]
+            },
+            {
+              "name": "Poderes Idade",
+              "sorting": "m",
+              "packs": [
+                "legado-poderes-idade-itens"
+              ]
+            },
+            {
+              "name": "Poderes",
+              "sorting": "m",
+              "packs": [
+                "legado-poderes-itens"
+              ]
+            },
+            {
+              "name": "Racas",
+              "sorting": "m",
+              "packs": [
+                "legado-racas-itens"
+              ]
+            },
+            {
+              "name": "So Aventuras T20",
+              "sorting": "m",
+              "packs": [
+                "legado-so-aventuras-t20-ameacas"
+              ]
+            },
+            {
+              "name": "Tesouro",
+              "sorting": "m",
+              "packs": [
+                "legado-tesouro-itens"
+              ]
+            },
+            {
+              "name": "Truques Mercenarios",
+              "sorting": "m",
+              "packs": [
+                "legado-truques-mercenarios-itens"
               ]
             }
           ]
@@ -2188,10 +3666,648 @@
       "packs": [],
       "folders": [
         {
-          "name": "Edição 227",
+          "name": "Edição 115",
           "sorting": "m",
           "packs": [
-            "db-0227-ameacas"
+            "db-0115-diarios"
+          ]
+        },
+        {
+          "name": "Edição 119",
+          "sorting": "m",
+          "packs": [
+            "db-0119-diarios"
+          ]
+        },
+        {
+          "name": "Edição 123",
+          "sorting": "m",
+          "packs": [
+            "db-0123-diarios",
+            "db-0123-equipamentos"
+          ]
+        },
+        {
+          "name": "Edição 128",
+          "sorting": "m",
+          "packs": [
+            "db-0128-diarios"
+          ]
+        },
+        {
+          "name": "Edição 131",
+          "sorting": "m",
+          "packs": [
+            "db-0131-diarios"
+          ]
+        },
+        {
+          "name": "Edição 135",
+          "sorting": "m",
+          "packs": [
+            "db-0135-diarios"
+          ]
+        },
+        {
+          "name": "Edição 138",
+          "sorting": "m",
+          "packs": [
+            "db-0138-diarios"
+          ]
+        },
+        {
+          "name": "Edição 141",
+          "sorting": "m",
+          "packs": [
+            "db-0141-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 154",
+          "sorting": "m",
+          "packs": [
+            "db-0154-tabelas",
+            "db-0154-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #157",
+          "sorting": "m",
+          "packs": [
+            "db-0157-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 157",
+          "sorting": "m",
+          "packs": [
+            "db-0157-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #169",
+          "sorting": "m",
+          "packs": [
+            "db-0169-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 169",
+          "sorting": "m",
+          "packs": [
+            "db-0169-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #173",
+          "sorting": "m",
+          "packs": [
+            "db-0173-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 173",
+          "sorting": "m",
+          "packs": [
+            "db-0173-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #174",
+          "sorting": "m",
+          "packs": [
+            "db-0174-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 174",
+          "sorting": "m",
+          "packs": [
+            "db-0174-diarios",
+            "db-0174-tabelas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #175",
+          "sorting": "m",
+          "packs": [
+            "db-0175-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 175",
+          "sorting": "m",
+          "packs": [
+            "db-0175-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #178",
+          "sorting": "m",
+          "packs": [
+            "db-0178-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 178",
+          "sorting": "m",
+          "packs": [
+            "db-0178-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #179",
+          "sorting": "m",
+          "packs": [
+            "db-0179-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 179",
+          "sorting": "m",
+          "packs": [
+            "db-0179-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #180",
+          "sorting": "m",
+          "packs": [
+            "db-0180-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 180",
+          "sorting": "m",
+          "packs": [
+            "db-0180-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #181",
+          "sorting": "m",
+          "packs": [
+            "db-0181-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #182",
+          "sorting": "m",
+          "packs": [
+            "db-0182-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 182",
+          "sorting": "m",
+          "packs": [
+            "db-0182-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #183",
+          "sorting": "m",
+          "packs": [
+            "db-0183-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 183",
+          "sorting": "m",
+          "packs": [
+            "db-0183-diarios",
+            "db-0183-tabelas",
+            "db-0183-armas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #184",
+          "sorting": "m",
+          "packs": [
+            "db-0184-ameacas",
+            "db-0184-armas"
+          ]
+        },
+        {
+          "name": "Edição 184",
+          "sorting": "m",
+          "packs": [
+            "db-0184-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #185",
+          "sorting": "m",
+          "packs": [
+            "db-0185-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 185",
+          "sorting": "m",
+          "packs": [
+            "db-0185-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #187",
+          "sorting": "m",
+          "packs": [
+            "db-0187-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 187",
+          "sorting": "m",
+          "packs": [
+            "db-0187-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #188",
+          "sorting": "m",
+          "packs": [
+            "db-0188-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 188",
+          "sorting": "m",
+          "packs": [
+            "db-0188-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #191",
+          "sorting": "m",
+          "packs": [
+            "db-0191-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 191",
+          "sorting": "m",
+          "packs": [
+            "db-0191-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #196",
+          "sorting": "m",
+          "packs": [
+            "db-0196-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 196",
+          "sorting": "m",
+          "packs": [
+            "db-0196-diarios",
+            "db-0196-tabelas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #197",
+          "sorting": "m",
+          "packs": [
+            "db-0197-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #198",
+          "sorting": "m",
+          "packs": [
+            "db-0198-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 198",
+          "sorting": "m",
+          "packs": [
+            "db-0198-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #199",
+          "sorting": "m",
+          "packs": [
+            "db-0199-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 199",
+          "sorting": "m",
+          "packs": [
+            "db-0199-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #200",
+          "sorting": "m",
+          "packs": [
+            "db-0200-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 200",
+          "sorting": "m",
+          "packs": [
+            "db-0200-diarios",
+            "db-0200-tabelas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #201",
+          "sorting": "m",
+          "packs": [
+            "db-0201-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 201",
+          "sorting": "m",
+          "packs": [
+            "db-0201-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #202",
+          "sorting": "m",
+          "packs": [
+            "db-0202-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 202",
+          "sorting": "m",
+          "packs": [
+            "db-0202-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #203",
+          "sorting": "m",
+          "packs": [
+            "db-0203-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #204",
+          "sorting": "m",
+          "packs": [
+            "db-0204-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 204",
+          "sorting": "m",
+          "packs": [
+            "db-0204-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #205",
+          "sorting": "m",
+          "packs": [
+            "db-0205-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 205",
+          "sorting": "m",
+          "packs": [
+            "db-0205-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #206",
+          "sorting": "m",
+          "packs": [
+            "db-0206-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 206",
+          "sorting": "m",
+          "packs": [
+            "db-0206-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #207",
+          "sorting": "m",
+          "packs": [
+            "db-0207-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 207",
+          "sorting": "m",
+          "packs": [
+            "db-0207-diarios",
+            "db-0207-tabelas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #208",
+          "sorting": "m",
+          "packs": [
+            "db-0208-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 208",
+          "sorting": "m",
+          "packs": [
+            "db-0208-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #209",
+          "sorting": "m",
+          "packs": [
+            "db-0209-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 209",
+          "sorting": "m",
+          "packs": [
+            "db-0209-diarios"
+          ]
+        },
+        {
+          "name": "Edição 210",
+          "sorting": "m",
+          "packs": [
+            "db-0210-ameacas",
+            "db-0210-diarios"
+          ]
+        },
+        {
+          "name": "Edição 211",
+          "sorting": "m",
+          "packs": [
+            "db-0211-ameacas",
+            "db-0211-diarios",
+            "db-0211-tabelas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #212",
+          "sorting": "m",
+          "packs": [
+            "db-0212-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 212",
+          "sorting": "m",
+          "packs": [
+            "db-0212-diarios",
+            "db-0212-tabelas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #213",
+          "sorting": "m",
+          "packs": [
+            "db-0213-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 213",
+          "sorting": "m",
+          "packs": [
+            "db-0213-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #214",
+          "sorting": "m",
+          "packs": [
+            "db-0214-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 214",
+          "sorting": "m",
+          "packs": [
+            "db-0214-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #215",
+          "sorting": "m",
+          "packs": [
+            "db-0215-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 215",
+          "sorting": "m",
+          "packs": [
+            "db-0215-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #217",
+          "sorting": "m",
+          "packs": [
+            "db-0217-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 217",
+          "sorting": "m",
+          "packs": [
+            "db-0217-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #218",
+          "sorting": "m",
+          "packs": [
+            "db-0218-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 218",
+          "sorting": "m",
+          "packs": [
+            "db-0218-diarios",
+            "db-0218-tabelas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #220",
+          "sorting": "m",
+          "packs": [
+            "db-0220-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 220",
+          "sorting": "m",
+          "packs": [
+            "db-0220-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #221",
+          "sorting": "m",
+          "packs": [
+            "db-0221-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 221",
+          "sorting": "m",
+          "packs": [
+            "db-0221-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #222",
+          "sorting": "m",
+          "packs": [
+            "db-0222-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 222",
+          "sorting": "m",
+          "packs": [
+            "db-0222-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #223",
+          "sorting": "m",
+          "packs": [
+            "db-0223-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 223",
+          "sorting": "m",
+          "packs": [
+            "db-0223-diarios"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #225",
+          "sorting": "m",
+          "packs": [
+            "db-0225-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 225",
+          "sorting": "m",
+          "packs": [
+            "db-0225-diarios",
+            "db-0225-tabelas"
           ]
         },
         {
@@ -2199,7 +4315,17 @@
           "sorting": "m",
           "packs": [
             "db-0226-ameacas",
-            "db-0226-diarios"
+            "db-0226-diarios",
+            "db-0226-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 227",
+          "sorting": "m",
+          "packs": [
+            "db-0227-ameacas",
+            "db-0227-diarios",
+            "db-0227-poderes"
           ]
         },
         {
@@ -2209,10 +4335,37 @@
             "db-0228-ameacas",
             "db-0228-armas",
             "db-0228-consumiveis",
+            "db-0228-diarios",
             "db-0228-equipamentos",
             "db-0228-magias",
             "db-0228-poderes",
             "db-0228-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 229",
+          "sorting": "m",
+          "packs": [
+            "db-0229-ameacas",
+            "db-0229-armas",
+            "db-0229-consumiveis",
+            "db-0229-diarios",
+            "db-0229-equipamentos",
+            "db-0229-poderes",
+            "db-0229-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 230",
+          "sorting": "m",
+          "packs": [
+            "db-0230-ameacas",
+            "db-0230-armas",
+            "db-0230-consumiveis",
+            "db-0230-diarios",
+            "db-0230-equipamentos",
+            "db-0230-poderes",
+            "db-0230-tabelas"
           ]
         },
         {
@@ -2237,29 +4390,345 @@
           ]
         },
         {
-          "name": "Edição 230",
+          "name": "Edição 233",
           "sorting": "m",
           "packs": [
-            "db-0230-ameacas",
-            "db-0230-armas",
-            "db-0230-consumiveis",
-            "db-0230-diarios",
-            "db-0230-equipamentos",
-            "db-0230-poderes",
-            "db-0230-tabelas"
+            "db-0233-ameacas",
+            "db-0233-diarios",
+            "db-0233-equipamentos",
+            "db-0233-poderes",
+            "db-0233-racas",
+            "db-0233-tabelas",
+            "db-0233-classes",
+            "db-0233-magias"
           ]
         },
         {
-          "name": "Edição 229",
+          "name": "Edição 145",
           "sorting": "m",
           "packs": [
-            "db-0229-ameacas",
-            "db-0229-armas",
-            "db-0229-consumiveis",
-            "db-0229-diarios",
-            "db-0229-equipamentos",
-            "db-0229-poderes",
-            "db-0229-tabelas"
+            "db-0145-diarios",
+            "db-0145-consumiveis",
+            "db-0145-equipamentos"
+          ]
+        },
+        {
+          "name": "Edição 153",
+          "sorting": "m",
+          "packs": [
+            "db-0153-diarios"
+          ]
+        },
+        {
+          "name": "Edição 156",
+          "sorting": "m",
+          "packs": [
+            "db-0156-diarios"
+          ]
+        },
+        {
+          "name": "Edição 159",
+          "sorting": "m",
+          "packs": [
+            "db-0159-diarios",
+            "db-0159-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 160",
+          "sorting": "m",
+          "packs": [
+            "db-0160-diarios",
+            "db-0160-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 161",
+          "sorting": "m",
+          "packs": [
+            "db-0161-diarios",
+            "db-0161-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 162",
+          "sorting": "m",
+          "packs": [
+            "db-0162-diarios",
+            "db-0162-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 164",
+          "sorting": "m",
+          "packs": [
+            "db-0164-diarios",
+            "db-0164-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 166",
+          "sorting": "m",
+          "packs": [
+            "db-0166-diarios",
+            "db-0166-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 168",
+          "sorting": "m",
+          "packs": [
+            "db-0168-diarios",
+            "db-0168-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 170",
+          "sorting": "m",
+          "packs": [
+            "db-0170-diarios",
+            "db-0170-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 171",
+          "sorting": "m",
+          "packs": [
+            "db-0171-diarios",
+            "db-0171-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 172",
+          "sorting": "m",
+          "packs": [
+            "db-0172-diarios",
+            "db-0172-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 176",
+          "sorting": "m",
+          "packs": [
+            "db-0176-diarios",
+            "db-0176-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 177",
+          "sorting": "m",
+          "packs": [
+            "db-0177-diarios",
+            "db-0177-ameacas",
+            "db-0177-tabelas"
+          ]
+        },
+        {
+          "name": "Edição 181",
+          "sorting": "m",
+          "packs": [
+            "db-0181-diarios",
+            "db-0181-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 186",
+          "sorting": "m",
+          "packs": [
+            "db-0186-diarios"
+          ]
+        },
+        {
+          "name": "Edição 189",
+          "sorting": "m",
+          "packs": [
+            "db-0189-diarios",
+            "db-0189-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 190",
+          "sorting": "m",
+          "packs": [
+            "db-0190-diarios",
+            "db-0190-tabelas",
+            "db-0190-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 192",
+          "sorting": "m",
+          "packs": [
+            "db-0192-diarios",
+            "db-0192-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 193",
+          "sorting": "m",
+          "packs": [
+            "db-0193-diarios",
+            "db-0193-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 194",
+          "sorting": "m",
+          "packs": [
+            "db-0194-diarios",
+            "db-0194-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 195",
+          "sorting": "m",
+          "packs": [
+            "db-0195-diarios",
+            "db-0195-tabelas",
+            "db-0195-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 216",
+          "sorting": "m",
+          "packs": [
+            "db-0216-diarios",
+            "db-0216-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 219",
+          "sorting": "m",
+          "packs": [
+            "db-0219-diarios",
+            "db-0219-ameacas"
+          ]
+        },
+        {
+          "name": "Edição 224",
+          "sorting": "m",
+          "packs": [
+            "db-0224-diarios",
+            "db-0224-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #160",
+          "sorting": "m",
+          "packs": [
+            "db-0160-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #161",
+          "sorting": "m",
+          "packs": [
+            "db-0161-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #164",
+          "sorting": "m",
+          "packs": [
+            "db-0164-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #170",
+          "sorting": "m",
+          "packs": [
+            "db-0170-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #171",
+          "sorting": "m",
+          "packs": [
+            "db-0171-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #172",
+          "sorting": "m",
+          "packs": [
+            "db-0172-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #176",
+          "sorting": "m",
+          "packs": [
+            "db-0176-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #177",
+          "sorting": "m",
+          "packs": [
+            "db-0177-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #189",
+          "sorting": "m",
+          "packs": [
+            "db-0189-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #190",
+          "sorting": "m",
+          "packs": [
+            "db-0190-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #192",
+          "sorting": "m",
+          "packs": [
+            "db-0192-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #193",
+          "sorting": "m",
+          "packs": [
+            "db-0193-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #194",
+          "sorting": "m",
+          "packs": [
+            "db-0194-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #195",
+          "sorting": "m",
+          "packs": [
+            "db-0195-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #216",
+          "sorting": "m",
+          "packs": [
+            "db-0216-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #219",
+          "sorting": "m",
+          "packs": [
+            "db-0219-ameacas"
+          ]
+        },
+        {
+          "name": "Dragão Brasil #224",
+          "sorting": "m",
+          "packs": [
+            "db-0224-ameacas"
           ]
         }
       ]
@@ -2270,6 +4739,15 @@
       "color": "#1b5e20",
       "packs": [],
       "folders": [
+        {
+          "name": "A Libertação de Valkária",
+          "sorting": "m",
+          "packs": [
+            "pub-lib-valk-diarios",
+            "pub-lib-valk-tabelas",
+            "pub-lib-valk-ameacas"
+          ]
+        },
         {
           "name": "A Voz das Marés",
           "sorting": "m",
@@ -2285,11 +4763,31 @@
           ]
         },
         {
-          "name": "Tormenta 20 FAQ 1.2 (v3)",
+          "name": "Ameaças de Arton",
           "sorting": "m",
           "packs": [
-            "pub-faq-123-diarios",
-            "pub-faq-123-macros"
+            "pub-ameacas-art-diarios",
+            "pub-ameacas-art-tabelas",
+            "pub-ameacas-art-armas",
+            "pub-ameacas-art-equipamentos",
+            "pub-ameacas-art-ameacas"
+          ]
+        },
+        {
+          "name": "Atlas de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-atlas-art-diarios",
+            "pub-atlas-art-tabelas"
+          ]
+        },
+        {
+          "name": "Bestiário de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-best-art-diarios",
+            "pub-best-art-tabelas",
+            "pub-best-art-ameacas"
           ]
         },
         {
@@ -2303,11 +4801,152 @@
           ]
         },
         {
+          "name": "Coração de Rubi",
+          "sorting": "m",
+          "packs": [
+            "pub-cor-rubi-diarios",
+            "pub-cor-rubi-ameacas",
+            "pub-cor-rubi-tabelas",
+            "pub-cor-rubi-equipamentos"
+          ]
+        },
+        {
+          "name": "Deuses de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-deuses-art-diarios",
+            "pub-deuses-art-tabelas",
+            "pub-deuses-art-ameacas",
+            "pub-deuses-art-equipamentos"
+          ]
+        },
+        {
+          "name": "Duelo de Dragões",
+          "sorting": "m",
+          "packs": [
+            "pub-duelo-drag-diarios",
+            "pub-duelo-drag-ameacas"
+          ]
+        },
+        {
           "name": "Encartes Mundos dos Deuses",
           "sorting": "m",
           "packs": [
             "pub-enc-deuses-diarios",
             "pub-enc-deuses-tabelas"
+          ]
+        },
+        {
+          "name": "Fim dos Tempos — Arco 1",
+          "sorting": "m",
+          "packs": [
+            "pub-fdt-arco1-diarios",
+            "pub-fdt-arco1-tabelas",
+            "pub-fdt-arco1-ameacas"
+          ]
+        },
+        {
+          "name": "Fim dos Tempos — Arco 2",
+          "sorting": "m",
+          "packs": [
+            "pub-fdt-arco2-diarios",
+            "pub-fdt-arco2-ameacas",
+            "pub-fdt-arco2-tabelas"
+          ]
+        },
+        {
+          "name": "Fúlgor dos Deuses (Compilado)",
+          "sorting": "m",
+          "packs": [
+            "pub-fullgor-diarios",
+            "pub-fullgor-ameacas",
+            "pub-fullgor-tabelas"
+          ]
+        },
+        {
+          "name": "Guerra Artoniana",
+          "sorting": "m",
+          "packs": [
+            "pub-guerra-art-diarios",
+            "pub-guerra-art-tabelas",
+            "pub-guerra-art-ameacas",
+            "pub-guerra-art-equipamentos"
+          ]
+        },
+        {
+          "name": "Guia de Deuses Menores",
+          "sorting": "m",
+          "packs": [
+            "pub-deuses-men-diarios"
+          ]
+        },
+        {
+          "name": "Guia de NPCs",
+          "sorting": "m",
+          "packs": [
+            "pub-guia-npcs-diarios",
+            "pub-guia-npcs-tabelas",
+            "pub-guia-npcs-ameacas",
+            "pub-guia-npcs-equipamentos"
+          ]
+        },
+        {
+          "name": "Heróis de Arton",
+          "sorting": "m",
+          "packs": [
+            "pub-herois-art-diarios",
+            "pub-herois-art-armas",
+            "pub-herois-art-equipamentos",
+            "pub-herois-art-tabelas"
+          ]
+        },
+        {
+          "name": "Só Aventuras T20",
+          "sorting": "m",
+          "packs": [
+            "pub-so-av-diarios",
+            "pub-so-av-tabelas",
+            "pub-so-av-ameacas",
+            "pub-so-av-equipamentos"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Livro Básico (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-livro-base-diarios",
+            "pub-livro-base-magias",
+            "pub-livro-base-armas",
+            "pub-livro-base-equipamentos",
+            "pub-livro-base-ameacas"
+          ]
+        },
+        {
+          "name": "Tormenta 20 FAQ 1.2 (v3)",
+          "sorting": "m",
+          "packs": [
+            "pub-faq-123-diarios",
+            "pub-faq-123-macros"
+          ]
+        },
+        {
+          "name": "Torre dos Pesadelos",
+          "sorting": "m",
+          "packs": [
+            "pub-torre-pesadelos-ameacas",
+            "pub-torre-pesadelos-diarios",
+            "pub-torre-pesadelos-itens",
+            "pub-torre-pesadelos-macros",
+            "pub-torre-pesadelos-tabelas"
+          ]
+        },
+        {
+          "name": "Uma Visita a Vectora",
+          "sorting": "m",
+          "packs": [
+            "pub-vis-vectora-diarios",
+            "pub-vis-vectora-ameacas",
+            "pub-vis-vectora-equipamentos"
           ]
         }
       ]
@@ -2319,6 +4958,15 @@
       "packs": [],
       "folders": [
         {
+          "name": "A Lenda de Ghanor — O Livro das Buscas",
+          "sorting": "m",
+          "packs": [
+            "pub-gha-buscas-diarios",
+            "pub-gha-buscas-ameacas",
+            "pub-gha-buscas-tabelas"
+          ]
+        },
+        {
           "name": "A Lenda de Ghanor — Só Aventuras",
           "sorting": "m",
           "packs": [
@@ -2328,6 +4976,364 @@
             "pub-gha-av-poderes",
             "pub-gha-av-diarios",
             "pub-gha-av-tabelas"
+          ]
+        },
+        {
+          "name": "A Lenda de Ghanor RPG",
+          "sorting": "m",
+          "packs": [
+            "pub-ghanor-rpg-diarios",
+            "pub-ghanor-rpg-armas",
+            "pub-ghanor-rpg-tabelas"
+          ]
+        },
+        {
+          "name": "Bestiário do Folclore Brasileiro",
+          "sorting": "m",
+          "packs": [
+            "pub-folclore-diarios",
+            "pub-folclore-ameacas"
+          ]
+        },
+        {
+          "name": "Skyfall RPG",
+          "sorting": "m",
+          "packs": [
+            "pub-skyfall-diarios",
+            "pub-skyfall-armas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Revista Tormenta 20",
+      "sorting": "m",
+      "packs": [],
+      "folders": [
+        {
+          "name": "Duelo de Dragões (Edições 01–20)",
+          "sorting": "m",
+          "packs": [],
+          "folders": [
+            {
+              "name": "Edição 01",
+              "sorting": "m",
+              "packs": [
+                "rt20-001-ameacas",
+                "rt20-001-diarios"
+              ]
+            },
+            {
+              "name": "Edição 02",
+              "sorting": "m",
+              "packs": [
+                "rt20-002-ameacas",
+                "rt20-002-diarios",
+                "rt20-002-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 03",
+              "sorting": "m",
+              "packs": [
+                "rt20-003-ameacas",
+                "rt20-003-diarios"
+              ]
+            },
+            {
+              "name": "Edição 04",
+              "sorting": "m",
+              "packs": [
+                "rt20-004-ameacas",
+                "rt20-004-diarios"
+              ]
+            },
+            {
+              "name": "Edição 05",
+              "sorting": "m",
+              "packs": [
+                "rt20-005-ameacas",
+                "rt20-005-diarios"
+              ]
+            },
+            {
+              "name": "Edição 06",
+              "sorting": "m",
+              "packs": [
+                "rt20-006-ameacas",
+                "rt20-006-diarios"
+              ]
+            },
+            {
+              "name": "Edição 07",
+              "sorting": "m",
+              "packs": [
+                "rt20-007-ameacas",
+                "rt20-007-diarios",
+                "rt20-007-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 08",
+              "sorting": "m",
+              "packs": [
+                "rt20-008-ameacas",
+                "rt20-008-diarios",
+                "rt20-008-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 09",
+              "sorting": "m",
+              "packs": [
+                "rt20-009-ameacas",
+                "rt20-009-diarios"
+              ]
+            },
+            {
+              "name": "Edição 10",
+              "sorting": "m",
+              "packs": [
+                "rt20-010-ameacas",
+                "rt20-010-diarios"
+              ]
+            },
+            {
+              "name": "Edição 11",
+              "sorting": "m",
+              "packs": [
+                "rt20-011-ameacas",
+                "rt20-011-diarios"
+              ]
+            },
+            {
+              "name": "Edição 12",
+              "sorting": "m",
+              "packs": [
+                "rt20-012-ameacas",
+                "rt20-012-diarios",
+                "rt20-012-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 13",
+              "sorting": "m",
+              "packs": [
+                "rt20-013-ameacas",
+                "rt20-013-diarios"
+              ]
+            },
+            {
+              "name": "Edição 14",
+              "sorting": "m",
+              "packs": [
+                "rt20-014-ameacas",
+                "rt20-014-diarios",
+                "rt20-014-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 15",
+              "sorting": "m",
+              "packs": [
+                "rt20-015-ameacas",
+                "rt20-015-diarios"
+              ]
+            },
+            {
+              "name": "Edição 16",
+              "sorting": "m",
+              "packs": [
+                "rt20-016-ameacas",
+                "rt20-016-diarios",
+                "rt20-016-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 17",
+              "sorting": "m",
+              "packs": [
+                "rt20-017-ameacas",
+                "rt20-017-diarios"
+              ]
+            },
+            {
+              "name": "Edição 18",
+              "sorting": "m",
+              "packs": [
+                "rt20-018-ameacas",
+                "rt20-018-diarios"
+              ]
+            },
+            {
+              "name": "Edição 19",
+              "sorting": "m",
+              "packs": [
+                "rt20-019-ameacas",
+                "rt20-019-diarios"
+              ]
+            },
+            {
+              "name": "Edição 20",
+              "sorting": "m",
+              "packs": [
+                "rt20-020-ameacas",
+                "rt20-020-diarios"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fúlgor dos Deuses (Edições 21–33)",
+          "sorting": "m",
+          "packs": [],
+          "folders": [
+            {
+              "name": "Edição 21",
+              "sorting": "m",
+              "packs": [
+                "rt20-021-ameacas",
+                "rt20-021-diarios",
+                "rt20-021-macros",
+                "rt20-021-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 22",
+              "sorting": "m",
+              "packs": [
+                "rt20-022-ameacas",
+                "rt20-022-diarios",
+                "rt20-022-macros",
+                "rt20-022-poderes",
+                "rt20-022-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 23",
+              "sorting": "m",
+              "packs": [
+                "rt20-023-ameacas",
+                "rt20-023-diarios",
+                "rt20-023-macros",
+                "rt20-023-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 24",
+              "sorting": "m",
+              "packs": [
+                "rt20-024-ameacas",
+                "rt20-024-diarios",
+                "rt20-024-macros",
+                "rt20-024-poderes",
+                "rt20-024-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 25",
+              "sorting": "m",
+              "packs": [
+                "rt20-025-ameacas",
+                "rt20-025-diarios",
+                "rt20-025-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 26",
+              "sorting": "m",
+              "packs": [
+                "rt20-026-ameacas",
+                "rt20-026-diarios",
+                "rt20-026-equipamentos",
+                "rt20-026-macros",
+                "rt20-026-poderes",
+                "rt20-026-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 27",
+              "sorting": "m",
+              "packs": [
+                "rt20-027-ameacas",
+                "rt20-027-diarios",
+                "rt20-027-equipamentos",
+                "rt20-027-macros",
+                "rt20-027-poderes",
+                "rt20-027-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 28",
+              "sorting": "m",
+              "packs": [
+                "rt20-028-ameacas",
+                "rt20-028-diarios",
+                "rt20-028-equipamentos",
+                "rt20-028-macros",
+                "rt20-028-poderes",
+                "rt20-028-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 29",
+              "sorting": "m",
+              "packs": [
+                "rt20-029-ameacas",
+                "rt20-029-diarios",
+                "rt20-029-equipamentos",
+                "rt20-029-macros",
+                "rt20-029-poderes",
+                "rt20-029-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 30",
+              "sorting": "m",
+              "packs": [
+                "rt20-030-ameacas",
+                "rt20-030-diarios",
+                "rt20-030-equipamentos",
+                "rt20-030-macros",
+                "rt20-030-poderes",
+                "rt20-030-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 31",
+              "sorting": "m",
+              "packs": [
+                "rt20-031-ameacas",
+                "rt20-031-diarios",
+                "rt20-031-equipamentos",
+                "rt20-031-macros",
+                "rt20-031-poderes",
+                "rt20-031-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 32",
+              "sorting": "m",
+              "packs": [
+                "rt20-032-ameacas",
+                "rt20-032-diarios",
+                "rt20-032-equipamentos",
+                "rt20-032-macros",
+                "rt20-032-poderes",
+                "rt20-032-tabelas"
+              ]
+            },
+            {
+              "name": "Edição 33",
+              "sorting": "m",
+              "packs": [
+                "rt20-033-ameacas",
+                "rt20-033-diarios",
+                "rt20-033-macros",
+                "rt20-033-poderes",
+                "rt20-033-tabelas"
+              ]
+            }
           ]
         }
       ]
