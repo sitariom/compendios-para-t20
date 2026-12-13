@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.8.1 - 2026-12-13
+
+- **Normalização de rolagens `type: "ataque"` para compatibilidade com Foundry VTT (`scripts/reparar-ataque-rolls.js`, `scripts/validate-spec-conformance.js`)**:
+  - Detectado na validação Playwright de `RT20-016` (*Mestre Assassino → Mão na Boca*): `ItemT20.getAttackToHit()` lançava `Cannot read properties of undefined (reading 'value')` quando bônus numéricos ou aliases (`"pontaria"`, `"ponta"`) ocupavam `parts[1][0]` (slot reservado à perícia).
+  - Reparadas 68 rolagens em Duelo de Dragões (`RT20-010`, `012`, `014`, `015`, `016`, `017`, `018`, `019`) e acervo legado, garantindo o formato canônico `[["1d20","",""], [pericia,"",""], [bonus,"",""]]`.
+  - Adicionado invariante automático de `validateAtaqueRoll` no gate `validate:conformance` e suíte `scripts/test-ataque-rolls.js`.
+
 ## v2.8.0 - 2026-12-12
 
 - **Reorganização hierárquica e limpeza estrutural de packs (`packs/`, `module.json`, `scripts/test-packs-coerencia.js`)**:
