@@ -22,6 +22,7 @@ const os = require('os');
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
 const { isCanonicalSpell, findSpell } = require('./spell-library');
+const { validateAtaqueRoll } = require('./reparar-ataque-rolls');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBS_DIR = path.join(ROOT_DIR, 'packs', 'publicacoes');
@@ -135,8 +136,10 @@ async function validateActorPack(pack, extraction) {
   const docs = await readPack(pack.dir);
   const legado = pack.materialId.startsWith('LEGADO-');
   const mode = legado ? 'debt' : 'gate';
+  const packName = path.basename(pack.dir);
   let atores = 0;
   for (const { doc } of docs) {
+    checkItemAtaqueRolls(pack.materialId, packName, doc);
     if (doc.type !== 'npc') continue;
     atores++;
     checkBiography(pack.materialId, doc, extraction, { mode, packDir: pack.dir });
@@ -175,8 +178,22 @@ async function readPack(packDir) {
  * Gate A — classificação magia × poder e schema de magia
  * ------------------------------------------------------------------ */
 
+function checkItemAtaqueRolls(material, packName, item) {
+  const rolls = item?.system?.rolls;
+  if (!Array.isArray(rolls) || rolls.length === 0) return;
+  for (const roll of rolls) {
+    if (roll?.type !== 'ataque') continue;
+    ok();
+    const err = validateAtaqueRoll(roll);
+    if (err) {
+      fail(material, `${packName} → ${item.name}`, `${err} (quebra ItemT20.getAttackToHit no Foundry)`);
+    }
+  }
+}
+
 function checkItemClassification(material, packName, item) {
   if (!item || !item.type) return;
+  checkItemAtaqueRolls(material, packName, item);
 
   if (item.type === 'poder') {
     if (item.system?.tipo && !VALID_POWER_TYPES.has(item.system.tipo)) {

@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-09T02:45:32.693Z",
+  "executado_em": "2026-12-12T07:53:49.967Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.7.34",
+    "versionBefore": "2.5.0",
     "confirmedDialog": false,
-    "versionAfter": "2.7.34",
+    "versionAfter": "2.5.0",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.7.35",
+      "version": "2.8.0",
       "active": true
     },
-    "packsCount": 377,
+    "packsCount": 466,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -109,6 +109,14 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.db-0123-equipamentos",
+        "name": "db-0123-equipamentos",
+        "label": "Equipamentos (DB-0123)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0128-diarios",
         "name": "db-0128-diarios",
         "label": "Diários (DB-0128)",
@@ -146,6 +154,46 @@
         "label": "Tabelas (DB-0141)",
         "type": "RollTable",
         "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0145-consumiveis",
+        "name": "db-0145-consumiveis",
+        "label": "Consumíveis (DB-0145)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 23
+      },
+      {
+        "collection": "compendios-para-t20.db-0145-diarios",
+        "name": "db-0145-diarios",
+        "label": "Diários (DB-0145)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0145-equipamentos",
+        "name": "db-0145-equipamentos",
+        "label": "Equipamentos (DB-0145)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0153-diarios",
+        "name": "db-0153-diarios",
+        "label": "Diários (DB-0153)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0154-diarios",
+        "name": "db-0154-diarios",
+        "label": "Diários (DB-0154)",
+        "type": "JournalEntry",
+        "locked": true,
         "indexSize": 1
       },
       {
@@ -157,10 +205,146 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0156-diarios",
+        "name": "db-0156-diarios",
+        "label": "Diários (DB-0156)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0157-ameacas",
+        "name": "db-0157-ameacas",
+        "label": "Ameaças (DB-0157)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 8
+      },
+      {
         "collection": "compendios-para-t20.db-0157-diarios",
         "name": "db-0157-diarios",
         "label": "Diários (DB-0157)",
         "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0159-ameacas",
+        "name": "db-0159-ameacas",
+        "label": "Ameaças (DB-0159)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0159-diarios",
+        "name": "db-0159-diarios",
+        "label": "Diários (DB-0159)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0160-ameacas",
+        "name": "db-0160-ameacas",
+        "label": "Ameaças (DB-0160)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0160-diarios",
+        "name": "db-0160-diarios",
+        "label": "Diários (DB-0160)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.db-0161-ameacas",
+        "name": "db-0161-ameacas",
+        "label": "Ameaças (DB-0161)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0161-diarios",
+        "name": "db-0161-diarios",
+        "label": "Diários (DB-0161)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0162-ameacas",
+        "name": "db-0162-ameacas",
+        "label": "Ameaças (DB-0162)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 16
+      },
+      {
+        "collection": "compendios-para-t20.db-0162-diarios",
+        "name": "db-0162-diarios",
+        "label": "Diários (DB-0162)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0164-ameacas",
+        "name": "db-0164-ameacas",
+        "label": "Ameaças (DB-0164)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.db-0164-diarios",
+        "name": "db-0164-diarios",
+        "label": "Diários (DB-0164)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.db-0166-ameacas",
+        "name": "db-0166-ameacas",
+        "label": "Ameaças (DB-0166)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0166-diarios",
+        "name": "db-0166-diarios",
+        "label": "Diários (DB-0166)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0168-ameacas",
+        "name": "db-0168-ameacas",
+        "label": "Ameaças (DB-0168)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0168-diarios",
+        "name": "db-0168-diarios",
+        "label": "Diários (DB-0168)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0169-ameacas",
+        "name": "db-0169-ameacas",
+        "label": "Ameaças (DB-0169)",
+        "type": "Actor",
         "locked": true,
         "indexSize": 2
       },
@@ -173,12 +357,76 @@
         "indexSize": 2
       },
       {
+        "collection": "compendios-para-t20.db-0170-ameacas",
+        "name": "db-0170-ameacas",
+        "label": "Ameaças (DB-0170)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0170-diarios",
+        "name": "db-0170-diarios",
+        "label": "Diários (DB-0170)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.db-0171-ameacas",
+        "name": "db-0171-ameacas",
+        "label": "Ameaças (DB-0171)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0171-diarios",
+        "name": "db-0171-diarios",
+        "label": "Diários (DB-0171)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0172-ameacas",
+        "name": "db-0172-ameacas",
+        "label": "Ameaças (DB-0172)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0172-diarios",
+        "name": "db-0172-diarios",
+        "label": "Diários (DB-0172)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.db-0173-ameacas",
+        "name": "db-0173-ameacas",
+        "label": "Ameaças (DB-0173)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0173-diarios",
         "name": "db-0173-diarios",
         "label": "Diários (DB-0173)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0174-ameacas",
+        "name": "db-0174-ameacas",
+        "label": "Ameaças (DB-0174)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0174-diarios",
@@ -213,12 +461,68 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0176-ameacas",
+        "name": "db-0176-ameacas",
+        "label": "Ameaças (DB-0176)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0176-diarios",
+        "name": "db-0176-diarios",
+        "label": "Diários (DB-0176)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0177-ameacas",
+        "name": "db-0177-ameacas",
+        "label": "Ameaças (DB-0177)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0177-diarios",
+        "name": "db-0177-diarios",
+        "label": "Diários (DB-0177)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.db-0177-tabelas",
+        "name": "db-0177-tabelas",
+        "label": "Tabelas (DB-0177)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0178-ameacas",
+        "name": "db-0178-ameacas",
+        "label": "Ameaças (DB-0178)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
         "collection": "compendios-para-t20.db-0178-diarios",
         "name": "db-0178-diarios",
         "label": "Diários (DB-0178)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0179-ameacas",
+        "name": "db-0179-ameacas",
+        "label": "Ameaças (DB-0179)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0179-diarios",
@@ -250,6 +554,14 @@
         "label": "Ameaças (DB-0181)",
         "type": "Actor",
         "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0181-diarios",
+        "name": "db-0181-diarios",
+        "label": "Diários (DB-0181)",
+        "type": "JournalEntry",
+        "locked": true,
         "indexSize": 2
       },
       {
@@ -267,6 +579,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 11
+      },
+      {
+        "collection": "compendios-para-t20.db-0183-ameacas",
+        "name": "db-0183-ameacas",
+        "label": "Ameaças (DB-0183)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.db-0183-armas",
@@ -317,12 +637,28 @@
         "indexSize": 5
       },
       {
+        "collection": "compendios-para-t20.db-0185-ameacas",
+        "name": "db-0185-ameacas",
+        "label": "Ameaças (DB-0185)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0185-diarios",
         "name": "db-0185-diarios",
         "label": "Diários (DB-0185)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 12
+      },
+      {
+        "collection": "compendios-para-t20.db-0186-diarios",
+        "name": "db-0186-diarios",
+        "label": "Diários (DB-0186)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.db-0187-ameacas",
@@ -341,6 +677,14 @@
         "indexSize": 17
       },
       {
+        "collection": "compendios-para-t20.db-0188-ameacas",
+        "name": "db-0188-ameacas",
+        "label": "Ameaças (DB-0188)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0188-diarios",
         "name": "db-0188-diarios",
         "label": "Diários (DB-0188)",
@@ -349,12 +693,140 @@
         "indexSize": 9
       },
       {
+        "collection": "compendios-para-t20.db-0189-ameacas",
+        "name": "db-0189-ameacas",
+        "label": "Ameaças (DB-0189)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.db-0189-diarios",
+        "name": "db-0189-diarios",
+        "label": "Diários (DB-0189)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.db-0190-ameacas",
+        "name": "db-0190-ameacas",
+        "label": "Ameaças (DB-0190)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0190-diarios",
+        "name": "db-0190-diarios",
+        "label": "Diários (DB-0190)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0190-tabelas",
+        "name": "db-0190-tabelas",
+        "label": "Tabelas (DB-0190)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0191-ameacas",
+        "name": "db-0191-ameacas",
+        "label": "Ameaças (DB-0191)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0191-diarios",
         "name": "db-0191-diarios",
         "label": "Diários (DB-0191)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 16
+      },
+      {
+        "collection": "compendios-para-t20.db-0192-ameacas",
+        "name": "db-0192-ameacas",
+        "label": "Ameaças (DB-0192)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0192-diarios",
+        "name": "db-0192-diarios",
+        "label": "Diários (DB-0192)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0193-ameacas",
+        "name": "db-0193-ameacas",
+        "label": "Ameaças (DB-0193)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 11
+      },
+      {
+        "collection": "compendios-para-t20.db-0193-diarios",
+        "name": "db-0193-diarios",
+        "label": "Diários (DB-0193)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.db-0194-ameacas",
+        "name": "db-0194-ameacas",
+        "label": "Ameaças (DB-0194)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0194-diarios",
+        "name": "db-0194-diarios",
+        "label": "Diários (DB-0194)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0195-ameacas",
+        "name": "db-0195-ameacas",
+        "label": "Ameaças (DB-0195)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0195-diarios",
+        "name": "db-0195-diarios",
+        "label": "Diários (DB-0195)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0195-tabelas",
+        "name": "db-0195-tabelas",
+        "label": "Tabelas (DB-0195)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0196-ameacas",
+        "name": "db-0196-ameacas",
+        "label": "Ameaças (DB-0196)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.db-0196-diarios",
@@ -379,6 +851,14 @@
         "type": "Actor",
         "locked": true,
         "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0198-ameacas",
+        "name": "db-0198-ameacas",
+        "label": "Ameaças (DB-0198)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.db-0198-diarios",
@@ -410,7 +890,7 @@
         "label": "Ameaças (DB-0200)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 4
       },
       {
         "collection": "compendios-para-t20.db-0200-diarios",
@@ -434,7 +914,7 @@
         "label": "Ameaças (DB-0201)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 5
+        "indexSize": 8
       },
       {
         "collection": "compendios-para-t20.db-0201-diarios",
@@ -443,6 +923,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.db-0202-ameacas",
+        "name": "db-0202-ameacas",
+        "label": "Ameaças (DB-0202)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0202-diarios",
@@ -458,7 +946,7 @@
         "label": "Ameaças (DB-0203)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.db-0204-ameacas",
@@ -475,6 +963,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 10
+      },
+      {
+        "collection": "compendios-para-t20.db-0205-ameacas",
+        "name": "db-0205-ameacas",
+        "label": "Ameaças (DB-0205)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 4
       },
       {
         "collection": "compendios-para-t20.db-0205-diarios",
@@ -506,7 +1002,7 @@
         "label": "Ameaças (DB-0207)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 9
+        "indexSize": 17
       },
       {
         "collection": "compendios-para-t20.db-0207-diarios",
@@ -515,6 +1011,22 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.db-0207-tabelas",
+        "name": "db-0207-tabelas",
+        "label": "Tabelas (DB-0207)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0208-ameacas",
+        "name": "db-0208-ameacas",
+        "label": "Ameaças (DB-0208)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0208-diarios",
@@ -530,7 +1042,7 @@
         "label": "Ameaças (DB-0209)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.db-0209-diarios",
@@ -626,7 +1138,7 @@
         "label": "Ameaças (DB-0214)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.db-0214-diarios",
@@ -642,7 +1154,7 @@
         "label": "Ameaças (DB-0215)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 2
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.db-0215-diarios",
@@ -653,12 +1165,44 @@
         "indexSize": 13
       },
       {
+        "collection": "compendios-para-t20.db-0216-ameacas",
+        "name": "db-0216-ameacas",
+        "label": "Ameaças (DB-0216)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0216-diarios",
+        "name": "db-0216-diarios",
+        "label": "Diários (DB-0216)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0217-ameacas",
+        "name": "db-0217-ameacas",
+        "label": "Ameaças (DB-0217)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0217-diarios",
         "name": "db-0217-diarios",
         "label": "Diários (DB-0217)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.db-0218-ameacas",
+        "name": "db-0218-ameacas",
+        "label": "Ameaças (DB-0218)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0218-diarios",
@@ -677,12 +1221,28 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0219-ameacas",
+        "name": "db-0219-ameacas",
+        "label": "Ameaças (DB-0219)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0219-diarios",
+        "name": "db-0219-diarios",
+        "label": "Diários (DB-0219)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
         "collection": "compendios-para-t20.db-0220-ameacas",
         "name": "db-0220-ameacas",
         "label": "Ameaças (DB-0220)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 8
       },
       {
         "collection": "compendios-para-t20.db-0220-diarios",
@@ -714,7 +1274,7 @@
         "label": "Ameaças (DB-0222)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.db-0222-diarios",
@@ -739,6 +1299,30 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 17
+      },
+      {
+        "collection": "compendios-para-t20.db-0224-ameacas",
+        "name": "db-0224-ameacas",
+        "label": "Ameaças (DB-0224)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0224-diarios",
+        "name": "db-0224-diarios",
+        "label": "Diários (DB-0224)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0225-ameacas",
+        "name": "db-0225-ameacas",
+        "label": "Ameaças (DB-0225)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0225-diarios",
@@ -795,6 +1379,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.db-0227-poderes",
+        "name": "db-0227-poderes",
+        "label": "Poderes (DB-0227)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 38
       },
       {
         "collection": "compendios-para-t20.db-0228-ameacas",
@@ -1053,6 +1645,14 @@
         "indexSize": 4
       },
       {
+        "collection": "compendios-para-t20.db-0233-classes",
+        "name": "db-0233-classes",
+        "label": "Classes (DB-0233)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0233-diarios",
         "name": "db-0233-diarios",
         "label": "Diários (DB-0233)",
@@ -1069,12 +1669,20 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0233-magias",
+        "name": "db-0233-magias",
+        "label": "Magias (DB-0233)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0233-poderes",
         "name": "db-0233-poderes",
         "label": "Poderes & Origens (DB-0233)",
         "type": "Item",
         "locked": true,
-        "indexSize": 4
+        "indexSize": 90
       },
       {
         "collection": "compendios-para-t20.db-0233-racas",
@@ -1458,7 +2066,7 @@
         "label": "Itens & Poderes (Legado Manual — Poderes)",
         "type": "Item",
         "locked": true,
-        "indexSize": 1499
+        "indexSize": 1461
       },
       {
         "collection": "compendios-para-t20.legado-racas-itens",
@@ -1498,7 +2106,7 @@
         "label": "Ameaças (PUB-AMEACAS-DE-ARTON)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 43
+        "indexSize": 42
       },
       {
         "collection": "compendios-para-t20.pub-ameacas-art-armas",
@@ -1554,7 +2162,7 @@
         "label": "Ameaças (PUB-BESTIARIO-DE-ARTON)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 36
+        "indexSize": 35
       },
       {
         "collection": "compendios-para-t20.pub-best-art-diarios",
@@ -1619,6 +2227,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 16
+      },
+      {
+        "collection": "compendios-para-t20.pub-cor-rubi-equipamentos",
+        "name": "pub-cor-rubi-equipamentos",
+        "label": "Equipamentos (PUB-CORACAO-DE-RUBI)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 11
       },
       {
         "collection": "compendios-para-t20.pub-cor-rubi-tabelas",
@@ -1802,7 +2418,7 @@
         "label": "Tabelas (PUB-FULLGOR-DOS-DEUSES)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 4
       },
       {
         "collection": "compendios-para-t20.pub-gha-av-ameacas",
@@ -1869,6 +2485,14 @@
         "indexSize": 12
       },
       {
+        "collection": "compendios-para-t20.pub-gha-buscas-tabelas",
+        "name": "pub-gha-buscas-tabelas",
+        "label": "Tabelas (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
         "collection": "compendios-para-t20.pub-ghanor-rpg-armas",
         "name": "pub-ghanor-rpg-armas",
         "label": "Armas (PUB-GHANOR-RPG)",
@@ -1885,6 +2509,14 @@
         "indexSize": 40
       },
       {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-tabelas",
+        "name": "pub-ghanor-rpg-tabelas",
+        "label": "Tabelas (PUB-GHANOR-RPG)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
         "collection": "compendios-para-t20.pub-guerra-art-ameacas",
         "name": "pub-guerra-art-ameacas",
         "label": "Ameaças (PUB-GUERRA-ARTONIANA)",
@@ -1899,6 +2531,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 42
+      },
+      {
+        "collection": "compendios-para-t20.pub-guerra-art-equipamentos",
+        "name": "pub-guerra-art-equipamentos",
+        "label": "Equipamentos (PUB-GUERRA-ARTONIANA)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.pub-guerra-art-tabelas",
@@ -1923,6 +2563,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.pub-guia-npcs-equipamentos",
+        "name": "pub-guia-npcs-equipamentos",
+        "label": "Equipamentos (PUB-GUIA-DE-NPCS)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
       },
       {
         "collection": "compendios-para-t20.pub-guia-npcs-tabelas",
@@ -2059,6 +2707,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 21
+      },
+      {
+        "collection": "compendios-para-t20.pub-so-av-equipamentos",
+        "name": "pub-so-av-equipamentos",
+        "label": "Equipamentos (PUB-SO-AVENTURAS-T20)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
       },
       {
         "collection": "compendios-para-t20.pub-so-av-tabelas",
@@ -2218,7 +2874,7 @@
         "label": "Ameaças & Perigos (RT20-002)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 9
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.rt20-002-diarios",
@@ -2229,12 +2885,20 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.rt20-002-tabelas",
+        "name": "rt20-002-tabelas",
+        "label": "Tabelas (RT20-002)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.rt20-003-ameacas",
         "name": "rt20-003-ameacas",
         "label": "Ameaças & Perigos (RT20-003)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 8
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.rt20-003-diarios",
@@ -2266,7 +2930,7 @@
         "label": "Ameaças & Perigos (RT20-005)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 9
+        "indexSize": 8
       },
       {
         "collection": "compendios-para-t20.rt20-005-diarios",
@@ -2282,7 +2946,7 @@
         "label": "Ameaças & Perigos (RT20-006)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 15
+        "indexSize": 7
       },
       {
         "collection": "compendios-para-t20.rt20-006-diarios",
@@ -2298,7 +2962,7 @@
         "label": "Ameaças & Perigos (RT20-007)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 9
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.rt20-007-diarios",
@@ -2309,18 +2973,34 @@
         "indexSize": 4
       },
       {
+        "collection": "compendios-para-t20.rt20-007-tabelas",
+        "name": "rt20-007-tabelas",
+        "label": "Tabelas (RT20-007)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.rt20-008-ameacas",
         "name": "rt20-008-ameacas",
         "label": "Ameaças & Perigos (RT20-008)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 11
+        "indexSize": 7
       },
       {
         "collection": "compendios-para-t20.rt20-008-diarios",
         "name": "rt20-008-diarios",
         "label": "Diários (RT20-008)",
         "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.rt20-008-tabelas",
+        "name": "rt20-008-tabelas",
+        "label": "Tabelas (RT20-008)",
+        "type": "RollTable",
         "locked": true,
         "indexSize": 3
       },
@@ -2346,7 +3026,7 @@
         "label": "Ameaças & Perigos (RT20-010)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 14
+        "indexSize": 9
       },
       {
         "collection": "compendios-para-t20.rt20-010-diarios",
@@ -2362,7 +3042,7 @@
         "label": "Ameaças & Perigos (RT20-011)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 13
+        "indexSize": 8
       },
       {
         "collection": "compendios-para-t20.rt20-011-diarios",
@@ -2389,12 +3069,20 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.rt20-012-tabelas",
+        "name": "rt20-012-tabelas",
+        "label": "Tabelas (RT20-012)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
         "collection": "compendios-para-t20.rt20-013-ameacas",
         "name": "rt20-013-ameacas",
         "label": "Ameaças & Perigos (RT20-013)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 7
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.rt20-013-diarios",
@@ -2410,7 +3098,7 @@
         "label": "Ameaças & Perigos (RT20-014)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 10
+        "indexSize": 9
       },
       {
         "collection": "compendios-para-t20.rt20-014-diarios",
@@ -2421,12 +3109,20 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.rt20-014-tabelas",
+        "name": "rt20-014-tabelas",
+        "label": "Tabelas (RT20-014)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.rt20-015-ameacas",
         "name": "rt20-015-ameacas",
         "label": "Ameaças & Perigos (RT20-015)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 10
+        "indexSize": 9
       },
       {
         "collection": "compendios-para-t20.rt20-015-diarios",
@@ -2442,7 +3138,7 @@
         "label": "Ameaças & Perigos (RT20-016)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 6
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.rt20-016-diarios",
@@ -2451,6 +3147,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.rt20-016-tabelas",
+        "name": "rt20-016-tabelas",
+        "label": "Tabelas (RT20-016)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.rt20-017-ameacas",
@@ -2474,7 +3178,7 @@
         "label": "Ameaças & Perigos (RT20-018)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 11
+        "indexSize": 10
       },
       {
         "collection": "compendios-para-t20.rt20-018-diarios",
@@ -3045,21 +3749,29 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.rt20-033-poderes",
+        "name": "rt20-033-poderes",
+        "label": "Poderes (RT20-033)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 13
+      },
+      {
         "collection": "compendios-para-t20.rt20-033-tabelas",
         "name": "rt20-033-tabelas",
         "label": "Tabelas (RT20-033)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 3
       }
     ],
-    "packFoldersCount": 160
+    "packFoldersCount": 272
   },
   "local_manifest": {
-    "version": "2.7.35",
-    "packsCount": 403
+    "version": "2.8.0",
+    "packsCount": 466
   },
-  "pack_sync_match": false,
+  "pack_sync_match": true,
   "sample_doc_check": {
     "ok": true,
     "collection": "compendios-para-t20.Ameacas_T20",
