@@ -1853,6 +1853,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ameacas-art-magias",
+      "label": "Magias (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ameacas-art-tabelas",
       "label": "Tabelas (PUB-AMEACAS-DE-ARTON)",
       "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-tabelas",
@@ -1885,6 +1892,13 @@
       "label": "Diários (PUB-BESTIARIO-DE-ARTON)",
       "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-magias",
+      "label": "Magias (PUB-BESTIARIO-DE-ARTON)",
+      "path": "packs/livros/pub-bestiario-de-arton/pub-best-art-magias",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -1968,6 +1982,13 @@
       "name": "pub-deuses-art-equipamentos",
       "label": "Equipamentos (PUB-DEUSES-DE-ARTON)",
       "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-magias",
+      "label": "Magias (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-magias",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -2182,6 +2203,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ghanor-rpg-magias",
+      "label": "Magias (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ghanor-rpg-tabelas",
       "label": "Tabelas (PUB-GHANOR-RPG)",
       "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-tabelas",
@@ -2206,6 +2234,13 @@
       "name": "pub-guerra-art-equipamentos",
       "label": "Equipamentos (PUB-GUERRA-ARTONIANA)",
       "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guerra-art-magias",
+      "label": "Magias (PUB-GUERRA-ARTONIANA)",
+      "path": "packs/livros/pub-guerra-artoniana/pub-guerra-art-magias",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -2238,6 +2273,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-guia-npcs-magias",
+      "label": "Magias (PUB-GUIA-DE-NPCS)",
+      "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-guia-npcs-tabelas",
       "label": "Tabelas (PUB-GUIA-DE-NPCS)",
       "path": "packs/livros/pub-guia-de-npcs/pub-guia-npcs-tabelas",
@@ -2262,6 +2304,13 @@
       "name": "pub-herois-art-equipamentos",
       "label": "Equipamentos (PUB-HEROIS-DE-ARTON)",
       "path": "packs/livros/pub-herois-de-arton/pub-herois-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-magias",
+      "label": "Magias (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-magias",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -4766,11 +4815,12 @@
           "name": "Ameaças de Arton",
           "sorting": "m",
           "packs": [
-            "pub-ameacas-art-diarios",
-            "pub-ameacas-art-tabelas",
+            "pub-ameacas-art-ameacas",
             "pub-ameacas-art-armas",
+            "pub-ameacas-art-diarios",
             "pub-ameacas-art-equipamentos",
-            "pub-ameacas-art-ameacas"
+            "pub-ameacas-art-magias",
+            "pub-ameacas-art-tabelas"
           ]
         },
         {
@@ -4785,9 +4835,10 @@
           "name": "Bestiário de Arton",
           "sorting": "m",
           "packs": [
+            "pub-best-art-ameacas",
             "pub-best-art-diarios",
-            "pub-best-art-tabelas",
-            "pub-best-art-ameacas"
+            "pub-best-art-magias",
+            "pub-best-art-tabelas"
           ]
         },
         {
@@ -4814,10 +4865,11 @@
           "name": "Deuses de Arton",
           "sorting": "m",
           "packs": [
-            "pub-deuses-art-diarios",
-            "pub-deuses-art-tabelas",
             "pub-deuses-art-ameacas",
-            "pub-deuses-art-equipamentos"
+            "pub-deuses-art-diarios",
+            "pub-deuses-art-equipamentos",
+            "pub-deuses-art-magias",
+            "pub-deuses-art-tabelas"
           ]
         },
         {
@@ -4867,10 +4919,11 @@
           "name": "Guerra Artoniana",
           "sorting": "m",
           "packs": [
-            "pub-guerra-art-diarios",
-            "pub-guerra-art-tabelas",
             "pub-guerra-art-ameacas",
-            "pub-guerra-art-equipamentos"
+            "pub-guerra-art-diarios",
+            "pub-guerra-art-equipamentos",
+            "pub-guerra-art-magias",
+            "pub-guerra-art-tabelas"
           ]
         },
         {
@@ -4884,19 +4937,21 @@
           "name": "Guia de NPCs",
           "sorting": "m",
           "packs": [
-            "pub-guia-npcs-diarios",
-            "pub-guia-npcs-tabelas",
             "pub-guia-npcs-ameacas",
-            "pub-guia-npcs-equipamentos"
+            "pub-guia-npcs-diarios",
+            "pub-guia-npcs-equipamentos",
+            "pub-guia-npcs-magias",
+            "pub-guia-npcs-tabelas"
           ]
         },
         {
           "name": "Heróis de Arton",
           "sorting": "m",
           "packs": [
-            "pub-herois-art-diarios",
             "pub-herois-art-armas",
+            "pub-herois-art-diarios",
             "pub-herois-art-equipamentos",
+            "pub-herois-art-magias",
             "pub-herois-art-tabelas"
           ]
         },
@@ -4982,8 +5037,9 @@
           "name": "A Lenda de Ghanor RPG",
           "sorting": "m",
           "packs": [
-            "pub-ghanor-rpg-diarios",
             "pub-ghanor-rpg-armas",
+            "pub-ghanor-rpg-diarios",
+            "pub-ghanor-rpg-magias",
             "pub-ghanor-rpg-tabelas"
           ]
         },

@@ -5,7 +5,7 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **182** · ainda 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
 | Atores | 125 | 53 | 4 | 0 |
-| Itens | 36 | 142 | 4 | 0 |
+| Itens | 37 | 141 | 4 | 0 |
 | Diários | 142 | 36 | 4 | 0 |
 | Tabelas | 60 | 118 | 4 | 0 |
 | Macros | 15 | 163 | 4 | 0 |

@@ -25,7 +25,7 @@ const path = require('path');
 const zlib = require('zlib');
 
 const { lerExtracao } = require('./extrair-tabelas');
-const { entradasDeLoja, achatarLinhas } = require('./varrer-itens');
+const { entradasDeLoja, achatarLinhas, nomeDeItemValido } = require('./varrer-itens');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOGO_DIR = path.join(ROOT, 'catalogo');
@@ -92,7 +92,7 @@ function itensDeFichaEmLinha(materialId) {
         critico: critico ? critico[1] : '',
         tipoDano: tipoDano ? tipoDano[1].toLowerCase() : '',
         peso_texto: peso ? peso[0] : '',
-        descricao_verbatim: corpo.slice(0, 400).trim(),
+        descricao_verbatim: corpo.trim(),
         pagina: pg.pagina,
         prova: linha[0].slice(0, 200).trim(),
         forma: 'ficha_em_linha'
@@ -112,14 +112,14 @@ function itensDeFichaEmLinha(materialId) {
  */
 const CATEGORIA_MAGICA = '(?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)';
 const RE_CAUDA_MAGICA =
-  /((?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)[a-zà-ú ]{0,25}?)[,;]?\s*pre[çc]o\s*T\$\s*([\d.,]+)\s*\.?/i;
-const RE_DIVINDADE = /^[A-ZÀ-Ú][a-zà-ú]{2,18}$/;
+  /((?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)[a-zà-ú ]{0,25}?)[,;]?\s*(?:pre[çc]o\s*)?T\$\s*([\d.,]+)\s*\.?/i;
+const RE_DIVINDADE = /^[A-ZÀ-Ú][a-zà-ú-]{2,18}(?:\s+[a-zà-ú-]{2,12})?$/;
 
 function nomeDoCatalogoMagico(buffer) {
   for (let i = 0; i < Math.min(buffer.length - 1, 6); i++) {
     const linha = buffer[i].trim();
     const seguinte = (buffer[i + 1] || '').trim();
-    if (linha.length >= 3 && linha.length <= 45 && !/[\.。]$/.test(linha) && !/\d/.test(linha) && RE_DIVINDADE.test(seguinte)) {
+    if (nomeDeItemValido(linha) && linha.length <= 45 && !/[\.。]$/.test(linha) && RE_DIVINDADE.test(seguinte)) {
       return { nome: linha, divindade: seguinte, indice: i };
     }
   }
@@ -235,7 +235,7 @@ function descricaoDoTrecho(nome, trechos) {
   if (!alvo.length) return '';
   for (const trecho of trechos) {
     const rotulo = tokensDoNome(trecho.rotulo);
-    if (alvo.every((token, k) => rotulo[k] === token)) return trecho.texto.slice(0, 800);
+    if (alvo.every((token, k) => rotulo[k] === token)) return trecho.texto;
   }
   return '';
 }
@@ -300,13 +300,33 @@ function itensDeTabelaCabecalho(materialId) {
   return itens;
 }
 
+function juntarLinhasPdf(linhas) {
+  let out = '';
+  for (const raw of linhas) {
+    const l = raw.trim();
+    if (!l) continue;
+    if (!out) { out = l; continue; }
+    if (/[a-záéíóúâêôãõç]-$/i.test(out) && /^[a-záéíóúâêôãõç]/i.test(l)) {
+      out = out.slice(0, -1) + l;
+    } else {
+      out += ' ' + l;
+    }
+  }
+  return out;
+}
+
 function itensDeCatalogoMagico(materialId) {
   const paginas = lerExtracao(materialId) || [];
   const itens = [];
+  let buffer = [];
+  let pgInicio = null;
   for (const pg of paginas) {
-    const linhas = String(pg.texto || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
-    let buffer = [];
+    const linhas = String(pg.texto || '')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter((l) => l && !/^\d{1,3}$/.test(l) && !/^(?:Cap[íi]tulo\s+\d+|Campe[õo]es dos Deuses|Deuses de Arton)$/i.test(l));
     for (const linha of linhas) {
+      if (buffer.length === 0) pgInicio = pg.pagina;
       const m = RE_CAUDA_MAGICA.exec(linha);
       if (!m) {
         buffer.push(linha);
@@ -314,22 +334,30 @@ function itensDeCatalogoMagico(materialId) {
       }
       const antes = linha.slice(0, m.index).trim();
       if (antes) buffer.push(antes);
-      const achado = nomeDoCatalogoMagico(buffer);
+      if (/\bde\s+at[ée]\s*$/i.test(m[1])) {
+        buffer.push(m[0]);
+        continue;
+      }
+      // Limita a janela para trás caso haja texto de capítulo acumulado antes do item
+      const janela = buffer.length > 60 ? buffer.slice(-60) : buffer;
+      const achado = nomeDoCatalogoMagico(janela);
       if (achado) {
-        const descricao = buffer.slice(achado.indice + 2).join(' ');
+        const descricao = juntarLinhasPdf(janela.slice(achado.indice + 2));
         itens.push({
           nome: achado.nome,
           divindade: achado.divindade,
           categoria: m[1].trim(),
           preco: Number(String(m[2]).replace(/\./g, '').replace(',', '.')) || 0,
           preco_texto: m[2],
-          descricao_verbatim: descricao.slice(0, 1200),
-          pagina: pg.pagina,
+          descricao_verbatim: descricao,
+          pagina: pgInicio || pg.pagina,
           prova: m[0].trim(),
           forma: 'catalogo_magico'
         });
       }
-      buffer = [linha.slice(m.index + m[0].length).trim()].filter(Boolean);
+      const sobra = linha.slice(m.index + m[0].length).trim();
+      buffer = sobra ? [sobra] : [];
+      pgInicio = pg.pagina;
     }
   }
   return itens;
@@ -444,7 +472,7 @@ function itensDeVeiculo(materialId) {
         preco: Number(String(m[2]).replace(/\./g, '').replace(',', '.')) || 0,
         preco_texto: m[2],
         espacos: 0,
-        descricao_verbatim: descricao.slice(0, 1200),
+        descricao_verbatim: descricao,
         pagina: pg.pagina,
         prova: m[0].trim(),
         forma: 'veiculo'
@@ -501,7 +529,7 @@ function itensDeDestaque(materialId) {
         preco: Number(String(ficha[2]).replace(/\./g, '').replace(',', '.')) || 0,
         preco_texto: ficha[2],
         espacos: 0,
-        descricao_verbatim: descricao.slice(0, 1200),
+        descricao_verbatim: descricao,
         pagina: pg.pagina,
         prova: ficha[0].trim(),
         forma: 'destaque_tipografico'

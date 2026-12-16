@@ -1,9 +1,9 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-12T04:18:18.731Z`
+> Atualizado em: `2026-12-16T20:35:12.253Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 8384 (**2819** processados pelo agente em compêndios hierárquicos; **5565** no acervo legado manual)
+- **Total de Artefatos nos Compêndios:** 8495 (**2930** processados pelo agente em compêndios hierárquicos; **5565** no acervo legado manual)
 - **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
@@ -19,31 +19,31 @@
 | `DB-0131` | Dragão Brasil #131 | Dragão Brasil → Edição 131 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0135` | Dragão Brasil #135 | Dragão Brasil → Edição 135 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0138` | Dragão Brasil #138 | Dragão Brasil → Edição 138 | 0 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0145` | Dragão Brasil #145 | Dragão Brasil → Edição 145 | 0 | 25 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0153` | Dragão Brasil #153 | Dragão Brasil → Edição 153 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0154` | Dragão Brasil #154 | Dragão Brasil → Edição 154 | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0156` | Dragão Brasil #156 | Dragão Brasil → Edição 156 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0145` | Dragão Brasil #145 | Dragão Brasil → Edição 145 | 0 | 25 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0153` | Dragão Brasil #153 | Dragão Brasil → Edição 153 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0154` | Dragão Brasil #154 | Dragão Brasil → Edição 154 | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0156` | Dragão Brasil #156 | Dragão Brasil → Edição 156 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0157` | Dragão Brasil #157 | Dragão Brasil → Edição 157 | 8 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0159` | Dragão Brasil #159 | Dragão Brasil → Edição 159 | 1 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0160` | Dragão Brasil #160 | Dragão Brasil → Edição 160 | 2 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0161` | Dragão Brasil #161 | Dragão Brasil → Edição 161 | 3 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0162` | Dragão Brasil #162 | Dragão Brasil → Edição 162 | 16 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0164` | Dragão Brasil #164 | Dragão Brasil → Edição 164 | 9 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0166` | Dragão Brasil #166 | Dragão Brasil → Edição 166 | 1 | 0 | 0 | 4 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0168` | Dragão Brasil #168 | Dragão Brasil → Edição 168 | 1 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0159` | Dragão Brasil #159 | Dragão Brasil → Edição 159 | 1 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0160` | Dragão Brasil #160 | Dragão Brasil → Edição 160 | 2 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0161` | Dragão Brasil #161 | Dragão Brasil → Edição 161 | 3 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0162` | Dragão Brasil #162 | Dragão Brasil → Edição 162 | 16 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0164` | Dragão Brasil #164 | Dragão Brasil → Edição 164 | 9 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0166` | Dragão Brasil #166 | Dragão Brasil → Edição 166 | 1 | 0 | 0 | 4 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0168` | Dragão Brasil #168 | Dragão Brasil → Edição 168 | 1 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0169` | Dragão Brasil #169 | Dragão Brasil → Edição 169 | 2 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0170` | Dragão Brasil #170 | Dragão Brasil → Edição 170 | 1 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0171` | Dragão Brasil #171 | Dragão Brasil → Edição 171 | 1 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0172` | Dragão Brasil #172 | Dragão Brasil → Edição 172 | 1 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0170` | Dragão Brasil #170 | Dragão Brasil → Edição 170 | 1 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0171` | Dragão Brasil #171 | Dragão Brasil → Edição 171 | 1 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0172` | Dragão Brasil #172 | Dragão Brasil → Edição 172 | 1 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0173` | Dragão Brasil #173 | Dragão Brasil → Edição 173 | 1 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0174` | Dragão Brasil #174 | Dragão Brasil → Edição 174 | 1 | 0 | 0 | 2 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0175` | Dragão Brasil #175 | Dragão Brasil → Edição 175 | 1 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0176` | Dragão Brasil #176 | Dragão Brasil → Edição 176 | 3 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0177` | Dragão Brasil #177 | Dragão Brasil → Edição 177 | 1 | 0 | 0 | 9 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0177` | Dragão Brasil #177 | Dragão Brasil → Edição 177 | 1 | 0 | 0 | 9 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0178` | Dragão Brasil #178 | Dragão Brasil → Edição 178 | 3 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0179` | Dragão Brasil #179 | Dragão Brasil → Edição 179 | 1 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0180` | Dragão Brasil #180 | Dragão Brasil → Edição 180 | 2 | 0 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0181` | Dragão Brasil #181 | Dragão Brasil → Edição 181 | 4 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0181` | Dragão Brasil #181 | Dragão Brasil → Edição 181 | 4 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0182` | Dragão Brasil #182 | Dragão Brasil → Edição 182 | 1 | 0 | 0 | 11 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0183` | Dragão Brasil #183 | Dragão Brasil → Edição 183 | 3 | 1 | 0 | 15 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0184` | Dragão Brasil #184 | Dragão Brasil → Edição 184 | 1 | 1 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -52,12 +52,12 @@
 | `DB-0187` | Dragão Brasil #187 | Dragão Brasil → Edição 187 | 1 | 0 | 0 | 17 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0188` | Dragão Brasil #188 | Dragão Brasil → Edição 188 | 1 | 0 | 0 | 9 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0189` | Dragão Brasil #189 | Dragão Brasil → Edição 189 | 6 | 0 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0190` | Dragão Brasil #190 | Dragão Brasil → Edição 190 | 3 | 0 | 0 | 2 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0190` | Dragão Brasil #190 | Dragão Brasil → Edição 190 | 3 | 0 | 0 | 2 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0191` | Dragão Brasil #191 | Dragão Brasil → Edição 191 | 1 | 0 | 0 | 16 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0192` | Dragão Brasil #192 | Dragão Brasil → Edição 192 | 3 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0193` | Dragão Brasil #193 | Dragão Brasil → Edição 193 | 11 | 0 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0194` | Dragão Brasil #194 | Dragão Brasil → Edição 194 | 3 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
-| `DB-0195` | Dragão Brasil #195 | Dragão Brasil → Edição 195 | 1 | 0 | 0 | 2 | 1 | 0 | `CONCLUIDA` | `PENDENTE` | `VALIDADO` |
+| `DB-0192` | Dragão Brasil #192 | Dragão Brasil → Edição 192 | 3 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0193` | Dragão Brasil #193 | Dragão Brasil → Edição 193 | 11 | 0 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0194` | Dragão Brasil #194 | Dragão Brasil → Edição 194 | 3 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0195` | Dragão Brasil #195 | Dragão Brasil → Edição 195 | 1 | 0 | 0 | 2 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0196` | Dragão Brasil #196 | Dragão Brasil → Edição 196 | 6 | 0 | 0 | 13 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0197` | Dragão Brasil #197 | Dragão Brasil → Edição 197 | 1 | 0 | 0 | 0 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `SEM_CONTEUDO_T20` |
 | `DB-0198` | Dragão Brasil #198 | Dragão Brasil → Edição 198 | 3 | 0 | 0 | 13 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -97,13 +97,13 @@
 | `DB-0232` | Dragão Brasil #232 | Dragão Brasil → Edição 232 | 15 | 13 | 0 | 3 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0233` | Dragão Brasil #233 | Dragão Brasil → Edição 233 | 4 | 93 | 1 | 3 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-A-LIBERTACAO-DE-VALKARIA` | A Libertação de Valkária | Tormenta 20 — Livros & Aventuras → A Libertação de Valkária | 8 | 0 | 0 | 27 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-AMEACAS-DE-ARTON` | Ameaças de Arton | Tormenta 20 — Livros & Aventuras → Ameaças de Arton | 42 | 17 | 0 | 49 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-AMEACAS-DE-ARTON` | Ameaças de Arton | Tormenta 20 — Livros & Aventuras → Ameaças de Arton | 42 | 17 | 7 | 49 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-ATLAS-DE-ARTON` | Atlas de Arton | Tormenta 20 — Livros & Aventuras → Atlas de Arton | 0 | 0 | 0 | 62 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-BESTIARIO-DE-ARTON` | Bestiário de Arton | Tormenta 20 — Livros & Aventuras → Bestiário de Arton | 35 | 0 | 0 | 22 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-BESTIARIO-DE-ARTON` | Bestiário de Arton | Tormenta 20 — Livros & Aventuras → Bestiário de Arton | 35 | 0 | 2 | 22 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-BESTIARIO-FOLCLORE` | Bestiário do Folclore Brasileiro | Cenários Compatíveis (T20 JdA) → Bestiário do Folclore Brasileiro | 3 | 0 | 0 | 17 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | 4 | 11 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-CORACAO-DE-RUBI` | Coração de Rubi | Tormenta 20 — Livros & Aventuras → Coração de Rubi | 10 | 11 | 0 | 16 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-DEUSES-DE-ARTON` | Deuses de Arton | Tormenta 20 — Livros & Aventuras → Deuses de Arton | 28 | 19 | 0 | 37 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-DEUSES-DE-ARTON` | Deuses de Arton | Tormenta 20 — Livros & Aventuras → Deuses de Arton | 28 | 21 | 29 | 37 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-DUELO-DE-DRAGOES` | Duelo de Dragões | Tormenta 20 — Livros & Aventuras → Duelo de Dragões | 24 | 0 | 0 | 64 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 1 | 0 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
@@ -111,13 +111,13 @@
 | `PUB-FIM-DOS-TEMPOS-2` | Fim dos Tempos — Arco 2 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 2 | 13 | 0 | 0 | 39 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-FULLGOR-DOS-DEUSES` | Fúlgor dos Deuses (Compilado) | Tormenta 20 — Livros & Aventuras → Fúlgor dos Deuses (Compilado) | 6 | 0 | 0 | 13 | 4 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GHANOR-LIVRO-DAS-BUSCAS` | A Lenda de Ghanor — O Livro das Buscas | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — O Livro das Buscas | 2 | 0 | 0 | 12 | 5 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-GHANOR-RPG` | A Lenda de Ghanor RPG | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor RPG | 0 | 45 | 0 | 40 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-GHANOR-RPG` | A Lenda de Ghanor RPG | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor RPG | 0 | 45 | 3 | 40 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | 27 | 16 | 0 | 1 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-GUERRA-ARTONIANA` | Guerra Artoniana | Tormenta 20 — Livros & Aventuras → Guerra Artoniana | 31 | 3 | 0 | 42 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-GUERRA-ARTONIANA` | Guerra Artoniana | Tormenta 20 — Livros & Aventuras → Guerra Artoniana | 31 | 3 | 1 | 42 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-GUIA-DE-DEUSES-MENORES` | Guia de Deuses Menores | Tormenta 20 — Livros & Aventuras → Guia de Deuses Menores | 0 | 0 | 0 | 8 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-GUIA-DE-NPCS` | Guia de NPCs | Tormenta 20 — Livros & Aventuras → Guia de NPCs | 24 | 4 | 0 | 8 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-HEROIS-DE-ARTON` | Heróis de Arton | Tormenta 20 — Livros & Aventuras → Heróis de Arton | 0 | 51 | 0 | 35 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | 4 | 47 | 154 | 49 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-GUIA-DE-NPCS` | Guia de NPCs | Tormenta 20 — Livros & Aventuras → Guia de NPCs | 24 | 4 | 1 | 8 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-HEROIS-DE-ARTON` | Heróis de Arton | Tormenta 20 — Livros & Aventuras → Heróis de Arton | 0 | 51 | 22 | 35 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | 4 | 47 | 198 | 49 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-SKYFALL-RPG` | Skyfall RPG | Cenários Compatíveis (T20 JdA) → Skyfall RPG | 0 | 12 | 0 | 5 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-SO-AVENTURAS-T20` | Só Aventuras T20 | Tormenta 20 — Livros & Aventuras → Só Aventuras T20 | 4 | 7 | 0 | 21 | 3 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` | Tormenta_20_JdA_Torre-dos-Pesadelos | Tormenta 20 — Livros & Aventuras → Tormenta_20_JdA_Torre-dos-Pesadelos | 2 | 2 | 0 | 1 | 1 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |

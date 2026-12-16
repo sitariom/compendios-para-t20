@@ -78,16 +78,21 @@ test('arma vinda de prosa continua sendo arma, não mercadoria', () => {
   assert.equal(doc.system.critico.multiplicador, 2);
 });
 
-test('catálogo mágico: Deuses de Arton rende 19 itens com nome, divindade e preço', { skip: !fs.existsSync(path.resolve(__dirname, '../catalogo/materiais/PUB-DEUSES-DE-ARTON')) }, () => {
+test('catálogo mágico: Deuses de Arton rende 20 itens com nome, divindade e preço', { skip: !fs.existsSync(path.resolve(__dirname, '../catalogo/materiais/PUB-DEUSES-DE-ARTON')) }, () => {
   const itens = itensDeCatalogoMagico('PUB-DEUSES-DE-ARTON');
-  assert.equal(itens.length, 19);
+  assert.equal(itens.length, 20);
   const coracao = itens.find((i) => i.nome === 'Coração Corrompido');
   assert.ok(coracao);
   assert.equal(coracao.divindade, 'Aharadak');
-  assert.equal(coracao.categoria, 'Acessório menor');
-  assert.equal(coracao.preco, 9000);
+  assert.equal(coracao.categoria, 'Acessório maior');
+  assert.equal(coracao.preco, 45000);
   assert.equal(coracao.pagina, 57);
   assert.match(coracao.descricao_verbatim, /pequeno baú de madeira/);
+  const coroa = itens.find((i) => i.nome === 'Coroa de Flores');
+  assert.ok(coroa);
+  assert.equal(coroa.divindade, 'Allihanna');
+  assert.equal(coroa.categoria, 'Acessório menor');
+  assert.equal(coroa.preco, 9000);
   // o nome nunca pode ser a prosa anterior (era "Lágrimas de luto do Lauss")
   for (const it of itens) assert.ok(it.nome.length <= 45 && !/\.$/.test(it.nome), `nome limpo: ${it.nome}`);
 });
@@ -96,4 +101,10 @@ test('categoria mágica vira tipo canônico, e arma sem dano não vira arma', ()
   assert.equal(tipoDeMercadoria('Acessório menor'), 'acessorio');
   assert.equal(tipoDeMercadoria('Acessório maior'), 'acessorio');
   assert.equal(tipoDeMercadoria('Arma específica menor'), 'equipamento');
+});
+
+test('catálogo mágico rejeita sentença editorial e ruído de DB-0226', () => {
+  const { nomeDeItemValido } = require('./varrer-itens');
+  assert.equal(nomeDeItemValido('também para a sua mesa de jogo!'), false);
+  assert.equal(nomeDeItemValido('Coração Corrompido'), true);
 });

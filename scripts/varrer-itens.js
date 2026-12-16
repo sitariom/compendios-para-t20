@@ -102,12 +102,13 @@ function achatarLinhas(linhas) {
 // é curta e terminaria virando item ("Mas Vectora tem um submundo — literalmente. ... Catalisador").
 // Nome de item é substantivo próprio: não começa com conectivo nem estoura seis palavras.
 const CONECTIVOS_INICIAIS =
-  /^(Mas|E|Ou|Além|Porém|Também|Então|Assim|Quando|Se|Como|Este|Esta|Estes|Estas|Esse|Essa|Esses|Essas|Todo|Toda|Todos|Todas|Não|Para|Com|Sem|Depois|Antes|Cada|Outro|Outra|Nem|Ainda)/;
+  /^(Mas|E|Ou|Além|Porém|Também|Então|Assim|Quando|Se|Como|Este|Esta|Estes|Estas|Esse|Essa|Esses|Essas|Todo|Toda|Todos|Todas|Não|Para|Com|Sem|Depois|Antes|Cada|Outro|Outra|Nem|Ainda) /i;
 
 function nomeDeItemValido(nome) {
   const limpo = String(nome || '').trim();
   if (limpo.length < 2 || limpo.length > 60) return false;
-  if (/\d/.test(limpo)) return false;
+  if (!/^[A-ZÁÉÍÓÚÂÊÔÃÕÇ]/.test(limpo)) return false;
+  if (/\d|[!?:;]/.test(limpo)) return false;
   if (limpo.split(/\s+/).length > 6) return false;
   if (CONECTIVOS_INICIAIS.test(limpo)) return false;
   return true;

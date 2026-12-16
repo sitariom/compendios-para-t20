@@ -21,7 +21,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
-const { isCanonicalSpell, findSpell } = require('./spell-library');
+const { isCanonicalSpell, findSpell, findSupplementSpell } = require('./spell-library');
 const { validateAtaqueRoll } = require('./reparar-ataque-rolls');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -143,6 +143,7 @@ async function validateActorPack(pack, extraction) {
     if (doc.type !== 'npc') continue;
     atores++;
     checkBiography(pack.materialId, doc, extraction, { mode, packDir: pack.dir });
+    checkActorToken(pack.materialId, packName, doc, { allowMystery: legado });
   }
   return { atores, sinal: legado ? 'divida' : 'gate' };
 }
@@ -187,6 +188,21 @@ function checkItemAtaqueRolls(material, packName, item) {
     const err = validateAtaqueRoll(roll);
     if (err) {
       fail(material, `${packName} → ${item.name}`, `${err} (quebra ItemT20.getAttackToHit no Foundry)`);
+    }
+  }
+}
+
+function checkActorToken(material, packName, actor, { allowMystery = false } = {}) {
+  const tok = String(actor.prototypeToken?.texture?.src || '');
+  const isLynel = /\blynel\b/i.test(actor.name || '');
+  ok();
+  if (tok.includes('lynel.png') && !isLynel) {
+    fail(material, `${packName} → ${actor.name}`, `token reutiliza fallback "lynel.png" em criatura não-Lynel`);
+  }
+  if (!allowMystery) {
+    ok();
+    if (!tok || tok.includes('mystery-man') || !tok.endsWith('.png')) {
+      fail(material, `${packName} → ${actor.name}`, `token não é PNG 2MTT válido: "${tok}"`);
     }
   }
 }
@@ -251,8 +267,9 @@ function checkItemClassification(material, packName, item) {
       fail(material, `${packName} → ${item.name}`, `magia.resistencia.txt não pode citar a CD (${res.txt}) — a CD pertence ao ator (attributes.cd)`);
     }
     const canonicaMagia = findSpell(item.name);
+    const suplementoMagia = !canonicaMagia ? findSupplementSpell(item.name) : null;
     ok();
-    if (/CD\s*\d/i.test(desc) && !(canonicaMagia && /CD\s*\d/i.test(canonicaMagia.description || ''))) {
+    if (/CD\s*\d/i.test(desc) && !((canonicaMagia && /CD\s*\d/i.test(canonicaMagia.description || '')) || (suplementoMagia && /CD\s*\d/i.test(suplementoMagia.description || '')))) {
       fail(material, `${packName} → ${item.name}`, 'magia.system.description.value não pode citar a CD — o valor exibido na ficha é o atributo do ator');
     }
     if (canonicaMagia) {
@@ -264,6 +281,26 @@ function checkItemClassification(material, packName, item) {
           `${packName} → ${item.name}`,
           `magia.resistencia.txt divergente do sistema: esperado ${JSON.stringify(canonico)}, recebido ${JSON.stringify(res.txt || '')}`
         );
+      }
+      if (Array.isArray(canonicaMagia.effects) && canonicaMagia.effects.length > 0) {
+        ok();
+        if (!Array.isArray(item.effects) || item.effects.length === 0) {
+          fail(material, `${packName} → ${item.name}`, 'magia canônica sem ActiveEffects (effects: [])');
+        }
+      }
+    }
+  }
+
+  if (['poder', 'magia', 'arma', 'armadura', 'escudo', 'equipamento', 'consumivel', 'tesouro', 'classe', 'race'].includes(item.type)) {
+    const rawDesc = String(item.system?.description?.value || '');
+    ok();
+    if (/Grunk Ferroforja/i.test(rawDesc)) {
+      fail(material, `${packName} → ${item.name}`, 'descrição de item contém fala inventada de Grunk Ferroforja');
+    }
+    if (!material.startsWith('LEGADO-') && !/^legado-/i.test(packName)) {
+      ok();
+      if (/\.\.\.\s*(<\/p>|\s*$)/.test(rawDesc)) {
+        fail(material, `${packName} → ${item.name}`, 'descrição truncada terminando em "..."');
       }
     }
   }
@@ -614,6 +651,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
       checkItemClassification(materialId, packName, doc);
       if (doc.type === 'npc') {
         checkBiography(materialId, doc, extraction, { packDir: path.join(pubDir, packName) });
+        checkActorToken(materialId, packName, doc, { allowMystery: false });
         if (extraction) {
           checkStatblockFidelity(materialId, doc, extraction);
           checkCastingDc(materialId, doc);
