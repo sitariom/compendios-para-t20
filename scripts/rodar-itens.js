@@ -51,7 +51,11 @@ function paginasDoMaterial(materialId) {
  */
 function paginasCandidatas(paginas = []) {
   return paginas
-    .filter((pg) => /pre[çc]o/i.test(pg.texto) && /(dano|prote[çc][ãa]o|defesa)/i.test(pg.texto))
+    .filter(
+      (pg) =>
+        /pre[çc]o/i.test(pg.texto) &&
+        (/(dano|prote[çc][ãa]o|defesa)/i.test(pg.texto) || (/\bitem\b/i.test(pg.texto) && /espa[çc]os?/i.test(pg.texto)))
+    )
     .map((pg) => pg.pagina);
 }
 

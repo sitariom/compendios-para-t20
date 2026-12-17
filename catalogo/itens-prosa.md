@@ -1,6 +1,6 @@
 # Itens em prosa de loja — extração com prova
 
-Materiais com item: **15** · itens: **254**
+Materiais com item: **13** · itens: **250**
 
 ## `DB-0121` — 1 item(ns) em 62 página(s)
 
@@ -143,20 +143,12 @@ Materiais com item: **15** · itens: **254**
 | Cerimônia religiosa | Serviços | T$ 20 | — | 52 |
 | Sacramento | Serviços | T$ 50 | — | 52 |
 
-## `PUB-DUELO-DE-DRAGOES` — 1 item(ns) em 581 página(s)
-
-| item | categoria | preço | espaços | p. |
-| --- | --- | ---: | ---: | ---: |
-| Saragi | acessório de | T$ 60.000. | — | 391 |
-
-## `PUB-GUERRA-ARTONIANA` — 5 item(ns) em 401 página(s)
+## `PUB-GUERRA-ARTONIANA` — 3 item(ns) em 401 página(s)
 
 | item | categoria | preço | espaços | p. |
 | --- | --- | ---: | ---: | ---: |
 | Prosciutto Del Mare | Veículo Enorme | T$ 12.000. | — | 139 |
 | Navio Que Nós Compramos Barato | Veículo Grande | T$ 1.500. | — | 139 |
-| Interlúdio | artefato por | T$ 100.000 | — | 140 |
-| ventre de suas mães!” | item de até | T$ 22.000 | — | 207 |
 | Caronte | Veículo Enorme | T$ 25.000. | — | 139 |
 
 ## `PUB-GUIA-DE-NPCS` — 8 item(ns) em 83 página(s)
@@ -166,7 +158,7 @@ Materiais com item: **15** · itens: **254**
 | Punhal Escarlate | Arma específica média | T$ 41.000. | — | 28 |
 | Braceletes das Escamas | Acessório médio | T$ 21.000. | — | 28 |
 | Face Dracônica | Acessório médio | T$ 25.000. | — | 28 |
-| . tesouro Nenhum | Arma mágica específica maior | T$ 120.000. | — | 31 |
+| Presuntador | Arma mágica específica maior | T$ 120.000. | — | 31 |
 | Armadura de Khalmyr | Armadura específica média | T$ 42.000. | — | 43 |
 | Avir | Arma específica maior | T$ 96.000. | — | 57 |
 | Báculo da Fé | Arma mágica específica maior | T$ 45.000. | — | 71 |
@@ -324,10 +316,4 @@ Materiais com item: **15** · itens: **254**
 | Pó de Estrela Cadente | Catalisador | T$ 1.200 | — | 28 |
 | Maldição Física Engarrafada | Equipamento de aventura | T$ 360 | 0.5 | 33 |
 | Maldição Mental Engarrafada | Equipamento de aventura | T$ 360 | 0.5 | 33 |
-
-## `RT20-020` — 1 item(ns) em 34 página(s)
-
-| item | categoria | preço | espaços | p. |
-| --- | --- | ---: | ---: | ---: |
-| Saragi | acessório de | T$ 60.000. | — | 2 |
 

@@ -55,11 +55,22 @@ test('ator nasce sem pasta e com a página de origem', () => {
   assert.equal(actorDoc.flags.compendios.pagina_origem, 42);
 });
 
-test('sem arte específica: placeholder + dívida declarada', () => {
+test('sem arte específica: usa token 2MTT PNG válido + ícone verificado + arte_pendente declarada', () => {
   const { actorDoc } = atorDoBloco(bloco, ficha, material);
-  assert.equal(actorDoc.img, 'icons/svg/mystery-man.svg');
-  assert.equal(actorDoc.prototypeToken.texture.src, 'icons/svg/mystery-man.svg');
+  assert.ok(!String(actorDoc.img).includes('mystery-man'));
+  assert.ok(String(actorDoc.prototypeToken.texture.src).endsWith('.png'));
+  assert.ok(!String(actorDoc.prototypeToken.texture.src).includes('mystery-man'));
+  assert.ok(!String(actorDoc.prototypeToken.texture.src).includes('lynel.png'));
   assert.ok(actorDoc.flags.compendios.arte_pendente, 'deve declarar arte_pendente');
+});
+
+test('biografia canônica duas vozes inclui citações e Fonte com página', () => {
+  const { actorDoc } = atorDoBloco(bloco, { ...ficha, texto: 'Criatura predadora das cavernas profundas.' }, material);
+  const bio = actorDoc.system.detalhes.biography.value;
+  assert.match(bio, /border-left:5px solid #800000/);
+  assert.match(bio, /border-left:5px solid #006400/);
+  assert.match(bio, /Grunk Ferroforja, Goblin Escriba/);
+  assert.match(bio, /Fonte: Livro de Teste, p\. 42\./);
 });
 
 test('habilidade impressa é preservada, não virou efeito inventado', () => {

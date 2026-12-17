@@ -1,21 +1,27 @@
 {
-  "gerado_em": "2026-12-12T02:39:04.999Z",
-  "aplicado": false,
+  "gerado_em": "2026-12-17T05:02:05.751Z",
+  "aplicado": true,
   "totais": {
     "materiais": 1,
-    "paginas": 0,
-    "extraidos": 0,
+    "paginas": 6,
+    "extraidos": 7,
     "novos": 0,
     "gravados": 0
   },
   "materiais": [
     {
-      "material_id": "DB-0224",
-      "paginas": [],
-      "extraidos": 0,
+      "material_id": "PUB-SO-AVENTURAS-T20",
+      "paginas": [
+        35,
+        46,
+        110,
+        112,
+        142,
+        147
+      ],
+      "extraidos": 7,
       "novos": 0,
-      "gravados": 0,
-      "nota": "sem página candidata"
+      "gravados": 0
     }
   ]
 }

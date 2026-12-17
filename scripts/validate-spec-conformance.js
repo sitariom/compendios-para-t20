@@ -337,16 +337,24 @@ const vozesAutorais = (() => {
   return map;
 })();
 
+function decodeHtml(s) {
+  return String(s || '')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'");
+}
+
 function blocosDeBiografia(bio) {
   return [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
     // Estrutura canônica: "texto"<br /><span>— Autor</span>
     const partes = m[1].split(/<br\s*\/?>/i);
-    const corpo = (partes[0] || '')
-      .replace(/<[^>]+>/g, ' ')
+    const corpo = decodeHtml((partes[0] || '').replace(/<[^>]+>/g, ' '))
       .replace(/^["“”\s]+|["“”\s]+$/g, '')
       .replace(/\s+/g, ' ')
       .trim();
-    const autor = String(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
+    const autor = decodeHtml(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
     return { corpo, autor };
   });
 }

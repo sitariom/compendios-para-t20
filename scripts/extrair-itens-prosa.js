@@ -112,7 +112,8 @@ function itensDeFichaEmLinha(materialId) {
  */
 const CATEGORIA_MAGICA = '(?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)';
 const RE_CAUDA_MAGICA =
-  /((?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)[a-zà-ú ]{0,25}?)[,;]?\s*(?:pre[çc]o\s*)?T\$\s*([\d.,]+)\s*\.?/i;
+  /((?:Acess[óo]rio|Arma|Armadura|Escudo|Item|Po[çc][ãa]o|Pergaminho|Anel|Bast[ãa]o|Cajado|Instrumento|Vestu[áa]rio|Artefato|Maravilhoso)(?:\s+(?:m[áa]gic[oa]|espec[íi]fic[oa]|menor|m[ée]di[oa]|maior|superior|mundan[oa]|[a-zà-ú]+)){0,4}?)(?:[,;]\s*(?:pre[çc]o\s*:?\s*)?|\s+pre[çc]o\s*:?\s*)T\$\s*([\d.,]+)\s*\.?/i;
+const RE_CAUDA_RUIDO = /\b(?:de\s+at[ée]|at[ée]|por|custa|valor)\s*$/i;
 const RE_DIVINDADE = /^[A-ZÀ-Ú][a-zà-ú-]{2,18}(?:\s+[a-zà-ú-]{2,12})?$/;
 
 function nomeDoCatalogoMagico(buffer) {
@@ -262,7 +263,7 @@ function itensDaTabela(linhas, pagina) {
         if (pendentes.length) categoria = pendentes[pendentes.length - 1];
         const espacos = RE_ESPACOS_CELULA.exec(linhas[j + 1] || '');
         pendentes = [];
-        if (!nome || !espacos) continue;
+        if (!nome || !espacos || !nomeDeItemValido(nome)) continue;
         // `—` na coluna de Espaços é zero IMPRESSO (item que não ocupa espaço), não célula
         // ausente: entra como 0 e a prova guarda o travessão como a fonte o imprimiu.
         const celulaEspacos = /^[—–-]$/.test(espacos[0]) ? '0' : espacos[0];
@@ -334,7 +335,7 @@ function itensDeCatalogoMagico(materialId) {
       }
       const antes = linha.slice(0, m.index).trim();
       if (antes) buffer.push(antes);
-      if (/\bde\s+at[ée]\s*$/i.test(m[1])) {
+      if (RE_CAUDA_RUIDO.test(m[1])) {
         buffer.push(m[0]);
         continue;
       }
@@ -495,14 +496,14 @@ function itensDeDestaque(materialId) {
       .split(/\r?\n/)
       .map((l) => l.trim())
       .filter(Boolean);
-    const indices = destaques
-      .map((d) => {
-        const alvo = semAcento(d.texto);
-        const idx = linhas.findIndex((l) => semAcento(l) === alvo);
-        return idx >= 0 ? { ...d, idx } : null;
-      })
-      .filter(Boolean)
-      .sort((a, b) => a.idx - b.idx);
+    const indices = [];
+    for (const d of destaques) {
+      const alvo = semAcento(d.texto);
+      for (let k = 0; k < linhas.length; k++) {
+        if (semAcento(linhas[k]) === alvo) indices.push({ ...d, idx: k });
+      }
+    }
+    indices.sort((a, b) => a.idx - b.idx);
     for (let i = 0; i < indices.length; i++) {
       const marca = indices[i];
       const fim = i + 1 < indices.length ? indices[i + 1].idx : linhas.length;
@@ -516,11 +517,11 @@ function itensDeDestaque(materialId) {
       // Intuição +19.`) é destaque tipográfico, mas nunca nome.
       const destaque = marca.texto.replace(/\s+/g, ' ').trim();
       const nome = (destaque.match(/^([^.]{3,60})\.\s/) || [null, destaque])[1].replace(/\.$/, '').trim();
-      if (nome.length < 3 || nome.length > 60 || /\d/.test(nome) || /\.$/.test(nome)) continue;
+      if (!nomeDeItemValido(nome) || /(?:tesouro|equipamento|per[íi]cias|iniciativa|pontos de|deslocamento)/i.test(nome)) continue;
       // Duas fichas possíveis: item mágico (`Acessório menor; preço T$ 3.000.`) e veículo
       // (`Veículo Enorme, ... preço: T$ 12.000.`). O preço é o mesmo dado; muda a forma.
       const ficha = RE_CAUDA_MAGICA.exec(corpo) || RE_CAUDA_VEICULO.exec(corpo);
-      if (!ficha) continue;
+      if (!ficha || RE_CAUDA_RUIDO.test(ficha[1])) continue;
       const descricao = corpo.slice(0, ficha.index).trim();
       if (descricao.replace(/[^A-Za-zÀ-ÿ0-9]/g, '').length < 10) continue;
       itens.push({
