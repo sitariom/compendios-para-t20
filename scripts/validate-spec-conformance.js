@@ -81,7 +81,7 @@ function materialIdFromPackName(packPath) {
   const rt = base.match(/^rt20-(\d{2,3})-/i);
   if (rt) return `RT20-${rt[1].padStart(3, '0')}`;
   if (/^pub-/i.test(base)) {
-    const slug = base.replace(/-(ameacas|itens|poderes|magias|diarios|tabelas|macros)$/i, '').toLowerCase();
+    const slug = base.replace(/-(ameacas|itens|poderes|magias|diarios|tabelas|macros|classes|racas)$/i, '').toLowerCase();
     const PUB_ALIASES = {
       'pub-ameacas-art': 'PUB-AMEACAS-DE-ARTON',
       'pub-best-art': 'PUB-BESTIARIO-DE-ARTON',

@@ -25,6 +25,7 @@ const { buildSpecialPower, generateId, saveToSourcePacks } = require('./create-e
 const { resolveTargetPack } = require('./catalogo-init');
 const { registrarPack, rt20Info } = require('./lib/packs');
 const { isCanonicalSpell } = require('./spell-library');
+const { extrairPoderesTipograficos } = require('./lib/poderes-tipografia');
 
 const VALID_POWER_TYPES = new Set(['ability', 'classe', 'concedido', 'geral', 'origem', 'racial', 'distincao', 'complicacao']);
 
@@ -36,7 +37,8 @@ const MATERIAIS_PADRAO = [
   'PUB-LIVRO-BASICO',
   'PUB-HEROIS-DE-ARTON',
   'PUB-DEUSES-DE-ARTON',
-  'PUB-GHANOR-RPG'
+  'PUB-GHANOR-RPG',
+  'PUB-SKYFALL-RPG'
 ];
 
 const RE_WATERMARK = /Felipe\s+Sim[õo]es\s+de\s+Almeida(?:\s+\S+@\S+)?/gi;
@@ -258,7 +260,7 @@ function documentoPoder(poder, material) {
   const doc = buildSpecialPower({
     name: poder.nome,
     tipo,
-    subtipo: '',
+    subtipo: poder.subtipo || '',
     description: desc,
     ativacao: { execucao: poder.execucao || 'passive', custo: 0 },
     flavorPhrase: '',
@@ -306,7 +308,16 @@ function destinoDoPackPoder(material, mod) {
 
 async function processarMaterial(material, aplicar) {
   const paginas = lerExtracao(material.id) || [];
-  const extraidos = extrairPoderesDasPaginas(paginas);
+  const bullets = extrairPoderesDasPaginas(paginas);
+  const tipograficos = extrairPoderesTipograficos(material.id);
+  const vistosNomes = new Set();
+  const extraidos = [];
+  for (const p of [...bullets, ...tipograficos]) {
+    const k = norm(p.nome);
+    if (!k || vistosNomes.has(k)) continue;
+    vistosNomes.add(k);
+    extraidos.push(p);
+  }
   const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
   const destino = destinoDoPackPoder(material, mod);
   const abs = path.join(ROOT, destino.packPath);

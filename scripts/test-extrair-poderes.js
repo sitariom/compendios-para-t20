@@ -2,6 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 
 const { extrairPoderesDasPaginas, normalizarVersalete, documentoPoder } = require('./extrair-poderes');
+const { extrairPoderesTipograficos } = require('./lib/poderes-tipografia');
 
 test('normaliza versalete de nomes de poderes e preserva preposições em minúscula', () => {
   assert.equal(normalizarVersalete('FalCão'), 'Falcão');
@@ -51,4 +52,18 @@ test('documentoPoder garante chatFlavor vazio e fonte/página na descrição', (
   assert.equal(doc.system.tipo, 'classe');
   assert.equal(doc.system.chatFlavor, '');
   assert.match(doc.system.description.value, /A Lenda de Ghanor RPG.*p\. 27/);
+});
+
+test('extrai poderes gerais, origens, distinções e complicações sem bullet via tipografia', () => {
+  const lb = extrairPoderesTipograficos('PUB-LIVRO-BASICO');
+  assert.ok(lb.some((p) => p.nome === 'Combate Defensivo' && p.tipo === 'geral'));
+  assert.ok(lb.some((p) => p.nome === 'Origem: Acólito' && p.tipo === 'origem'));
+
+  const ha = extrairPoderesTipograficos('PUB-HEROIS-DE-ARTON');
+  assert.ok(!ha.some((p) => p.nome === 'Origem: E'));
+  assert.ok(ha.some((p) => p.nome === 'Amaldiçoado' && p.tipo === 'complicacao'));
+
+  const gha = extrairPoderesTipograficos('PUB-GHANOR-RPG');
+  assert.ok(!gha.some((p) => /Escolhendosua/i.test(p.nome)));
+  assert.ok(gha.some((p) => p.nome === 'Ataque Pesado' && p.tipo === 'geral'));
 });

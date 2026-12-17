@@ -5,6 +5,7 @@ const path = require('path');
 const zlib = require('zlib');
 
 const { extrairMagias } = require('./lib/spell-parser');
+const { carregarTipografiaGhanor, extrairMagiasGhanorTipografia, limparTituloGhanor } = require('./lib/ghanor-spells');
 const { findSpell, resolveSpellKey } = require('./spell-library');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -115,4 +116,13 @@ test('extrai magias inéditas de suplementos e tolera OCR em Dura ção / 4+ lin
     assert.equal(res.rejeitadas.length, 0, `${id} rejeições`);
     assert.equal(res.magias.length, esperado, `${id} total`);
   }
+});
+
+test('PUB-GHANOR-RPG extrai todas as 190 magias em 3 colunas via tipografia sem rejeições', () => {
+  assert.equal(limparTituloGhanor('Banquetedos Heróis'), 'Banquete dos Heróis');
+  assert.equal(limparTituloGhanor('anulara luz'), 'Anular a Luz');
+  const tip = carregarTipografiaGhanor('PUB-GHANOR-RPG');
+  const res = extrairMagiasGhanorTipografia(tip);
+  assert.equal(res.rejeitadas.length, 0);
+  assert.equal(res.magias.length, 190);
 });

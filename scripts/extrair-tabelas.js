@@ -51,10 +51,8 @@ function lerExtracao(materialId) {
 // `1) texto`, `1. texto` e `1 – texto`. A faixa `1-2` fica de fora (sem espaço após o traço),
 // porque é intervalo de resultado, não entrada — aceitá-la exigiria inventar o texto.
 const RE_ENTRADA = /^(\d{1,2})\s*(?:[).]\s*|[–-]\s+)(\S.*)$/;
-// Entrada em FAIXA com texto impresso: `7-8) Calmaria` (DB #207 p. 71). Aqui nada é inventado — a
-// faixa e o texto estão na fonte; é a linha que cobre dois resultados de uma vez. Antes, a tabela
-// parecia ter 6 entradas para um `1d8` e era recusada pela regra `N = face`.
-const RE_ENTRADA_FAIXA = /^(\d{1,2})\s*[–—-]\s*(\d{1,2})\s*[).]\s*(\S.*)$/;
+// Entrada em FAIXA com texto impresso: `7-8) Calmaria`, `1 a 4) Cadáver`, `1 ou 2 – Kobolds`.
+const RE_ENTRADA_FAIXA = /^(\d{1,2})\s*(?:[–—-]|\s+(?:a|ou)\s+)\s*(\d{1,2})\s*(?:[).]\s*|[–—-]\s+)(\S.*)$/i;
 
 /** Marcador de entrada em uma linha: número simples ou faixa com texto. */
 function entradaDaLinha(linha) {

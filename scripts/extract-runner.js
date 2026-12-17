@@ -19,6 +19,7 @@ const { ClassicLevel } = require('classic-level');
 const { buildSpellItem, buildActiveEffect } = require('./create-entry');
 const { resolveTargetPack } = require('./catalogo-init');
 const { extrairMagias } = require('./lib/spell-parser');
+const { carregarTipografiaGhanor, extrairMagiasGhanorTipografia } = require('./lib/ghanor-spells');
 const { findSpell, findSupplementSpell } = require('./spell-library');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -172,17 +173,46 @@ function construirEfeitosSuplemento(m, descHtml) {
   return efeitos;
 }
 
-async function processar(material, opcoes) {
-  const ext = lerExtracao(material.id);
-  if (!ext) {
-    console.log(`⚠️  ${material.id}: sem extração.`);
-    return { criados: 0 };
+async function lerIdsExistentes(packPathAbs) {
+  const mapa = new Map();
+  if (!fs.existsSync(path.join(packPathAbs, 'CURRENT'))) return mapa;
+  const db = new ClassicLevel(packPathAbs, { keyEncoding: 'utf8', valueEncoding: 'json' });
+  await db.open();
+  try {
+    for await (const [k, v] of db.iterator({ gte: '!items!', lte: '!items!\uffff' })) {
+      if (String(k).slice(7).includes('.')) continue;
+      if (v && v.name && v._id) mapa.set(v.name.toLowerCase().trim(), v._id);
+    }
+  } finally {
+    await db.close();
   }
-  const { magias, rejeitadas } = extrairMagias(ext.paginas, { aceitarSuplemento: Boolean(opcoes.suplementos) });
+  return mapa;
+}
+
+async function processar(material, opcoes) {
+  let magias = [];
+  let rejeitadas = [];
+  if (material.id === 'PUB-GHANOR-RPG') {
+    const tip = carregarTipografiaGhanor(material.id);
+    if (!tip) {
+      console.log(`⚠️  ${material.id}: sem tipografia.json.gz.`);
+      return { criados: 0 };
+    }
+    ({ magias, rejeitadas } = extrairMagiasGhanorTipografia(tip));
+  } else {
+    const ext = lerExtracao(material.id);
+    if (!ext) {
+      console.log(`⚠️  ${material.id}: sem extração.`);
+      return { criados: 0 };
+    }
+    ({ magias, rejeitadas } = extrairMagias(ext.paginas, { aceitarSuplemento: Boolean(opcoes.suplementos) }));
+  }
   console.log(`📘 ${material.id} — ${magias.length} magia(s) válida(s), ${rejeitadas.length} rejeitada(s).`);
 
+  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
   const packName = resolveTargetPack(material.id, 'Item', 'magia');
-  const packPath = `${caminhoDoPack(material)}/${packName}`;
+  const existingPack = (mod.packs || []).find((p) => p.name === packName);
+  const packPath = existingPack ? existingPack.path : `${caminhoDoPack(material)}/${packName}`;
 
   if (!opcoes.apply) {
     console.log(`   [dry-run] gravaria ${magias.length} magia(s) em ${packPath}`);
@@ -210,6 +240,7 @@ async function processar(material, opcoes) {
     return { criados: 0, magias, rejeitadas };
   }
 
+  const idsExistentes = await lerIdsExistentes(path.join(ROOT, packPath));
   const docs = magias.map((m) => {
     const canon = findSpell(m.nome) || (opcoes.suplementos ? findSupplementSpell(m.nome) : null);
     const descHtml = descreverMagia(m, material);
@@ -228,7 +259,9 @@ async function processar(material, opcoes) {
     const effects = (Array.isArray(canon?.effects) && canon.effects.length > 0)
       ? canon.effects
       : (m.suplemento ? construirEfeitosSuplemento(m, descHtml) : null);
+    const idPreservado = idsExistentes.get(m.nome.toLowerCase().trim()) || null;
     return buildSpellItem({
+      id: idPreservado,
       name: m.nome,
       img: canon?.img || undefined,
       circulo: m.circulo,
@@ -253,7 +286,6 @@ async function processar(material, opcoes) {
 
   await gravarItens(path.join(ROOT, packPath), docs);
 
-  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
   const raiz = material.serie || 'Tormenta 20 — Livros & Aventuras';
   const mudou = registrarPack(
     mod,

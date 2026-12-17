@@ -1860,6 +1860,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ameacas-art-racas",
+      "label": "Raças (PUB-AMEACAS-DE-ARTON)",
+      "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ameacas-art-tabelas",
       "label": "Tabelas (PUB-AMEACAS-DE-ARTON)",
       "path": "packs/livros/pub-ameacas-de-arton/pub-ameacas-art-tabelas",
@@ -1972,6 +1979,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-deuses-art-classes",
+      "label": "Classes (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-deuses-art-diarios",
       "label": "Diários (PUB-DEUSES-DE-ARTON)",
       "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-diarios",
@@ -1996,6 +2010,13 @@
       "name": "pub-deuses-art-poderes",
       "label": "Poderes (PUB-DEUSES-DE-ARTON)",
       "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-racas",
+      "label": "Raças (PUB-DEUSES-DE-ARTON)",
+      "path": "packs/livros/pub-deuses-de-arton/pub-deuses-art-racas",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -2210,6 +2231,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-ghanor-rpg-classes",
+      "label": "Classes (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-ghanor-rpg-diarios",
       "label": "Diários (PUB-GHANOR-RPG)",
       "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-diarios",
@@ -2234,6 +2262,13 @@
       "name": "pub-ghanor-rpg-poderes",
       "label": "Poderes (PUB-GHANOR-RPG)",
       "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ghanor-rpg-racas",
+      "label": "Raças (PUB-GHANOR-RPG)",
+      "path": "packs/livros/pub-ghanor-rpg/pub-ghanor-rpg-racas",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -2322,6 +2357,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-herois-art-classes",
+      "label": "Classes (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-herois-art-diarios",
       "label": "Diários (PUB-HEROIS-DE-ARTON)",
       "path": "packs/livros/pub-herois-de-arton/pub-herois-art-diarios",
@@ -2346,6 +2388,13 @@
       "name": "pub-herois-art-poderes",
       "label": "Poderes (PUB-HEROIS-DE-ARTON)",
       "path": "packs/livros/pub-herois-de-arton/pub-herois-art-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-racas",
+      "label": "Raças (PUB-HEROIS-DE-ARTON)",
+      "path": "packs/livros/pub-herois-de-arton/pub-herois-art-racas",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -2392,6 +2441,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-livro-base-classes",
+      "label": "Classes (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-livro-base-diarios",
       "label": "Diários (PUB-LIVRO-BASICO)",
       "path": "packs/livros/pub-livro-basico/pub-livro-base-diarios",
@@ -2420,6 +2476,13 @@
       "system": "tormenta20"
     },
     {
+      "name": "pub-livro-base-racas",
+      "label": "Raças (PUB-LIVRO-BASICO)",
+      "path": "packs/livros/pub-livro-basico/pub-livro-base-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
       "name": "pub-skyfall-armas",
       "label": "Armas (PUB-SKYFALL-RPG)",
       "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-armas",
@@ -2431,6 +2494,20 @@
       "label": "Diários (PUB-SKYFALL-RPG)",
       "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-diarios",
       "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-skyfall-poderes",
+      "label": "Poderes (PUB-SKYFALL-RPG)",
+      "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-skyfall-racas",
+      "label": "Raças (PUB-SKYFALL-RPG)",
+      "path": "packs/livros/pub-skyfall-rpg/pub-skyfall-racas",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -4862,7 +4939,8 @@
             "pub-ameacas-art-diarios",
             "pub-ameacas-art-equipamentos",
             "pub-ameacas-art-magias",
-            "pub-ameacas-art-tabelas"
+            "pub-ameacas-art-tabelas",
+            "pub-ameacas-art-racas"
           ]
         },
         {
@@ -4912,7 +4990,9 @@
             "pub-deuses-art-equipamentos",
             "pub-deuses-art-magias",
             "pub-deuses-art-tabelas",
-            "pub-deuses-art-poderes"
+            "pub-deuses-art-poderes",
+            "pub-deuses-art-racas",
+            "pub-deuses-art-classes"
           ]
         },
         {
@@ -4996,7 +5076,9 @@
             "pub-herois-art-equipamentos",
             "pub-herois-art-magias",
             "pub-herois-art-tabelas",
-            "pub-herois-art-poderes"
+            "pub-herois-art-poderes",
+            "pub-herois-art-racas",
+            "pub-herois-art-classes"
           ]
         },
         {
@@ -5018,7 +5100,9 @@
             "pub-livro-base-armas",
             "pub-livro-base-equipamentos",
             "pub-livro-base-ameacas",
-            "pub-livro-base-poderes"
+            "pub-livro-base-poderes",
+            "pub-livro-base-racas",
+            "pub-livro-base-classes"
           ]
         },
         {
@@ -5088,7 +5172,9 @@
             "pub-ghanor-rpg-tabelas",
             "pub-ghanor-rpg-ameacas",
             "pub-ghanor-rpg-equipamentos",
-            "pub-ghanor-rpg-poderes"
+            "pub-ghanor-rpg-poderes",
+            "pub-ghanor-rpg-racas",
+            "pub-ghanor-rpg-classes"
           ]
         },
         {
@@ -5104,7 +5190,9 @@
           "sorting": "m",
           "packs": [
             "pub-skyfall-diarios",
-            "pub-skyfall-armas"
+            "pub-skyfall-armas",
+            "pub-skyfall-poderes",
+            "pub-skyfall-racas"
           ]
         }
       ]

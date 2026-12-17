@@ -406,4 +406,4 @@ function extrairMagias(paginas, opcoes = {}) {
   return { magias, rejeitadas };
 }
 
-module.exports = { extrairMagias, extrairAprimoramentos, normalizarNome, indiceCanonico, mapExecucao, mapAlcance, mapDuracao, lerCampos, limparDescricao };
+module.exports = { extrairMagias, extrairAprimoramentos, normalizarNome, indiceCanonico, mapExecucao, mapAlcance, mapDuracao, lerCampos, limparDescricao, ESCOLAS, normalizarTituloSuplemento, normalizaTexto };
