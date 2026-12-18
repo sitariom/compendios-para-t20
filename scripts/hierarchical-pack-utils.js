@@ -13,6 +13,7 @@ const {
   buildHazardActor,
   buildActiveEffect
 } = require('./create-entry');
+const { repairBrokenIconPath } = require('./icon-resolver');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -102,20 +103,37 @@ async function saveHazardToPack(db, hz) {
 }
 
 async function saveItemToPack(db, def) {
-  const rawEffects = def.rawEffects || [];
+  let rawEffects = def.rawEffects || def.effects || [];
+  if (def.type === 'magia' && rawEffects.length === 0) {
+    try {
+      const { findSpell } = require('./spell-library');
+      const canon = findSpell(def.name);
+      if (canon && Array.isArray(canon.effects) && canon.effects.length > 0) {
+        rawEffects = canon.effects;
+      }
+    } catch {
+      // Índice ausente
+    }
+  }
   const effectIds = [];
 
   for await (const [oldEffKey] of db.iterator({ gte: `!items.effects!${def._id}.`, lte: `!items.effects!${def._id}.\uffff` })) {
     await db.del(oldEffKey);
   }
 
+  const safeImg = repairBrokenIconPath(def.img, { name: def.name, type: def.type });
   for (const eff of rawEffects) {
+    const effImg = repairBrokenIconPath(eff.img || safeImg, { name: eff.name || def.name, type: def.type });
     const effDoc = buildActiveEffect({
       id: eff._id,
       name: eff.name,
-      img: def.img,
+      img: effImg,
       origin: `Item.${def._id}`,
       changes: eff.changes || [],
+      duration: eff.duration || undefined,
+      description: eff.description || '',
+      statuses: eff.statuses || [],
+      flags: eff.flags || {},
       transfer: eff.transfer !== undefined ? eff.transfer : true,
       disabled: eff.disabled !== undefined ? eff.disabled : false
     });
@@ -126,14 +144,14 @@ async function saveItemToPack(db, def) {
   const built = buildItem({
     name: def.name,
     type: def.type,
-    img: def.img,
+    img: safeImg,
     description: def.description,
     folder: null,
     system: def.system,
     rolls: def.rolls || []
   });
   built._id = def._id;
-  built.img = def.img;
+  built.img = safeImg;
   built.folder = null;
   built.effects = effectIds;
   built._stats = STATS_HEADER;

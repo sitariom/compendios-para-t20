@@ -4,10 +4,10 @@ Materiais no escopo: **182** · com os cinco tipos resolvidos: **182** · ainda 
 
 | tipo | CRIADO | AUSENTE_NA_FONTE | FORA_DE_ESCOPO | PENDENTE |
 | --- | ---: | ---: | ---: | ---: |
-| Atores | 125 | 53 | 4 | 0 |
-| Itens | 36 | 142 | 4 | 0 |
-| Diários | 142 | 36 | 4 | 0 |
-| Tabelas | 60 | 118 | 4 | 0 |
+| Atores | 128 | 50 | 4 | 0 |
+| Itens | 55 | 123 | 4 | 0 |
+| Diários | 152 | 26 | 4 | 0 |
+| Tabelas | 64 | 114 | 4 | 0 |
 | Macros | 15 | 163 | 4 | 0 |
 
 ## Materiais com pendência (fila real)

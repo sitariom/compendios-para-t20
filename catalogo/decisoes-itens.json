@@ -25,6 +25,22 @@
       "evidencia": "CD para fabricá-los é 25. Para fins de fabricação, o preço de componentes é T$ 100.",
       "conferido_em": "2026-12-12",
       "revisado_por": "auditoria manual SDD (DB-0181)"
+    },
+    "DB-0152": {
+      "veredito": "AUSENTE_NA_FONTE",
+      "prova": "p. 54 traz seção 'Armas para Império de Jade' com preço em Yuans de Ouro (600 ¥o), material de outro sistema (Império de Jade), sem ficha de item Tormenta20",
+      "pagina": 54,
+      "evidencia": "Armas para Império de Jade ... Preço: 600 ¥o.",
+      "conferido_em": "2026-12-18",
+      "revisado_por": "auditoria manual SDD (DB-0152)"
+    },
+    "DB-0158": {
+      "veredito": "AUSENTE_NA_FONTE",
+      "prova": "p. 12 responde dúvida em 'Pergaminhos dos Leitores' comparando preço de tabela vs texto (T$ 1 vs T$ 2), sem ficha de item na edição",
+      "pagina": 12,
+      "evidencia": "preço é de T$ 1, enquanto a tabela fala em T$ 2. Qual o correto?",
+      "conferido_em": "2026-12-18",
+      "revisado_por": "auditoria manual SDD (DB-0158)"
     }
   }
 }

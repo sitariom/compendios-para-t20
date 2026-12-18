@@ -16,9 +16,12 @@ const path = require('path');
 const zlib = require('zlib');
 const { ClassicLevel } = require('classic-level');
 
-const { buildSpellItem } = require('./create-entry');
+const { buildSpellItem, buildActiveEffect } = require('./create-entry');
 const { resolveTargetPack } = require('./catalogo-init');
 const { extrairMagias } = require('./lib/spell-parser');
+const { carregarTipografiaGhanor, extrairMagiasGhanorTipografia } = require('./lib/ghanor-spells');
+const { findSpell, findSupplementSpell } = require('./spell-library');
+const { registrarPack: registrarPackLib, rt20Info } = require('./lib/packs');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOGO_PATH = path.join(ROOT, 'catalogo', 'catalogo.json');
@@ -109,23 +112,108 @@ async function gravarItens(packPathAbs, itens) {
   const db = new ClassicLevel(packPathAbs, { keyEncoding: 'utf8', valueEncoding: 'json' });
   await db.open();
   for await (const [key] of db.iterator({ gte: '!items!', lte: '!items!\uffff' })) await db.del(key);
+  for await (const [key] of db.iterator({ gte: '!items.effects!', lte: '!items.effects!\uffff' })) await db.del(key);
   for (const item of itens) {
-    await db.put(`!items!${item._id}`, item);
+    const rawEffs = Array.isArray(item.effects) ? item.effects : [];
+    const effIds = [];
+    for (const eff of rawEffs) {
+      if (eff && typeof eff === 'object' && eff._id) {
+        effIds.push(eff._id);
+        await db.put(`!items.effects!${item._id}.${eff._id}`, eff);
+      } else if (typeof eff === 'string') {
+        effIds.push(eff);
+      }
+    }
+    await db.put(`!items!${item._id}`, { ...item, effects: effIds });
   }
   await db.close();
 }
 
-async function processar(material, opcoes) {
-  const ext = lerExtracao(material.id);
-  if (!ext) {
-    console.log(`⚠️  ${material.id}: sem extração.`);
-    return { criados: 0 };
+function construirEfeitosSuplemento(m, descHtml) {
+  const efeitos = [];
+  const baseTxt = descHtml.toLowerCase();
+  const baseChanges = [];
+  const mDef = baseTxt.match(/recebe\s*\+(\d+)\s+(?:na|em)\s+defesa/);
+  if (mDef) baseChanges.push({ key: 'system.attributes.defesa.bonus', mode: 2, value: mDef[1], priority: 20 });
+  const mAtk = baseTxt.match(/recebe\s*\+(\d+)\s+em\s+testes\s+de\s+ataque/);
+  if (mAtk) baseChanges.push({ key: 'system.modificadores.ataque.geral', mode: 2, value: mAtk[1], priority: 20 });
+  const mRd = baseTxt.match(/redu[çc][ãa]o\s+de\s+dano\s+(\d+)/);
+  if (mRd) baseChanges.push({ key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: mRd[1], priority: 20 });
+  const mRes = baseTxt.match(/recebe\s*\+(\d+)\s+em\s+testes\s+de\s+resist[êe]ncia/);
+  if (mRes) baseChanges.push({ key: 'system.modificadores.pericias.resistencia', mode: 2, value: mRes[1], priority: 20 });
+  if (baseChanges.length > 0) {
+    efeitos.push(buildActiveEffect({
+      name: m.nome,
+      changes: baseChanges,
+      transfer: true,
+      disabled: false,
+      flags: { tormenta20: { durationScene: m.duracao === 'scene' } }
+    }));
   }
-  const { magias, rejeitadas } = extrairMagias(ext.paginas);
-  console.log(`📘 ${material.id} — ${magias.length} magia(s) com lastro canônico, ${rejeitadas.length} rejeitada(s).`);
+  for (const ap of (m.aprimoramentos || [])) {
+    const ch = [];
+    const mDano = ap.descricao.match(/aumenta\s+o\s+dano(?:\s+[^.]{0,30})?\s+em\s*\+(\d+d\d+(?:[+-]\d+)?)/i);
+    if (mDano) ch.push({ key: 'dano', mode: 2, value: mDano[1], priority: 0 });
+    efeitos.push(buildActiveEffect({
+      name: ap.rotulo || `+${ap.custo} PM`,
+      description: ap.descricao,
+      changes: ch,
+      disabled: true,
+      transfer: true,
+      flags: {
+        tormenta20: {
+          onuse: true,
+          spell: true,
+          self: true,
+          aumenta: /aumenta/i.test(ap.descricao),
+          custo: ap.custo
+        }
+      }
+    }));
+  }
+  return efeitos;
+}
 
+async function lerIdsExistentes(packPathAbs) {
+  const mapa = new Map();
+  if (!fs.existsSync(path.join(packPathAbs, 'CURRENT'))) return mapa;
+  const db = new ClassicLevel(packPathAbs, { keyEncoding: 'utf8', valueEncoding: 'json' });
+  await db.open();
+  try {
+    for await (const [k, v] of db.iterator({ gte: '!items!', lte: '!items!\uffff' })) {
+      if (String(k).slice(7).includes('.')) continue;
+      if (v && v.name && v._id) mapa.set(v.name.toLowerCase().trim(), v._id);
+    }
+  } finally {
+    await db.close();
+  }
+  return mapa;
+}
+
+async function processar(material, opcoes) {
+  let magias = [];
+  let rejeitadas = [];
+  if (material.id === 'PUB-GHANOR-RPG') {
+    const tip = carregarTipografiaGhanor(material.id);
+    if (!tip) {
+      console.log(`⚠️  ${material.id}: sem tipografia.json.gz.`);
+      return { criados: 0 };
+    }
+    ({ magias, rejeitadas } = extrairMagiasGhanorTipografia(tip));
+  } else {
+    const ext = lerExtracao(material.id);
+    if (!ext) {
+      console.log(`⚠️  ${material.id}: sem extração.`);
+      return { criados: 0 };
+    }
+    ({ magias, rejeitadas } = extrairMagias(ext.paginas, { aceitarSuplemento: Boolean(opcoes.suplementos) }));
+  }
+  console.log(`📘 ${material.id} — ${magias.length} magia(s) válida(s), ${rejeitadas.length} rejeitada(s).`);
+
+  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
   const packName = resolveTargetPack(material.id, 'Item', 'magia');
-  const packPath = `${caminhoDoPack(material)}/${packName}`;
+  const existingPack = (mod.packs || []).find((p) => p.name === packName);
+  const packPath = existingPack ? existingPack.path : `${caminhoDoPack(material)}/${packName}`;
 
   if (!opcoes.apply) {
     console.log(`   [dry-run] gravaria ${magias.length} magia(s) em ${packPath}`);
@@ -153,36 +241,73 @@ async function processar(material, opcoes) {
     return { criados: 0, magias, rejeitadas };
   }
 
-  const docs = magias.map((m) =>
-    buildSpellItem({
+  const idsExistentes = await lerIdsExistentes(path.join(ROOT, packPath));
+  const docs = magias.map((m) => {
+    const canon = findSpell(m.nome) || (opcoes.suplementos ? findSupplementSpell(m.nome) : null);
+    const descHtml = descreverMagia(m, material);
+    const baseRolls = Array.isArray(canon?.rolls) ? canon.rolls : [];
+    const hasCombatRoll = baseRolls.some((r) => r.type === 'dano' || r.type === 'ataque');
+    let formulaDano = '';
+    let tipoDano = '';
+    if (!hasCombatRoll) {
+      const dice = descHtml.match(/\d+d\d+(?:[+-]\d+)?/);
+      if (dice && /(pontos de dano|de dano|dano de|perde\s+\d|perdem\s+\d|recupera|pontos de vida|\bPV\b)/i.test(descHtml)) {
+        formulaDano = dice[0];
+        const mTipo = descHtml.match(/dano de ([a-záéíóúâêôãõç]+)/i);
+        tipoDano = mTipo ? mTipo[1] : 'essencia';
+      }
+    }
+    const effects = (Array.isArray(canon?.effects) && canon.effects.length > 0)
+      ? canon.effects
+      : (m.suplemento ? construirEfeitosSuplemento(m, descHtml) : null);
+    const idPreservado = idsExistentes.get(m.nome.toLowerCase().trim()) || null;
+    return buildSpellItem({
+      id: idPreservado,
       name: m.nome,
+      img: canon?.img || undefined,
       circulo: m.circulo,
       tipo: m.tipo,
       escola: m.escola,
       execucao: m.execucao,
       alcance: m.alcance,
-      alvo: m.alvo,
-      area: m.area,
-      efeito: m.efeito,
+      alvo: m.alvo || canon?.alvo || '',
+      area: m.area || canon?.area || '',
+      efeito: m.efeito || canon?.efeito || '',
       duracao: m.duracao,
-      resistencia: m.resistencia,
-      description: descreverMagia(m, material),
+      resistencia: canon?.resistencia ?? m.resistencia ?? '',
+      custoPM: canon?.custoPM,
+      rolls: baseRolls,
+      formulaDano,
+      tipoDano,
+      effects,
+      description: descHtml,
       source: material.titulo
-    })
-  );
+    });
+  });
 
   await gravarItens(path.join(ROOT, packPath), docs);
 
-  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
-  const raiz = material.serie || 'Tormenta 20 — Livros & Aventuras';
-  const mudou = registrarPack(
-    mod,
+  let raiz = material.serie || 'Tormenta 20 — Livros & Aventuras';
+  let folderCampanha;
+  let folderNome = material.titulo;
+  if (material.id.startsWith('DB-')) {
+    raiz = 'Dragão Brasil';
+    folderNome = `Edição ${Number(material.edicao || material.id.replace('DB-', ''))}`;
+  } else if (material.id.startsWith('RT20-')) {
+    const info = rt20Info(material.id.replace('RT20-', ''));
+    raiz = 'Revista Tormenta 20';
+    folderCampanha = info.campanhaNome;
+    folderNome = `Edição ${info.edPad}`;
+  }
+  const mudou = registrarPackLib(mod, {
     packName,
+    label: `Magias (${material.id})`,
     packPath,
-    `Magias (${material.id})`,
-    raiz,
-    material.titulo
-  );
+    type: 'Item',
+    folderRaiz: raiz,
+    folderCampanha,
+    folderNome
+  });
   if (mudou) fs.writeFileSync(MODULE_PATH, JSON.stringify(mod, null, 2) + '\n', 'utf8');
 
   console.log(`   ✅ ${docs.length} magia(s) em ${packPath}${mudou ? ' (pack registrado)' : ''}`);
@@ -190,12 +315,13 @@ async function processar(material, opcoes) {
 }
 
 function parseArgs(argv) {
-  const o = { apply: false, material: null, todos: false, limite: Infinity };
+  const o = { apply: false, material: null, todos: false, suplementos: false, limite: Infinity };
   for (let i = 2; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--apply') o.apply = true;
     else if (a === '--material' && argv[i + 1]) o.material = argv[++i];
     else if (a === '--all-magias') o.todos = true;
+    else if (a === '--suplementos') o.suplementos = true;
     else if (a === '--limite' && argv[i + 1]) o.limite = Number(argv[++i]);
   }
   return o;
@@ -212,9 +338,10 @@ async function main() {
     if (!m) throw new Error(`Material ${opcoes.material} ausente do catálogo.`);
     alvos = [m];
   } else if (opcoes.todos) {
-    // Livros e suplementos de Tormenta20 (as revistas têm magias próprias, tratadas depois).
+    // Livros e suplementos de Tormenta20 (as revistas têm magias próprias, tratadas por injetores dedicados).
     alvos = materiais
       .filter((m) => ['PUBLICADO', 'VALIDADO', 'PROCESSADO_VALIDACAO_PENDENTE'].includes(m.status))
+      .filter((m) => !opcoes.suplementos || m.id.startsWith('PUB-'))
       .filter((m) => fs.existsSync(path.join(MATERIAIS_DIR, m.id, 'extracao.json.gz')))
       .sort((a, b) => a.id.localeCompare(b.id))
       .slice(0, opcoes.limite);

@@ -91,6 +91,10 @@ async function auditPack(packDef) {
       invalidStatsIds++;
       console.error(`  ❌ [${packName}] Doc [${id}] "${doc.name}" possui objetos inline em effects[] (esperado array de string IDs).`);
     }
+    if (Array.isArray(doc.results) && doc.results.some(x => typeof x !== 'string')) {
+      invalidStatsIds++;
+      console.error(`  ❌ [${packName}] Doc [${id}] "${doc.name}" possui objetos inline em results[] (esperado array de string IDs).`);
+    }
 
     // Validação estrita de comprimento 16 em todos os documentos/subdocumentos
     if (id && id.length !== 16) {

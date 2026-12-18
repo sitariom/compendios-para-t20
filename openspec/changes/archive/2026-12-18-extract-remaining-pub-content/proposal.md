@@ -1,0 +1,16 @@
+# Proposal: Extract Remaining Publication Content (Non-Bullet Powers, Ghanor Spells, Races, Classes, Origins, and Remaining Tables)
+
+## Why
+While all 27 `PUB-*` publications currently pass the `vereditos` existence gate, five structured content categories remain missing from hierarchical `pub-*` packs:
+1. **Non-bullet Powers (`Item:poder`)**: Heading-block and small-caps powers — Poderes Gerais (`Combate`, `Destino`, `Magia`, `Concedidos`, `Tormenta`, `de Raça`, `de Grupo`, `Fabricação`), Poderes & Marcas de Distinção, Deuses Menores, Complicações (`tipo: 'complicacao'`), Origens (`tipo: 'origem'`), and Skyfall Trilhas / Poderes Concedidos — were skipped because `scripts/extrair-poderes.js` only matched `•` bullets.
+2. **Ghanor RPG Spells (`Item:magia`)**: `PUB-GHANOR-RPG` (`pp. 137–176`) prints ~150+ spells in 3-column layout using Ghanor traditions (`Erudita`, `Rústica`, `Clérigo`, `Druida`, `S. Arnaldo`, `S. Crysnia`, `S. Otto`, etc.); only 3 spells currently exist in `pub-ghanor-rpg-magias`.
+3. **Structured Character Items (`Item:race`, `Item:classe`)**: `PUB-*` currently contain `0` `race` or `classe` documents (`Humano..Trog`, `Arcanista..Paladino`, `Duende..Sátiro`, `Treinador + Variantes`, `Frade`, `Ameaças` playable races, `Ghanor` races/classes, `Skyfall` Legados/Maldições), despite `catalogo-init.js`, `validate-spec-conformance.js`, and `db-0233-{classes,racas}` already supporting them.
+4. **Remaining Broken/Partial RollTables**: Remaining `LISTA_QUEBRADA` / `LISTA_PARCIAL` candidates flagged in `catalogo/varrer-tabelas.json` across `PUB-*` (`PUB-GHANOR-LIVRO-DAS-BUSCAS`, `PUB-CORACAO-DE-RUBI`, `PUB-A-LIBERTACAO-DE-VALKARIA`, `PUB-FIM-DOS-TEMPOS-2`, `PUB-FULLGOR-DOS-DEUSES`) and eligible `DB-*` magazines (`DB-0152..0225`).
+
+## What Changes
+- **Typographic Block Extraction (`scripts/extract-pub-blocks.py`)**: Extract PyMuPDF font/color/bbox typographic blocks and 3-column spell reading order into compressed caches under `catalogo/materiais/<ID>/` for pure deterministic Node parsing.
+- **Ghanor 3-Column Spell Parser (`scripts/lib/spell-parser.js`)**: Support Ghanor spell traditions (`Erudita` → `arc`, `Rústica`/`Clérigo`/`Druida`/`S. *` → `div`) and circle differences in supplement mode, injecting all `PUB-GHANOR-RPG` spells into `pub-ghanor-rpg-magias`.
+- **Expanded Powers, Origins & Complicações (`scripts/extrair-poderes.js`)**: Parse heading-block powers, Distinções, Complicações (`complicacao`), Origens (`origem`), and Skyfall Trilhas/Concedidos into `pub-*-poderes` without spell collisions or invented flavor text.
+- **Playable Races & Classes (`scripts/extrair-racas-classes.js`)**: Author canonical `Item:race` (`pub-*-racas`) and `Item:classe` (`pub-*-classes`) packs matching the `db-0233-{racas,classes}` DataModel schema, registering them in `module.json` (`packs` + `packFolders`) and `validate-spec-conformance.js`.
+- **Remaining RollTables (`scripts/extrair-tabelas.js`)**: Recover extractable partial/broken roll tables across `PUB-*` and `DB-*` where all outcomes exist verbatim in source text.
+- **Verification**: Add unit tests for all new parsers, run `npm run avrl`, `npm run validate:all`, `npm run catalogo:init`, `npm run vereditos`, `npm run medir:fila`, and `openspec validate` with 0 errors.

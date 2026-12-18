@@ -109,7 +109,7 @@ async function validateThreats() {
     assert(doc._id === id, `_id "${doc._id}" coerente com a chave "${key}"`);
     // IDs canônicos (prefixo fld33) valem para os documentos de topo desta edição;
     // os itens embutidos dos npc usam IDs gerados (mesma convenção das edições anteriores).
-    if (!key.startsWith('!actors.items!')) {
+    if (!key.startsWith('!actors.items')) {
       assert(/^fld33/i.test(id), `ID com prefixo fld33: "${id}"`);
     }
   }
@@ -170,7 +170,7 @@ async function validateThreats() {
       assert(skills[key]?.value === value, `Perícia "${key}" do Probo é ${value} (obtido: ${skills[key]?.value})`);
     }
 
-    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + 'defensor-rochoso-desperto.png', `Token 2MTT do Probo (obtido: ${a.prototypeToken?.texture?.src})`);
+    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + 'probo.png', `Token 2MTT do Probo (obtido: ${a.prototypeToken?.texture?.src})`);
     assert(a.prototypeToken?.width === 1 && a.prototypeToken?.height === 1, 'Token do Probo é 1x1');
     assert(!String(a.prototypeToken?.texture?.src || '').includes('mystery-man'), 'Token do Probo não é placeholder');
     assert(tokenFileExists(a.prototypeToken?.texture?.src), 'Arquivo de token do Probo existe em assets/tokens/');
@@ -245,7 +245,7 @@ async function validateThreats() {
       assert(skills[key]?.value === value, `Perícia "${key}" do Klunc é ${value} (obtido: ${skills[key]?.value})`);
     }
 
-    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + 'gaardak.png', `Token 2MTT do Klunc (obtido: ${a.prototypeToken?.texture?.src})`);
+    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + 'klunc-o-barbaro.png', `Token 2MTT do Klunc (obtido: ${a.prototypeToken?.texture?.src})`);
     assert(a.prototypeToken?.width === 2 && a.prototypeToken?.height === 2, 'Token do Klunc é 2x2');
     assert(!String(a.prototypeToken?.texture?.src || '').includes('mystery-man'), 'Token do Klunc não é placeholder');
     assert(tokenFileExists(a.prototypeToken?.texture?.src), 'Arquivo de token do Klunc existe em assets/tokens/');

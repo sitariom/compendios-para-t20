@@ -51,7 +51,7 @@ async function injectJournals() {
 <ul>
   <li><strong>Raça Variante:</strong> @UUID[Compendium.compendios-para-t20.db-0233-racas.Item.i8233QareenUbanA]{Qareen Ubaneri} (Linhagens Kipane disponíveis em Poderes).</li>
   <li><strong>Origens Regionais:</strong> @UUID[Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigAjudant]{Ajudante Nato}, @UUID[Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigBoriEnr]{Bori Enredado}, @UUID[Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigCelebra]{Celebrante da Vida}, @UUID[Compendium.compendios-para-t20.db-0233-poderes.Item.i8233OrigVerdugo]{Verdugo da Morte}.</li>
-  <li><strong>Nova Arma:</strong> @UUID[Compendium.compendios-para-t20.db-0233-armas.Item.i8233ZipanaArmaA]{Zipana}.</li>
+  <li><strong>Nova Arma:</strong> @UUID[Compendium.compendios-para-t20.db-0233-equipamentos.Item.db233Zipana00001]{Zipana}.</li>
   <li><strong>Nova Magia:</strong> @UUID[Compendium.compendios-para-t20.db-0233-magias.Item.i8233ControlarAr]{Controlar Ar}.</li>
 </ul>`
         },

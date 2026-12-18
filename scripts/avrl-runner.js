@@ -20,7 +20,7 @@ const path = require('path');
 const fs = require('fs');
 const { resolveToken, resolveIcon, isVerifiedIconPath, repairBrokenIconPath } = require('./icon-resolver');
 const { discoverPacksFromModuleJson } = require('./pack-discovery');
-const { isCanonicalSpell, canonicalSpellFields } = require('./spell-library');
+const { isCanonicalSpell, canonicalSpellFields, findSpell, findSupplementSpell } = require('./spell-library');
 const {
   ALL_SKILLS,
   generateId,
@@ -80,6 +80,37 @@ const VALID_EXECUCAO = new Set(['passive', 'action', 'move', 'full', 'reaction',
 const VALID_TIME_UNITS = new Set(['inst', 'scene', 'turn', 'round', 'sust', 'minute', 'hour', 'day', 'month', 'year', 'perm', 'special']);
 const VALID_DIST_UNITS = new Set(['none', 'self', 'touch', 'short', 'medium', 'long', 'spec', 'any', 'm', 'km']);
 const VALID_POWER_TYPES = new Set(['ability', 'classe', 'concedido', 'geral', 'origem', 'racial', 'distincao', 'complicacao']);
+const VALID_BASE_PORTES = new Set(['min', 'mod', 'bas', 'for', 'gra', 'sup']);
+const BASE_PORTE_ROOMS = { min: 0, mod: 3, bas: 6, for: 9, gra: 12, sup: 15 };
+const BASE_PORTE_ALIASES = { peq: 'mod', med: 'bas', eno: 'gra', col: 'sup' };
+const PUB_ALIASES = {
+  'pub-ameacas-art': 'PUB-AMEACAS-DE-ARTON',
+  'pub-atlas-art': 'PUB-ATLAS-DE-ARTON',
+  'pub-best-art': 'PUB-BESTIARIO-DE-ARTON',
+  'pub-col-arton': 'PUB-COLECAO-ARTON-ENCARTES',
+  'pub-cor-rubi': 'PUB-CORACAO-DE-RUBI',
+  'pub-deuses-art': 'PUB-DEUSES-DE-ARTON',
+  'pub-deuses-men': 'PUB-GUIA-DE-DEUSES-MENORES',
+  'pub-duelo-drag': 'PUB-DUELO-DE-DRAGOES',
+  'pub-enc-deuses': 'PUB-ENCARTES-MUNDOS-DOS-DEUSES',
+  'pub-faq-123': 'PUB-FAQ-123',
+  'pub-fdt-arco1': 'PUB-FIM-DOS-TEMPOS-1',
+  'pub-fdt-arco2': 'PUB-FIM-DOS-TEMPOS-2',
+  'pub-folclore': 'PUB-BESTIARIO-FOLCLORE',
+  'pub-fullgor': 'PUB-FULLGOR-DOS-DEUSES',
+  'pub-gha-av': 'PUB-GHANOR-SO-AVENTURAS',
+  'pub-gha-buscas': 'PUB-GHANOR-LIVRO-DAS-BUSCAS',
+  'pub-ghanor-rpg': 'PUB-GHANOR-RPG',
+  'pub-guerra-art': 'PUB-GUERRA-ARTONIANA',
+  'pub-guia-npcs': 'PUB-GUIA-DE-NPCS',
+  'pub-lib-valk': 'PUB-A-LIBERTACAO-DE-VALKARIA',
+  'pub-livro-base': 'PUB-LIVRO-BASICO',
+  'pub-skyfall': 'PUB-SKYFALL-RPG',
+  'pub-so-av': 'PUB-SO-AVENTURAS-T20',
+  'pub-torre-pesadelos': 'PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS',
+  'pub-vis-vectora': 'PUB-UMA-VISITA-A-VECTORA',
+  'pub-voz-mares': 'PUB-VOZ-DAS-MARES'
+};
 const ACCENTED_DAMAGE_TYPES = new Set(['perfuração', 'ácido', 'essência', 'psíquico', 'elétrico']);
 
 function isCreatedActor(actorDoc) {
@@ -187,6 +218,7 @@ function normalizeActiveEffectDoc(eff, fallbackImg = 'systems/tormenta20/icons/s
     modified = true;
   }
   if (Array.isArray(eff.changes)) {
+    const isOnUse = Boolean(eff.flags?.tormenta20?.onuse || eff.system?.onuse);
     for (const c of eff.changes) {
       if (c.key === 'system.attributes.ataque.margem') {
         const mag = Math.abs(Number(c.value) || 1);
@@ -199,7 +231,7 @@ function normalizeActiveEffectDoc(eff, fallbackImg = 'systems/tormenta20/icons/s
         anomalies.push(`ActiveEffect "${eff.name}" convertido para onuse criticoM (${c.value})`);
         modified = true;
       } else {
-        const fixedKey = normalizeEffectChangeKey(c.key);
+        const fixedKey = normalizeEffectChangeKey(c.key, { onuse: isOnUse });
         if (fixedKey !== c.key) {
           anomalies.push(`ActiveEffect "${eff.name}" key "${c.key}" -> "${fixedKey}"`);
           c.key = fixedKey;
@@ -296,6 +328,23 @@ function normalizeDualV13V14ItemFields(doc) {
     if (Array.isArray(doc.system[tf]) && doc.system[tf].some(t => typeof t !== 'string' || t.trim() === '')) {
       doc.system[tf] = doc.system[tf].filter(t => typeof t === 'string' && t.trim() !== '');
       anomalies.push(`Limpos itens vazios em ${tf} de "${doc.name}"`);
+      modified = true;
+    }
+  }
+
+  if (doc.type === 'comodo' || doc.type === 'mobilia') {
+    if (!Number.isFinite(Number(doc.system.preco)) || Number(doc.system.preco) < 0) {
+      doc.system.preco = 0;
+      anomalies.push(`${doc.type} "${doc.name}" preco normalizado para 0`);
+      modified = true;
+    }
+    if (typeof doc.system.residentes !== 'boolean') {
+      doc.system.residentes = doc.type === 'comodo';
+      anomalies.push(`${doc.type} "${doc.name}" residentes normalizado para ${doc.system.residentes}`);
+      modified = true;
+    }
+    if (doc.system.source === undefined) {
+      doc.system.source = 'Tormenta20';
       modified = true;
     }
   }
@@ -541,6 +590,111 @@ const STRICT_ACTOR_IDS = new Set([
  */
 
 function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVerify = false) {
+  if (actorDoc.type === 'bases') {
+    const anomalies = [];
+    let modified = false;
+    actorDoc.system = actorDoc.system || {};
+    const rawPorte = String(actorDoc.system.porte || 'bas');
+    const fixedPorte = BASE_PORTE_ALIASES[rawPorte] || (VALID_BASE_PORTES.has(rawPorte) ? rawPorte : 'bas');
+    if (fixedPorte !== actorDoc.system.porte) {
+      actorDoc.system.porte = fixedPorte;
+      anomalies.push(`Base "${actorDoc.name}" porte "${rawPorte}" -> "${fixedPorte}"`);
+      modified = true;
+    }
+    if (!Number.isFinite(Number(actorDoc.system.rooms)) || Number(actorDoc.system.rooms) < 0) {
+      actorDoc.system.rooms = BASE_PORTE_ROOMS[fixedPorte] ?? 6;
+      anomalies.push(`Base "${actorDoc.name}" rooms inicializado para ${actorDoc.system.rooms}`);
+      modified = true;
+    }
+    actorDoc.system.seguranca = actorDoc.system.seguranca || { base: 0, bonus: 0, total: 0 };
+    const segBase = Number(actorDoc.system.seguranca.base || 0);
+    const segBonus = Number(actorDoc.system.seguranca.bonus || 0);
+    if (Number(actorDoc.system.seguranca.total) !== segBase + segBonus) {
+      actorDoc.system.seguranca.base = segBase;
+      actorDoc.system.seguranca.bonus = segBonus;
+      actorDoc.system.seguranca.total = segBase + segBonus;
+      anomalies.push(`Base "${actorDoc.name}" seguranca.total recalculado para ${segBase + segBonus}`);
+      modified = true;
+    }
+    if (!Array.isArray(actorDoc.system.residentes)) {
+      actorDoc.system.residentes = [];
+      modified = true;
+    }
+    if (!actorDoc.system.attributes?.movement) {
+      actorDoc.system.attributes = actorDoc.system.attributes || {};
+      actorDoc.system.attributes.movement = {
+        walk: { base: 0, bonus: [] },
+        climb: { base: 0, bonus: [] },
+        burrow: { base: 0, bonus: [] },
+        swim: { base: 0, bonus: [] },
+        fly: { base: 0, bonus: [] },
+        hover: false,
+        tags: [],
+        unit: 'm'
+      };
+      modified = true;
+    }
+    const tok = actorDoc.prototypeToken?.texture?.src || '';
+    if (!tok || tok.includes('mystery-man') || !tok.endsWith('.png')) {
+      actorDoc.prototypeToken = actorDoc.prototypeToken || {};
+      actorDoc.prototypeToken.texture = actorDoc.prototypeToken.texture || {};
+      actorDoc.prototypeToken.texture.src = resolveToken({ name: actorDoc.name });
+      anomalies.push(`Base "${actorDoc.name}" token corrigido para 2MTT`);
+      modified = true;
+    }
+    if (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img)) {
+      actorDoc.img = resolveIcon({ name: actorDoc.name, type: 'bases' });
+      modified = true;
+    }
+    for (const sub of embeddedDocs) {
+      const subRes = normalizeDualV13V14ItemFields(sub);
+      if (subRes.modified) {
+        anomalies.push(...subRes.anomalies);
+        modified = true;
+      }
+      if (!sub.img || String(sub.img).includes('mystery-man') || !isVerifiedIconPath(sub.img)) {
+        sub.img = resolveIcon({ name: sub.name, type: sub.type });
+        modified = true;
+      }
+    }
+    return { actorDoc, embeddedDocs, extractedItemEffects: [], modified, anomalies };
+  }
+
+  if (actorDoc.type === 'hazard') {
+    const anomalies = [];
+    let modified = false;
+    actorDoc.system = actorDoc.system || {};
+    actorDoc.system.attributes = actorDoc.system.attributes || {};
+    if (actorDoc.system.attributes.nd === undefined || actorDoc.system.attributes.nd === null) {
+      actorDoc.system.attributes.nd = '';
+      anomalies.push(`Hazard "${actorDoc.name}" nd inicializado para ""`);
+      modified = true;
+    } else if (typeof actorDoc.system.attributes.nd !== 'string') {
+      actorDoc.system.attributes.nd = String(actorDoc.system.attributes.nd);
+      modified = true;
+    }
+    actorDoc.system.detalhes = actorDoc.system.detalhes || {};
+    for (const f of ['actions', 'effects', 'goal']) {
+      if (actorDoc.system.detalhes[f] === undefined) {
+        actorDoc.system.detalhes[f] = '';
+        modified = true;
+      }
+    }
+    const tok = actorDoc.prototypeToken?.texture?.src || '';
+    if (forceIconVerify && (!tok || tok.includes('mystery-man') || !tok.endsWith('.png'))) {
+      actorDoc.prototypeToken = actorDoc.prototypeToken || {};
+      actorDoc.prototypeToken.texture = actorDoc.prototypeToken.texture || {};
+      actorDoc.prototypeToken.texture.src = resolveToken({ name: actorDoc.name });
+      anomalies.push(`Hazard "${actorDoc.name}" token corrigido para 2MTT`);
+      modified = true;
+    }
+    if (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img)) {
+      actorDoc.img = resolveIcon({ name: actorDoc.name, type: 'hazard' });
+      modified = true;
+    }
+    return { actorDoc, embeddedDocs, extractedItemEffects: [], modified, anomalies };
+  }
+
   if (actorDoc.type !== 'npc') {
     return { actorDoc, embeddedDocs, modified: false, anomalies: [] };
   }
@@ -704,6 +858,26 @@ function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVer
       doc.effects = effIds;
       anomalies.push(`Extraídos efeitos inline de "${doc.name}" para subdocumentos`);
       modified = true;
+    } else if (doc.type === 'magia' && (!Array.isArray(doc.effects) || doc.effects.length === 0)) {
+      const canon = findSpell(doc.name);
+      if (canon && Array.isArray(canon.effects) && canon.effects.length > 0) {
+        const effIds = [];
+        const effOrigin = `Actor.${actorDoc._id}.Item.${doc._id}`;
+        for (const ce of canon.effects) {
+          const eid = (ce._id && /^[a-zA-Z0-9]{16}$/.test(ce._id)) ? ce._id : generateId();
+          const cloned = {
+            ...JSON.parse(JSON.stringify(ce)),
+            _id: eid,
+            origin: effOrigin
+          };
+          normalizeActiveEffectDoc(cloned, doc.img, effOrigin);
+          effIds.push(eid);
+          extractedItemEffects.push({ itemId: doc._id, eff: cloned });
+        }
+        doc.effects = effIds;
+        anomalies.push(`Injetados ${effIds.length} ActiveEffects canônicos na magia embutida "${doc.name}"`);
+        modified = true;
+      }
     }
   }
 
@@ -821,6 +995,62 @@ function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVer
   return { actorDoc, embeddedDocs, extractedItemEffects, modified, anomalies };
 }
 
+const SKILL_LABEL_MAP = [
+  ['acrobacia', 'acro'], ['adestramento', 'ades'], ['atletismo', 'atle'], ['atuação', 'atua'],
+  ['cavalgar', 'cava'], ['conhecimento', 'conh'], ['cura', 'cura'], ['diplomacia', 'dipl'],
+  ['enganação', 'enga'], ['fortitude', 'fort'], ['furtividade', 'furt'], ['guerra', 'guer'],
+  ['iniciativa', 'inic'], ['intimidação', 'inti'], ['intuição', 'intu'], ['investigação', 'inve'],
+  ['jogatina', 'joga'], ['ladinagem', 'ladi'], ['luta', 'luta'], ['misticismo', 'mist'],
+  ['nobreza', 'nobr'], ['percepção', 'perc'], ['pilotagem', 'pilo'], ['pontaria', 'pont'],
+  ['reflexos', 'refl'], ['religião', 'reli'], ['sobrevivência', 'sobr'], ['vontade', 'vont']
+];
+
+const ATTR_LABEL_MAP = [
+  ['força', 'for'], ['destreza', 'des'], ['constituição', 'con'],
+  ['inteligência', 'int'], ['sabedoria', 'sab'], ['carisma', 'car']
+];
+
+function extractDeterministicBonusChanges(descHtml) {
+  const plain = String(descHtml || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').toLowerCase();
+  const changes = [];
+  const seen = new Set();
+  const addChange = (key, value) => {
+    if (seen.has(key)) return;
+    seen.add(key);
+    changes.push({ key, mode: 2, value: String(value), priority: 20 });
+  };
+
+  for (const rawSent of plain.split(/[.;]/)) {
+    const s = rawSent.trim();
+    if (!s || /\bgastar\s+\+?\d+\s*pm\b|\bpor\s+1\s+rodada\b|\bat[ée]\s+o\s+fim\s+da\s+cena\b|\bcontra\s+(?:esse|o|uma?)\b/i.test(s)) continue;
+
+    const mDef = s.match(/\+(\d+)\s+(?:na|de|em)\s+defesa/);
+    if (mDef) addChange('system.attributes.defesa.bonus', mDef[1]);
+
+    const mAtk = s.match(/\+(\d+)\s+(?:em\s+testes\s+de\s+ataque|no\s+ataque|em\s+ataque)/);
+    if (mAtk) addChange('system.modificadores.ataque.geral', mAtk[1]);
+
+    const mRd = s.match(/(?:\brd|redu[çc][ãa]o\s+de\s+dano)\s+(\d+)(?!\s*(?:contra|de\s+[a-záéíóú]+))/);
+    if (mRd) addChange('system.tracos.resistencias.dano.bonus', mRd[1]);
+
+    const mRes = s.match(/\+(\d+)\s+(?:em\s+testes\s+de\s+resist[êe]ncia|em\s+resist[êe]ncias)/);
+    if (mRes) addChange('system.modificadores.pericias.resistencia', mRes[1]);
+
+    const mPerGeral = s.match(/\+(\d+)\s+(?:em\s+testes\s+de\s+per[íi]cia|em\s+per[íi]cias)/);
+    if (mPerGeral) addChange('system.modificadores.pericias.geral', mPerGeral[1]);
+
+    for (const [label, code] of ATTR_LABEL_MAP) {
+      const mAtr = s.match(new RegExp(`recebe\\s+\\+(\\d+)\\s+em\\s+${label}\\b`));
+      if (mAtr) addChange(`system.atributos.${code}.bonus`, mAtr[1]);
+    }
+    for (const [label, code] of SKILL_LABEL_MAP) {
+      const mSk = s.match(new RegExp(`\\+(\\d+)\\s+em\\s+(?:testes\\s+de\\s+)?${label}(?!\\s+para\\b)`));
+      if (mSk) addChange(`system.pericias.${code}.bonus`, mSk[1]);
+    }
+  }
+  return changes;
+}
+
 function hookValidateAndRemediateItem(itemDoc, embeddedEffects = []) {
   const anomalies = [];
   let modified = false;
@@ -878,33 +1108,35 @@ function hookValidateAndRemediateItem(itemDoc, embeddedEffects = []) {
     itemDoc.effects = embeddedEffects.map(e => e._id);
     anomalies.push(`Sincronizado array effects com ${embeddedEffects.length} subdocumentos existentes`);
     modified = true;
+  } else if (itemDoc.type === 'magia' && effects.length === 0 && embeddedEffects.length === 0) {
+    const canon = findSpell(itemDoc.name) || findSupplementSpell(itemDoc.name);
+    if (canon && Array.isArray(canon.effects) && canon.effects.length > 0) {
+      const origin = `Item.${itemDoc._id}`;
+      const ids = [];
+      for (const ce of canon.effects) {
+        const eid = (ce._id && /^[a-zA-Z0-9]{16}$/.test(ce._id)) ? ce._id : generateId();
+        const cloned = {
+          ...JSON.parse(JSON.stringify(ce)),
+          _id: eid,
+          origin
+        };
+        normalizeActiveEffectDoc(cloned, itemDoc.img, origin);
+        embeddedEffects.push(cloned);
+        ids.push(eid);
+      }
+      itemDoc.effects = ids;
+      anomalies.push(`Restaurados ${ids.length} ActiveEffects canônicos na magia "${itemDoc.name}"`);
+      modified = true;
+    }
   } else if (effects.length === 0 && embeddedEffects.length === 0) {
-    const changes = [];
-    if (desc.includes('+2 na defesa') || desc.includes('+2 de defesa')) {
-      changes.push({ key: 'system.attributes.defesa.bonus', mode: 2, value: '2', priority: 20 });
-    }
-    if (desc.includes('+5 na defesa') || desc.includes('+5 de defesa')) {
-      changes.push({ key: 'system.attributes.defesa.bonus', mode: 2, value: '5', priority: 20 });
-    }
-    if (desc.includes('+2 em testes de ataque') || desc.includes('+2 no ataque') || desc.includes('+2 em ataque')) {
-      changes.push({ key: 'system.modificadores.ataque.geral', mode: 2, value: '2', priority: 20 });
-    }
-    if (desc.includes('rd 5') || desc.includes('redução de dano 5')) {
-      changes.push({ key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '5', priority: 20 });
-    }
-    if (desc.includes('rd 10') || desc.includes('redução de dano 10')) {
-      changes.push({ key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '10', priority: 20 });
-    }
-    if (desc.includes('+2 em testes de resistência') || desc.includes('+2 em resistências')) {
-      changes.push({ key: 'system.modificadores.pericias.resistencia', mode: 2, value: '2', priority: 20 });
-    }
-    if (desc.includes('+2 em testes de perícia') || desc.includes('+2 em perícias')) {
-      changes.push({ key: 'system.modificadores.pericias.geral', mode: 2, value: '2', priority: 20 });
-    }
+    const changes = extractDeterministicBonusChanges(desc);
 
     if (changes.length > 0) {
-      // Strictly 16 chars: 'effAuto' (7) + 7 chars + '01' (2) = 16
-      const effId = `effAuto${itemDoc._id.slice(0, 7)}01`;
+      // Preserva prefixo canônico de edição (fld24, db231, rt024, duel01...) em 16 caracteres
+      const mPref = String(itemDoc._id || '').match(/^(fld\d{2}|db\d{3}|rt\d{3}|duel\d+)/);
+      const effId = mPref
+        ? `${mPref[1]}Auto${itemDoc._id.slice(mPref[1].length).padEnd(10, '0').slice(0, Math.max(0, 10 - mPref[1].length))}01`.slice(0, 16)
+        : `effAuto${itemDoc._id.slice(0, 7)}01`;
       const effDoc = buildActiveEffect({
         id: effId,
         name: itemDoc.name,
@@ -920,9 +1152,9 @@ function hookValidateAndRemediateItem(itemDoc, embeddedEffects = []) {
     }
   }
 
-  // C. Normalização BaseEffect e chaves canônicas nos efeitos existentes (para itens criados)
+  // C. Normalização BaseEffect e chaves canônicas nos efeitos existentes
   for (const eff of embeddedEffects) {
-    if (created || (eff._id && eff._id.startsWith('effAuto')) || !isVerifiedIconPath(eff.img)) {
+    if (created || (eff._id && eff._id.startsWith('effAuto')) || !isVerifiedIconPath(eff.img) || (eff.changes || []).some(c => /^system\.skills\./.test(c.key))) {
       const resEff = normalizeActiveEffectDoc(eff, itemDoc.img, `Item.${itemDoc._id}`);
       if (resEff.modified) {
         anomalies.push(...resEff.anomalies);
@@ -1363,6 +1595,7 @@ if (require.main === module) {
 module.exports = {
   runAvrlLoop,
   runAvrlIteration,
+  PUB_ALIASES,
   MONITORED_CDS,
   MONITORED_EQUIPAMENTOS,
   STRICT_ACTOR_IDS,

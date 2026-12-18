@@ -121,7 +121,7 @@ const NPC_EXPECTATIONS = {
     ataquesad: '',
     percebidas: { inic: 4, perc: 3, fort: 5, refl: 2, vont: 0, atle: 7 },
     ndNum: 1,
-    token: TOKEN_PREFIX + 'tres-goblins-em-um-gorlogg.png',
+    token: TOKEN_PREFIX + 'gorlogg-do-rancor.png',
     tokenDim: 2
   },
   fld021CicatrizKe: {
@@ -143,7 +143,7 @@ const NPC_EXPECTATIONS = {
     ataquesad: 'Azagaia +6 (1d6+3)',
     percebidas: { inic: 3, perc: 0, fort: 6, refl: 3, vont: -1 },
     ndNum: 0.5,
-    token: TOKEN_PREFIX + 'capanga-de-deenar.png',
+    token: TOKEN_PREFIX + 'cicatriz-de-keenn.png',
     tokenDim: 1
   },
   fld021GuardiaoCi: {
@@ -165,7 +165,7 @@ const NPC_EXPECTATIONS = {
     ataquesad: '',
     percebidas: { inic: 2, perc: 1, fort: 6, refl: -1, vont: 3 },
     ndNum: 0.5,
-    token: TOKEN_PREFIX + 'tropa-de-mortos.png',
+    token: TOKEN_PREFIX + 'guardiao-das-cinzas.png',
     tokenDim: 1
   },
   fld021ProtetorKe: {
@@ -186,7 +186,7 @@ const NPC_EXPECTATIONS = {
     ataquesad: '',
     percebidas: { inic: 3, perc: 1, fort: 11, refl: 0, vont: 5, guer: 3, intu: 1, reli: 3 },
     ndNum: 1,
-    token: TOKEN_PREFIX + 'guardiao-reinado.png',
+    token: TOKEN_PREFIX + 'protetor-de-keenn.png',
     tokenDim: 1
   },
   fld021ProtetorFu: {
@@ -208,7 +208,7 @@ const NPC_EXPECTATIONS = {
     ataquesad: '',
     percebidas: { inic: 4, perc: 2, fort: 13, refl: 2, vont: 7 },
     ndNum: 2,
-    token: TOKEN_PREFIX + 'cassiella-fullgori.png',
+    token: TOKEN_PREFIX + 'protetor-fullgori.png',
     tokenDim: 1
   }
 };

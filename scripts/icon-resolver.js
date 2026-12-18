@@ -18,6 +18,8 @@ const T20_ICONS_DIR = [
   path.resolve(__dirname, '..', '..', 'Tormenta20', 'icons')
 ].find(d => d && fs.existsSync(d)) || path.resolve(__dirname, '..', '..', 'Tormenta20', 'icons');
 const MODULE_ICONS_DIR = path.join(__dirname, '..', 'assets', 'icons');
+const MODULE_TOKENS_DIR = path.join(__dirname, '..', 'assets', 'tokens');
+const TOKEN_2MTT_MAP_PATH = path.join(__dirname, 'data', 'token-2mtt-map.json');
 const GAME_ICONS_INDEX_PATH = path.join(__dirname, 'game-icons-index.json');
 const VALID_SYSTEM_ICONS_PATH = path.join(__dirname, 'valid-system-icons.json');
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -249,7 +251,7 @@ function normalize(str) {
 /**
  * Mapa de Tokens EXCLUSIVAMENTE originados do 2-Minute Tabletop (top-down transparentes)
  */
-const TOKEN_2MTT_MAP = {
+const MANUAL_TOKEN_2MTT_MAP = {
   'lynel': 'modules/compendios-para-t20/assets/tokens/lynel.png',
   'oxxdon': 'modules/compendios-para-t20/assets/tokens/oxxdon.png',
   'tyrant': 'modules/compendios-para-t20/assets/tokens/tyrant.png',
@@ -339,6 +341,37 @@ const TOKEN_2MTT_MAP = {
   'rashid': 'modules/compendios-para-t20/assets/tokens/rashid-fullgori.png',
   'templo do saber em mutacao': 'modules/compendios-para-t20/assets/tokens/rashid-fullgori.png'
 };
+
+function loadTokenAssets() {
+  const map = {};
+  const pool = [];
+  const scanDir = (dirAbs, webPrefix) => {
+    if (!fs.existsSync(dirAbs)) return;
+    for (const f of fs.readdirSync(dirAbs).sort()) {
+      if (!f.endsWith('.png')) continue;
+      const webPath = `${webPrefix}/${f}`;
+      if (f !== 'lynel.png') pool.push(webPath);
+      const key = normalize(f.replace(/\.png$/i, '').replace(/[_-]token$/i, '').replace(/-\d+$/, '').replace(/[-_]/g, ' '));
+      if (key && f !== 'lynel.png' && !map[key]) map[key] = webPath;
+    }
+  };
+  scanDir(MODULE_TOKENS_DIR, 'modules/compendios-para-t20/assets/tokens');
+  scanDir(path.join(MODULE_TOKENS_DIR, '2mtt'), 'modules/compendios-para-t20/assets/tokens/2mtt');
+  let jsonMap = {};
+  try {
+    if (fs.existsSync(TOKEN_2MTT_MAP_PATH)) {
+      jsonMap = JSON.parse(fs.readFileSync(TOKEN_2MTT_MAP_PATH, 'utf8'));
+    }
+  } catch {
+    // Fallback to disk scan
+  }
+  return {
+    map: { ...map, ...MANUAL_TOKEN_2MTT_MAP, ...jsonMap, ...{ lynel: MANUAL_TOKEN_2MTT_MAP.lynel } },
+    pool
+  };
+}
+
+const { map: TOKEN_2MTT_MAP, pool: TOKEN_2MTT_POOL } = loadTokenAssets();
 
 const THREAT_MAP = {
   'lynel': 'systems/tormenta20/icons/ameacas/centauro-combatente.png',
@@ -601,7 +634,8 @@ function downloadFromUrl(url, localRelativePath) {
         res.pipe(fileStream);
         fileStream.on('finish', () => {
           fileStream.close();
-          const foundryPath = `modules/compendios-para-t20/${path.relative(path.join(__dirname, '..'), destFile)}`;
+          const rel = path.relative(path.join(__dirname, '..'), destFile).replace(/\\/g, '/');
+          const foundryPath = `modules/compendios-para-t20/${rel}`;
           resolve(foundryPath);
         });
       }).on('error', reject);
@@ -774,6 +808,18 @@ function resolveIcon({ name, type = 'poder', currentImg = '' }) {
   if (type === 'macro') {
     return 'systems/tormenta20/icons/itens/gerais/ferramenta-pesada.webp';
   }
+  if (type === 'comodo') {
+    return 'systems/tormenta20/icons/svg/door.svg';
+  }
+  if (type === 'mobilia') {
+    return 'systems/tormenta20/icons/svg/armchair.svg';
+  }
+  if (type === 'bases') {
+    return 'systems/tormenta20/icons/svg/skills.svg';
+  }
+  if (type === 'hazard') {
+    return 'icons/svg/hazard.svg';
+  }
   if (isActor) {
     return 'systems/tormenta20/icons/ameacas/colosso-supremo.png';
   }
@@ -794,7 +840,7 @@ function verifiedResolveIcon(opts) {
  * @returns {string} Caminho do token 2-Minute Tabletop
  */
 function resolveToken({ name }) {
-  if (!name) return 'modules/compendios-para-t20/assets/tokens/tyrant.png';
+  if (!name) return TOKEN_2MTT_POOL[0] || 'modules/compendios-para-t20/assets/tokens/tyrant.png';
   const norm = normalize(name);
 
   if (TOKEN_2MTT_MAP[norm]) {
@@ -802,13 +848,22 @@ function resolveToken({ name }) {
   }
 
   for (const [key, tokenPath] of Object.entries(TOKEN_2MTT_MAP)) {
-    if (norm.includes(key) || key.includes(norm)) {
+    if (key.length >= 4 && (norm.includes(key) || key.includes(norm))) {
       return tokenPath;
     }
   }
 
-  // Fallback padrão 2MTT
-  return 'modules/compendios-para-t20/assets/tokens/lynel.png';
+  // Fallback determinístico distribuído no acervo 2MTT (nunca usa lynel.png para outras criaturas)
+  if (TOKEN_2MTT_POOL.length > 0) {
+    let hash = 2166136261;
+    for (let i = 0; i < norm.length; i++) {
+      hash ^= norm.charCodeAt(i);
+      hash = Math.imul(hash, 16777619) >>> 0;
+    }
+    return TOKEN_2MTT_POOL[hash % TOKEN_2MTT_POOL.length];
+  }
+
+  return 'modules/compendios-para-t20/assets/tokens/tyrant.png';
 }
 
 /**
@@ -841,13 +896,14 @@ function searchAndDownload2MinuteTabletopToken(query, localRelativePath) {
           tokenRes.pipe(fileStream);
           fileStream.on('finish', () => {
             fileStream.close();
+            const rel = path.relative(path.join(__dirname, '..'), destFile).replace(/\\/g, '/');
             resolve({
               success: true,
               query,
               title: title.trim(),
               tokenUrl,
               destFile,
-              foundryPath: `modules/compendios-para-t20/${path.relative(path.join(__dirname, '..'), destFile)}`,
+              foundryPath: `modules/compendios-para-t20/${rel}`,
               totalFound: matches.length
             });
           });

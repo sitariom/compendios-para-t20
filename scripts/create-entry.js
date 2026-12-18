@@ -326,9 +326,14 @@ function getTokenDimension(tamanho) {
 /**
  * Constrói e padroniza um ActiveEffect do Foundry VTT para Tormenta20
  */
-function normalizeEffectChangeKey(key) {
+function normalizeEffectChangeKey(key, { onuse = false } = {}) {
   if (!key || typeof key !== 'string') return key;
   const k = key.trim();
+  // Em efeitos onuse (aprimoramentos de magia/habilidade), 'ataque' e 'dano' são chaves
+  // nativas do Tormenta20 (applyRollChanges) e NÃO devem virar system.modificadores.*.
+  if (onuse && ['ataque', 'dano', 'roll', 'custo', 'execucao', 'duracao', 'alcance', 'alvo', 'area', 'condicao', 'criticoM', 'cd'].includes(k)) {
+    return k;
+  }
   const exactMap = {
     'ataque': 'system.modificadores.ataque.geral',
     'dano': 'system.modificadores.dano.geral',
@@ -395,6 +400,8 @@ function buildActiveEffect({
 }) {
   const _id = (id && /^[a-zA-Z0-9]{16}$/.test(id)) ? id : generateId();
   const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'effect';
+  const { tormenta20: t20Flags, ...otherFlags } = (flags && typeof flags === 'object') ? flags : {};
+  const isOnUse = Boolean(t20Flags?.onuse);
   return {
     _id,
     name,
@@ -405,12 +412,12 @@ function buildActiveEffect({
       identifier: slug,
       targets: ['self'],
       status: null,
-      onuse: Boolean(flags.tormenta20?.onuse),
+      onuse: isOnUse,
       abilityUse: {
         description: description || name,
         automatic: false,
-        aumenta: false,
-        custo: flags.tormenta20?.custo ?? null,
+        aumenta: Boolean(t20Flags?.aumenta),
+        custo: t20Flags?.custo ?? null,
         names: [],
         types: ['self']
       },
@@ -425,7 +432,7 @@ function buildActiveEffect({
       }
     },
     changes: changes.map(c => ({
-      key: normalizeEffectChangeKey(c.key),
+      key: normalizeEffectChangeKey(c.key, { onuse: isOnUse }),
       mode: c.mode ?? 2, // 2 = ADD
       value: String(c.value),
       priority: c.priority ?? 20
@@ -462,9 +469,9 @@ function buildActiveEffect({
         aumenta: false,
         custo: null,
         transfer: Boolean(transfer),
-        ...(flags.tormenta20 || {})
+        ...(t20Flags || {})
       },
-      ...flags
+      ...otherFlags
     },
     _stats: {
       compendiumSource: null,
@@ -1362,7 +1369,7 @@ function buildSpellItem({
   formulaDano = '',
   tipoDano = '',
   formulaCura = '',
-  effects = [],
+  effects = null,
   preparada = true,
   folder = null,
   source = ''
@@ -1401,7 +1408,7 @@ function buildSpellItem({
     resObj = { ...resObj, ...resistencia };
   }
   if (!resObj.atributo) {
-    if (finalTipo === 'arc') resObj.atributo = 'int';
+    if (finalTipo === 'arc' || finalTipo === 'uni') resObj.atributo = 'int';
     else if (finalTipo === 'div') resObj.atributo = 'sab';
   }
 
@@ -1429,13 +1436,45 @@ function buildSpellItem({
     }
   }
   const finalRolls = normalizeRolls(rawRolls);
-  const finalImg = img || resolveIcon({ name, type: 'magia' });
+  const { isVerifiedIconPath, repairBrokenIconPath } = require('./icon-resolver');
+  const rawImg = img || resolveIcon({ name, type: 'magia' });
+  const finalImg = repairBrokenIconPath(rawImg, { name, type: 'magia' });
 
-  const builtEffects = (effects || []).map(eff => (eff && eff._id && /^[a-zA-Z0-9]{16}$/.test(eff._id) && eff.changes) ? eff : buildActiveEffect({
-    ...eff,
-    img: eff.img || finalImg,
-    origin: eff.origin || `Item.${_id}`
-  }));
+  let sourceEffects = Array.isArray(effects) ? effects : [];
+  if (effects === null || sourceEffects.length === 0) {
+    try {
+      const { findSpell } = require('./spell-library');
+      const canon = findSpell(name);
+      if (canon && Array.isArray(canon.effects) && canon.effects.length > 0) {
+        sourceEffects = canon.effects;
+      }
+    } catch {
+      // Índice ausente em testes isolados
+    }
+  }
+
+  const builtEffects = sourceEffects.map(eff => {
+    const candidateImg = eff?.img || finalImg;
+    const effImg = isVerifiedIconPath(candidateImg)
+      ? candidateImg
+      : repairBrokenIconPath(candidateImg, { name: eff?.name || name, type: 'magia' });
+    return (eff && eff._id && /^[a-zA-Z0-9]{16}$/.test(eff._id) && eff.system?.abilityUse && eff.flags?.tormenta20)
+      ? { ...eff, img: effImg, origin: eff.origin || `Item.${_id}` }
+      : buildActiveEffect({
+          id: eff?._id || null,
+          name: eff?.name || name,
+          img: effImg,
+          disabled: Boolean(eff?.disabled),
+          type: eff?.type || 'base',
+          changes: eff?.changes || [],
+          duration: eff?.duration || undefined,
+          description: eff?.description || '',
+          origin: eff?.origin || `Item.${_id}`,
+          transfer: eff?.transfer ?? false,
+          statuses: eff?.statuses || [],
+          flags: eff?.flags || {}
+        });
+  });
 
   return {
     _id,
@@ -1974,6 +2013,169 @@ function buildHazardActor({
   };
 }
 
+const PORTE_TO_ROOMS = { min: 0, mod: 3, bas: 6, for: 9, gra: 12, sup: 15 };
+const PORTE_ALIASES = { peq: 'mod', med: 'bas', eno: 'gra', col: 'sup' };
+
+/**
+ * Constrói um Ator do tipo Base/Domínio ("bases") conforme DataModel v13/v14 Tormenta20
+ */
+function buildBaseActor({
+  name,
+  tipo = 'Base',
+  porte = 'bas',
+  rooms = null,
+  seguranca = 0,
+  segurancaBonus = 0,
+  biography = '',
+  source = 'Tormenta20',
+  img = null,
+  items = [],
+  folder = null
+}) {
+  const _id = generateId();
+  const finalImg = img || resolveIcon({ name, type: 'bases' });
+  const tokenSrc = resolveToken({ name });
+  const normPorte = PORTE_ALIASES[porte] || (Object.prototype.hasOwnProperty.call(PORTE_TO_ROOMS, porte) ? porte : 'bas');
+  const baseSeg = Number(seguranca || 0);
+  const bonusSeg = Number(segurancaBonus || 0);
+  const totalRooms = Number.isFinite(Number(rooms)) && rooms !== null ? Number(rooms) : (PORTE_TO_ROOMS[normPorte] ?? 6);
+  const bioVal = String(biography || '').trim();
+
+  const actorDoc = {
+    _id,
+    name,
+    type: 'bases',
+    img: finalImg,
+    system: {
+      tipo: String(tipo || ''),
+      porte: normPorte,
+      rooms: totalRooms,
+      seguranca: {
+        base: baseSeg,
+        bonus: bonusSeg,
+        total: baseSeg + bonusSeg
+      },
+      residentes: [],
+      detalhes: {
+        biography: {
+          value: bioVal.startsWith('<') ? bioVal : `<p>${bioVal}</p>`,
+          public: ''
+        },
+        source: String(source || 'Tormenta20')
+      },
+      attributes: {
+        movement: {
+          walk: { base: 0, bonus: [] },
+          climb: { base: 0, bonus: [] },
+          burrow: { base: 0, bonus: [] },
+          swim: { base: 0, bonus: [] },
+          fly: { base: 0, bonus: [] },
+          hover: false,
+          tags: [],
+          unit: 'm'
+        }
+      }
+    },
+    prototypeToken: {
+      name,
+      actorLink: true,
+      texture: { src: tokenSrc },
+      width: 2,
+      height: 2
+    },
+    items: [],
+    effects: [],
+    folder,
+    sort: 0,
+    ownership: { default: 0 },
+    flags: {},
+    _stats: {
+      coreVersion: '13.351',
+      systemId: 'tormenta20',
+      systemVersion: '1.5.015',
+      createdTime: Date.now(),
+      modifiedTime: Date.now(),
+      lastModifiedBy: 'kL8nfmJOQTqjeU2x'
+    }
+  };
+
+  const embeddedDocs = [];
+  for (const it of items) {
+    const builtItem = buildPropertyItem({ ...it });
+    actorDoc.items.push(builtItem._id);
+    embeddedDocs.push({
+      key: `!actors.items!${_id}.${builtItem._id}`,
+      typePath: '!actors.items!',
+      doc: builtItem
+    });
+  }
+
+  return { actorDoc, embeddedDocs };
+}
+
+/**
+ * Constrói Item de Base: "comodo" ou "mobilia"
+ */
+function buildPropertyItem({
+  name,
+  type = 'comodo',
+  description = '',
+  preco = 0,
+  residentes = true,
+  source = 'Tormenta20',
+  img = null,
+  tags = [],
+  effects = [],
+  folder = null
+}) {
+  const _id = generateId();
+  const safeType = type === 'mobilia' ? 'mobilia' : 'comodo';
+  const finalImg = (!img || img === 'icons/svg/mystery-man.svg')
+    ? resolveIcon({ name, type: safeType })
+    : img;
+  const descVal = String(description || '').trim();
+  const builtEffects = effects.map(eff => (eff && eff._id && /^[a-zA-Z0-9]{16}$/.test(eff._id) && eff.changes) ? eff : buildActiveEffect({
+    ...eff,
+    img: eff.img || finalImg,
+    origin: eff.origin || `Item.${_id}`
+  }));
+
+  return {
+    _id,
+    name,
+    type: safeType,
+    img: finalImg,
+    system: {
+      description: {
+        value: descVal.startsWith('<') ? descVal : `<p>${descVal}</p>`,
+        unidentified: ''
+      },
+      preco: Number(preco || 0),
+      source: String(source || 'Tormenta20'),
+      origin: '',
+      tags: Array.isArray(tags) ? tags.filter(Boolean) : [],
+      rolltags: [],
+      automationtags: [],
+      chatFlavor: '',
+      chatGif: '',
+      residentes: Boolean(residentes)
+    },
+    effects: builtEffects,
+    folder,
+    sort: 0,
+    ownership: { default: 0 },
+    flags: {},
+    _stats: {
+      coreVersion: '13.351',
+      systemId: 'tormenta20',
+      systemVersion: '1.5.015',
+      createdTime: Date.now(),
+      modifiedTime: Date.now(),
+      lastModifiedBy: 'kL8nfmJOQTqjeU2x'
+    }
+  };
+}
+
 /**
  * Constrói um Personagem Jogador (PC / Character)
  */
@@ -2343,6 +2545,8 @@ module.exports = {
   buildNpcActor,
   buildCanonicalBiography,
   buildHazardActor,
+  buildBaseActor,
+  buildPropertyItem,
   buildCharacterActor,
   buildMacro,
   buildRollTable,

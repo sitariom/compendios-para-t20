@@ -68,6 +68,17 @@ async function main() {
         assert(!names.has(norm), `${mat}/${a.name}: sem duplicidade na edição`);
         names.add(norm);
 
+        const tok = a.prototypeToken?.texture?.src || '';
+        assert(tok.includes('assets/tokens/') && tok.endsWith('.png'), `${mat}/${a.name}: token PNG 2MTT (${tok})`);
+
+        if (a.type === 'hazard') {
+          const det = a.system?.detalhes || {};
+          assert(a.system?.attributes?.nd !== undefined && a.system?.attributes?.nd !== null, `${mat}/${a.name}: hazard com ND`);
+          assert(Boolean(det.goal || det.effects || det.actions), `${mat}/${a.name}: hazard com detalhes`);
+          assert(/Fonte:/i.test([det.goal, det.effects, det.actions].join(' ')), `${mat}/${a.name}: hazard cita Fonte`);
+          continue;
+        }
+
         const skills = Object.keys(a.system?.pericias || {}).length;
         assert(skills >= 34, `${mat}/${a.name}: >= 34 perícias (${skills})`);
 
@@ -76,9 +87,7 @@ async function main() {
         assert(def && Number(def.base) + des === Number(def.value), `${mat}/${a.name}: Defesa coerente (${def?.base}+${des}=${def?.value})`);
 
         const img = a.img || '';
-        const tok = a.prototypeToken?.texture?.src || '';
         assert(img.includes('assets/tokens/') && img.endsWith('.png'), `${mat}/${a.name}: retrato PNG 2MTT (${img})`);
-        assert(tok.includes('assets/tokens/') && tok.endsWith('.png'), `${mat}/${a.name}: token PNG 2MTT (${tok})`);
 
         const bio = a.system?.detalhes?.biography?.value || a.system?.detalhes?.biografia?.value || '';
         assert(bio.includes('#800000') && bio.includes('#006400') && /Fonte:/i.test(bio), `${mat}/${a.name}: biografia canônica com dupla voz e Fonte`);

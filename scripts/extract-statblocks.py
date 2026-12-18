@@ -124,8 +124,8 @@ def limpa(texto):
 # RE_RUIDO rejeita qualquer linha que contenha "ND", entao o nome era perdido e a linha de prosa
 # acima dele acabava virando nome ("agredindo qualquer um proximo..."). Separar o rotulo antes
 # de validar devolve o nome impresso - e o ND continua vindo do bloco, nao do palpite.
-RE_NOME_COM_ND = re.compile(r'^(?P<nome>\S.*?)\s{2,}(?P<nd>ND\s+[\d/]+)\s*$', re.I)
-RE_ND_NO_FIM = re.compile(r'^(?P<nome>.*?)\s*\bND\s+[\d/]+\s*$', re.I)
+RE_NOME_COM_ND = re.compile(r'^(?P<nome>\S.*?)\s{2,}(?P<nd>\(?\s*ND\s+[\d/]+\s*\)?)\s*$', re.I)
+RE_ND_NO_FIM = re.compile(r'^(?P<nome>.*?)\s*\(?\bND\s+[\d/]+\)?\s*$', re.I)
 
 
 def nome_sem_nd(linha):
@@ -137,13 +137,33 @@ def nome_sem_nd(linha):
     return texto
 
 
+def normalizar_versalete(nome):
+    """Normaliza títulos em versalete misto do PDF (ex.: 'aranha GIGanTe' -> 'Aranha Gigante')."""
+    if not nome:
+        return nome
+    tem_versalete = nome[0].islower() or len(re.findall(r'[a-zà-ú][A-ZÀ-Ú]', nome)) >= 2
+    if not tem_versalete:
+        return nome
+    preps = {'de', 'do', 'da', 'dos', 'das', 'e', 'em', 'o', 'a', 'os', 'as', 'com', 'para', 'sob'}
+    palavras = nome.split()
+    saida = []
+    for idx, p in enumerate(palavras):
+        low = p.lower()
+        if idx > 0 and low in preps:
+            saida.append(low)
+        else:
+            saida.append(low[:1].upper() + low[1:])
+    return ' '.join(saida)
+
+
 def nome_valido(nome):
     """Um nome de criatura aceito por todos os caminhos do recorte.
 
     Antes cada caminho repetia `3 <= len <= 70 and not RE_RUIDO`, e uma linha de PROSA que
     terminava em `ND 2` (ou que estava logo acima da linha de tipo) entrava como nome — o ator
     nascia chamado "ainda não foi corroborada.". Nome de ficha é título: curto, começa em
-    maiúscula, não termina em pontuação de frase e não é rótulo de sistema.
+    maiúscula (ou versalete misto com maiúsculas internas), não termina em pontuação de frase e
+    não é rótulo de sistema.
     """
     nome = limpa(nome)
     if not (3 <= len(nome) <= 70) or len(nome.split()) > 6:
@@ -152,7 +172,10 @@ def nome_valido(nome):
         return False
     if RE_RUIDO.search(nome) or RE_SISTEMA.match(nome):
         return False
-    if not (nome[0].isupper() or nome[0].isdigit()):
+    if re.match(r'^(?:de|do|da|dos|das|e|ou|em|para|com|que|um|uma|os|as)\b', nome, re.I):
+        return False
+    tem_versalete_misto = any(c.isupper() for c in nome) and nome[0].islower()
+    if not (nome[0].isupper() or nome[0].isdigit() or tem_versalete_misto):
         return False
     return True
 
@@ -254,7 +277,7 @@ FRACOES = {'\u00bd': '1/2', '\u2153': '1/3', '\u2154': '2/3', '\u00bc': '1/4', '
 
 def nd_normalizado(rotulo):
     """`ND ½` → `ND 1/2`: o ND é lido por expressão que espera dígitos e barra."""
-    texto = limpa(rotulo)
+    texto = limpa(rotulo).strip('() ')
     for chave, valor in FRACOES.items():
         texto = texto.replace(chave, valor)
     m = re.match(r'^ND\s*([\d/]+)\s*$', texto, re.I)
@@ -305,29 +328,29 @@ def cabecalho_com_nd(texto):
 
 
 def cabecalho_pendente(pagina):
-    """Título impresso no pé da página cuja caixa (`Defesa`…) continua na página seguinte.
+    """Título impresso no fim de uma coluna/página cuja caixa (`Defesa`…) continua na página seguinte.
 
     Em Dragon Brasil a ficha do Capitão Mercenário (ND 8) tem o título no fim da p. 43 e a caixa
-    inteira na p. 44. Perder o título era perder a ficha: sem nome ela não entra no recorte.
-    Só é pendente o título que está ABAIXO de toda `Defesa` da página — título com caixa na
-    própria página não vaza para a seguinte.
+    inteira na p. 44; em Ghanor (`PUB-GHANOR-RPG` p. 247) o título fica na coluna direita enquanto
+    a coluna esquerda já teve `Defesa`. Só é pendente o título sem `Defesa` abaixo dele na mesma
+    coluna da página.
     """
     lista = blocos(pagina)
     defesas = [b for b in lista if RE_DEFESA.search(re.sub(r'\s+', ' ', b['texto']))]
-    if not defesas:
-        return None
-    ultima_defesa = max(b['y1'] for b in defesas)
     candidatos = []
     for b in lista:
-        if b['y0'] <= ultima_defesa:
+        tem_defesa_abaixo_na_coluna = any(
+            sobrepoe(b, d) >= 0.3 and d['y0'] > b['y0'] for d in defesas
+        )
+        if tem_defesa_abaixo_na_coluna:
             continue
         titulo = cabecalho_com_nd(b['texto'])
         if titulo:
-            candidatos.append((b['y0'], titulo))
+            candidatos.append((b['x0'], b['y0'], titulo))
     if not candidatos:
         return None
-    candidatos.sort(key=lambda c: c[0])
-    return candidatos[-1][1]
+    candidatos.sort(key=lambda c: (c[0], c[1]))
+    return candidatos[-1][2]
 
 
 RE_CORPO_A_CORPO = re.compile(r'[Cc]or[Pp]o a [Cc]or[Pp]o\s+[A-ZÀ-Ú]')
@@ -406,6 +429,8 @@ def fichas_da_pagina(numero, pagina, pendente=None):
         pos_defesa = next((k for k, l in enumerate(linhas) if RE_DEFESA.search(l)), None)
         if pos_defesa is not None:
             prefixo.extend(linhas[:pos_defesa])
+        nd = None
+        cabecalho = None
         for k, linha in enumerate(prefixo):
             # O tamanho é obrigatório aqui também: sem ele a PROSA da caixa anterior entrava
             # como tipo — em DB-0207 p. 44 "dragão capaz de enfrentá-la." casava `Drag[ãa]o` e
@@ -415,12 +440,20 @@ def fichas_da_pagina(numero, pagina, pendente=None):
             # Volta sobre rótulos "(ND 1/2)" até achar o nome de verdade.
             pos = k - 1
             while pos >= 0 and re.match(r'[(]? *ND', prefixo[pos], re.I):
+                if nd is None:
+                    m_nd = RE_ND.search(prefixo[pos])
+                    if m_nd:
+                        nd = nd_normalizado(m_nd.group(0))
                 pos -= 1
             if pos < 0:
                 continue
             candidato = nome_sem_nd(prefixo[pos])
             if nome_valido(candidato):
                 nome, tipo = candidato, linha
+                if nd is None:
+                    m_nd = RE_ND.search(prefixo[pos])
+                    if m_nd:
+                        nd = nd_normalizado(m_nd.group(0))
                 break
         if not nome:
             # Fallback: o nome estava no rotulo "Nome    ND x" e a linha acima era prosa.
@@ -433,8 +466,6 @@ def fichas_da_pagina(numero, pagina, pendente=None):
                     if nome_valido(candidato):
                         nome, tipo = candidato, linha_tipo
                         break
-        nd = None
-        cabecalho = None
         if not nome:
             # Título de ficha de revista: nome + `ND n` no fim do bloco de prosa acima, e a linha
             # de tipo abrindo o bloco da `Defesa`. Só vale o título mais próximo ACIMA na mesma
@@ -462,11 +493,13 @@ def fichas_da_pagina(numero, pagina, pendente=None):
                     nd = nd_normalizado(rotulo_nd)
                     cabecalho = bloco_titulo['texto']
         if not nome and pendente:
-            # Título da página anterior: só vale para a PRIMEIRA caixa da página, que é a
-            # continuação dele. Qualquer outra caixa herdaria o nome do vizinho de cima.
-            defesas = [b for b in lista if RE_DEFESA.search(re.sub(r'\s+', ' ', b['texto']))]
-            if defesas and min(defesas, key=lambda b: b['y0']) is bloco:
+            # Título da página anterior: só vale para a PRIMEIRA caixa da página (em ordem de leitura),
+            # que é a continuação dele.
+            defesas = [b for b in ordem if RE_DEFESA.search(re.sub(r'\s+', ' ', b['texto']))]
+            if defesas and defesas[0] is bloco:
                 linha_tipo = next((l for l in linhas if eh_linha_de_tipo(l)), None)
+                if not linha_tipo:
+                    linha_tipo = next((l for l in prefixo if eh_linha_de_tipo(l)), None)
                 if linha_tipo:
                     nome, tipo = pendente[0], linha_tipo
                     nd = pendente[1]
@@ -474,10 +507,10 @@ def fichas_da_pagina(numero, pagina, pendente=None):
             continue
 
         partes = [bloco['texto']]
-        # Corpo da ficha: desce enquanto o bloco estiver logo abaixo da Defesa (mesma
-        # coluna/faixa) e para em Equipamento/Tesouro, que fecham a caixa.
-        limite_y = bloco['y1'] + 220
-        for j in range(i + 1, min(i + 20, len(lista))):
+        # Corpo da ficha: desce enquanto o bloco estiver abaixo da Defesa (mesma coluna) e para em
+        # Equipamento/Tesouro, que fecham a caixa.
+        limite_y = bloco['y1'] + 450
+        for j in range(i + 1, min(i + 30, len(lista))):
             vizinho = lista[j]
             if vizinho['y0'] > limite_y:
                 break
@@ -565,7 +598,7 @@ def fichas_da_pagina(numero, pagina, pendente=None):
             faltando.append('atributos')
         achadas.append({
             'pagina': numero,
-            'nome': nome,
+            'nome': normalizar_versalete(nome),
             'tipo_linha': tipo,
             'nd': nd,
             'texto': texto,
@@ -616,7 +649,8 @@ def continuacao_de_corpo(ficha, proxima):
     # Duas colunas podem abrir no topo: em DB-0207 p. 73 o título de OUTRA criatura ("A Besta da
     # Floresta") fica 2pt acima do corpo que continua a ficha. A coluna da continuação é a que
     # traz texto de corpo, não a que traz um nome solto — por isso o critério é o volume de texto.
-    cabeca = [b for b in lista if b['y0'] <= 130]
+    ordem = ordem_de_leitura(lista)
+    cabeca = [b for b in lista if b['y0'] <= 150]
     if not cabeca:
         return None  # a página seguinte não abre com corpo de ficha
     # Corpo de ficha se reconhece pelo vocabulário do bloco (`Pontos de Vida`, `Deslocamento`,
@@ -626,20 +660,21 @@ def continuacao_de_corpo(ficha, proxima):
         b for b in cabeca
         if re.search(r'Pontos [Dd]e [Vv]ida|Deslocamento|Corpo a Corpo|[ÀA] Dist[âa]ncia|For\s*' + VALOR_CHARS, b['texto'])
     ]
-    abertura = max(corpo_de_ficha or cabeca, key=lambda b: len(b['texto']))
-    for indice, bloco in enumerate(lista):
-        # A continuação mora na MESMA coluna do bloco de abertura: em DB-0207 p. 40 o corpo da
-        # Dreamfyre abre na coluna da esquerda e a `Defesa` do Fumaresia (coluna da direita) era
-        # lida antes dos atributos, abortando a junção e perdendo a ficha inteira.
-        if sobrepoe(abertura, bloco) < 0.3:
+    if corpo_de_ficha:
+        abertura = max(corpo_de_ficha, key=lambda b: len(b['texto']))
+        candidatos = [b for b in ordem if sobrepoe(abertura, b) >= 0.3]
+    else:
+        candidatos = ordem
+    for bloco in candidatos:
+        if RE_SO_NUMERO.match(limpa(bloco['texto'])):
             continue
         achatado = re.sub(r'\s+', ' ', bloco['texto'])
-        if RE_DEFESA.search(achatado) or cabecalho_com_nd(bloco['texto']):
-            return None  # começou outra criatura
+        if RE_DEFESA.search(achatado) or eh_criatura_nova(bloco['texto']) or cabecalho_com_nd(bloco['texto']):
+            return None
         partes.append(bloco['texto'])
         if RE_ATRIBUTOS_LINHA.search(achatado):
             return chr(10).join(limpa(p) for p in partes)
-        if bloco['y0'] > 320:
+        if not corpo_de_ficha and bloco['y0'] > 720:
             return None
     return None
 

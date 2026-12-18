@@ -1,14 +1,17 @@
 {
   "material_id": "DB-0150",
-  "gerado_em": "2026-12-07T04:24:31.641Z",
-  "paginas_t20": 0,
-  "diarios": 0,
-  "rejeitadas": 63,
+  "gerado_em": "2026-12-18T02:16:34.187Z",
+  "paginas_t20": 4,
+  "diarios": 1,
+  "rejeitadas": 59,
   "motivos": {
-    "CAPITULO_SEM_ASSINATURA_T20": 59,
+    "PAGINA_LEGADO": 15,
+    "CAPITULO_SEM_ASSINATURA_T20": 40,
     "SEM_TEXTO_UTIL": 4
   },
   "pack": "packs/revistas/dragao-brasil/edicao-150/db-0150-diarios",
   "concluido": true,
-  "diarios_nomes": []
+  "diarios_nomes": [
+    "STERNACHTEN DESTRUÍDA — Dragão Brasil #150, p. 23–26"
+  ]
 }

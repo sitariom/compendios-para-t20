@@ -1,14 +1,23 @@
 {
   "material_id": "DB-0203",
-  "gerado_em": "2026-12-07T04:24:35.436Z",
-  "paginas_t20": 0,
-  "diarios": 0,
-  "rejeitadas": 141,
+  "gerado_em": "2026-12-18T02:20:20.247Z",
+  "paginas_t20": 56,
+  "diarios": 7,
+  "rejeitadas": 85,
   "motivos": {
-    "CAPITULO_SEM_ASSINATURA_T20": 122,
+    "PAGINA_LEGADO": 11,
+    "CAPITULO_SEM_ASSINATURA_T20": 55,
     "SEM_TEXTO_UTIL": 19
   },
   "pack": "packs/revistas/dragao-brasil/edicao-203/db-0203-diarios",
   "concluido": true,
-  "diarios_nomes": []
+  "diarios_nomes": [
+    "O CENÁRIO — Dragão Brasil #203, p. 27–31",
+    "ATENTADO NA PONTE — Dragão Brasil #203, p. 56–65",
+    "RESUMO DA AVENTURA — Dragão Brasil #203, p. 74–83",
+    "O QUE É O LIVRO — Dragão Brasil #203, p. 84–93",
+    "Dragão Brasil #203 — p. 94–99",
+    "Dragão Brasil #203 — p. 101–110",
+    "CHEFE DE FASE — Dragão Brasil #203, p. 111–115"
+  ]
 }

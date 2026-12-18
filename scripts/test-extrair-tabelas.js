@@ -203,3 +203,33 @@ test('página com dois marcadores usa a face que fecha a lista', () => {
   assert.equal(tabela.formula, '1d6');
   assert.equal(tabela.itens.length, 6);
 });
+
+test('aceita faixas com "a" (`1 a 4)`) e "ou" com travessão (`1 ou 2 –`)', () => {
+  const pag = {
+    pagina: 10,
+    texto: [
+      'Mestre, role 1d6:',
+      '1 a 4) Cadáver comum.',
+      '5) Guardião das cinzas.',
+      '6) Soterrado vagante.'
+    ].join('\n')
+  };
+  const [t1] = detectarTabelasNaPagina(pag);
+  assert.ok(t1);
+  assert.equal(t1.itens.length, 3);
+  assert.deepEqual(t1.itens[0].range, [1, 4]);
+
+  const pagDb = {
+    pagina: 29,
+    texto: [
+      'Role 1d4 ou escolha:',
+      '1 ou 2 – Kobolds.',
+      '3 – Quatro bandidos.',
+      '4 – Dois lobos.'
+    ].join('\n')
+  };
+  const [t2] = detectarTabelasNaPagina(pagDb);
+  assert.ok(t2);
+  assert.equal(t2.itens.length, 3);
+  assert.deepEqual(t2.itens[0].range, [1, 2]);
+});

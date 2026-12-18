@@ -257,7 +257,7 @@ async function validateThreats() {
       `Residual em outros da Vontade da Emissária (esperado ${16 - 2 - 5 - 2}; obtido: ${skills.vont?.outros})`
     );
 
-    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + 'cassiella-fullgori.png', `Token 2MTT da Emissária (obtido: ${a.prototypeToken?.texture?.src})`);
+    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + 'emissaria-deturpada.png', `Token 2MTT da Emissária (obtido: ${a.prototypeToken?.texture?.src})`);
     assert(!String(a.prototypeToken?.texture?.src || '').includes('mystery-man'), 'Token da Emissária não é placeholder');
     assert(tokenFileExists(a.prototypeToken?.texture?.src), 'Arquivo de token da Emissária existe em assets/tokens/');
     assert(a.prototypeToken?.width === 1 && a.prototypeToken?.height === 1, 'Token da Emissária é 1x1 (Médio)');
@@ -339,7 +339,7 @@ async function validateThreats() {
     }
     assert(skills.vont?.outros === 0 - 0 - (-1) - 2, `Residual em outros da Vontade dos Zumbis (obtido: ${skills.vont?.outros})`);
 
-    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + 'tropa-de-mortos.png', `Token 2MTT dos Zumbis (obtido: ${a.prototypeToken?.texture?.src})`);
+    assert(a.prototypeToken?.texture?.src === TOKEN_PREFIX + '2mtt/deathtouchedzombie1.png', `Token 2MTT dos Zumbis (obtido: ${a.prototypeToken?.texture?.src})`);
     assert(tokenFileExists(a.prototypeToken?.texture?.src), 'Arquivo de token dos Zumbis existe em assets/tokens/');
     assert(!String(a.prototypeToken?.texture?.src || '').includes('mystery-man'), 'Token dos Zumbis não é placeholder');
     assert(iconExists(a.img), `Ícone do ator Zumbis existe no sistema (obtido: ${a.img})`);

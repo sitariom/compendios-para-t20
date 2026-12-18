@@ -209,14 +209,20 @@ async function main() {
   const ed210 = folderDB && (folderDB.folders || []).find((f) => f.name === 'Edição 210');
   check(() => assert(ed210 && ed210.packs.length === 2, 'Edição 210 não regularizada'), 'packFolders → Edição 210 regularizada');
 
-  // 2. Atores
+  // 2. Atores (4 NPCs + 1 Hazard)
   const docsAtores = await lerPack(PACKS.ameacas);
   const atores = docsAtores
     .filter((d) => d.key.startsWith('!actors!') && !d.key.startsWith('!actors.'))
     .map((d) => d.doc);
-  check(() => assert.strictEqual(atores.length, 4, `esperados 4 atores, obtidos ${atores.length}`), 'atores → quantidade');
+  const npcs = atores.filter((a) => a.type === 'npc');
+  const hazards = atores.filter((a) => a.type === 'hazard');
+  check(() => assert.strictEqual(npcs.length, 4, `esperados 4 NPCs, obtidos ${npcs.length}`), 'atores npc → quantidade');
+  for (const h of hazards) {
+    check(() => assert(/^[A-Za-z0-9]{16}$/.test(h._id), `_id inválido em hazard: ${h._id}`), `${h.name} → _id 16 caracteres`);
+    check(() => assert(h.system?.attributes?.nd !== undefined && h.system?.attributes?.nd !== null, 'hazard sem ND'), `${h.name} → ND definido`);
+  }
 
-  for (const ator of atores) {
+  for (const ator of npcs) {
     const alvo = ESPERADO[ator.name];
     check(() => assert(alvo, `ator inesperado: ${ator.name}`), `ator → "${ator.name}" previsto`);
     if (!alvo) continue;

@@ -1,14 +1,18 @@
 {
   "material_id": "DB-0158",
-  "gerado_em": "2026-12-07T04:24:31.993Z",
-  "paginas_t20": 0,
-  "diarios": 0,
-  "rejeitadas": 108,
+  "gerado_em": "2026-12-18T02:19:46.217Z",
+  "paginas_t20": 11,
+  "diarios": 2,
+  "rejeitadas": 97,
   "motivos": {
-    "CAPITULO_SEM_ASSINATURA_T20": 79,
-    "SEM_TEXTO_UTIL": 29
+    "CAPITULO_SEM_ASSINATURA_T20": 56,
+    "SEM_TEXTO_UTIL": 29,
+    "PAGINA_LEGADO": 12
   },
   "pack": "packs/revistas/dragao-brasil/edicao-158/db-0158-diarios",
   "concluido": true,
-  "diarios_nomes": []
+  "diarios_nomes": [
+    "LIVROS E MESAS — Dragão Brasil #158, p. 9–17",
+    "Dragão Brasil #158 — p. 34–35"
+  ]
 }

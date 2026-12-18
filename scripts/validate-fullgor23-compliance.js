@@ -114,7 +114,7 @@ async function validateThreats() {
     assert(ID_RE.test(id), `ID de 16 caracteres: "${key}" → "${id}" (len=${id.length})`);
     assert(doc._id === id, `_id "${doc._id}" coerente com a chave "${key}"`);
     // Os itens embutidos usam IDs gerados (mesma convenção das edições 25–33).
-    if (!key.startsWith('!actors.items!')) {
+    if (!key.startsWith('!actors.items')) {
       assert(/^fld023/i.test(id), `ID com prefixo fld023: "${id}"`);
     }
   }

@@ -21,7 +21,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
-const { isCanonicalSpell, findSpell } = require('./spell-library');
+const { isCanonicalSpell, findSpell, findSupplementSpell } = require('./spell-library');
 const { validateAtaqueRoll } = require('./reparar-ataque-rolls');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -81,24 +81,34 @@ function materialIdFromPackName(packPath) {
   const rt = base.match(/^rt20-(\d{2,3})-/i);
   if (rt) return `RT20-${rt[1].padStart(3, '0')}`;
   if (/^pub-/i.test(base)) {
-    const slug = base.replace(/-(ameacas|itens|poderes|magias|diarios|tabelas|macros)$/i, '').toLowerCase();
+    const slug = base.replace(/-(ameacas|itens|poderes|magias|diarios|tabelas|macros|classes|racas|consumiveis|tesouros|bases|armas|equipamentos)$/i, '').toLowerCase();
     const PUB_ALIASES = {
       'pub-ameacas-art': 'PUB-AMEACAS-DE-ARTON',
+      'pub-atlas-art': 'PUB-ATLAS-DE-ARTON',
       'pub-best-art': 'PUB-BESTIARIO-DE-ARTON',
+      'pub-col-arton': 'PUB-COLECAO-ARTON-ENCARTES',
       'pub-cor-rubi': 'PUB-CORACAO-DE-RUBI',
       'pub-deuses-art': 'PUB-DEUSES-DE-ARTON',
+      'pub-deuses-men': 'PUB-GUIA-DE-DEUSES-MENORES',
       'pub-duelo-drag': 'PUB-DUELO-DE-DRAGOES',
+      'pub-enc-deuses': 'PUB-ENCARTES-MUNDOS-DOS-DEUSES',
+      'pub-faq-123': 'PUB-FAQ-123',
       'pub-fdt-arco1': 'PUB-FIM-DOS-TEMPOS-1',
       'pub-fdt-arco2': 'PUB-FIM-DOS-TEMPOS-2',
       'pub-folclore': 'PUB-BESTIARIO-FOLCLORE',
       'pub-fullgor': 'PUB-FULLGOR-DOS-DEUSES',
+      'pub-gha-av': 'PUB-GHANOR-SO-AVENTURAS',
       'pub-gha-buscas': 'PUB-GHANOR-LIVRO-DAS-BUSCAS',
+      'pub-ghanor-rpg': 'PUB-GHANOR-RPG',
       'pub-guerra-art': 'PUB-GUERRA-ARTONIANA',
       'pub-guia-npcs': 'PUB-GUIA-DE-NPCS',
       'pub-lib-valk': 'PUB-A-LIBERTACAO-DE-VALKARIA',
       'pub-livro-base': 'PUB-LIVRO-BASICO',
+      'pub-skyfall': 'PUB-SKYFALL-RPG',
       'pub-so-av': 'PUB-SO-AVENTURAS-T20',
-      'pub-vis-vectora': 'PUB-UMA-VISITA-A-VECTORA'
+      'pub-torre-pesadelos': 'PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS',
+      'pub-vis-vectora': 'PUB-UMA-VISITA-A-VECTORA',
+      'pub-voz-mares': 'PUB-VOZ-DAS-MARES'
     };
     return PUB_ALIASES[slug] || `PUB-${slug.replace(/^pub-/, '').toUpperCase()}`;
   }
@@ -132,6 +142,8 @@ async function listActorPacksOutsidePublications() {
     .filter((p) => fs.existsSync(path.join(p.dir, 'CURRENT')));
 }
 
+const VALID_BASE_PORTES = new Set(['min', 'mod', 'bas', 'for', 'gra', 'sup']);
+
 async function validateActorPack(pack, extraction) {
   const docs = await readPack(pack.dir);
   const legado = pack.materialId.startsWith('LEGADO-');
@@ -140,9 +152,43 @@ async function validateActorPack(pack, extraction) {
   let atores = 0;
   for (const { doc } of docs) {
     checkItemAtaqueRolls(pack.materialId, packName, doc);
+    if (doc.type === 'hazard') {
+      atores++;
+      ok();
+      if (doc.system?.attributes?.nd === undefined || doc.system?.attributes?.nd === null) {
+        fail(pack.materialId, `${packName} → ${doc.name}`, 'hazard sem system.attributes.nd');
+      }
+      const det = doc.system?.detalhes || {};
+      ok();
+      if (!String(det.actions || '').trim() && !String(det.effects || '').trim() && !String(det.goal || '').trim()) {
+        fail(pack.materialId, `${packName} → ${doc.name}`, 'hazard sem detalhes (actions/effects/goal)');
+      }
+      checkActorToken(pack.materialId, packName, doc, { allowMystery: legado });
+      continue;
+    }
+    if (doc.type === 'bases') {
+      atores++;
+      const sys = doc.system || {};
+      ok();
+      if (!VALID_BASE_PORTES.has(String(sys.porte || ''))) {
+        fail(pack.materialId, `${packName} → ${doc.name}`, `bases.porte inválido: "${sys.porte}" (esperado min|mod|bas|for|gra|sup)`);
+      }
+      ok();
+      if (!Number.isFinite(Number(sys.rooms)) || Number(sys.rooms) < 0) {
+        fail(pack.materialId, `${packName} → ${doc.name}`, `bases.rooms inválido: ${sys.rooms}`);
+      }
+      const seg = sys.seguranca || {};
+      ok();
+      if (Number(seg.total) !== Number(seg.base || 0) + Number(seg.bonus || 0)) {
+        fail(pack.materialId, `${packName} → ${doc.name}`, `bases.seguranca.total (${seg.total}) difere de base+bonus`);
+      }
+      checkActorToken(pack.materialId, packName, doc, { allowMystery: legado });
+      continue;
+    }
     if (doc.type !== 'npc') continue;
     atores++;
     checkBiography(pack.materialId, doc, extraction, { mode, packDir: pack.dir });
+    checkActorToken(pack.materialId, packName, doc, { allowMystery: legado });
   }
   return { atores, sinal: legado ? 'divida' : 'gate' };
 }
@@ -187,6 +233,21 @@ function checkItemAtaqueRolls(material, packName, item) {
     const err = validateAtaqueRoll(roll);
     if (err) {
       fail(material, `${packName} → ${item.name}`, `${err} (quebra ItemT20.getAttackToHit no Foundry)`);
+    }
+  }
+}
+
+function checkActorToken(material, packName, actor, { allowMystery = false } = {}) {
+  const tok = String(actor.prototypeToken?.texture?.src || '');
+  const isLynel = /\blynel\b/i.test(actor.name || '');
+  ok();
+  if (tok.includes('lynel.png') && !isLynel) {
+    fail(material, `${packName} → ${actor.name}`, `token reutiliza fallback "lynel.png" em criatura não-Lynel`);
+  }
+  if (!allowMystery) {
+    ok();
+    if (!tok || tok.includes('mystery-man') || !tok.endsWith('.png')) {
+      fail(material, `${packName} → ${actor.name}`, `token não é PNG 2MTT válido: "${tok}"`);
     }
   }
 }
@@ -251,8 +312,10 @@ function checkItemClassification(material, packName, item) {
       fail(material, `${packName} → ${item.name}`, `magia.resistencia.txt não pode citar a CD (${res.txt}) — a CD pertence ao ator (attributes.cd)`);
     }
     const canonicaMagia = findSpell(item.name);
+    const suplementoMagia = !canonicaMagia ? findSupplementSpell(item.name) : null;
     ok();
-    if (/CD\s*\d/i.test(desc) && !(canonicaMagia && /CD\s*\d/i.test(canonicaMagia.description || ''))) {
+    const fixedInternalSave = !String(res.txt || '').trim() && /teste de [A-Za-zÀ-ú]+\s*\(CD\s*\d+\)/i.test(desc);
+    if (/CD\s*\d/i.test(desc) && !fixedInternalSave && !((canonicaMagia && /CD\s*\d/i.test(canonicaMagia.description || '')) || (suplementoMagia && /CD\s*\d/i.test(suplementoMagia.description || '')))) {
       fail(material, `${packName} → ${item.name}`, 'magia.system.description.value não pode citar a CD — o valor exibido na ficha é o atributo do ator');
     }
     if (canonicaMagia) {
@@ -264,6 +327,38 @@ function checkItemClassification(material, packName, item) {
           `${packName} → ${item.name}`,
           `magia.resistencia.txt divergente do sistema: esperado ${JSON.stringify(canonico)}, recebido ${JSON.stringify(res.txt || '')}`
         );
+      }
+      if (Array.isArray(canonicaMagia.effects) && canonicaMagia.effects.length > 0) {
+        ok();
+        if (!Array.isArray(item.effects) || item.effects.length === 0) {
+          fail(material, `${packName} → ${item.name}`, 'magia canônica sem ActiveEffects (effects: [])');
+        }
+      }
+    }
+  }
+
+  if (['comodo', 'mobilia'].includes(item.type)) {
+    const sys = item.system || {};
+    ok();
+    if (!Number.isFinite(Number(sys.preco)) || Number(sys.preco) < 0) {
+      fail(material, `${packName} → ${item.name}`, `${item.type}.preco inválido: ${sys.preco}`);
+    }
+    ok();
+    if (typeof sys.residentes !== 'boolean') {
+      fail(material, `${packName} → ${item.name}`, `${item.type}.residentes deve ser boolean`);
+    }
+  }
+
+  if (['poder', 'magia', 'arma', 'armadura', 'escudo', 'equipamento', 'consumivel', 'tesouro', 'classe', 'race', 'comodo', 'mobilia'].includes(item.type)) {
+    const rawDesc = String(item.system?.description?.value || '');
+    ok();
+    if (/Grunk Ferroforja/i.test(rawDesc)) {
+      fail(material, `${packName} → ${item.name}`, 'descrição de item contém fala inventada de Grunk Ferroforja');
+    }
+    if (!material.startsWith('LEGADO-') && !/^legado-/i.test(packName)) {
+      ok();
+      if (/\.\.\.\s*(<\/p>|\s*$)/.test(rawDesc)) {
+        fail(material, `${packName} → ${item.name}`, 'descrição truncada terminando em "..."');
       }
     }
   }
@@ -300,16 +395,24 @@ const vozesAutorais = (() => {
   return map;
 })();
 
+function decodeHtml(s) {
+  return String(s || '')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'");
+}
+
 function blocosDeBiografia(bio) {
   return [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/g)].map((m) => {
     // Estrutura canônica: "texto"<br /><span>— Autor</span>
     const partes = m[1].split(/<br\s*\/?>/i);
-    const corpo = (partes[0] || '')
-      .replace(/<[^>]+>/g, ' ')
+    const corpo = decodeHtml((partes[0] || '').replace(/<[^>]+>/g, ' '))
       .replace(/^["“”\s]+|["“”\s]+$/g, '')
       .replace(/\s+/g, ' ')
       .trim();
-    const autor = String(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
+    const autor = decodeHtml(((partes.slice(1).join(' ').match(/—\s*([^<]*)/) || [null, ''])[1] || '')).trim();
     return { corpo, autor };
   });
 }
@@ -614,6 +717,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
       checkItemClassification(materialId, packName, doc);
       if (doc.type === 'npc') {
         checkBiography(materialId, doc, extraction, { packDir: path.join(pubDir, packName) });
+        checkActorToken(materialId, packName, doc, { allowMystery: false });
         if (extraction) {
           checkStatblockFidelity(materialId, doc, extraction);
           checkCastingDc(materialId, doc);

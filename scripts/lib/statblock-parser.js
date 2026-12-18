@@ -122,7 +122,8 @@ function escolherNome(antes, idxTipo) {
     const linha = normalizaTexto(antes[i]);
     if (linha.length < 2 || linha.length > 70) continue;
     if (/^(de|do|da|dos|das|e|ou|com|para)\b/i.test(linha)) continue;
-    if (/^[a-záéíóúâêôãõç]/.test(linha)) continue;
+    // Aceita versalete misto (ex.: "aranha GIGanTe") se tiver maiúsculas internas, mas rejeita prosa minúscula
+    if (/^[a-záéíóúâêôãõç]/.test(linha) && !/[A-ZÁÉÍÓÚÂÊÔÃÕÇ]/.test(linha)) continue;
     if (/\d{2,}/.test(linha)) continue;
     if (/^(Corpo a Corpo|À Distância|Perícias|Tesouro|Deslocamento|Iniciativa)\b/i.test(linha)) continue;
     if (/^ND\s*\d/i.test(linha)) continue;

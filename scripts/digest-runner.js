@@ -34,15 +34,17 @@ const CATALOGO_PATH = path.join(CATALOGO_DIR, 'catalogo.json');
 const MATERIAIS_DIR = path.join(CATALOGO_DIR, 'materiais');
 const MODULE_PATH = path.join(ROOT, 'module.json');
 
-// Evidência FORTE de Tormenta20: mana (`PM`), `Pontos de Mana` (maiúsculo) ou bloco Defesa+Fort+Ref (único de T20).
-const RE_T20_FORTE = /\bPM\s*\d+|Pontos de Mana/g;
+// Evidência FORTE de Tormenta20: mana (`PM`), `Pontos de Mana`, bloco Defesa+Fort+Ref ou Pontos de Vida + Deslocamento m (q).
+const RE_T20_FORTE = /\bPM\s*\d+|Pontos de Mana|\bPontos de Vida\s+\d+[\s\S]{0,160}?Deslocamento\s+\d+m\s*\(\d+q\)/gi;
 const RE_T20_STATBLOCK = /\bDefesa\s+\d+,\s*Fort\s+[+–-]\d+,\s*Ref\s+[+–-]\d+/gi;
+// Marcadores mecânicos de regras T20 (usados quando o capítulo não tem marcador legado): custo em `1 PM`, Distinções, pré-requisitos.
+const RE_T20_REGRA = /\b[+-]?\d+\s*PM\b|Marca da Distin[cç][aã]o|Poder(?:es)? d[ae] Distin[cç][aã]o|Pr[eé]-requisitos?:|\bCD\s+(?:For|Des|Con|Int|Sab|Car|\d{2})\b|\bem\s+Tormenta20\b|\bmadeira\s+Tollon\b|\bmetal\s+arco-[íi]ris\b|Not[íi]cias\s+do\s+Mundo\s+de\s+Arton|Goblins\s+de\s+Valkaria/gi;
 // Evidência fraca: ficha com Defesa (Tormenta20 ou Tormenta RPG).
 const RE_T20_FRACA = /(^|[^A-Za-z])Defesa\s*\d+/gi;
-// Marcadores exclusivos do legado: D20 3.5, Tormenta RPG (CA / NP / BBA / Teste de Resist) e 3D&T.
+// Marcadores exclusivos do legado: D20 3.5, Tormenta RPG (CA / NP / BBA / Teste de Resist) e 3D&T / 3DeT Victory.
 // Nota: `For X, Des Y` NÃO é legado — Tormenta20 também imprime atributos nessa linha.
 const RE_LEGADO =
-  /Classe de Armadura|Teste de Resist|\bCA\s*\d+|\bLB\s*;|3D&T|\bd20\s*System|\bSL\s*\d+|\bNP\s*\d|\bFor\s+\d{2}\s*,\s*Des\s+\d{2}\s*,\s*Con\s+\d{2}(?=[\s\S]{0,400}(?:\bCA\b|\bNP\b|B[ôo]nus Base))/g;
+  /Classe de Armadura|Teste de Resist|\bCA\s*\d+|\bLB\s*;|3D&T|3DeT(?:\s*Victory)?|\bd20\s*System|\bSL\s*\d+|\bNP\s*\d|\bFor\s+\d{2}\s*,\s*Des\s+\d{2}\s*,\s*Con\s+\d{2}(?=[\s\S]{0,400}(?:\bCA\b|\bNP\b|B[ôo]nus Base))|\b(?:F|H|R|A|PdF)\s*\d+\s*,\s*(?:F|H|R|A|PdF)\s*\d+|\b(?:Ganho|Perda)\s+(?:no|na|em)\b|\bteste de (?:Poder|Habilidade)\b/g;
 // Página de publicidade/expediente: não vira diário.
 const RE_RUIDO =
   /expediente|expediente|diretor|redator|diagrama|revista drag[aã]o brasil|assine|assinatura|publicidade|promo[cç][aã]o|pre[cç]o|R\$\s*\d|catálogo|loja/i;
@@ -140,6 +142,7 @@ function marcadores(texto) {
   const t = String(texto || '');
   return {
     t20: contarOcorrencias(RE_T20_FORTE, t) + contarOcorrencias(RE_T20_STATBLOCK, t),
+    t20regra: contarOcorrencias(RE_T20_REGRA, t),
     t20fraco: contarOcorrencias(RE_T20_FRACA, t),
     legado: contarOcorrencias(RE_LEGADO, t)
   };
@@ -201,10 +204,12 @@ function agruparCapitulos(paginas, eraMaterial) {
 
   for (const cap of capitulos) {
     const t20 = cap.paginas.reduce((s, p) => s + p.t20, 0);
+    const t20regra = cap.paginas.reduce((s, p) => s + (p.t20regra || 0), 0);
     const t20fraco = cap.paginas.reduce((s, p) => s + (p.t20fraco || 0), 0);
     const legado = cap.paginas.reduce((s, p) => s + p.legado, 0);
     const sumDef = t20fraco;
     cap.t20 = t20;
+    cap.t20regra = t20regra;
     cap.t20fraco = t20fraco;
     cap.legado = legado;
     const hasT20Nd = cap.paginas.some((p) => /\bND\s*(?:\d+|1\/[24]|[½¼])/i.test(p.texto || ''));
@@ -212,7 +217,7 @@ function agruparCapitulos(paginas, eraMaterial) {
     // Livro de Tormenta20 aceita capítulo de lore (sem ficha). Em revista mista, páginas de
     // 3D&T/TRPG num mesmo capítulo não devem derrubar páginas com ficha/evidência FORTE de T20.
     if (eraMaterial === 'T20') cap.entra = legado === 0 || t20 + t20fraco >= legado || hasT20Ficha;
-    else cap.entra = hasT20Ficha || (t20 >= 1 && (legado === 0 || t20 + t20fraco >= legado)) || (legado === 0 && sumDef > 0 && hasT20Nd);
+    else cap.entra = hasT20Ficha || (t20 >= 1 && (legado === 0 || t20 + t20fraco >= legado)) || (legado === 0 && ((sumDef > 0 && hasT20Nd) || t20regra >= 2));
     if (!cap.entra) {
       for (const p of cap.paginas) {
         p.entra = false;

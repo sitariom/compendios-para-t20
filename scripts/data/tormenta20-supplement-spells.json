@@ -1,0 +1,4103 @@
+{
+  "gerado_em": "2026-12-15T05:39:04.130Z",
+  "total": 28,
+  "magias": {
+    "geiser caustico": {
+      "name": "Geiser Cáustico",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "2d6",
+              "acido",
+              ""
+            ]
+          ],
+          "adaptavel": "",
+          "versatil": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+1 PM)",
+          "origin": "Geiser Cáustico",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d6",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +1d6.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "yj8u78fpy4vvdmsm",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Terreno Ácido (+2 PM)",
+          "origin": "Geiser Cáustico",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Solo borbulha até fim da cena. Terreno difícil. 2d6 ácido por turno.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "qt3owrmj2spp5j0e",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "discricao": {
+      "name": "Discrição",
+      "img": "systems/tormenta20/icons/svg/scroll-unfurled.svg",
+      "rolls": [
+        {
+          "name": "Ataque",
+          "key": "ataque0",
+          "type": "ataque",
+          "parts": [
+            [
+              "1d20",
+              "",
+              ""
+            ],
+            [
+              "luta",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        },
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Discrição Base (-10 Percepção/Investigação)",
+          "origin": null,
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": true,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "mode": 2,
+              "value": "-10",
+              "priority": 10
+            },
+            {
+              "key": "system.pericias.inve.outros",
+              "mode": 2,
+              "value": "-10",
+              "priority": 10
+            }
+          ],
+          "description": "Penalidade em testes de Investigação e Percepção contra o alvo.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "yb1q6zcqzkyutmlo",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+1 PM: muda o alvo para 1 criatura. Requer 2° circulo.",
+          "origin": null,
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Permite alvejar 1 criatura em vez de si mesmo ou um objeto.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 1,
+          "_id": "cbxk79egi80k2atu",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+2 PM: aumenta a penalidade em testes para -15. Requer 2° circulo.",
+          "origin": null,
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": true,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "mode": 5,
+              "value": "-15",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.inve.outros",
+              "mode": 5,
+              "value": "-15",
+              "priority": 20
+            }
+          ],
+          "description": "Substitui a penalidade base de -10 por -15 em Percepção/Investigação.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 2,
+          "_id": "m0ugb6na4fw4i53o",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+3 PM: além do normal, o alvo não pode ser detectado por magias de adivinhação. Requer 4° circulo.",
+          "origin": null,
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 3
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Concede imunidade à detecção por magias de adivinhação.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 3,
+          "_id": "ma517s4rb79vskoe",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "ventania mistica": {
+      "name": "Ventania Mística",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [],
+      "effects": [],
+      "source": "Dragão Brasil 217"
+    },
+    "raio de plasma": {
+      "name": "Raio de Plasma",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "10d8",
+              "fogo",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+2 PM)",
+          "origin": "Raio de Plasma",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "2d8",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +2d8.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "m87m88wbvd0fv1qj",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Espada de Plasma (+2 PM)",
+          "origin": "Raio de Plasma",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/itens/equipamentos/espada-longa.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Cria espada de plasma (Sustentada). Ataque causa 10d8 fogo e ignora RD de objetos.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "sb1wurqadkipzmjg",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "nuvem tempestuosa": {
+      "name": "Nuvem Tempestuosa",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "2d8",
+              "eletricidade",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+1 PM)",
+          "origin": "Nuvem Tempestuosa",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d8",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +1d8.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "c5mw45yyec9wqgr8",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Trovões (Atordoar) (+2 PM)",
+          "origin": "Nuvem Tempestuosa",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Falha na resistência causa atordoamento por 1 rodada.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "75u4hbn17g2s06cn",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "simulacro de gelo eterno": {
+      "name": "Simulacro de Gelo Eterno",
+      "img": "systems/tormenta20/icons/svg/scroll-unfurled.svg",
+      "rolls": [],
+      "effects": [
+        {
+          "name": "+2 PM: Aumenta a duração em +1 semana.",
+          "origin": "Simulacro de Gelo Eterno",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Aumenta a duração da magia em uma semana.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 1,
+          "_id": "8aphd1ksdcwvaorm",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+2 PM: Reduz a penalidade nos testes de perícia do simulacro em 1.",
+          "origin": "Simulacro de Gelo Eterno",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Reduz a penalidade nos testes de perícia do simulacro em 1. Pode ser escolhido várias vezes.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 2,
+          "_id": "csd3sidwpmzl8wx6",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "dardo gelido": {
+      "name": "Dardo Gélido",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "2d6",
+              "frio",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Lento",
+          "origin": "Dardo Gélido",
+          "tint": "#87ceeb",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": 1,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk",
+              "mode": 2,
+              "value": "-3",
+              "priority": 20
+            }
+          ],
+          "description": "Todas as formas de deslocamento do personagem são reduzidas à metade (arredonde para baixo para o primeiro incremento de 1,5m) e ele não pode correr ou fazer investidas.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "o4bw3f618b93ljhn",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+1 PM: aumenta o dano em +1d6.",
+          "origin": "Dardo Gélido",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 0,
+              "value": "1d6",
+              "priority": 20
+            }
+          ],
+          "description": "+1 PM: aumenta o dano em +1d6.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "v78n2py9f8uokf4t",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+1 PM: aumenta o número de alvos em +1 (total de alvos limitado pelo círculo máximo de magia que você pode lançar).",
+          "origin": "Dardo Gélido",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "alvo",
+              "mode": 0,
+              "value": "+1",
+              "priority": 20
+            }
+          ],
+          "description": "+1 PM: aumenta o número de alvos em +1 (total de alvos limitado pelo círculo máximo de magia que você pode lançar).",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "atwdigs9mvvhyy79",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "transformacao em dragao": {
+      "name": "Transformação em Dragão",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Sopro Dracônico",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "8d6+8",
+              "",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Transformação Dracônica Base",
+          "origin": "Transformação em Dragão",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.atributos.for.outros",
+              "mode": 2,
+              "value": "2",
+              "priority": 20
+            },
+            {
+              "key": "system.atributos.con.outros",
+              "mode": 2,
+              "value": "2",
+              "priority": 20
+            },
+            {
+              "key": "system.atributos.int.outros",
+              "mode": 2,
+              "value": "2",
+              "priority": 20
+            },
+            {
+              "key": "system.atributos.car.outros",
+              "mode": 2,
+              "value": "2",
+              "priority": 20
+            },
+            {
+              "key": "system.attributes.defesa.outros",
+              "mode": 2,
+              "value": "5",
+              "priority": 20
+            }
+          ],
+          "description": "Transformação base em dragão concedendo bônus em atributos e defesa.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "nfuvmun02r8vcy2n",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+2 PM: aumenta o dano do sopro em +1d6+1.",
+          "origin": "Transformação em Dragão",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/poderes/ameacas/sopro.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 0,
+              "value": "1d6+1",
+              "priority": 20
+            }
+          ],
+          "description": "+2 PM: aumenta o dano do sopro em +1d6+1.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "1ojjumeex0tg5drm",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+2 PM: aumenta o bônus na Defesa em +1.",
+          "origin": "Transformação em Dragão",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.defesa.outros",
+              "mode": 2,
+              "value": "1",
+              "priority": 20
+            }
+          ],
+          "description": "+2 PM: aumenta o bônus na Defesa em +1.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "tl6kp6yftsi01o3n",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+6 PM: além do normal, asas de couro brotam de suas costas. Você recebe deslocamento de voo 18m.",
+          "origin": "Transformação em Dragão",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 6
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.movement.fly",
+              "mode": 2,
+              "value": "18",
+              "priority": 20
+            }
+          ],
+          "description": "+6 PM: além do normal, asas de couro brotam de suas costas. Você recebe deslocamento de voo 18m.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "2pre0wgyd5ohnxts",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+3 PM: você recebe uma arma natural de mordida (1d6, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possuir uma mordida, em vez disso seu dano aumenta em dois passos.",
+          "origin": "Transformação em Dragão",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 3
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/poderes/ameacas/mordida.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "+3 PM: você recebe uma arma natural de mordida (1d6, crítico x2, corte). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possuir uma mordida, em vez disso seu dano aumenta em dois passos.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "sucw2sdgvz07f3hi",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+3 PM: o bônus em atributos se torna +4.",
+          "origin": "Transformação em Dragão",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 3
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.atributos.for.outros",
+              "mode": 5,
+              "value": "4",
+              "priority": 20
+            },
+            {
+              "key": "system.atributos.con.outros",
+              "mode": 5,
+              "value": "4",
+              "priority": 20
+            },
+            {
+              "key": "system.atributos.int.outros",
+              "mode": 5,
+              "value": "4",
+              "priority": 20
+            },
+            {
+              "key": "system.atributos.car.outros",
+              "mode": 5,
+              "value": "4",
+              "priority": 20
+            }
+          ],
+          "description": "+3 PM: o bônus em atributos se torna +4.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "1sgl7hcdx06gwmbn",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "toque congelante": {
+      "name": "Toque Congelante",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "2d8 + 2",
+              "frio",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Falha na Resistência: Arrefecido",
+          "origin": "Item.ToqueCongelante",
+          "tint": "#0099ff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk",
+              "mode": 2,
+              "value": "-1.5",
+              "priority": 20
+            },
+            {
+              "key": "system.tracos.resistencias.frio.vulnerabilidade",
+              "mode": 5,
+              "value": "true",
+              "priority": 20
+            },
+            {
+              "key": "system.tracos.resistencias.fogo.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": 20
+            }
+          ],
+          "description": "Aplica condição Arrefecido.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 0,
+          "_id": "nrrv27padqu8slqg",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "Dragão Brasil 217"
+    },
+    "halito peconhento": {
+      "name": "Hálito Peçonhento",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "4d8",
+              "acido",
+              ""
+            ],
+            [
+              "4d8",
+              "veneno",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+2 PM)",
+          "origin": "Hálito Peçonhento",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d8",
+              "priority": 0
+            },
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d8",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano de ácido em +1d8 e o de veneno em +1d8.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "f6u17uhrjtvqtnw6",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "emular magia": {
+      "name": "Emular Magia",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Ataque",
+          "key": "ataque0",
+          "type": "ataque",
+          "parts": [
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "luta",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        },
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "+1 PM: a magia emulada pode ser de qualquer tipo, arcana ou divina",
+          "origin": "Emular Magia",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": true,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.resources.primary.value",
+              "mode": 2,
+              "value": "-1",
+              "priority": 20
+            }
+          ],
+          "description": "Permite emular magias de qualquer tipo (arcana ou divina)",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "dj9ru83qyd4n0tjq",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "Manual Básico Tormenta 20"
+    },
+    "necrofogo": {
+      "name": "Necrofogo",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano de Fogo",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "3d6",
+              "fogo",
+              ""
+            ]
+          ],
+          "adaptavel": "",
+          "versatil": ""
+        },
+        {
+          "name": "Dano de Trevas",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "3d6",
+              "trevas",
+              ""
+            ]
+          ],
+          "adaptavel": "",
+          "versatil": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Falha na Resistência: Decaído e Sangrando",
+          "origin": "Item.Necrofogo",
+          "tint": "#5a0000",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Aplica as condições Decaído e Sangrando.",
+          "transfer": false,
+          "statuses": [
+            "sangrando"
+          ],
+          "sort": 0,
+          "_id": "ju1oeke7sboqm0su",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "Dragão Brasil 217"
+    },
+    "impacto fulminante": {
+      "name": "Impacto Fulminante",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "4d6",
+              "eletricidade"
+            ],
+            [
+              "4d6",
+              "impacto"
+            ]
+          ],
+          "adaptavel": "",
+          "versatil": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+2 PM)",
+          "origin": "Impacto Fulminante",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d6",
+              "priority": 0
+            },
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d6",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta cada tipo de dano em +1d6.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "ii1l6pyfvmqwa9v2",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Múltiplos Alvos (+4 PM)",
+          "origin": "Impacto Fulminante",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 4
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Muda o alvo para criaturas escolhidas (requer 4º Círculo).",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "9pvxu5zuouijhwfo",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "jato corrosivo": {
+      "name": "Jato Corrosivo",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "2d6",
+              "acido",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+1 PM)",
+          "origin": "Jato Corrosivo",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d6",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +1d6.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "73d7m3b6jd8hsqfs",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Corrosão (Vulnerável) (+1 PM)",
+          "origin": "Jato Corrosivo",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Muda a resistência para Fortitude parcial. Se falhar, fica vulnerável.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "8fsyi57u4wco2fm7",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "invocar fagulha elemental": {
+      "name": "Invocar Fagulha Elemental",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [],
+      "effects": [
+        {
+          "name": "+1 PM: além do normal, o elemental fornece redução 10 contra o dano correspondente a seu tipo.",
+          "origin": "Invocar Fagulha Elemental",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 1,
+              "needCommit": true
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.tracos.resistencias.fogo.bonus",
+              "mode": 2,
+              "value": "10",
+              "priority": 20
+            },
+            {
+              "key": "system.tracos.resistencias.eletricidade.bonus",
+              "mode": 2,
+              "value": "10",
+              "priority": 20
+            }
+          ],
+          "description": "+1 PM: além do normal, o elemental fornece redução 10 contra o dano correspondente a seu tipo.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "enz3d1t41kgxsvum",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+2 PM: em vez do normal, o elemental recebe a habilidade de dois familiares, um comum e um elemental.",
+          "origin": "Invocar Fagulha Elemental",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "+2 PM: em vez do normal, o elemental recebe a habilidade de dois familiares, um comum e um elemental.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "4cbrvuwyboofggxq",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "acoite flamejante": {
+      "name": "Açoite Flamejante",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "2d6",
+              "fogo",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Em Chamas",
+          "origin": "Açoite Flamejante",
+          "tint": "#ff0000",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.pericias.furt.outros",
+              "mode": 2,
+              "value": "-2",
+              "priority": 20
+            }
+          ],
+          "description": "No início de seus turnos, sofre 1d6 pontos de dano de fogo. O personagem pode gastar uma ação padrão para apagar o fogo com as mãos.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "3odd0lf18f14dwdx",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Enredado",
+          "origin": "Açoite Flamejante",
+          "tint": "#964b00",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk",
+              "mode": 2,
+              "value": "-3",
+              "priority": 20
+            },
+            {
+              "key": "ataque",
+              "mode": 2,
+              "value": "-2",
+              "priority": 20
+            }
+          ],
+          "description": "O personagem fica lento, vulnerável e sofre –2 em testes de ataque.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "ipdbg0fcskb2doig",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+2 PM: muda a execução para movimento.",
+          "origin": "Açoite Flamejante",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "execucao",
+              "mode": 5,
+              "value": "move",
+              "priority": 20
+            }
+          ],
+          "description": "+2 PM: muda a execução para movimento.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "h8460c3lr3z47jth",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+2 PM: muda o dano para 4d6. Requer 2° círculo.",
+          "origin": "Açoite Flamejante",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 5,
+              "value": "4d6",
+              "priority": 20
+            }
+          ],
+          "description": "+2 PM: muda o dano para 4d6. Requer 2° círculo.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "eiqi5zakwfnbz2v8",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+5 PM: muda o dano para 6d6. Requer 3° círculo.",
+          "origin": "Açoite Flamejante",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 5
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 5,
+              "value": "6d6",
+              "priority": 20
+            }
+          ],
+          "description": "+5 PM: muda o dano para 6d6. Requer 3° círculo.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "h8oz2zrpg98ge1bc",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "chuva": {
+      "name": "Chuva",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [],
+      "effects": [
+        {
+          "name": "Efeito Base: Molhado",
+          "origin": "Item.Chuva",
+          "tint": "#0000ff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.tracos.resistencias.frio.vulnerabilidade",
+              "mode": 5,
+              "value": "true",
+              "priority": 20
+            },
+            {
+              "key": "system.tracos.resistencias.eletricidade.vulnerabilidade",
+              "mode": 5,
+              "value": "true",
+              "priority": 20
+            },
+            {
+              "key": "system.tracos.resistencias.fogo.bonus",
+              "mode": 2,
+              "value": "5",
+              "priority": 20
+            }
+          ],
+          "description": "Vulnerabilidade a Frio e Eletricidade. Resistência a Fogo 5.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 0,
+          "_id": "b3izkc2xm1w0yvy4",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Aprimoramento (+2 PM): Chuva Espessa",
+          "origin": "Item.Chuva",
+          "tint": "#808080",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            }
+          ],
+          "description": "-5 em Percepção e Ataques à Distância (aplicar manualmente em ataques).",
+          "transfer": false,
+          "statuses": [],
+          "sort": 1,
+          "_id": "6fzuwb6mpq8j3ivv",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "Dragão Brasil 217"
+    },
+    "momento de tormenta": {
+      "name": "Momento de Tormenta",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Chuva Ácida",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "6d4",
+              "acido",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        },
+        {
+          "name": "Neblina Venenosa",
+          "key": "dano2",
+          "type": "dano",
+          "parts": [
+            [
+              "2d12",
+              "perda_de_pv",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        },
+        {
+          "name": "Raios Escarlates",
+          "key": "dano3",
+          "type": "dano",
+          "parts": [
+            [
+              "6d8",
+              "eletricidade",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        },
+        {
+          "name": "Pesadelos Reais",
+          "key": "dano4",
+          "type": "dano",
+          "parts": [
+            [
+              "4d6",
+              "psiquico",
+              ""
+            ],
+            [
+              "1d4",
+              "pm_temporario",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "+3 PM: aumenta o dano em +1 dado do mesmo tipo.",
+          "origin": "Momento de Tormenta",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 3
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 0,
+              "value": "1d4",
+              "priority": 20
+            }
+          ],
+          "description": "+3 PM: aumenta o dano em +1 dado do mesmo tipo.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "c6de4ye8mns47i7t",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+5 PM: além do normal, criaturas na área ficam alquebradas enquanto permanecerem na área.",
+          "origin": "Momento de Tormenta",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 5
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.modificadores.custoPM",
+              "mode": 2,
+              "value": "+1",
+              "priority": 20
+            }
+          ],
+          "description": "O custo em pontos de mana das habilidades do personagem aumenta em +1.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "bsqlvqvpqjv3pn1a",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+5 PM (Apenas Devotos de Aharadak): muda a área para círculo de 1km de raio.",
+          "origin": "Momento de Tormenta",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 5
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "area",
+              "mode": 5,
+              "value": "círculo de 1km de raio",
+              "priority": 20
+            }
+          ],
+          "description": "+5 PM (Apenas Devotos de Aharadak): muda a área para círculo de 1km de raio.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "8zp3hxvueyj4tyg9",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "aura restauradora": {
+      "name": "Aura Restauradora",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [],
+      "effects": [
+        {
+          "name": "Efeito: Restaurando e Absorvendo",
+          "origin": "Item.AuraRestauradora",
+          "tint": "#00ff00",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Aplica as condições Restaurando (Cura Acelerada = Nível) e Absorvendo (Recupera metade do dano causado) a aliados na área.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 0,
+          "_id": "asmgmkw4dchpztgx",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Aprimoramento (+5 PM): Decaído e Sangrando",
+          "origin": "Item.AuraRestauradora",
+          "tint": "#ff0000",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": true,
+              "self": false,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 5
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Aplica as condições Decaído e Sangrando a inimigos na área.",
+          "transfer": false,
+          "statuses": [
+            "sangrando"
+          ],
+          "sort": 1,
+          "_id": "bz4113xt0k5e70pq",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "Dragão Brasil 217"
+    },
+    "pantano vitriolico": {
+      "name": "Pântano Vitriólico",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano Inicial",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "5d8",
+              "acido",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        },
+        {
+          "name": "Dano Deslocamento",
+          "key": "dano2",
+          "type": "dano",
+          "parts": [
+            [
+              "1d8",
+              "acido",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Danos (+2 PM)",
+          "origin": "Pântano Vitriólico",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d8",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta dano inicial e de deslocamento em +1d8.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "blbjm2oj3whf01qt",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Gases Alucinógenos (+5 PM)",
+          "origin": "Pântano Vitriólico",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 5
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Falha em Fortitude causa Confusão.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "4coebqxo43cbjhqv",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "toque algido": {
+      "name": "Toque Álgido",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "6d8",
+              "frio",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Ataque Conjunto (+1 PM)",
+          "origin": "Toque Álgido",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Realiza um ataque corpo a corpo junto com a magia.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "zesd43jajkqvvek5",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Aumentar Dano (+2 PM)",
+          "origin": "Toque Álgido",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "2d8",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +2d8.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "62xzuvyy5n7vzj82",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "armadura gelida": {
+      "name": "Armadura Gélida",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [],
+      "effects": [
+        {
+          "name": "Efeito Base: Armadura Gélida",
+          "origin": "Item.ArmaduraGelida",
+          "tint": "#a5f2f3",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.tracos.resistencias.frio.vulnerabilidade",
+              "mode": 5,
+              "value": "true",
+              "priority": 20
+            },
+            {
+              "key": "system.tracos.resistencias.fogo.bonus",
+              "mode": 2,
+              "value": "2",
+              "priority": 20
+            }
+          ],
+          "description": "Vulnerabilidade a Frio, Resistência a Fogo 2 (Efeito parcial de Congelado).",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "am9omepjsrpfdo07",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Aprimoramento (+2 PM): Defesa",
+          "origin": "Item.ArmaduraGelida",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": false,
+              "durationScene": true,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.defesa.outros",
+              "mode": 2,
+              "value": "5",
+              "priority": 20
+            }
+          ],
+          "description": "Concede +5 na Defesa.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "p0x2errkhkk63egp",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "Dragão Brasil 217"
+    },
+    "bencao da dragoa rainha": {
+      "name": "Bênção da Dragoa Rainha",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [],
+      "effects": [
+        {
+          "name": "Transformação Dracônica",
+          "origin": "Bênção da Dragoa Rainha",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 0
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": false,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.attributes.movement.fly",
+              "mode": 2,
+              "value": "18",
+              "priority": 0
+            },
+            {
+              "key": "system.tracos.resistencias.fogo.imunidade",
+              "mode": 5,
+              "value": "true",
+              "priority": 0
+            },
+            {
+              "key": "system.tracos.resistencias.frio.imunidade",
+              "mode": 5,
+              "value": "true",
+              "priority": 0
+            },
+            {
+              "key": "system.tracos.resistencias.dano.bonus",
+              "mode": 2,
+              "value": "15",
+              "priority": 0
+            }
+          ],
+          "description": "Voo 18m, Imunidade Fogo/Frio, RD 15 (não mágico). Dano de frio maximizado. Não pode lançar fogo.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "lmm6aqhb1m18rgo8",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "katana celestial": {
+      "name": "Katana Celestial",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "12d8",
+              "luz",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Cego",
+          "origin": "Katana Celestial",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.luta.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.pont.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            }
+          ],
+          "description": "O personagem fica desprevenido e lento, não pode fazer testes de Percepção para observar e sofre -5 em testes de perícias baseadas em Força ou Destreza.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "9h8vzyp8aqx3w40m",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Surdo",
+          "origin": "Katana Celestial",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": true,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": null
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.inic.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            }
+          ],
+          "description": "O personagem não pode fazer testes de Percepção para ouvir e sofre -5 em testes de Iniciativa.",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "ze5nc03rpvet3z59",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+3 PM: aumenta o dano em +2d8 (ou +2d12 contra mortos-vivos).",
+          "origin": "Katana Celestial",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 3
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "roll",
+              "mode": 0,
+              "value": "2d8",
+              "priority": 20
+            }
+          ],
+          "description": "+3 PM: aumenta o dano em +2d8 (ou +2d12 contra mortos-vivos).",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "8195fk1jtxuy4z8l",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "+6 PM: muda a área para uma linha de 120m ou quatro linhas de 30m em direções opostas, formando um \"X\".",
+          "origin": "Katana Celestial",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": false,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 6
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "area",
+              "mode": 5,
+              "value": "linha de 120m ou quatro linhas de 30m",
+              "priority": 20
+            }
+          ],
+          "description": "+6 PM: muda a área para uma linha de 120m ou quatro linhas de 30m em direções opostas, formando um \"X\".",
+          "transfer": false,
+          "statuses": [],
+          "sort": 100,
+          "_id": "u6ky133w63vulpd1",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.350",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.013",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "disparo gelido": {
+      "name": "Disparo Gélido",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano0",
+          "type": "dano",
+          "parts": [
+            [
+              "2d8+2",
+              "frio",
+              ""
+            ]
+          ],
+          "adaptavel": "",
+          "versatil": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+1 PM)",
+          "origin": "Disparo Gélido",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d8+1",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +1d8+1.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "sa61uoc8qbjdsn5g",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Congelar (Lento) (+1 PM)",
+          "origin": "Disparo Gélido",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Muda a resistência para Fortitude parcial. Se falhar, fica lenta até o final da cena.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "6ilqwk1vzy83k8ne",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": ""
+    },
+    "velocidade do relampago": {
+      "name": "Velocidade do Relâmpago",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "6d8",
+              "eletricidade",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+2 PM)",
+          "origin": "Velocidade do Relâmpago",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "2d8",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +2d8.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "dtf21zg0uj3iqgke",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Melhorar Movimento (+5 PM)",
+          "origin": "Velocidade do Relâmpago",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 5
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Teletransporte 15m e permite curvas.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "ll70sqz6ekjejtew",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "detonacao congelante": {
+      "name": "Detonação Congelante",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "rolls": [
+        {
+          "name": "Dano",
+          "key": "dano1",
+          "type": "dano",
+          "parts": [
+            [
+              "2d6",
+              "frio",
+              ""
+            ]
+          ],
+          "versatil": "",
+          "adaptavel": ""
+        }
+      ],
+      "effects": [
+        {
+          "name": "Aumentar Dano (+1 PM)",
+          "origin": "Detonação Congelante",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": true,
+              "custo": 1
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [
+            {
+              "key": "dano",
+              "mode": 2,
+              "value": "1d6",
+              "priority": 0
+            }
+          ],
+          "description": "Aumenta o dano em +1d6.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "_id": "ssx08qihs6oxpox5",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        },
+        {
+          "name": "Aura de Frio (+2 PM)",
+          "origin": "Detonação Congelante",
+          "tint": "#ffffff",
+          "flags": {
+            "tormenta20": {
+              "onuse": true,
+              "durationScene": false,
+              "self": true,
+              "attack": false,
+              "skill": false,
+              "ability": false,
+              "power": false,
+              "equipment": false,
+              "spell": true,
+              "consumable": false,
+              "items": "",
+              "aumenta": false,
+              "custo": 2
+            }
+          },
+          "duration": {
+            "rounds": null,
+            "seconds": null,
+            "startTime": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "disabled": true,
+          "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+          "type": "base",
+          "system": {},
+          "changes": [],
+          "description": "Muda para sustentada, aura alcance curto. Dano 2d6 frio + enredado/imóvel.",
+          "transfer": true,
+          "statuses": [],
+          "sort": 1,
+          "_id": "xgb2plwgsrqpnr3w",
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "tormenta20",
+            "systemVersion": "1.5.015",
+            "lastModifiedBy": null
+          }
+        }
+      ],
+      "source": "DB 166 - Caverna do Saber"
+    },
+    "pocao explosiva": {
+      "name": "Poção Explosiva",
+      "description": "Esta magia transforma o conteúdo de uma poção em uma substância volátil e explosiva. Quando é usada, em vez de ter seu efeito normal, a poção causa 2d6 pontos de dano de essência por círculo da magia que ela continha (outras características da magia, como alvos, área e testes de resistência, se mantêm). Se a poção for ingerida, ela causa dano máximo à criatura que a ingeriu, sem direito a teste de resistência. Se esta magia for lançada sobre uma poção carregada por uma criatura, a criatura tem direito a um teste de Reflexos para evitar esse efeito. Reconhecer uma poção adulterada dessa forma exige um teste de Misticismo ou Ofício (alquimista) com CD 25. +5 PM: você pode determinar uma palavra-chave que, pronunciada por qualquer pessoa em alcance curto, faz a poção explodir. Requer 3° círculo. +7 PM: muda o alcance para pessoal e o alvo para área (esfera com 9m de raio). A magia afeta mesmo poções na área que estejam sendo carregadas. Requer 4° círculo.",
+      "source": "Heróis de Arton"
+    }
+  }
+}

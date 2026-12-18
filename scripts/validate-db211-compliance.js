@@ -210,14 +210,22 @@ async function main() {
   check(() => assert(mod.packs.some((p) => p.name === 'db-0211-ameacas' && p.type === 'Actor'), 'pack de ameaças ausente'), 'module.json → db-0211-ameacas');
   check(() => assert(mod.packs.some((p) => p.name === 'db-0211-diarios' && p.type === 'JournalEntry'), 'pack de diários ausente'), 'module.json → db-0211-diarios');
   check(() => assert(mod.packs.some((p) => p.name === 'db-0211-tabelas' && p.type === 'RollTable'), 'pack de tabelas ausente'), 'module.json → db-0211-tabelas');
-  check(() => assert(mod.packs.filter((p) => p.name.startsWith('db-0211-')).length === 3, 'packs db-0211 duplicados ou faltando'), 'module.json → 3 packs db-0211');
+  const db211Packs = mod.packs.filter((p) => p.name.startsWith('db-0211-'));
+  const uniquePackNames = new Set(db211Packs.map((p) => p.name));
+  check(() => assert(db211Packs.length >= 3 && db211Packs.length === uniquePackNames.size, 'packs db-0211 duplicados ou faltando'), 'module.json → packs db-0211 únicos (>= 3)');
 
-  // 2. Atores
+  // 2. Atores (8 NPCs + Actor:bases Torre dos Libertadores)
   const docsAtores = await lerPack(PACK_AMEACAS);
   const atores = docsAtores.filter((d) => d.key.startsWith('!actors!') && !d.key.startsWith('!actors.')).map((d) => d.doc);
-  check(() => assert.strictEqual(atores.length, 8, `esperados 8 atores, obtidos ${atores.length}`), 'atores → quantidade 8');
+  const npcs = atores.filter((a) => a.type === 'npc');
+  const bases = atores.filter((a) => a.type === 'bases');
+  check(() => assert.strictEqual(npcs.length, 8, `esperados 8 NPCs, obtidos ${npcs.length}`), 'atores npc → quantidade 8');
+  if (bases.length > 0) {
+    const torre = bases.find((b) => b.name === 'Torre dos Libertadores');
+    check(() => assert(torre && torre.system?.porte === 'gra' && torre.system?.rooms === 16 && torre.system?.seguranca?.total === 17, 'Torre dos Libertadores válida'), 'Torre dos Libertadores (bases) válida');
+  }
 
-  for (const ator of atores) {
+  for (const ator of npcs) {
     const alvo = ESPERADO[ator.name];
     check(() => assert(alvo, `ator inesperado: ${ator.name}`), `ator → "${ator.name}" previsto`);
     if (!alvo) continue;

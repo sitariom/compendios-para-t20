@@ -17,8 +17,37 @@ const path = require('path');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const INDEX_PATH = path.join(__dirname, 'data', 'tormenta20-spells.json');
+const SUPPLEMENT_INDEX_PATH = path.join(__dirname, 'data', 'tormenta20-supplement-spells.json');
 const DEFAULT_SOURCE = process.env.T20_SYSTEM_SOURCE
   || 'C:/Users/simoe/OneDrive/Documentos/Tormenta20-master/Tormenta20-master';
+
+/**
+ * Aliases entre nomes artonianos (Tormenta20 Edição Jogo do Ano) e nomes SRD/OGL
+ * do índice do sistema Foundry. Chaves em forma normalizada (`normalizeSpellName`).
+ */
+const JDA_SPELL_ALIASES = {
+  'barragem elemental de vectorius': 'barragem elemental',
+  'colera de azgher': 'colera do deus-sol',
+  'cranio voador de vladislav': 'cranio voador',
+  'enxame rubro de ichabod': 'enxame rubro',
+  'globo da verdade de gwen': 'globo da verdade',
+  'lagrimas de wynna': 'lagrimas da deusa da magia',
+  'lanca ignea de aleph': 'lanca ignea',
+  'mao poderosa de talude': 'mao poderosa',
+  'relampago flamejante de reynard': 'relampago flamejante',
+  'seta infalivel de talude': 'seta infalivel',
+  'soco de arsenal': 'soco do mestre',
+  'talho invisivel de edauros': 'talho invisivel'
+};
+
+/**
+ * Correções de escola do PDF oficial Jogo do Ano onde o YAML exportado do sistema
+ * traz classificação pré-JdA divergente.
+ */
+const JDA_SCHOOL_OVERRIDES = {
+  'alterar destino': 'adv',
+  'buraco negro': 'con'
+};
 
 /** Normaliza nome de magia: sem acento, minúsculo, sem asteriscos e espaços duplicados. */
 function normalizeSpellName(value) {
@@ -60,6 +89,25 @@ function parseYaml(text) {
     return m ? m[1].length : 0;
   }
 
+  function readBlockScalar(startIdx, parentIndent, scalarType) {
+    let j = startIdx;
+    const collected = [];
+    let blockIndent = null;
+    while (j < lines.length) {
+      const l2 = lines[j];
+      if (!l2.trim()) { collected.push(''); j++; continue; }
+      const ind2 = indentOf(l2);
+      if (blockIndent === null) blockIndent = ind2;
+      if (ind2 < blockIndent || ind2 <= parentIndent) break;
+      collected.push(l2.slice(blockIndent));
+      j++;
+    }
+    const text = scalarType === '|'
+      ? collected.join('\n')
+      : collected.join(' ').replace(/\s+/g, ' ').trim();
+    return { text, next: j };
+  }
+
   function parseBlock(start, indent) {
     let i = start;
     const map = {};
@@ -99,9 +147,13 @@ function parseYaml(text) {
           const obj = {};
           const key = kv[1];
           const valueRaw = kv[2];
-          if (valueRaw === '' || valueRaw === '>-' || valueRaw === '|' || valueRaw === '>') {
+          if (valueRaw === '>-' || valueRaw === '|' || valueRaw === '>') {
+            const blk = readBlockScalar(i + 1, indent, valueRaw);
+            obj[key] = blk.text;
+            i = blk.next;
+          } else if (valueRaw === '') {
             const child = parseBlock(i + 1, indent + 2);
-            obj[key] = valueRaw === '' ? (child.isList ? child.value : child.value) : child.text ?? '';
+            obj[key] = child.value;
             i = child.next;
           } else {
             obj[key] = parseScalar(valueRaw);
@@ -115,9 +167,13 @@ function parseYaml(text) {
             if (ind2 !== indent + 2 || l2.trim().startsWith('- ')) break;
             const kv2 = l2.trim().match(/^([\w.-]+):\s*(.*)$/);
             if (!kv2) { i++; continue; }
-            if (kv2[2] === '' || kv2[2] === '>-' || kv2[2] === '|') {
+            if (kv2[2] === '>-' || kv2[2] === '|' || kv2[2] === '>') {
+              const blk = readBlockScalar(i + 1, ind2, kv2[2]);
+              obj[kv2[1]] = blk.text;
+              i = blk.next;
+            } else if (kv2[2] === '') {
               const child = parseBlock(i + 1, ind2 + 2);
-              obj[kv2[1]] = child.isList ? child.value : child.value;
+              obj[kv2[1]] = child.value;
               i = child.next;
             } else {
               obj[kv2[1]] = parseScalar(kv2[2]);
@@ -138,29 +194,15 @@ function parseYaml(text) {
       const valueRaw = kv[2];
 
       if (valueRaw === '>-' || valueRaw === '|' || valueRaw === '>') {
-        // escalar de bloco: consome linhas mais indentadas
-        let j = i + 1;
-        const collected = [];
-        let blockIndent = null;
-        while (j < lines.length) {
-          const l2 = lines[j];
-          if (!l2.trim()) { collected.push(''); j++; continue; }
-          const ind2 = indentOf(l2);
-          if (blockIndent === null) blockIndent = ind2;
-          if (ind2 < blockIndent || ind2 <= indent) break;
-          collected.push(l2.slice(blockIndent));
-          j++;
-        }
-        map[key] = valueRaw === '|'
-          ? collected.join('\n')
-          : collected.join(' ').replace(/\s+/g, ' ').trim();
-        i = j;
+        const blk = readBlockScalar(i + 1, indent, valueRaw);
+        map[key] = blk.text;
+        i = blk.next;
         continue;
       }
 
       if (valueRaw === '') {
         const child = parseBlock(i + 1, indent + 2);
-        map[key] = child.isList ? child.value : child.value;
+        map[key] = child.value;
         i = child.next;
         continue;
       }
@@ -209,18 +251,63 @@ function pickRolls(rawRolls) {
     }));
 }
 
+function pickEffects(rawEffects, fallbackImg = '') {
+  if (!Array.isArray(rawEffects)) return [];
+  return rawEffects
+    .filter((e) => e && typeof e === 'object')
+    .map((e) => {
+      const t20 = (e.flags && e.flags.tormenta20 && typeof e.flags.tormenta20 === 'object') ? e.flags.tormenta20 : {};
+      const imgRaw = String(e.img || e.icon || '');
+      const img = (imgRaw && (imgRaw.startsWith('systems/tormenta20/') || imgRaw.startsWith('icons/svg/')))
+        ? imgRaw
+        : (fallbackImg && (fallbackImg.startsWith('systems/tormenta20/') || fallbackImg.startsWith('icons/svg/'))
+          ? fallbackImg
+          : (t20.onuse ? 'icons/svg/upgrade.svg' : 'systems/tormenta20/icons/svg/skills.svg'));
+      return {
+        _id: typeof e._id === 'string' && /^[a-zA-Z0-9]{16}$/.test(e._id) ? e._id : undefined,
+        name: String(e.name || 'Efeito'),
+        img,
+        type: String(e.type || 'base'),
+        disabled: Boolean(e.disabled),
+        transfer: Boolean(e.transfer),
+        changes: Array.isArray(e.changes)
+          ? e.changes.filter((c) => c && c.key).map((c) => ({
+              key: String(c.key),
+              mode: Number(c.mode ?? 2),
+              value: String(c.value ?? ''),
+              priority: c.priority === null || c.priority === undefined ? null : Number(c.priority)
+            }))
+          : [],
+        duration: {
+          startTime: null,
+          seconds: null,
+          combat: null,
+          rounds: null,
+          turns: null,
+          startRound: null,
+          startTurn: null,
+          ...(e.duration && typeof e.duration === 'object' ? e.duration : {})
+        },
+        description: String(e.description || ''),
+        statuses: Array.isArray(e.statuses) ? e.statuses : [],
+        flags: { tormenta20: { ...t20 } }
+      };
+    });
+}
+
 function toSpellRecord(doc) {
   const sys = doc.system || {};
   const ativ = sys.ativacao || {};
   const dur = sys.duracao || {};
   const res = sys.resistencia || {};
   const descricao = typeof sys.description === 'object' ? (sys.description.value || '') : (sys.description || '');
+  const nomeNorm = normalizeSpellName(doc.name);
   return {
     name: doc.name,
     img: doc.img || '',
     circulo: Number(sys.circulo) || 1,
     tipo: String(sys.tipo || 'arc'),
-    escola: String(sys.escola || 'evo'),
+    escola: JDA_SCHOOL_OVERRIDES[nomeNorm] || String(sys.escola || 'evo'),
     execucao: String(ativ.execucao || 'action'),
     custo: Number(ativ.custo ?? 0),
     alcance: String(sys.alcance || ''),
@@ -233,6 +320,7 @@ function toSpellRecord(doc) {
       txt: String(res.txt || '')
     },
     rolls: pickRolls(sys.rolls),
+    effects: pickEffects(doc.effects, doc.img || ''),
     description: String(descricao || ''),
     source: String(sys.source || '')
   };
@@ -275,6 +363,7 @@ function refreshSpellIndex({ sourceDir = DEFAULT_SOURCE } = {}) {
 }
 
 let cachedIndex = null;
+let cachedSupplementIndex = null;
 
 /** Carrega o índice vendorizado (memoizado). */
 function loadSpellIndex() {
@@ -288,9 +377,35 @@ function loadSpellIndex() {
   return cachedIndex;
 }
 
+/** Carrega o índice auxiliar de magias suplementares (quando presente). */
+function loadSupplementSpellIndex() {
+  if (cachedSupplementIndex) return cachedSupplementIndex;
+  if (!fs.existsSync(SUPPLEMENT_INDEX_PATH)) {
+    cachedSupplementIndex = { total: 0, magias: {} };
+    return cachedSupplementIndex;
+  }
+  cachedSupplementIndex = JSON.parse(fs.readFileSync(SUPPLEMENT_INDEX_PATH, 'utf8'));
+  return cachedSupplementIndex;
+}
+
+/** Retorna o registro de magia suplementar (se houver) ou null. */
+function findSupplementSpell(name) {
+  const key = resolveSpellKey(name);
+  if (!key) return null;
+  const index = loadSupplementSpellIndex();
+  return index.magias[key] || null;
+}
+
+/** Resolve aliases JdA para a chave canônica em `tormenta20-spells.json`. */
+function resolveSpellKey(name) {
+  const key = normalizeSpellName(name);
+  if (!key) return '';
+  return JDA_SPELL_ALIASES[key] || key;
+}
+
 /** Retorna o registro canônico da magia ou null. */
 function findSpell(name) {
-  const key = normalizeSpellName(name);
+  const key = resolveSpellKey(name);
   if (!key) return null;
   const index = loadSpellIndex();
   return index.magias[key] || null;
@@ -321,6 +436,7 @@ function canonicalSpellFields(name, overrides = {}) {
     resistenciaAtributo: spell.resistencia.atributo,
     resistencia: spell.resistencia.txt,
     rolls: spell.rolls,
+    effects: Array.isArray(spell.effects) ? spell.effects : [],
     description: spell.description,
     source: spell.source,
     ...overrides
@@ -346,12 +462,17 @@ if (require.main === module) {
 
 module.exports = {
   normalizeSpellName,
+  resolveSpellKey,
+  JDA_SPELL_ALIASES,
   parseYaml,
   refreshSpellIndex,
   loadSpellIndex,
+  loadSupplementSpellIndex,
   findSpell,
+  findSupplementSpell,
   isCanonicalSpell,
   canonicalSpellFields,
   INDEX_PATH,
+  SUPPLEMENT_INDEX_PATH,
   DEFAULT_SOURCE
 };

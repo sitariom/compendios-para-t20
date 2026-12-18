@@ -1,6 +1,6 @@
 # Itens em prosa de loja — extração com prova
 
-Materiais com item: **13** · itens: **246**
+Materiais com item: **13** · itens: **250**
 
 ## `DB-0121` — 1 item(ns) em 62 página(s)
 
@@ -26,11 +26,10 @@ Materiais com item: **13** · itens: **246**
 | --- | --- | ---: | ---: | ---: |
 | ATIGILI | ARMA exóTICA | T$ 150 | — | 20 |
 
-## `PUB-AMEACAS-DE-ARTON` — 34 item(ns) em 436 página(s)
+## `PUB-AMEACAS-DE-ARTON` — 33 item(ns) em 436 página(s)
 
 | item | categoria | preço | espaços | p. |
 | --- | --- | ---: | ---: | ---: |
-| Valor/Qualidade | Acessório maior | T$ 120.000. | — | 404 |
 | Algravia | Alquímicos - Preparados | T$ 3 | — | 400 |
 | Bálsamo de drogadora | Alquímicos - Preparados | T$ 60 | 0.5 | 400 |
 | Banquete de canceronte | Alquímicos - Preparados | T$ 36 | — | 400 |
@@ -81,16 +80,17 @@ Materiais com item: **13** · itens: **246**
 | Adaga do Último Suspiro | Arma específica | T$ 70.000. | — | 61 |
 | Manoplas do Mestre Moldador | Acessório médio | T$ 21.000. | — | 61 |
 
-## `PUB-DEUSES-DE-ARTON` — 57 item(ns) em 324 página(s)
+## `PUB-DEUSES-DE-ARTON` — 58 item(ns) em 324 página(s)
 
 | item | categoria | preço | espaços | p. |
 | --- | --- | ---: | ---: | ---: |
-| Coração Corrompido | Acessório menor | T$ 9.000. | — | 57 |
+| Coração Corrompido | Acessório maior | T$ 45.000. | — | 57 |
+| Coroa de Flores | Acessório menor | T$ 9.000. | — | 57 |
 | Cajado das Matas | Arma específica menor | T$ 27.000. | — | 57 |
 | Tapeçaria da Guerra | Acessório maior | T$ 35.000. | — | 57 |
+| Machado da Bravura | Arma específica média | T$ 36.000. | — | 57 |
 | Cimitarra Solar | Arma específica menor | T$ 22.500. | — | 58 |
 | Cubo Armadilha | Acessório médio | T$ 25.000. | — | 58 |
-| Espada Monástica | Acessório médio | T$ 25.000. | — | 59 |
 | Instrumento da Alegria | Acessório médio | T$ 10.500. | — | 59 |
 | Véu Diáfano | Acessório médio | T$ 13.500. | — | 59 |
 | Colar de Presas | Acessório médio | T$ 21.000. | — | 59 |
@@ -151,14 +151,18 @@ Materiais com item: **13** · itens: **246**
 | Navio Que Nós Compramos Barato | Veículo Grande | T$ 1.500. | — | 139 |
 | Caronte | Veículo Enorme | T$ 25.000. | — | 139 |
 
-## `PUB-GUIA-DE-NPCS` — 4 item(ns) em 83 página(s)
+## `PUB-GUIA-DE-NPCS` — 8 item(ns) em 83 página(s)
 
 | item | categoria | preço | espaços | p. |
 | --- | --- | ---: | ---: | ---: |
 | Punhal Escarlate | Arma específica média | T$ 41.000. | — | 28 |
 | Braceletes das Escamas | Acessório médio | T$ 21.000. | — | 28 |
 | Face Dracônica | Acessório médio | T$ 25.000. | — | 28 |
+| Presuntador | Arma mágica específica maior | T$ 120.000. | — | 31 |
+| Armadura de Khalmyr | Armadura específica média | T$ 42.000. | — | 43 |
 | Avir | Arma específica maior | T$ 96.000. | — | 57 |
+| Báculo da Fé | Arma mágica específica maior | T$ 45.000. | — | 71 |
+| Batina Consagrada | Armadura específica maior | T$ 80.000. | — | 71 |
 
 ## `PUB-HEROIS-DE-ARTON` — 49 item(ns) em 332 página(s)
 

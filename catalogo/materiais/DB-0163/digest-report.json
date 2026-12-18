@@ -1,14 +1,19 @@
 {
   "material_id": "DB-0163",
-  "gerado_em": "2026-12-07T04:24:32.194Z",
-  "paginas_t20": 0,
-  "diarios": 0,
-  "rejeitadas": 58,
+  "gerado_em": "2026-12-18T02:19:55.145Z",
+  "paginas_t20": 21,
+  "diarios": 3,
+  "rejeitadas": 37,
   "motivos": {
-    "CAPITULO_SEM_ASSINATURA_T20": 50,
+    "PAGINA_LEGADO": 19,
+    "CAPITULO_SEM_ASSINATURA_T20": 10,
     "SEM_TEXTO_UTIL": 8
   },
   "pack": "packs/revistas/dragao-brasil/edicao-163/db-0163-diarios",
   "concluido": true,
-  "diarios_nomes": []
+  "diarios_nomes": [
+    "PERGAMINHOS DOS LEITORES — Dragão Brasil #163, p. 4–9",
+    "SAMBÚRDIA LIVRE — Dragão Brasil #163, p. 23–32",
+    "Dragão Brasil #163 — p. 33–37"
+  ]
 }
