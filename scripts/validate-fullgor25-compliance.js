@@ -36,7 +36,14 @@ async function dumpPack(sub) {
 async function main() {
   console.log('\n🛡️  VALIDAÇÃO GERAL DE CONFORMIDADE — FÚLGOR DOS DEUSES (EDIÇÃO 25)');
   const actors = (await dumpPack('rt20-025-ameacas')).filter(e => e.key.startsWith('!actors!') && !e.key.includes('.'));
-  assert(actors.length === 7, `7 atores esperados em rt20-025-ameacas (obtido: ${actors.length})`);
+  const npcs = actors.filter(e => e.doc.type === 'npc');
+  const hazards = actors.filter(e => e.doc.type === 'hazard');
+  assert(npcs.length === 7, `7 NPCs esperados em rt20-025-ameacas (obtido: ${npcs.length})`);
+  for (const { doc: h } of hazards) {
+    assert(/^[a-zA-Z0-9]{16}$/.test(h._id), `_id 16 chars em hazard ${h.name}`);
+    assert(h.system?.attributes?.nd !== undefined, `hazard ${h.name} possui ND`);
+    assert(Boolean(h.system?.detalhes?.goal || h.system?.detalhes?.effects || h.system?.detalhes?.actions), `hazard ${h.name} possui detalhes`);
+  }
   const expectedNames = [
     "Ceret'th",
     "Proles de Ceret'th",

@@ -1,14 +1,19 @@
 {
   "material_id": "DB-0197",
-  "gerado_em": "2026-12-07T04:24:34.687Z",
-  "paginas_t20": 0,
-  "diarios": 0,
-  "rejeitadas": 122,
+  "gerado_em": "2026-12-18T02:20:11.433Z",
+  "paginas_t20": 23,
+  "diarios": 3,
+  "rejeitadas": 99,
   "motivos": {
-    "CAPITULO_SEM_ASSINATURA_T20": 96,
+    "CAPITULO_SEM_ASSINATURA_T20": 59,
+    "PAGINA_LEGADO": 14,
     "SEM_TEXTO_UTIL": 26
   },
   "pack": "packs/revistas/dragao-brasil/edicao-197/db-0197-diarios",
   "concluido": true,
-  "diarios_nomes": []
+  "diarios_nomes": [
+    "Dragão Brasil #197 — p. 52–59",
+    "Dragão Brasil #197 — p. 62–71",
+    "Dragão Brasil #197 — p. 72–76"
+  ]
 }

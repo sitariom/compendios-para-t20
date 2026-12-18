@@ -29,8 +29,10 @@ function norm(s) {
 
 function carregarTipografia(materialId) {
   const p = path.join(ROOT, 'catalogo', 'materiais', materialId, 'tipografia.json.gz');
-  if (!fs.existsSync(p)) return null;
-  return JSON.parse(zlib.gunzipSync(fs.readFileSync(p)).toString('utf8'));
+  if (fs.existsSync(p)) return JSON.parse(zlib.gunzipSync(fs.readFileSync(p)).toString('utf8'));
+  const pt20 = path.join(ROOT, 'catalogo', 'materiais', materialId, 'tipografia-t20.json.gz');
+  if (fs.existsSync(pt20)) return JSON.parse(zlib.gunzipSync(fs.readFileSync(pt20)).toString('utf8'));
+  return null;
 }
 
 function capitalizarTitulo(s) {
@@ -420,6 +422,117 @@ function extrairSkyfallTipografia(tip) {
   return itens;
 }
 
+function extrairDb0182Tipografia(tip) {
+  const itens = [];
+  let atual = null;
+  let parou = false;
+  const fechar = () => {
+    if (!atual) return;
+    const corpo = juntarCorpoLinhas(atual.linhas);
+    if (corpo.length >= 20 && !isCanonicalSpell(atual.nome)) {
+      itens.push({ nome: atual.nome, tipo: 'geral', subtipo: 'magia', execucao: detectarExecucao(corpo), descricao: corpo, pagina: atual.pagina });
+    }
+    atual = null;
+  };
+  for (const pg of (tip.paginas || []).filter((p) => p.pagina >= 36 && p.pagina <= 37)) {
+    if (parou) break;
+    for (const l of pg.linhas || []) {
+      const txt = String(l.txt || '').trim();
+      if (!txt || /^C\s+A\s+V\s+E\s+R\s+N\s+A/i.test(txt)) continue;
+      if (l.clr === '#822822' && /Novas\s+Magias/i.test(txt)) {
+        fechar();
+        parou = true;
+        break;
+      }
+      if (l.clr === '#9b524f' && /Impact/i.test(l.f) && l.sz >= 24) {
+        fechar();
+        atual = { nome: txt.replace(/[.:]+$/, ''), pagina: pg.pagina, linhas: [] };
+        continue;
+      }
+      if (atual && l.clr === '#000000' && l.sz < 20) atual.linhas.push(txt);
+    }
+  }
+  fechar();
+  return itens;
+}
+
+function extrairDb0203Tipografia(tip) {
+  const itens = [];
+  let atual = null;
+  const fechar = () => {
+    if (!atual) return;
+    const corpo = juntarCorpoLinhas(atual.linhas);
+    if (corpo.length >= 20 && !isCanonicalSpell(atual.nome)) {
+      itens.push({ nome: atual.nome, tipo: 'concedido', subtipo: 'concedido', execucao: detectarExecucao(corpo), descricao: corpo, pagina: atual.pagina });
+    }
+    atual = null;
+  };
+  for (const pg of (tip.paginas || []).filter((p) => p.pagina >= 89 && p.pagina <= 91)) {
+    const linhas = pg.linhas || [];
+    for (let i = 0; i < linhas.length; i++) {
+      const l = linhas[i];
+      const txt = String(l.txt || '').trim();
+      if (!txt) continue;
+      if (l.clr === '#959595' && /IowanOldStyle-Black/i.test(l.f) && l.sz >= 13) {
+        const grp = [txt];
+        while (
+          i + 1 < linhas.length &&
+          linhas[i + 1].clr === '#959595' &&
+          /IowanOldStyle-Black/i.test(linhas[i + 1].f) &&
+          linhas[i + 1].sz >= 13
+        ) {
+          i++;
+          grp.push(String(linhas[i].txt || '').trim());
+        }
+        fechar();
+        atual = { nome: grp.join(' ').replace(/\s+/g, ' ').replace(/[.:]+$/, '').trim(), pagina: pg.pagina, linhas: [] };
+        continue;
+      }
+      if (/^(?:Cren[çc]as e Objetivos|S[íi]mbolo Sagrado|Canalizar Energia|Arma Preferida|Devotos|Poderes Concedidos|Obriga[çc][õo]es)/i.test(txt)) {
+        fechar();
+        continue;
+      }
+      if (atual && l.clr === '#221f1f') atual.linhas.push(txt.replace(/\s+e$/, ''));
+    }
+  }
+  fechar();
+  return itens;
+}
+
+function extrairRt20006Tipografia(tip) {
+  const itens = [];
+  let emSecao = false;
+  let atual = null;
+  const fechar = () => {
+    if (!atual) return;
+    const corpo = juntarCorpoLinhas(atual.linhas);
+    if (corpo.length >= 20 && !isCanonicalSpell(atual.nome)) {
+      itens.push({ nome: atual.nome, tipo: 'distincao', subtipo: 'distincao', execucao: detectarExecucao(corpo), descricao: corpo, pagina: atual.pagina });
+    }
+    atual = null;
+  };
+  for (const pg of (tip.paginas || []).filter((p) => p.pagina >= 17 && p.pagina <= 18)) {
+    for (const l of pg.linhas || []) {
+      const txt = String(l.txt || '').trim();
+      if (!txt) continue;
+      if (/^Poderes\s+de\s+Cavaleiro\s+Cer[úu]leo/i.test(txt)) { emSecao = true; continue; }
+      if (/^(?:NPCs\s+e\s+Criaturas|Sir\s+Aegoron)/i.test(txt)) { fechar(); emSecao = false; break; }
+      if (!emSecao) continue;
+      if (/Tormenta20-Regular/i.test(l.f) && l.sz >= 15 && l.sz <= 19 && (l.clr === '#f5d57c' || l.clr === '#b53034')) {
+        fechar();
+        atual = { nome: txt.replace(/[.:]+$/, ''), pagina: pg.pagina, linhas: [] };
+        continue;
+      }
+      if (atual && (/IowanOldStyle-(?:Roman|Bold)/i.test(l.f) || l.clr === '#ffffff' || l.clr === '#221f1f')) {
+        if (/IowanOldStyle-Italic/i.test(l.f)) continue;
+        atual.linhas.push(txt.replace(/\s+e$/, ''));
+      }
+    }
+  }
+  fechar();
+  return itens;
+}
+
 function extrairPoderesTipograficos(materialId, tipografia = null) {
   const tip = tipografia || carregarTipografia(materialId);
   if (!tip) return [];
@@ -428,6 +541,9 @@ function extrairPoderesTipograficos(materialId, tipografia = null) {
   if (materialId === 'PUB-DEUSES-DE-ARTON') return extrairDeusesTipografia(tip);
   if (materialId === 'PUB-GHANOR-RPG') return extrairGhanorTipografia(tip);
   if (materialId === 'PUB-SKYFALL-RPG') return extrairSkyfallTipografia(tip);
+  if (materialId === 'DB-0182') return extrairDb0182Tipografia(tip);
+  if (materialId === 'DB-0203') return extrairDb0203Tipografia(tip);
+  if (materialId === 'RT20-006') return extrairRt20006Tipografia(tip);
   return [];
 }
 

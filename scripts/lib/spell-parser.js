@@ -220,7 +220,7 @@ function resolverTituloCandidato(antes, circulo, escola, indice) {
   return { nome, chave, canonica: indice.get(chave) || null, titleLineCount: 1 };
 }
 
-const BANNER_SUPLEMENTO_RE = /^(?:(?:Novas?\s+)?magias?(?:\s+(?:Arcanas|Divinas|Universais))?|Nova\s+Magia:?|Arsenal\s+dos\s+Her[óo]is|Campe[õo]es\s+dos\s+Deuses|Criaturas|Aventura\s+\S+|Cap[ií]tulo\s+\d+(?:\s*\|\s*\d+)?|novas)$/i;
+const BANNER_SUPLEMENTO_RE = /^(?:(?:Novas?\s+)?magias?(?:\s+(?:Elementais|Arcanas|Divinas|Universais))?|Nova\s+Magia:?|Arsenal\s+dos\s+Her[óo]is|Campe[õo]es\s+dos\s+Deuses|Criaturas|Aventura\s+\S+|Cap[ií]tulo\s+\d+(?:\s*\|\s*\d+)?|C\s+A\s+V\s+E\s+R\s+N\s+A\s+D\s+O\s+S\s+A\s+B\s+E\s+R|D\s+I\s+C\s+A\s+S\s+D\s+E\s+M\s+E\s+S\s+T\s+R\s+E|Trabalharam\s+Juntos(?:\s+Trabalharam\s+Juntos)?|novas)$/i;
 
 /** Normaliza títulos estilizados do PDF (ex.: `Armadura ELEMENTAL`, `conjurar noggs`) mantendo preposições. */
 function normalizarTituloSuplemento(nome) {

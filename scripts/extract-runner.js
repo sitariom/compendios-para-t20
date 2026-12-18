@@ -21,6 +21,7 @@ const { resolveTargetPack } = require('./catalogo-init');
 const { extrairMagias } = require('./lib/spell-parser');
 const { carregarTipografiaGhanor, extrairMagiasGhanorTipografia } = require('./lib/ghanor-spells');
 const { findSpell, findSupplementSpell } = require('./spell-library');
+const { registrarPack: registrarPackLib, rt20Info } = require('./lib/packs');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOGO_PATH = path.join(ROOT, 'catalogo', 'catalogo.json');
@@ -286,15 +287,27 @@ async function processar(material, opcoes) {
 
   await gravarItens(path.join(ROOT, packPath), docs);
 
-  const raiz = material.serie || 'Tormenta 20 — Livros & Aventuras';
-  const mudou = registrarPack(
-    mod,
+  let raiz = material.serie || 'Tormenta 20 — Livros & Aventuras';
+  let folderCampanha;
+  let folderNome = material.titulo;
+  if (material.id.startsWith('DB-')) {
+    raiz = 'Dragão Brasil';
+    folderNome = `Edição ${Number(material.edicao || material.id.replace('DB-', ''))}`;
+  } else if (material.id.startsWith('RT20-')) {
+    const info = rt20Info(material.id.replace('RT20-', ''));
+    raiz = 'Revista Tormenta 20';
+    folderCampanha = info.campanhaNome;
+    folderNome = `Edição ${info.edPad}`;
+  }
+  const mudou = registrarPackLib(mod, {
     packName,
+    label: `Magias (${material.id})`,
     packPath,
-    `Magias (${material.id})`,
-    raiz,
-    material.titulo
-  );
+    type: 'Item',
+    folderRaiz: raiz,
+    folderCampanha,
+    folderNome
+  });
   if (mudou) fs.writeFileSync(MODULE_PATH, JSON.stringify(mod, null, 2) + '\n', 'utf8');
 
   console.log(`   ✅ ${docs.length} magia(s) em ${packPath}${mudou ? ' (pack registrado)' : ''}`);

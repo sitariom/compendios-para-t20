@@ -63,7 +63,8 @@ const NOMES_BLOQUEADOS = new Set([
   'vida', 'ignorancia', 'mudanca', 'fim', 'morte', 'conhecimento', 'continuidade',
   'inicio', 'nos', 'dentro', 'estagnacao', 'trevas', 'fora', 'eles', 'movimento',
   'amor', 'coragem', 'felicidade', 'juventude',
-  'dilinio', 'hidromel', 'rum', 'sidra', 'vinho'
+  'dilinio', 'hidromel', 'rum', 'sidra', 'vinho',
+  'pms temporarios'
 ]);
 
 const CONECTIVOS_PROSA =
@@ -307,7 +308,14 @@ function destinoDoPackPoder(material, mod) {
 }
 
 async function processarMaterial(material, aplicar) {
-  const paginas = lerExtracao(material.id) || [];
+  let paginas = lerExtracao(material.id) || [];
+  if (material.id.startsWith('DB-')) {
+    const tipT20 = require('./lib/poderes-tipografia').carregarTipografia(material.id);
+    if (tipT20 && Array.isArray(tipT20.paginas) && tipT20.paginas.length > 0) {
+      const allowedPages = new Set(tipT20.paginas.map((p) => p.pagina));
+      paginas = paginas.filter((p) => allowedPages.has(p.pagina));
+    }
+  }
   const bullets = extrairPoderesDasPaginas(paginas);
   const tipograficos = extrairPoderesTipograficos(material.id);
   const vistosNomes = new Set();
@@ -371,7 +379,16 @@ async function main() {
   const aplicar = argv.includes('--apply');
   const matArg = argv.indexOf('--material') > -1 ? argv[argv.indexOf('--material') + 1] : null;
   const catalogo = JSON.parse(fs.readFileSync(CATALOGO_PATH, 'utf8')).materiais;
-  const alvos = matArg ? [matArg] : MATERIAIS_PADRAO;
+  const alvos = matArg
+    ? [matArg]
+    : argv.includes('--all-magazines')
+      ? Object.keys(catalogo).filter((id) => {
+          if (catalogo[id].status === 'LEGADO_MANUAL') return false;
+          if (/^RT20-/.test(id)) return true;
+          const m = /^DB-(\d+)$/.exec(id);
+          return m ? Number(m[1]) >= 156 : false;
+        }).sort()
+      : MATERIAIS_PADRAO;
   for (const id of alvos) {
     const mat = catalogo[id];
     if (!mat) throw new Error(`material ${id} não está no catálogo`);

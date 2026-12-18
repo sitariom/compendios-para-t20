@@ -1,31 +1,31 @@
 {
- "gerado_em": "2026-12-17T21:26:37.243Z",
+ "gerado_em": "2026-12-18T08:38:46.890Z",
  "resumo": {
   "materiais": 182,
   "completos": 182,
   "pendentes": 0,
   "porTipo": {
    "atores": {
-    "CRIADO": 126,
-    "AUSENTE_NA_FONTE": 52,
+    "CRIADO": 128,
+    "AUSENTE_NA_FONTE": 50,
     "FORA_DE_ESCOPO": 4,
     "PENDENTE": 0
    },
    "itens": {
-    "CRIADO": 37,
-    "AUSENTE_NA_FONTE": 141,
+    "CRIADO": 55,
+    "AUSENTE_NA_FONTE": 123,
     "FORA_DE_ESCOPO": 4,
     "PENDENTE": 0
    },
    "diarios": {
-    "CRIADO": 142,
-    "AUSENTE_NA_FONTE": 36,
+    "CRIADO": 152,
+    "AUSENTE_NA_FONTE": 26,
     "FORA_DE_ESCOPO": 4,
     "PENDENTE": 0
    },
    "tabelas": {
-    "CRIADO": 60,
-    "AUSENTE_NA_FONTE": 118,
+    "CRIADO": 64,
+    "AUSENTE_NA_FONTE": 114,
     "FORA_DE_ESCOPO": 4,
     "PENDENTE": 0
    },
@@ -81,11 +81,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "38 documento(s) no pack"
+     "prova": "40 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 99 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -93,7 +93,7 @@
     },
     "tabelas": {
      "veredito": "CRIADO",
-     "prova": "5 documento(s) no pack"
+     "prova": "6 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -113,7 +113,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "57 documento(s) no pack"
+     "prova": "61 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
@@ -181,7 +181,7 @@
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "162 documento(s) no pack"
+     "prova": "168 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -1419,25 +1419,25 @@
    "titulo": "Dragão Brasil #150",
    "serie": "Dragão Brasil",
    "edicao": 150,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 63 página(s) com marcador de atores"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 63 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 63 página(s) com marcador de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1451,25 +1451,25 @@
    "titulo": "Dragão Brasil #151",
    "serie": "Dragão Brasil",
    "edicao": 151,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 60 página(s) com marcador de atores"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 60 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 3 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1483,25 +1483,25 @@
    "titulo": "Dragão Brasil #152",
    "serie": "Dragão Brasil",
    "edicao": 152,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 60 página(s) com marcador de atores"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "p. 54 traz seção 'Armas para Império de Jade' com preço em Yuans de Ouro (600 ¥o), material de outro sistema (Império de Jade), sem ficha de item Tormenta20"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1579,25 +1579,25 @@
    "titulo": "Dragão Brasil #155",
    "serie": "Dragão Brasil",
    "edicao": 155,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 56 página(s) com marcador de atores"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 56 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 56 página(s) com marcador de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1675,25 +1675,25 @@
    "titulo": "Dragão Brasil #158",
    "serie": "Dragão Brasil",
    "edicao": 158,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 108 página(s) com marcador de atores"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "p. 12 responde dúvida em 'Pergaminhos dos Leitores' comparando preço de tabela vs texto (T$ 1 vs T$ 2), sem ficha de item na edição"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 108 página(s) com marcador de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1835,25 +1835,25 @@
    "titulo": "Dragão Brasil #163",
    "serie": "Dragão Brasil",
    "edicao": 163,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "29 documento(s) no pack"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 58 página(s) com marcador de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1899,25 +1899,25 @@
    "titulo": "Dragão Brasil #165",
    "serie": "Dragão Brasil",
    "edicao": 165,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 61 página(s) com marcador de atores"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 61 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 61 página(s) com marcador de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -1963,25 +1963,25 @@
    "titulo": "Dragão Brasil #167",
    "serie": "Dragão Brasil",
    "edicao": 167,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 61 página(s) com marcador de atores"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "4 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "triagem: 0 de 61 página(s) com marcador de tabelas"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -2292,8 +2292,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 56 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "5 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2420,8 +2420,8 @@
      "prova": "4 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "pp. 7, 37–40 e 48 citam custos de missa (T$ 25), componentes de fabricação da Distinção Arqueiro Arcano (T$ 100) e custo de construto em ficha de ameaça (T$ 35.110), sem fichas de item de loja"
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2452,8 +2452,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 132 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "28 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2740,8 +2740,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 136 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "35 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -2923,25 +2923,25 @@
    "titulo": "Dragão Brasil #197",
    "serie": "Dragão Brasil",
    "edicao": 197,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "1 documento(s) no pack"
+     "prova": "7 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 122 página(s) lidas, nenhuma linha com preço de item"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "3 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 1 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -2996,8 +2996,8 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 128 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "93 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3057,7 +3057,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "8 documento(s) no pack"
+     "prova": "9 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3115,25 +3115,25 @@
    "titulo": "Dragão Brasil #203",
    "serie": "Dragão Brasil",
    "edicao": 203,
-   "status": "SEM_CONTEUDO_T20",
+   "status": "PROCESSADO_VALIDACAO_PENDENTE",
    "sistema_era": "INDEFINIDO",
    "digesto": true,
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "2 documento(s) no pack"
+     "prova": "4 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "9 documento(s) no pack"
     },
     "diarios": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "veredito": "CRIADO",
+     "prova": "7 documento(s) no pack"
     },
     "tabelas": {
      "veredito": "AUSENTE_NA_FONTE",
-     "prova": "digesto: 0 página Tormenta 20"
+     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3249,7 +3249,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "17 documento(s) no pack"
+     "prova": "18 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3377,11 +3377,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "8 documento(s) no pack"
+     "prova": "9 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "p. 70 imprime custo de base e de manutenção (T$ 100/200/400/800/1.600), nenhuma ficha de item"
+     "veredito": "CRIADO",
+     "prova": "39 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3601,7 +3601,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "1 documento(s) no pack"
+     "prova": "2 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3636,8 +3636,8 @@
      "prova": "4 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 148 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -3740,8 +3740,8 @@
      "prova": "13 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 4 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -3764,16 +3764,16 @@
      "prova": "1 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 129 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "2 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
      "prova": "17 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 2 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4081,11 +4081,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "4 documento(s) no pack"
+     "prova": "5 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "94 documento(s) no pack"
+     "prova": "95 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4145,7 +4145,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "6 documento(s) no pack"
+     "prova": "7 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4276,8 +4276,8 @@
      "prova": "7 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 29 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -4337,7 +4337,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "7 documento(s) no pack"
+     "prova": "8 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4433,7 +4433,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "8 documento(s) no pack"
+     "prova": "9 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4465,7 +4465,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "5 documento(s) no pack"
+     "prova": "6 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4529,7 +4529,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "9 documento(s) no pack"
+     "prova": "10 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4593,7 +4593,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "5 documento(s) no pack"
+     "prova": "6 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4657,7 +4657,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "10 documento(s) no pack"
+     "prova": "11 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4689,7 +4689,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "9 documento(s) no pack"
+     "prova": "10 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4881,7 +4881,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "7 documento(s) no pack"
+     "prova": "9 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -4977,7 +4977,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "3 documento(s) no pack"
+     "prova": "5 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
@@ -5169,11 +5169,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "28 documento(s) no pack"
+     "prova": "30 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 198 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "48 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5181,7 +5181,7 @@
     },
     "tabelas": {
      "veredito": "CRIADO",
-     "prova": "1 documento(s) no pack"
+     "prova": "2 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5201,11 +5201,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "378 documento(s) no pack"
+     "prova": "387 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "94 documento(s) no pack"
+     "prova": "117 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5236,8 +5236,8 @@
      "prova": "triagem: 0 de 484 página(s) com marcador de atores"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 484 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "66 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5269,7 +5269,7 @@
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "2 documento(s) no pack"
+     "prova": "5 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5329,7 +5329,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "59 documento(s) no pack"
+     "prova": "65 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
@@ -5341,7 +5341,7 @@
     },
     "tabelas": {
      "veredito": "CRIADO",
-     "prova": "2 documento(s) no pack"
+     "prova": "3 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5361,7 +5361,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "60 documento(s) no pack"
+     "prova": "62 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
@@ -5393,11 +5393,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "56 documento(s) no pack"
+     "prova": "66 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 581 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "8 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5521,11 +5521,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "53 documento(s) no pack"
+     "prova": "54 documento(s) no pack"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 326 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "1 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5533,7 +5533,7 @@
     },
     "tabelas": {
      "veredito": "CRIADO",
-     "prova": "2 documento(s) no pack"
+     "prova": "3 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5553,7 +5553,7 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "13 documento(s) no pack"
+     "prova": "20 documento(s) no pack"
     },
     "itens": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5585,11 +5585,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "82 documento(s) no pack"
+     "prova": "91 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "4 documento(s) no pack"
+     "prova": "7 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5620,8 +5620,8 @@
      "prova": "triagem: 0 de 68 página(s) com marcador de atores"
     },
     "itens": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 68 página(s) lidas, nenhuma linha com preço de item"
+     "veredito": "CRIADO",
+     "prova": "60 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5680,12 +5680,12 @@
    "digesto": true,
    "tipos": {
     "atores": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "triagem: 0 de 332 página(s) com marcador de atores"
+     "veredito": "CRIADO",
+     "prova": "6 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "989 documento(s) no pack"
+     "prova": "1140 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
@@ -5713,19 +5713,19 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "73 documento(s) no pack"
+     "prova": "77 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "885 documento(s) no pack"
+     "prova": "1002 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",
      "prova": "49 documento(s) no pack"
     },
     "tabelas": {
-     "veredito": "AUSENTE_NA_FONTE",
-     "prova": "varredura: 28 página(s) com rolagem em prosa, nenhuma tabela impressa"
+     "veredito": "CRIADO",
+     "prova": "13 documento(s) no pack"
     },
     "macros": {
      "veredito": "AUSENTE_NA_FONTE",
@@ -5745,11 +5745,11 @@
    "tipos": {
     "atores": {
      "veredito": "CRIADO",
-     "prova": "58 documento(s) no pack"
+     "prova": "61 documento(s) no pack"
     },
     "itens": {
      "veredito": "CRIADO",
-     "prova": "7 documento(s) no pack"
+     "prova": "9 documento(s) no pack"
     },
     "diarios": {
      "veredito": "CRIADO",

@@ -308,3 +308,74 @@ The numeric spell DC SHALL NOT be stored in the spell item. On the actor, `syste
 - **WHEN** the conformance gate runs
 - **THEN** no CD assertion is made on the actor
 - **AND** `validate:fidelity` keeps auditing its curated CD
+
+### Requirement: Supplement Spells Extraction and Verified Visual/Mechanical Parity
+Official Tormenta20 supplement compendiums (`PUB-DEUSES-DE-ARTON`, `PUB-HEROIS-DE-ARTON`, `PUB-AMEACAS-DE-ARTON`, `PUB-BESTIARIO-DE-ARTON`, `PUB-GUERRA-ARTONIANA`, and compatible `PUB-GHANOR-RPG` spells) SHALL extract their published spell blocks into hierarchical `-magias` packs under `packs/livros/` when run with `--suplementos`, preserving verbatim PDF prose, wrapped multi-line titles, `aprimoramentos[]`, combat `rolls[]` for damage/healing dice, verified non-placeholder icons (prohibiting `mystery-man.svg`), and canonical `BaseEffect` ActiveEffects harvested from `scripts/data/tormenta20-supplement-spells.json` or deterministic text rules.
+
+#### Scenario: Extracting unpublished supplement spells from Deuses de Arton and Herois de Arton
+- **GIVEN** the extracted PDF pages in `catalogo/materiais/PUB-DEUSES-DE-ARTON/extracao.json.gz` and `PUB-HEROIS-DE-ARTON/extracao.json.gz`
+- **WHEN** `node scripts/extract-runner.js --all-magias --suplementos --apply` executes
+- **THEN** all published supplement spells (including 2-line titles such as *Arsenal de Allihanna* and *Desfazer Engenhoca*) are created cleanly in `pub-deuses-art-magias` and `pub-herois-art-magias`
+- **AND** zero placeholders (`mystery-man.svg`) are assigned, damage/healing spells include `rolls[]`, and `validate:conformance` plus `avrl` pass with 0 errors
+
+#### Scenario: Fixing OCR spacing and multi-line field headers in DB-0233 and Ghanor RPG
+- **GIVEN** `DB-0233` p. 33 (*Controlar Ar* with `Dura ção:`) and `PUB-GHANOR-RPG` p. 155 (*Dissipar Magia* with 4+ field lines)
+- **WHEN** `extrairMagias` parses those pages
+- **THEN** `Execução`, `Alcance`, and `Duração` are parsed completely with zero `CAMPOS_INCOMPLETOS` rejections
+
+### Requirement: Editorial Sentence Filtering in Prose Item Extraction
+`scripts/varrer-itens.js` SHALL reject non-item editorial sentences containing exclamation/question/colon punctuation (`!?:;`) or leading Portuguese connectives regardless of letter casing in `nomeDeItemValido`.
+
+#### Scenario: Rejecting editorial catchphrase in DB-0226
+- **GIVEN** `DB-0226` page 1 containing `"também para a sua mesa de jogo!"`
+- **WHEN** `node scripts/extrair-itens-prosa.js` runs
+- **THEN** the editorial string is excluded from `catalogo/itens-prosa.json` and `catalogo/itens-prosa.md`
+
+### Requirement: Deterministic ActiveEffect Enrichment for Equipment and Powers
+`scripts/avrl-runner.js` SHALL deterministically generate canonical `BaseEffect` subdocuments (`!items.effects!`) for non-legacy items and powers whose verbatim descriptions state explicit static modifiers (Defense, Attack, Attributes, Skills, Resistances, or Damage Reduction) without inventing unstated numbers.
+
+#### Scenario: Enriching equipment and power items with explicit static bonuses
+- **GIVEN** items in `pub-deuses-art-equipamentos` or `db-0231-poderes` declaring explicit static modifiers such as `+1 em Sabedoria`, `+1 em Constituição`, or `+5 em testes de Fortitude`
+- **WHEN** `npm run avrl` runs across the packs
+- **THEN** corresponding canonical `BaseEffect` ActiveEffects targeting `system.atributos.*` / `system.pericias.*` / `system.attributes.defesa.bonus` are persisted in LevelDB subdocuments and pass `validate:conformance`
+
+### Requirement: Two-Column Equipment Table and Publication Power Extraction
+`scripts/extrair-itens.js` and `scripts/extrair-poderes.js` SHALL extract 2-column `Item | Preço | Espaços` equipment tables by column X-bounds and bullet-formatted publication powers (`• Nome. Descrição`) without cross-column contamination, spell collisions, or invented `chatFlavor`.
+
+#### Scenario: Extracting 2-column general equipment without column bleed
+- **GIVEN** a 2-column equipment table page in `PUB-DEUSES-DE-ARTON` or `PUB-AMEACAS-DE-ARTON`
+- **WHEN** geometric extraction runs on that page
+- **THEN** each item retains its own column category, price, and weight without mixing adjacent columns
+- **AND** authored documents pass `avrl` and `validate:conformance` with 0 errors
+
+#### Scenario: Extracting publication powers cleanly
+- **GIVEN** bullet-formatted powers in `PUB-LIVRO-BASICO`, `PUB-HEROIS-DE-ARTON`, `PUB-DEUSES-DE-ARTON`, or `PUB-GHANOR-RPG`
+- **WHEN** `extrair-poderes.js --apply` runs
+- **THEN** generated `poder` items omit canonical spells, keep `chatFlavor` empty, and include verbatim source text
+
+### Requirement: Heading-Block Powers, Races, Classes, Origins, and Ghanor Spells Extraction
+The publication extraction pipeline SHALL extract:
+1. Heading-block and small-caps powers (General, Concedidos, Tormenta, Raça, Grupo, Distinções, Complicações with `tipo: "complicacao"`, Origens with `tipo: "origem"`, and Skyfall Trilhas/Concedidos) using deterministic typographic styles (`Tormenta20-Regular`, `InknutAntiqua`, `AGaramondPro-Bold`) without colliding with canonical spells or inventing `chatFlavor`.
+2. Playable `Item:race` and `Item:classe` documents in `pub-*-racas` and `pub-*-classes` conforming to the Tormenta20 Foundry DataModel (`system.atributos`, `system.atributosDinamicos`, `system.pvPorNivel`, `system.pmPorNivel`, `system.niveis`, `system.pericias`, verified icons, verbatim description + `Fonte:`).
+3. Ghanor RPG spells (`Erudita`, `Rústica`, `Clérigo`, `Druida`, `S. ...`) from 3-column layout into `pub-ghanor-rpg-magias` passing `validate:conformance` Gate A/A2.
+
+#### Scenario: Extracting non-bullet General Powers cleanly
+- **GIVEN** heading-block General Powers in `PUB-LIVRO-BASICO`, `PUB-HEROIS-DE-ARTON`, `PUB-DEUSES-DE-ARTON`, or `PUB-GHANOR-RPG`
+- **WHEN** `extrair-poderes.js --apply` runs
+- **THEN** powers retain their verbatim body and `Fonte: <publicação>, p. N.` citation with empty `system.chatFlavor` and zero canonical spell collisions
+
+#### Scenario: Extracting playable Races and Classes
+- **GIVEN** race and class sections in `PUB-LIVRO-BASICO`, `PUB-HEROIS-DE-ARTON`, `PUB-DEUSES-DE-ARTON`, `PUB-AMEACAS-DE-ARTON`, `PUB-GHANOR-RPG`, or `PUB-SKYFALL-RPG`
+- **WHEN** `extrair-racas-classes.js --apply` runs
+- **THEN** `Item:race` and `Item:classe` documents are saved in `pub-*-racas` / `pub-*-classes`, registered in `module.json`, and pass `validate:conformance` with 0 errors
+
+### Requirement: Complete Publication & Magazine Extraction Coverage
+The module SHALL extract and persist all verifiable remaining Tormenta20 structured content across books (`PUB-*`), magazines (`DB-*`, `RT20-*`), including:
+- `PUB-ATLAS-DE-ARTON` Regional Origins (`Item:poder` `origem`), `PUB-GUIA-DE-DEUSES-MENORES` Granted Powers (`Item:poder` `concedido`), `PUB-LIVRO-BASICO` Chapter 8 Magic Items & RollTables, `PUB-HEROIS-DE-ARTON` Specific Magic Items and Bases/Cômodos/Mobílias, and `PUB-AMEACAS-DE-ARTON` missing Equipment/Special Materials/Partners/Powers.
+- Reclassified Tormenta20 `Dragão Brasil` editions (`DB-0158`, `DB-0163`, `DB-0165`, `DB-0167`, `DB-0197`, `DB-0203`) with full Journals, Items, and Actors.
+- Extracted Powers, Distinções, Classes, Races, Spells, Equipment, Complex Hazards (`Actor:hazard`), Bases/Rooms (`Actor:bases`, `Item:comodo`, `Item:mobilia`), and salvageable RollTables across `PUB-*`, `DB-*`, and `RT20-*`.
+
+#### Scenario: Conformance and Catalog Integrity After Full Extraction
+- **GIVEN** all newly populated packs registered in `module.json`
+- **WHEN** `npm run avrl`, `npm run validate:all`, unit tests, and `openspec validate complete-all-remaining-extractions` run
+- **THEN** zero errors occur across schema, icon, spell/power classification, biography, and statblock fidelity gates.

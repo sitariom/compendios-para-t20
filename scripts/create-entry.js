@@ -2013,6 +2013,169 @@ function buildHazardActor({
   };
 }
 
+const PORTE_TO_ROOMS = { min: 0, mod: 3, bas: 6, for: 9, gra: 12, sup: 15 };
+const PORTE_ALIASES = { peq: 'mod', med: 'bas', eno: 'gra', col: 'sup' };
+
+/**
+ * Constrói um Ator do tipo Base/Domínio ("bases") conforme DataModel v13/v14 Tormenta20
+ */
+function buildBaseActor({
+  name,
+  tipo = 'Base',
+  porte = 'bas',
+  rooms = null,
+  seguranca = 0,
+  segurancaBonus = 0,
+  biography = '',
+  source = 'Tormenta20',
+  img = null,
+  items = [],
+  folder = null
+}) {
+  const _id = generateId();
+  const finalImg = img || resolveIcon({ name, type: 'bases' });
+  const tokenSrc = resolveToken({ name });
+  const normPorte = PORTE_ALIASES[porte] || (Object.prototype.hasOwnProperty.call(PORTE_TO_ROOMS, porte) ? porte : 'bas');
+  const baseSeg = Number(seguranca || 0);
+  const bonusSeg = Number(segurancaBonus || 0);
+  const totalRooms = Number.isFinite(Number(rooms)) && rooms !== null ? Number(rooms) : (PORTE_TO_ROOMS[normPorte] ?? 6);
+  const bioVal = String(biography || '').trim();
+
+  const actorDoc = {
+    _id,
+    name,
+    type: 'bases',
+    img: finalImg,
+    system: {
+      tipo: String(tipo || ''),
+      porte: normPorte,
+      rooms: totalRooms,
+      seguranca: {
+        base: baseSeg,
+        bonus: bonusSeg,
+        total: baseSeg + bonusSeg
+      },
+      residentes: [],
+      detalhes: {
+        biography: {
+          value: bioVal.startsWith('<') ? bioVal : `<p>${bioVal}</p>`,
+          public: ''
+        },
+        source: String(source || 'Tormenta20')
+      },
+      attributes: {
+        movement: {
+          walk: { base: 0, bonus: [] },
+          climb: { base: 0, bonus: [] },
+          burrow: { base: 0, bonus: [] },
+          swim: { base: 0, bonus: [] },
+          fly: { base: 0, bonus: [] },
+          hover: false,
+          tags: [],
+          unit: 'm'
+        }
+      }
+    },
+    prototypeToken: {
+      name,
+      actorLink: true,
+      texture: { src: tokenSrc },
+      width: 2,
+      height: 2
+    },
+    items: [],
+    effects: [],
+    folder,
+    sort: 0,
+    ownership: { default: 0 },
+    flags: {},
+    _stats: {
+      coreVersion: '13.351',
+      systemId: 'tormenta20',
+      systemVersion: '1.5.015',
+      createdTime: Date.now(),
+      modifiedTime: Date.now(),
+      lastModifiedBy: 'kL8nfmJOQTqjeU2x'
+    }
+  };
+
+  const embeddedDocs = [];
+  for (const it of items) {
+    const builtItem = buildPropertyItem({ ...it });
+    actorDoc.items.push(builtItem._id);
+    embeddedDocs.push({
+      key: `!actors.items!${_id}.${builtItem._id}`,
+      typePath: '!actors.items!',
+      doc: builtItem
+    });
+  }
+
+  return { actorDoc, embeddedDocs };
+}
+
+/**
+ * Constrói Item de Base: "comodo" ou "mobilia"
+ */
+function buildPropertyItem({
+  name,
+  type = 'comodo',
+  description = '',
+  preco = 0,
+  residentes = true,
+  source = 'Tormenta20',
+  img = null,
+  tags = [],
+  effects = [],
+  folder = null
+}) {
+  const _id = generateId();
+  const safeType = type === 'mobilia' ? 'mobilia' : 'comodo';
+  const finalImg = (!img || img === 'icons/svg/mystery-man.svg')
+    ? resolveIcon({ name, type: safeType })
+    : img;
+  const descVal = String(description || '').trim();
+  const builtEffects = effects.map(eff => (eff && eff._id && /^[a-zA-Z0-9]{16}$/.test(eff._id) && eff.changes) ? eff : buildActiveEffect({
+    ...eff,
+    img: eff.img || finalImg,
+    origin: eff.origin || `Item.${_id}`
+  }));
+
+  return {
+    _id,
+    name,
+    type: safeType,
+    img: finalImg,
+    system: {
+      description: {
+        value: descVal.startsWith('<') ? descVal : `<p>${descVal}</p>`,
+        unidentified: ''
+      },
+      preco: Number(preco || 0),
+      source: String(source || 'Tormenta20'),
+      origin: '',
+      tags: Array.isArray(tags) ? tags.filter(Boolean) : [],
+      rolltags: [],
+      automationtags: [],
+      chatFlavor: '',
+      chatGif: '',
+      residentes: Boolean(residentes)
+    },
+    effects: builtEffects,
+    folder,
+    sort: 0,
+    ownership: { default: 0 },
+    flags: {},
+    _stats: {
+      coreVersion: '13.351',
+      systemId: 'tormenta20',
+      systemVersion: '1.5.015',
+      createdTime: Date.now(),
+      modifiedTime: Date.now(),
+      lastModifiedBy: 'kL8nfmJOQTqjeU2x'
+    }
+  };
+}
+
 /**
  * Constrói um Personagem Jogador (PC / Character)
  */
@@ -2382,6 +2545,8 @@ module.exports = {
   buildNpcActor,
   buildCanonicalBiography,
   buildHazardActor,
+  buildBaseActor,
+  buildPropertyItem,
   buildCharacterActor,
   buildMacro,
   buildRollTable,

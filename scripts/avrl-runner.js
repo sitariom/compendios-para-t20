@@ -80,6 +80,37 @@ const VALID_EXECUCAO = new Set(['passive', 'action', 'move', 'full', 'reaction',
 const VALID_TIME_UNITS = new Set(['inst', 'scene', 'turn', 'round', 'sust', 'minute', 'hour', 'day', 'month', 'year', 'perm', 'special']);
 const VALID_DIST_UNITS = new Set(['none', 'self', 'touch', 'short', 'medium', 'long', 'spec', 'any', 'm', 'km']);
 const VALID_POWER_TYPES = new Set(['ability', 'classe', 'concedido', 'geral', 'origem', 'racial', 'distincao', 'complicacao']);
+const VALID_BASE_PORTES = new Set(['min', 'mod', 'bas', 'for', 'gra', 'sup']);
+const BASE_PORTE_ROOMS = { min: 0, mod: 3, bas: 6, for: 9, gra: 12, sup: 15 };
+const BASE_PORTE_ALIASES = { peq: 'mod', med: 'bas', eno: 'gra', col: 'sup' };
+const PUB_ALIASES = {
+  'pub-ameacas-art': 'PUB-AMEACAS-DE-ARTON',
+  'pub-atlas-art': 'PUB-ATLAS-DE-ARTON',
+  'pub-best-art': 'PUB-BESTIARIO-DE-ARTON',
+  'pub-col-arton': 'PUB-COLECAO-ARTON-ENCARTES',
+  'pub-cor-rubi': 'PUB-CORACAO-DE-RUBI',
+  'pub-deuses-art': 'PUB-DEUSES-DE-ARTON',
+  'pub-deuses-men': 'PUB-GUIA-DE-DEUSES-MENORES',
+  'pub-duelo-drag': 'PUB-DUELO-DE-DRAGOES',
+  'pub-enc-deuses': 'PUB-ENCARTES-MUNDOS-DOS-DEUSES',
+  'pub-faq-123': 'PUB-FAQ-123',
+  'pub-fdt-arco1': 'PUB-FIM-DOS-TEMPOS-1',
+  'pub-fdt-arco2': 'PUB-FIM-DOS-TEMPOS-2',
+  'pub-folclore': 'PUB-BESTIARIO-FOLCLORE',
+  'pub-fullgor': 'PUB-FULLGOR-DOS-DEUSES',
+  'pub-gha-av': 'PUB-GHANOR-SO-AVENTURAS',
+  'pub-gha-buscas': 'PUB-GHANOR-LIVRO-DAS-BUSCAS',
+  'pub-ghanor-rpg': 'PUB-GHANOR-RPG',
+  'pub-guerra-art': 'PUB-GUERRA-ARTONIANA',
+  'pub-guia-npcs': 'PUB-GUIA-DE-NPCS',
+  'pub-lib-valk': 'PUB-A-LIBERTACAO-DE-VALKARIA',
+  'pub-livro-base': 'PUB-LIVRO-BASICO',
+  'pub-skyfall': 'PUB-SKYFALL-RPG',
+  'pub-so-av': 'PUB-SO-AVENTURAS-T20',
+  'pub-torre-pesadelos': 'PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS',
+  'pub-vis-vectora': 'PUB-UMA-VISITA-A-VECTORA',
+  'pub-voz-mares': 'PUB-VOZ-DAS-MARES'
+};
 const ACCENTED_DAMAGE_TYPES = new Set(['perfuração', 'ácido', 'essência', 'psíquico', 'elétrico']);
 
 function isCreatedActor(actorDoc) {
@@ -297,6 +328,23 @@ function normalizeDualV13V14ItemFields(doc) {
     if (Array.isArray(doc.system[tf]) && doc.system[tf].some(t => typeof t !== 'string' || t.trim() === '')) {
       doc.system[tf] = doc.system[tf].filter(t => typeof t === 'string' && t.trim() !== '');
       anomalies.push(`Limpos itens vazios em ${tf} de "${doc.name}"`);
+      modified = true;
+    }
+  }
+
+  if (doc.type === 'comodo' || doc.type === 'mobilia') {
+    if (!Number.isFinite(Number(doc.system.preco)) || Number(doc.system.preco) < 0) {
+      doc.system.preco = 0;
+      anomalies.push(`${doc.type} "${doc.name}" preco normalizado para 0`);
+      modified = true;
+    }
+    if (typeof doc.system.residentes !== 'boolean') {
+      doc.system.residentes = doc.type === 'comodo';
+      anomalies.push(`${doc.type} "${doc.name}" residentes normalizado para ${doc.system.residentes}`);
+      modified = true;
+    }
+    if (doc.system.source === undefined) {
+      doc.system.source = 'Tormenta20';
       modified = true;
     }
   }
@@ -542,6 +590,111 @@ const STRICT_ACTOR_IDS = new Set([
  */
 
 function hookValidateAndRemediateActor(actorDoc, embeddedDocs = [], forceIconVerify = false) {
+  if (actorDoc.type === 'bases') {
+    const anomalies = [];
+    let modified = false;
+    actorDoc.system = actorDoc.system || {};
+    const rawPorte = String(actorDoc.system.porte || 'bas');
+    const fixedPorte = BASE_PORTE_ALIASES[rawPorte] || (VALID_BASE_PORTES.has(rawPorte) ? rawPorte : 'bas');
+    if (fixedPorte !== actorDoc.system.porte) {
+      actorDoc.system.porte = fixedPorte;
+      anomalies.push(`Base "${actorDoc.name}" porte "${rawPorte}" -> "${fixedPorte}"`);
+      modified = true;
+    }
+    if (!Number.isFinite(Number(actorDoc.system.rooms)) || Number(actorDoc.system.rooms) < 0) {
+      actorDoc.system.rooms = BASE_PORTE_ROOMS[fixedPorte] ?? 6;
+      anomalies.push(`Base "${actorDoc.name}" rooms inicializado para ${actorDoc.system.rooms}`);
+      modified = true;
+    }
+    actorDoc.system.seguranca = actorDoc.system.seguranca || { base: 0, bonus: 0, total: 0 };
+    const segBase = Number(actorDoc.system.seguranca.base || 0);
+    const segBonus = Number(actorDoc.system.seguranca.bonus || 0);
+    if (Number(actorDoc.system.seguranca.total) !== segBase + segBonus) {
+      actorDoc.system.seguranca.base = segBase;
+      actorDoc.system.seguranca.bonus = segBonus;
+      actorDoc.system.seguranca.total = segBase + segBonus;
+      anomalies.push(`Base "${actorDoc.name}" seguranca.total recalculado para ${segBase + segBonus}`);
+      modified = true;
+    }
+    if (!Array.isArray(actorDoc.system.residentes)) {
+      actorDoc.system.residentes = [];
+      modified = true;
+    }
+    if (!actorDoc.system.attributes?.movement) {
+      actorDoc.system.attributes = actorDoc.system.attributes || {};
+      actorDoc.system.attributes.movement = {
+        walk: { base: 0, bonus: [] },
+        climb: { base: 0, bonus: [] },
+        burrow: { base: 0, bonus: [] },
+        swim: { base: 0, bonus: [] },
+        fly: { base: 0, bonus: [] },
+        hover: false,
+        tags: [],
+        unit: 'm'
+      };
+      modified = true;
+    }
+    const tok = actorDoc.prototypeToken?.texture?.src || '';
+    if (!tok || tok.includes('mystery-man') || !tok.endsWith('.png')) {
+      actorDoc.prototypeToken = actorDoc.prototypeToken || {};
+      actorDoc.prototypeToken.texture = actorDoc.prototypeToken.texture || {};
+      actorDoc.prototypeToken.texture.src = resolveToken({ name: actorDoc.name });
+      anomalies.push(`Base "${actorDoc.name}" token corrigido para 2MTT`);
+      modified = true;
+    }
+    if (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img)) {
+      actorDoc.img = resolveIcon({ name: actorDoc.name, type: 'bases' });
+      modified = true;
+    }
+    for (const sub of embeddedDocs) {
+      const subRes = normalizeDualV13V14ItemFields(sub);
+      if (subRes.modified) {
+        anomalies.push(...subRes.anomalies);
+        modified = true;
+      }
+      if (!sub.img || String(sub.img).includes('mystery-man') || !isVerifiedIconPath(sub.img)) {
+        sub.img = resolveIcon({ name: sub.name, type: sub.type });
+        modified = true;
+      }
+    }
+    return { actorDoc, embeddedDocs, extractedItemEffects: [], modified, anomalies };
+  }
+
+  if (actorDoc.type === 'hazard') {
+    const anomalies = [];
+    let modified = false;
+    actorDoc.system = actorDoc.system || {};
+    actorDoc.system.attributes = actorDoc.system.attributes || {};
+    if (actorDoc.system.attributes.nd === undefined || actorDoc.system.attributes.nd === null) {
+      actorDoc.system.attributes.nd = '';
+      anomalies.push(`Hazard "${actorDoc.name}" nd inicializado para ""`);
+      modified = true;
+    } else if (typeof actorDoc.system.attributes.nd !== 'string') {
+      actorDoc.system.attributes.nd = String(actorDoc.system.attributes.nd);
+      modified = true;
+    }
+    actorDoc.system.detalhes = actorDoc.system.detalhes || {};
+    for (const f of ['actions', 'effects', 'goal']) {
+      if (actorDoc.system.detalhes[f] === undefined) {
+        actorDoc.system.detalhes[f] = '';
+        modified = true;
+      }
+    }
+    const tok = actorDoc.prototypeToken?.texture?.src || '';
+    if (forceIconVerify && (!tok || tok.includes('mystery-man') || !tok.endsWith('.png'))) {
+      actorDoc.prototypeToken = actorDoc.prototypeToken || {};
+      actorDoc.prototypeToken.texture = actorDoc.prototypeToken.texture || {};
+      actorDoc.prototypeToken.texture.src = resolveToken({ name: actorDoc.name });
+      anomalies.push(`Hazard "${actorDoc.name}" token corrigido para 2MTT`);
+      modified = true;
+    }
+    if (!actorDoc.img || String(actorDoc.img).includes('mystery-man') || !isVerifiedIconPath(actorDoc.img)) {
+      actorDoc.img = resolveIcon({ name: actorDoc.name, type: 'hazard' });
+      modified = true;
+    }
+    return { actorDoc, embeddedDocs, extractedItemEffects: [], modified, anomalies };
+  }
+
   if (actorDoc.type !== 'npc') {
     return { actorDoc, embeddedDocs, modified: false, anomalies: [] };
   }
@@ -1442,6 +1595,7 @@ if (require.main === module) {
 module.exports = {
   runAvrlLoop,
   runAvrlIteration,
+  PUB_ALIASES,
   MONITORED_CDS,
   MONITORED_EQUIPAMENTOS,
   STRICT_ACTOR_IDS,

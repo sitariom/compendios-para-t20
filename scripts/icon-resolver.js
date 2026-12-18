@@ -808,6 +808,18 @@ function resolveIcon({ name, type = 'poder', currentImg = '' }) {
   if (type === 'macro') {
     return 'systems/tormenta20/icons/itens/gerais/ferramenta-pesada.webp';
   }
+  if (type === 'comodo') {
+    return 'systems/tormenta20/icons/svg/door.svg';
+  }
+  if (type === 'mobilia') {
+    return 'systems/tormenta20/icons/svg/armchair.svg';
+  }
+  if (type === 'bases') {
+    return 'systems/tormenta20/icons/svg/skills.svg';
+  }
+  if (type === 'hazard') {
+    return 'icons/svg/hazard.svg';
+  }
   if (isActor) {
     return 'systems/tormenta20/icons/ameacas/colosso-supremo.png';
   }

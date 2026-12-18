@@ -17,7 +17,7 @@ const { ClassicLevel } = require('classic-level');
 const { buildItem, saveToSourcePacks } = require('./create-entry');
 const { openHierarchicalPack, saveItemToPack } = require('./hierarchical-pack-utils');
 const { resolveTargetPack } = require('./catalogo-init');
-const { registrarPack } = require('./lib/packs');
+const { registrarPack, rt20Info } = require('./lib/packs');
 const { carregarTipografia } = require('./lib/poderes-tipografia');
 const { limparTituloGhanor } = require('./lib/ghanor-spells');
 
@@ -414,6 +414,36 @@ function extrairRacasEClasses(materialId, tipografia = null) {
     return { racas: extrairSkyfallRacas(tip), classes: [] };
   }
 
+  if (materialId === 'RT20-006') {
+    const pg16 = (tip.paginas || []).find((p) => p.pagina === 16);
+    if (!pg16) return { racas: [], classes: [] };
+    const linhas = (pg16.linhas || []).filter((l) => !/Tormenta20-Regular/.test(l.f) || l.sz < 25).map((l) => l.txt);
+    return { racas: [{ nome: 'Naidora', pagina: 16, texto: juntarLinhas(linhas) }], classes: [] };
+  }
+
+  if (materialId === 'DB-0191') {
+    const linhas = (tip.paginas || [])
+      .filter((p) => p.pagina >= 57 && p.pagina <= 60)
+      .flatMap((p) => (p.linhas || []).filter((l) => !/C\s+A\s+V\s+E\s+R\s+N\s+A/i.test(l.txt)).map((l) => l.txt));
+    return { racas: [], classes: linhas.length ? [{ nome: 'Místico (Caverna do Saber)', pagina: 57, texto: juntarLinhas(linhas) }] : [] };
+  }
+
+  if (materialId === 'DB-0199') {
+    const coletar = (pIni, pFim) => juntarLinhas(
+      (tip.paginas || [])
+        .filter((p) => p.pagina >= pIni && p.pagina <= pFim)
+        .flatMap((p) => (p.linhas || []).filter((l) => !/C\s+A\s+V\s+E\s+R\s+N\s+A/i.test(l.txt)).map((l) => l.txt))
+    );
+    return {
+      racas: [],
+      classes: [
+        { nome: 'Miragem', pagina: 82, texto: coletar(82, 85) },
+        { nome: 'Místico', pagina: 86, texto: coletar(86, 93) },
+        { nome: 'Samurai', pagina: 94, texto: coletar(94, 97) }
+      ].filter((c) => c.texto.length >= 60)
+    };
+  }
+
   return { racas: [], classes: [] };
 }
 
@@ -457,15 +487,31 @@ function destinoPack(material, mod, subtipoDoc) {
   const packName = resolveTargetPack(material.id, 'Item', subtipoDoc);
   const prefix = packName.replace(/-(racas|classes)$/, '');
   const irmao = (mod.packs || []).find((p) => p.name.startsWith(`${prefix}-`));
-  const dir = irmao ? path.posix.dirname(irmao.path) : `packs/livros/${material.id.toLowerCase()}`;
+  let dir = irmao ? path.posix.dirname(irmao.path) : `packs/livros/${material.id.toLowerCase()}`;
+  let folderRaiz = material.serie || 'Publicações';
+  let folderCampanha;
+  let folderNome = material.titulo;
+  if (material.id.startsWith('DB-')) {
+    const ed = Number(material.edicao || material.id.replace('DB-', ''));
+    if (!irmao) dir = `packs/revistas/dragao-brasil/edicao-${ed}`;
+    folderRaiz = 'Dragão Brasil';
+    folderNome = `Edição ${ed}`;
+  } else if (material.id.startsWith('RT20-')) {
+    const info = rt20Info(material.id.replace('RT20-', ''));
+    if (!irmao) dir = `packs/revistas/revista-tormenta-20/${info.campanhaSlug}/edicao-${info.edPad}`;
+    folderRaiz = 'Revista Tormenta 20';
+    folderCampanha = info.campanhaNome;
+    folderNome = `Edição ${info.edPad}`;
+  }
   const labelPrefix = subtipoDoc === 'race' ? 'Raças' : 'Classes';
   return {
     packName,
     packPath: `${dir}/${packName}`,
     label: `${labelPrefix} (${material.id})`,
     type: 'Item',
-    folderRaiz: material.serie || 'Publicações',
-    folderNome: material.titulo
+    folderRaiz,
+    folderCampanha,
+    folderNome
   };
 }
 
@@ -512,7 +558,11 @@ async function main() {
   const catalogo = JSON.parse(fs.readFileSync(CATALOGO_PATH, 'utf8')).materiais;
   const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
   const modBefore = JSON.stringify(mod);
-  const alvos = matArg ? [matArg] : MATERIAIS_ALVO;
+  const alvos = matArg
+    ? [matArg]
+    : argv.includes('--all-magazines')
+      ? ['RT20-006', 'DB-0191', 'DB-0199']
+      : MATERIAIS_ALVO;
 
   for (const id of alvos) {
     const mat = catalogo[id];

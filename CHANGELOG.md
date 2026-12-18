@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.9.0 - 2026-12-18
+
+- **Conclusão integral das extrações T20, Perigos Complexos, Bases/Cômodos/Mobílias e fechamento de fila (`182/182` completos, `0` pendentes)**:
+  - **Extrator de Bases, Cômodos e Mobílias (`scripts/extrair-bases-comodos.js`, `scripts/test-extrair-bases-comodos.js`)**:
+    - `PUB-HEROIS-DE-ARTON` (pp. 246–253): `41` cômodos, `25` mobílias (`pub-herois-art-bases`) e `6` arquétipos `Actor:bases` (`pub-herois-art-ameacas`).
+    - `DB-0211` (pp. 69–75): `25` cômodos, `10` mobílias (`db-0211-bases`) e `Torre dos Libertadores` (`porte: "gra"`, `16` cômodos, segurança `17`, com seus 4 cômodos iniciais embutidos via `!actors.items!` em `db-0211-ameacas`).
+  - **Extrator de Perigos Complexos (`scripts/extrair-perigos.js`, `scripts/test-extrair-perigos.js`)**:
+    - `96` perigos complexos extraídos (`75` novos `Actor:hazard` gravados em `*-ameacas`) across `PUB-*`, `DB-0156+` e `RT20-*`, preservando `nd: ""` em desafios sem selo de ND no PDF.
+  - **Extrações complementares de publicações e revistas (`scripts/extrair-publicacoes-avancado.js`, `scripts/digest-runner.js`, `scripts/extract-runner.js`, `scripts/extrair-poderes.js`, `scripts/extrair-racas-classes.js`)**:
+    - `PUB-ATLAS-DE-ARTON` (origens regionais), `PUB-GUIA-DE-DEUSES-MENORES` (poderes concedidos), `PUB-LIVRO-BASICO` (Cap. 8: tabelas `1d100`, armas/armaduras, poções, acessórios), `PUB-HEROIS-DE-ARTON` (itens mágicos específicos), `PUB-AMEACAS-DE-ARTON` (materiais, parceiros, poderes), `PUB-A-LIBERTACAO-DE-VALKARIA`, `PUB-SKYFALL-RPG` e encartes/aventuras.
+    - Reclassificação e extração das revistas `Dragão Brasil` (`DB-0158`, `DB-0163` com `Alucard` ND 16 + `29` itens esotéricos, `DB-0167` com 5 itens forjados + 4 diários, `DB-0177`, `DB-0181`, `DB-0182`, `DB-0191`, `DB-0199`, `DB-0203`, `DB-0211`, `DB-0219`, `DB-0223`, `DB-0233`) e `RT20-006` (*Naidora* + poderes).
+  - **Conformidade & Integridade**:
+    - `audit.js` reforçado contra objetos inline em `RollTable.results[]` (`WqmjeRDrbznqWDxe` normalizado em `!tables.results!`), `module.json` unificado (`540` packs, `13.014` artefatos indexados), `validate-spec-conformance.js` (`48.722` checagens, `0` erros) e `vereditos --check` zerado (`182/182` completos, `0` pendentes).
+
 ## v2.8.1 - 2026-12-13
 
 - **Normalização de rolagens `type: "ataque"` para compatibilidade com Foundry VTT (`scripts/reparar-ataque-rolls.js`, `scripts/validate-spec-conformance.js`)**:
