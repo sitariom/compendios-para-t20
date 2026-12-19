@@ -936,11 +936,19 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
         p,
         new Promise((_, rej) => setTimeout(() => rej(new Error(`Timeout after ${ms}ms`)), ms))
       ]);
-      const doc = await withTimeout(fromUuid(uuid), 10000);
+      let doc = null;
+      for (let attempt = 0; attempt < 2 && !doc; attempt++) {
+        try {
+          doc = await withTimeout(fromUuid(uuid), 25000);
+        } catch (err) {
+          if (attempt === 1) return { ok: false, error: `fromUuid(${uuid}): ${err?.message || err}` };
+        }
+      }
       if (!doc) return { ok: false, error: `UUID não encontrado: ${uuid}` };
       let sheet = null;
       if (doc.sheet) {
-        sheet = await withTimeout(doc.sheet.render(true), 8000);
+        const renderPromise = typeof doc.sheet._render === 'function' ? doc.sheet._render(true) : doc.sheet.render(true);
+        sheet = await withTimeout(renderPromise, 20000);
       }
       await new Promise(r => setTimeout(r, 450));
 

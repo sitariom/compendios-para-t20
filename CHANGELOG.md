@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.10.0 - 2026-12-19
+
+- **Reorganização de packs raiz, consistência de catálogo e cobertura completa de packs `*-macros` (`540 -> 566` packs)**:
+  - **Reorganização de órfãos da raiz (`scripts/reorganizar-restos-raiz.js`, `scripts/test-reorganizar-restos-raiz.js`)**:
+    - `Expurgo Onírico` (`DB-0226` pp. 72–73, `ND 4`) reconstruído canonicamente em `db-0226-ameacas` (`_id: Ju7GOVk38BMGXdoY`) e entrada órfã `!actors!M651AaJZPfJ4EQEz` removida de `Ameacas_T20`.
+    - `3` diários + `27` subdocumentos `!journal.pages!` (`DB-0227` e `DB-0228`) migrados de `Diarios_T20` para `db-0227-diarios` e `db-0228-diarios`, com UUIDs de atores reescritos para `db-0228-ameacas`.
+    - Tabela duplicada `TbCorridaBrut230` (`7` chaves) removida de `Tabelas_T20` (mantida canonicamente em `db-0230-tabelas`).
+  - **Cobertura integral de Macros (`scripts/criar-macros-publicacoes.js`, `scripts/test-criar-macros-publicacoes.js`)**:
+    - Criados `26` novos packs `*-macros` registrados em `module.json` (`packs` + `packFolders`): `rt20-025-macros` (*Campeões e Condenados — Rastreador & Testes*), `db-0211-macros` e `pub-herois-art-macros` (*Painel de Base, Cômodos & Mobílias*), e `23` painéis/buscadores `pub-*-macros`. Removido diretório vazio órfão `db-0211-bases`.
+  - **Reconciliação de catálogo (`scripts/catalogo-init.js`, `scripts/test-catalogo-init.js`) & Playwright (`scripts/validate-foundry-playwright.js`, `scripts/lib/screen-audit.js`)**:
+    - `catalogo-init.js` passa a vincular packs `db-*`/`rt20-*` declarados no `module.json` (`db-0141-tabelas` associado a `DB-0141`) e a promover para `PUBLICADO` edições já aprovadas (`DB-0197`, `DB-0203`).
+    - Harness Playwright endurecido com retry em `fromUuid` (`25s` × 2) e espera estendida para `_render(true)` (`20s`) em fichas AppV1.
+    - Conformidade e integridade: `npm run audit:churn` com `0` `APENAS_CHURN`, `validate:conformance` (`48.723` checagens, `0` erros), `vereditos --check` (`182/182` completos, `0` pendentes).
+
 ## v2.9.0 - 2026-12-18
 
 - **Conclusão integral das extrações T20, Perigos Complexos, Bases/Cômodos/Mobílias e fechamento de fila (`182/182` completos, `0` pendentes)**:

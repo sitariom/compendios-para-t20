@@ -1,6 +1,6 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-16T05:57:19.358Z",
+  "executado_em": "2026-12-18T15:50:46.972Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
@@ -11,11 +11,11 @@
     "versionAfter": "2.8.1",
     "notifications": [
       {
-        "msg": "PACKAGE.AlreadyUpdated",
+        "msg": "SETUP.InstallSuccess",
         "type": "info"
       }
     ],
-    "notifText": "Compêndios para T20 is already up to date."
+    "notifText": "Module compendios-para-t20 was installed successfully"
   },
   "runtime": {
     "foundryVersion": "13.351",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.8.1",
+      "version": "2.9.0",
       "active": true
     },
-    "packsCount": 466,
+    "packsCount": 540,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -181,6 +181,38 @@
         "indexSize": 2
       },
       {
+        "collection": "compendios-para-t20.db-0150-diarios",
+        "name": "db-0150-diarios",
+        "label": "Diários (DB-0150)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0151-diarios",
+        "name": "db-0151-diarios",
+        "label": "Diários (DB-0151)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0152-diarios",
+        "name": "db-0152-diarios",
+        "label": "Diários (DB-0152)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0152-tabelas",
+        "name": "db-0152-tabelas",
+        "label": "Tabelas (DB-0152)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0153-diarios",
         "name": "db-0153-diarios",
         "label": "Diários (DB-0153)",
@@ -201,6 +233,14 @@
         "name": "db-0154-tabelas",
         "label": "Tabelas (DB-0154)",
         "type": "RollTable",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0155-diarios",
+        "name": "db-0155-diarios",
+        "label": "Diários (DB-0155)",
+        "type": "JournalEntry",
         "locked": true,
         "indexSize": 1
       },
@@ -224,6 +264,14 @@
         "collection": "compendios-para-t20.db-0157-diarios",
         "name": "db-0157-diarios",
         "label": "Diários (DB-0157)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0158-diarios",
+        "name": "db-0158-diarios",
+        "label": "Diários (DB-0158)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 2
@@ -293,6 +341,38 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.db-0163-ameacas",
+        "name": "db-0163-ameacas",
+        "label": "Ameaças (DB-0163)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0163-consumiveis",
+        "name": "db-0163-consumiveis",
+        "label": "Consumíveis (DB-0163)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 14
+      },
+      {
+        "collection": "compendios-para-t20.db-0163-diarios",
+        "name": "db-0163-diarios",
+        "label": "Diários (DB-0163)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0163-equipamentos",
+        "name": "db-0163-equipamentos",
+        "label": "Equipamentos (DB-0163)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 15
+      },
+      {
         "collection": "compendios-para-t20.db-0164-ameacas",
         "name": "db-0164-ameacas",
         "label": "Ameaças (DB-0164)",
@@ -309,6 +389,14 @@
         "indexSize": 7
       },
       {
+        "collection": "compendios-para-t20.db-0165-diarios",
+        "name": "db-0165-diarios",
+        "label": "Diários (DB-0165)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0166-ameacas",
         "name": "db-0166-ameacas",
         "label": "Ameaças (DB-0166)",
@@ -323,6 +411,22 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0167-diarios",
+        "name": "db-0167-diarios",
+        "label": "Diários (DB-0167)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0167-equipamentos",
+        "name": "db-0167-equipamentos",
+        "label": "Equipamentos (DB-0167)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.db-0168-ameacas",
@@ -493,6 +597,14 @@
         "indexSize": 9
       },
       {
+        "collection": "compendios-para-t20.db-0177-poderes",
+        "name": "db-0177-poderes",
+        "label": "Poderes (DB-0177)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
         "collection": "compendios-para-t20.db-0177-tabelas",
         "name": "db-0177-tabelas",
         "label": "Tabelas (DB-0177)",
@@ -565,6 +677,14 @@
         "indexSize": 2
       },
       {
+        "collection": "compendios-para-t20.db-0181-magias",
+        "name": "db-0181-magias",
+        "label": "Magias (DB-0181)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
         "collection": "compendios-para-t20.db-0182-ameacas",
         "name": "db-0182-ameacas",
         "label": "Ameaças (DB-0182)",
@@ -579,6 +699,22 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 11
+      },
+      {
+        "collection": "compendios-para-t20.db-0182-magias",
+        "name": "db-0182-magias",
+        "label": "Magias (DB-0182)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 11
+      },
+      {
+        "collection": "compendios-para-t20.db-0182-poderes",
+        "name": "db-0182-poderes",
+        "label": "Poderes (DB-0182)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 17
       },
       {
         "collection": "compendios-para-t20.db-0183-ameacas",
@@ -741,12 +877,28 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0191-classes",
+        "name": "db-0191-classes",
+        "label": "Classes (DB-0191)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0191-diarios",
         "name": "db-0191-diarios",
         "label": "Diários (DB-0191)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 16
+      },
+      {
+        "collection": "compendios-para-t20.db-0191-poderes",
+        "name": "db-0191-poderes",
+        "label": "Poderes (DB-0191)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 34
       },
       {
         "collection": "compendios-para-t20.db-0192-ameacas",
@@ -850,7 +1002,15 @@
         "label": "Ameaças (DB-0197)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.db-0197-diarios",
+        "name": "db-0197-diarios",
+        "label": "Diários (DB-0197)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.db-0198-ameacas",
@@ -877,12 +1037,28 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0199-classes",
+        "name": "db-0199-classes",
+        "label": "Classes (DB-0199)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
         "collection": "compendios-para-t20.db-0199-diarios",
         "name": "db-0199-diarios",
         "label": "Diários (DB-0199)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 14
+      },
+      {
+        "collection": "compendios-para-t20.db-0199-poderes",
+        "name": "db-0199-poderes",
+        "label": "Poderes (DB-0199)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 90
       },
       {
         "collection": "compendios-para-t20.db-0200-ameacas",
@@ -914,7 +1090,7 @@
         "label": "Ameaças (DB-0201)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 8
+        "indexSize": 9
       },
       {
         "collection": "compendios-para-t20.db-0201-diarios",
@@ -946,7 +1122,23 @@
         "label": "Ameaças (DB-0203)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 2
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.db-0203-diarios",
+        "name": "db-0203-diarios",
+        "label": "Diários (DB-0203)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.db-0203-poderes",
+        "name": "db-0203-poderes",
+        "label": "Poderes (DB-0203)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 9
       },
       {
         "collection": "compendios-para-t20.db-0204-ameacas",
@@ -1002,7 +1194,7 @@
         "label": "Ameaças (DB-0207)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 17
+        "indexSize": 18
       },
       {
         "collection": "compendios-para-t20.db-0207-diarios",
@@ -1074,7 +1266,15 @@
         "label": "Ameaças (DB-0211)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 8
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.db-0211-bases",
+        "name": "db-0211-bases",
+        "label": "Bases, Cômodos & Mobílias (DB-0211)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 35
       },
       {
         "collection": "compendios-para-t20.db-0211-diarios",
@@ -1083,6 +1283,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.db-0211-poderes",
+        "name": "db-0211-poderes",
+        "label": "Poderes (DB-0211)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
       },
       {
         "collection": "compendios-para-t20.db-0211-tabelas",
@@ -1202,7 +1410,7 @@
         "label": "Ameaças (DB-0218)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.db-0218-diarios",
@@ -1235,6 +1443,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.db-0219-magias",
+        "name": "db-0219-magias",
+        "label": "Magias (DB-0219)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.db-0220-ameacas",
@@ -1285,6 +1501,14 @@
         "indexSize": 13
       },
       {
+        "collection": "compendios-para-t20.db-0222-tabelas",
+        "name": "db-0222-tabelas",
+        "label": "Tabelas (DB-0222)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0223-ameacas",
         "name": "db-0223-ameacas",
         "label": "Ameaças (DB-0223)",
@@ -1299,6 +1523,22 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 17
+      },
+      {
+        "collection": "compendios-para-t20.db-0223-poderes",
+        "name": "db-0223-poderes",
+        "label": "Poderes (DB-0223)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.db-0223-tabelas",
+        "name": "db-0223-tabelas",
+        "label": "Tabelas (DB-0223)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.db-0224-ameacas",
@@ -1642,7 +1882,7 @@
         "label": "Ameaças (DB-0233)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 4
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.db-0233-classes",
@@ -1682,7 +1922,7 @@
         "label": "Poderes & Origens (DB-0233)",
         "type": "Item",
         "locked": true,
-        "indexSize": 90
+        "indexSize": 91
       },
       {
         "collection": "compendios-para-t20.db-0233-racas",
@@ -2106,7 +2346,7 @@
         "label": "Ameaças (PUB-AMEACAS-DE-ARTON)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 42
+        "indexSize": 387
       },
       {
         "collection": "compendios-para-t20.pub-ameacas-art-armas",
@@ -2114,7 +2354,7 @@
         "label": "Armas (PUB-AMEACAS-DE-ARTON)",
         "type": "Item",
         "locked": true,
-        "indexSize": 14
+        "indexSize": 17
       },
       {
         "collection": "compendios-para-t20.pub-ameacas-art-diarios",
@@ -2130,7 +2370,31 @@
         "label": "Equipamentos (PUB-AMEACAS-DE-ARTON)",
         "type": "Item",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 58
+      },
+      {
+        "collection": "compendios-para-t20.pub-ameacas-art-magias",
+        "name": "pub-ameacas-art-magias",
+        "label": "Magias (PUB-AMEACAS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-ameacas-art-poderes",
+        "name": "pub-ameacas-art-poderes",
+        "label": "Ameaças de Arton — Parceiros & Poderes",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.pub-ameacas-art-racas",
+        "name": "pub-ameacas-art-racas",
+        "label": "Raças (PUB-AMEACAS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 26
       },
       {
         "collection": "compendios-para-t20.pub-ameacas-art-tabelas",
@@ -2149,6 +2413,14 @@
         "indexSize": 62
       },
       {
+        "collection": "compendios-para-t20.pub-atlas-art-poderes",
+        "name": "pub-atlas-art-poderes",
+        "label": "Atlas de Arton — Poderes & Origens",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 66
+      },
+      {
         "collection": "compendios-para-t20.pub-atlas-art-tabelas",
         "name": "pub-atlas-art-tabelas",
         "label": "Tabelas (PUB-ATLAS-DE-ARTON)",
@@ -2162,7 +2434,7 @@
         "label": "Ameaças (PUB-BESTIARIO-DE-ARTON)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 35
+        "indexSize": 158
       },
       {
         "collection": "compendios-para-t20.pub-best-art-diarios",
@@ -2171,6 +2443,22 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 22
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-equipamentos",
+        "name": "pub-best-art-equipamentos",
+        "label": "Bestiário de Arton — Equipamentos",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-magias",
+        "name": "pub-best-art-magias",
+        "label": "Magias (PUB-BESTIARIO-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.pub-best-art-tabelas",
@@ -2218,7 +2506,7 @@
         "label": "Ameaças (PUB-CORACAO-DE-RUBI)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 10
+        "indexSize": 65
       },
       {
         "collection": "compendios-para-t20.pub-cor-rubi-diarios",
@@ -2242,7 +2530,7 @@
         "label": "Tabelas (PUB-CORACAO-DE-RUBI)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.pub-deuses-art-ameacas",
@@ -2250,7 +2538,15 @@
         "label": "Ameaças (PUB-DEUSES-DE-ARTON)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 28
+        "indexSize": 62
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-classes",
+        "name": "pub-deuses-art-classes",
+        "label": "Classes (PUB-DEUSES-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-deuses-art-diarios",
@@ -2266,7 +2562,31 @@
         "label": "Equipamentos (PUB-DEUSES-DE-ARTON)",
         "type": "Item",
         "locked": true,
-        "indexSize": 19
+        "indexSize": 91
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-magias",
+        "name": "pub-deuses-art-magias",
+        "label": "Magias (PUB-DEUSES-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 29
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-poderes",
+        "name": "pub-deuses-art-poderes",
+        "label": "Poderes (PUB-DEUSES-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 257
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-racas",
+        "name": "pub-deuses-art-racas",
+        "label": "Raças (PUB-DEUSES-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-deuses-art-tabelas",
@@ -2285,12 +2605,28 @@
         "indexSize": 8
       },
       {
+        "collection": "compendios-para-t20.pub-deuses-men-poderes",
+        "name": "pub-deuses-men-poderes",
+        "label": "Guia de Deuses Menores — Poderes Concedidos",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 60
+      },
+      {
         "collection": "compendios-para-t20.pub-duelo-drag-ameacas",
         "name": "pub-duelo-drag-ameacas",
         "label": "Ameaças (PUB-DUELO-DE-DRAGOES)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 24
+        "indexSize": 66
+      },
+      {
+        "collection": "compendios-para-t20.pub-duelo-drag-armas",
+        "name": "pub-duelo-drag-armas",
+        "label": "Duelo de Dragões — Armas",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.pub-duelo-drag-diarios",
@@ -2299,6 +2635,22 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 64
+      },
+      {
+        "collection": "compendios-para-t20.pub-duelo-drag-equipamentos",
+        "name": "pub-duelo-drag-equipamentos",
+        "label": "Duelo de Dragões — Equipamentos",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.pub-duelo-drag-poderes",
+        "name": "pub-duelo-drag-poderes",
+        "label": "Duelo de Dragões — Poderes",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.pub-enc-deuses-diarios",
@@ -2338,7 +2690,7 @@
         "label": "Ameaças (PUB-FIM-DOS-TEMPOS-1)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 21
       },
       {
         "collection": "compendios-para-t20.pub-fdt-arco1-diarios",
@@ -2362,7 +2714,7 @@
         "label": "Ameaças (PUB-FIM-DOS-TEMPOS-2)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 13
+        "indexSize": 54
       },
       {
         "collection": "compendios-para-t20.pub-fdt-arco2-diarios",
@@ -2373,12 +2725,20 @@
         "indexSize": 39
       },
       {
+        "collection": "compendios-para-t20.pub-fdt-arco2-poderes",
+        "name": "pub-fdt-arco2-poderes",
+        "label": "Fim dos Tempos — Arco 2 — Poderes",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-fdt-arco2-tabelas",
         "name": "pub-fdt-arco2-tabelas",
         "label": "Tabelas (PUB-FIM-DOS-TEMPOS-2)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 2
+        "indexSize": 3
       },
       {
         "collection": "compendios-para-t20.pub-folclore-ameacas",
@@ -2386,7 +2746,7 @@
         "label": "Ameaças (PUB-BESTIARIO-FOLCLORE)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 61
       },
       {
         "collection": "compendios-para-t20.pub-folclore-diarios",
@@ -2402,7 +2762,7 @@
         "label": "Ameaças (PUB-FULLGOR-DOS-DEUSES)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 6
+        "indexSize": 20
       },
       {
         "collection": "compendios-para-t20.pub-fullgor-diarios",
@@ -2418,7 +2778,7 @@
         "label": "Tabelas (PUB-FULLGOR-DOS-DEUSES)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 4
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.pub-gha-av-ameacas",
@@ -2474,7 +2834,7 @@
         "label": "Ameaças (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 2
+        "indexSize": 40
       },
       {
         "collection": "compendios-para-t20.pub-gha-buscas-diarios",
@@ -2485,12 +2845,28 @@
         "indexSize": 12
       },
       {
+        "collection": "compendios-para-t20.pub-gha-buscas-equipamentos",
+        "name": "pub-gha-buscas-equipamentos",
+        "label": "O Livro das Buscas — Equipamentos",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
         "collection": "compendios-para-t20.pub-gha-buscas-tabelas",
         "name": "pub-gha-buscas-tabelas",
         "label": "Tabelas (PUB-GHANOR-LIVRO-DAS-BUSCAS)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 5
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-ameacas",
+        "name": "pub-ghanor-rpg-ameacas",
+        "label": "Ameaças (PUB-GHANOR-RPG)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 61
       },
       {
         "collection": "compendios-para-t20.pub-ghanor-rpg-armas",
@@ -2501,12 +2877,52 @@
         "indexSize": 45
       },
       {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-classes",
+        "name": "pub-ghanor-rpg-classes",
+        "label": "Classes (PUB-GHANOR-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 11
+      },
+      {
         "collection": "compendios-para-t20.pub-ghanor-rpg-diarios",
         "name": "pub-ghanor-rpg-diarios",
         "label": "Diários (PUB-GHANOR-RPG)",
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 40
+      },
+      {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-equipamentos",
+        "name": "pub-ghanor-rpg-equipamentos",
+        "label": "Equipamentos (PUB-GHANOR-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 159
+      },
+      {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-magias",
+        "name": "pub-ghanor-rpg-magias",
+        "label": "Magias (PUB-GHANOR-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 190
+      },
+      {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-poderes",
+        "name": "pub-ghanor-rpg-poderes",
+        "label": "Poderes (PUB-GHANOR-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 158
+      },
+      {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-racas",
+        "name": "pub-ghanor-rpg-racas",
+        "label": "Raças (PUB-GHANOR-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
       },
       {
         "collection": "compendios-para-t20.pub-ghanor-rpg-tabelas",
@@ -2522,7 +2938,15 @@
         "label": "Ameaças (PUB-GUERRA-ARTONIANA)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 31
+        "indexSize": 91
+      },
+      {
+        "collection": "compendios-para-t20.pub-guerra-art-armas",
+        "name": "pub-guerra-art-armas",
+        "label": "Guerra Artoniana — Armas",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-guerra-art-diarios",
@@ -2538,7 +2962,15 @@
         "label": "Equipamentos (PUB-GUERRA-ARTONIANA)",
         "type": "Item",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-guerra-art-magias",
+        "name": "pub-guerra-art-magias",
+        "label": "Magias (PUB-GUERRA-ARTONIANA)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-guerra-art-tabelas",
@@ -2554,7 +2986,7 @@
         "label": "Ameaças (PUB-GUIA-DE-NPCS)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 24
+        "indexSize": 36
       },
       {
         "collection": "compendios-para-t20.pub-guia-npcs-diarios",
@@ -2570,7 +3002,15 @@
         "label": "Equipamentos (PUB-GUIA-DE-NPCS)",
         "type": "Item",
         "locked": true,
-        "indexSize": 4
+        "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.pub-guia-npcs-magias",
+        "name": "pub-guia-npcs-magias",
+        "label": "Magias (PUB-GUIA-DE-NPCS)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-guia-npcs-tabelas",
@@ -2581,12 +3021,36 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.pub-herois-art-ameacas",
+        "name": "pub-herois-art-ameacas",
+        "label": "Ameaças (PUB-HEROIS-DE-ARTON)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
         "collection": "compendios-para-t20.pub-herois-art-armas",
         "name": "pub-herois-art-armas",
         "label": "Armas (PUB-HEROIS-DE-ARTON)",
         "type": "Item",
         "locked": true,
-        "indexSize": 38
+        "indexSize": 55
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-bases",
+        "name": "pub-herois-art-bases",
+        "label": "Bases, Cômodos & Mobílias (PUB-HEROIS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 66
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-classes",
+        "name": "pub-herois-art-classes",
+        "label": "Classes (PUB-HEROIS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 15
       },
       {
         "collection": "compendios-para-t20.pub-herois-art-diarios",
@@ -2602,7 +3066,31 @@
         "label": "Equipamentos (PUB-HEROIS-DE-ARTON)",
         "type": "Item",
         "locked": true,
-        "indexSize": 13
+        "indexSize": 206
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-magias",
+        "name": "pub-herois-art-magias",
+        "label": "Magias (PUB-HEROIS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 22
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-poderes",
+        "name": "pub-herois-art-poderes",
+        "label": "Poderes (PUB-HEROIS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 771
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-racas",
+        "name": "pub-herois-art-racas",
+        "label": "Raças (PUB-HEROIS-DE-ARTON)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.pub-herois-art-tabelas",
@@ -2610,7 +3098,7 @@
         "label": "Tabelas (PUB-HEROIS-DE-ARTON)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.pub-lib-valk-ameacas",
@@ -2618,7 +3106,7 @@
         "label": "Ameaças (PUB-A-LIBERTACAO-DE-VALKARIA)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 8
+        "indexSize": 30
       },
       {
         "collection": "compendios-para-t20.pub-lib-valk-diarios",
@@ -2629,12 +3117,20 @@
         "indexSize": 27
       },
       {
+        "collection": "compendios-para-t20.pub-lib-valk-poderes",
+        "name": "pub-lib-valk-poderes",
+        "label": "A Libertação de Valkária — Poderes & Distinções",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 48
+      },
+      {
         "collection": "compendios-para-t20.pub-lib-valk-tabelas",
         "name": "pub-lib-valk-tabelas",
         "label": "Tabelas (PUB-A-LIBERTACAO-DE-VALKARIA)",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.pub-livro-base-ameacas",
@@ -2642,7 +3138,7 @@
         "label": "Ameaças (PUB-LIVRO-BASICO)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 4
+        "indexSize": 77
       },
       {
         "collection": "compendios-para-t20.pub-livro-base-armas",
@@ -2650,7 +3146,23 @@
         "label": "Armas (PUB-LIVRO-BASICO)",
         "type": "Item",
         "locked": true,
-        "indexSize": 35
+        "indexSize": 53
+      },
+      {
+        "collection": "compendios-para-t20.pub-livro-base-classes",
+        "name": "pub-livro-base-classes",
+        "label": "Classes (PUB-LIVRO-BASICO)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 14
+      },
+      {
+        "collection": "compendios-para-t20.pub-livro-base-consumiveis",
+        "name": "pub-livro-base-consumiveis",
+        "label": "Tormenta 20 (JdA) — Consumíveis",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 38
       },
       {
         "collection": "compendios-para-t20.pub-livro-base-diarios",
@@ -2666,7 +3178,7 @@
         "label": "Equipamentos (PUB-LIVRO-BASICO)",
         "type": "Item",
         "locked": true,
-        "indexSize": 12
+        "indexSize": 189
       },
       {
         "collection": "compendios-para-t20.pub-livro-base-magias",
@@ -2674,7 +3186,39 @@
         "label": "Magias (PUB-LIVRO-BASICO)",
         "type": "Item",
         "locked": true,
-        "indexSize": 154
+        "indexSize": 198
+      },
+      {
+        "collection": "compendios-para-t20.pub-livro-base-poderes",
+        "name": "pub-livro-base-poderes",
+        "label": "Poderes (PUB-LIVRO-BASICO)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 488
+      },
+      {
+        "collection": "compendios-para-t20.pub-livro-base-racas",
+        "name": "pub-livro-base-racas",
+        "label": "Raças (PUB-LIVRO-BASICO)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 17
+      },
+      {
+        "collection": "compendios-para-t20.pub-livro-base-tabelas",
+        "name": "pub-livro-base-tabelas",
+        "label": "Tormenta 20 (JdA) — Tabelas",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.pub-livro-base-tesouros",
+        "name": "pub-livro-base-tesouros",
+        "label": "Tormenta 20 (JdA) — Artefatos & Tesouros",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.pub-skyfall-armas",
@@ -2693,12 +3237,44 @@
         "indexSize": 5
       },
       {
+        "collection": "compendios-para-t20.pub-skyfall-equipamentos",
+        "name": "pub-skyfall-equipamentos",
+        "label": "Skyfall RPG — Equipamentos",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.pub-skyfall-poderes",
+        "name": "pub-skyfall-poderes",
+        "label": "Poderes (PUB-SKYFALL-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 136
+      },
+      {
+        "collection": "compendios-para-t20.pub-skyfall-racas",
+        "name": "pub-skyfall-racas",
+        "label": "Raças (PUB-SKYFALL-RPG)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 14
+      },
+      {
         "collection": "compendios-para-t20.pub-so-av-ameacas",
         "name": "pub-so-av-ameacas",
         "label": "Ameaças (PUB-SO-AVENTURAS-T20)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 4
+        "indexSize": 61
+      },
+      {
+        "collection": "compendios-para-t20.pub-so-av-armas",
+        "name": "pub-so-av-armas",
+        "label": "Só Aventuras — Armas",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
       },
       {
         "collection": "compendios-para-t20.pub-so-av-diarios",
@@ -2770,7 +3346,7 @@
         "label": "Ameaças (PUB-UMA-VISITA-A-VECTORA)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 5
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.pub-vis-vectora-diarios",
@@ -2874,7 +3450,7 @@
         "label": "Ameaças & Perigos (RT20-002)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 6
+        "indexSize": 7
       },
       {
         "collection": "compendios-para-t20.rt20-002-diarios",
@@ -2957,6 +3533,22 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.rt20-006-poderes",
+        "name": "rt20-006-poderes",
+        "label": "Poderes (RT20-006)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.rt20-006-racas",
+        "name": "rt20-006-racas",
+        "label": "Raças (RT20-006)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.rt20-007-ameacas",
         "name": "rt20-007-ameacas",
         "label": "Ameaças & Perigos (RT20-007)",
@@ -2986,7 +3578,7 @@
         "label": "Ameaças & Perigos (RT20-008)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 7
+        "indexSize": 8
       },
       {
         "collection": "compendios-para-t20.rt20-008-diarios",
@@ -3042,7 +3634,7 @@
         "label": "Ameaças & Perigos (RT20-011)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 8
+        "indexSize": 9
       },
       {
         "collection": "compendios-para-t20.rt20-011-diarios",
@@ -3058,7 +3650,7 @@
         "label": "Ameaças & Perigos (RT20-012)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 5
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.rt20-012-diarios",
@@ -3098,7 +3690,7 @@
         "label": "Ameaças & Perigos (RT20-014)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 9
+        "indexSize": 10
       },
       {
         "collection": "compendios-para-t20.rt20-014-diarios",
@@ -3138,7 +3730,7 @@
         "label": "Ameaças & Perigos (RT20-016)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 5
+        "indexSize": 6
       },
       {
         "collection": "compendios-para-t20.rt20-016-diarios",
@@ -3178,7 +3770,7 @@
         "label": "Ameaças & Perigos (RT20-018)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 10
+        "indexSize": 11
       },
       {
         "collection": "compendios-para-t20.rt20-018-diarios",
@@ -3194,7 +3786,7 @@
         "label": "Ameaças & Perigos (RT20-019)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 9
+        "indexSize": 10
       },
       {
         "collection": "compendios-para-t20.rt20-019-diarios",
@@ -3370,7 +3962,7 @@
         "label": "Ameaças (RT20-025)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 7
+        "indexSize": 9
       },
       {
         "collection": "compendios-para-t20.rt20-025-diarios",
@@ -3490,7 +4082,7 @@
         "label": "Ameaças (RT20-028)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 5
       },
       {
         "collection": "compendios-para-t20.rt20-028-diarios",
@@ -3765,13 +4357,13 @@
         "indexSize": 3
       }
     ],
-    "packFoldersCount": 272
+    "packFoldersCount": 284
   },
   "local_manifest": {
-    "version": "2.8.1",
-    "packsCount": 473
+    "version": "2.9.0",
+    "packsCount": 540
   },
-  "pack_sync_match": false,
+  "pack_sync_match": true,
   "sample_doc_check": {
     "ok": true,
     "collection": "compendios-para-t20.Ameacas_T20",
@@ -3791,6 +4383,40 @@
       "type": "console",
       "text": "Failed to load resource: the server responded with a status of 404 ()",
       "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 403,
+      "url": "https://lipesrpg.com.br/setup"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 403 ()",
+      "location": "https://lipesrpg.com.br/setup"
+    },
+    {
+      "type": "pageerror",
+      "text": " {\"error\":\"You lack server administrator permission to submit this request.\"}"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/client-error?err=Promise%20rejection%3A%20Error%3A%20%20%7B%22error%22%3A%22You%20lack%20server%20administrator%20permission%20to%20submit%20this%20request.%22%7D%0A%20%20%20%20at%20Setup.post%20(https%3A%2F%2Flipesrpg.com.br%2Fscripts%2Ffoundry.mjs%3A177680%3A13)%0A%20%20%20%20at%20async%20https%3A%2F%2Flipesrpg.com.br%2Fscripts%2Ffoundry.mjs%3A173384%3A20"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/client-error?err=Promise%20rejection%3A%20Error%3A%20%20%7B%22error%22%3A%22You%20lack%20server%20administrator%20permission%20to%20submit%20this%20request.%22%7D%0A%20%20%20%20at%20Setup.post%20(https%3A%2F%2Flipesrpg.com.br%2Fscripts%2Ffoundry.mjs%3A177680%3A13)%0A%20%20%20%20at%20async%20https%3A%2F%2Flipesrpg.com.br%2Fscripts%2Ffoundry.mjs%3A173384%3A20"
     }
   ],
   "console_errors": [],
