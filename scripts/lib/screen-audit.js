@@ -229,11 +229,15 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     ]);
 
   let doc;
-  try {
-    doc = await comLimite(fromUuid(uuid), 10000, 'fromUuid');
-  } catch (e) {
-    res.erro = `fromUuid: ${String(e?.message || e)}`;
-    return res;
+  for (let tentativa = 0; tentativa < 2 && !doc; tentativa++) {
+    try {
+      doc = await comLimite(fromUuid(uuid), 25000, 'fromUuid');
+    } catch (e) {
+      if (tentativa === 1) {
+        res.erro = `fromUuid: ${String(e?.message || e)}`;
+        return res;
+      }
+    }
   }
   if (!doc) {
     res.erro = `UUID não encontrado: ${uuid}`;
@@ -242,7 +246,8 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
 
   /* ---- ficha ---- */
   try {
-    await comLimite(doc.sheet.render(true), 8000, 'render');
+    const renderProm = typeof doc.sheet._render === 'function' ? doc.sheet._render(true) : doc.sheet.render(true);
+    await comLimite(renderProm, 20000, 'render');
   } catch (e) {
     res.erro = `render: ${String(e?.message || e)}`;
     return res;

@@ -600,6 +600,27 @@ async function main() {
     }
   }
 
+  // Todo pack hierárquico db-* / rt20-* já existente no module.json garante vínculo ao material
+  // correspondente (ex.: db-0141-tabelas -> DB-0141), impedindo queda em LEGADO-RAIZ.
+  let modPacksForDiscovery = [];
+  try {
+    modPacksForDiscovery = JSON.parse(fs.readFileSync(MODULE_JSON_PATH, 'utf8')).packs || [];
+  } catch {}
+  for (const matId of discoverMaterialIdsFromModulePacks(modPacksForDiscovery)) {
+    if (activePublications.has(matId)) continue;
+    const prev = existingCatalogo.materiais?.[matId];
+    const pdf = pdfById.get(matId);
+    if (!prev && !pdf) continue;
+    activePublications.set(matId, {
+      serie: prev?.serie || pdf?.serie || (matId.startsWith('RT20-') ? 'Revista Tormenta 20' : 'Dragão Brasil'),
+      campanha: prev?.campanha ?? pdf?.campanha ?? null,
+      edicao: prev?.edicao ?? pdf?.edicao ?? null,
+      tipo_publicacao: prev?.tipo_publicacao || pdf?.tipo_publicacao || 'revista',
+      titulo: prev?.titulo || pdf?.titulo || matId,
+      packPrefix: matId.toLowerCase()
+    });
+  }
+
   for (const [matId, meta] of activePublications.entries()) {
     const pdf = pdfById.get(matId);
     const hash = pdf ? sha256File(pdf.arquivo) : null;
@@ -817,6 +838,7 @@ async function main() {
       counts.candidatos = cc.total ?? ['atores', 'itens', 'magias', 'diarios', 'tabelas', 'macros'].reduce((s, k) => s + (cc[k] || 0), 0);
     }
     mat.contagem = counts;
+    mat.status = reconcileStatusWithArtifacts(mat, counts);
     materiaisObj[id] = mat;
 
     if (mat.origem_tipo === 'CRIADO_AGENTE') {
@@ -951,6 +973,33 @@ async function main() {
   );
 }
 
+function discoverMaterialIdsFromModulePacks(packs) {
+  const ids = new Set();
+  for (const p of packs || []) {
+    const name = String(p?.name || '');
+    const mDb = name.match(/^db-(\d{4})-/i);
+    if (mDb) ids.add(`DB-${mDb[1]}`);
+    const mRt = name.match(/^rt20-(\d{3})-/i);
+    if (mRt) ids.add(`RT20-${mRt[1]}`);
+  }
+  return [...ids];
+}
+
+function reconcileStatusWithArtifacts(mat, counts) {
+  let status = mat.status;
+  if ((counts?.total || 0) > 0 && status === 'SEM_CONTEUDO_T20') {
+    status = mat.playwright_status === 'APROVADO' ? 'PUBLICADO' : 'PROCESSADO_VALIDACAO_PENDENTE';
+  }
+  if (
+    status === 'PROCESSADO_VALIDACAO_PENDENTE' &&
+    mat.auditoria_cega === 'CONCLUIDA' &&
+    mat.playwright_status === 'APROVADO'
+  ) {
+    status = 'PUBLICADO';
+  }
+  return status;
+}
+
 if (require.main === module) {
   main().catch((err) => {
     console.error('❌ Erro ao inicializar catálogo:', err);
@@ -961,6 +1010,9 @@ if (require.main === module) {
 module.exports = {
   main,
   resolveTargetPack,
+  discoverMaterialIdsFromModulePacks,
+  reconcileStatusWithArtifacts,
+  T20_VALIDO_CATALOG,
   EDITION_METADATA,
   PACK_PREFIX_ALIASES,
   SUBTYPE_LABELS,
