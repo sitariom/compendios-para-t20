@@ -1,0 +1,166 @@
+{
+  "material_id": "DB-0158",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.10.0",
+    "packsCount": 566,
+    "packFoldersCount": 285
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-19T02:37:57.752Z",
+  "pregame_errors": [],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "JournalEntry:doc": 2
+    },
+    "total_amostras": 2,
+    "aprovadas": 2,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "journalentry:db-0158:3RZLODK9f9hG3eED",
+      "nome": "Dragão Brasil #158 — p. 34–35",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0158\\playwright-evidencias\\JournalEntry_3RZLODK9f9hG3eED.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 34",
+          "chars": 3865,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 35",
+          "chars": 1979,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0158:71hivUCxsQMihppt",
+      "nome": "LIVROS E MESAS — Dragão Brasil #158, p. 9–17",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0158\\playwright-evidencias\\JournalEntry_71hivUCxsQMihppt.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 9",
+          "chars": 2531,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 10",
+          "chars": 2465,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 3854,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 2759,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 13",
+          "chars": 3161,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 3526,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 3060,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 2998,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 2835,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

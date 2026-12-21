@@ -2,17 +2,42 @@
   "material_id": "RT20-025",
   "world": "teste-compendios-para-t20",
   "url": "https://lipesrpg.com.br",
-  "module_update": null,
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.10.0",
+    "confirmedDialog": false,
+    "versionAfter": "2.10.0",
+    "notifications": [
+      {
+        "msg": "PACKAGE.AlreadyUpdated",
+        "type": "info"
+      }
+    ],
+    "notifText": "Compêndios para T20 is already up to date."
+  },
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.8.0",
-    "packsCount": 466,
-    "packFoldersCount": 272
+    "moduleVersion": "2.10.0",
+    "packsCount": 566,
+    "packFoldersCount": 285
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-13T03:52:23.804Z",
-  "pregame_errors": [],
+  "executado_em": "2026-12-21T22:19:38.887Z",
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
   "console_errors": [
     {
       "text": "You may not update documents in the locked compendium \"compendios-para-t20.rt20-025-ameacas\". ",
@@ -27,31 +52,103 @@
     "You may not update documents in the locked compendium \"compendios-para-t20.rt20-025-ameacas\"."
   ],
   "biography_summary": {
-    "atores_verificados": 3,
-    "atores_aprovados": 3,
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
     "atores_reprovados": 0,
     "falhas": []
   },
   "modo": "deep",
   "cobertura": {
     "tipos_cobertos": [
+      "Actor:hazard",
       "Actor:npc",
       "Item:poder",
       "JournalEntry:doc",
+      "Macro:script",
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
+      "Actor:hazard": 2,
       "Actor:npc": 3,
       "JournalEntry:doc": 3,
+      "Macro:script": 1,
       "RollTable:doc": 1,
       "Item:poder": 3
     },
-    "total_amostras": 10,
-    "aprovadas": 10,
+    "total_amostras": 13,
+    "aprovadas": 13,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
   "checks": [
+    {
+      "id": "actor:rt20-025:ALNsI8Pk7OwV0Kfz",
+      "nome": "Uma Peleja Muito Esperada",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-025\\playwright-evidencias\\Actor_ALNsI8Pk7OwV0Kfz.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "actor:rt20-025:sTwS03yskuwxoXic",
+      "nome": "A Porta dos Ventos",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-025\\playwright-evidencias\\Actor_sTwS03yskuwxoXic.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 15,
+        "faltando": [],
+        "total_folhas": 4,
+        "vazios": [],
+        "comparados": 1,
+        "ignorados": 0,
+        "na_tela": 1,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
     {
       "id": "actor:rt20-025:5lj7QlBvNNhd03Ry",
       "nome": "Proles de Ceret'th",
@@ -63,30 +160,10 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Zzz-krack! Vzzt!\"— Proles de Ceret'th",
-          "corpo": "\"Zzz-krack! Vzzt!\"",
-          "autor": "— Proles de Ceret'th"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Achei que o grandão era ruim, mas essas miniaturas de tempestade estão por toda parte! Parecem centelhas raivosas querendo fritar minhas orelhas! Socorro!\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Achei que o grandão era ruim, mas essas miniaturas de tempestade estão por toda parte! Parecem centelhas raivosas querendo fritar minhas orelhas! Socorro!\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-025\\playwright-evidencias\\Actor_5lj7QlBvNNhd03Ry_biografia.png",
+      "biography": null,
+      "biography_screenshot": null,
       "campos": {
         "total_canonicos": 21,
         "faltando": [],
@@ -270,30 +347,10 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"[ESTALOS ENSURDECEDORES DE ELETRICIDADE E ENGRENAGENS DE BRONZE RANGENDO EM FÚRIA].\"— Golem de Tharun-Kel",
-          "corpo": "\"[ESTALOS ENSURDECEDORES DE ELETRICIDADE E ENGRENAGENS DE BRONZE RANGENDO EM FÚRIA].\"",
-          "autor": "— Golem de Tharun-Kel"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Essa coisa cheira a ozônio e morte ancestral! Minha caneta quase derreteu só de chegar perto do clarão do trovão preso naquele peito de metal!\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Essa coisa cheira a ozônio e morte ancestral! Minha caneta quase derreteu só de chegar perto do clarão do trovão preso naquele peito de metal!\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-025\\playwright-evidencias\\Actor_8Q9cEOfUCYBbfipI_biografia.png",
+      "biography": null,
+      "biography_screenshot": null,
       "campos": {
         "total_canonicos": 21,
         "faltando": [],
@@ -463,30 +520,10 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"Cada batalha é o torneio final! Meu sangue é bronze e minha vontade é ferro! Por Arsenal!\"— Thorgan Punho de Bronze",
-          "corpo": "\"Cada batalha é o torneio final! Meu sangue é bronze e minha vontade é ferro! Por Arsenal!\"",
-          "autor": "— Thorgan Punho de Bronze"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Os deuses me perdoem, mas esse anão é uma muralha de raiva sólida! Ele bateu com aquele escudo tão forte na cara de um bandido que eu juro que ouvi o crânio pedindo desculpas. Ele não recua, não pisca e definitivamente não sangra como o resto de nós!\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Os deuses me perdoem, mas esse anão é uma muralha de raiva sólida! Ele bateu com aquele escudo tão forte na cara de um bandido que eu juro que ouvi o crânio pedindo desculpas. Ele não recua, não pisca e definitivamente não sangra como o resto de nós!\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-025\\playwright-evidencias\\Actor_B7UeiV8dWSz76owQ_biografia.png",
+      "biography": null,
+      "biography_screenshot": null,
       "campos": {
         "total_canonicos": 21,
         "faltando": [],
@@ -918,6 +955,45 @@
       "deep_erro": null
     },
     {
+      "id": "macro:rt20-025:KYx7GHq0S3i1WXFA",
+      "nome": "Campeões e Condenados — Rastreador & Testes (Edição 25)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\RT20-025\\playwright-evidencias\\Macro_KYx7GHq0S3i1WXFA.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 12,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": {
+        "executada": true,
+        "erro": null,
+        "dialogo": "Fúlgor #25 — Campeões e Condenados Close Fúlgor dos Deuses #25 — Campeões e Condenados Rajadas de Vento (p. 8): Atletismo CD 20 ou Acrobacia CD 22 (falha: 2d6 impacto). Falhas: 0 Negociação com Rivais (pp. 16–21): Enganação CD 22 / Guerra CD 20 / Iniciativa CD 25. Sucessos: 0 | Falhas: 0 Fuga de Mynath (p. 24): Iniciativa CD 30 — Status: Pendente Falha Vento (+2d6) Rival +1 Sucesso Rival +1 Falha ",
+        "notificacoes": []
+      },
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
       "id": "rolltable:rt20-025:Fi8l3QR4GeIfotba",
       "nome": "Tabela — Fúlgor dos Deuses — Edição 25, p. 17 (Fúlgor dos Deuses — Edição 25)",
       "tipo": "RollTable",
@@ -955,9 +1031,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de rolagem transcrita de Fúlgor dos Deuses — Edição 25 , p. 17. Role 1d6. 1d6 1d6 4 4 4 O grupo rival surge 1d4 rodada O grupo rival surge 1d4 rodadas depois que o combate com Ceret’th se iniciou. Eles juntam-se à batalha.",
+          "texto": "Tabela de rolagem transcrita de Fúlgor dos Deuses — Edição 25 , p. 17. Role 1d6. 1d6 1d6 6 6 6 Os rivais não entram nas ruína Os rivais não entram nas ruínas. Aguardam em emboscada pelo retorno dos aventureiros, confiando que estão feridos e enfraquecidos. Em todos os casos (exceto 6), o grupo rival tem apenas metade de seus PV e PM totais. 17",
           "resultado": [
-            "O grupo rival surge 1d4 rodada"
+            "Os rivais não entram nas ruína"
           ]
         }
       },
@@ -976,7 +1052,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1038,7 +1114,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1098,7 +1174,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,

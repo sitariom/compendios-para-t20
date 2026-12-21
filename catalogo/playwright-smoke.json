@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-18T15:50:46.972Z",
+  "executado_em": "2026-12-19T02:15:02.065Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.8.1",
+    "versionBefore": "2.9.0",
     "confirmedDialog": false,
-    "versionAfter": "2.8.1",
+    "versionAfter": "2.10.0",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "active": true
     },
-    "packsCount": 540,
+    "packsCount": 566,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -42,7 +42,7 @@
         "label": "Ameaças T20",
         "type": "Actor",
         "locked": true,
-        "indexSize": 1
+        "indexSize": 0
       },
       {
         "collection": "compendios-para-t20.Diarios_T20",
@@ -50,7 +50,7 @@
         "label": "Diários T20",
         "type": "JournalEntry",
         "locked": true,
-        "indexSize": 10
+        "indexSize": 7
       },
       {
         "collection": "compendios-para-t20.Itens_T20",
@@ -82,7 +82,7 @@
         "label": "Tabelas T20",
         "type": "RollTable",
         "locked": true,
-        "indexSize": 91
+        "indexSize": 90
       },
       {
         "collection": "compendios-para-t20.db-0115-diarios",
@@ -1285,6 +1285,14 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.db-0211-macros",
+        "name": "db-0211-macros",
+        "label": "Macros (DB-0211)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.db-0211-poderes",
         "name": "db-0211-poderes",
         "label": "Poderes (DB-0211)",
@@ -1586,7 +1594,7 @@
         "label": "Ameaças (DB-0226)",
         "type": "Actor",
         "locked": true,
-        "indexSize": 3
+        "indexSize": 4
       },
       {
         "collection": "compendios-para-t20.db-0226-diarios",
@@ -1618,7 +1626,7 @@
         "label": "Diários (DB-0227)",
         "type": "JournalEntry",
         "locked": true,
-        "indexSize": 13
+        "indexSize": 14
       },
       {
         "collection": "compendios-para-t20.db-0227-poderes",
@@ -1658,7 +1666,7 @@
         "label": "Diários (DB-0228)",
         "type": "JournalEntry",
         "locked": true,
-        "indexSize": 10
+        "indexSize": 12
       },
       {
         "collection": "compendios-para-t20.db-0228-equipamentos",
@@ -2373,6 +2381,14 @@
         "indexSize": 58
       },
       {
+        "collection": "compendios-para-t20.pub-ameacas-art-macros",
+        "name": "pub-ameacas-art-macros",
+        "label": "Macros (Ameaças de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-ameacas-art-magias",
         "name": "pub-ameacas-art-magias",
         "label": "Magias (PUB-AMEACAS-DE-ARTON)",
@@ -2411,6 +2427,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 62
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-macros",
+        "name": "pub-atlas-art-macros",
+        "label": "Macros (Atlas de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-atlas-art-poderes",
@@ -2453,6 +2477,14 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.pub-best-art-macros",
+        "name": "pub-best-art-macros",
+        "label": "Macros (Bestiário de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-best-art-magias",
         "name": "pub-best-art-magias",
         "label": "Magias (PUB-BESTIARIO-DE-ARTON)",
@@ -2493,6 +2525,14 @@
         "indexSize": 1
       },
       {
+        "collection": "compendios-para-t20.pub-col-arton-macros",
+        "name": "pub-col-arton-macros",
+        "label": "Macros (Coleção Arton — Encartes)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-col-arton-tabelas",
         "name": "pub-col-arton-tabelas",
         "label": "Tabelas (Coleção Arton — Encartes)",
@@ -2523,6 +2563,14 @@
         "type": "Item",
         "locked": true,
         "indexSize": 11
+      },
+      {
+        "collection": "compendios-para-t20.pub-cor-rubi-macros",
+        "name": "pub-cor-rubi-macros",
+        "label": "Macros (Coração de Rubi)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-cor-rubi-tabelas",
@@ -2565,6 +2613,14 @@
         "indexSize": 91
       },
       {
+        "collection": "compendios-para-t20.pub-deuses-art-macros",
+        "name": "pub-deuses-art-macros",
+        "label": "Macros (Deuses de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-deuses-art-magias",
         "name": "pub-deuses-art-magias",
         "label": "Magias (PUB-DEUSES-DE-ARTON)",
@@ -2603,6 +2659,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-men-macros",
+        "name": "pub-deuses-men-macros",
+        "label": "Macros (Guia de Deuses Menores)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-deuses-men-poderes",
@@ -2645,6 +2709,14 @@
         "indexSize": 4
       },
       {
+        "collection": "compendios-para-t20.pub-duelo-drag-macros",
+        "name": "pub-duelo-drag-macros",
+        "label": "Macros (Duelo de Dragões)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-duelo-drag-poderes",
         "name": "pub-duelo-drag-poderes",
         "label": "Duelo de Dragões — Poderes",
@@ -2657,6 +2729,14 @@
         "name": "pub-enc-deuses-diarios",
         "label": "Diários (Encartes Mundos dos Deuses)",
         "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-enc-deuses-macros",
+        "name": "pub-enc-deuses-macros",
+        "label": "Macros (Encartes Mundos dos Deuses)",
+        "type": "Macro",
         "locked": true,
         "indexSize": 1
       },
@@ -2701,6 +2781,14 @@
         "indexSize": 33
       },
       {
+        "collection": "compendios-para-t20.pub-fdt-arco1-macros",
+        "name": "pub-fdt-arco1-macros",
+        "label": "Macros (Fim dos Tempos — Arco 1)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-fdt-arco1-tabelas",
         "name": "pub-fdt-arco1-tabelas",
         "label": "Tabelas (PUB-FIM-DOS-TEMPOS-1)",
@@ -2723,6 +2811,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 39
+      },
+      {
+        "collection": "compendios-para-t20.pub-fdt-arco2-macros",
+        "name": "pub-fdt-arco2-macros",
+        "label": "Macros (Fim dos Tempos — Arco 2)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-fdt-arco2-poderes",
@@ -2757,6 +2853,14 @@
         "indexSize": 17
       },
       {
+        "collection": "compendios-para-t20.pub-folclore-macros",
+        "name": "pub-folclore-macros",
+        "label": "Macros (Bestiário do Folclore Brasileiro)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-fullgor-ameacas",
         "name": "pub-fullgor-ameacas",
         "label": "Ameaças (PUB-FULLGOR-DOS-DEUSES)",
@@ -2771,6 +2875,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.pub-fullgor-macros",
+        "name": "pub-fullgor-macros",
+        "label": "Macros (Fúlgor dos Deuses (Compilado))",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-fullgor-tabelas",
@@ -2813,6 +2925,14 @@
         "indexSize": 5
       },
       {
+        "collection": "compendios-para-t20.pub-gha-av-macros",
+        "name": "pub-gha-av-macros",
+        "label": "Macros (A Lenda de Ghanor — Só Aventuras)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-gha-av-poderes",
         "name": "pub-gha-av-poderes",
         "label": "Parceiros & Tatuagens (Ghanor — Só Aventuras)",
@@ -2851,6 +2971,14 @@
         "type": "Item",
         "locked": true,
         "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.pub-gha-buscas-macros",
+        "name": "pub-gha-buscas-macros",
+        "label": "Macros (A Lenda de Ghanor — O Livro das Buscas)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-gha-buscas-tabelas",
@@ -2899,6 +3027,14 @@
         "type": "Item",
         "locked": true,
         "indexSize": 159
+      },
+      {
+        "collection": "compendios-para-t20.pub-ghanor-rpg-macros",
+        "name": "pub-ghanor-rpg-macros",
+        "label": "Macros (A Lenda de Ghanor RPG)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-ghanor-rpg-magias",
@@ -2965,6 +3101,14 @@
         "indexSize": 5
       },
       {
+        "collection": "compendios-para-t20.pub-guerra-art-macros",
+        "name": "pub-guerra-art-macros",
+        "label": "Macros (Guerra Artoniana)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-guerra-art-magias",
         "name": "pub-guerra-art-magias",
         "label": "Magias (PUB-GUERRA-ARTONIANA)",
@@ -3003,6 +3147,14 @@
         "type": "Item",
         "locked": true,
         "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.pub-guia-npcs-macros",
+        "name": "pub-guia-npcs-macros",
+        "label": "Macros (Guia de NPCs)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-guia-npcs-magias",
@@ -3069,6 +3221,14 @@
         "indexSize": 206
       },
       {
+        "collection": "compendios-para-t20.pub-herois-art-macros",
+        "name": "pub-herois-art-macros",
+        "label": "Macros (Heróis de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-herois-art-magias",
         "name": "pub-herois-art-magias",
         "label": "Magias (PUB-HEROIS-DE-ARTON)",
@@ -3115,6 +3275,14 @@
         "type": "JournalEntry",
         "locked": true,
         "indexSize": 27
+      },
+      {
+        "collection": "compendios-para-t20.pub-lib-valk-macros",
+        "name": "pub-lib-valk-macros",
+        "label": "Macros (A Libertação de Valkária)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-lib-valk-poderes",
@@ -3181,6 +3349,14 @@
         "indexSize": 189
       },
       {
+        "collection": "compendios-para-t20.pub-livro-base-macros",
+        "name": "pub-livro-base-macros",
+        "label": "Macros (Tormenta 20 — Livro Básico (JdA))",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-livro-base-magias",
         "name": "pub-livro-base-magias",
         "label": "Magias (PUB-LIVRO-BASICO)",
@@ -3245,6 +3421,14 @@
         "indexSize": 6
       },
       {
+        "collection": "compendios-para-t20.pub-skyfall-macros",
+        "name": "pub-skyfall-macros",
+        "label": "Macros (Skyfall RPG)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.pub-skyfall-poderes",
         "name": "pub-skyfall-poderes",
         "label": "Poderes (PUB-SKYFALL-RPG)",
@@ -3291,6 +3475,14 @@
         "type": "Item",
         "locked": true,
         "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-so-av-macros",
+        "name": "pub-so-av-macros",
+        "label": "Macros (Só Aventuras T20)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-so-av-tabelas",
@@ -3363,6 +3555,14 @@
         "type": "Item",
         "locked": true,
         "indexSize": 15
+      },
+      {
+        "collection": "compendios-para-t20.pub-vis-vectora-macros",
+        "name": "pub-vis-vectora-macros",
+        "label": "Macros (Uma Visita a Vectora)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
       },
       {
         "collection": "compendios-para-t20.pub-voz-mares-ameacas",
@@ -3973,6 +4173,14 @@
         "indexSize": 3
       },
       {
+        "collection": "compendios-para-t20.rt20-025-macros",
+        "name": "rt20-025-macros",
+        "label": "Macros (RT20-025)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
         "collection": "compendios-para-t20.rt20-025-tabelas",
         "name": "rt20-025-tabelas",
         "label": "Tabelas (RT20-025)",
@@ -4357,19 +4565,19 @@
         "indexSize": 3
       }
     ],
-    "packFoldersCount": 284
+    "packFoldersCount": 285
   },
   "local_manifest": {
-    "version": "2.9.0",
-    "packsCount": 540
+    "version": "2.10.0",
+    "packsCount": 566
   },
   "pack_sync_match": true,
   "sample_doc_check": {
     "ok": true,
-    "collection": "compendios-para-t20.Ameacas_T20",
-    "id": "Ju7GOVk38BMGXdoY",
-    "name": "Expurgo Onírico",
-    "type": "hazard",
+    "collection": "compendios-para-t20.db-0157-ameacas",
+    "id": "1Hk6SEfvTBbwFcqx",
+    "name": "Espião Mercenário",
+    "type": "npc",
     "rendered": true,
     "brokenImgs": []
   },

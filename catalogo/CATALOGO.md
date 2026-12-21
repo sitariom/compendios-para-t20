@@ -1,10 +1,10 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-19T00:38:52.038Z`
+> Atualizado em: `2026-12-21T22:43:46.439Z`
 
 ## Resumo Executivo
 - **Total de Artefatos nos Compêndios:** 13039 (**7481** processados pelo agente em compêndios hierárquicos; **5558** no acervo legado manual)
-- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 9
+- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
 - **Fontes Descobertas a Processar (`REGISTRADO`):** 0
 - **Materiais com Intake Concluído (`EM_DIGESTAO`):** 0 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
@@ -19,26 +19,26 @@
 | `DB-0131` | Dragão Brasil #131 | Dragão Brasil → Edição 131 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0135` | Dragão Brasil #135 | Dragão Brasil → Edição 135 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0138` | Dragão Brasil #138 | Dragão Brasil → Edição 138 | 0 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0141` | Dragão Brasil #141 | Dragão Brasil → Edição 141 | 0 | 0 | 0 | 0 | 2 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `DB-0141` | Dragão Brasil #141 | Dragão Brasil → Edição 141 | 0 | 0 | 0 | 0 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0145` | Dragão Brasil #145 | Dragão Brasil → Edição 145 | 0 | 25 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0150` | Dragão Brasil #150 | Dragão Brasil → Edição 150 | 0 | 0 | 0 | 1 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0151` | Dragão Brasil #151 | Dragão Brasil → Edição 151 | 0 | 0 | 0 | 2 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0152` | Dragão Brasil #152 | Dragão Brasil → Edição 152 | 0 | 0 | 0 | 1 | 1 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `DB-0150` | Dragão Brasil #150 | Dragão Brasil → Edição 150 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0151` | Dragão Brasil #151 | Dragão Brasil → Edição 151 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `DB-0152` | Dragão Brasil #152 | Dragão Brasil → Edição 152 | 0 | 0 | 0 | 1 | 1 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0153` | Dragão Brasil #153 | Dragão Brasil → Edição 153 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0154` | Dragão Brasil #154 | Dragão Brasil → Edição 154 | 0 | 0 | 0 | 1 | 2 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0155` | Dragão Brasil #155 | Dragão Brasil → Edição 155 | 0 | 0 | 0 | 1 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `DB-0155` | Dragão Brasil #155 | Dragão Brasil → Edição 155 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0156` | Dragão Brasil #156 | Dragão Brasil → Edição 156 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0157` | Dragão Brasil #157 | Dragão Brasil → Edição 157 | 8 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0158` | Dragão Brasil #158 | Dragão Brasil → Edição 158 | 0 | 0 | 0 | 2 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `DB-0158` | Dragão Brasil #158 | Dragão Brasil → Edição 158 | 0 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0159` | Dragão Brasil #159 | Dragão Brasil → Edição 159 | 1 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0160` | Dragão Brasil #160 | Dragão Brasil → Edição 160 | 2 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0161` | Dragão Brasil #161 | Dragão Brasil → Edição 161 | 3 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0162` | Dragão Brasil #162 | Dragão Brasil → Edição 162 | 16 | 0 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0163` | Dragão Brasil #163 | Dragão Brasil → Edição 163 | 1 | 29 | 0 | 3 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `DB-0163` | Dragão Brasil #163 | Dragão Brasil → Edição 163 | 1 | 29 | 0 | 3 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0164` | Dragão Brasil #164 | Dragão Brasil → Edição 164 | 9 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0165` | Dragão Brasil #165 | Dragão Brasil → Edição 165 | 0 | 0 | 0 | 1 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `DB-0165` | Dragão Brasil #165 | Dragão Brasil → Edição 165 | 0 | 0 | 0 | 1 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0166` | Dragão Brasil #166 | Dragão Brasil → Edição 166 | 1 | 0 | 0 | 4 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
-| `DB-0167` | Dragão Brasil #167 | Dragão Brasil → Edição 167 | 0 | 5 | 0 | 4 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `DB-0167` | Dragão Brasil #167 | Dragão Brasil → Edição 167 | 0 | 5 | 0 | 4 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0168` | Dragão Brasil #168 | Dragão Brasil → Edição 168 | 1 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0169` | Dragão Brasil #169 | Dragão Brasil → Edição 169 | 2 | 0 | 0 | 2 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `DB-0170` | Dragão Brasil #170 | Dragão Brasil → Edição 170 | 1 | 0 | 0 | 7 | 0 | 0 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |

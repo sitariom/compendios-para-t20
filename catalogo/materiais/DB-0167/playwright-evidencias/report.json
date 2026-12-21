@@ -1,0 +1,496 @@
+{
+  "material_id": "DB-0167",
+  "world": "teste-compendios-para-t20",
+  "url": "https://lipesrpg.com.br",
+  "module_update": null,
+  "runtime_summary": {
+    "foundryVersion": "13.351",
+    "systemVersion": "1.5.015",
+    "moduleVersion": "2.10.0",
+    "packsCount": 566,
+    "packFoldersCount": 285
+  },
+  "status": "APROVADO",
+  "executado_em": "2026-12-19T02:51:25.894Z",
+  "pregame_errors": [],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "biography_summary": {
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
+    "atores_reprovados": 0,
+    "falhas": []
+  },
+  "modo": "deep",
+  "cobertura": {
+    "tipos_cobertos": [
+      "Item:arma",
+      "Item:equipamento",
+      "JournalEntry:doc"
+    ],
+    "amostras_por_tipo": {
+      "Item:arma": 1,
+      "Item:equipamento": 3,
+      "JournalEntry:doc": 3
+    },
+    "total_amostras": 7,
+    "aprovadas": 7,
+    "reprovadas": 0,
+    "tipos_descobertos": []
+  },
+  "checks": [
+    {
+      "id": "item:db-0167:ImeKD4EZHWBHBjIb",
+      "nome": "Manoplas de Metal Arco-Íris (Rexthor)",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0167\\playwright-evidencias\\Item_ImeKD4EZHWBHBjIb.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 43,
+        "faltando": [],
+        "total_folhas": 48,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "consume.target",
+          "consume.type",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "equipado2.type"
+        ],
+        "comparados": 21,
+        "ignorados": 0,
+        "na_tela": 42,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item arma:Manoplas de Metal Arco-Íris (Rexthor)",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Manoplas de Metal Arco-Íris (Rexthor)",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Manoplas de Metal Arco-Íris (Rexthor)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:db-0167:1nlOqMSGewqBQdNF",
+      "nome": "Palheta de Madeira Tollon (Kiki)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0167\\playwright-evidencias\\Item_1nlOqMSGewqBQdNF.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 14,
+        "ignorados": 0,
+        "na_tela": 14,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "enhancements",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Palheta de Madeira Tollon (Kiki)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:db-0167:34NHjPVCRpiKikz8",
+      "nome": "Chassi de Adamante (Ignis)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0167\\playwright-evidencias\\Item_34NHjPVCRpiKikz8.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 13,
+        "ignorados": 0,
+        "na_tela": 13,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Chassi de Adamante (Ignis)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "item:db-0167:gG2Pcn3EMDrqbfcs",
+      "nome": "Chifres de Metal Arco-Íris (Arius)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0167\\playwright-evidencias\\Item_gG2Pcn3EMDrqbfcs.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 13,
+        "ignorados": 0,
+        "na_tela": 13,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0167:CbFCl9aQ9rpFPI6H",
+      "nome": "Dragão Brasil #167 — p. 37",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0167\\playwright-evidencias\\JournalEntry_CbFCl9aQ9rpFPI6H.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 37",
+          "chars": 7071,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0167:IZuL8zahoXqSSv51",
+      "nome": "MISTÉRIO EM NOVA MALPETRIM — Dragão Brasil #167, p. 17–26",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0167\\playwright-evidencias\\JournalEntry_IZuL8zahoXqSSv51.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 17",
+          "chars": 3686,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 18",
+          "chars": 8740,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 19",
+          "chars": 9583,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 20",
+          "chars": 6062,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 21",
+          "chars": 4934,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 22",
+          "chars": 7773,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 23",
+          "chars": 6849,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 24",
+          "chars": 1264,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 25",
+          "chars": 3526,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 26",
+          "chars": 3369,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0167:t46nVZBBkRxtZ9ZE",
+      "nome": "Dragão Brasil #167 — p. 47–49",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0167\\playwright-evidencias\\JournalEntry_t46nVZBBkRxtZ9ZE.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 47",
+          "chars": 6867,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 48",
+          "chars": 7067,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 49",
+          "chars": 1236,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    }
+  ]
+}

@@ -12,6 +12,7 @@
  */
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
 const { ClassicLevel } = require('classic-level');
@@ -339,25 +340,32 @@ async function scanAllPacks() {
   for (const packDef of mod.packs) {
     const packPath = path.join(ROOT_DIR, packDef.path);
     if (!fs.existsSync(packPath)) continue;
-    const db = new ClassicLevel(packPath, { valueEncoding: 'json' });
-    await db.open();
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cat-init-'));
+    let db = null;
     const folders = {};
     const rawDocs = [];
     const embeddedByParent = new Map();
-    for await (const [k, v] of db.iterator()) {
-      if (k.startsWith('!folders!')) {
-        folders[v._id] = v;
-      } else if (k.startsWith('!actors.items!')) {
-        const parent = k.split('!')[2].split('.')[0];
-        const stats = embeddedByParent.get(parent) || { total: 0, magias: 0 };
-        stats.total++;
-        if (v.type === 'magia') stats.magias++;
-        embeddedByParent.set(parent, stats);
-      } else if (/^![a-z]+![^.!]+$/.test(k)) {
-        rawDocs.push(v);
+    try {
+      fs.cpSync(packPath, tmpDir, { recursive: true });
+      db = new ClassicLevel(tmpDir, { valueEncoding: 'json' });
+      await db.open();
+      for await (const [k, v] of db.iterator()) {
+        if (k.startsWith('!folders!')) {
+          folders[v._id] = v;
+        } else if (k.startsWith('!actors.items!')) {
+          const parent = k.split('!')[2].split('.')[0];
+          const stats = embeddedByParent.get(parent) || { total: 0, magias: 0 };
+          stats.total++;
+          if (v.type === 'magia') stats.magias++;
+          embeddedByParent.set(parent, stats);
+        } else if (/^![a-z]+![^.!]+$/.test(k)) {
+          rawDocs.push(v);
+        }
       }
+    } finally {
+      if (db) await db.close().catch(() => {});
+      fs.rmSync(tmpDir, { recursive: true, force: true });
     }
-    await db.close();
 
     for (const v of rawDocs) {
       let cur = v.folder;

@@ -6,31 +6,20 @@
   "runtime_summary": {
     "foundryVersion": "13.351",
     "systemVersion": "1.5.015",
-    "moduleVersion": "2.7.18",
-    "packsCount": 208,
-    "packFoldersCount": 114
+    "moduleVersion": "2.10.0",
+    "packsCount": 566,
+    "packFoldersCount": 285
   },
   "status": "APROVADO",
-  "executado_em": "2026-12-07T04:42:15.428Z",
-  "pregame_errors": [
-    {
-      "type": "http",
-      "status": 404,
-      "url": "https://lipesrpg.com.br/designer-(56).webp"
-    },
-    {
-      "type": "console",
-      "text": "Failed to load resource: the server responded with a status of 404 ()",
-      "location": "https://lipesrpg.com.br/designer-(56).webp"
-    }
-  ],
+  "executado_em": "2026-12-19T03:56:51.046Z",
+  "pregame_errors": [],
   "console_errors": [],
   "page_errors": [],
   "network_errors": [],
   "ui_errors": [],
   "biography_summary": {
-    "atores_verificados": 3,
-    "atores_aprovados": 3,
+    "atores_verificados": 0,
+    "atores_aprovados": 0,
     "atores_reprovados": 0,
     "falhas": []
   },
@@ -44,20 +33,22 @@
       "Item:equipamento",
       "Item:magia",
       "Item:poder",
+      "JournalEntry:doc",
       "RollTable:doc"
     ],
     "amostras_por_tipo": {
       "Actor:hazard": 1,
-      "Actor:npc": 2,
+      "Actor:npc": 3,
       "Item:arma": 2,
       "Item:consumivel": 2,
-      "Item:equipamento": 2,
+      "Item:equipamento": 3,
       "Item:magia": 1,
-      "Item:poder": 4,
+      "Item:poder": 6,
+      "JournalEntry:doc": 3,
       "RollTable:doc": 2
     },
-    "total_amostras": 16,
-    "aprovadas": 16,
+    "total_amostras": 23,
+    "aprovadas": 23,
     "reprovadas": 0,
     "tipos_descobertos": []
   },
@@ -73,13 +64,9 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
-      "biography": {
-        "ok": true,
-        "nao_aplicavel": "tipo \"hazard\" não tem biografia de npc",
-        "falhas": []
-      },
+      "biography": null,
       "biography_screenshot": null,
       "campos": {
         "total_canonicos": 15,
@@ -111,30 +98,10 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"*CHIIII-HSSSSHH!*, O ranger ensurdecedor de mandíbulas de quitina e o borbulhar cáustico ecoam das paredes de pedra sob Trebuck.\"— Ankthyr",
-          "corpo": "\"*CHIIII-HSSSSHH!*, O ranger ensurdecedor de mandíbulas de quitina e o borbulhar cáustico ecoam das paredes de pedra sob Trebuck.\"",
-          "autor": "— Ankthyr"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"O chão de Trebuck não treme sem motivo. Sob a terra escura, as pernas articuladas do verme escavam mais rápido do que um homem pode correr.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"O chão de Trebuck não treme sem motivo. Sob a terra escura, as pernas articuladas do verme escavam mais rápido do que um homem pode correr.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Actor_NS5u871jRBLCe1CA_biografia.png",
+      "biography": null,
+      "biography_screenshot": null,
       "campos": {
         "total_canonicos": 21,
         "faltando": [],
@@ -343,30 +310,10 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": true,
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
-      "biography": {
-        "ok": true,
-        "falhas": [],
-        "fala": {
-          "cor": "rgb(128, 0, 0)",
-          "texto": "\"*CRAAC-CHHHH-CHHHH!*, O uníssono aterrorizante de milhares de pequenos ferrões e mandíbulas dissolvendo a rocha viva.\"— Enxame Cáustico",
-          "corpo": "\"*CRAAC-CHHHH-CHHHH!*, O uníssono aterrorizante de milhares de pequenos ferrões e mandíbulas dissolvendo a rocha viva.\"",
-          "autor": "— Enxame Cáustico"
-        },
-        "reporte": {
-          "cor": "rgb(0, 100, 0)",
-          "texto": "\"Milhares de mandíbulas minúsculas chiando em uníssono. Onde pisam, a rocha borbulha e a armadura se desfaz.\"— Grunk Ferroforja, Goblin Escriba",
-          "corpo": "\"Milhares de mandíbulas minúsculas chiando em uníssono. Onde pisam, a rocha borbulha e a armadura se desfaz.\"",
-          "autor": "— Grunk Ferroforja, Goblin Escriba"
-        },
-        "aba": {
-          "ativada": "journal",
-          "visivel": "journal",
-          "original": "effects"
-        }
-      },
-      "biography_screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Actor_S115R6Jr8xEcOQBq_biografia.png",
+      "biography": null,
+      "biography_screenshot": null,
       "campos": {
         "total_canonicos": 21,
         "faltando": [],
@@ -543,6 +490,206 @@
       "deep_erro": null
     },
     {
+      "id": "actor:db-0228:vvsdGwGzTR1mQSVX",
+      "nome": "Slark",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Actor_vvsdGwGzTR1mQSVX.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 21,
+        "faltando": [],
+        "total_folhas": 719,
+        "vazios": [
+          "attributes.carga.bonus",
+          "attributes.conjuracao",
+          "attributes.defesa.bonus",
+          "attributes.movement.walk.bonus",
+          "attributes.movement.climb.bonus",
+          "attributes.movement.burrow.bonus",
+          "attributes.movement.swim.bonus",
+          "attributes.movement.fly.bonus",
+          "detalhes.origem",
+          "detalhes.divindade",
+          "detalhes.biography.public",
+          "detalhes.equipamento",
+          "detalhes.ataquesad",
+          "modificadores.atributos.for",
+          "modificadores.atributos.des",
+          "modificadores.atributos.con",
+          "modificadores.atributos.int",
+          "modificadores.atributos.sab",
+          "modificadores.atributos.car",
+          "modificadores.atributos.fisicos",
+          "modificadores.atributos.mentais",
+          "modificadores.atributos.geral",
+          "modificadores.ataque.geral",
+          "modificadores.ataque.cac",
+          "modificadores.ataque.ad",
+          "modificadores.cura.geral",
+          "modificadores.cura.mag",
+          "modificadores.dano.ad",
+          "modificadores.dano.alq",
+          "modificadores.dano.cac",
+          "modificadores.dano.geral",
+          "modificadores.dano.mag",
+          "modificadores.pericias.geral",
+          "modificadores.pericias.resistencia",
+          "modificadores.pericias.semataque",
+          "modificadores.pericias.ataque",
+          "modificadores.pericias.atr.for",
+          "modificadores.pericias.atr.des",
+          "modificadores.pericias.atr.con",
+          "modificadores.pericias.atr.int",
+          "modificadores.pericias.atr.sab",
+          "modificadores.pericias.atr.car",
+          "pericias.acro.bonus",
+          "pericias.ades.bonus",
+          "pericias.atle.bonus",
+          "pericias.atua.bonus",
+          "pericias.cava.bonus",
+          "pericias.conh.bonus",
+          "pericias.cura.bonus",
+          "pericias.dipl.bonus",
+          "pericias.enga.bonus",
+          "pericias.fort.bonus",
+          "pericias.furt.bonus",
+          "pericias.guer.bonus",
+          "pericias.inic.bonus",
+          "pericias.inti.bonus",
+          "pericias.intu.bonus",
+          "pericias.inve.bonus",
+          "pericias.joga.bonus",
+          "pericias.ladi.bonus",
+          "pericias.luta.bonus",
+          "pericias.mist.bonus",
+          "pericias.nobr.bonus",
+          "pericias.perc.bonus",
+          "pericias.pilo.bonus",
+          "pericias.pont.bonus",
+          "pericias.refl.bonus",
+          "pericias.reli.bonus",
+          "pericias.sobr.bonus",
+          "pericias.vont.bonus",
+          "pericias.alfa.bonus",
+          "pericias.alqu.bonus",
+          "pericias.arme.bonus",
+          "pericias.arte.bonus",
+          "pericias.cozi.bonus",
+          "pericias.enge.bonus",
+          "tracos.ic.custom",
+          "tracos.idiomas.custom",
+          "tracos.profArmaduras.value",
+          "tracos.profArmaduras.custom",
+          "tracos.profArmas.value",
+          "tracos.profArmas.custom",
+          "tracos.resistencias.dano.value",
+          "tracos.resistencias.dano.bonus",
+          "tracos.resistencias.perda.value",
+          "tracos.resistencias.perda.bonus",
+          "tracos.resistencias.acido.bonus",
+          "tracos.resistencias.corte.value",
+          "tracos.resistencias.corte.bonus",
+          "tracos.resistencias.eletricidade.value",
+          "tracos.resistencias.eletricidade.bonus",
+          "tracos.resistencias.essencia.value",
+          "tracos.resistencias.essencia.bonus",
+          "tracos.resistencias.fogo.value",
+          "tracos.resistencias.fogo.bonus",
+          "tracos.resistencias.frio.value",
+          "tracos.resistencias.frio.bonus",
+          "tracos.resistencias.impacto.value",
+          "tracos.resistencias.impacto.bonus",
+          "tracos.resistencias.luz.value",
+          "tracos.resistencias.luz.bonus",
+          "tracos.resistencias.psiquico.value",
+          "tracos.resistencias.psiquico.bonus",
+          "tracos.resistencias.perfuracao.value",
+          "tracos.resistencias.perfuracao.bonus",
+          "tracos.resistencias.trevas.value",
+          "tracos.resistencias.trevas.bonus"
+        ],
+        "comparados": 96,
+        "ignorados": 0,
+        "na_tela": 96,
+        "divergencias": []
+      },
+      "abas": [
+        "statblock",
+        "attributes",
+        "journal",
+        "effects",
+        "sheet",
+        "skills",
+        "inventory",
+        "powers",
+        "spells",
+        "modifiers"
+      ],
+      "rolagens": [
+        {
+          "alvo": "iniciativa",
+          "ok": true,
+          "cartao": true,
+          "dialogo": null,
+          "avisos": []
+        },
+        {
+          "alvo": "ataque arma:Garras",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de arma: Garras",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Queda Livre",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Queda Livre",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        },
+        {
+          "alvo": "poder poder:Saliva",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Saliva",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": null,
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
       "id": "item:db-0228:69br2Vuf11ic95OX",
       "nome": "Arco dos Arautos",
       "tipo": "Item",
@@ -553,7 +700,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -642,7 +789,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -732,7 +879,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -820,7 +967,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -912,7 +1059,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -980,7 +1127,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1038,6 +1185,74 @@
       "deep_erro": null
     },
     {
+      "id": "item:db-0228:gN999QNxQmybgyTo",
+      "nome": "Rosário da Vida",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Item_gN999QNxQmybgyTo.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 34,
+        "faltando": [],
+        "total_folhas": 39,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "upgrades.melhoria1",
+          "upgrades.melhoria2",
+          "upgrades.melhoria3",
+          "upgrades.melhoria4",
+          "upgrades.material",
+          "upgrades.encanto1",
+          "upgrades.encanto2",
+          "upgrades.encanto3",
+          "rolls"
+        ],
+        "comparados": 13,
+        "ignorados": 1,
+        "na_tela": 13,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Bênção Maternal de Lena (Cura de Luz Aumentada)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
       "id": "item:db-0228:i8AY07MHjmXRUCwC",
       "nome": "Memorizar Conhecimento",
       "tipo": "Item",
@@ -1048,7 +1263,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1073,7 +1288,6 @@
           "efeito",
           "resistencia.txt",
           "resistencia.pericia",
-          "resistencia.atributo",
           "equipado2.type"
         ],
         "comparados": 20,
@@ -1135,7 +1349,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1211,7 +1425,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1277,6 +1491,316 @@
       "deep_erro": null
     },
     {
+      "id": "item:db-0228:apEjmWLSDKFIII3D",
+      "nome": "Parceiro: Guaxininjas",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Item_apEjmWLSDKFIII3D.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo"
+        ],
+        "comparados": 14,
+        "ignorados": 2,
+        "na_tela": 24,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Parceiro: Guaxininjas",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Parceiro: Guaxininjas",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Táticas de Emboscada Tamuraniana (+1d6 Dano Furtivo)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0228:43xvMvyCflxnJam3",
+      "nome": "CONFRARIA DOURADA — Dragão Brasil #228, p. 10–19",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\JournalEntry_43xvMvyCflxnJam3.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 10",
+          "chars": 659,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 11",
+          "chars": 2721,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 12",
+          "chars": 3431,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 13",
+          "chars": 3857,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 14",
+          "chars": 3682,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 15",
+          "chars": 3369,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 16",
+          "chars": 3153,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 17",
+          "chars": 3384,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 18",
+          "chars": 3592,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 19",
+          "chars": 3467,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0228:b6q7dPSOJW0RGaLE",
+      "nome": "P H R PA PM PV — Dragão Brasil #228, p. 61–65",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\JournalEntry_b6q7dPSOJW0RGaLE.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 61",
+          "chars": 1860,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 62",
+          "chars": 1105,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 63",
+          "chars": 1595,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 64",
+          "chars": 2383,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 65",
+          "chars": 2787,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "journalentry:db-0228:Eun6UcObhVqR5nU1",
+      "nome": "O TRAVESSO ÁLGIDEÍMPARES SÃO FORÇAS ÍMPARES SÃO FORÇAS — Dragão Brasil #228, p. 76–85",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\JournalEntry_Eun6UcObhVqR5nU1.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": true,
+      "rendered": true,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 8,
+        "faltando": [],
+        "total_folhas": 0,
+        "vazios": [],
+        "comparados": 0,
+        "ignorados": 0,
+        "na_tela": 0,
+        "divergencias": []
+      },
+      "abas": [],
+      "rolagens": [],
+      "efeitos": null,
+      "paginas": [
+        {
+          "nome": "p. 76",
+          "chars": 586,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 77",
+          "chars": 1834,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 78",
+          "chars": 3650,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 79",
+          "chars": 2368,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 80",
+          "chars": 2126,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 81",
+          "chars": 1877,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 82",
+          "chars": 1380,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 83",
+          "chars": 1939,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 84",
+          "chars": 1130,
+          "temFonte": true
+        },
+        {
+          "nome": "p. 85",
+          "chars": 2435,
+          "temFonte": true
+        }
+      ],
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
       "id": "rolltable:db-0228:TbDesabamento228",
       "nome": "Desabamento dos Túneis: Efeitos por Rodada (DB #228)",
       "tipo": "RollTable",
@@ -1314,9 +1838,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela oficial de perigo complexo para a fuga dos Subterrâneos de Trebuck (Dragão Brasil #228). No início de cada rodada, role 1d6 para determinar o evento de desabamento. 1d6 1d6 4 4 4 &lt;strong&gt;3-4) Fenda no Chão:&lt;/s 3-4) Fenda no Chão: Rachaduras se abrem no solo da caverna. Cada personagem deve fazer um teste de Acrobacia ou Atletismo (CD 25) . Se falhar, tropeça e sofre –5 em sua próxi",
+          "texto": "Tabela oficial de perigo complexo para a fuga dos Subterrâneos de Trebuck (Dragão Brasil #228). No início de cada rodada, role 1d6 para determinar o evento de desabamento. 1d6 1d6 2 2 2 &lt;strong&gt;1-2) Destroços:&lt;/stron 1-2) Destroços: Destroços caem do teto. Cada personagem deve fazer um teste de Reflexos (CD 25) . Se falhar, sofre 4d6 pontos de dano de impacto (8d6 se falhar por 10 ou mais",
           "resultado": [
-            "<strong>3-4) Fenda no Chão:</s"
+            "<strong>1-2) Destroços:</stron"
           ]
         }
       },
@@ -1362,9 +1886,9 @@
         "chat": {
           "criado": true,
           "cartao": true,
-          "texto": "Tabela de rolagem (1d17) para sortear encontros, missões ou patronos religiosos baseados nas organizações da Dragão Brasil #228. 1d17 1d17 16 16 16 &lt;strong&gt;Peregrinos de Valkaria Peregrinos de Valkaria (Valkaria): Exploradores destemidos que utilizam a Bússola das Lágrimas para rastrear auras e relíquias.",
+          "texto": "Tabela de rolagem (1d17) para sortear encontros, missões ou patronos religiosos baseados nas organizações da Dragão Brasil #228. 1d17 1d17 14 14 14 &lt;strong&gt;Mestres de Cerimônia ( Mestres de Cerimônia (Marah): Bardos e pacificadores que tocam a Cítola da Paz para desarmar hostilidades sem sangue.",
           "resultado": [
-            "<strong>Peregrinos de Valkaria"
+            "<strong>Mestres de Cerimônia ("
           ]
         }
       },
@@ -1383,7 +1907,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1459,7 +1983,7 @@
       "rollOk": true,
       "rollErro": null,
       "effectToggleOk": "locked-pack-skipped",
-      "rendered": true,
+      "rendered": false,
       "modo": "deep",
       "biography": null,
       "biography_screenshot": null,
@@ -1519,6 +2043,87 @@
         "detalhes": [
           {
             "nome": "Gosma Corrosiva (Dano Ácido Residual)",
+            "alternado": false
+          }
+        ]
+      },
+      "paginas": null,
+      "tabela": null,
+      "macro": null,
+      "playlist": null,
+      "deep_erro": null
+    },
+    {
+      "id": "htyoVcLXTwpX6n3G",
+      "nome": "Queda Livre (Slark)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\materiais\\DB-0228\\playwright-evidencias\\Item_htyoVcLXTwpX6n3G.png",
+      "ok": true,
+      "brokenImgs": [],
+      "rollOk": true,
+      "rollErro": null,
+      "effectToggleOk": "locked-pack-skipped",
+      "rendered": false,
+      "modo": "deep",
+      "biography": null,
+      "biography_screenshot": null,
+      "campos": {
+        "total_canonicos": 29,
+        "faltando": [],
+        "total_folhas": 30,
+        "vazios": [
+          "description.unidentified",
+          "origin",
+          "tags",
+          "rolltags",
+          "automationtags",
+          "chatGif",
+          "ativacao.condicao",
+          "ativacao.qtd",
+          "ativacao.special",
+          "duracao.special",
+          "range.units",
+          "alcance",
+          "area",
+          "efeito",
+          "resistencia.txt",
+          "resistencia.pericia",
+          "resistencia.atributo"
+        ],
+        "comparados": 14,
+        "ignorados": 1,
+        "na_tela": 19,
+        "divergencias": []
+      },
+      "abas": [
+        "description",
+        "details",
+        "effects"
+      ],
+      "rolagens": [
+        {
+          "alvo": "item poder:Queda Livre",
+          "ok": true,
+          "cartao": true,
+          "dialogo": {
+            "titulo": "Configuração de uso de poder: Queda Livre",
+            "botao": "Usar Habilidade",
+            "botoes": [
+              "Usar Habilidade"
+            ]
+          },
+          "avisos": []
+        }
+      ],
+      "efeitos": {
+        "total": 1,
+        "ok": true,
+        "motivo": "pack-travado",
+        "renderizados": 7,
+        "detalhes": [
+          {
+            "nome": "Terreno Elevado (+2 Ataque)",
             "alternado": false
           }
         ]
