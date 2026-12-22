@@ -1,3 +1,5 @@
 # Pendências — Dragão Brasil #210 (DB-0210)
 
-- [ ] Material legado/não processado aguardando inclusão em lote futuro.
+- [ ] Executar auditoria cega de 2ª passagem campo-a-campo com `extracao.json` + `mapa_pdf_artefatos.json` (100%).
+- [ ] Executar migração hierárquica (`npm run catalogo:migrate:apply`) quando autorizada.
+- [ ] Executar validação Playwright em mundo real do Foundry VTT (`npm run validate:playwright -- --material DB-0210`).

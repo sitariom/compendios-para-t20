@@ -10,6 +10,7 @@
  */
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const {
   carregarCanonicos,
@@ -233,32 +234,39 @@ async function embeddedSamplesFromPacks(actorSamples, subtipos = ['magia', 'pode
     if (!colecoes.has(`compendios-para-t20.${packDef.name}`)) continue;
     const packPath = path.join(ROOT_DIR, packDef.path);
     if (!fs.existsSync(packPath)) continue;
-    const db = new ClassicLevel(packPath, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
-    await db.open();
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'pw-emb-'));
+    let db = null;
     const porAtor = [];
-    for await (const [key, value] of db.iterator()) {
-      if (!key.startsWith('!actors.items!')) continue;
-      let doc;
-      try {
-        doc = JSON.parse(value);
-      } catch {
-        continue;
+    try {
+      fs.cpSync(packPath, tmpDir, { recursive: true });
+      db = new ClassicLevel(tmpDir, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
+      await db.open();
+      for await (const [key, value] of db.iterator()) {
+        if (!key.startsWith('!actors.items!')) continue;
+        let doc;
+        try {
+          doc = JSON.parse(value);
+        } catch {
+          continue;
+        }
+        if (!subtipos.includes(doc.type)) continue;
+        const actorId = key.split('!')[2].split('.')[0];
+        const ator = atoresPorId.get(actorId);
+        if (!ator) continue;
+        porAtor.push({
+          id: doc._id,
+          _id: doc._id,
+          nome: `${doc.name} (${ator.nome})`,
+          tipo: 'Item',
+          subtipo: doc.type,
+          material_id: ator.material_id,
+          uuid: `${ator.uuid}.Item.${doc._id}`,
+        });
       }
-      if (!subtipos.includes(doc.type)) continue;
-      const actorId = key.split('!')[2].split('.')[0];
-      const ator = atoresPorId.get(actorId);
-      if (!ator) continue;
-      porAtor.push({
-        id: doc._id,
-        _id: doc._id,
-        nome: `${doc.name} (${ator.nome})`,
-        tipo: 'Item',
-        subtipo: doc.type,
-        material_id: ator.material_id,
-        uuid: `${ator.uuid}.Item.${doc._id}`,
-      });
+    } finally {
+      if (db) await db.close().catch(() => {});
+      fs.rmSync(tmpDir, { recursive: true, force: true });
     }
-    await db.close();
     // Magias: todas (é o subtipo que carrega os campos de CD/resistência).
     // Demais subtipos: uma por ator basta para provar que a ficha abre e renderiza.
     const vistos = new Set();
@@ -1193,10 +1201,12 @@ async function runPlaywrightValidation(options = {}) {
         throw new Error('Nenhum material processado encontrado para validação em lote (--all).');
       }
     } else {
-      if (!catalogo.materiais?.[materialId]) {
-        throw new Error(`Material "${materialId}" não encontrado em catalogo/catalogo.json.`);
+      const requested = String(materialId).split(',').map(s => s.trim()).filter(Boolean);
+      const missing = requested.filter(id => !catalogo.materiais?.[id]);
+      if (missing.length) {
+        throw new Error(`Material(is) não encontrado(s) em catalogo/catalogo.json: ${missing.join(', ')}.`);
       }
-      targetIds = [materialId];
+      targetIds = requested;
     }
 
     if (options.planOnly) {

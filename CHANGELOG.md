@@ -1,5 +1,39 @@
 # Changelog
 
+## v3.0.0 - 2026-12-21
+
+- **Reset limpo da base processada + nova arquitetura declarativa `v3.0.0` + 2 pilotos verificados (`PUB-VOZ-DAS-MARES` e `RT20-025`)**:
+  - **Backup e limpeza de escopo**:
+    - Backup completo preservado na tag git `archive-pre-reset-v2.10.1` (`41e3331`).
+    - Removidos os **510 packs** processados anteriormente (`packs/livros`, `packs/publicacoes`, `packs/revistas`) e o estado antigo de `catalogo/`.
+    - Preservados integralmente os **6 packs raiz** + **50 packs de `packs/legado/*`** (**56 packs**, `5.558` artefatos manuais).
+  - **Correções de causa-raiz (`scripts/create-entry.js`, `scripts/lib/v3-pack-writer.js`)**:
+    - `buildHazardActor()` agora respeita `tokenTexture` em vez de cair no hash aleatório de `resolveToken()`.
+    - `buildSpecialPower()` não inventa mais `chatFlavor` artificial (`"Habilidade especial ativada!"`).
+    - Novo validador/gravador declarativo `scripts/lib/v3-pack-writer.js` bloqueando placeholders, ícones não verificados, tokens inexistentes, `ActiveEffects`/subdocumentos inline, `defesa.base + des !== defesa.value`, `< 34` perícias, `CD <n>` em magias e macros sem `async try/catch`.
+  - **Pilotos reconstruídos diretamente dos PDFs originais (`73` packs totais no `module.json`)**:
+    - **`PUB-VOZ-DAS-MARES` (`scripts/pilots/pub-voz-das-mares.js`)**: `9` atores (`8` NPC + `1` hazard, `32` itens embutidos, `9` `ActiveEffects`), `20` itens standalone (`9` `ActiveEffects`), `3` tabelas, `1` diário e `1` macro.
+    - **`RT20-025` (`scripts/pilots/rt20-025.js`)**: `9` atores (`7` NPC + `2` hazards, `45` itens embutidos incl. `7` magias e `18` poderes, `25` `ActiveEffects`), `16` itens standalone (`9` `ActiveEffects`, antes `0`), `1` tabela, `1` diário e `1` macro.
+    - Todos os tokens 2MTT PNG conferidos semanticamente (ex.: `Selisse` → `warforgedsoldier.png`, `Golem de Tharun-Kel` → `irongolem.png`, `Ceret'th` → `stormelemental.png`, `Thorgan` → `dwarffighter2.png`).
+  - **Validações**: `test:packs` **6/6 pass**, `audit` **100% (0 erros)**, `validate:conformance` **14.333 checagens / 0 erros**.
+
+## v2.10.1 - 2026-12-21
+
+- **Fechamento da validação Playwright v2.10.0, higiene de pastas/títulos/macros e prevenção de churn LevelDB**:
+  - **Validação Playwright ao vivo no Foundry v13.351 (`teste-compendios-para-t20`)**:
+    - `DB-0227`: reexecutado após desconexão transitória → **`APROVADO` (12/12 amostras, 0 erros)**.
+    - `RT20-025`: **`APROVADO` (13/13 amostras, 0 erros)**, incluindo a nova macro `rt20-025-macros`.
+    - Execução ao vivo de todas as **41 macros não-legado** (`27 pub-*-macros`, `13 rt20-021..033-macros` e `db-0211-macros`): **41/41 aprovadas, 0 falhas**.
+  - **Promoção de catálogo e arquivamento OpenSpec (`catalogo/catalogo.json`, `catalogo/CATALOGO.md`)**:
+    - Promovidos `DB-0141` e `DB-0150, 0151, 0152, 0155, 0158, 0163, 0165, 0167` para `PUBLICADO` / `auditoria_cega: CONCLUIDA` / `playwright_status: APROVADO` (**`153/153` `CRIADO_AGENTE` completos, `0` `PROCESSADO_VALIDACAO_PENDENTE`**).
+    - Arquivada a change `openspec/changes/archive/2026-12-21-complete-macros-reorg-and-consistency`.
+  - **Correções de consistência e higiene**:
+    - **Normalização de títulos de diários (`scripts/normalizar-titulos-diarios.js`, `scripts/test-normalizar-titulos-diarios.js`)**: corrigidos rubricas espaçadas da Dragão Brasil, 27 títulos de `pub-atlas-art-diarios`, 4 títulos de `db-0228-diarios` e o título truncado de `pub-ameacas-art-diarios:2cDb5fF820xKh1Tn` (`"ND  —"` → `"Apêndices A–C: Raças, Parceiros & Índices de Criaturas — Ameaças de Arton, p. 414–423"`).
+    - **Limpeza de pastas vazias órfãs (`scripts/reparar-pastas-orfas.js --limpar-vazias`, `scripts/test-reparar-pastas-orfas.js`)**: removidas **171** pastas vazias órfãs dos packs raiz (`Ameacas_T20`: 76, `Itens_T20`: 92, `Diarios_T20`: 1, `Macros_T20`: 1, `Tabelas_T20`: 1), mantendo 100% dos documentos intactos.
+    - **Hardening de macros não-legado (`scripts/normalizar-macros-async.js`, `scripts/test-normalizar-macros-async.js`)**: 15 macros anteriores (`pub-faq-123`, `pub-torre-pesadelos`, `pub-voz-mares`, `rt20-021..024`, `rt20-026..033`) envolvidas em `(async () => { try { ... } catch (err) { ... } })()`, atingindo 41/41 em conformidade com `macros-specification`.
+    - **Prevenção de churn LevelDB em leitura (`scripts/catalogo-init.js`, `scripts/reparar-pastas-orfas.js`, `scripts/validate-foundry-playwright.js`)**: leituras de inspeção/dry-run agora copiam o pack para diretório temporário em vez de abrir `packs/` em RW.
+    - **Hardening de timeout no Playwright (`scripts/lib/screen-audit.js`)**: timeouts de `draw`/`delete` de tabelas elevados de `8s` para `20s`.
+
 ## v2.10.0 - 2026-12-19
 
 - **Reorganização de packs raiz, consistência de catálogo e cobertura completa de packs `*-macros` (`540 -> 566` packs)**:

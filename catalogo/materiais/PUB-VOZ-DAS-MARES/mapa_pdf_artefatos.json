@@ -1,657 +1,345 @@
 {
   "material_id": "PUB-VOZ-DAS-MARES",
-  "cobertura_pdf": "100% (29/29)",
-  "gerado_em": "2026-11-28T18:23:06.250Z",
+  "cobertura_pdf": "PENDENTE_MAPA",
   "artefatos": [
     {
-      "artefato_id": "actor:pub-voz-das-mares:2BmrArallXxZUgPR",
-      "nome": "Minotauro Agiota",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.2BmrArallXxZUgPR",
-      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        6,
-        7,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:pub-voz-das-mares:4G73juhBKoLBCKaD",
-      "nome": "Lacedon Lacerado",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.4G73juhBKoLBCKaD",
-      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        13,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:pub-voz-das-mares:NwYa6TWEc2vbjkZs",
-      "nome": "Canceronte Filhote",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.NwYa6TWEc2vbjkZs",
-      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        12,
-        13,
-        17
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:pub-voz-das-mares:Og81NruQOj2Z0Huo",
-      "nome": "Seguidor de Nerites",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.Og81NruQOj2Z0Huo",
-      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        12,
-        15,
-        16,
-        17,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:pub-voz-das-mares:ZLEu4zaPuBFhLFj7",
-      "nome": "Nerites",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.ZLEu4zaPuBFhLFj7",
-      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        12,
-        15,
-        16,
-        17,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:pub-voz-das-mares:ibK1Kdj9vZTj7q9N",
+      "artefato_id": "actor:pub-voz-das-mares:KOZdTkqm6ykpBiRy",
       "nome": "Kobold Patrulheiro",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.ibK1Kdj9vZTj7q9N",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.KOZdTkqm6ykpBiRy",
       "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        9,
-        10,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:pub-voz-das-mares:pubVozMangueND01",
+      "artefato_id": "actor:pub-voz-das-mares:MKJoQldOTWtGe8q9",
+      "nome": "Nerites",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.MKJoQldOTWtGe8q9",
+      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-voz-das-mares:OnEy1hchok4ThKML",
+      "nome": "Seguidor de Nerites",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.OnEy1hchok4ThKML",
+      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-voz-das-mares:RNweu0bsX6e6SQc2",
       "nome": "Sala de Mangue (Perigo Complexo ND 1)",
       "tipo": "Actor",
       "subtipo": "hazard",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.pubVozMangueND01",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.RNweu0bsX6e6SQc2",
       "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        12,
-        13
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:pub-voz-das-mares:vSx6ZihEZ6Aw8OT8",
-      "nome": "Gali-Gali",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.vSx6ZihEZ6Aw8OT8",
-      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        9,
-        11,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "actor:pub-voz-das-mares:wcLwUURAQA1o8akm",
+      "artefato_id": "actor:pub-voz-das-mares:Ri33sEnQAs0GfRvA",
       "nome": "Capanga de Deenar",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.wcLwUURAQA1o8akm",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.Ri33sEnQAs0GfRvA",
       "pack_destino_hierarquico": "pub-voz-mares-ameacas",
-      "paginas_pdf": [
-        7,
-        8,
-        10,
-        16,
-        17,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozEspadaCert",
+      "artefato_id": "actor:pub-voz-das-mares:amXuLVjAmLaXbpYy",
+      "nome": "Lacedon Lacerado",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.amXuLVjAmLaXbpYy",
+      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-voz-das-mares:dtH4rSxhgGv4KDkN",
+      "nome": "Canceronte Filhote",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.dtH4rSxhgGv4KDkN",
+      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-voz-das-mares:jpBAzT5t7WRtfWNX",
+      "nome": "Minotauro Agiota",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.jpBAzT5t7WRtfWNX",
+      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:pub-voz-das-mares:qr20LrBn5R1u99eZ",
+      "nome": "Gali-gali",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-ameacas.Actor.qr20LrBn5R1u99eZ",
+      "pack_destino_hierarquico": "pub-voz-mares-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:176FEZmhtNZcjwa7",
+      "nome": "Funda",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.176FEZmhtNZcjwa7",
+      "pack_destino_hierarquico": "pub-voz-mares-armas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:CmCt7JfImEwSzf9n",
       "nome": "Espada Longa Certeira",
       "tipo": "Item",
       "subtipo": "arma",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.pubVozEspadaCert",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.CmCt7JfImEwSzf9n",
       "pack_destino_hierarquico": "pub-voz-mares-armas",
-      "paginas_pdf": [
-        3,
-        9,
-        10,
-        13
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozEspadaLong",
-      "nome": "Espada Longa",
-      "tipo": "Item",
-      "subtipo": "arma",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.pubVozEspadaLong",
-      "pack_destino_hierarquico": "pub-voz-mares-armas",
-      "paginas_pdf": [
-        3,
-        9,
-        13
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:pub-voz-das-mares:pubVozLancaCerte",
+      "artefato_id": "item:pub-voz-das-mares:EiFwjpBZ0HFTYdCL",
       "nome": "Lança Certeira",
       "tipo": "Item",
       "subtipo": "arma",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.pubVozLancaCerte",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.EiFwjpBZ0HFTYdCL",
       "pack_destino_hierarquico": "pub-voz-mares-armas",
-      "paginas_pdf": [
-        10,
-        13
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozLancaSimp1",
-      "nome": "Lança (A Voz das Marés)",
+      "artefato_id": "item:pub-voz-das-mares:ajKRPHSlKLvIbWbu",
+      "nome": "Espada Longa",
       "tipo": "Item",
       "subtipo": "arma",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.pubVozLancaSimp1",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.ajKRPHSlKLvIbWbu",
       "pack_destino_hierarquico": "pub-voz-mares-armas",
-      "paginas_pdf": [
-        3,
-        6,
-        9,
-        10,
-        11,
-        15,
-        16,
-        17,
-        18,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozBalsamo001",
+      "artefato_id": "item:pub-voz-das-mares:is5IA7S6jFbVDumO",
+      "nome": "Tridente",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.is5IA7S6jFbVDumO",
+      "pack_destino_hierarquico": "pub-voz-mares-armas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:uRXTBIHFjugsne48",
+      "nome": "Lança",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-armas.Item.uRXTBIHFjugsne48",
+      "pack_destino_hierarquico": "pub-voz-mares-armas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:3nC76j2yir9ihC0K",
       "nome": "Bálsamo Restaurador",
       "tipo": "Item",
       "subtipo": "consumivel",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.pubVozBalsamo001",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.3nC76j2yir9ihC0K",
       "pack_destino_hierarquico": "pub-voz-mares-consumiveis",
-      "paginas_pdf": [
-        9,
-        10,
-        13
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozEssenciaM1",
-      "nome": "Essência de Mana (A Voz das Marés)",
+      "artefato_id": "item:pub-voz-das-mares:G1vAEyf1bSwV8Fh0",
+      "nome": "Poção de Curar Ferimentos (2d8+2 PV)",
       "tipo": "Item",
       "subtipo": "consumivel",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.pubVozEssenciaM1",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.G1vAEyf1bSwV8Fh0",
       "pack_destino_hierarquico": "pub-voz-mares-consumiveis",
-      "paginas_pdf": [
-        3,
-        9,
-        10,
-        13,
-        14,
-        15,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozOleoBalei1",
+      "artefato_id": "item:pub-voz-das-mares:RsCWCU0AU98o3dPe",
+      "nome": "Balas de Funda",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.RsCWCU0AU98o3dPe",
+      "pack_destino_hierarquico": "pub-voz-mares-consumiveis",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:XMJSGoBAJ4n5hj8o",
+      "nome": "Essência de Mana",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.XMJSGoBAJ4n5hj8o",
+      "pack_destino_hierarquico": "pub-voz-mares-consumiveis",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:bxZ3HfzJf8wHGTQ0",
+      "nome": "Dado de Nimb (Seis Faces)",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.bxZ3HfzJf8wHGTQ0",
+      "pack_destino_hierarquico": "pub-voz-mares-consumiveis",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:x91IMFBJyzQCIP0d",
       "nome": "Óleo de Baleia",
       "tipo": "Item",
       "subtipo": "consumivel",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.pubVozOleoBalei1",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.x91IMFBJyzQCIP0d",
       "pack_destino_hierarquico": "pub-voz-mares-consumiveis",
-      "paginas_pdf": [
-        8,
-        9
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozPocaoCura1",
-      "nome": "Poção de Curar Ferimentos (A Voz das Marés)",
-      "tipo": "Item",
-      "subtipo": "consumivel",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-consumiveis.Item.pubVozPocaoCura1",
-      "pack_destino_hierarquico": "pub-voz-mares-consumiveis",
-      "paginas_pdf": [
-        3,
-        9,
-        10,
-        14,
-        15,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "journalentry:pub-voz-das-mares:pubVozDiarioMain",
-      "nome": "A Voz das Marés — Aventura Completa (Kit Introdutório)",
+      "artefato_id": "journalentry:pub-voz-das-mares:t1Ft9LFh3rtFncoe",
+      "nome": "A Voz das Marés — Guia da Aventura",
       "tipo": "JournalEntry",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-diarios.JournalEntry.pubVozDiarioMain",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-diarios.JournalEntry.t1Ft9LFh3rtFncoe",
       "pack_destino_hierarquico": "pub-voz-mares-diarios",
-      "paginas_pdf": [
-        2,
-        3,
-        15,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozColarOceno",
-      "nome": "Voz das Marés (Cordão de Pérolas de Oceano)",
-      "tipo": "Item",
-      "subtipo": "equipamento",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.pubVozColarOceno",
-      "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
-      "paginas_pdf": [
-        3,
-        15,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:pub-voz-das-mares:pubVozCotaMalha1",
-      "nome": "Cota de Malha",
-      "tipo": "Item",
-      "subtipo": "equipamento",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.pubVozCotaMalha1",
-      "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
-      "paginas_pdf": [
-        9,
-        13
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:pub-voz-das-mares:pubVozCouraca001",
-      "nome": "Couraça",
-      "tipo": "Item",
-      "subtipo": "equipamento",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.pubVozCouraca001",
-      "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
-      "paginas_pdf": [
-        9,
-        13
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "item:pub-voz-das-mares:pubVozCouracaRef",
+      "artefato_id": "item:pub-voz-das-mares:R63OvS2KkC0mXKjz",
       "nome": "Couraça Reforçada",
       "tipo": "Item",
       "subtipo": "equipamento",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.pubVozCouracaRef",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.R63OvS2KkC0mXKjz",
       "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
-      "paginas_pdf": [
-        9,
-        13,
-        14
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozDadoNimb01",
-      "nome": "Dado de Nimb (Estalagem do Macaco Caolho)",
+      "artefato_id": "item:pub-voz-das-mares:VTkQyx4yDjd4pUCh",
+      "nome": "Cota de Malha",
       "tipo": "Item",
       "subtipo": "equipamento",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.pubVozDadoNimb01",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.VTkQyx4yDjd4pUCh",
       "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
-      "paginas_pdf": [
-        10
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "macro:pub-voz-das-mares:pubVozMacroTrack",
+      "artefato_id": "item:pub-voz-das-mares:rxKhHKEosD6LLwSw",
+      "nome": "Armadura Acolchoada",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.rxKhHKEosD6LLwSw",
+      "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:x8OZGHEdrxYjHpFT",
+      "nome": "Armadura de Couro",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.x8OZGHEdrxYjHpFT",
+      "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:xTU4H3VkG0hwF8ca",
+      "nome": "Gibão de Escamas",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-equipamentos.Item.xTU4H3VkG0hwF8ca",
+      "pack_destino_hierarquico": "pub-voz-mares-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "macro:pub-voz-das-mares:EFM6y5iHCPB7A4na",
       "nome": "Rastreador: Teste Estendido, Sala de Mangue & Ar Molhado (A Voz das Marés)",
       "tipo": "Macro",
       "subtipo": "script",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-macros.Macro.pubVozMacroTrack",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-macros.Macro.EFM6y5iHCPB7A4na",
       "pack_destino_hierarquico": "pub-voz-mares-macros",
-      "paginas_pdf": [
-        3,
-        9,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "rolltable:pub-voz-das-mares:pubVozTab11Encon",
-      "nome": "Tabela 1-1: Encontros no Caminho (A Voz das Marés)",
-      "tipo": "RollTable",
-      "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tabelas.RollTable.pubVozTab11Encon",
-      "pack_destino_hierarquico": "pub-voz-mares-tabelas",
-      "paginas_pdf": [
-        2,
-        3,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        15,
-        16,
-        18,
-        19
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "PROCESSADO_VALIDACAO_PENDENTE"
-    },
-    {
-      "artefato_id": "rolltable:pub-voz-das-mares:pubVozTab12Event",
+      "artefato_id": "rolltable:pub-voz-das-mares:1wwKXOeSIpmnAFCb",
       "nome": "Tabela 1-2: Eventos Estranhos (A Voz das Marés)",
       "tipo": "RollTable",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tabelas.RollTable.pubVozTab12Event",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tabelas.RollTable.1wwKXOeSIpmnAFCb",
       "pack_destino_hierarquico": "pub-voz-mares-tabelas",
-      "paginas_pdf": [
-        3,
-        6,
-        10,
-        15,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "rolltable:pub-voz-das-mares:pubVozTab21Recom",
+      "artefato_id": "rolltable:pub-voz-das-mares:FuHaErhI9NJ3f9Pe",
+      "nome": "Tabela 1-1: Encontros no Caminho (A Voz das Marés)",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tabelas.RollTable.FuHaErhI9NJ3f9Pe",
+      "pack_destino_hierarquico": "pub-voz-mares-tabelas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:pub-voz-das-mares:l0QS3qilmTHdIcWp",
       "nome": "Tabela 2-1: Recompensas da Casa (A Voz das Marés)",
       "tipo": "RollTable",
       "subtipo": "doc",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tabelas.RollTable.pubVozTab21Recom",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tabelas.RollTable.l0QS3qilmTHdIcWp",
       "pack_destino_hierarquico": "pub-voz-mares-tabelas",
-      "paginas_pdf": [
-        3,
-        13,
-        15,
-        16,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozBraceletO1",
-      "nome": "Braceletes de Ouro (Capangas de Deenar)",
+      "artefato_id": "item:pub-voz-das-mares:3xHk8y91sOFP0tJk",
+      "nome": "Braceletes de Ouro",
       "tipo": "Item",
       "subtipo": "tesouro",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tesouros.Item.pubVozBraceletO1",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tesouros.Item.3xHk8y91sOFP0tJk",
       "pack_destino_hierarquico": "pub-voz-mares-tesouros",
-      "paginas_pdf": [
-        10
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "item:pub-voz-das-mares:pubVozPerolaNeg1",
-      "nome": "Pérola Negra (Nerites)",
+      "artefato_id": "item:pub-voz-das-mares:Jclol7cUMOXhzRrQ",
+      "nome": "A Voz das Marés (Colar de Pérolas)",
       "tipo": "Item",
       "subtipo": "tesouro",
-      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tesouros.Item.pubVozPerolaNeg1",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tesouros.Item.Jclol7cUMOXhzRrQ",
       "pack_destino_hierarquico": "pub-voz-mares-tesouros",
-      "paginas_pdf": [
-        8,
-        12,
-        15,
-        16,
-        17,
-        18
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:pub-voz-das-mares:fuDkd4wnxU0j9I37",
+      "nome": "Pérola Negra",
+      "tipo": "Item",
+      "subtipo": "tesouro",
+      "uuid_atual": "Compendium.compendios-para-t20.pub-voz-mares-tesouros.Item.fuDkd4wnxU0j9I37",
+      "pack_destino_hierarquico": "pub-voz-mares-tesouros",
+      "campos_mapeados": [],
       "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]

@@ -1,25 +1,12 @@
 # Validação — Fúlgor dos Deuses — Edição 22 (RT20-022)
 
-- **Status:** `PUBLICADO`
+- **Status:** `PROCESSADO_VALIDACAO_PENDENTE`
 - **Origem:** `CRIADO_AGENTE`
 - **Hash Fonte:** `sha256:08a96d349e9846df50aa1f25d3d1d64c15175141e25e40fd060794b345e86881`
-- **Tormenta20 v14:** `1.6.7` (canonical_fallback)
-- **Tormenta20 v13:** `1.5.015` (canonical_fallback)
-- **Total de Artefatos:** 11
-- **Auditoria Cega (2ª Passagem):** `CONCLUIDA`
-- **Validação Playwright (Foundry Live):** `APROVADO`
+- **Total de Artefatos:** 0
+- **Auditoria Cega (2ª Passagem):** `PENDENTE`
+- **Validação Playwright (Foundry Live):** `PENDENTE`
 
-## Artefatos
-| ID | Nome | Tipo | Subtipo | Divergências Abertas | Status |
-|---|---|---|---|---:|---|
-| `actor:rt20-022:fld022AvatarProm` | Avatar da Promessa | Actor | npc | 0 | `PUBLICADO` |
-| `actor:rt20-022:fld022FugaDasMin` | Fuga das Minas (Perigo Complexo ND 2) | Actor | hazard | 0 | `PUBLICADO` |
-| `actor:rt20-022:fld022GolemCaido` | Golem Caído (Perigo Complexo ND 2) | Actor | hazard | 0 | `PUBLICADO` |
-| `actor:rt20-022:fld022SlarkFullg` | Slark Fullgori | Actor | npc | 0 | `PUBLICADO` |
-| `actor:rt20-022:fld022SlarkMedio` | Slark | Actor | npc | 0 | `PUBLICADO` |
-| `journalentry:rt20-022:fld022DiarioProm` | Fúlgor dos Deuses — Edição 22: Promessa de Cinzas | JournalEntry | doc | 0 | `PUBLICADO` |
-| `macro:rt20-022:fld022MacroGolem` | Promessa de Cinzas — Perigos & Fugas (Edição 22) | Macro | script | 0 | `PUBLICADO` |
-| `item:rt20-022:fld022ParMiriane` | Parceira: Miriane de Thyatis | Item | poder | 0 | `PUBLICADO` |
-| `rolltable:rt20-022:fld022TabEnconts` | Encontros Aleatórios das Minas de Pedrassol (1d8) | RollTable | doc | 0 | `PUBLICADO` |
-| `rolltable:rt20-022:fld022TabFugaMin` | Fuga das Minas — Efeitos por Rodada (1d6) | RollTable | doc | 0 | `PUBLICADO` |
-| `rolltable:rt20-022:fld022TabTerrier` | Reação dos Terriers (1d6) | RollTable | doc | 0 | `PUBLICADO` |
+## Artefatos Registrados
+| ID | Nome | Tipo | Subtipo | Pack Atual | Destino Hierárquico | Status |
+|---|---|---|---|---|---|---|

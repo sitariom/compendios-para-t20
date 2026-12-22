@@ -1,8 +1,0 @@
-# Tasks: Complete Remaining Macros, Root Pack Reorganization & Catalog Consistency
-
-- [x] 1. Implement `scripts/reorganizar-restos-raiz.js` (with unit test `scripts/test-reorganizar-restos-raiz.js`): fix and migrate `Expurgo Onírico` (`DB-0226` pp. 72–73) to `db-0226-ameacas`, migrate the 3 DB #227/#228 journals from `Diarios_T20` to `db-0227-diarios` and `db-0228-diarios`, and remove duplicate `TbCorridaBrut230` from `Tabelas_T20`.
-- [x] 2. Fix `scripts/catalogo-init.js` (with unit test) so `db-*` / `rt20-*` packs in `module.json` (like `db-0141-tabelas`) are linked into `activePublications` and never fall into `LEGADO-RAIZ` or `SEM_CONTEUDO_T20` when documents exist.
-- [x] 3. Implement `scripts/criar-macros-publicacoes.js` (with unit test `scripts/test-criar-macros-publicacoes.js`) to create `rt20-025-macros`, `db-0211-macros`, `pub-herois-art-macros`, and the remaining `23` `pub-*-macros` packs registered in `module.json` (`packs` + `packFolders`).
-- [x] 4. Harden `scripts/validate-foundry-playwright.js` and `scripts/lib/screen-audit.js` (`fromUuid` 25s timeout + retry and reliable `_render(true)` wait) without regressing existing tests.
-- [x] 5a. Run full offline validation (`node --test`, `npm run avrl`, `npm run validate:all`, `npm run audit:churn`, `npm run medir:fila`, `openspec validate`), bump `v2.10.0` (`package.json`, `module.json`, `CHANGELOG.md`), and prepare PR + release `v2.10.0` on `main`.
-- [ ] 5b. Run live Foundry Playwright UI + Macro + ActiveEffect verification (`DB-0141`, `DB-0150..0167`, `DB-0211`, `DB-0226` `Expurgo Onírico`, `DB-0227`, `DB-0228`, `RT20-025`, and `*-macros` packs), promote validated statuses in `catalogo.json`, and archive this change.

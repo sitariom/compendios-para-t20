@@ -652,7 +652,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     for (let i = 0; i < limite; i++) {
       if (vistos.size >= resultados.length) break;
       try {
-        anotar(await comLimite(alvo.draw({ displayChat: false }), 8000, 'draw'));
+        anotar(await comLimite(alvo.draw({ displayChat: false }), 20000, 'draw'));
       } catch (e) {
         erros.push(`draw: ${String(e?.message || e)}`);
         break;
@@ -663,7 +663,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     for (const r of resultados) {
       if (vistos.has(r.id)) continue;
       try {
-        anotar(await comLimite(alvo.draw({ results: [r.id], displayChat: false }), 8000, 'draw forçado'));
+        anotar(await comLimite(alvo.draw({ results: [r.id], displayChat: false }), 20000, 'draw forçado'));
       } catch (e) {
         erros.push(`draw forçado ${r.name || r.id}: ${String(e?.message || e)}`);
       }
@@ -681,7 +681,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
 
     try {
       const antes = game.messages.size;
-      const visivel = await comLimite(alvo.draw({ displayChat: true }), 8000, 'draw visível');
+      const visivel = await comLimite(alvo.draw({ displayChat: true }), 20000, 'draw visível');
       await espera(300);
       const cartao = game.messages.contents
         .slice(-4)
@@ -725,7 +725,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     res.tabela = tabela;
     if (copia) {
       try {
-        await comLimite(alvo.delete(), 8000, 'remocao da copia');
+        await comLimite(alvo.delete(), 20000, 'remocao da copia');
       } catch (e) {
         erros.push(`limpeza: ${String(e?.message || e)}`);
       }
