@@ -105,7 +105,7 @@ function buildSpec() {
         citacaoAutor: 'Golem de Tharun-Kel',
         observador: 'Moldados em metal bruto e animados por descargas erráticas de energia, são estátuas vivas de bronze e prata que despertam quando o poder elemental flui pelas ruínas.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Construtos ancestrais de Tharun-Kel que obedecem a comandos antigos e atacam qualquer intruso.',
+        descricao: 'é um vestígio de civilizações monstruosas anteriores aos elfos, anões e humanos de Arton. Erguidos em bronze oxidado e prata para vigiar os corredores profundos de Tharun-Kel, esses sentinelas permanecem imóveis por séculos até que o fluxo elemental da tempestade os reanime em clarões azulados. Sem mente nem piedade, obedecem mecanicamente a ordens esquecidas — até que intrusos astutos estudem suas runas enfraquecidas ou desativem o mecanismo ancestral.',
         fonte: 'Fúlgor dos Deuses #25, p. 25'
       }),
       items: [
@@ -120,18 +120,24 @@ function buildSpec() {
           bonusDano: 4,
           tipoDano: 'impacto',
           extraDano: [{ formula: '1d6', tipo: 'eletricidade' }],
+          flavorPhrase: 'CLANG—BZZZT!',
+          flavorAction: 'O punho colossal de bronze oxidado desce como um trovão engarrafado, saltando arcos azulados no impacto.',
           description: '<p><strong>Corpo a Corpo:</strong> Pancada +10 (2d8+4 impacto, mais 1d6 eletricidade).</p>'
         }),
         buildSpecialPower({
           name: 'Núcleo Relampejante',
           img: ICONS.raio,
           execucao: 'passive',
+          flavorPhrase: 'VRZZZZZ — *recarregando!*',
+          flavorAction: 'Em vez de avariar o construto, o relâmpago percorre suas placas metálicas e solda as rachaduras do bronze.',
           description: '<p>Se o golem fosse sofrer dano de eletricidade, em vez disso ele cura PV em quantidade igual ao dano que sofreria.</p>'
         }),
         buildSpecialPower({
           name: 'Runa Motora',
           img: ICONS.ferramenta,
           execucao: 'passive',
+          flavorPhrase: 'CLIK—kzzzt… *silêncio.*',
+          flavorAction: 'Um golpe preciso na junção rúnica interrompe temporariamente a circulação energética que anima o colosso.',
           description: '<p>Um personagem pode fazer um ataque contra um ponto nervoso específico de circulação energética do golem com uma penalidade de –5, não causando dano, mas deixando-o paralisado por 1 rodada.</p>'
         })
       ]
@@ -168,7 +174,7 @@ function buildSpec() {
         citacaoAutor: "Ceret'th",
         observador: 'Surge como um redemoinho denso e ciclônico, fendido por relâmpagos azulados que traçam rostos e gritos presos em sua fúria ancestral.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Elemental ciclônico dos tempos primevos aprisionado sob as ruínas de Tharun-Kel, guardando em seu centro o coração reluzente.',
+        descricao: 'é um resquício primordial de eras em que os céus ainda guerreavam contra a terra, aprisionado — ou enraizado por razões insondáveis — no salão mais fundo de Tharun-Kel. Sem inteligência compreensível nem piedade, toda a masmorra e suas proles funcionam como extensão de seus sentidos. Em seu âmago pulsa o coração faiscante: uma gema de tempestade cristalizada cobiçada pela Igreja de Arsenal para forjar uma arma sagrada contra o Fullgor.',
         fonte: 'Fúlgor dos Deuses #25, pp. 25–26'
       }),
       items: [
@@ -185,12 +191,16 @@ function buildSpec() {
           ataques: 2,
           criticoM: 19,
           criticoX: 2,
+          flavorPhrase: 'FWWWOOOOSH—SHHHRIIK!',
+          flavorAction: 'Lâminas invisíveis de vento pressurizado giram em dois cortes ciclônicos capazes de fatiar pedra e aço.',
           description: '<p><strong>Corpo a Corpo:</strong> Lufada lacerante x2 +17 (2d6 corte, 19).</p>'
         }),
         buildSpecialPower({
           name: 'Corpo Tempestuoso',
           img: ICONS.imunidade,
           execucao: 'passive',
+          flavorPhrase: 'Vrooooom…',
+          flavorAction: 'A forma etérea e furiosa atravessa frestas e espaços ocupados, ignorando aço comum que não seja metálico ou mágico.',
           description: '<p>O Ceret’th pode atravessar qualquer fresta por onde o ar passaria, pode entrar em espaços ocupados por outras criaturas e só pode ser afetado por armas metálicas e efeitos mágicos.</p>'
         }),
         buildSpecialPower({
@@ -200,6 +210,8 @@ function buildSpec() {
           alcance: 'medium',
           cd: 20,
           resistencia: 'Reflexos reduz à metade',
+          flavorPhrase: 'KRACK—THOOM!',
+          flavorAction: 'Um arco elétrico brutal salta do olho da tempestade diretamente contra o alvo mais carregado de metal.',
           description: '<p>Uma vez por rodada, causa 2d8 pontos de dano de eletricidade em uma criatura em alcance médio (Ref CD 20; CD 22 para criaturas empunhando ou vestindo armaduras ou armas metálicas; reduz à metade).</p>',
           rolls: [{ name: 'Dano de Eletricidade', type: 'dano', parts: [['2d8', 'eletricidade', '']] }]
         }),
@@ -207,6 +219,8 @@ function buildSpec() {
           name: 'Retribuição Raivosa',
           img: ICONS.ataqueEsp,
           execucao: 'reaction',
+          flavorPhrase: 'RAAAAOOM!',
+          flavorAction: 'Ao sentir seu núcleo ameaçado, o redemoinho reage com um açoite instantâneo de ventania.',
           description: '<p>Quando o coração reluzente sofre um ataque, o Ceret’th pode fazer um ataque contra um inimigo dentro de seu alcance natural.</p>'
         }),
         buildSpecialPower({
@@ -216,6 +230,8 @@ function buildSpec() {
           alcance: 'medium',
           cd: 22,
           resistencia: 'Fortitude evita',
+          flavorPhrase: 'HWOOOOOOOOOOOSH!',
+          flavorAction: 'Uma onda ciclônica irrompe do salão, lançando guerreiros e detritos contra as paredes de pedra.',
           description: '<p>No início de cada turno, criaturas Grandes ou menores em alcance médio ficam caídas e são empurradas 1d6 x 1,5m na direção oposta (Fort CD 22 evita; voadoras sofrem –5). Uma criatura empurrada sofre 1d6 de dano de impacto para cada 1,5m arrastada.</p>',
           rolls: [{ name: 'Dano por 1,5m', type: 'dano', parts: [['1d6', 'impacto', '']] }]
         }),
@@ -223,12 +239,16 @@ function buildSpec() {
           name: 'Vendaval Vivo',
           img: ICONS.sopro,
           execucao: 'passive',
+          flavorPhrase: '*Uivo incessante ecoando nas ruínas*',
+          flavorAction: 'A mera presença de Ceret’th dobra o clima ao redor em um vendaval impossível de acalmar.',
           description: '<p>O clima em uma esfera de 90m ao redor do Ceret’th é de ventos fortes e, numa esfera de 30m, é de vendaval. Estes climas não podem ser alterados.</p>'
         }),
         buildSpecialPower({
           name: 'Coração Reluzente',
           img: ICONS.gema,
           execucao: 'move',
+          flavorPhrase: '*HUMMMM—pulsar incandescente*',
+          flavorAction: 'Entre relâmpagos ensurdecedores, a gema primordial brilha como um sol azulado no centro do turbilhão.',
           description: '<p>Uma criatura adjacente pode gastar uma ação de movimento e fazer um teste de Atletismo (CD 20) para aproximar-se de seu núcleo. Se acertar um ataque contra o coração, causa o dobro do dano.</p>'
         })
       ]
@@ -265,7 +285,7 @@ function buildSpec() {
         citacaoAutor: "Proles de Ceret'th",
         observador: 'As proles de Ceret’th podem atravessar qualquer fresta por onde o ar passaria, podem entrar em espaços ocupados por outras criaturas e só podem ser afetadas por armas metálicas e efeitos mágicos.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Fragmentos menores de tempestade viva em bando que orbitam e defendem as ruínas sob Tharun-Kel.',
+        descricao: 'são fragmentos menores nascidos da mesma fúria ciclônica de Ceret’th, vagando como uma matilha errática de redemoinhos translúcidos sobre as muralhas desabadas de Tharun-Kel. Atraídas por metal e barulho, circulam os invasores como lobos de ar e poeira, servindo simultaneamente de sentinelas e olhos distantes para a criatura primordial nas profundezas.',
         fonte: 'Fúlgor dos Deuses #25, p. 26'
       }),
       items: [
@@ -282,12 +302,16 @@ function buildSpec() {
           ataques: 2,
           criticoM: 19,
           criticoX: 2,
+          flavorPhrase: 'ZZZT—FWOOOOOSH!',
+          flavorAction: 'O bando de pequenos ciclones fecha cerco em silvos agudos, cortando o ar com detritos e vento.',
           description: '<p><strong>Corpo a Corpo:</strong> [Bando] Lufada lacerante x2 +16 (2d6 corte, 19).</p>'
         }),
         buildSpecialPower({
           name: 'Corpo Tempestuoso',
           img: ICONS.imunidade,
           execucao: 'passive',
+          flavorPhrase: '*Chiado elétrico entre pedras*',
+          flavorAction: 'Poeira e ar se desfazem e se recompõem instantaneamente através das frestas das ruínas.',
           description: '<p>Atravessam qualquer fresta por onde o ar passaria, entram em espaços ocupados por outras criaturas e só podem ser afetadas por armas metálicas e efeitos mágicos.</p>'
         }),
         buildSpecialPower({
@@ -297,6 +321,8 @@ function buildSpec() {
           alcance: 'short',
           cd: 18,
           resistencia: 'Reflexos reduz à metade',
+          flavorPhrase: 'CRACK—ZAP!',
+          flavorAction: 'Faíscas azuis saltam simultaneamente entre até dois intrusos próximos.',
           description: '<p>Uma vez por rodada, as proles causam 2d8 pontos de dano de eletricidade em até duas criaturas em alcance curto (Ref CD 18; CD 20 contra metal; reduz à metade).</p>',
           rolls: [{ name: 'Dano de Eletricidade', type: 'dano', parts: [['2d8', 'eletricidade', '']] }]
         }),
@@ -304,6 +330,8 @@ function buildSpec() {
           name: 'Núcleos Reluzentes',
           img: ICONS.gema,
           execucao: 'passive',
+          flavorPhrase: '*Zumbido agudo no olho do redemoinho*',
+          flavorAction: 'No centro de cada pequeno furacão, um ponto de luz mais denso pulsa vulnerável a um golpe certeiro.',
           description: '<p>Uma criatura pode realizar um ataque corpo a corpo com penalidade de –5 para atingir seus núcleos, causando o dobro do dano.</p>'
         })
       ]
@@ -335,7 +363,7 @@ function buildSpec() {
         citacaoAutor: 'Irina Volensk',
         observador: 'Irina Volensk, a Centelha Furiosa, é uma maga humana, ex-estudiosa das tradições arcanas de Valkaria, devota de Arsenal.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Maga rival do grupo Os Pretendentes ao Martelo. Seus feitiços de fogo e raio são pura destruição.',
+        descricao: '— a Centelha Furiosa — abandonou a cautela acadêmica das torres arcanas de Valkaria por acreditar que o conhecimento só tem valor quando transformado em arma decisiva. Devota fervorosa de Arsenal e artilharia arcana do grupo rival Os Pretendentes ao Martelo, despreza truques covardes e prefere o clarão aberto que incinera tudo à sua frente — ainda que se mostre igualmente convicta e orgulhosa sob acusação injusta.',
         fonte: 'Fúlgor dos Deuses #25, p. 26'
       }),
       items: [
@@ -344,6 +372,8 @@ function buildSpec() {
           img: ICONS.raio,
           execucao: 'free',
           custo: 4,
+          flavorPhrase: 'Rápido demais para vocês acompanharem!',
+          flavorAction: 'As runas ao redor das mãos de Irina giram em fração de segundo, antecipando o próximo feitiço.',
           description: '<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Irina muda a execução dela para livre (+4 PM).</p>'
         }),
         buildSpellItem({
@@ -356,6 +386,8 @@ function buildSpec() {
           custo: 4,
           alcance: 'self',
           duracao: 'inst',
+          flavorPhrase: 'Acha mesmo que vai me tocar com isso?!',
+          flavorAction: 'Um domo translúcido de energia escarlate explode ao redor de Irina no instante do impacto.',
           description: '<p>Quando sofre dano, Irina recebe redução de dano 30 contra este dano.</p>'
         }),
         buildSpellItem({
@@ -369,6 +401,8 @@ function buildSpec() {
           alcance: 'short',
           area: 'Cone de 6m',
           duracao: 'inst',
+          flavorPhrase: 'Virem cinzas diante do fogo de Arsenal!',
+          flavorAction: 'Um leque ensurdecedor de chamas abertas varre o chão à frente de Irina.',
           resistencia: { pericia: '', atributo: 'int', bonus: 0, txt: 'Reflexos reduz à metade' },
           rolls: [{ name: 'Dano de Fogo', type: 'dano', parts: [['4d6', 'fogo', '']] }],
           description: '<p>Criaturas num cone de 6m sofrem 4d6 pontos de dano de fogo (Reflexos reduz à metade).</p>'
@@ -384,6 +418,8 @@ function buildSpec() {
           alcance: 'self',
           area: 'Esfera de 6m',
           duracao: 'inst',
+          flavorPhrase: 'KRACK—Afastem-se ou fritem!',
+          flavorAction: 'Irina crava as mãos carregadas no ar, liberando uma tempestade elétrica em círculo ao seu redor.',
           resistencia: { pericia: '', atributo: 'int', bonus: 0, txt: 'Fortitude reduz à metade' },
           rolls: [{ name: 'Dano de Eletricidade', type: 'dano', parts: [['4d8+4', 'eletricidade', '']] }],
           description: '<p>Irina dispara raios que atingem todas as criaturas em uma esfera de 6m ao seu redor, causando 4d8+4 pontos de dano de eletricidade (Fortitude reduz à metade).</p>'
@@ -419,7 +455,7 @@ function buildSpec() {
         citacaoAutor: 'Kaellarem',
         observador: 'Kaellarem, o Falcão de Lamnor, é um arqueiro élfico lendário. Abateu dragões menores nas montanhas de Lamnor. Empunha um arco feito de ossos e tendões monstruosos.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Atirador de elite dos Pretendentes ao Martelo, vê em Arsenal a chance de restaurar o orgulho élfico.',
+        descricao: '— o Falcão de Lamnor — carrega nos olhos a dor e o orgulho ferido da saudosa Lenórienn. Caçador lendário que abateu dragões menores nas montanhas de Lamnor, vê na fé severa de Arsenal a última chance de reerguer a honra élfica através da força e da superação. Frio e observador durante a caçada, só perde a calma quando alguém insulta sua terra ou questiona sua honra como atirador.',
         fonte: 'Fúlgor dos Deuses #25, pp. 26–27'
       }),
       items: [
@@ -436,18 +472,24 @@ function buildSpec() {
           tipoDano: 'perfuracao',
           criticoM: 20,
           criticoX: 3,
+          flavorPhrase: 'Respira… solta. *TWANG!*',
+          flavorAction: 'A flecha de aljava comum corta o vendaval em trajetória impecável, mirando direto no ponto vital.',
           description: '<p><strong>À Distância:</strong> Arco longo pungente +12 (1d8+9, x3, alcance médio).</p>'
         }),
         buildSpecialPower({
           name: 'Disparo Preciso',
           img: ICONS.ataqueExt,
           execucao: 'passive',
+          flavorPhrase: 'Não importa quem está na frente — eu só enxergo o alvo.',
+          flavorAction: 'Kaellarem acompanha a dança do combate corpo a corpo com paciência cirúrgica, disparando sem hesitar.',
           description: '<p>Kaellarem pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque.</p>'
         }),
         buildSpecialPower({
           name: 'Evasão',
           img: ICONS.esquiva,
           execucao: 'passive',
+          flavorPhrase: 'Lento demais para um filho de Lamnor.',
+          flavorAction: 'Com um giro felino entre pedras e fumaça, o elfo sai completamente ileso da área de impacto.',
           description: '<p>Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Kaellarem não sofre dano algum se passar.</p>'
         }),
         buildSpecialPower({
@@ -456,6 +498,8 @@ function buildSpec() {
           execucao: 'move',
           alcance: 'short',
           duracao: 'scene',
+          flavorPhrase: 'Achei a sua brecha. Não sai vivo daqui.',
+          flavorAction: 'Os olhos élficos semicerram, analisando cada falha na guarda do oponente antes de puxar a próxima flecha.',
           description: '<p>Kaellarem analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +1d8 em rolagens de dano contra essa criatura.</p>',
           rolls: [{ name: 'Dano Extra', type: 'dano', parts: [['1d8', 'perfuracao', '']] }],
           effects: [buildActiveEffect({
@@ -499,7 +543,7 @@ function buildSpec() {
         citacaoAutor: 'Thorgan Punho de Bronze',
         observador: 'Thorgan Punho de Bronze é um ex-gladiador anão, campeão das arenas, orgulhoso e violento.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Linha de frente dos Pretendentes ao Martelo, luta com espada curta cruel e escudo pesado com o símbolo de Arsenal.',
+        descricao: 'forjou sua lenda no sangue e na areia das arenas antes de jurar lealdade ao Deus da Guerra. Orgulhoso, barulhento e implacável na linha de frente dos Pretendentes ao Martelo, trata cada embate como a grande final de um torneio — batendo a espada no escudo como tambor de guerra para provocar o inimigo e manter os companheiros atrás de sua muralha de bronze.',
         fonte: 'Fúlgor dos Deuses #25, pp. 26–27'
       }),
       items: [
@@ -515,6 +559,8 @@ function buildSpec() {
           tipoDano: 'perfuracao',
           criticoM: 19,
           criticoX: 2,
+          flavorPhrase: 'Prova o aço do campeão, nanico!',
+          flavorAction: 'Thorgan investe por trás do escudo, estocando curto e cruel no vão da armadura rival.',
           description: '<p><strong>Corpo a Corpo:</strong> Espada curta cruel +10 (1d6+5, 19).</p>'
         }),
         buildWeaponAttack({
@@ -527,18 +573,24 @@ function buildSpec() {
           dano: '1d8',
           bonusDano: 4,
           tipoDano: 'impacto',
+          flavorPhrase: 'BONG! Quem disse que escudo não mata?!',
+          flavorAction: 'O anão gira todo o peso do corpo, arremessando a borda espinhosa do escudo contra o rosto do adversário.',
           description: '<p><strong>Corpo a Corpo:</strong> Escudo pesado espinhoso +10 (1d8+4, impacto).</p>'
         }),
         buildSpecialPower({
           name: 'Durão',
           img: ICONS.durao,
           execucao: 'reaction',
+          flavorPhrase: 'Só isso?! Já levei pior na arena!',
+          flavorAction: 'Trincando os dentes, Thorgan absorve o golpe brutal sem dar um único passo para trás.',
           description: '<p>Uma vez por rodada, quando sofre dano, Thorgan reduz esse dano à metade.</p>'
         }),
         buildSpecialPower({
           name: 'Pancada Estonteante',
           img: ICONS.derrubar,
           execucao: 'free',
+          flavorPhrase: 'Toma isso e tenta ficar de pé!',
+          flavorAction: 'O impacto do escudo deixa o inimigo atordoado e de guarda aberta por um instante decisivo.',
           description: '<p>Uma criatura atingida pelo ataque de escudo pesado de Thorgan fica desprevenida por 1 rodada.</p>'
         }),
         npcEquip('Meia Armadura Reforçada', 'pesada', { def: 8, pen: -5, maxAtr: 1, esp: 3, preco: 900, img: ICONS.meiaArmadura, desc: '<p>Armadura pesada reforçada (+8 Defesa, –5 penalidade).</p>' }),
@@ -573,7 +625,7 @@ function buildSpec() {
         citacaoAutor: 'Selisse, a Voz de Ferro',
         observador: 'Selisse, a Voz de Ferro, é uma clériga golem forjada para o combate, entoa preces que soam como guerra.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Líder dos Pretendentes ao Martelo. Vê misericórdia como fraqueza e disciplina como virtude suprema.',
+        descricao: 'é uma clériga golem forjada especificamente para a guerra e líder inquestionável d’Os Pretendentes ao Martelo. Guiada por augúrios e vidências do próprio Arsenal, entoa preces com voz metálica que soam como marchas de batalha. Enxerga misericórdia como fraqueza e disciplina como a mais alta das virtudes — mas ainda assim é fiel ao código honesto de força e combate aberto que o Deus da Guerra exige.',
         fonte: 'Fúlgor dos Deuses #25, pp. 26–27'
       }),
       items: [
@@ -589,6 +641,8 @@ function buildSpec() {
           tipoDano: 'impacto',
           criticoM: 20,
           criticoX: 3,
+          flavorPhrase: 'Que a sentença de ferro seja cumprida!',
+          flavorAction: 'A pesada maça de guerra desce num arco impecável, ressoando como um sino de batalha ao atingir.',
           description: '<p><strong>Corpo a Corpo:</strong> Maça aumentada maciça +10 (1d10+3, x3, impacto).</p>'
         }),
         buildSpecialPower({
@@ -596,6 +650,8 @@ function buildSpec() {
           img: ICONS.cura,
           execucao: 'free',
           custo: 2,
+          flavorPhrase: 'Arsenal não espera quem reza ajoelhado!',
+          flavorAction: 'Selisse recita o verso litúrgico sem interromper o avanço de seu escudo.',
           description: '<p>Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesma, Selisse pode lançá-la como uma ação de movimento (+2 PM).</p>'
         }),
         buildSpellItem({
@@ -608,6 +664,8 @@ function buildSpec() {
           custo: 5,
           alcance: 'short',
           duracao: 'inst',
+          flavorPhrase: 'Levante-se! A guerra ainda não terminou!',
+          flavorAction: 'Uma luz púrpura e quente envolve o aliado, fechando feridas em estalos metálicos de energia divina.',
           rolls: [{ name: 'Cura', type: 'cura', parts: [['4d8+4', 'curapv', '']] }],
           description: '<p>Uma criatura em alcance curto cura 4d8+4 PV.</p>'
         }),
@@ -621,6 +679,8 @@ function buildSpec() {
           custo: 3,
           alcance: 'short',
           duracao: 'scene',
+          flavorPhrase: 'Pelo Martelo dos Trovões — ergam suas armas!',
+          flavorAction: 'O timbre metálico da clériga reverbera pelo salão, endurecendo a vontade e a mira de seus aliados.',
           description: '<p>Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.</p>',
           effects: [buildActiveEffect({
             name: 'Bênção (+2 ataque / +2 dano)',
@@ -644,6 +704,8 @@ function buildSpec() {
           custo: 3,
           alcance: 'short',
           duracao: 'round',
+          flavorPhrase: 'Não cairá sob meu olhar!',
+          flavorAction: 'Um selo reluzente de guerra se materializa no ar, desviando parte da força do ataque.',
           description: '<p>Quando uma criatura em alcance curto sofre um ataque, ela recebe +3 na Defesa por 1 turno.</p>',
           effects: [buildActiveEffect({
             name: 'Escudo da Fé (+3 Defesa)',
@@ -664,6 +726,8 @@ function buildSpec() {
           custo: 5,
           alcance: 'medium',
           duracao: 'inst',
+          flavorPhrase: 'Sintam o punho do Deus da Guerra! *BOOOOM!*',
+          flavorAction: 'Um punho invisível de pura força divina estoura no ar, arremessando o oponente para trás.',
           resistencia: { pericia: '', atributo: 'sab', bonus: 0, txt: 'Fortitude reduz à metade e evita o empurrão' },
           rolls: [{ name: 'Dano de Impacto', type: 'dano', parts: [['5d6+3', 'impacto', '']] }],
           description: '<p>Uma criatura em alcance médio sofre 5d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz à metade e evita o empurrão).</p>'
@@ -1082,7 +1146,8 @@ function buildSpec() {
     tables,
     journals,
     macros,
-    requireFullJournalLinks: true
+    requireFullJournalLinks: true,
+    requireImmersiveFlavor: true
   };
 }
 

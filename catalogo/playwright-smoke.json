@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-22T01:11:05.830Z",
+  "executado_em": "2026-12-22T03:29:12.870Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "2.10.0",
+    "versionBefore": "3.0.0",
     "confirmedDialog": false,
-    "versionAfter": "3.0.0",
+    "versionAfter": "3.0.1",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,7 +31,7 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "active": true
     },
     "packsCount": 73,
@@ -624,7 +624,7 @@
     "packFoldersCount": 285
   },
   "local_manifest": {
-    "version": "3.0.0",
+    "version": "3.0.1",
     "packsCount": 73
   },
   "pack_sync_match": true,
