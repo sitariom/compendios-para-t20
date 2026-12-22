@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.0.1 - 2026-12-21
+
+- **Correção de ND fracionário (`ND 1/2`, `ND 1/4`)**:
+  - Adicionados `normalizeNd()` e `parseNdNumeric()` em `scripts/create-entry.js` (e usados em `buildNpcActor()` e `buildHazardActor()`) para garantir que todo ND menor que 1 seja armazenado como fração (`1/2`, `1/4`, `1/6`, `1/8`, etc.), nunca como decimal (`0.5`, `0.25`).
+  - Adicionado invariante em `scripts/lib/v3-pack-writer.js` rejeitando qualquer ND decimal `< 1` (`/^0[.,]\d+$/`).
+  - Atualizados os 6 atores de `PUB-VOZ-DAS-MARES` (`Capanga de Deenar`, `Seguidor de Nerites`, `Kobold Patrulheiro`, `Lacedon Lacerado` → `1/2`; `Gali-gali`, `Minotauro Agiota` → `1/4`).
+  - Adicionada suíte `scripts/test-normalize-nd.js`.
+
 ## v3.0.0 - 2026-12-21
 
 - **Reset limpo da base processada + nova arquitetura declarativa `v3.0.0` + 2 pilotos verificados (`PUB-VOZ-DAS-MARES` e `RT20-025`)**:

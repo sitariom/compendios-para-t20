@@ -145,6 +145,8 @@ function validateSpec(spec) {
     try { assertLocalModuleAsset(doc.prototypeToken?.texture?.src, ctx); } catch (e) { errors.push(e.message); }
     try { assertIconOk(doc.img, ctx); } catch (e) { errors.push(e.message); }
     check(/^[a-zA-Z0-9]{16}$/.test(doc._id || ''), `[${ctx}] _id inválido: ${doc._id}`);
+    const ndVal = String(doc.system?.attributes?.nd ?? '').trim();
+    check(!/^0[.,]\d+$/.test(ndVal), `[${ctx}] ND menor que 1 deve usar fração (ex.: "1/2", "1/4"), recebido: "${ndVal}"`);
 
     if (doc.type === 'npc') {
       const bio = doc.system?.detalhes?.biography?.value || '';
@@ -193,6 +195,8 @@ function validateSpec(spec) {
     const ctx = `${spec.id}/Item:${doc.name}`;
     try { assertIconOk(doc.img, ctx); } catch (e) { errors.push(e.message); }
     check(/^[a-zA-Z0-9]{16}$/.test(doc._id || ''), `[${ctx}] _id inválido: ${doc._id}`);
+    const ndVal = String(doc.system?.attributes?.nd ?? '').trim();
+    check(!/^0[.,]\d+$/.test(ndVal), `[${ctx}] ND menor que 1 deve usar fração (ex.: "1/2", "1/4"), recebido: "${ndVal}"`);
     check(Array.isArray(doc.effects) && doc.effects.every((x) => typeof x === 'string'), `[${ctx}] item.effects deve conter apenas IDs string`);
     if (effs.length > 0) {
       check(effs.every((ef) => ef.type === 'base' && /^[a-zA-Z0-9]{16}$/.test(ef._id)), `[${ctx}] ActiveEffect fora do BaseEffect DataModel`);

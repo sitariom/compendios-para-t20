@@ -1,0 +1,186 @@
+{
+  "pageErrors": [],
+  "actors": 9,
+  "actorsOk": 9,
+  "embeddedItems": 45,
+  "embeddedOk": 45,
+  "effectsTested": 10,
+  "effectsDeltaOk": 10,
+  "effectDetails": [
+    {
+      "scope": "actor",
+      "actor": "Kaellarem",
+      "item": "Marca da Presa",
+      "effect": "Marca da Presa (+1d8 dano)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.dano.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.dano.geral": [
+          "1d8",
+          "1d8"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Arco Longo Pungente",
+      "effect": "Melhoria: Pungente (+2 ataque)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.ataque.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.ataque.geral": [
+          "2",
+          "2"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Espada Curta Cruel",
+      "effect": "Melhoria: Cruel (+1 dano)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.dano.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.dano.geral": [
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Cota de Malha Reforçada",
+      "effect": "Armadura: Cota de Malha Reforçada (+7 Def / -3 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 14,
+        "system.pericias.acro.outros": -6,
+        "system.pericias.furt.outros": -6,
+        "system.pericias.ladi.outros": -6
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Cetro Elemental (Fogo)",
+      "effect": "Cetro Elemental (Fogo)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.dano.mag": []
+      },
+      "snapAfter": {
+        "system.modificadores.dano.mag": [
+          "1d6",
+          "1d6"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Couro Batido Reforçado",
+      "effect": "Armadura: Couro Batido Reforçado (+4 Def / -2 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 8,
+        "system.pericias.acro.outros": -4,
+        "system.pericias.furt.outros": -4,
+        "system.pericias.ladi.outros": -4
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Escudo Pesado Espinhoso",
+      "effect": "Escudo Pesado (+2 Def / -2 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 4,
+        "system.pericias.acro.outros": -4,
+        "system.pericias.furt.outros": -4,
+        "system.pericias.ladi.outros": -4
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Escudo Leve",
+      "effect": "Escudo Leve (+1 Def / -1 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 2,
+        "system.pericias.acro.outros": -2,
+        "system.pericias.furt.outros": -2,
+        "system.pericias.ladi.outros": -2
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Meia Armadura Reforçada",
+      "effect": "Armadura: Meia Armadura Reforçada (+8 Def / -5 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 16,
+        "system.pericias.acro.outros": -10,
+        "system.pericias.furt.outros": -10,
+        "system.pericias.ladi.outros": -10
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Marca de Arsenal (Aprimorada)",
+      "effect": "Marca de Arsenal Aprimorada (+5)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.ataque.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.ataque.geral": [
+          "5",
+          "5"
+        ]
+      }
+    }
+  ],
+  "items": 16,
+  "itemsOk": 16,
+  "tablesOk": 1,
+  "tables": 1,
+  "journalsOk": 1,
+  "journals": 1,
+  "macrosOk": 1,
+  "macros": 1,
+  "errors": []
+}

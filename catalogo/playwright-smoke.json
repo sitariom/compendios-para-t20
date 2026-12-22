@@ -1,0 +1,669 @@
+{
+  "modo": "SMOKE",
+  "executado_em": "2026-12-22T01:11:05.830Z",
+  "url": "https://lipesrpg.com.br",
+  "module_update": {
+    "triggered": true,
+    "mode": "updatePackage",
+    "moduleId": "compendios-para-t20",
+    "versionBefore": "2.10.0",
+    "confirmedDialog": false,
+    "versionAfter": "3.0.0",
+    "notifications": [
+      {
+        "msg": "SETUP.InstallSuccess",
+        "type": "info"
+      }
+    ],
+    "notifText": "Module compendios-para-t20 was installed successfully"
+  },
+  "runtime": {
+    "foundryVersion": "13.351",
+    "world": {
+      "id": "teste-compendios-para-t20",
+      "title": "teste-compendios-para-t20"
+    },
+    "system": {
+      "id": "tormenta20",
+      "title": "Tormenta20",
+      "version": "1.5.015"
+    },
+    "module": {
+      "id": "compendios-para-t20",
+      "title": "Compêndios para T20",
+      "version": "3.0.0",
+      "active": true
+    },
+    "packsCount": 73,
+    "packs": [
+      {
+        "collection": "compendios-para-t20.Ameacas_T20",
+        "name": "Ameacas_T20",
+        "label": "Ameaças T20",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 0
+      },
+      {
+        "collection": "compendios-para-t20.Diarios_T20",
+        "name": "Diarios_T20",
+        "label": "Diários T20",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.Itens_T20",
+        "name": "Itens_T20",
+        "label": "Itens T20",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 0
+      },
+      {
+        "collection": "compendios-para-t20.Macros_T20",
+        "name": "Macros_T20",
+        "label": "Macros T20",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 27
+      },
+      {
+        "collection": "compendios-para-t20.Playlist_T20",
+        "name": "Playlist_T20",
+        "label": "Playlist T20",
+        "type": "Playlist",
+        "locked": true,
+        "indexSize": 913
+      },
+      {
+        "collection": "compendios-para-t20.Tabelas_T20",
+        "name": "Tabelas_T20",
+        "label": "Tabelas T20",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 90
+      },
+      {
+        "collection": "compendios-para-t20.legado-a-libertacao-de-valkaria-ameacas",
+        "name": "legado-a-libertacao-de-valkaria-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — A Libertação de Valkária)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 88
+      },
+      {
+        "collection": "compendios-para-t20.legado-adaptado-para-t20-ameacas",
+        "name": "legado-adaptado-para-t20-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Adaptado para T20)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.legado-ameacas-de-arton-ameacas",
+        "name": "legado-ameacas-de-arton-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Ameaças de Arton)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 485
+      },
+      {
+        "collection": "compendios-para-t20.legado-animais-itens",
+        "name": "legado-animais-itens",
+        "label": "Itens & Poderes (Legado Manual — Animais)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.legado-armadilhas-itens",
+        "name": "legado-armadilhas-itens",
+        "label": "Itens & Poderes (Legado Manual — Armadilhas)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.legado-armas-itens",
+        "name": "legado-armas-itens",
+        "label": "Itens & Poderes (Legado Manual — Armas)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 141
+      },
+      {
+        "collection": "compendios-para-t20.legado-artefatos-itens",
+        "name": "legado-artefatos-itens",
+        "label": "Itens & Poderes (Legado Manual — Artefatos)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.legado-bestiario-de-ghanor-ameacas",
+        "name": "legado-bestiario-de-ghanor-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Bestiário de Ghanor)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 61
+      },
+      {
+        "collection": "compendios-para-t20.legado-bestiario-do-folclore-brasileiro-ameacas",
+        "name": "legado-bestiario-do-folclore-brasileiro-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Bestiário do Folclore Brasileiro)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 68
+      },
+      {
+        "collection": "compendios-para-t20.legado-classe-itens",
+        "name": "legado-classe-itens",
+        "label": "Itens & Poderes (Legado Manual — Classe)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.legado-comodo-itens",
+        "name": "legado-comodo-itens",
+        "label": "Itens & Poderes (Legado Manual — Comodo)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 72
+      },
+      {
+        "collection": "compendios-para-t20.legado-complicacoes-idade-itens",
+        "name": "legado-complicacoes-idade-itens",
+        "label": "Itens & Poderes (Legado Manual — Complicações idade)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.legado-complicacoes-itens",
+        "name": "legado-complicacoes-itens",
+        "label": "Itens & Poderes (Legado Manual — Complicações)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.legado-consumivel-itens",
+        "name": "legado-consumivel-itens",
+        "label": "Itens & Poderes (Legado Manual — Consumível)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 173
+      },
+      {
+        "collection": "compendios-para-t20.legado-coracao-de-rubi-ameacas",
+        "name": "legado-coracao-de-rubi-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Coração de Rubi)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 65
+      },
+      {
+        "collection": "compendios-para-t20.legado-deuses-de-arton-ameacas",
+        "name": "legado-deuses-de-arton-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Deuses de Arton)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 79
+      },
+      {
+        "collection": "compendios-para-t20.legado-doencas-itens",
+        "name": "legado-doencas-itens",
+        "label": "Itens & Poderes (Legado Manual — Doenças)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 12
+      },
+      {
+        "collection": "compendios-para-t20.legado-dragao-brasil-ameacas",
+        "name": "legado-dragao-brasil-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Dragão Brasil)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 562
+      },
+      {
+        "collection": "compendios-para-t20.legado-duelo-de-dragoes-ameacas",
+        "name": "legado-duelo-de-dragoes-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Duelo de Dragões)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 12
+      },
+      {
+        "collection": "compendios-para-t20.legado-equipamento-de-aventura-itens",
+        "name": "legado-equipamento-de-aventura-itens",
+        "label": "Itens & Poderes (Legado Manual — Equipamento de Aventura)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.legado-equipamentos-itens",
+        "name": "legado-equipamentos-itens",
+        "label": "Itens & Poderes (Legado Manual — Equipamentos)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 197
+      },
+      {
+        "collection": "compendios-para-t20.legado-esoterico-itens",
+        "name": "legado-esoterico-itens",
+        "label": "Itens & Poderes (Legado Manual — Esotérico)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.legado-familiares-itens",
+        "name": "legado-familiares-itens",
+        "label": "Itens & Poderes (Legado Manual — Familiares)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 11
+      },
+      {
+        "collection": "compendios-para-t20.legado-fenomenos-rubros-itens",
+        "name": "legado-fenomenos-rubros-itens",
+        "label": "Itens & Poderes (Legado Manual — Fenômenos Rubros)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.legado-fim-dos-tempos-arco-1-ameacas",
+        "name": "legado-fim-dos-tempos-arco-1-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Fim dos Tempos Arco 1)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 29
+      },
+      {
+        "collection": "compendios-para-t20.legado-fim-dos-tempos-arco-2-ameacas",
+        "name": "legado-fim-dos-tempos-arco-2-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Fim dos Tempos Arco 2)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 56
+      },
+      {
+        "collection": "compendios-para-t20.legado-fundamentalistas-itens",
+        "name": "legado-fundamentalistas-itens",
+        "label": "Itens & Poderes (Legado Manual — Fundamentalistas)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.legado-guerra-artoniana-ameacas",
+        "name": "legado-guerra-artoniana-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Guerra Artoniana)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 117
+      },
+      {
+        "collection": "compendios-para-t20.legado-guia-de-npcs-ameacas",
+        "name": "legado-guia-de-npcs-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Guia de NPCS)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 99
+      },
+      {
+        "collection": "compendios-para-t20.legado-indumentarias-itens",
+        "name": "legado-indumentarias-itens",
+        "label": "Itens & Poderes (Legado Manual — Indumentárias)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.legado-itens-ghanor-itens",
+        "name": "legado-itens-ghanor-itens",
+        "label": "Itens & Poderes (Legado Manual — Itens Ghanor)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.legado-itens-magicos-itens",
+        "name": "legado-itens-magicos-itens",
+        "label": "Itens & Poderes (Legado Manual — Itens  Mágicos)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 10
+      },
+      {
+        "collection": "compendios-para-t20.legado-itens-superiores-itens",
+        "name": "legado-itens-superiores-itens",
+        "label": "Itens & Poderes (Legado Manual — Itens Superiores)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.legado-livro-base-ameacas",
+        "name": "legado-livro-base-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Livro Base)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.legado-magias-itens",
+        "name": "legado-magias-itens",
+        "label": "Itens & Poderes (Legado Manual — Magias)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 38
+      },
+      {
+        "collection": "compendios-para-t20.legado-maldicoes-itens",
+        "name": "legado-maldicoes-itens",
+        "label": "Itens & Poderes (Legado Manual — Maldições)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.legado-materiais-especiais-itens",
+        "name": "legado-materiais-especiais-itens",
+        "label": "Itens & Poderes (Legado Manual — Materiais Especiais)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.legado-meus-personagens-ameacas",
+        "name": "legado-meus-personagens-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Meus Personagens)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 43
+      },
+      {
+        "collection": "compendios-para-t20.legado-mobilia-itens",
+        "name": "legado-mobilia-itens",
+        "label": "Itens & Poderes (Legado Manual — Mobilia)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 12
+      },
+      {
+        "collection": "compendios-para-t20.legado-npcs-de-outras-racas-itens",
+        "name": "legado-npcs-de-outras-racas-itens",
+        "label": "Itens & Poderes (Legado Manual — NPCs de Outras Raças)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 13
+      },
+      {
+        "collection": "compendios-para-t20.legado-o-livro-das-buscas-ghanor-ameacas",
+        "name": "legado-o-livro-das-buscas-ghanor-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — O Livro das Buscas Ghanor)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 50
+      },
+      {
+        "collection": "compendios-para-t20.legado-parceiros-itens",
+        "name": "legado-parceiros-itens",
+        "label": "Itens & Poderes (Legado Manual — Parceiros)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 136
+      },
+      {
+        "collection": "compendios-para-t20.legado-perigos-complexos-itens",
+        "name": "legado-perigos-complexos-itens",
+        "label": "Itens & Poderes (Legado Manual — Perigos complexos)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.legado-poderes-ameacas-itens",
+        "name": "legado-poderes-ameacas-itens",
+        "label": "Itens & Poderes (Legado Manual — Poderes ameaças)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 86
+      },
+      {
+        "collection": "compendios-para-t20.legado-poderes-idade-itens",
+        "name": "legado-poderes-idade-itens",
+        "label": "Itens & Poderes (Legado Manual — Poderes idade)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.legado-poderes-itens",
+        "name": "legado-poderes-itens",
+        "label": "Itens & Poderes (Legado Manual — Poderes)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1461
+      },
+      {
+        "collection": "compendios-para-t20.legado-racas-itens",
+        "name": "legado-racas-itens",
+        "label": "Itens & Poderes (Legado Manual — Raças)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 33
+      },
+      {
+        "collection": "compendios-para-t20.legado-so-aventuras-t20-ameacas",
+        "name": "legado-so-aventuras-t20-ameacas",
+        "label": "Ameaças & Perigos (Legado Manual — Só Aventuras T20)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 80
+      },
+      {
+        "collection": "compendios-para-t20.legado-tesouro-itens",
+        "name": "legado-tesouro-itens",
+        "label": "Itens & Poderes (Legado Manual — Tesouro)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 126
+      },
+      {
+        "collection": "compendios-para-t20.legado-truques-mercenarios-itens",
+        "name": "legado-truques-mercenarios-itens",
+        "label": "Itens & Poderes (Legado Manual — Truques Mercenários)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-ameacas",
+        "name": "pub-voz-mares-ameacas",
+        "label": "Ameaças (A Voz das Marés)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-armas",
+        "name": "pub-voz-mares-armas",
+        "label": "Armas (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-consumiveis",
+        "name": "pub-voz-mares-consumiveis",
+        "label": "Consumíveis (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-diarios",
+        "name": "pub-voz-mares-diarios",
+        "label": "Diários (A Voz das Marés)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-equipamentos",
+        "name": "pub-voz-mares-equipamentos",
+        "label": "Equipamentos (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-macros",
+        "name": "pub-voz-mares-macros",
+        "label": "Macros (A Voz das Marés)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-tabelas",
+        "name": "pub-voz-mares-tabelas",
+        "label": "Tabelas (A Voz das Marés)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.pub-voz-mares-tesouros",
+        "name": "pub-voz-mares-tesouros",
+        "label": "Tesouros (A Voz das Marés)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-ameacas",
+        "name": "rt20-025-ameacas",
+        "label": "Ameaças (RT20-025)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 9
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-armas",
+        "name": "rt20-025-armas",
+        "label": "Armas (RT20-025)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 3
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-consumiveis",
+        "name": "rt20-025-consumiveis",
+        "label": "Consumíveis (RT20-025)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-diarios",
+        "name": "rt20-025-diarios",
+        "label": "Diários (RT20-025)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-equipamentos",
+        "name": "rt20-025-equipamentos",
+        "label": "Equipamentos (RT20-025)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-macros",
+        "name": "rt20-025-macros",
+        "label": "Macros (RT20-025)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-poderes",
+        "name": "rt20-025-poderes",
+        "label": "Poderes (RT20-025)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-tabelas",
+        "name": "rt20-025-tabelas",
+        "label": "Tabelas (RT20-025)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.rt20-025-tesouros",
+        "name": "rt20-025-tesouros",
+        "label": "Tesouros (RT20-025)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      }
+    ],
+    "packFoldersCount": 285
+  },
+  "local_manifest": {
+    "version": "3.0.0",
+    "packsCount": 73
+  },
+  "pack_sync_match": true,
+  "sample_doc_check": {
+    "ok": true,
+    "collection": "compendios-para-t20.legado-a-libertacao-de-valkaria-ameacas",
+    "id": "0dat0h0eYlENJEeT",
+    "name": "Katharmeks",
+    "type": "npc",
+    "rendered": true,
+    "brokenImgs": []
+  },
+  "pregame_errors": [
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "http",
+      "status": 404,
+      "url": "https://lipesrpg.com.br/designer-(56).webp"
+    },
+    {
+      "type": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 ()",
+      "location": "https://lipesrpg.com.br/designer-(56).webp"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "network_errors": [],
+  "ui_errors": [],
+  "avisos_acesso": [],
+  "screenshot": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\compendios-para-t20\\catalogo\\playwright-smoke.png",
+  "status": "APROVADO"
+}

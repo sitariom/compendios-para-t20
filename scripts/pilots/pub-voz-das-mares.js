@@ -189,7 +189,7 @@ function buildSpec() {
     // 2. Capanga de Deenar (ND 1/2)
     buildNpcActor({
       name: 'Capanga de Deenar',
-      nd: '0.5',
+      nd: '1/2',
       papel: 'lacaio',
       tipoMonstro: 'hum',
       raca: 'Elfo-do-mar',
@@ -263,7 +263,7 @@ function buildSpec() {
     // 3. Seguidor de Nerites (ND 1/2)
     buildNpcActor({
       name: 'Seguidor de Nerites',
-      nd: '0.5',
+      nd: '1/2',
       papel: 'lacaio',
       tipoMonstro: 'hum',
       raca: 'Elfo-do-mar',
@@ -389,7 +389,7 @@ function buildSpec() {
     // 5. Gali-gali (ND 1/4, Minúsculo)
     buildNpcActor({
       name: 'Gali-gali',
-      nd: '0.25',
+      nd: '1/4',
       papel: 'lacaio',
       tipoMonstro: 'ani',
       tamanho: 'min',
@@ -429,7 +429,7 @@ function buildSpec() {
     // 6. Kobold Patrulheiro (ND 1/2, Pequeno)
     buildNpcActor({
       name: 'Kobold Patrulheiro',
-      nd: '0.5',
+      nd: '1/2',
       papel: 'lacaio',
       tipoMonstro: 'hum',
       raca: 'Kobold',
@@ -499,7 +499,7 @@ function buildSpec() {
     // 7. Lacedon Lacerado (ND 1/2, Morto-vivo)
     buildNpcActor({
       name: 'Lacedon Lacerado',
-      nd: '0.5',
+      nd: '1/2',
       papel: 'padrao',
       tipoMonstro: 'mor',
       tamanho: 'med',
@@ -566,7 +566,7 @@ function buildSpec() {
     // 8. Minotauro Agiota (ND 1/4)
     buildNpcActor({
       name: 'Minotauro Agiota',
-      nd: '0.25',
+      nd: '1/4',
       papel: 'lacaio',
       tipoMonstro: 'hum',
       raca: 'Minotauro',

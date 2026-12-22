@@ -1,0 +1,312 @@
+{
+  "pageErrors": [],
+  "actors": 9,
+  "actorsOk": 9,
+  "embeddedItems": 32,
+  "embeddedOk": 32,
+  "effectsTested": 18,
+  "effectsDeltaOk": 18,
+  "effectDetails": [
+    {
+      "scope": "actor",
+      "actor": "Nerites",
+      "item": "Cria das Águas",
+      "effect": "Cria das Águas (Dentro d’água)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.sobr.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 4,
+        "system.pericias.furt.outros": 4,
+        "system.pericias.sobr.outros": 4
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Nerites",
+      "item": "Dependência de Água",
+      "effect": "Dependência de Água (Fatigado)",
+      "changed": true,
+      "snapBefore": {
+        "system.atributos.for.bonus": 0,
+        "system.atributos.des.bonus": 0
+      },
+      "snapAfter": {
+        "system.atributos.for.bonus": -2,
+        "system.atributos.des.bonus": -2
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Seguidor de Nerites",
+      "item": "Cria das Águas",
+      "effect": "Cria das Águas (Dentro d’água)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.sobr.outros": 3
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 4,
+        "system.pericias.furt.outros": 4,
+        "system.pericias.sobr.outros": 7
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Seguidor de Nerites",
+      "item": "Dependência de Água",
+      "effect": "Dependência de Água (Fatigado)",
+      "changed": true,
+      "snapBefore": {
+        "system.atributos.for.bonus": 0,
+        "system.atributos.des.bonus": 0
+      },
+      "snapAfter": {
+        "system.atributos.for.bonus": -2,
+        "system.atributos.des.bonus": -2
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Capanga de Deenar",
+      "item": "Cria das Águas",
+      "effect": "Cria das Águas (Dentro d’água)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.furt.outros": 2,
+        "system.pericias.sobr.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 4,
+        "system.pericias.furt.outros": 6,
+        "system.pericias.sobr.outros": 4
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Capanga de Deenar",
+      "item": "Valentão Marinho",
+      "effect": "Valentão Marinho (vs sem natação)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.ataque.geral": [],
+        "system.modificadores.dano.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.ataque.geral": [
+          "2",
+          "2"
+        ],
+        "system.modificadores.dano.geral": [
+          "2",
+          "2"
+        ]
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Capanga de Deenar",
+      "item": "Dependência de Água",
+      "effect": "Dependência de Água (Fatigado)",
+      "changed": true,
+      "snapBefore": {
+        "system.atributos.for.bonus": 0,
+        "system.atributos.des.bonus": 0
+      },
+      "snapAfter": {
+        "system.atributos.for.bonus": -2,
+        "system.atributos.des.bonus": -2
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Canceronte Filhote",
+      "item": "Quebrar Tudo!",
+      "effect": "Quebrar Tudo! (vs Objetos)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.ataque.cac": []
+      },
+      "snapAfter": {
+        "system.modificadores.ataque.cac": [
+          "2",
+          "2"
+        ]
+      }
+    },
+    {
+      "scope": "actor",
+      "actor": "Minotauro Agiota",
+      "item": "Valentão",
+      "effect": "Valentão (vs alvo vulnerável)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.ataque.geral": [],
+        "system.modificadores.dano.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.ataque.geral": [
+          "2",
+          "2"
+        ],
+        "system.modificadores.dano.geral": [
+          "2",
+          "2"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Espada Longa Certeira",
+      "effect": "Melhoria: Certeira",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.ataque.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.ataque.geral": [
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Lança Certeira",
+      "effect": "Melhoria: Certeira",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.ataque.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.ataque.geral": [
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Dado de Nimb (Seis Faces)",
+      "effect": "Bênção de Nimb (+2 em 1 teste)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.pericias.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.pericias.geral": [
+          "2",
+          "2"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Dado de Nimb (Seis Faces)",
+      "effect": "Maldição de Khalmyr / Paladino (-2)",
+      "changed": true,
+      "snapBefore": {
+        "system.modificadores.pericias.geral": []
+      },
+      "snapAfter": {
+        "system.modificadores.pericias.geral": [
+          "-2",
+          "-2"
+        ]
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Couraça Reforçada",
+      "effect": "Armadura: Couraça Reforçada (+6 Def / -5 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 12,
+        "system.pericias.acro.outros": -10,
+        "system.pericias.furt.outros": -10,
+        "system.pericias.ladi.outros": -10
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Cota de Malha",
+      "effect": "Armadura: Cota de Malha (+6 Def / -2 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 12,
+        "system.pericias.acro.outros": -4,
+        "system.pericias.furt.outros": -4,
+        "system.pericias.ladi.outros": -4
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Armadura Acolchoada",
+      "effect": "Armadura: Acolchoada (+1 Def)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 2
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Armadura de Couro",
+      "effect": "Armadura: Couro (+2 Def)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 4
+      }
+    },
+    {
+      "scope": "item",
+      "item": "Gibão de Escamas",
+      "effect": "Armadura: Gibão de Escamas (+4 Def / -3 PDA)",
+      "changed": true,
+      "snapBefore": {
+        "system.attributes.defesa.outros": 0,
+        "system.pericias.acro.outros": 0,
+        "system.pericias.furt.outros": 0,
+        "system.pericias.ladi.outros": 0
+      },
+      "snapAfter": {
+        "system.attributes.defesa.outros": 8,
+        "system.pericias.acro.outros": -6,
+        "system.pericias.furt.outros": -6,
+        "system.pericias.ladi.outros": -6
+      }
+    }
+  ],
+  "items": 20,
+  "itemsOk": 20,
+  "tablesOk": 3,
+  "tables": 3,
+  "journalsOk": 1,
+  "journals": 1,
+  "macrosOk": 1,
+  "macros": 1,
+  "errors": []
+}

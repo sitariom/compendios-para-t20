@@ -1610,6 +1610,42 @@ function ROLE_SISTEMA(papel) {
   return Object.prototype.hasOwnProperty.call(ROLE_MAP, chave) ? ROLE_MAP[chave] : '';
 }
 
+const DECIMAL_ND_TO_FRACTION = {
+  0.5: '1/2',
+  0.25: '1/4',
+  0.2: '1/5',
+  0.166: '1/6',
+  0.167: '1/6',
+  0.125: '1/8',
+  0.33: '1/3',
+  0.333: '1/3'
+};
+
+function normalizeNd(nd) {
+  if (nd === null || nd === undefined) return '1';
+  const raw = String(nd).trim().replace(',', '.').replace(/^ND\s*/i, '');
+  if (!raw) return '1';
+  if (/^\d+\/\d+$/.test(raw) || /^S\+?$/i.test(raw)) return raw.toUpperCase();
+  const num = Number(raw);
+  if (!Number.isFinite(num) || num <= 0) return raw;
+  if (num < 1) {
+    const exact = Object.entries(DECIMAL_ND_TO_FRACTION).find(([d]) => Math.abs(num - Number(d)) < 0.01);
+    if (exact) return exact[1];
+    const denom = Math.round(1 / num);
+    if (denom >= 2) return `1/${denom}`;
+  }
+  return String(raw);
+}
+
+function parseNdNumeric(nd) {
+  const norm = normalizeNd(nd);
+  if (/^S\+?$/i.test(norm)) return 20;
+  const frac = norm.match(/^(\d+)\/(\d+)$/);
+  if (frac) return Number(frac[1]) / Number(frac[2]);
+  const num = Number(norm);
+  return Number.isFinite(num) ? num : 1;
+}
+
 function buildNpcActor({
   id = null,
   name,
@@ -1658,7 +1694,8 @@ function buildNpcActor({
   const defVal = attributes.defesa?.value ?? 15;
   const defBase = attributes.defesa?.base ?? (defVal - desMod);
 
-  const ndNum = Number(nd) || 1;
+  const normNd = normalizeNd(nd);
+  const ndNum = parseNdNumeric(normNd);
   let treino = 2;
   if (ndNum >= 15) treino = 6;
   else if (ndNum >= 7) treino = 4;
@@ -1865,7 +1902,7 @@ function buildNpcActor({
           tags: []
         },
         treino,
-        nd: String(nd),
+        nd: normNd,
         meionivel
       },
       pericias: finalPericias,
@@ -1980,7 +2017,7 @@ function buildHazardActor({
     img: finalImg,
     system: {
       attributes: {
-        nd: String(nd)
+        nd: normalizeNd(nd)
       },
       detalhes: {
         goal: goal.startsWith('<p>') ? goal : `<p>${goal}</p>`,
@@ -2536,6 +2573,8 @@ module.exports = {
   parseEquipmentLine,
   buildNpcEquipmentItem,
   syncActorEquipmentItems,
+  normalizeNd,
+  parseNdNumeric,
   buildSkills,
   buildTracos,
   buildActiveEffect,
