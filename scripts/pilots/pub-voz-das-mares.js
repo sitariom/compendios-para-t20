@@ -132,7 +132,7 @@ function buildSpec() {
         citacaoAutor: 'Nerites',
         observador: 'Quando o deus dos mares sumiu, mesmo que seus milagres ainda existissem, muitos questionaram a própria fé. Mas não Nerites.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Esta elfa-do-mar resoluta usa um gibão de escamas de peixe e brande seu tridente com mais habilidade que os outros, liderando um templo improvisado nas ruínas da Velha Malpetrim.',
+        descricao: '— desde pequena, esta elfa-do-mar sentia um chamado profundo das correntes. Embora não tenha se dedicado ao serviço sacerdotal tradicional, sua devoção a Oceano sempre foi exemplar, inspirando reverência entre os seus. Tornou-se uma guerreira exímia na defesa das comunidades submersas, tanto contra saqueadores dos mares quanto contra invasores do mundo seco.\n\nQuando o Deus dos Mares desapareceu, muitos questionaram a própria fé mesmo com os milagres persistindo — mas não Nerites. Convencida de que seu patrono ainda aguarda em algum recanto do oceano, seguiu o menor sinal que encontrou até as ruínas submersas da Velha Malpetrim. Ali descobriu o colar conhecido como A Voz das Marés e ergueu um templo improvisado, reunindo uma pequena congregação fiel disposta a proteger a relíquia a qualquer custo.',
         fonte: 'A Voz das Marés, p. 17'
       }),
       items: [
@@ -149,12 +149,16 @@ function buildSpec() {
           ataques: 2,
           criticoM: 20,
           criticoX: 2,
+          flavorPhrase: 'Pela maré e pela memória de Oceano — recuem, invasores do mundo seco!',
+          flavorAction: 'Nerites gira o tridente com precisão de correnteza, desferindo duas estocadas rápidas em defesa de seu templo.',
           description: '<p><strong>Corpo a Corpo:</strong> Tridente x2 +9 (1d8+6, perfuração).</p>'
         }),
         buildSpecialPower({
           name: 'Ataque Pesado',
           img: ICONS.derrubar,
           execucao: 'free',
+          flavorPhrase: 'Ajoelhem-se diante da vontade das águas!',
+          flavorAction: 'Aproveitando o embalo do golpe, Nerites varre as pernas do oponente para derrubá-lo na água salgada.',
           description: '<p>Uma vez por rodada, se Nerites acertar um ataque corpo a corpo, pode fazer a manobra derrubar (teste +11).</p>',
           rolls: [{ name: 'Manobra Derrubar', type: 'ataque', parts: [['1d20', '', ''], ['luta', '', ''], ['2', '', '']] }]
         }),
@@ -162,6 +166,8 @@ function buildSpec() {
           name: 'Cria das Águas',
           img: ICONS.agua,
           execucao: 'passive',
+          flavorPhrase: 'O mar não me oculta — ele luta ao meu lado.',
+          flavorAction: 'Envolvida pelas águas escuras da Velha Malpetrim, Nerites percebe cada vibração ao seu redor e move-se com fluidez sobrenatural.',
           description: '<p>Dentro d’água, Nerites recebe percepção às cegas 18m e +2 na Defesa e em Furtividade e Sobrevivência.</p>',
           effects: [effCriaDasAguas('Cria das Águas')]
         }),
@@ -173,6 +179,8 @@ function buildSpec() {
           area: 'Cone de 6m',
           cd: 14,
           resistencia: 'Reflexos reduz à metade',
+          flavorPhrase: 'Fwooooosh — sintam o abraço gelado do abismo!',
+          flavorAction: 'Nerites inspira fundo e expele uma rajada cortante de vento marinho salgado e congelante sobre os invasores.',
           description: '<p>Nerites sopra vento marinho em um cone de 6m. Criaturas nessa área sofrem 4d6 pontos de dano de frio (Reflexos CD 14 reduz à metade). Uma vez que tenha usado este poder, ela precisa gastar uma ação de movimento para usá-lo novamente.</p>',
           rolls: [{ name: 'Dano de Frio', type: 'dano', parts: [['4d6', 'frio', '']] }]
         }),
@@ -180,6 +188,8 @@ function buildSpec() {
           name: 'Dependência de Água',
           img: ICONS.agua,
           execucao: 'passive',
+          flavorPhrase: 'Ar seco… meus pulmões ardem como sal em ferida.',
+          flavorAction: 'Longe demais do abraço do Mar Negro, a elfa-do-mar começa a sentir o peso da exaustão.',
           description: '<p>Se ficar um dia sem contato com água, Nerites fica fatigada e não pode recuperar PV.</p>',
           effects: [effDependenciaAgua('Dependência de Água')]
         }),
@@ -211,7 +221,7 @@ function buildSpec() {
         citacaoAutor: 'Capanga de Deenar',
         observador: 'Este elfo-do-mar se veste com roupas típicas da superfície, e possui os trejeitos e linguajar dos estivadores de Nova Malpetrim.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Bandidos aquáticos a serviço do chefe Deenar que patrulham trechos submersos da Velha Malpetrim usando lanças e armaduras leves.',
+        descricao: 'é um dos elfos-do-mar renegados que abandonaram as comunidades pacíficas sob o Mar Negro para servir a Deenar Dhanariatis, um senhor dos saqueadores que domina parte da Velha Malpetrim submersa. Acostumados aos becos portuários de Nova Malpetrim, falam e agem como estivadores brutamontes — mais interessados em cobrar pedágios e arrancar joias de incautos do que em honrar o Deus dos Mares.',
         fonte: 'A Voz das Marés, p. 16'
       }),
       items: [
@@ -225,12 +235,16 @@ function buildSpec() {
           dano: '1d6',
           bonusDano: 3,
           tipoDano: 'perfuracao',
+          flavorPhrase: 'Ou pagam a taxa do chefe Deenar, ou viram comida de peixe!',
+          flavorAction: 'O bandido avança com um sorriso torto, estocando com sua lança na altura do estômago.',
           description: '<p><strong>Corpo a Corpo:</strong> Lança +7 (1d6+3, perfuração).</p>'
         }),
         buildSpecialPower({
           name: 'Cria das Águas',
           img: ICONS.agua,
           execucao: 'passive',
+          flavorPhrase: 'Aqui embaixo, respirador de ar, quem manda somos nós!',
+          flavorAction: 'Submerso nas ruínas alagadas, o capanga desliza em silêncio entre escombros e algas.',
           description: '<p>Dentro d’água, recebe percepção às cegas 18m e +2 na Defesa e em Furtividade e Sobrevivência.</p>',
           effects: [effCriaDasAguas('Cria das Águas')]
         }),
@@ -238,6 +252,8 @@ function buildSpec() {
           name: 'Valentão Marinho',
           img: ICONS.ataque,
           execucao: 'passive',
+          flavorPhrase: 'Olha só, não sabe nem bater perna! Vai ser fácil demais!',
+          flavorAction: 'Zombando da lentidão terrestre do oponente, o capanga pressiona com golpes sujos e certeiros.',
           description: '<p>Recebe +2 em testes de ataque e rolagens de dano contra criaturas que não possuem deslocamento de natação.</p>',
           effects: [buildActiveEffect({
             name: 'Valentão Marinho (vs sem natação)',
@@ -256,6 +272,8 @@ function buildSpec() {
           name: 'Dependência de Água',
           img: ICONS.agua,
           execucao: 'passive',
+          flavorPhrase: 'Gah… preciso de maré fresca logo, tô rachando que nem madeira velha.',
+          flavorAction: 'Fora d’água por tempo demais, as guelras do elfo-do-mar ressecam e sua energia se esvai.',
           description: '<p>Se ficar um dia sem contato com água, fica fatigado e não pode recuperar PV.</p>',
           effects: [effDependenciaAgua('Dependência de Água')]
         })
@@ -285,7 +303,7 @@ function buildSpec() {
         citacaoAutor: 'Seguidor de Nerites',
         observador: 'Este elfo-do-mar se veste com as roupas simples e práticas do povo aquático, adornadas com símbolos que evocam a devoção a Oceano, o Deus dos Mares.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Devotos fiéis que guardam o templo improvisado de Nerites na Velha Malpetrim, atacando à distância com suas lanças.',
+        descricao: 'faz parte da pequena congregação reunida por Nerites nas ruínas submersas da Velha Malpetrim. Diferente dos bandidos de Deenar, esses elfos-do-mar são devotos humildes e leais que acreditam ter recebido um sinal verdadeiro de Oceano ao encontrarem A Voz das Marés. Montam guarda nos acessos da mansão azul, preferindo manter intrusos à distância enquanto alertam sua líder.',
         fonte: 'A Voz das Marés, pp. 16–17'
       }),
       items: [
@@ -300,18 +318,24 @@ function buildSpec() {
           bonusDano: 3,
           tipoDano: 'perfuracao',
           qtd: 2,
+          flavorPhrase: 'Não passarão deste santuário! Por Oceano!',
+          flavorAction: 'O devoto firma os pés nos escombros molhados e dispara uma estocada firme para segurar os invasores.',
           description: '<p><strong>Corpo a Corpo:</strong> Lança +9 (1d6+3, perfuração). Carrega 2 lanças.</p>'
         }),
         buildSpecialPower({
           name: 'Caçador Submarino',
           img: ICONS.agua,
           execucao: 'passive',
+          flavorPhrase: 'Nenhuma marola passa despercebida por quem conhece o fundo do mar.',
+          flavorAction: 'Movendo-se com instinto apurado entre as águas turvas, o seguidor tira vantagem máxima do terreno submerso.',
           description: '<p>Quando faz um teste de perícia (exceto testes de ataque) em um terreno aquático, rola dois dados e usa o melhor resultado.</p>'
         }),
         buildSpecialPower({
           name: 'Cria das Águas',
           img: ICONS.agua,
           execucao: 'passive',
+          flavorPhrase: 'As correntes sussurram onde cada invasor pisa.',
+          flavorAction: 'Completamente à vontade sob a água, o elfo-do-mar usa o ambiente alagado a seu favor.',
           description: '<p>Dentro d’água, recebe percepção às cegas 18m e +2 na Defesa e em Furtividade e Sobrevivência.</p>',
           effects: [effCriaDasAguas('Cria das Águas')]
         }),
@@ -319,6 +343,8 @@ function buildSpec() {
           name: 'Dependência de Água',
           img: ICONS.agua,
           execucao: 'passive',
+          flavorPhrase: 'Que Oceano me dê forças… este ar seco pesa demais.',
+          flavorAction: 'Afastado das ondas do Mar Negro, o devoto sente o corpo definhar aos poucos.',
           description: '<p>Se ficar um dia sem contato com água, fica fatigado e não pode recuperar PV.</p>',
           effects: [effDependenciaAgua('Dependência de Água')]
         }),
@@ -347,7 +373,7 @@ function buildSpec() {
         citacaoAutor: 'Canceronte Filhote',
         observador: 'Este canceronte jovem tem a aparência de um grande caranguejo, com um casco que se assemelha a uma armadura azulada brilhante.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Um caranguejo gigante do tamanho de um bote invertido. Em geral, ataca apenas se ameaçado ou atingido, fugindo pelo buraco na parede se perder mais da metade dos PV.',
+        descricao: 'é um crustáceo monstruoso ainda jovem — do tamanho de um bote invertido — que rastejou das fendas profundas do Mar Negro para fazer toca na cozinha alagada da velha mansão. Apesar da carapaça azulada reluzente e das pinças capazes de partir madeira como gravetos, não é uma fera cruel por natureza: prefere devorar restos em paz e só ergue suas garras em defesa se for acossado ou ferido, fugindo pelo buraco da parede se a luta ficar perigosa.',
         fonte: 'A Voz das Marés, p. 16'
       }),
       items: [
@@ -362,18 +388,24 @@ function buildSpec() {
           bonusDano: 4,
           tipoDano: 'corte',
           ataques: 2,
+          flavorPhrase: 'CLAC-CLAC! *CRACK!*',
+          flavorAction: 'As enormes pinças azuladas se fecham como tesouras de aço, estalando violentamente na água rasa.',
           description: '<p><strong>Corpo a Corpo:</strong> Duas garras +10 (1d8+4, corte).</p>'
         }),
         buildSpecialPower({
           name: 'Autotomia',
           img: ICONS.resist,
           execucao: 'free',
+          flavorPhrase: 'SKRIIIK! *PLOC!*',
+          flavorAction: 'Encurralado, o canceronte se desprende bruscamente de uma das próprias garras, deixando o membro para trás enquanto recua.',
           description: '<p>O canceronte filhote pode sacrificar uma de suas garras para se livrar de um perigo maior. Automaticamente passa em um teste para evitar uma condição de movimento (como se libertar de agarramento), mas perde um ataque de garra. Regenera em 1 mês.</p>'
         }),
         buildSpecialPower({
           name: 'Quebrar Tudo!',
           img: ICONS.combate,
           execucao: 'passive',
+          flavorPhrase: 'CRUNCH! *RACK!*',
+          flavorAction: 'A pressão descomunal da carapaça e das pinças tritura tábuas, portas e escudos como se fossem cascas secas.',
           description: '<p>Recebe +2 em testes de ataque para quebrar (teste total +14) e causa +1d8 pontos de dano contra objetos.</p>',
           rolls: [{ name: 'Dano Extra vs Objetos', type: 'dano', parts: [['1d8', 'impacto', '']] }],
           effects: [buildActiveEffect({
@@ -410,7 +442,7 @@ function buildSpec() {
         citacaoAutor: 'Gali-gali',
         observador: 'O pequeno animal tem o tamanho de um ganso, com patas traseiras, minúsculos membros dianteiros e uma cauda longa, fina.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Pequeno dinossauro curioso e guloso encontrado nas proximidades da Velha Malpetrim.',
+        descricao: 'é um pequeno dinossauro nativo das selvas indômitas de Galrasia, frequentemente trazido por expedições exóticas para ser negociado no porto movimentado de Nova Malpetrim. Quando escapam das gaiolas, bandos famintos desses lagartos ágeis e curiosos vagueiam pelas ruínas alagadas da Velha Malpetrim em busca de qualquer alimento — avançando sem medo sobre mochilas e viajantes desatentos, mas disparando em fuga assim que se veem realmente feridos.',
         fonte: 'A Voz das Marés, p. 17'
       }),
       items: [
@@ -424,6 +456,8 @@ function buildSpec() {
           dano: '1d4',
           bonusDano: 4,
           tipoDano: 'perfuracao',
+          flavorPhrase: 'PIU-GRR! *NHAC!*',
+          flavorAction: 'O pequeno dinossauro salta com agilidade surpreendente, cravando dentes finos e afiados na primeira parte exposta.',
           description: '<p><strong>Corpo a Corpo:</strong> Mordida +7 (1d4+4, perfuração).</p>'
         })
       ]
@@ -452,7 +486,7 @@ function buildSpec() {
         citacaoAutor: 'Kobold Patrulheiro',
         observador: 'Esta criaturinha tem menos de meio metro. Cabeça alongada, focinho proeminente, meio lagarto, meio cão. Pele escamada, variando entre o verde e vermelho.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Aproveitadores frenéticos que se escondem para emboscar viajantes vulneráveis e capturá-los vivos.',
+        descricao: 'pertence a uma grande tribo escamada instalada em um planalto oculto nos Bosques de Allihanna, nos arredores de Malpetrim. Aproveitadores, barulhentos e covardes quando sozinhos, esses batedores descem até as ruínas para emboscar viajantes distraídos e arrastar os mais frágeis vivos de volta ao covil — fugindo em pânico ao primeiro sinal de que a caça resolveu reagir.',
         fonte: 'A Voz das Marés, p. 18'
       }),
       items: [
@@ -466,6 +500,8 @@ function buildSpec() {
           dano: '1d6',
           bonusDano: 1,
           tipoDano: 'perfuracao',
+          flavorPhrase: 'YAP-YAP! Pega ele, pega vivo!',
+          flavorAction: 'Gritando em frenesi, o kobold dá um bote rápido e desajeitado com sua lança fina.',
           description: '<p><strong>Corpo a Corpo:</strong> Lança +9 (1d6+1, perfuração).</p>'
         }),
         buildWeaponAttack({
@@ -479,12 +515,16 @@ function buildSpec() {
           dano: '1d4',
           bonusDano: 6,
           tipoDano: 'impacto',
+          flavorPhrase: 'FIU-ZUM! *POC!* Toma pedrada, grandalhão!',
+          flavorAction: 'Escondido atrás dos escombros, o kobold gira a tira de couro e arremessa uma bala de chumbo zumbindo pelo ar.',
           description: '<p><strong>À Distância:</strong> Funda +9 (1d4+6, impacto, alcance curto).</p>'
         }),
         buildSpecialPower({
           name: 'Peste Oportunista',
           img: ICONS.furtivo,
           execucao: 'passive',
+          flavorPhrase: 'Hihihi! Ele já sangra — agora é nossa vez!',
+          flavorAction: 'Vendo a guarda do inimigo aberta por um golpe anterior, o kobold aproveita para acertar onde dói mais.',
           description: '<p>Os ataques do kobold patrulheiro causam +1d4 pontos de dano contra inimigos que já sofreram dano na rodada.</p>',
           rolls: [{ name: 'Dano Extra', type: 'dano', parts: [['1d4', 'perfuracao', '']] }]
         }),
@@ -520,7 +560,7 @@ function buildSpec() {
         citacaoAutor: 'Lacedon Lacerado',
         observador: 'Este humanoide parcialmente devorado é apenas um tronco com um braço e uma cabeça. Sua pele pútrida e inchada da água do mar é marcada por cracas e algas.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Morto-vivo marinho parcialmente devorado que se arrasta para fora da latrina da casa inundada para atacar intrusos.',
+        descricao: 'é o que restou de um desafortunado devorado pela metade e aprisionado na fossa alagada da antiga casa de banho da Velha Malpetrim. Inchado pela água salgada, coberto de cracas e movido apenas por uma fome necrótica insaciável, o morto-vivo arrasta o próprio tronco com o único braço restante para fora da latrina ao menor som de passos ou brilho de metal — um horror grotesco e patético ao mesmo tempo.',
         fonte: 'A Voz das Marés, p. 18'
       }),
       items: [
@@ -534,6 +574,8 @@ function buildSpec() {
           dano: '1d6',
           bonusDano: 2,
           tipoDano: 'perfuracao',
+          flavorPhrase: 'GRRRR… *CRUNCH!*',
+          flavorAction: 'As mandíbulas apodrecidas estalam com violência súbita, tentando cravar dentes imundos na carne quente.',
           description: '<p><strong>Corpo a Corpo:</strong> Mordida +7 (1d6+2, mais Paralisia CD 13).</p>'
         }),
         buildWeaponAttack({
@@ -546,6 +588,8 @@ function buildSpec() {
           dano: '1d4',
           bonusDano: 2,
           tipoDano: 'corte',
+          flavorPhrase: 'Hssss… *RASGA!*',
+          flavorAction: 'O único braço inchado e coberto de cracas golpeia às cegas a partir do chão encharcado.',
           description: '<p><strong>Corpo a Corpo:</strong> Garra +7 (1d4+2, corte).</p>'
         }),
         buildSpecialPower({
@@ -554,6 +598,8 @@ function buildSpec() {
           execucao: 'passive',
           cd: 13,
           resistencia: 'Fortitude evita',
+          flavorPhrase: '*Gasp…* Um frio pútrido sobe pelas veias!',
+          flavorAction: 'A peçonha necrótica da mordida tenta travar os músculos da vítima por alguns instantes.',
           description: '<p>Uma criatura atingida pela mordida do laceron lacerado fica paralisada por 1d4 rodadas (Fortitude CD 13 evita e a criatura não pode mais ser paralisada por esta habilidade até o fim da cena).</p>',
           rolls: [{ name: 'Duração (rodadas)', type: 'formula', parts: [['1d4', '', '']] }]
         }),
@@ -561,6 +607,8 @@ function buildSpec() {
           name: 'Lacerado',
           img: ICONS.tormenta,
           execucao: 'passive',
+          flavorPhrase: 'Rrrr… clack…',
+          flavorAction: 'Sem pernas e com apenas um braço inteiro, a criatura luta arrastando o tronco pelo lodo.',
           description: '<p>O laceron só tem um dos braços e não possui os membros inferiores, por isso está sempre sob efeito da condição caído (já contabilizado em suas estatísticas).</p>'
         })
       ]
@@ -588,7 +636,7 @@ function buildSpec() {
         citacaoAutor: 'Minotauro Agiota',
         observador: 'Trajando as roupas simples dos moradores de Malpetrim, este minotauro faz questão de exibir seus músculos, usando seu tamanho e força para intimidar qualquer um em seu caminho.',
         observadorAutor: 'Grunk Ferroforja, Goblin Escriba',
-        descricao: 'Capangas de rua que cobram dívidas com punhos e chifres na taverna de Nova Malpetrim.',
+        descricao: 'ganha a vida cobrando dívidas atrasadas nos becos e tavernas do porto de Nova Malpetrim — inclusive no Polvo Canhoto durante o agitado concurso de pimentas. Sem grandes ambições ou treinamento militar, confia nos músculos largos, nos chifres e na fama intimidatória de sua gente para resolver qualquer impasse no braço. Embora barulhentos e truculentos, não passam de capangas de rua fáceis de provocar e igualmente rápidos em recuar quando a guarda apita.',
         fonte: 'A Voz das Marés, pp. 6, 18'
       }),
       items: [
@@ -602,6 +650,8 @@ function buildSpec() {
           dano: '1d4',
           bonusDano: 2,
           tipoDano: 'impacto',
+          flavorPhrase: 'Devolve o ouro ou engole os dentes, otário!',
+          flavorAction: 'Estalando os nós dos dedos, o minotauro gira o ombro e desfere um cruzado pesado de briga de taverna.',
           description: '<p><strong>Corpo a Corpo:</strong> Socão +7 (1d4+2, impacto).</p>'
         }),
         buildWeaponAttack({
@@ -614,12 +664,16 @@ function buildSpec() {
           dano: '1d6',
           bonusDano: 2,
           tipoDano: 'perfuracao',
+          flavorPhrase: 'MUUUU! Abre caminho!',
+          flavorAction: 'O touro abaixa a cabeça num bufo furioso e investe entre mesas e cadeiras com os chifres em riste.',
           description: '<p><strong>Corpo a Corpo:</strong> Chifres +7 (1d6+2, perfuração).</p>'
         }),
         buildSpecialPower({
           name: 'Valentão',
           img: ICONS.ataque,
           execucao: 'passive',
+          flavorPhrase: 'Haha! Gostou do chão? Agora fica aí!',
+          flavorAction: 'Covarde quando pode, o agiota bate mais forte justamente contra quem perdeu o equilíbrio ou ficou de costas.',
           description: '<p>O minotauro agiota recebe +2 em testes de ataque e rolagens de dano contra inimigos caídos, desprevenidos, flanqueados ou indefesos.</p>',
           effects: [buildActiveEffect({
             name: 'Valentão (vs alvo vulnerável)',
@@ -1119,7 +1173,8 @@ function buildSpec() {
     tables,
     journals,
     macros,
-    requireFullJournalLinks: true
+    requireFullJournalLinks: true,
+    requireImmersiveFlavor: true
   };
 }
 

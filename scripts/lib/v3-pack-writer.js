@@ -95,9 +95,7 @@ function assertIconOk(img, ctx) {
 }
 
 function assignDeterministicSubIds(materialId, scope, actorOrItemDoc, embedded) {
-  actorOrItemDoc._id = actorOrItemDoc._id && /^[a-zA-Z0-9]{16}$/.test(actorOrItemDoc._id)
-    ? actorOrItemDoc._id
-    : detId(`${materialId}:${scope}:${actorOrItemDoc.name}`);
+  actorOrItemDoc._id = detId(`${materialId}:${scope}:${actorOrItemDoc.name}`);
 
   for (const e of embedded) {
     if (e.key.includes('.items!') && !e.key.includes('.effects!')) {
@@ -184,6 +182,24 @@ function validateSpec(spec) {
             check(Boolean(skillObj && skillObj.treinado === true), `[${sc}] perícia de ataque "${p1}" não marcada como treinada no ator (verifique bônus de ataque!)`);
           }
         }
+        if (spec.requireImmersiveFlavor && ['arma', 'poder', 'magia'].includes(si.doc.type)) {
+          const cf = String(si.doc.system?.chatFlavor || '');
+          const bq = cf.match(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/i);
+          const quoteText = bq ? bq[1].replace(/<[^>]+>/g, '').replace(/^[\s"\u201c\u201d]+|[\s"\u201c\u201d]+$/g, '').trim() : '';
+          const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9\u00c0-\u017f]+/g, ' ').trim();
+          check(Boolean(quoteText), `[${sc}] chatFlavor sem fala/onomatopeia em <blockquote>`);
+          check(!quoteText || norm(quoteText) !== norm(si.doc.name), `[${sc}] chatFlavor não pode repetir apenas o nome do item ("${quoteText}")`);
+          check(!/<\/p>\.\s/i.test(cf), `[${sc}] chatFlavor com pontuação duplicada "</p>. "`);
+        }
+      }
+      if (spec.requireImmersiveFlavor) {
+        const bodyOnly = bio
+          .replace(/<blockquote[\s\S]*?<\/blockquote>/gi, '')
+          .replace(/<p[^>]*>\s*Fonte:[\s\S]*?<\/p>/gi, '')
+          .replace(/<[^>]+>/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+        check(bodyOnly.length >= 180, `[${ctx}] biografia muito curta (${bodyOnly.length} chars; mínimo 180 chars de história/background)`);
       }
     } else if (doc.type === 'hazard') {
       const det = doc.system?.detalhes || {};

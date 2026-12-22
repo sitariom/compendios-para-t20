@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.0.2 - 2026-12-22
+
+- **Citações e ações imersivas ao rolar armas, poderes e magias (`chatFlavor`)**:
+  - `buildWeaponAttack()`, `buildSpecialPower()` e `buildSpellItem()` em `scripts/create-entry.js` agora compartilham um formato limpo de cartão (`<blockquote>` com fala ou onomatopeia + `<p>` com ação narrativa), eliminando a repetição do nome do item (`"Socão!"`, `"Tridente!"`) e o ponto duplicado (`</p>. Golpe com...`).
+  - Adicionado `requireImmersiveFlavor: true` em `scripts/lib/v3-pack-writer.js` bloqueando qualquer item de NPC (`arma`, `poder`, `magia`) sem fala/onomatopeia em `<blockquote>`, repetindo apenas o nome do item, ou com `</p>. `, além de exigir biografia descritiva rica (`>= 180` caracteres fora das blockquotes e `Fonte:`).
+  - Autoradas falas/onomatopeias e ações narrativas individuais para **100%** das armas, poderes e magias dos 15 NPCs de `PUB-VOZ-DAS-MARES` e `RT20-025`.
+- **Biografias imersivas na aba `Diário` dos atores**:
+  - `buildCanonicalBiography()` agora aceita múltiplos parágrafos (`\n\n`).
+  - Reescritas as descrições de background, origem, motivação e papel em Arton dos 15 NPCs pilotos com base no texto oficial dos PDFs (sem listar apenas itens/poderes).
+
 ## v3.0.1 - 2026-12-22
 
 - **Correção de ND fracionário (`ND 1/2`, `ND 1/4`)**:

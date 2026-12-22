@@ -929,7 +929,10 @@ function buildWeaponAttack({
     }
   }
 
-  const chatFlavor = `<div style="font-family: Arial, sans-serif; line-height: 1.6; margin-bottom: 20px;"><blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 10px; margin-bottom: 10px; font-style: italic;">"${flavorPhrase || `${name}!`}"</blockquote><p>${flavorAction || description}. <span style="color: #800000; font-weight: bold;">Golpe com ${name}!</span></p></div>`;
+  const cleanAction = String(flavorAction || description || '').replace(/^<p>|<\/p>$/gi, '').trim();
+  const chatFlavor = (flavorPhrase || flavorAction)
+    ? `<div style="font-family: Arial, sans-serif; line-height: 1.5; margin-bottom: 8px;">${flavorPhrase ? `<blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 8px 10px; margin-bottom: 8px; font-style: italic;">"${flavorPhrase}"</blockquote>` : ''}${cleanAction ? `<p style="margin:0;">${cleanAction}</p>` : ''}</div>`
+    : `<div style="font-family: Arial, sans-serif; line-height: 1.5; margin-bottom: 8px;">${cleanAction ? `<p style="margin:0;">${cleanAction}</p>` : ''}</div>`;
 
   return buildItem({
     name,
@@ -986,8 +989,9 @@ function buildSpecialPower({
   effects = []
 }) {
   const finalImg = img || resolveIcon({ name, type: 'poder' });
-  const chatFlavor = (flavorPhrase || flavorAction)
-    ? `<blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 10px; margin-bottom: 10px; font-style: italic;">"${flavorPhrase || name}"</blockquote>${flavorAction ? `<p>${flavorAction}</p>` : ''}`
+  const cleanAction = String(flavorAction || '').replace(/^<p>|<\/p>$/gi, '').trim();
+  const chatFlavor = (flavorPhrase || cleanAction)
+    ? `<div style="font-family: Arial, sans-serif; line-height: 1.5; margin-bottom: 8px;">${flavorPhrase ? `<blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 8px 10px; margin-bottom: 8px; font-style: italic;">"${flavorPhrase}"</blockquote>` : ''}${cleanAction ? `<p style="margin:0;">${cleanAction}</p>` : ''}</div>`
     : '';
 
   const validPowerTypes = ['ability', 'classe', 'concedido', 'geral', 'origem', 'racial', 'distincao', 'complicacao'];
@@ -1404,6 +1408,8 @@ function buildSpellItem({
   formulaDano = '',
   tipoDano = '',
   formulaCura = '',
+  flavorPhrase = '',
+  flavorAction = '',
   effects = null,
   preparada = true,
   folder = null,
@@ -1553,7 +1559,9 @@ function buildSpellItem({
       circulo: circNum,
       preparada: Boolean(preparada),
       escola: finalEscola,
-      chatFlavor: `<p><strong>${name}</strong> (${circNum}º Círculo, ${pmCost} PM)</p>`,
+      chatFlavor: (flavorPhrase || flavorAction)
+        ? `<div style="font-family: Arial, sans-serif; line-height: 1.5; margin-bottom: 8px;">${flavorPhrase ? `<blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 8px 10px; margin-bottom: 8px; font-style: italic;">"${flavorPhrase}"</blockquote>` : ''}${flavorAction ? `<p style="margin:0;">${String(flavorAction).replace(/^<p>|<\/p>$/gi, '').trim()} <span style="color:#666;font-size:0.85em;">(${circNum}º Círculo, ${pmCost} PM)</span></p>` : `<p style="margin:0;"><strong>${name}</strong> <span style="color:#666;font-size:0.85em;">(${circNum}º Círculo, ${pmCost} PM)</span></p>`}</div>`
+        : `<p><strong>${name}</strong> (${circNum}º Círculo, ${pmCost} PM)</p>`,
       origin: '',
       tags: [],
       chatGif: '',
@@ -1609,7 +1617,11 @@ function buildCanonicalBiography({
   );
 
   const paragrafo = descricao
-    ? `<p style="font-family:Arial, sans-serif;line-height:1.6"><span style="color:${destaque};font-weight:bold">${nome}</span> ${descricao}</p>`
+    ? String(descricao).split(/\n{2,}/).map((p) => p.trim()).filter(Boolean).map((p, idx) => (
+        idx === 0
+          ? `<p style="font-family:Arial, sans-serif;line-height:1.6"><span style="color:${destaque};font-weight:bold">${nome}</span> ${p}</p>`
+          : `<p style="font-family:Arial, sans-serif;line-height:1.6;margin-top:8px">${p}</p>`
+      )).join('')
     : '';
 
   const rodape = fonte

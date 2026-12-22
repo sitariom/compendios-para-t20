@@ -72,3 +72,36 @@ test('validateSpec exige perícia de ataque treinada no ator NPC', () => {
   });
   assert.ok(errors.some((e) => /não marcada como treinada/i.test(e)), `esperava erro de perícia não treinada, obteve: ${errors.join('; ')}`);
 });
+
+test('chatFlavor usa fala/onomatopeia sem ponto duplicado e requireImmersiveFlavor valida', () => {
+  const { buildSpellItem, buildSpecialPower } = require('./create-entry');
+  const w = buildWeaponAttack({
+    name: 'Socão',
+    skill: 'luta',
+    dano: '1d4',
+    bonusDano: 2,
+    flavorPhrase: 'Devolve o ouro ou engole os dentes!',
+    flavorAction: 'O minotauro desfere um cruzado pesado.',
+    description: '<p>Corpo a Corpo: Socão +7 (1d4+2).</p>'
+  });
+  assert.ok(w.system.chatFlavor.includes('Devolve o ouro'));
+  assert.ok(!w.system.chatFlavor.includes('</p>. '));
+
+  const p = buildSpecialPower({
+    name: 'Sopro do Mar',
+    flavorPhrase: 'Fwooooosh!',
+    flavorAction: 'Nerites sopra vento congelante.'
+  });
+  assert.ok(p.system.chatFlavor.includes('Fwooooosh!'));
+
+  const s = buildSpellItem({
+    name: 'Explosão de Chamas',
+    circulo: 1,
+    tipo: 'arc',
+    escola: 'evo',
+    flavorPhrase: 'Virem cinzas!',
+    flavorAction: 'Um cone de fogo varre o chão.'
+  });
+  assert.ok(s.system.chatFlavor.includes('Virem cinzas!'));
+  assert.ok(s.system.chatFlavor.includes('1º Círculo'));
+});
