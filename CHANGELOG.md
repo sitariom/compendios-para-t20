@@ -1,5 +1,20 @@
 # Changelog
 
+## v3.1.0 - 2026-12-22
+
+- **Evolução do OpenSpec/SDD, Gates D1–D5, defaults do `v3-pack-writer.js` e suíte `test:v3` / `ci:v3`**:
+  - **OpenSpec / SDD (`openspec/config.yaml`, 4 specs evoluídas + change arquivada `2026-12-22-v3-quality-gates-and-sdd-evolution`)**:
+    - Adicionadas regras arquiteturais 8–13 (ND fracionário `< 1`, contrato de ataques NPC, IDs determinísticos, contrato dual de `chatFlavor`, biografias e diários auto-suficientes com `@UUID`, segurança LevelDB read-only via `os.tmpdir()`).
+    - Resolvidas contradições antigas entre specs e gates vivos (`chatFlavor` standalone vs embutido em NPC, assinatura `SIGN_OBSERVADOR`).
+    - Validado com `openspec validate --specs` (**14/14 pass**) e reindexado em QMD (`qmd update`).
+  - **Pipeline declarativo (`scripts/lib/v3-pack-writer.js`)**:
+    - `requireFullJournalLinks` e `requireImmersiveFlavor` agora são ativos por padrão (`!== false`) para impedir regressões nos próximos 180 PDFs.
+  - **Auditorias e Gates globais (`scripts/audit.js`, `scripts/validate-spec-conformance.js`)**:
+    - `audit.js`: trava de ND decimal `< 1` e verificação estrita de imagens para `rt20-*` (isento apenas `legado-*`).
+    - `validate-spec-conformance.js`: novos **Gates D1–D5** cobrindo ND fracionário, perícia de ataque treinada em NPC, `chatFlavor` imersivo sem eco/`</p>. `, biografia `>= 180` chars e integridade local de todos `@UUID` em diários não-legado (**14.592 checagens / 0 erros**, **127/127 links `@UUID`**).
+  - **Testes automatizados (`scripts/test-v3-gates.js`, `package.json`)**:
+    - Adicionados `npm run test:v3` (**15/15 pass**) e `npm run ci:v3`.
+
 ## v3.0.2 - 2026-12-22
 
 - **Citações e ações imersivas ao rolar armas, poderes e magias (`chatFlavor`)**:
