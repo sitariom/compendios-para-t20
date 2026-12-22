@@ -134,12 +134,17 @@ async function auditPack(packDef) {
       invalidStatsIds++;
       console.error(`  ❌ [${packName}] Arma [${id}] "${doc.name}" possui system.alcance="${doc.system.alcance}" (proibido pois WeaponData não possui system.range).`);
     }
-    // Gate de imagem: vale para o que este programa AUTOROU. Conteúdo importado de mundo legado
-    // (`legado-*`) e a linha antiga de revista (`rt20-*`) traz arte do acervo de origem
-    // (`tokenizer/...`, `moulinette/...`, ícones core do Foundry que o repo não tem) — repintar
-    // seria perda de proveniência, e verificar contra um acervo local que não é o deles só gera
-    // ruído (eram 244 avisos que escondiam os 20 de verdade).
-    const ARTE_IMPORTADA = /^(legado-|rt20-)/;
+    // Gate de ND fracionário (< 1) em atores não-legado (v3.0.1+)
+    if (!packDef.isLegacyRoot && !/^legado-/.test(packName) && ['npc', 'hazard'].includes(doc.type)) {
+      const ndRaw = String(doc.system?.attributes?.nd ?? '').trim();
+      if (/^0[.,]\d+$/.test(ndRaw)) {
+        invalidStatsIds++;
+        console.error(`  ❌ [${packName}] Ator [${id}] "${doc.name}" possui ND decimal "${ndRaw}" — ND < 1 deve usar fração (ex.: "1/2", "1/4").`);
+      }
+    }
+    // Gate de imagem: vale para todo conteúdo autorado (incluindo v3 rt20-*).
+    // Apenas o acervo importado legado (`legado-*`) fica isento para preservar proveniência.
+    const ARTE_IMPORTADA = /^legado-/;
     if (!packDef.isLegacyRoot && ARTE_IMPORTADA.test(packName) && doc.img && !isVerifiedIconPath(doc.img)) {
       arteImportadaNaoVerificada++;
     }

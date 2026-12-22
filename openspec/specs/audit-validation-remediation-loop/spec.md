@@ -350,3 +350,25 @@ Ao concluir o processamento de uma publicação, `scripts/validate-foundry-playw
 - **WHEN** `node scripts/validate-foundry-playwright.js --material <ID>` runs against a configured Foundry VTT world
 - **THEN** Playwright opens the sampled Actor and Item sheets, triggers weapon/skill/spell/table rolls and effect toggles
 - **AND** verifies 0 browser console errors, 0 Foundry `ui.notifications` errors, and valid chat card output before marking the publication `PUBLICADO`
+
+### Requirement: Declarative v3 Quality Gates (D1–D5) and Default Writer Safeguards
+For all non-legacy packs (`packs/publicacoes/`, `packs/revistas/`, `packs/livros/`), `scripts/lib/v3-pack-writer.js` (with `requireFullJournalLinks` and `requireImmersiveFlavor` defaulting to `true`), `scripts/audit.js`, and `scripts/validate-spec-conformance.js` SHALL enforce five automated regression gates:
+- **Gate D1 (Fractional ND)**: no Actor may persist decimal ND `< 1` (`/^0[.,]\d+$/`).
+- **Gate D2 (NPC Attack Skill Training)**: every `arma` embedded on an `npc` MUST reference `luta`/`pont` with `treinado: true` on the parent actor.
+- **Gate D3 (NPC ChatFlavor)**: every `arma`, `poder`, and `magia` embedded on an `npc` MUST carry a `<blockquote>` quote/onomatopoeia distinct from the item name, without `"Habilidade especial ativada!"` or `</p>. `.
+- **Gate D4 (Immersive NPC Biography)**: every `npc` biography body outside blockquotes and `Fonte:` MUST be `>= 180` characters.
+- **Gate D5 (Journal @UUID Integrity)**: every `@UUID[Compendium.compendios-para-t20.<pack>.<DocType>.<id>]` inside non-legacy journals MUST resolve to a real document in the corresponding local pack.
+
+#### Scenario: Running unified v3 regression and CI gate
+- **GIVEN** modifications to any v3 script, pilot, or pack
+- **WHEN** `npm run ci:v3` runs (`npm run test:v3 && npm run audit && npm run validate:conformance`)
+- **THEN** unit tests (`test-normalize-nd`, `test-weapon-attack`, `test-v3-gates`, `test-packs-coerencia`), structural audit and conformance Gates A/A2/B/C/D1–D5 execute and exit 0 with 0 errors
+
+### Requirement: Read-Only LevelDB Temporary Copy Safety
+Any audit, inspection, or conformance script performing read-only scans of `packs/` MUST copy the pack directory (excluding `LOCK`) into a temporary directory via `os.tmpdir()` before opening `ClassicLevel`, preventing spurious `CURRENT`/`LOG`/`MANIFEST-*`/`*.log` churn in the working tree.
+
+#### Scenario: Auditing packs leaves working tree clean
+- **GIVEN** a clean git working tree
+- **WHEN** `npm run audit` or `npm run validate:conformance` executes
+- **THEN** all LevelDB reads occur on temporary copies under `os.tmpdir()`
+- **AND** zero files under `packs/` are modified by the scan

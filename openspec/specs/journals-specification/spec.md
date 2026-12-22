@@ -83,3 +83,25 @@ All journals from Dragão Brasil #232 (*Cenário: Licantropos Artonianos*, *Aven
 - **GIVEN** the Breves Jornadas: Monstros e Homens adventure
 - **WHEN** the journal entry is validated
 - **THEN** it contains at least 8 structured pages covering summary, Cenas 1 to 7, and epilogue
+
+### Requirement: Self-Contained Playable Adventure Journals (Zero-PDF Play)
+Every v3 adventure journal (`PUB-*`, `RT20-*`, `DB-*`) SHALL be structured so the Game Master can run the entire adventure directly inside Foundry VTT without opening the PDF: read-aloud narration boxes (`<blockquote>`), GM-only notes (`<section class="secret">`), complete NPC Q&A/dialogue trees, skill DCs, environmental hazards, complex hazards, inline Foundry rolls (`[[/r ...]]`), epilogue/hooks, and a dedicated **Índice Completo do Mestre** page listing every artifact of the publication.
+
+#### Scenario: Running an adventure strictly from Foundry VTT
+- **GIVEN** a v3 adventure journal (e.g. *A Voz das Marés* or *Fúlgor dos Deuses #25*)
+- **WHEN** the journal is opened in Foundry VTT
+- **THEN** every scene, test DC, trap, dialogue choice, secret note and reward is accessible directly inside the journal pages
+- **AND** an index page provides one-click access to all actors, items, roll tables and macros
+
+### Requirement: Verified 100% @UUID Cross-Reference Coverage
+In `scripts/lib/v3-pack-writer.js`, journal placeholder tokens (`{{actor|item|table|macro|journal:Nome|Label}}`) MUST resolve to deterministic `@UUID[Compendium.compendios-para-t20.<pack>.<DocType>.<id>]{Label}` links. `requireFullJournalLinks` SHALL default to `true`, rejecting any unresolved placeholder or unlinked artifact (unless explicitly opted out for non-adventure supplement packs). Furthermore, `npm run validate:conformance` (Gate D5) MUST verify that every `@UUID[Compendium.compendios-para-t20.*]` inside non-legacy journals resolves to a real local document.
+
+#### Scenario: Unresolved or broken @UUID link blocks the build and conformance gate
+- **GIVEN** a v3 journal page referencing a missing actor/item/table/macro UUID
+- **WHEN** `v3-pack-writer.js` or `npm run validate:conformance` (Gate D5) runs
+- **THEN** validation fails listing the exact broken UUID or unlinked document
+
+#### Scenario: Live Foundry VTT resolution via fromUuid()
+- **GIVEN** a published v3 module loaded in Foundry VTT
+- **WHEN** Playwright executes `await fromUuid(uuid)` on every `@UUID` found in the adventure journals
+- **THEN** 100% of links resolve to non-null Foundry documents with 0 errors
