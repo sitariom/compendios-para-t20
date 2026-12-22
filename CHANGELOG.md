@@ -1,5 +1,23 @@
 # Changelog
 
+## v3.0.1 - 2026-12-22
+
+- **Correção de ND fracionário (`ND 1/2`, `ND 1/4`)**:
+  - Adicionados `normalizeNd()` e `parseNdNumeric()` em `scripts/create-entry.js` (e usados em `buildNpcActor()` e `buildHazardActor()`) para garantir que todo ND menor que 1 seja armazenado como fração (`1/2`, `1/4`, `1/6`, `1/8`, etc.), nunca como decimal (`0.5`, `0.25`).
+  - Adicionado invariante em `scripts/lib/v3-pack-writer.js` rejeitando qualquer ND decimal `< 1` (`/^0[.,]\d+$/`).
+  - Atualizados os 6 atores de `PUB-VOZ-DAS-MARES` (`Capanga de Deenar`, `Seguidor de Nerites`, `Kobold Patrulheiro`, `Lacedon Lacerado` → `1/2`; `Gali-gali`, `Minotauro Agiota` → `1/4`).
+  - Adicionada suíte `scripts/test-normalize-nd.js`.
+- **Correção de bônus de ataque, dano, críticos e ataques múltiplos em ameaças (`buildWeaponAttack`)**:
+  - Corrigido bug silencioso em `scripts/create-entry.js` onde `buildWeaponAttack()` ignorava os parâmetros `skill`, `bonusDano`, `extraDano`, `criticoM`, `criticoX`, `ataqueBonusDiff` e `qtd` (fazendo `Canceronte Filhote`, por exemplo, rolar `1d20+4 (1d8)` em vez de `1d20+10 (1d8+4)`).
+  - Atualizadas todas as fichas de `PUB-VOZ-DAS-MARES` e `RT20-025` com as perícias exatas de ataque (`luta`/`pont`) conferidas contra os PDFs originais e `ataques: 2` onde aplicável.
+  - Adicionado invariante em `scripts/lib/v3-pack-writer.js` exigindo que toda arma de NPC tenha a perícia correspondente (`luta`/`pont`) marcada como `treinado: true` no ator.
+  - Adicionada suíte `scripts/test-weapon-attack.js`.
+- **Diários de aventura completos e totalmente linkados (`@UUID`)**:
+  - Adicionado resolvedor e verificador de links `{{actor|item|table|macro|journal:Nome|Label}}` → `@UUID[Compendium.compendios-para-t20.<pack>.<DocType>.<id>]{Label}` em `scripts/lib/v3-pack-writer.js` com `requireFullJournalLinks: true` (falha se houver referência quebrada ou documento não linkado).
+  - Reescritos os diários de `PUB-VOZ-DAS-MARES` (`scripts/pilots/journals/pub-voz-das-mares-journal.js`, 8 páginas) e `RT20-025` (`scripts/pilots/journals/rt20-025-journal.js`, 8 páginas) cobrindo integralmente narrações, notas secretas do Mestre (`<section class="secret">`), diálogos/Q&A, CDs, encontros, perigos complexos, rolagens inline (`[[/r ...]]`), epílogo/ganchos e **Índice Completo do Mestre** com links diretos para 100% dos atores, itens, tabelas e macros.
+- **Conformidade de biografia dos pilotos (`validate:conformance`)**:
+  - Registradas as citações dos 15 atores NPC dos pilotos em `scripts/data/biografias-voz-e-reporte.json`.
+
 ## v3.0.0 - 2026-12-21
 
 - **Reset limpo da base processada + nova arquitetura declarativa `v3.0.0` + 2 pilotos verificados (`PUB-VOZ-DAS-MARES` e `RT20-025`)**:

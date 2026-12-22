@@ -819,18 +819,26 @@ function buildWeaponAttack({
   name,
   img = null,
   dano = '1d8',
+  bonusDano = 0,
   tipoDano = 'corte',
   danoExtra = null,
   tipoDanoExtra = '',
+  extraDano = null,
   periciaAtaque = 'luta',
+  skill = null,
+  ataque = null,
+  ataqueBonusDiff = 0,
   criticoMargem = 20,
+  criticoM = null,
   criticoMultiplicador = 2,
+  criticoX = null,
   alcance = '',
   empunhadura = 'uma',
   proficiencia = 'natural',
   proposito = 'corpo-a-corpo',
   size = 'normal',
   ataques = 1,
+  qtd = 1,
   description = '',
   flavorPhrase = '',
   flavorAction = '',
@@ -838,9 +846,11 @@ function buildWeaponAttack({
   rolls = null
 }) {
   const finalImg = img || resolveIcon({ name, type: 'arma' });
-  const critM = Number(criticoMargem || 20);
-  const critX = Number(criticoMultiplicador || 2);
-  const pericia = alcance ? 'pont' : periciaAtaque;
+  const critM = Number(criticoM ?? criticoMargem ?? 20);
+  const critX = Number(criticoX ?? criticoMultiplicador ?? 2);
+  const isRangedPurpose = ['disparo', 'tiro', 'distancia', 'arremesso'].includes(String(proposito || '').toLowerCase());
+  const rawSkill = skill || (alcance || isRangedPurpose ? 'pont' : periciaAtaque);
+  const pericia = normalizeSkillKey(rawSkill, isRangedPurpose ? 'pont' : 'luta');
 
   let finalProposito = proposito;
   if (proposito === 'tiro' || proposito === 'distancia') {
@@ -859,6 +869,13 @@ function buildWeaponAttack({
 
   const normalizedTipoDano = normalizeDamageType(tipoDano);
   const normalizedTipoDanoExtra = normalizeDamageType(tipoDanoExtra);
+  const bonusNum = Number(bonusDano || 0);
+  let danoFormula = String(dano || '1d8').trim();
+  if (bonusNum !== 0 && !/[+-]\d+$/.test(danoFormula)) {
+    danoFormula = bonusNum > 0 ? `${danoFormula}+${bonusNum}` : `${danoFormula}${bonusNum}`;
+  }
+  const diffNum = Number(ataqueBonusDiff || 0);
+  const atkDiffStr = diffNum === 0 ? '' : (diffNum > 0 ? `+${diffNum}` : String(diffNum));
   const defaultRolls = [
     {
       name: 'Ataque',
@@ -867,7 +884,7 @@ function buildWeaponAttack({
       parts: [
         ['1d20', '', ''],
         [pericia, '', ''],
-        ['', '', '']
+        [atkDiffStr, '', '']
       ],
       versatil: '',
       adaptavel: ''
@@ -877,17 +894,18 @@ function buildWeaponAttack({
       key: 'dano1',
       type: 'dano',
       parts: [
-        [dano, normalizedTipoDano, '']
+        [danoFormula, normalizedTipoDano, '']
       ],
       versatil: '',
       adaptavel: ''
     }
   ];
 
+  let nextDanoIdx = 2;
   if (danoExtra) {
     defaultRolls.push({
       name: `Dano de ${normalizedTipoDanoExtra || 'Extra'}`,
-      key: 'dano2',
+      key: `dano${nextDanoIdx++}`,
       type: 'dano',
       parts: [
         [danoExtra, normalizedTipoDanoExtra, '']
@@ -895,6 +913,20 @@ function buildWeaponAttack({
       versatil: '',
       adaptavel: ''
     });
+  }
+  if (Array.isArray(extraDano)) {
+    for (const ex of extraDano) {
+      if (!ex || !ex.formula) continue;
+      const exTipo = normalizeDamageType(ex.tipo || '');
+      defaultRolls.push({
+        name: `Dano de ${exTipo || 'Extra'}`,
+        key: `dano${nextDanoIdx++}`,
+        type: 'dano',
+        parts: [[String(ex.formula), exTipo, '']],
+        versatil: '',
+        adaptavel: ''
+      });
+    }
   }
 
   const chatFlavor = `<div style="font-family: Arial, sans-serif; line-height: 1.6; margin-bottom: 20px;"><blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 10px; margin-bottom: 10px; font-style: italic;">"${flavorPhrase || `${name}!`}"</blockquote><p>${flavorAction || description}. <span style="color: #800000; font-weight: bold;">Golpe com ${name}!</span></p></div>`;
@@ -909,12 +941,13 @@ function buildWeaponAttack({
       tipo: finalProposito,
       empunhadura,
       proficiencia,
-      dano,
+      dano: danoFormula,
       tipoDano: normalizedTipoDano,
       criticoM: critM,
       criticoX: critX,
       critico: { margem: critM, multiplicador: critX },
       ataques,
+      qtd: Number(qtd || 1),
       tipoUso: 'sim',
       proposito: finalProposito,
       size,
@@ -1610,6 +1643,42 @@ function ROLE_SISTEMA(papel) {
   return Object.prototype.hasOwnProperty.call(ROLE_MAP, chave) ? ROLE_MAP[chave] : '';
 }
 
+const DECIMAL_ND_TO_FRACTION = {
+  0.5: '1/2',
+  0.25: '1/4',
+  0.2: '1/5',
+  0.166: '1/6',
+  0.167: '1/6',
+  0.125: '1/8',
+  0.33: '1/3',
+  0.333: '1/3'
+};
+
+function normalizeNd(nd) {
+  if (nd === null || nd === undefined) return '1';
+  const raw = String(nd).trim().replace(',', '.').replace(/^ND\s*/i, '');
+  if (!raw) return '1';
+  if (/^\d+\/\d+$/.test(raw) || /^S\+?$/i.test(raw)) return raw.toUpperCase();
+  const num = Number(raw);
+  if (!Number.isFinite(num) || num <= 0) return raw;
+  if (num < 1) {
+    const exact = Object.entries(DECIMAL_ND_TO_FRACTION).find(([d]) => Math.abs(num - Number(d)) < 0.01);
+    if (exact) return exact[1];
+    const denom = Math.round(1 / num);
+    if (denom >= 2) return `1/${denom}`;
+  }
+  return String(raw);
+}
+
+function parseNdNumeric(nd) {
+  const norm = normalizeNd(nd);
+  if (/^S\+?$/i.test(norm)) return 20;
+  const frac = norm.match(/^(\d+)\/(\d+)$/);
+  if (frac) return Number(frac[1]) / Number(frac[2]);
+  const num = Number(norm);
+  return Number.isFinite(num) ? num : 1;
+}
+
 function buildNpcActor({
   id = null,
   name,
@@ -1658,7 +1727,8 @@ function buildNpcActor({
   const defVal = attributes.defesa?.value ?? 15;
   const defBase = attributes.defesa?.base ?? (defVal - desMod);
 
-  const ndNum = Number(nd) || 1;
+  const normNd = normalizeNd(nd);
+  const ndNum = parseNdNumeric(normNd);
   let treino = 2;
   if (ndNum >= 15) treino = 6;
   else if (ndNum >= 7) treino = 4;
@@ -1865,7 +1935,7 @@ function buildNpcActor({
           tags: []
         },
         treino,
-        nd: String(nd),
+        nd: normNd,
         meionivel
       },
       pericias: finalPericias,
@@ -1980,7 +2050,7 @@ function buildHazardActor({
     img: finalImg,
     system: {
       attributes: {
-        nd: String(nd)
+        nd: normalizeNd(nd)
       },
       detalhes: {
         goal: goal.startsWith('<p>') ? goal : `<p>${goal}</p>`,
@@ -2536,6 +2606,8 @@ module.exports = {
   parseEquipmentLine,
   buildNpcEquipmentItem,
   syncActorEquipmentItems,
+  normalizeNd,
+  parseNdNumeric,
   buildSkills,
   buildTracos,
   buildActiveEffect,
