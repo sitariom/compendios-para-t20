@@ -182,7 +182,7 @@ function validateSpec(spec) {
             check(Boolean(skillObj && skillObj.treinado === true), `[${sc}] perícia de ataque "${p1}" não marcada como treinada no ator (verifique bônus de ataque!)`);
           }
         }
-        if (spec.requireImmersiveFlavor && ['arma', 'poder', 'magia'].includes(si.doc.type)) {
+        if (spec.requireImmersiveFlavor !== false && ['arma', 'poder', 'magia'].includes(si.doc.type)) {
           const cf = String(si.doc.system?.chatFlavor || '');
           const bq = cf.match(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/i);
           const quoteText = bq ? bq[1].replace(/<[^>]+>/g, '').replace(/^[\s"\u201c\u201d]+|[\s"\u201c\u201d]+$/g, '').trim() : '';
@@ -192,7 +192,7 @@ function validateSpec(spec) {
           check(!/<\/p>\.\s/i.test(cf), `[${sc}] chatFlavor com pontuação duplicada "</p>. "`);
         }
       }
-      if (spec.requireImmersiveFlavor) {
+      if (spec.requireImmersiveFlavor !== false) {
         const bodyOnly = bio
           .replace(/<blockquote[\s\S]*?<\/blockquote>/gi, '')
           .replace(/<p[^>]*>\s*Fonte:[\s\S]*?<\/p>/gi, '')
@@ -387,7 +387,7 @@ async function buildAndWriteMaterial(spec, { apply = false } = {}) {
   for (const missing of unresolvedRefs) {
     errors.push(`[${spec.id}/Journal] referência não resolvida: {{${missing}}}`);
   }
-  if (spec.requireFullJournalLinks) {
+  if (spec.requireFullJournalLinks !== false) {
     for (const [key] of refIndex.entries()) {
       if (key.startsWith('journal:')) continue;
       if (!referencedKeys.has(key)) {

@@ -149,9 +149,11 @@ async function validateActorPack(pack, extraction) {
   const legado = pack.materialId.startsWith('LEGADO-');
   const mode = legado ? 'debt' : 'gate';
   const packName = path.basename(pack.dir);
+  if (!legado) checkV3NpcSubdocsAndLore(pack.materialId, packName, docs);
   let atores = 0;
   for (const { doc } of docs) {
     checkItemAtaqueRolls(pack.materialId, packName, doc);
+    if (!legado) checkV3FractionalNd(pack.materialId, packName, doc);
     if (doc.type === 'hazard') {
       atores++;
       ok();
@@ -692,6 +694,127 @@ function checkStatblockFidelity(material, actor, extraction) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Gates D1–D5 — Qualidade v3 (ND fracionário, ataque NPC, chatFlavor,
+ * biografia imersiva e integridade @UUID de diários)
+ * ------------------------------------------------------------------ */
+
+function checkV3FractionalNd(material, packName, actor) {
+  if (!actor || !['npc', 'hazard'].includes(actor.type)) return;
+  ok();
+  const ndRaw = String(actor.system?.attributes?.nd ?? '').trim();
+  if (/^0[.,]\d+$/.test(ndRaw)) {
+    fail(material, `${packName} → ${actor.name}`, `Gate D1: ND decimal "${ndRaw}" — use fração canônica (ex.: "1/2", "1/4")`);
+  }
+}
+
+function checkV3NpcSubdocsAndLore(material, packName, docs) {
+  const actorsById = new Map();
+  for (const { key, doc } of docs) {
+    if (key.startsWith('!actors!') && doc && doc.type === 'npc') {
+      actorsById.set(doc._id, doc);
+      // Gate D4 — biografia narrativa imersiva (>= 180 chars fora das blockquotes e Fonte:)
+      ok();
+      const bio = String(doc.system?.detalhes?.biography?.value || '');
+      const bodyOnly = bio
+        .replace(/<blockquote[\s\S]*?<\/blockquote>/gi, '')
+        .replace(/<p[^>]*>\s*Fonte:[\s\S]*?<\/p>/gi, '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      if (bodyOnly.length < 180) {
+        fail(material, `${packName} → ${doc.name}`, `Gate D4: biografia descritiva curta demais (${bodyOnly.length} chars; mínimo 180 chars de história/background)`);
+      }
+    }
+  }
+
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!actors.items!') || !doc) continue;
+    const parentId = key.slice('!actors.items!'.length).split('.')[0];
+    const actor = actorsById.get(parentId);
+    if (!actor) continue;
+
+    // Gate D2 — arma de NPC exige perícia luta/pont marcada como treinada no ator
+    if (doc.type === 'arma') {
+      const atkRoll = (doc.system?.rolls || []).find((r) => r && r.type === 'ataque');
+      const sk = atkRoll?.parts?.[1]?.[0];
+      if (sk && ['luta', 'pont'].includes(sk)) {
+        ok();
+        if (!actor.system?.pericias?.[sk]?.treinado) {
+          fail(material, `${packName} → ${actor.name} / ${doc.name}`, `Gate D2: perícia de ataque "${sk}" não marcada como treinada no ator`);
+        }
+      }
+    }
+
+    // Gate D3 — chatFlavor imersivo em armas, poderes e magias embutidos em NPC
+    if (['arma', 'poder', 'magia'].includes(doc.type)) {
+      ok();
+      const cf = String(doc.system?.chatFlavor || '');
+      const bq = cf.match(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/i);
+      const quoteText = bq ? bq[1].replace(/<[^>]+>/g, '').replace(/^[\s"\u201c\u201d]+|[\s"\u201c\u201d]+$/g, '').trim() : '';
+      const normSimple = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9\u00c0-\u017f]+/g, ' ').trim();
+      if (!quoteText) {
+        fail(material, `${packName} → ${actor.name} / ${doc.name}`, 'Gate D3: chatFlavor sem fala ou onomatopeia em <blockquote>');
+      } else if (normSimple(quoteText) === normSimple(doc.name)) {
+        fail(material, `${packName} → ${actor.name} / ${doc.name}`, `Gate D3: chatFlavor repete apenas o nome do item ("${quoteText}")`);
+      }
+      if (/Habilidade especial ativada!/i.test(cf)) {
+        fail(material, `${packName} → ${actor.name} / ${doc.name}`, 'Gate D3: chatFlavor contém texto genérico proibido ("Habilidade especial ativada!")');
+      }
+      if (/<\/p>\.\s/i.test(cf)) {
+        fail(material, `${packName} → ${actor.name} / ${doc.name}`, 'Gate D3: chatFlavor contém pontuação duplicada "</p>. "');
+      }
+    }
+  }
+}
+
+async function checkV3JournalUuidLinks(modJson) {
+  const packs = modJson.packs || [];
+  const byName = new Map(packs.map((p) => [p.name, p]));
+  const docIdCache = new Map();
+  const loadPackIds = async (packName) => {
+    if (docIdCache.has(packName)) return docIdCache.get(packName);
+    const meta = byName.get(packName);
+    const ids = new Set();
+    if (meta && meta.path) {
+      const dir = path.join(ROOT_DIR, meta.path);
+      if (fs.existsSync(path.join(dir, 'CURRENT'))) {
+        const docs = await readPack(dir);
+        for (const { key, doc } of docs) {
+          if (!key.includes('.') && doc && doc._id) ids.add(doc._id);
+        }
+      }
+    }
+    docIdCache.set(packName, ids);
+    return ids;
+  };
+
+  let journalPacks = 0;
+  let checkedLinks = 0;
+  for (const p of packs) {
+    if (!p || p.type !== 'JournalEntry' || typeof p.path !== 'string') continue;
+    if (p.path.startsWith('packs/legado/') || p.path === 'packs/Diarios_T20') continue;
+    const jDir = path.join(ROOT_DIR, p.path);
+    if (!fs.existsSync(path.join(jDir, 'CURRENT'))) continue;
+    journalPacks++;
+    const matId = materialIdFromPackName(p.path) || p.name.toUpperCase();
+    const docs = await readPack(jDir);
+    for (const { key, doc } of docs) {
+      if (!key.startsWith('!journal.pages!') || !doc?.text?.content) continue;
+      for (const m of String(doc.text.content).matchAll(/@UUID\[Compendium\.compendios-para-t20\.([^.]+)\.(Actor|Item|RollTable|Macro|JournalEntry)\.([a-zA-Z0-9]{16})\]/g)) {
+        const [, targetPack, targetType, targetId] = m;
+        ok();
+        checkedLinks++;
+        const ids = await loadPackIds(targetPack);
+        if (!ids.has(targetId)) {
+          fail(matId, `${p.name} → ${doc.name}`, `Gate D5: link @UUID quebrado → ${targetPack}.${targetType}.${targetId}`);
+        }
+      }
+    }
+  }
+  return { journalPacks, checkedLinks };
+}
+
+/* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
 
@@ -711,8 +834,12 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
 
   for (const packName of packs) {
     const docs = await readPack(path.join(pubDir, packName));
+    checkV3NpcSubdocsAndLore(materialId, packName, docs);
     for (const { doc } of docs) {
-      if (doc.type === 'npc' || doc.type === 'hazard') actors++;
+      if (doc.type === 'npc' || doc.type === 'hazard') {
+        actors++;
+        checkV3FractionalNd(materialId, packName, doc);
+      }
       if (doc.type && ['poder', 'magia', 'arma', 'equipamento', 'consumivel', 'tesouro'].includes(doc.type)) items++;
       checkItemClassification(materialId, packName, doc);
       if (doc.type === 'npc') {
@@ -842,6 +969,12 @@ async function main() {
       }
     }
     console.log(`   Gate A (Itens fora de packs/publicacoes): ${extraItemPacks.length} packs, ${extraItems} itens — ${checks - beforeGateA.checks} checagens, ${errors - beforeGateA.errors} erros`);
+  }
+
+  if (!wantedMaterial) {
+    const beforeD5 = { checks, errors };
+    const d5 = await checkV3JournalUuidLinks(modJson);
+    console.log(`   Gate D5 (Links @UUID em diários não-legado): ${d5.journalPacks} packs, ${d5.checkedLinks} links — ${checks - beforeD5.checks} checagens, ${errors - beforeD5.errors} erros`);
   }
 
   const argJson = process.argv.indexOf('--json');

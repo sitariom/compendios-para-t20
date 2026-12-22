@@ -16,14 +16,45 @@ Every power item SHALL conform to the Tormenta20 Item Creator Macro V8 schemas. 
 - **AND** `system.ativacao.execucao` and `system.ativacao.custo` reflect the published rule text
 - **AND** `system.description.value` contains the verbatim PDF description text with prerequisites in bold
 
-### Requirement: Prohibition of Invented Power Flavor Text
-Artificial, invented, or homebrew roleplay quotes and decorative blockquotes MUST NOT be injected into `system.description.value` or `system.chatFlavor`; `system.chatFlavor` SHALL stay empty unless the published source explicitly provides flavor text.
+### Requirement: Prohibition of Invented Power Flavor Text (Standalone Rule Items)
+For **standalone** player/rule items (e.g. `packs/*-poderes`, `packs/*-magias`, `packs/Itens_T20`), artificial, invented, or homebrew roleplay quotes and decorative blockquotes MUST NOT be injected into `system.description.value` or `system.chatFlavor`; `system.chatFlavor` SHALL stay empty unless the published source explicitly provides flavor text (and MUST NEVER contain `"Habilidade especial ativada!"`).
 
-#### Scenario: Power published without flavor text
-- **GIVEN** a power whose source PDF gives only rules text
+#### Scenario: Standalone power published without flavor text
+- **GIVEN** a standalone power whose source PDF gives only rules text
 - **WHEN** the item document is constructed
 - **THEN** `system.chatFlavor` is empty
 - **AND** `system.description.value` contains no quote or blockquote that the publication does not carry
+
+### Requirement: Immersive Chat Flavor for NPC-Embedded Combat Items
+For **NPC-embedded** subdocuments (`!actors.items!` of types `arma`, `poder`, `magia`), `system.chatFlavor` SHALL display an evocative spoken line or onomatopoeia inside `<blockquote>` followed by a clean narrative action `<p>` (never repeating merely the item's own name such as `"Socão!"` or `"Tridente!"`, never emitting double punctuation `</p>. `, and never using `"Habilidade especial ativada!"`).
+
+#### Scenario: NPC weapon, power or spell produces immersive chat card
+- **GIVEN** an NPC-embedded `arma`, `poder` or `magia` authored with `flavorPhrase` and `flavorAction`
+- **WHEN** `buildWeaponAttack()`, `buildSpecialPower()` or `buildSpellItem()` constructs the item
+- **THEN** `system.chatFlavor` contains a `<blockquote>` quote distinct from the item name
+- **AND** contains no `</p>. ` double-punctuation artifact
+
+#### Scenario: Gate rejects lazy item-name echo or empty NPC chatFlavor
+- **GIVEN** an NPC-embedded `arma`, `poder` or `magia` in a non-legacy pack whose `chatFlavor` lacks a `<blockquote>` or repeats only the item name
+- **WHEN** `v3-pack-writer.js` or `npm run validate:conformance` (Gate D3) runs
+- **THEN** validation fails naming the actor and item
+
+### Requirement: Weapon Attack Builder Parameter Contract
+`buildWeaponAttack()` in `scripts/create-entry.js` SHALL honor all canonical parameter aliases used by declarative authoring scripts: `skill`/`periciaAtaque`, `bonusDano`, `extraDano`/`danoExtra`+`tipoDanoExtra`, `criticoM`/`criticoMargem`, `criticoX`/`criticoMultiplicador`, `ataqueBonusDiff`, `ataques`, and `qtd`.
+
+#### Scenario: Multi-attack weapon with bonus damage and extra elemental damage
+- **GIVEN** `buildWeaponAttack({ name: 'Pancada', skill: 'luta', dano: '2d8', bonusDano: 4, tipoDano: 'impacto', extraDano: [{ formula: '1d6', tipo: 'eletricidade' }], criticoM: 19, criticoX: 3, ataques: 2 })`
+- **WHEN** the weapon item is built
+- **THEN** `system.dano` is `"2d8+4"`, `system.criticoM` is `19`, `system.criticoX` is `3`, `system.ataques` is `2`
+- **AND** `system.rolls` contains `ataque0` (`luta`), `dano1` (`2d8+4`/`impacto`) and `dano2` (`1d6`/`eletricidade`)
+
+### Requirement: Tormenta20 v1.5.015 Armor and Shield ActiveEffects
+Because equipping armor or a shield without an `ActiveEffect` on `type: "npc"` in Tormenta20 `1.5.015` does NOT automatically adjust Defense or armor penalty (`pda`), standalone armor and shield items providing numeric Defense/PDA modifiers SHALL carry canonical `BaseEffect` subdocuments in `!items.effects!`.
+
+#### Scenario: Standalone armor item applies Defense and PDA via ActiveEffect
+- **GIVEN** a standalone armor item (e.g. *Couraça Reforçada*)
+- **WHEN** the item is equipped on an actor in Foundry VTT `13.351` / `tormenta20` `1.5.015`
+- **THEN** its `BaseEffect` subdocument updates `system.attributes.defesa.outros` and `system.pericias.{acro,furt,ladi}.outros`
 
 ### Requirement: Equipment Combat Statistics
 Manufactured and natural weapons, armors, and shields SHALL define complete combat statistics including equipment slot, hands required (`empunhadura`), damage die, damage type (`corte`, `perfuracao`, `impacto`, etc.), critical threat range (`criticoM`) and multiplier (`criticoX`), defense bonus, armor penalty (`penalidade`), range category, and `description` faithful to the official PDF.

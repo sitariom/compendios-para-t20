@@ -16,15 +16,32 @@ context: |
      tipos de dano, ic de imunidades a condições, idiomas, tamanho).
   6. Compêndios em LevelDB ClassicLevel: chaves !actors!, !items!, !macros!,
      !tables!, !journal!, !playlists! e subdocumentos !actors.items!, etc.
-  7. Loop de Auditoria, Validação e Correção (AVRL):
+  7. Loop de Auditoria, Validação e Correção (AVRL) e Arquitetura v3:
      - Auditoria estrutural mandatória com 0 erros via scripts/audit.js.
      - Validação profunda de fidelidade de ficha via
        scripts/validate-threat-sheet-fidelity.js.
-     - Validação de conformidade das edições via
-       scripts/validate-db*-compliance.js.
+     - Validação de conformidade global (Gates A/A2/B/C/D1-D5) via
+       scripts/validate-spec-conformance.js.
      - Remediação cirúrgica de inconsistências e revalidação até 100% de
-       aprovação.
-     - Sincronização contínua do CodeGraph (codegraph sync) para scripts.
+       aprovação (`npm run ci:v3`).
+     - Sincronização contínua do CodeGraph (`codegraph sync`) e QMD (`qmd update`).
+  8. ND Fracionário (< 1): todo ND menor que 1 DEVE ser gravado como fração
+     canônica ("1/2", "1/4", "1/6", "1/8"), nunca decimal ("0.5", "0.25").
+  9. Ataques de NPC: toda arma embutida (`arma`) exige `pericias.luta` ou
+     `pericias.pont` com `treinado: true` e `value` exato do PDF; dano fixo sem
+     "padrao"; `extraDano`, `criticoM`, `criticoX` e `ataques` fiéis à ficha.
+  10. IDs Determinísticos: `v3-pack-writer.js` sempre sobrescreve `_id` de
+      atores, itens, efeitos, diários, páginas, tabelas e macros via `detId()`.
+  11. Contrato Dual de `chatFlavor`: itens standalone de regra (poderes/magias
+      de jogador) mantêm `chatFlavor` vazio sem citação inventada; itens
+      embutidos em NPC (`arma`, `poder`, `magia`) EXIGEM fala ou onomatopeia em
+      `<blockquote>` + ação narrativa limpa (proibido ecoar nome ou `</p>. `).
+  12. Biografias e Diários Auto-Suficientes: toda biografia de NPC exige corpo
+      narrativo imersivo (`>= 180` chars fora das blockquotes e `Fonte:`), e
+      todo diário de aventura deve substituir o PDF com links `@UUID` 100%
+      resolvíveis (`requireFullJournalLinks: true` por padrão).
+  13. Segurança LevelDB Read-Only: nenhum script de auditoria/leitura pode abrir
+      `ClassicLevel` diretamente em `packs/`; sempre copiar para `os.tmpdir()`.
 
 rules:
   proposal:
