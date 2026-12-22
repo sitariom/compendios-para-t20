@@ -953,7 +953,9 @@ function buildSpecialPower({
   effects = []
 }) {
   const finalImg = img || resolveIcon({ name, type: 'poder' });
-  const chatFlavor = `<blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 10px; margin-bottom: 10px; font-style: italic;">"${flavorPhrase || name}"</blockquote><p>${flavorAction || description}. <span style="color: #800000; font-weight: bold;">Habilidade especial ativada!</span></p>`;
+  const chatFlavor = (flavorPhrase || flavorAction)
+    ? `<blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 10px; margin-bottom: 10px; font-style: italic;">"${flavorPhrase || name}"</blockquote>${flavorAction ? `<p>${flavorAction}</p>` : ''}`
+    : '';
 
   const validPowerTypes = ['ability', 'classe', 'concedido', 'geral', 'origem', 'racial', 'distincao', 'complicacao'];
   const finalTipo = validPowerTypes.includes(tipo) ? tipo : 'geral';
@@ -1961,6 +1963,7 @@ function buildHazardActor({
   name,
   nd = '1',
   img = null,
+  tokenTexture = null,
   goal = '',
   effects = '',
   actions = '',
@@ -1968,7 +1971,7 @@ function buildHazardActor({
 }) {
   const _id = generateId();
   const finalImg = img || resolveIcon({ name, type: 'npc' });
-  const tokenSrc = resolveToken({ name });
+  const tokenSrc = tokenTexture || resolveToken({ name });
 
   const actorDoc = {
     _id,

@@ -1,186 +1,286 @@
 {
   "material_id": "RT20-025",
-  "cobertura_pdf": "100% (7/7)",
-  "gerado_em": "2026-11-27T06:55:36.602Z",
+  "cobertura_pdf": "PENDENTE_MAPA",
   "artefatos": [
     {
-      "artefato_id": "actor:rt20-025:5lj7QlBvNNhd03Ry",
-      "nome": "Proles de Ceret'th",
+      "artefato_id": "actor:rt20-025:40e6iNgexeDBfmTx",
+      "nome": "Uma Peleja Muito Esperada",
       "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.Ameacas_T20.Actor.5lj7QlBvNNhd03Ry",
+      "subtipo": "hazard",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.40e6iNgexeDBfmTx",
       "pack_destino_hierarquico": "rt20-025-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        8,
-        9,
-        14,
-        26
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "EM_AUDITORIA_CEGA"
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-025:8Q9cEOfUCYBbfipI",
-      "nome": "Golem de Tharun-Kel",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.Ameacas_T20.Actor.8Q9cEOfUCYBbfipI",
-      "pack_destino_hierarquico": "rt20-025-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        5,
-        6,
-        8,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        21,
-        24,
-        25
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "EM_AUDITORIA_CEGA"
-    },
-    {
-      "artefato_id": "actor:rt20-025:B7UeiV8dWSz76owQ",
-      "nome": "Thorgan Punho de Bronze",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.Ameacas_T20.Actor.B7UeiV8dWSz76owQ",
-      "pack_destino_hierarquico": "rt20-025-ameacas",
-      "paginas_pdf": [
-        2,
-        12,
-        13,
-        19,
-        25,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "EM_AUDITORIA_CEGA"
-    },
-    {
-      "artefato_id": "actor:rt20-025:KoWiaB4rP0QCPlIw",
-      "nome": "Selisse, a Voz de Ferro",
-      "tipo": "Actor",
-      "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.Ameacas_T20.Actor.KoWiaB4rP0QCPlIw",
-      "pack_destino_hierarquico": "rt20-025-ameacas",
-      "paginas_pdf": [
-        2,
-        16,
-        17,
-        19,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "EM_AUDITORIA_CEGA"
-    },
-    {
-      "artefato_id": "actor:rt20-025:Qm2GKboNZbhXMrkY",
+      "artefato_id": "actor:rt20-025:8j7Unlz4mbxs1GYB",
       "nome": "Irina Volensk",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.Ameacas_T20.Actor.Qm2GKboNZbhXMrkY",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.8j7Unlz4mbxs1GYB",
       "pack_destino_hierarquico": "rt20-025-ameacas",
-      "paginas_pdf": [
-        2,
-        26
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "EM_AUDITORIA_CEGA"
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-025:hJWJERQhdJSwwE5v",
+      "artefato_id": "actor:rt20-025:E8BLTtiWA1vuHGqi",
+      "nome": "Proles de Ceret'th",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.E8BLTtiWA1vuHGqi",
+      "pack_destino_hierarquico": "rt20-025-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-025:QaNxVsmGeXYCeSfi",
+      "nome": "Golem de Tharun-Kel",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.QaNxVsmGeXYCeSfi",
+      "pack_destino_hierarquico": "rt20-025-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-025:SlwYRfE1i7HZHbUO",
+      "nome": "Selisse, a Voz de Ferro",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.SlwYRfE1i7HZHbUO",
+      "pack_destino_hierarquico": "rt20-025-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-025:VWdLh4dH5I8v97g3",
       "nome": "Ceret'th",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.Ameacas_T20.Actor.hJWJERQhdJSwwE5v",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.VWdLh4dH5I8v97g3",
       "pack_destino_hierarquico": "rt20-025-ameacas",
-      "paginas_pdf": [
-        2,
-        4,
-        6,
-        7,
-        8,
-        11,
-        14,
-        15,
-        17,
-        18,
-        20,
-        25,
-        26
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "EM_AUDITORIA_CEGA"
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     },
     {
-      "artefato_id": "actor:rt20-025:wGoHaVQwuoTdWBgJ",
+      "artefato_id": "actor:rt20-025:cmgu05kjJiYBGu95",
       "nome": "Kaellarem",
       "tipo": "Actor",
       "subtipo": "npc",
-      "uuid_atual": "Compendium.compendios-para-t20.Ameacas_T20.Actor.wGoHaVQwuoTdWBgJ",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.cmgu05kjJiYBGu95",
       "pack_destino_hierarquico": "rt20-025-ameacas",
-      "paginas_pdf": [
-        2,
-        17,
-        19,
-        26,
-        27
-      ],
-      "origem_rastreavel": "PDF_CORRESPONDENCIA_TEXTUAL",
-      "campos_mapeados": [
-        "_id",
-        "name",
-        "type",
-        "system"
-      ],
-      "status": "EM_AUDITORIA_CEGA"
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-025:cv4eyBs0lsB6f02f",
+      "nome": "Thorgan Punho de Bronze",
+      "tipo": "Actor",
+      "subtipo": "npc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.cv4eyBs0lsB6f02f",
+      "pack_destino_hierarquico": "rt20-025-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "actor:rt20-025:riiJW15R5p7Ke6xE",
+      "nome": "A Porta dos Ventos",
+      "tipo": "Actor",
+      "subtipo": "hazard",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-ameacas.Actor.riiJW15R5p7Ke6xE",
+      "pack_destino_hierarquico": "rt20-025-ameacas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:Qdl0GpA0sLDqZgno",
+      "nome": "Maça Aumentada Maciça",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-armas.Item.Qdl0GpA0sLDqZgno",
+      "pack_destino_hierarquico": "rt20-025-armas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:iSqa47KL74CHeFi1",
+      "nome": "Arco Longo Pungente",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-armas.Item.iSqa47KL74CHeFi1",
+      "pack_destino_hierarquico": "rt20-025-armas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:yMBeYdwBvNvdGlbo",
+      "nome": "Espada Curta Cruel",
+      "tipo": "Item",
+      "subtipo": "arma",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-armas.Item.yMBeYdwBvNvdGlbo",
+      "pack_destino_hierarquico": "rt20-025-armas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:BlcnkBOyzAeQdxih",
+      "nome": "Essência de Mana",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-consumiveis.Item.BlcnkBOyzAeQdxih",
+      "pack_destino_hierarquico": "rt20-025-consumiveis",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:fQEahrTfifMvHsHp",
+      "nome": "Baga-de-Fogo",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-consumiveis.Item.fQEahrTfifMvHsHp",
+      "pack_destino_hierarquico": "rt20-025-consumiveis",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:h0OnJYEGXy3LSUHn",
+      "nome": "Flechas",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-consumiveis.Item.h0OnJYEGXy3LSUHn",
+      "pack_destino_hierarquico": "rt20-025-consumiveis",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:kWDrfBxT0jkHyT5E",
+      "nome": "Poção de Curar Ferimentos (2d8+2 PV)",
+      "tipo": "Item",
+      "subtipo": "consumivel",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-consumiveis.Item.kWDrfBxT0jkHyT5E",
+      "pack_destino_hierarquico": "rt20-025-consumiveis",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "journalentry:rt20-025:tDpgIjEesNe8nopN",
+      "nome": "Fúlgor dos Deuses — Edição 25: Campeões e Condenados",
+      "tipo": "JournalEntry",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-diarios.JournalEntry.tDpgIjEesNe8nopN",
+      "pack_destino_hierarquico": "rt20-025-diarios",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:7cfxcqHUUTHdDEi4",
+      "nome": "Cota de Malha Reforçada",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-equipamentos.Item.7cfxcqHUUTHdDEi4",
+      "pack_destino_hierarquico": "rt20-025-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:Dvp8S2CD90WGYmqb",
+      "nome": "Cetro Elemental (Fogo)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-equipamentos.Item.Dvp8S2CD90WGYmqb",
+      "pack_destino_hierarquico": "rt20-025-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:QB89yPnBKEFWE1WS",
+      "nome": "Couro Batido Reforçado",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-equipamentos.Item.QB89yPnBKEFWE1WS",
+      "pack_destino_hierarquico": "rt20-025-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:QcpOZLBLBP4ZJPRp",
+      "nome": "Símbolo Sagrado (Arsenal)",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-equipamentos.Item.QcpOZLBLBP4ZJPRp",
+      "pack_destino_hierarquico": "rt20-025-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:WTMhNpEMsLjiEXVl",
+      "nome": "Escudo Pesado Espinhoso",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-equipamentos.Item.WTMhNpEMsLjiEXVl",
+      "pack_destino_hierarquico": "rt20-025-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:cyDI0K1qQNw6cnCb",
+      "nome": "Escudo Leve",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-equipamentos.Item.cyDI0K1qQNw6cnCb",
+      "pack_destino_hierarquico": "rt20-025-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:v23ejxYC1mQxME29",
+      "nome": "Meia Armadura Reforçada",
+      "tipo": "Item",
+      "subtipo": "equipamento",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-equipamentos.Item.v23ejxYC1mQxME29",
+      "pack_destino_hierarquico": "rt20-025-equipamentos",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "macro:rt20-025:UnsoWSVHMEd3opRj",
+      "nome": "Campeões e Condenados — Rastreador & Testes (Edição 25)",
+      "tipo": "Macro",
+      "subtipo": "script",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-macros.Macro.UnsoWSVHMEd3opRj",
+      "pack_destino_hierarquico": "rt20-025-macros",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:MT2vkOIXCMWEIEgx",
+      "nome": "Marca de Arsenal (Aprimorada)",
+      "tipo": "Item",
+      "subtipo": "poder",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-poderes.Item.MT2vkOIXCMWEIEgx",
+      "pack_destino_hierarquico": "rt20-025-poderes",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "rolltable:rt20-025:BTTwHslHBugAMCas",
+      "nome": "Encontros Aleatórios (1d6) — Fúlgor dos Deuses #25",
+      "tipo": "RollTable",
+      "subtipo": "doc",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-tabelas.RollTable.BTTwHslHBugAMCas",
+      "pack_destino_hierarquico": "rt20-025-tabelas",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
+    },
+    {
+      "artefato_id": "item:rt20-025:F3LgynkGib4Vo82S",
+      "nome": "Coração Reluzente de Ceret'th",
+      "tipo": "Item",
+      "subtipo": "tesouro",
+      "uuid_atual": "Compendium.compendios-para-t20.rt20-025-tesouros.Item.F3LgynkGib4Vo82S",
+      "pack_destino_hierarquico": "rt20-025-tesouros",
+      "campos_mapeados": [],
+      "status": "PROCESSADO_VALIDACAO_PENDENTE"
     }
   ]
 }

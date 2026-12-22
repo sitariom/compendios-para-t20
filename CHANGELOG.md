@@ -1,5 +1,22 @@
 # Changelog
 
+## v3.0.0 - 2026-12-21
+
+- **Reset limpo da base processada + nova arquitetura declarativa `v3.0.0` + 2 pilotos verificados (`PUB-VOZ-DAS-MARES` e `RT20-025`)**:
+  - **Backup e limpeza de escopo**:
+    - Backup completo preservado na tag git `archive-pre-reset-v2.10.1` (`41e3331`).
+    - Removidos os **510 packs** processados anteriormente (`packs/livros`, `packs/publicacoes`, `packs/revistas`) e o estado antigo de `catalogo/`.
+    - Preservados integralmente os **6 packs raiz** + **50 packs de `packs/legado/*`** (**56 packs**, `5.558` artefatos manuais).
+  - **Correções de causa-raiz (`scripts/create-entry.js`, `scripts/lib/v3-pack-writer.js`)**:
+    - `buildHazardActor()` agora respeita `tokenTexture` em vez de cair no hash aleatório de `resolveToken()`.
+    - `buildSpecialPower()` não inventa mais `chatFlavor` artificial (`"Habilidade especial ativada!"`).
+    - Novo validador/gravador declarativo `scripts/lib/v3-pack-writer.js` bloqueando placeholders, ícones não verificados, tokens inexistentes, `ActiveEffects`/subdocumentos inline, `defesa.base + des !== defesa.value`, `< 34` perícias, `CD <n>` em magias e macros sem `async try/catch`.
+  - **Pilotos reconstruídos diretamente dos PDFs originais (`73` packs totais no `module.json`)**:
+    - **`PUB-VOZ-DAS-MARES` (`scripts/pilots/pub-voz-das-mares.js`)**: `9` atores (`8` NPC + `1` hazard, `32` itens embutidos, `9` `ActiveEffects`), `20` itens standalone (`9` `ActiveEffects`), `3` tabelas, `1` diário e `1` macro.
+    - **`RT20-025` (`scripts/pilots/rt20-025.js`)**: `9` atores (`7` NPC + `2` hazards, `45` itens embutidos incl. `7` magias e `18` poderes, `25` `ActiveEffects`), `16` itens standalone (`9` `ActiveEffects`, antes `0`), `1` tabela, `1` diário e `1` macro.
+    - Todos os tokens 2MTT PNG conferidos semanticamente (ex.: `Selisse` → `warforgedsoldier.png`, `Golem de Tharun-Kel` → `irongolem.png`, `Ceret'th` → `stormelemental.png`, `Thorgan` → `dwarffighter2.png`).
+  - **Validações**: `test:packs` **6/6 pass**, `audit` **100% (0 erros)**, `validate:conformance` **14.333 checagens / 0 erros**.
+
 ## v2.10.1 - 2026-12-21
 
 - **Fechamento da validação Playwright v2.10.0, higiene de pastas/títulos/macros e prevenção de churn LevelDB**:

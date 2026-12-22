@@ -1,0 +1,350 @@
+#!/usr/bin/env node
+/**
+ * Motor Canônico v3.0.0 de Validação e Gravação de Compêndios Tormenta20 (Foundry v13 / T20 v1.5.015).
+ *
+ * Princípios:
+ *  - Zero regex heurístico para extração: recebe especificações declarativas lidas diretamente do PDF.
+ *  - Zero token aleatório por hash: exige token 2-Minute Tabletop válido existente em `assets/tokens/`.
+ *  - Zero ActiveEffect inline: sempre grava subdocumentos em `!items.effects!` e `!actors.items.effects!`.
+ *  - Zero item de ator omitido: cada ataque, equipamento, poder e magia vira subdocumento em `!actors.items!`.
+ *  - Zero flavor text inventado em poderes (`chatFlavor` vazio quando não houver citação da fonte).
+ *  - Zero CD numérica dentro de `magia` (a CD vive em `actor.system.attributes.cd`).
+ */
+
+const crypto = require('crypto');
+const fs = require('fs');
+const path = require('path');
+const { ClassicLevel } = require('classic-level');
+const { registrarPack } = require('./packs');
+const { isVerifiedIconPath } = require('../icon-resolver');
+const { buildRollTable, buildJournalEntry, buildMacro } = require('../create-entry');
+
+const ROOT = path.resolve(__dirname, '..', '..');
+const MODULE_PATH = path.join(ROOT, 'module.json');
+
+const DOC_TYPE_TO_SLUG = {
+  Actor: () => 'ameacas',
+  JournalEntry: () => 'diarios',
+  RollTable: () => 'tabelas',
+  Macro: () => 'macros',
+  Item: (subtype) => {
+    const map = {
+      arma: 'armas',
+      armadura: 'equipamentos',
+      equipamento: 'equipamentos',
+      consumivel: 'consumiveis',
+      poder: 'poderes',
+      magia: 'magias',
+      tesouro: 'tesouros',
+      classe: 'classes',
+      race: 'racas',
+      comodo: 'bases',
+      mobilia: 'bases'
+    };
+    return map[subtype] || 'itens';
+  }
+};
+
+const SLUG_LABELS = {
+  ameacas: 'Ameaças',
+  armas: 'Armas',
+  equipamentos: 'Equipamentos',
+  consumiveis: 'Consumíveis',
+  poderes: 'Poderes',
+  magias: 'Magias',
+  tesouros: 'Tesouros',
+  classes: 'Classes',
+  racas: 'Raças',
+  bases: 'Domínios & Bases',
+  itens: 'Itens',
+  diarios: 'Diários',
+  tabelas: 'Tabelas',
+  macros: 'Macros'
+};
+
+function detId(seed) {
+  const digest = crypto.createHash('sha256').update(String(seed)).digest();
+  const alpha = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+  let out = '';
+  for (let i = 0; i < 16; i++) out += alpha[digest[i] % alpha.length];
+  return out;
+}
+
+function assertLocalModuleAsset(relFoundryPath, ctx) {
+  const prefix = 'modules/compendios-para-t20/';
+  if (!String(relFoundryPath || '').startsWith(prefix)) {
+    throw new Error(`[${ctx}] Token deve vir de ${prefix}assets/tokens/: "${relFoundryPath}"`);
+  }
+  const disk = path.join(ROOT, relFoundryPath.slice(prefix.length));
+  if (!fs.existsSync(disk)) {
+    throw new Error(`[${ctx}] Token inexistente no disco: ${disk}`);
+  }
+}
+
+function assertIconOk(img, ctx) {
+  if (!img || /mystery-man\.svg|item-bag\.svg/i.test(img)) {
+    throw new Error(`[${ctx}] Placeholder proibido em img: "${img}"`);
+  }
+  if (img.startsWith('modules/compendios-para-t20/')) {
+    assertLocalModuleAsset(img, ctx);
+    return;
+  }
+  if (!isVerifiedIconPath(img)) {
+    throw new Error(`[${ctx}] Ícone não verificado no sistema Tormenta20: "${img}"`);
+  }
+}
+
+function assignDeterministicSubIds(materialId, scope, actorOrItemDoc, embedded) {
+  actorOrItemDoc._id = actorOrItemDoc._id && /^[a-zA-Z0-9]{16}$/.test(actorOrItemDoc._id)
+    ? actorOrItemDoc._id
+    : detId(`${materialId}:${scope}:${actorOrItemDoc.name}`);
+
+  for (const e of embedded) {
+    if (e.key.includes('.items!') && !e.key.includes('.effects!')) {
+      const itemId = detId(`${materialId}:actor:${actorOrItemDoc.name}:item:${e.doc.type}:${e.doc.name}`);
+      e._oldId = e.doc._id;
+      e.doc._id = itemId;
+    }
+  }
+  const idMap = new Map(embedded.filter((e) => e._oldId).map((e) => [e._oldId, e.doc._id]));
+  if (Array.isArray(actorOrItemDoc.items)) {
+    actorOrItemDoc.items = actorOrItemDoc.items.map((id) => idMap.get(id) || id);
+  }
+  for (const e of embedded) {
+    if (e.typePath === '!actors.items!') {
+      e.key = `!actors.items!${actorOrItemDoc._id}.${e.doc._id}`;
+    } else if (e.typePath === '!actors.items.effects!') {
+      const parts = e.key.split('!')[2].split('.');
+      const newItemId = idMap.get(parts[1]) || parts[1];
+      const newEffId = detId(`${materialId}:actor:${actorOrItemDoc.name}:eff:${newItemId}:${e.doc.name}`);
+      e._oldEffId = e.doc._id;
+      e.doc._id = newEffId;
+      e.key = `!actors.items.effects!${actorOrItemDoc._id}.${newItemId}.${newEffId}`;
+      const parentItem = embedded.find((x) => x.typePath === '!actors.items!' && x.doc._id === newItemId);
+      if (parentItem && Array.isArray(parentItem.doc.effects)) {
+        parentItem.doc.effects = parentItem.doc.effects.map((x) => (x === e._oldEffId ? newEffId : x));
+      }
+    }
+  }
+  for (const e of embedded) {
+    delete e._oldId;
+    delete e._oldEffId;
+  }
+}
+
+function validateSpec(spec) {
+  const errors = [];
+  const check = (cond, msg) => { if (!cond) errors.push(msg); };
+
+  check(spec.id && spec.packPrefix && spec.basePath, 'Metadados obrigatórios: id, packPrefix, basePath');
+
+  for (const a of spec.actors || []) {
+    const doc = a.actorDoc || a.actor || a;
+    const emb = a.embeddedDocs || a.embedded || [];
+    const ctx = `${spec.id}/Actor:${doc.name}`;
+    try { assertLocalModuleAsset(doc.prototypeToken?.texture?.src, ctx); } catch (e) { errors.push(e.message); }
+    try { assertIconOk(doc.img, ctx); } catch (e) { errors.push(e.message); }
+    check(/^[a-zA-Z0-9]{16}$/.test(doc._id || ''), `[${ctx}] _id inválido: ${doc._id}`);
+
+    if (doc.type === 'npc') {
+      const bio = doc.system?.detalhes?.biography?.value || '';
+      check(bio.includes('#800000') && bio.includes('#006400') && /Fonte:/i.test(bio), `[${ctx}] biografia sem contrato dupla voz + Fonte`);
+      const des = Number(doc.system?.atributos?.des?.value ?? 0);
+      const def = doc.system?.attributes?.defesa;
+      check(def && Number(def.base) + des === Number(def.value), `[${ctx}] defesa incoerente (${def?.base}+${des}!=${def?.value})`);
+      check(Object.keys(doc.system?.pericias || {}).length >= 34, `[${ctx}] < 34 perícias`);
+      const mov = doc.system?.attributes?.movement;
+      check(mov && ['walk', 'burrow', 'climb', 'fly', 'swim'].every((k) => mov[k] !== undefined), `[${ctx}] movimento incompleto`);
+      check(Array.isArray(doc.items) && doc.items.every((x) => typeof x === 'string'), `[${ctx}] actor.items deve conter apenas IDs string`);
+
+      const subItems = emb.filter((e) => e.typePath === '!actors.items!');
+      for (const si of subItems) {
+        const sc = `${ctx}/Item:${si.doc.name}`;
+        try { assertIconOk(si.doc.img, sc); } catch (e) { errors.push(e.message); }
+        check(Array.isArray(si.doc.effects) && si.doc.effects.every((x) => typeof x === 'string'), `[${sc}] effects deve conter apenas IDs`);
+        if (si.doc.type === 'equipamento') {
+          check(si.doc.system?.equipado === false, `[${sc}] equipamento em NPC deve ter equipado=false`);
+        }
+        if (si.doc.type === 'magia') {
+          const txt = `${si.doc.system?.resistencia?.txt || ''} ${si.doc.system?.description?.value || ''}`;
+          check(!/\bCD\s*\d+/i.test(txt), `[${sc}] magia não pode conter CD numérica`);
+          check(Number(si.doc.system?.circulo) >= 1 && Number(si.doc.system?.circulo) <= 5, `[${sc}] círculo inválido`);
+          check(['arc', 'div', 'uni'].includes(si.doc.system?.tipo), `[${sc}] tipo de magia inválido`);
+          check(['abj', 'adv', 'con', 'enc', 'evo', 'ilu', 'nec', 'tra'].includes(si.doc.system?.escola), `[${sc}] escola inválida`);
+        }
+        if (si.doc.type === 'arma') {
+          const rAtk = (si.doc.system?.rolls || []).find((r) => r.type === 'ataque');
+          check(Boolean(rAtk), `[${sc}] arma sem rolagem de ataque`);
+          if (rAtk) {
+            const p1 = rAtk.parts?.[1]?.[0];
+            check(['luta', 'pont'].includes(p1), `[${sc}] parts[1][0] inválido: "${p1}"`);
+          }
+        }
+      }
+    } else if (doc.type === 'hazard') {
+      const det = doc.system?.detalhes || {};
+      check(Boolean(det.goal && det.effects && det.actions), `[${ctx}] hazard sem goal/effects/actions`);
+    }
+  }
+
+  for (const it of spec.items || []) {
+    const doc = it.item || it;
+    const effs = it.effects || [];
+    const ctx = `${spec.id}/Item:${doc.name}`;
+    try { assertIconOk(doc.img, ctx); } catch (e) { errors.push(e.message); }
+    check(/^[a-zA-Z0-9]{16}$/.test(doc._id || ''), `[${ctx}] _id inválido: ${doc._id}`);
+    check(Array.isArray(doc.effects) && doc.effects.every((x) => typeof x === 'string'), `[${ctx}] item.effects deve conter apenas IDs string`);
+    if (effs.length > 0) {
+      check(effs.every((ef) => ef.type === 'base' && /^[a-zA-Z0-9]{16}$/.test(ef._id)), `[${ctx}] ActiveEffect fora do BaseEffect DataModel`);
+    }
+    if (doc.type === 'poder') {
+      check(!String(doc.system?.chatFlavor || '').includes('Habilidade especial ativada!'), `[${ctx}] chatFlavor inventado`);
+    }
+    if (doc.type === 'magia') {
+      const txt = `${doc.system?.resistencia?.txt || ''} ${doc.system?.description?.value || ''}`;
+      check(!/\bCD\s*\d+/i.test(txt), `[${ctx}] magia não pode conter CD numérica`);
+    }
+  }
+
+  for (const m of spec.macros || []) {
+    const ctx = `${spec.id}/Macro:${m.name}`;
+    if (m.type === 'script') {
+      check(/\basync\b/.test(m.command) && /\btry\s*\{/.test(m.command), `[${ctx}] macro sem wrapper async try/catch`);
+      try { new Function(m.command); } catch (e) { errors.push(`[${ctx}] erro de sintaxe JS: ${e.message}`); }
+    }
+  }
+
+  return errors;
+}
+
+async function writePack(packDir, entries) {
+  if (fs.existsSync(packDir)) fs.rmSync(packDir, { recursive: true, force: true });
+  fs.mkdirSync(packDir, { recursive: true });
+  const db = new ClassicLevel(packDir, { keyEncoding: 'utf8', valueEncoding: 'utf8' });
+  await db.open();
+  try {
+    const batch = db.batch();
+    for (const [k, v] of entries) {
+      batch.put(k, JSON.stringify(v));
+    }
+    await batch.write();
+  } finally {
+    await db.close();
+  }
+}
+
+async function buildAndWriteMaterial(spec, { apply = false } = {}) {
+  const buckets = new Map();
+  const push = (docType, subtype, key, doc) => {
+    const slug = DOC_TYPE_TO_SLUG[docType](subtype);
+    if (!buckets.has(slug)) buckets.set(slug, { docType, entries: [] });
+    buckets.get(slug).entries.push([key, doc]);
+  };
+
+  // Actors (NPCs & Hazards)
+  for (const entry of spec.actors || []) {
+    const doc = entry.actorDoc || entry.actor || entry;
+    const embedded = entry.embeddedDocs || entry.embedded || [];
+    doc.folder = null;
+    assignDeterministicSubIds(spec.id, 'actor', doc, embedded);
+    push('Actor', doc.type, `!actors!${doc._id}`, doc);
+    for (const sub of embedded) {
+      push('Actor', doc.type, sub.key, sub.doc);
+    }
+  }
+
+  // Standalone Items + Effects
+  for (const entry of spec.items || []) {
+    const doc = entry.item;
+    const effs = entry.effects || [];
+    doc.folder = null;
+    doc._id = detId(`${spec.id}:item:${doc.type}:${doc.name}`);
+    const effIds = [];
+    for (const ef of effs) {
+      ef._id = detId(`${spec.id}:item:${doc.type}:${doc.name}:eff:${ef.name}`);
+      effIds.push(ef._id);
+      push('Item', doc.type, `!items.effects!${doc._id}.${ef._id}`, ef);
+    }
+    doc.effects = effIds;
+    push('Item', doc.type, `!items!${doc._id}`, doc);
+  }
+
+  // Journals
+  for (const jSpec of spec.journals || []) {
+    const normPages = (jSpec.pages || []).map((p) => ({ ...p, text: String(p.text ?? p.content ?? '') }));
+    const journalDoc = buildJournalEntry({ ...jSpec, pages: normPages, folder: null });
+    const rawPages = Array.isArray(journalDoc.pages) ? journalDoc.pages : [];
+    journalDoc._id = detId(`${spec.id}:journal:${journalDoc.name}`);
+    const pageIds = [];
+    for (const p of rawPages) {
+      if (typeof p === 'string') { pageIds.push(p); continue; }
+      const pid = detId(`${spec.id}:journal:${journalDoc.name}:page:${p.name}`);
+      pageIds.push(pid);
+      p._id = pid;
+      push('JournalEntry', 'doc', `!journal.pages!${journalDoc._id}.${pid}`, p);
+    }
+    journalDoc.pages = pageIds;
+    push('JournalEntry', 'doc', `!journal!${journalDoc._id}`, journalDoc);
+  }
+
+  // RollTables
+  for (const tSpec of spec.tables || []) {
+    const tableDoc = buildRollTable({ ...tSpec, folder: null });
+    const rawResults = Array.isArray(tableDoc.results) ? tableDoc.results : [];
+    tableDoc._id = detId(`${spec.id}:table:${tableDoc.name}`);
+    const resIds = [];
+    for (const r of rawResults) {
+      if (typeof r === 'string') { resIds.push(r); continue; }
+      const rid = detId(`${spec.id}:table:${tableDoc.name}:res:${r.range?.join('-')}:${r.text || r.name}`);
+      resIds.push(rid);
+      r._id = rid;
+      push('RollTable', 'doc', `!tables.results!${tableDoc._id}.${rid}`, r);
+    }
+    tableDoc.results = resIds;
+    push('RollTable', 'doc', `!tables!${tableDoc._id}`, tableDoc);
+  }
+
+  // Macros
+  for (const mSpec of spec.macros || []) {
+    const mDoc = buildMacro({ ...mSpec, folder: null });
+    mDoc._id = detId(`${spec.id}:macro:${mDoc.name}`);
+    push('Macro', mDoc.type, `!macros!${mDoc._id}`, mDoc);
+  }
+
+  const errors = validateSpec(spec);
+  if (errors.length > 0) {
+    throw new Error(`Falha de validação em ${spec.id} (${errors.length} erro(s)):\n  - ${errors.join('\n  - ')}`);
+  }
+
+  const summary = { id: spec.id, apply, packs: {} };
+  const mod = JSON.parse(fs.readFileSync(MODULE_PATH, 'utf8'));
+
+  for (const [slug, { docType, entries }] of buckets.entries()) {
+    const packName = `${spec.packPrefix}-${slug}`;
+    const packPath = `${spec.basePath}/${packName}`;
+    const label = `${SLUG_LABELS[slug] || slug} (${spec.tituloCurto || spec.titulo})`;
+    summary.packs[packName] = entries.length;
+
+    if (apply) {
+      await writePack(path.join(ROOT, packPath), entries);
+      registrarPack(mod, {
+        packName,
+        label,
+        packPath,
+        type: docType,
+        folderRaiz: spec.folderRaiz,
+        folderCampanha: spec.folderCampanha || undefined,
+        folderNome: spec.folderNome
+      });
+    }
+  }
+
+  if (apply) {
+    mod.packs.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+    fs.writeFileSync(MODULE_PATH, JSON.stringify(mod, null, 2) + '\n');
+  }
+
+  return summary;
+}
+
+module.exports = { detId, validateSpec, buildAndWriteMaterial, writePack };
