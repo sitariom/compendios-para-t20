@@ -180,6 +180,8 @@ function validateSpec(spec) {
           if (rAtk) {
             const p1 = rAtk.parts?.[1]?.[0];
             check(['luta', 'pont'].includes(p1), `[${sc}] parts[1][0] inválido: "${p1}"`);
+            const skillObj = doc.system?.pericias?.[p1];
+            check(Boolean(skillObj && skillObj.treinado === true), `[${sc}] perícia de ataque "${p1}" não marcada como treinada no ator (verifique bônus de ataque!)`);
           }
         }
       }
@@ -315,7 +317,68 @@ async function buildAndWriteMaterial(spec, { apply = false } = {}) {
     push('Macro', mDoc.type, `!macros!${mDoc._id}`, mDoc);
   }
 
+  // Resolve placeholders {{actor|item|table|macro|journal:Nome[|Label]}} → @UUID[Compendium.compendios-para-t20.<pack>.<DocType>.<id>]{Label}
+  const refIndex = new Map();
+  const registerRef = (kind, docName, packName, docType, id) => {
+    refIndex.set(`${kind}:${docName}`, { uuid: `Compendium.compendios-para-t20.${packName}.${docType}.${id}`, docName, kind });
+  };
+  for (const entry of spec.actors || []) {
+    const doc = entry.actorDoc || entry.actor || entry;
+    registerRef('actor', doc.name, `${spec.packPrefix}-ameacas`, 'Actor', doc._id);
+  }
+  for (const entry of spec.items || []) {
+    const doc = entry.item;
+    const slug = DOC_TYPE_TO_SLUG.Item(doc.type);
+    registerRef('item', doc.name, `${spec.packPrefix}-${slug}`, 'Item', doc._id);
+  }
+  for (const [slug, { docType, entries }] of buckets.entries()) {
+    const packName = `${spec.packPrefix}-${slug}`;
+    for (const [k, doc] of entries) {
+      if (k.startsWith('!tables!')) registerRef('table', doc.name, packName, docType, doc._id);
+      if (k.startsWith('!macros!')) registerRef('macro', doc.name, packName, docType, doc._id);
+      if (k.startsWith('!journal!')) registerRef('journal', doc.name, packName, docType, doc._id);
+    }
+  }
+
+  const unresolvedRefs = [];
+  const referencedKeys = new Set();
+  const resolveJournalTokens = (html) => String(html || '').replace(
+    /\{\{(actor|item|table|macro|journal):([^}|]+?)(?:\|([^}]+?))?\}\}/g,
+    (_, kind, rawName, rawLabel) => {
+      const name = rawName.trim();
+      const key = `${kind}:${name}`;
+      const hit = refIndex.get(key);
+      if (!hit) {
+        unresolvedRefs.push(key);
+        return rawLabel ? rawLabel.trim() : name;
+      }
+      referencedKeys.add(key);
+      const label = (rawLabel || name).trim();
+      return `@UUID[${hit.uuid}]{${label}}`;
+    }
+  );
+
+  for (const [slug, { entries }] of buckets.entries()) {
+    if (slug !== 'diarios') continue;
+    for (const [k, doc] of entries) {
+      if (k.startsWith('!journal.pages!') && doc.text && typeof doc.text.content === 'string') {
+        doc.text.content = resolveJournalTokens(doc.text.content);
+      }
+    }
+  }
+
   const errors = validateSpec(spec);
+  for (const missing of unresolvedRefs) {
+    errors.push(`[${spec.id}/Journal] referência não resolvida: {{${missing}}}`);
+  }
+  if (spec.requireFullJournalLinks) {
+    for (const [key] of refIndex.entries()) {
+      if (key.startsWith('journal:')) continue;
+      if (!referencedKeys.has(key)) {
+        errors.push(`[${spec.id}/Journal] documento não linkado no diário: ${key}`);
+      }
+    }
+  }
   if (errors.length > 0) {
     throw new Error(`Falha de validação em ${spec.id} (${errors.length} erro(s)):\n  - ${errors.join('\n  - ')}`);
   }

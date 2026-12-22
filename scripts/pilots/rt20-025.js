@@ -25,6 +25,7 @@ const {
   buildCanonicalBiography
 } = require('../create-entry');
 const { buildAndWriteMaterial } = require('../lib/v3-pack-writer');
+const { buildRt20025Journal } = require('./journals/rt20-025-journal');
 
 const ICONS = {
   arcoLongo: 'systems/tormenta20/icons/itens/equipamentos/arco-longo.webp',
@@ -97,7 +98,7 @@ function buildSpec() {
       img: T('2mtt/irongolem.png'),
       atributos: { for: 3, des: 1, con: 3, int: -5, sab: 0, car: -5 },
       attributes: { pv: { value: 40, max: 40 }, pm: { value: 0, max: 0 }, defesa: { value: 15 } },
-      pericias: { inic: 3, perc: 2, fort: 11, refl: 5, vont: 0 },
+      pericias: { luta: 10, inic: 3, perc: 2, fort: 11, refl: 5, vont: 0 },
       biography: buildCanonicalBiography({
         nome: 'Golem de Tharun-Kel',
         citacao: 'Clank… bzzzt!',
@@ -160,7 +161,7 @@ function buildSpec() {
       img: T('2mtt/stormelemental.png'),
       atributos: { for: 5, des: 3, con: 3, int: -4, sab: 0, car: -2 },
       attributes: { pv: { value: 200, max: 200 }, pm: { value: 0, max: 0 }, defesa: { value: 24 } },
-      pericias: { inic: 5, perc: 4, fort: 17, refl: 5, vont: 11 },
+      pericias: { luta: 17, inic: 5, perc: 4, fort: 17, refl: 5, vont: 11 },
       biography: buildCanonicalBiography({
         nome: "Ceret'th",
         citacao: 'Vrooooom—crack!',
@@ -181,6 +182,7 @@ function buildSpec() {
           dano: '2d6',
           bonusDano: 0,
           tipoDano: 'corte',
+          ataques: 2,
           criticoM: 19,
           criticoX: 2,
           description: '<p><strong>Corpo a Corpo:</strong> Lufada lacerante x2 +17 (2d6 corte, 19).</p>'
@@ -256,7 +258,7 @@ function buildSpec() {
       img: T('2mtt/airelemental2.png'),
       atributos: { for: 3, des: 5, con: 1, int: -5, sab: 0, car: -2 },
       attributes: { pv: { value: 45, max: 45 }, pm: { value: 0, max: 0 }, defesa: { value: 18 } },
-      pericias: { inic: 9, perc: 2, fort: 10, refl: 15, vont: 5 },
+      pericias: { luta: 16, inic: 9, perc: 2, fort: 10, refl: 15, vont: 5 },
       biography: buildCanonicalBiography({
         nome: "Proles de Ceret'th",
         citacao: 'Zzzt—fwoosh!',
@@ -277,6 +279,7 @@ function buildSpec() {
           dano: '2d6',
           bonusDano: 0,
           tipoDano: 'corte',
+          ataques: 2,
           criticoM: 19,
           criticoX: 2,
           description: '<p><strong>Corpo a Corpo:</strong> [Bando] Lufada lacerante x2 +16 (2d6 corte, 19).</p>'
@@ -409,7 +412,7 @@ function buildSpec() {
       img: T('2mtt/elfrogue7.png'),
       atributos: { for: 2, des: 6, con: -1, int: 1, sab: 3, car: 0 },
       attributes: { pv: { value: 49, max: 49 }, pm: { value: 0, max: 0 }, defesa: { value: 21 } },
-      pericias: { inic: 9, perc: 6, fort: 4, refl: 11, vont: 8 },
+      pericias: { pont: 12, inic: 9, perc: 6, fort: 4, refl: 11, vont: 8 },
       biography: buildCanonicalBiography({
         nome: 'Kaellarem',
         citacao: 'Não importa quantas vezes se cai, e sim quantas se levanta.',
@@ -489,7 +492,7 @@ function buildSpec() {
       img: T('2mtt/dwarffighter2.png'),
       atributos: { for: 4, des: 0, con: 5, int: -1, sab: 1, car: 1 },
       attributes: { pv: { value: 70, max: 70 }, pm: { value: 0, max: 0 }, defesa: { value: 28 } },
-      pericias: { inic: 3, perc: 4, fort: 10, refl: 5, vont: 6 },
+      pericias: { luta: 10, inic: 3, perc: 4, fort: 10, refl: 5, vont: 6 },
       biography: buildCanonicalBiography({
         nome: 'Thorgan Punho de Bronze',
         citacao: 'Cada batalha é o torneio final!',
@@ -563,7 +566,7 @@ function buildSpec() {
       img: T('2mtt/warforgedsoldier.png'),
       atributos: { for: 3, des: -1, con: 4, int: 0, sab: 5, car: 1 },
       attributes: { pv: { value: 51, max: 51 }, pm: { value: 25, max: 25 }, defesa: { value: 24 }, conjuracao: 'sab' },
-      pericias: { inic: 2, perc: 8, fort: 9, refl: 4, vont: 10 },
+      pericias: { luta: 10, inic: 2, perc: 8, fort: 9, refl: 4, vont: 10 },
       biography: buildCanonicalBiography({
         nome: 'Selisse, a Voz de Ferro',
         citacao: 'Quem carrega a marca de Arsenal não choraminga desvantagens.',
@@ -1006,21 +1009,7 @@ function buildSpec() {
     }
   ];
 
-  const journals = [
-    {
-      name: 'Fúlgor dos Deuses — Edição 25: Campeões e Condenados',
-      pages: [
-        {
-          name: 'Jornada & Ruínas (pp. 7–15)',
-          content: '<h2>Rastros de Vento (p. 7)</h2><p>Teste estendido (CD 22, 3 sucessos) com encontros aleatórios (1d6).</p><h2>A Porta dos Ventos (p. 12)</h2><p>Perigo complexo ND 5 (4 sucessos antes de 3 falhas).</p><h2>Soldados do Relâmpago (p. 13)</h2><p>Combate contra <em>Golens de Tharun-Kel</em> (ND 1).</p><h2>Câmara de Ceret’th (pp. 14–15)</h2><p>Combate contra <em>Ceret’th</em> (ND 5) e <em>Proles de Ceret’th</em> (ND 4).</p>'
-        },
-        {
-          name: 'Os Pretendentes ao Martelo (pp. 16–24)',
-          content: '<p>Confronto com o grupo rival (<em>Irina Volensk</em>, <em>Kaellarem</em>, <em>Thorgan Punho de Bronze</em> e <em>Selisse, a Voz de Ferro</em>), perigo complexo <em>Uma Peleja Muito Esperada</em> (ND 5), veredito de Arsenal (p. 21) e revelação de Grizzik (p. 21).</p>'
-        }
-      ]
-    }
-  ];
+  const journals = buildRt20025Journal();
 
   const macros = [
     {
@@ -1092,7 +1081,8 @@ function buildSpec() {
     items,
     tables,
     journals,
-    macros
+    macros,
+    requireFullJournalLinks: true
   };
 }
 

@@ -24,6 +24,7 @@ const {
   buildCanonicalBiography
 } = require('../create-entry');
 const { buildAndWriteMaterial } = require('../lib/v3-pack-writer');
+const { buildVozDasMaresJournal } = require('./journals/pub-voz-das-mares-journal');
 
 const ICONS = {
   tridente: 'systems/tormenta20/icons/itens/equipamentos/tridente.webp',
@@ -124,7 +125,7 @@ function buildSpec() {
       img: T('nerites.png'),
       atributos: { for: 2, des: 3, con: 3, int: -1, sab: 1, car: 2 },
       attributes: { pv: { value: 65, max: 65 }, pm: { value: 0, max: 0 }, defesa: { value: 20 } },
-      pericias: { inic: 5, perc: 3, fort: 5, refl: 11, vont: 4, dipl: 5, sobr: 4, reli: 6 },
+      pericias: { luta: 9, inic: 5, perc: 3, fort: 5, refl: 11, vont: 4, dipl: 5, sobr: 4, reli: 6 },
       biography: buildCanonicalBiography({
         nome: 'Nerites',
         citacao: 'Vocês chegaram longe demais, invasores do mundo seco. Partam agora ou sofrerão a ira do próprio Oceano, através de sua fiel serva, Nerites!',
@@ -145,6 +146,7 @@ function buildSpec() {
           dano: '1d8',
           bonusDano: 6,
           tipoDano: 'perfuracao',
+          ataques: 2,
           criticoM: 20,
           criticoX: 2,
           description: '<p><strong>Corpo a Corpo:</strong> Tridente x2 +9 (1d8+6, perfuração).</p>'
@@ -202,7 +204,7 @@ function buildSpec() {
       img: T('capanga-de-deenar.png'),
       atributos: { for: 1, des: 2, con: 1, int: 0, sab: -1, car: 0 },
       attributes: { pv: { value: 6, max: 6 }, pm: { value: 0, max: 0 }, defesa: { value: 13 } },
-      pericias: { inic: 4, perc: 1, fort: 1, refl: 4, vont: 3, furt: 6 },
+      pericias: { luta: 7, inic: 4, perc: 1, fort: 1, refl: 4, vont: 3, furt: 6 },
       biography: buildCanonicalBiography({
         nome: 'Capanga de Deenar',
         citacao: 'Respiradores de Ar! Não são bem-vindos aqui. Voltem antes que se arrependam de pisar no território do chefe Deenar!',
@@ -276,7 +278,7 @@ function buildSpec() {
       img: T('seguidor-de-nerites.png'),
       atributos: { for: 1, des: 2, con: 1, int: 0, sab: -1, car: 0 },
       attributes: { pv: { value: 8, max: 8 }, pm: { value: 0, max: 0 }, defesa: { value: 13 } },
-      pericias: { inic: 2, perc: 4, fort: 3, refl: 5, vont: 0, sobr: 4 },
+      pericias: { luta: 9, inic: 2, perc: 4, fort: 3, refl: 5, vont: 0, sobr: 4 },
       biography: buildCanonicalBiography({
         nome: 'Seguidor de Nerites',
         citacao: 'Intrusos! Avise a Nerites! Vou segurar os saqueadores o máximo que puder!',
@@ -338,7 +340,7 @@ function buildSpec() {
       img: T('canceronte-filhote.png'),
       atributos: { for: 3, des: 1, con: 4, int: -4, sab: 0, car: -2 },
       attributes: { pv: { value: 80, max: 80 }, pm: { value: 0, max: 0 }, defesa: { value: 20 } },
-      pericias: { inic: 7, perc: 2, fort: 13, refl: 7, vont: 2 },
+      pericias: { luta: 10, inic: 7, perc: 2, fort: 13, refl: 7, vont: 2 },
       biography: buildCanonicalBiography({
         nome: 'Canceronte Filhote',
         citacao: 'Clac-clac!',
@@ -359,6 +361,7 @@ function buildSpec() {
           dano: '1d8',
           bonusDano: 4,
           tipoDano: 'corte',
+          ataques: 2,
           description: '<p><strong>Corpo a Corpo:</strong> Duas garras +10 (1d8+4, corte).</p>'
         }),
         buildSpecialPower({
@@ -400,7 +403,7 @@ function buildSpec() {
       img: T('gali-gali.png'),
       atributos: { for: 0, des: 1, con: 0, int: -4, sab: 1, car: -2 },
       attributes: { pv: { value: 4, max: 4 }, pm: { value: 0, max: 0 }, defesa: { value: 11 } },
-      pericias: { inic: 3, perc: 3, fort: 0, refl: 2, vont: -1 },
+      pericias: { luta: 7, inic: 3, perc: 3, fort: 0, refl: 2, vont: -1 },
       biography: buildCanonicalBiography({
         nome: 'Gali-gali',
         citacao: 'Piu-grr!',
@@ -442,7 +445,7 @@ function buildSpec() {
       img: T('kobold-patrulheiro.png'),
       atributos: { for: 1, des: 2, con: 0, int: -1, sab: 0, car: -1 },
       attributes: { pv: { value: 6, max: 6 }, pm: { value: 0, max: 0 }, defesa: { value: 14 } },
-      pericias: { inic: 4, perc: 0, fort: 3, refl: 5, vont: 0 },
+      pericias: { luta: 9, pont: 9, inic: 4, perc: 0, fort: 3, refl: 5, vont: 0 },
       biography: buildCanonicalBiography({
         nome: 'Kobold Patrulheiro',
         citacao: 'Yap! Yap!',
@@ -510,7 +513,7 @@ function buildSpec() {
       img: T('lacedon-lacerado.png'),
       atributos: { for: 1, des: 2, con: 0, int: -5, sab: 1, car: 0 },
       attributes: { pv: { value: 15, max: 15 }, pm: { value: 0, max: 0 }, defesa: { value: 14 } },
-      pericias: { inic: 1, perc: -1, fort: 6, refl: -1, vont: 3, furt: 4 },
+      pericias: { luta: 7, inic: 1, perc: -1, fort: 6, refl: -1, vont: 3, furt: 4 },
       biography: buildCanonicalBiography({
         nome: 'Lacedon Lacerado',
         citacao: 'Grrr… clack…',
@@ -578,7 +581,7 @@ function buildSpec() {
       img: T('minotauro-agiota.png'),
       atributos: { for: 2, des: 1, con: 3, int: -1, sab: -1, car: 1 },
       attributes: { pv: { value: 9, max: 9 }, pm: { value: 0, max: 0 }, defesa: { value: 12 } },
-      pericias: { inic: 6, perc: -1, fort: 1, refl: 4, vont: -2, inti: 3 },
+      pericias: { luta: 7, inic: 6, perc: -1, fort: 1, refl: 4, vont: -2, inti: 3 },
       biography: buildCanonicalBiography({
         nome: 'Minotauro Agiota',
         citacao: 'A gente se acerta com ele depois. Mas vocês… vocês têm algo que é nosso!',
@@ -1051,25 +1054,7 @@ function buildSpec() {
     }
   ];
 
-  const journals = [
-    {
-      name: 'A Voz das Marés — Guia da Aventura',
-      pages: [
-        {
-          name: 'Parte 1: Ardidos como Pimenta',
-          content: '<h2>Cena 1: Recepção Calorosa (pp. 4–5)</h2><p>Competição de champom na taverna de Mighel (prêmio T$ 50) seguida por ataque de <strong>4 Minotauros Agiotas</strong>.</p><h2>Cena 2: Contatos Imediatos de Réu Primário (pp. 6–7)</h2><p>Perseguição da guarda (3 testes de Atletismo CD 12) e contratação por <strong>Takifugo</strong> (pagamento T$ 400, Óleo de Baleia e chave dourada).</p><h2>Cena 3: Caminhos da Velha Malpetrim (pp. 8–10)</h2><p>Encontros aleatórios (Tabela 1-1) e eventos estranhos (Tabela 1-2).</p>'
-        },
-        {
-          name: 'Parte 2: Jornada à Velha Malpetrim',
-          content: '<ul><li><strong>Área 1 — Entrada:</strong> 2 Seguidores de Nerites; Investigação CD 18 para tesouro.</li><li><strong>Área 2 — Salão de Entrada:</strong> Perigo complexo <em>Sala de Mangue</em> (ND 1).</li><li><strong>Área 2.1 — Casa de Banho:</strong> <em>Lacedon Lacerado</em>; tesouro na latrina.</li><li><strong>Área 3 — Cozinha:</strong> <em>Canceronte Filhote</em> (não ataca se não agredido), chave da Área 5 e túnel oculto (Investigação CD 15).</li><li><strong>Área 4 — Quarto:</strong> baú (Força/Ladinagem CD 20) com 4 poções de curar ferimentos e 1d4+1 essências de mana.</li><li><strong>Área 5 — Corredor Eletrizante:</strong> enguias elétricas (Acrobacia/Atletismo CD 15, 3 sucessos; falha 1d6 eletricidade).</li><li><strong>Área 6 — Templo Improvisado:</strong> <em>Nerites</em> e 4 Seguidores de Nerites; sorvedouro (Percepção CD 15); <em>A Voz das Marés</em>.</li></ul>'
-        },
-        {
-          name: 'Epílogo & Ganchos',
-          content: '<p>Dilema final: entregar o colar a Takifugo (T$ 400), devolvê-lo a Nerites (duas pérolas negras de T$ 140 cada) ou mantê-lo. Inclui ganchos para continuação em Altrim e nos túneis da Velha Malpetrim (p. 15).</p>'
-        }
-      ]
-    }
-  ];
+  const journals = buildVozDasMaresJournal();
 
   const macros = [
     {
@@ -1133,7 +1118,8 @@ function buildSpec() {
     items,
     tables,
     journals,
-    macros
+    macros,
+    requireFullJournalLinks: true
   };
 }
 

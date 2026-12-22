@@ -819,18 +819,26 @@ function buildWeaponAttack({
   name,
   img = null,
   dano = '1d8',
+  bonusDano = 0,
   tipoDano = 'corte',
   danoExtra = null,
   tipoDanoExtra = '',
+  extraDano = null,
   periciaAtaque = 'luta',
+  skill = null,
+  ataque = null,
+  ataqueBonusDiff = 0,
   criticoMargem = 20,
+  criticoM = null,
   criticoMultiplicador = 2,
+  criticoX = null,
   alcance = '',
   empunhadura = 'uma',
   proficiencia = 'natural',
   proposito = 'corpo-a-corpo',
   size = 'normal',
   ataques = 1,
+  qtd = 1,
   description = '',
   flavorPhrase = '',
   flavorAction = '',
@@ -838,9 +846,11 @@ function buildWeaponAttack({
   rolls = null
 }) {
   const finalImg = img || resolveIcon({ name, type: 'arma' });
-  const critM = Number(criticoMargem || 20);
-  const critX = Number(criticoMultiplicador || 2);
-  const pericia = alcance ? 'pont' : periciaAtaque;
+  const critM = Number(criticoM ?? criticoMargem ?? 20);
+  const critX = Number(criticoX ?? criticoMultiplicador ?? 2);
+  const isRangedPurpose = ['disparo', 'tiro', 'distancia', 'arremesso'].includes(String(proposito || '').toLowerCase());
+  const rawSkill = skill || (alcance || isRangedPurpose ? 'pont' : periciaAtaque);
+  const pericia = normalizeSkillKey(rawSkill, isRangedPurpose ? 'pont' : 'luta');
 
   let finalProposito = proposito;
   if (proposito === 'tiro' || proposito === 'distancia') {
@@ -859,6 +869,13 @@ function buildWeaponAttack({
 
   const normalizedTipoDano = normalizeDamageType(tipoDano);
   const normalizedTipoDanoExtra = normalizeDamageType(tipoDanoExtra);
+  const bonusNum = Number(bonusDano || 0);
+  let danoFormula = String(dano || '1d8').trim();
+  if (bonusNum !== 0 && !/[+-]\d+$/.test(danoFormula)) {
+    danoFormula = bonusNum > 0 ? `${danoFormula}+${bonusNum}` : `${danoFormula}${bonusNum}`;
+  }
+  const diffNum = Number(ataqueBonusDiff || 0);
+  const atkDiffStr = diffNum === 0 ? '' : (diffNum > 0 ? `+${diffNum}` : String(diffNum));
   const defaultRolls = [
     {
       name: 'Ataque',
@@ -867,7 +884,7 @@ function buildWeaponAttack({
       parts: [
         ['1d20', '', ''],
         [pericia, '', ''],
-        ['', '', '']
+        [atkDiffStr, '', '']
       ],
       versatil: '',
       adaptavel: ''
@@ -877,17 +894,18 @@ function buildWeaponAttack({
       key: 'dano1',
       type: 'dano',
       parts: [
-        [dano, normalizedTipoDano, '']
+        [danoFormula, normalizedTipoDano, '']
       ],
       versatil: '',
       adaptavel: ''
     }
   ];
 
+  let nextDanoIdx = 2;
   if (danoExtra) {
     defaultRolls.push({
       name: `Dano de ${normalizedTipoDanoExtra || 'Extra'}`,
-      key: 'dano2',
+      key: `dano${nextDanoIdx++}`,
       type: 'dano',
       parts: [
         [danoExtra, normalizedTipoDanoExtra, '']
@@ -895,6 +913,20 @@ function buildWeaponAttack({
       versatil: '',
       adaptavel: ''
     });
+  }
+  if (Array.isArray(extraDano)) {
+    for (const ex of extraDano) {
+      if (!ex || !ex.formula) continue;
+      const exTipo = normalizeDamageType(ex.tipo || '');
+      defaultRolls.push({
+        name: `Dano de ${exTipo || 'Extra'}`,
+        key: `dano${nextDanoIdx++}`,
+        type: 'dano',
+        parts: [[String(ex.formula), exTipo, '']],
+        versatil: '',
+        adaptavel: ''
+      });
+    }
   }
 
   const chatFlavor = `<div style="font-family: Arial, sans-serif; line-height: 1.6; margin-bottom: 20px;"><blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 10px; margin-bottom: 10px; font-style: italic;">"${flavorPhrase || `${name}!`}"</blockquote><p>${flavorAction || description}. <span style="color: #800000; font-weight: bold;">Golpe com ${name}!</span></p></div>`;
@@ -909,12 +941,13 @@ function buildWeaponAttack({
       tipo: finalProposito,
       empunhadura,
       proficiencia,
-      dano,
+      dano: danoFormula,
       tipoDano: normalizedTipoDano,
       criticoM: critM,
       criticoX: critX,
       critico: { margem: critM, multiplicador: critX },
       ataques,
+      qtd: Number(qtd || 1),
       tipoUso: 'sim',
       proposito: finalProposito,
       size,
