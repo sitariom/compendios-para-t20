@@ -1,5 +1,26 @@
 # Changelog
 
+## v3.4.0 - 2026-12-27
+
+- **Processamento integral de *Tormenta 20 — Deuses de Arton (JdA)* (`PUB-DEUSES-DE-ARTON`), re-auditoria completa das 324 páginas, Gate D18 e atualização do `README.md`**:
+  - **`PUB-DEUSES-DE-ARTON` (`packs/publicacoes/deuses-de-arton/pub-deuses-art-*`, 10 packs, `module.json`: `98 → 108` packs)**:
+    - **79 atores/perigos (`pub-deuses-art-ameacas`, 1.131 docs):** 20 Avatares, 6 Aspectos, 10 Abissais, 12 Celestiais, 12 Fadas, 6 Gênios, 10 Gigantes e 3 Perigos Complexos completos (*Vento Abrasador* ND 3, *Pântano Amaldiçoado* ND 5, *Cataclismo* ND 17). Todos com tokens 2MTT PNG verificados, biografias dupla voz registradas em `scripts/data/biografias-voz-e-reporte.json` (+76 registros), `chatFlavor` em `<blockquote>`, perícias de ataque treinadas, zero `CD <n>` e `resistencia.{pericia,atributo,txt}` alinhados ao `tormenta20 1.5.015`.
+    - **519 itens standalone**:
+      - `pub-deuses-art-classes` & `pub-deuses-art-poderes`: nova classe **Frade** (`Tabela 1-1`), 35 habilidades/poderes + **`Proteção Sagrada`** e **`Cólera Divina`** standalone, 3 *Linhagem Abençoada*, **22 Heranças Planares de Suraggel**, 20 *Autoridades Eclesiásticas*, **36 Dogmas Fundamentalistas** (`21` Sacerdotes, `6` Druidas, `9` Paladinos), 16 *Dádivas de Deuses Menores*, **78 Poderes Concedidos únicos** (`75` `Tabela 1-2` + `3` Deuses Menores) e **23 `Distinção:` × 23 `Marca da Distinção:`** separadas + **115 poderes** (Gate D15).
+      - `pub-deuses-art-equipamentos`, `pub-deuses-art-consumiveis`, `pub-deuses-art-armas`: 100% da `Tabela 1-3` (`70` itens), `Tabela 1-4` (`5` Melhorias), **35 Itens Litúrgicos** e **6 Artefatos Divinos** (*A Armadura Risonha*, *O Cálice dos Deuses*, *Holy Avenger*, *Rhumnam, a Espada-Pistola*, *A Toga do Reitor*, *A Coroa da União Púrpura*).
+      - `pub-deuses-art-magias`: **29 magias** (`26` Divinas, `3` Universais) e **96 aprimoramentos `onuse: true`** com `rolls[]` de dano.
+    - **`pub-deuses-art-tabelas`:** **12 RollTables** válidas (`1..max`, zero lacunas/sobreposições).
+    - **`pub-deuses-art-diarios`:** **7 diários** interligados (paleta dourado-sacro/carmesim RGBA, `t20-hub-nav`, rodapés `← →`).
+    - **`pub-deuses-art-macros`:** **8 macros** assíncronas Foundry v13-safe.
+  - **Desambiguação canônica:** renomeadas `Proteção Divina (Sumo-Sacerdote)` e `Teletransporte (Habilidade Planar)` para evitar colisão com magias canônicas do `tormenta20`.
+  - **Correção Regra 13:** `scripts/deuses-de-arton/actors-shared.js` migrado para `withReadOnlyPack()` (zero mutação em `packs/legado/`).
+  - **OpenSpec / SDD & Gate D18 (`openspec/`, `scripts/lib/v3-pack-writer.js`, `scripts/validate-spec-conformance.js`, `scripts/test-v3-gates.js`)**:
+    - Regras **29–30** em `openspec/config.yaml`, specs atualizadas (`publicacoes-t20-valido`, `items-specification`, `audit-validation-remediation-loop`) e change `2026-12-27-pub-deuses-de-arton-and-gate-d18`.
+    - Travas fail-fast em `v3-pack-writer.js` (`resistencia.pericia === ""`, `resistencia.atributo ∈ {int,sab,car}`, travessão `—` proibido na 2ª blockquote) e **Gate D18 (`checkV3NpcSpellResistencia`)**.
+    - +2 testes em `scripts/test-v3-gates.js` (Gate D18, guarda estática da Regra 13 e integridade estrutural de `PUB-DEUSES-DE-ARTON`).
+  - **Documentação:** `README.md` completamente reescrito para refletir o estado real do projeto (`108` packs, 4 livros JdA v3, Foundry v12–v14, Gates D1–D18, comandos e arquitetura).
+  - **Validações:** `openspec validate --specs` (**14/14**), `npm run ci:v3` (**38/38** testes · `audit` **100%** · **62.177 checagens, 0 erros**, Gate D5 **5.583/5.583 `@UUID`**), `qmd update` (**10/10 coleções**).
+
 ## v3.3.3 - 2026-12-27
 
 - **Correção crítica de `ActiveEffects` de PV/PM (`tormenta20 1.5.015`) detectada via Playwright ao vivo**:

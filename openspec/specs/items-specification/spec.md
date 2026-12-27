@@ -494,3 +494,11 @@ Optional age brackets (`Faixa Etária:`) and individual traits (`Idade:`) SHALL 
 - **GIVEN** a v3 item using `icons/svg/sword.svg` or an effect modifying `system.atributos.for.value`
 - **WHEN** `validateSpec` or Gate D9/D17 runs
 - **THEN** validation fails with a clear remediation message
+
+### Requirement: Embedded NPC Spell Resistencia and Canonical Name Disambiguation
+Every `magia` embedded in an NPC actor MUST define `system.resistencia.pericia === ""`, `system.resistencia.atributo` within `{"int","sab","car"}`, and `system.resistencia.txt` matching the canonical `tormenta20` spell when applicable (Gate D18). Standalone powers or embedded abilities whose names collide with canonical `tormenta20` spells (such as *Proteção Divina* or *Teletransporte*) MUST be disambiguated with a contextual suffix.
+
+#### Scenario: Rejecting invalid embedded NPC spell resistencia fields
+- **GIVEN** an NPC actor containing an embedded `magia` with `resistencia.pericia: "refl"` or `resistencia.atributo: ""`
+- **WHEN** `validateSpec` or Gate D18 (`checkV3NpcSpellResistencia`) executes
+- **THEN** validation fails reporting the actor/spell name and offending `resistencia` field

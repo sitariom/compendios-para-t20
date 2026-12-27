@@ -445,3 +445,12 @@ For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-con
 - **GIVEN** a publication pack with an embedded Distinction effect, a `comodo` missing effects, or an item using `icons/svg/*`
 - **WHEN** `validate-spec-conformance.js` executes
 - **THEN** Gates D15–D17 report errors and exit non-zero
+
+### Requirement: Declarative v3 Quality Gate D18 (Embedded NPC Spell Resistencia & Rule 13 Guard)
+For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-conformance.js` SHALL enforce Gate D18 (`checkV3NpcSpellResistencia`), `scripts/lib/v3-pack-writer.js` SHALL fail fast on non-empty `resistencia.pericia`, invalid `resistencia.atributo`, and em-dashes inside the observer field report blockquote, and `scripts/test-v3-gates.js` SHALL statically verify no publication builder opens `new ClassicLevel(` directly against `packs/legado/` instead of `withReadOnlyPack()`.
+
+#### Scenario: Gate D18 catches embedded spell resistencia errors and direct ClassicLevel access
+- **GIVEN** a synthetic NPC spell with `resistencia.pericia: "refl"` and `resistencia.atributo: ""`, or an observer blockquote containing an em-dash
+- **WHEN** `checkV3NpcSpellResistencia()` and `validateSpec()` run
+- **THEN** both reject the offending document with explicit error messages
+- **AND** `scripts/test-v3-gates.js` confirms zero direct `new ClassicLevel(` calls in `scripts/deuses-de-arton/` and `scripts/herois-de-arton/`

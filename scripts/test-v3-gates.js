@@ -616,3 +616,121 @@ test('Gate D17 e v3-pack-writer bloqueiam ícones SVG, Idades fora de geral/gera
   assert.ok(writerErrs.some((e) => /resumo de Distinção não pode conter ActiveEffects/i.test(e)));
   assert.ok(writerErrs.some((e) => /data-linked-marca/i.test(e)));
 });
+
+test('Gate D18 e v3-pack-writer bloqueiam resistencia inválida em magia embutida, travessão no reporte e ClassicLevel direto em packs/legado', () => {
+  const fs = require('fs');
+  const path = require('path');
+  const ROOT = path.resolve(__dirname, '..');
+  const { checkV3NpcSpellResistencia } = require('./validate-spec-conformance');
+
+  const aId = detId('T:d18:actor');
+  const mOk = detId('T:d18:magia-ok');
+  const mBad = detId('T:d18:magia-bad');
+  assert.equal(checkV3NpcSpellResistencia('TEST', 'd18-ok', [
+    { key: `!actors.items!${aId}.${mOk}`, doc: { _id: mOk, name: 'Luz', type: 'magia', system: { resistencia: { pericia: '', atributo: 'sab', txt: 'Vontade anula (veja texto)' } } } }
+  ]).bad, 0);
+  assert.equal(checkV3NpcSpellResistencia('TEST', 'd18-bad', [
+    { key: `!actors.items!${aId}.${mBad}`, doc: { _id: mBad, name: 'Relâmpago', type: 'magia', system: { resistencia: { pericia: 'refl', atributo: '', txt: '' } } } }
+  ]).bad, 2);
+
+  // Rule 13 static check: nenhum script em scripts/deuses-de-arton ou scripts/herois-de-arton abre ClassicLevel direto
+  for (const dir of ['scripts/deuses-de-arton', 'scripts/herois-de-arton']) {
+    const full = path.join(ROOT, dir);
+    if (!fs.existsSync(full)) continue;
+    for (const f of fs.readdirSync(full).filter((n) => n.endsWith('.js'))) {
+      const src = fs.readFileSync(path.join(full, f), 'utf8');
+      assert.ok(!/new\s+ClassicLevel\s*\(/.test(src), `Rule 13 violada em ${dir}/${f}: use withReadOnlyPack()`);
+    }
+  }
+
+  // Travessão no 2º blockquote (reporte de campo) bloqueado no validateSpec
+  const pericias = {};
+  for (let i = 0; i < 34; i++) pericias[`p${i}`] = { treinado: true, value: 0 };
+  const errArr = validateSpec({
+    id: 'TEST',
+    packPrefix: 'test',
+    basePath: 'packs/test',
+    actors: [{
+      actorDoc: {
+        _id: detId('T:d18:npc'),
+        name: 'Teste NPC',
+        type: 'npc',
+        img: 'modules/compendios-para-t20/assets/tokens/2mtt/angel1.png',
+        prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/2mtt/angel1.png' } },
+        items: [],
+        system: {
+          atributos: { des: { value: 0 } },
+          attributes: { nd: '1', defesa: { base: 10, value: 10 }, movement: { walk: { base: 9 }, burrow: { base: 0 }, climb: { base: 0 }, fly: { base: 0 }, swim: { base: 0 } } },
+          pericias,
+          detalhes: {
+            biography: {
+              value: '<blockquote style="color:#800000">"Fala curta."</blockquote><p>' + 'Lore detalhado '.repeat(20) + '</p><blockquote style="color:#006400">"Não discuta — corra!"</blockquote><p>Fonte: Teste</p>'
+            }
+          }
+        }
+      },
+      embeddedDocs: []
+    }]
+  });
+  assert.ok(errArr.some((e) => /travessão/i.test(e)));
+});
+
+test('Integridade estrutural de PUB-DEUSES-DE-ARTON (10 packs, 79 atores/perigos, Frade, 36 Fundamentalistas, 23 Distinções, 22 Suraggel, 29 magias)', async () => {
+  const fs = require('fs');
+  const path = require('path');
+  const ROOT = path.resolve(__dirname, '..');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const base = path.join(ROOT, 'packs', 'publicacoes', 'deuses-de-arton');
+  const packDirs = fs.readdirSync(base).filter((d) => fs.statSync(path.join(base, d)).isDirectory()).sort();
+  assert.equal(packDirs.length, 10, `esperados 10 packs, encontrados: ${packDirs.join(', ')}`);
+
+  let actors = 0, hazards = 0, classes = 0, spells = 0, tables = 0, journals = 0, macros = 0;
+  let dists = 0, marcas = 0, suraggel = 0, fund = 0, svgItems = 0, badEffKeys = 0;
+  let hasFrade = false, hasProtecao = false, hasColera = false;
+
+  for (const p of packDirs) {
+    await withReadOnlyPack(path.join(base, p), async (db) => {
+      for await (const [k, raw] of db.iterator()) {
+        const doc = typeof raw === 'string' ? JSON.parse(raw) : raw;
+        if (k.startsWith('!actors!')) {
+          if (doc.type === 'hazard') hazards++;
+          else actors++;
+        } else if (k.startsWith('!items!')) {
+          if (String(doc.img || '').includes('icons/svg/')) svgItems++;
+          if (doc.type === 'classe') { classes++; if (doc.name === 'Frade') hasFrade = true; }
+          if (doc.type === 'magia') spells++;
+          if (doc.type === 'poder') {
+            if (doc.name.startsWith('Distinção: ')) dists++;
+            if (doc.name.startsWith('Marca da Distinção: ')) marcas++;
+            if (doc.system?.tipo === 'racial' && doc.system?.subtipo === 'suraggel') suraggel++;
+            if (doc.name.startsWith('Fundamentalista: ')) fund++;
+            if (doc.name === 'Proteção Sagrada') hasProtecao = true;
+            if (doc.name === 'Cólera Divina') hasColera = true;
+          }
+        } else if (k.startsWith('!items.effects!') || k.startsWith('!actors.items.effects!')) {
+          for (const ch of doc.changes || []) {
+            const ck = String(ch?.key || '');
+            if (/^system\.atributos\.(for|des|con|int|sab|car)\.value$/i.test(ck) || /^system\.attributes\.(pv|pm)\.bonus$/i.test(ck)) badEffKeys++;
+          }
+        } else if (k.startsWith('!tables!')) tables++;
+        else if (k.startsWith('!journal!')) journals++;
+        else if (k.startsWith('!macros!')) macros++;
+      }
+    });
+  }
+
+  assert.equal(actors, 76);
+  assert.equal(hazards, 3);
+  assert.equal(classes, 1);
+  assert.ok(hasFrade && hasProtecao && hasColera);
+  assert.equal(dists, 23);
+  assert.equal(marcas, 23);
+  assert.equal(suraggel, 22);
+  assert.equal(fund, 36);
+  assert.equal(spells, 29);
+  assert.equal(tables, 12);
+  assert.equal(journals, 7);
+  assert.equal(macros, 8);
+  assert.equal(svgItems, 0);
+  assert.equal(badEffKeys, 0);
+});

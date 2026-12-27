@@ -172,6 +172,10 @@ function validateSpec(spec) {
           check(Number(si.doc.system?.circulo) >= 1 && Number(si.doc.system?.circulo) <= 5, `[${sc}] círculo inválido`);
           check(['arc', 'div', 'uni'].includes(si.doc.system?.tipo), `[${sc}] tipo de magia inválido`);
           check(['abj', 'adv', 'con', 'enc', 'evo', 'ilu', 'nec', 'tra'].includes(si.doc.system?.escola), `[${sc}] escola inválida`);
+          const resPer = String(si.doc.system?.resistencia?.pericia ?? '');
+          const resAtr = String(si.doc.system?.resistencia?.atributo ?? '');
+          check(resPer === '', `[${sc}] magia embutida: resistencia.pericia deve ser vazio (recebido "${resPer}")`);
+          check(['int', 'sab', 'car'].includes(resAtr), `[${sc}] magia embutida: resistencia.atributo deve ser int|sab|car (recebido "${resAtr}")`);
         }
         if (si.doc.type === 'arma') {
           const rAtk = (si.doc.system?.rolls || []).find((r) => r.type === 'ataque');
@@ -201,6 +205,11 @@ function validateSpec(spec) {
           .replace(/\s+/g, ' ')
           .trim();
         check(bodyOnly.length >= 180, `[${ctx}] biografia muito curta (${bodyOnly.length} chars; mínimo 180 chars de história/background)`);
+        const obsBq = [...bio.matchAll(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/gi)][1];
+        if (obsBq) {
+          const obsBody = obsBq[1].split(/<br\s*\/?>/i)[0].replace(/<[^>]+>/g, ' ');
+          check(!/\u2014/.test(obsBody), `[${ctx}] reporte de campo (2ª blockquote) não pode conter travessão "—"`);
+        }
       }
     } else if (doc.type === 'hazard') {
       const det = doc.system?.detalhes || {};

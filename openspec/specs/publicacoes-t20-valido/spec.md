@@ -114,3 +114,18 @@ All playable content of the 332-page `Tormenta_20_JdA_Herois_de_Arton.pdf` (`PDF
 - **THEN** `PUB-HEROIS-DE-ARTON` passes Gates A/B/C/D1–D17 with 0 errors
 - **AND** `pub-herois-art-bases` stores 152 `comodo` (incl. 6 `Tipo de Base` `preco: 0` and 105 Domain items) and 25 `mobilia` items with `transfer: false` effects
 - **AND** `pub-herois-art-poderes` separates 36 `Distinção:` entries from 36 `Marca da Distinção:` powers and stores 7 `Faixa Etária:` + 9 `Idade:` + 19 `Complicação de Idade:` general powers
+
+### Requirement: Tormenta 20 — Jogo do Ano: Deuses de Arton (`PUB-DEUSES-DE-ARTON`)
+All playable content of the 324-page `Tormenta_20_JdA_Deuses_de_Arton.pdf` (`PDF page = printed page + 2`, 5/5 `Tabela X-Y`) SHALL reside under `packs/publicacoes/deuses-de-arton/pub-deuses-art-*` (10 packs matching `packPrefix: "pub-deuses-art"`), built declaratively via `scripts/deuses-de-arton/`:
+- `pub-deuses-art-ameacas`: 76 NPCs (20 Avatares, 6 Aspectos, 10 Abissais, 12 Celestiais, 12 Fadas, 6 Gênios, 10 Gigantes) + 3 Complex Hazards (`Vento Abrasador` ND 3, `Pântano Amaldiçoado` ND 5, `Cataclismo` ND 17), all with 2MTT PNG tokens, dual-voice biographies registered in `scripts/data/biografias-voz-e-reporte.json`, immersive `chatFlavor` blockquotes, trained attack skills, and canonical embedded spell `resistencia.{pericia,atributo,txt}` (Gate D18).
+- `pub-deuses-art-classes`: new class *Frade* (`Tabela 1-1`).
+- `pub-deuses-art-poderes`: 35 *Frade* abilities/powers + standalone *Proteção Sagrada* and *Cólera Divina*, 3 *Linhagem Abençoada*, 22 *Suraggel* planar heritages, 20 *Autoridades Eclesiásticas*, 36 *Fundamentalista:* dogmas (21 *Sacerdotes*, 6 *Druidas*, 9 *Paladinos*), 16 *Dádivas de Deuses Menores*, 78 unique *Poderes Concedidos* (75 `Tabela 1-2` + 3 Minor Gods), and 23 separated `Distinção:` summaries × 23 `Marca da Distinção:` brands + 115 distinction powers.
+- `pub-deuses-art-equipamentos`, `pub-deuses-art-consumiveis`, `pub-deuses-art-armas`: 100% of `Tabela 1-3` (70 items), `Tabela 1-4` (5 *Melhorias*), 35 *Itens Litúrgicos*, and 6 *Artefatos Divinos* (0 SVG icons, 0 `.value` attribute keys, 0 bare `pv/pm.bonus`).
+- `pub-deuses-art-magias` (29 spells, 96 `onuse` effects with damage `rolls[]`), `pub-deuses-art-diarios` (7 themed Journals with full `@UUID` links), `pub-deuses-art-tabelas` (12 RollTables, zero gaps/overlaps), and `pub-deuses-art-macros` (8 Foundry v13-safe async macros).
+
+#### Scenario: Auditing PUB-DEUSES-DE-ARTON conformance and full PDF parity
+- **GIVEN** the 10 packs under `packs/publicacoes/deuses-de-arton/` built by `node scripts/deuses-de-arton/build.js --apply`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** `PUB-DEUSES-DE-ARTON` passes Gates A/B/C/D1–D18 with 0 errors
+- **AND** `pub-deuses-art-ameacas` stores 76 NPCs and 3 Complex Hazards with canonical `resistencia` on embedded spells
+- **AND** `pub-deuses-art-poderes` stores 23 separated `Distinção:`/`Marca da Distinção:` pairs, 22 `Suraggel` heritages, 36 `Fundamentalista:` entries, and 78 granted powers

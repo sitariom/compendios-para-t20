@@ -1285,6 +1285,28 @@ function checkV3RollTableIntegrity(material, packName, docs) {
   return { checked, bad };
 }
 
+function checkV3NpcSpellResistencia(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!actors.items!') || !doc || doc.type !== 'magia') continue;
+    const res = doc.system?.resistencia || {};
+    ok();
+    checked++;
+    if (String(res.pericia ?? '') !== '') {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D18: magia embutida com resistencia.pericia não vazio ("${res.pericia}")`);
+    }
+    ok();
+    checked++;
+    if (!VALID_CASTER_ATTRS.has(String(res.atributo ?? ''))) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D18: magia embutida com resistencia.atributo inválido ("${res.atributo}") — use int|sab|car`);
+    }
+  }
+  return { checked, bad };
+}
+
 /* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
@@ -1317,6 +1339,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3BaseAndDomainCoverage(materialId, packName, docs);
     checkV3AgesAndIcons(materialId, packName, docs);
     checkV3RollTableIntegrity(materialId, packName, docs);
+    checkV3NpcSpellResistencia(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1524,6 +1547,7 @@ module.exports = {
   checkV3BaseAndDomainCoverage,
   checkV3AgesAndIcons,
   checkV3RollTableIntegrity,
+  checkV3NpcSpellResistencia,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };
