@@ -96,7 +96,7 @@ All read-only audit, fidelity, conformance, utility (`stats`, `search`, `diff-pa
 - **THEN** zero LevelDB files under `packs/` are modified or created
 
 ### Requirement: Hierarchical Compendium Folders (!folders!)
-`scripts/lib/v3-pack-writer.js` SHALL support deterministic `!folders!` creation via `entry.folderPath` or `spec.folderResolver`. Folder IDs MUST be 16-character alphanumeric identifiers derived from `detId("${materialId}:folder:${packName}:${cacheKey}")`. Powers compendiums with multiple subtypes SHALL organize items by `tipo → subtipo → (raça|classe|subgrupo)`, and Spells compendiums SHALL organize spells by `Círculo → Escola` (`1º Círculo`..`5º Círculo` × 8 schools).
+`scripts/lib/v3-pack-writer.js` SHALL support deterministic `!folders!` creation via `entry.folderPath` or `spec.folderResolver`. Folder IDs MUST be 16-character alphanumeric identifiers derived from `detId("${materialId}:folder:${packName}:${cacheKey}")`. Actors compendiums with multiple actor classes SHALL organize entries into `Atores`, `Perigos`, and `Perigos Complexos` with `ND <x>` subfolders (`Sem ND` when unranked). Powers compendiums with multiple subtypes SHALL organize items by `tipo → subtipo → (raça|classe|subgrupo)`, and Spells compendiums SHALL organize spells by `Círculo → Escola` (`1º Círculo`..`5º Círculo` × 8 schools).
 
 #### Scenario: Rebuilding a pack with folderPath produces deterministic folder hierarchy
 - **GIVEN** a material spec defining `folderPath` arrays or `folderResolver`

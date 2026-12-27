@@ -62,18 +62,27 @@ const MOVE_HALF_CHANGES = ALL_MOVES.map((m) => ({
   value: '0.5'
 }));
 
+const MENTAL_SKILLS = [
+  'ades', 'atua', 'conh', 'cura', 'dipl', 'enga', 'guer', 'inti',
+  'intu', 'inve', 'joga', 'mist', 'nobr', 'perc', 'reli', 'sobr', 'vont'
+];
+
+const PHYSICAL_SKILLS = [
+  'acro', 'atle', 'cava', 'furt', 'inic', 'ladi', 'luta', 'pilo', 'pont', 'refl', 'fort', 'ofic'
+];
+
 const FISICOS_CHANGES = (val) => [
-  { key: 'system.modificadores.atributos.fisicos', mode: 2, value: String(val) },
-  { key: 'system.modificadores.pericias.atr.for', mode: 2, value: String(val) },
-  { key: 'system.modificadores.pericias.atr.des', mode: 2, value: String(val) },
-  { key: 'system.modificadores.pericias.atr.con', mode: 2, value: String(val) }
+  { key: 'system.modificadores.atributos.for', mode: 2, value: String(val) },
+  { key: 'system.modificadores.atributos.des', mode: 2, value: String(val) },
+  { key: 'system.modificadores.atributos.con', mode: 2, value: String(val) },
+  ...PHYSICAL_SKILLS.map((sk) => ({ key: `system.pericias.${sk}.condi`, mode: 3, value: String(val) }))
 ];
 
 const MENTAIS_CHANGES = (val) => [
-  { key: 'system.modificadores.atributos.mentais', mode: 2, value: String(val) },
-  { key: 'system.modificadores.pericias.atr.int', mode: 2, value: String(val) },
-  { key: 'system.modificadores.pericias.atr.sab', mode: 2, value: String(val) },
-  { key: 'system.modificadores.pericias.atr.car', mode: 2, value: String(val) }
+  { key: 'system.modificadores.atributos.int', mode: 2, value: String(val) },
+  { key: 'system.modificadores.atributos.sab', mode: 2, value: String(val) },
+  { key: 'system.modificadores.atributos.car', mode: 2, value: String(val) },
+  ...MENTAL_SKILLS.map((sk) => ({ key: `system.pericias.${sk}.condi`, mode: 3, value: String(val) }))
 ];
 
 const DESPREVENIDO_CHANGES = [

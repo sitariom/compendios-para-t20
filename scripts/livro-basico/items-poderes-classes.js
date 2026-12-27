@@ -734,7 +734,12 @@ function buildBardo() {
       description: 'Suas apresentações o tornaram famoso, fazendo com que você seja reconhecido e bem tratado por aqueles que apreciam a arte. Por outro lado, pode ser difícil passar despercebido, especialmente em grandes cidades. Quando usa Atuação para impressionar uma plateia, o bônus recebido em perícias baseadas em Carisma aumenta para +5.',
       effects: [
         fxOff('Estrelato (+5 perícias de Carisma)', def, 'Ative após impressionar uma plateia com Atuação.', [
-          { key: 'system.modificadores.pericias.atr.car', mode: 2, value: '5' }
+          { key: 'system.pericias.ades.outros', mode: 2, value: '5' },
+          { key: 'system.pericias.atua.outros', mode: 2, value: '5' },
+          { key: 'system.pericias.dipl.outros', mode: 2, value: '5' },
+          { key: 'system.pericias.enga.outros', mode: 2, value: '5' },
+          { key: 'system.pericias.inti.outros', mode: 2, value: '5' },
+          { key: 'system.pericias.joga.outros', mode: 2, value: '5' }
         ])
       ]
     }),
@@ -1014,7 +1019,12 @@ function buildBucaneiro() {
       description: 'Você sabe fazer amizades durante festas, de noitadas em tavernas a bailes na corte. Nesses locais, você recebe +2 em testes de perícias de Carisma e a atitude de todas as pessoas em relação a você melhora em uma categoria.',
       effects: [
         fxOff('Folião (+2 perícias de Carisma)', def, 'Ative em festas, tavernas e bailes.', [
-          { key: 'system.modificadores.pericias.atr.car', mode: 2, value: '2' }
+          { key: 'system.pericias.ades.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.atua.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.dipl.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.enga.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.inti.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.joga.outros', mode: 2, value: '2' }
         ])
       ]
     }),
@@ -2872,7 +2882,12 @@ function buildLutador() {
       description: 'Uma vez por cena, pode gastar uma ação completa para fazer um teste de Luta (CD 10) e impressionar os presentes. Se passar, recebe +2 em todos os testes de perícias originalmente baseadas em Carisma até o fim da cena (+2 por cada 10 pontos acima da CD) e a atitude de fãs de lutas melhora em uma categoria.',
       effects: [
         fxOff('Nome na Arena (+2 perícias de Carisma)', def, 'Ative após impressionar com Luta CD 10 (ajuste +2 para cada 10 acima da CD).', [
-          { key: 'system.modificadores.pericias.atr.car', mode: 2, value: '2' }
+          { key: 'system.pericias.ades.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.atua.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.dipl.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.enga.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.inti.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.joga.outros', mode: 2, value: '2' }
         ])
       ]
     }),
@@ -3119,7 +3134,12 @@ function buildNobre() {
       description: 'Quando faz um teste de perícia baseada em Carisma, você pode gastar 2 PM para receber um bônus no teste igual a metade do seu nível.',
       effects: [
         fxOff('Língua de Prata (+metade nível em Car)', def, 'Ative ao gastar 2 PM em um teste de perícia baseada em Carisma.', [
-          { key: 'system.modificadores.pericias.atr.car', mode: 2, value: 'floor(@nivel / 2)' }
+          { key: 'system.pericias.ades.outros', mode: 2, value: 'floor(@nivel / 2)' },
+          { key: 'system.pericias.atua.outros', mode: 2, value: 'floor(@nivel / 2)' },
+          { key: 'system.pericias.dipl.outros', mode: 2, value: 'floor(@nivel / 2)' },
+          { key: 'system.pericias.enga.outros', mode: 2, value: 'floor(@nivel / 2)' },
+          { key: 'system.pericias.inti.outros', mode: 2, value: 'floor(@nivel / 2)' },
+          { key: 'system.pericias.joga.outros', mode: 2, value: 'floor(@nivel / 2)' }
         ])
       ]
     }),

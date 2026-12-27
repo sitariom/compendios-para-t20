@@ -1,0 +1,293 @@
+{
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": [],
+  "effects": [
+    {
+      "label": "Poder Geral: Esquiva (+2 Def/+2 Ref)",
+      "item": "Esquiva",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "luta": 0
+      },
+      "after": {
+        "def": 14,
+        "fort": 0,
+        "refl": 4,
+        "vont": 0,
+        "luta": 0,
+        "itemEffs": 1,
+        "appliedEffs": [
+          {
+            "name": "Esquiva (+2 Def / +2 Ref)",
+            "changes": [
+              {
+                "key": "system.attributes.defesa.outros",
+                "value": "2",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.pericias.refl.outros",
+                "value": "2",
+                "mode": 2,
+                "priority": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Condição: Abalado (-2 perícias)",
+      "item": "Condição: Abalado",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "luta": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": -4,
+        "refl": -4,
+        "vont": -4,
+        "luta": -4,
+        "itemEffs": 1,
+        "appliedEffs": [
+          {
+            "name": "Condição: Abalado",
+            "changes": [
+              {
+                "key": "system.modificadores.pericias.geral",
+                "value": "-2",
+                "mode": 2,
+                "priority": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Doença: Febre do Riso Estágio 1 (ativado)",
+      "item": "Doença: Febre do Riso",
+      "ok": false,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "luta": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "luta": 0,
+        "itemEffs": 3,
+        "appliedEffs": [
+          {
+            "name": "Doença: Febre do Riso — Estágio 1: Frustrada",
+            "changes": [
+              {
+                "key": "system.modificadores.atributos.mentais",
+                "value": "-2",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.modificadores.pericias.atr.int",
+                "value": "-2",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.modificadores.pericias.atr.sab",
+                "value": "-2",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.modificadores.pericias.atr.car",
+                "value": "-2",
+                "mode": 2,
+                "priority": 20
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Equipamento: Couraça equipada",
+      "item": "Couraça",
+      "ok": true,
+      "before": {
+        "def": 10
+      },
+      "after": {
+        "def": 25
+      }
+    }
+  ],
+  "rolls": [
+    {
+      "label": "Arma NPC (Turba Zumbi / [Bando] Mordida)",
+      "ok": true,
+      "clicked": "Usar Habilidade",
+      "msgCount": 1,
+      "rollTotals": [
+        33,
+        22
+      ],
+      "hasFlavorQuote": true,
+      "flavorPreview": "\"Urrgh! Grrraaah! Urrgh!\" Dezenas de bocas e mãos putrefatas agarram e rasgam a vítima de todos os lados."
+    },
+    {
+      "label": "Magia (Bola de Fogo)",
+      "ok": true,
+      "clicked": "Lançar Magia",
+      "msgCount": 1,
+      "rollTotals": [
+        22
+      ],
+      "hasFlavorQuote": false,
+      "flavorPreview": ""
+    },
+    {
+      "label": "Magia (Armadura Arcana)",
+      "ok": true,
+      "clicked": "Lançar Magia",
+      "msgCount": 1,
+      "rollTotals": [],
+      "hasFlavorQuote": false,
+      "flavorPreview": ""
+    },
+    {
+      "label": "Arma (Espada longa)",
+      "ok": true,
+      "clicked": "Usar Habilidade",
+      "msgCount": 1,
+      "rollTotals": [
+        16,
+        2
+      ],
+      "hasFlavorQuote": false,
+      "flavorPreview": ""
+    },
+    {
+      "label": "Perícia (Fortitude)",
+      "ok": true,
+      "clicked": "Usar Habilidade",
+      "msgCount": 1,
+      "rollTotals": [
+        16
+      ],
+      "hasFlavorQuote": false,
+      "flavorPreview": ""
+    }
+  ],
+  "dialogButtonsSeen": [
+    {
+      "label": "Arma NPC (Turba Zumbi / [Bando] Mordida)",
+      "title": "Configuração de uso de arma: [Bando] Mordida",
+      "buttons": [
+        {
+          "text": "Usar Habilidade",
+          "type": "submit",
+          "cls": "dialog-button use default bright",
+          "action": "use"
+        }
+      ]
+    },
+    {
+      "label": "Magia (Bola de Fogo)",
+      "title": "Configuração de uso de magia: Bola de Fogo",
+      "buttons": [
+        {
+          "text": "",
+          "type": "submit",
+          "cls": "numCtrl"
+        },
+        {
+          "text": "",
+          "type": "submit",
+          "cls": "numCtrl"
+        },
+        {
+          "text": "Lançar Magia",
+          "type": "submit",
+          "cls": "dialog-button use default bright",
+          "action": "use"
+        },
+        {
+          "text": "Preparar Poção",
+          "type": "submit",
+          "cls": "dialog-button brew",
+          "action": "brew"
+        }
+      ]
+    },
+    {
+      "label": "Magia (Armadura Arcana)",
+      "title": "Configuração de uso de magia: Armadura Arcana",
+      "buttons": [
+        {
+          "text": "",
+          "type": "submit",
+          "cls": "numCtrl"
+        },
+        {
+          "text": "",
+          "type": "submit",
+          "cls": "numCtrl"
+        },
+        {
+          "text": "Lançar Magia",
+          "type": "submit",
+          "cls": "dialog-button use default bright",
+          "action": "use"
+        },
+        {
+          "text": "Preparar Poção",
+          "type": "submit",
+          "cls": "dialog-button brew",
+          "action": "brew"
+        }
+      ]
+    },
+    {
+      "label": "Arma (Espada longa)",
+      "title": "Configuração de uso de arma: Espada longa",
+      "buttons": [
+        {
+          "text": "Usar Habilidade",
+          "type": "submit",
+          "cls": "dialog-button use default bright",
+          "action": "use"
+        }
+      ]
+    },
+    {
+      "label": "Perícia (Fortitude)",
+      "title": "Configuração de uso de pericia: Fortitude",
+      "buttons": [
+        {
+          "text": "Usar Habilidade",
+          "type": "submit",
+          "cls": "dialog-button use default bright",
+          "action": "use"
+        }
+      ]
+    }
+  ]
+}

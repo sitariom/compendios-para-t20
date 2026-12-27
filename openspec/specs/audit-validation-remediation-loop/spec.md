@@ -228,6 +228,28 @@ Every Actor-embedded `magia`, `poder`, `arma`, and `consumivel` created or adapt
 - **WHEN** `npm run test:v3` executes
 - **THEN** all five test files execute and pass with exit code 0
 
+### Requirement: v3.2.1 Quality Gates D9–D11 (Official Effect Keys, Race Grants & Journal Quality)
+`scripts/validate-spec-conformance.js` SHALL enforce three additional non-legacy conformance gates during `npm run validate:conformance` and `npm run ci:v3`:
+- **Gate D9 (`checkV3EffectKeys`):** rejects obsolete `tormenta20` `1.5.015` modifier keys (`system.modificadores.pericias.atr.*` and `system.modificadores.atributos.(mentais|fisicos)`) across all non-legacy `ActiveEffects`.
+- **Gate D10 (`checkV3RaceGrants`):** verifies every non-legacy `Item:race` defines numeric `system.atributos.{for,des,con,int,sab,car}`, an object `system.atributosDinamicos`, and well-formed `Compendium.<module>.<pack>.Item.<16-char>` UUIDs inside `system.grants[].choices[].uuid`.
+- **Gate D11 (`checkV3JournalQuality`):** rejects raw PDF dumps (`<h3>Referência — p. N</h3>`) and residual PDF watermarks (`Felipe Simões de Almeida`) in every non-legacy `!journal.pages!` document.
+
+#### Scenario: Gate D9 rejects obsolete mental/physical modifier keys
+- **GIVEN** a non-legacy `ActiveEffect` containing `system.modificadores.pericias.atr.sab` or `system.modificadores.atributos.mentais`
+- **WHEN** `checkV3EffectKeys()` executes
+- **THEN** it fails identifying the pack, key, and offending change key
+
+#### Scenario: Gate D10 validates race attributes and grants UUIDs
+- **GIVEN** a non-legacy `Item:race` missing numeric `system.atributos.for` or containing a malformed `grants[].choices[].uuid`
+- **WHEN** `checkV3RaceGrants()` executes
+- **THEN** it fails naming the race and offending field
+
+#### Scenario: Playwright screen-audit auto-confirms AbilityUseDialog
+- **GIVEN** a live Foundry VTT `13.351` / `tormenta20` `1.5.015` session rolling an `arma` or `magia` item via `scripts/lib/screen-audit.js`
+- **WHEN** `AbilityUseDialog` opens inside `.window-app` or `.application`
+- **THEN** `confirmarDialogo()` clicks `data-action="use"` (`"Usar Habilidade"` / `"Lançar Magia"`) instead of timing out after 15s
+- **AND** disabled computed `atributosDinamicos.description` inputs on `Item:race` are ignored when blank
+
 ### Requirement: Descriptive Dice Require Rolls
 
 Any `magia` or `poder` in `STRICT_ACTOR_IDS` whose description cites damage or healing dice MUST carry a non-empty `rolls[]`, and that entry MUST have `parts[1][0]` set to a canonical skill key for `ataque` rolls and to a canonical damage type for `dano` rolls.

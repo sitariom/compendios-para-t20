@@ -267,10 +267,13 @@ test('Pastas !folders! determinísticas de PUB-LIVRO-BASICO separam Condições/
       if (k.startsWith('!folders!')) podFolders.push(JSON.parse(v));
     }
   });
-  assert.equal(podFolders.length, 46);
+  assert.equal(podFolders.length, 47);
   const condF = podFolders.find((f) => f.name === 'Condições');
   const doenF = podFolders.find((f) => f.name === 'Doenças');
+  const origF = podFolders.find((f) => f.name === 'Origens');
+  const pOrigF = podFolders.find((f) => f.name === 'Origem');
   assert.ok(condF && doenF && condF._id !== doenF._id, 'Condições e Doenças devem estar em pastas separadas');
+  assert.ok(origF && pOrigF && origF._id !== pOrigF._id, 'Origens e poderes exclusivos de Origem devem estar em pastas separadas');
 
   const magFolders = [];
   await withReadOnlyPack(magDir, async (db) => {
@@ -281,4 +284,117 @@ test('Pastas !folders! determinísticas de PUB-LIVRO-BASICO separam Condições/
   assert.equal(magFolders.length, 45);
   assert.ok(magFolders.some((f) => f.name === '1º Círculo' && f.folder === null));
   assert.ok(magFolders.some((f) => f.name === '5º Círculo' && f.folder === null));
+
+  const amDir = path.resolve('packs/publicacoes/livro-basico/pub-livro-base-ameacas');
+  const amFolders = [];
+  await withReadOnlyPack(amDir, async (db) => {
+    for await (const [k, v] of db.iterator()) {
+      if (k.startsWith('!folders!')) amFolders.push(JSON.parse(v));
+    }
+  });
+  assert.equal(amFolders.length, 36);
+  const topAm = amFolders.filter((f) => f.folder === null).map((f) => f.name).sort();
+  assert.deepEqual(topAm, ['Atores', 'Perigos', 'Perigos Complexos']);
+
+  const raceDir = path.resolve('packs/publicacoes/livro-basico/pub-livro-base-racas');
+  const races = [];
+  await withReadOnlyPack(raceDir, async (db) => {
+    for await (const [k, v] of db.iterator()) {
+      if (k.startsWith('!items!')) races.push(JSON.parse(v));
+    }
+  });
+  assert.equal(races.length, 17);
+  const totalGrants = races.reduce((acc, r) => acc + (r.system?.grants?.[0]?.choices?.length || 0), 0);
+  assert.equal(totalGrants, 55);
+  assert.ok(races.every((r) => r.system?.atributos && typeof r.system.atributos.for === 'number'));
+
+  const podItems = [];
+  await withReadOnlyPack(podDir, async (db) => {
+    for await (const [k, v] of db.iterator()) {
+      if (k.startsWith('!items!')) podItems.push(JSON.parse(v));
+    }
+  });
+  assert.equal(podItems.filter((p) => p.name.startsWith('Origem: ')).length, 35);
+  assert.equal(podItems.filter((p) => p.system?.subtipo === 'origem').length, 35);
+
+  const diarDir = path.resolve('packs/publicacoes/livro-basico/pub-livro-base-diarios');
+  const journals = [];
+  const pages = [];
+  await withReadOnlyPack(diarDir, async (db) => {
+    for await (const [k, v] of db.iterator()) {
+      if (k.startsWith('!journal!')) journals.push(JSON.parse(v));
+      else if (k.startsWith('!journal.pages!')) pages.push(JSON.parse(v));
+    }
+  });
+  assert.equal(journals.length, 4);
+  assert.equal(pages.length, 29);
+  assert.ok(pages.every((pg) => /t20-hub-nav|t20-journal-nav/.test(pg.text?.content || '')), 'Todas as 29 páginas devem ter navegação');
+  assert.ok(pages.every((pg) => !/<h3[^>]*>\s*Refer[eê]ncia\s*[—–-]\s*p\.\s*\d+\s*<\/h3>/i.test(pg.text?.content || '')), 'Nenhuma página pode conter dump bruto do PDF');
+});
+
+test('Gate D9 bloqueia chaves obsoletas de ActiveEffect no tormenta20 1.5.015', () => {
+  const { checkV3EffectKeys } = require('./validate-spec-conformance');
+  const id = detId('T:eff:d9');
+  const okDocs = [
+    {
+      key: `!items.effects!${id}.${id}`,
+      doc: { changes: [{ key: 'system.pericias.vont.condi', mode: 3, value: '-2' }, { key: 'system.modificadores.atributos.sab', mode: 2, value: '-2' }] }
+    }
+  ];
+  assert.equal(checkV3EffectKeys('TEST', 'ok', okDocs).bad, 0);
+
+  const badDocs = [
+    {
+      key: `!items.effects!${id}.${id}`,
+      doc: { changes: [{ key: 'system.modificadores.pericias.atr.sab', mode: 2, value: '-2' }, { key: 'system.modificadores.atributos.mentais', mode: 2, value: '-2' }] }
+    }
+  ];
+  assert.equal(checkV3EffectKeys('TEST', 'bad', badDocs).bad, 2);
+});
+
+test('Gate D10 valida atributos e grants UUID de Item:race', () => {
+  const { checkV3RaceGrants } = require('./validate-spec-conformance');
+  const rid = detId('T:race:1');
+  const pid = detId('T:poder:1');
+  const okDocs = [
+    {
+      key: `!items!${rid}`,
+      doc: {
+        name: 'Anão',
+        type: 'race',
+        system: {
+          atributos: { for: 0, des: -1, con: 2, int: 0, sab: 1, car: 0 },
+          atributosDinamicos: { value: {}, description: '' },
+          grants: [{ title: 'Habilidades', desc: '', type: 'multi', choices: [{ uuid: `Compendium.compendios-para-t20.pub-livro-base-poderes.Item.${pid}` }] }]
+        }
+      }
+    }
+  ];
+  assert.equal(checkV3RaceGrants('TEST', 'ok', okDocs).bad, 0);
+
+  const badDocs = [
+    {
+      key: `!items!${rid}`,
+      doc: {
+        name: 'Invalida',
+        type: 'race',
+        system: {
+          atributos: { for: 'x' },
+          grants: [{ choices: [{ uuid: 'uuid-ruim' }] }]
+        }
+      }
+    }
+  ];
+  assert.equal(checkV3RaceGrants('TEST', 'bad', badDocs).bad, 3);
+});
+
+test('Gate D11 bloqueia dump bruto do PDF e marca d\'água em diários não-legado', () => {
+  const { checkV3JournalQuality } = require('./validate-spec-conformance');
+  const jid = detId('T:j:1');
+  const pid = detId('T:p:1');
+  const okDocs = [{ key: `!journal.pages!${jid}.${pid}`, doc: { name: 'Limpa', text: { content: '<h1>Guia</h1><p>Conteúdo estruturado.</p>' } } }];
+  assert.equal(checkV3JournalQuality('TEST', 'ok', okDocs).bad, 0);
+
+  const badDocs = [{ key: `!journal.pages!${jid}.${pid}`, doc: { name: 'Suja', text: { content: '<h3>Referência — p. 170</h3><p>Felipe Simões de Almeida</p>' } } }];
+  assert.equal(checkV3JournalQuality('TEST', 'bad', badDocs).bad, 2);
 });

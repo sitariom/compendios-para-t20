@@ -153,6 +153,7 @@ async function validateActorPack(pack, extraction) {
   if (!legado) {
     checkV3NpcSubdocsAndLore(pack.materialId, packName, docs);
     checkV3ActiveEffectOrigins(pack.materialId, packName, docs);
+    checkV3EffectKeys(pack.materialId, packName, docs);
   }
   let atores = 0;
   for (const { doc } of docs) {
@@ -967,6 +968,91 @@ function checkV3PowerTaxonomy(material, packName, docs) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Gates D9–D11 — Qualidade v3.2.1 (chaves oficiais T20 v1.5.015,
+ * Item:race atributos+grants e qualidade de diários sem dump bruto)
+ * ------------------------------------------------------------------ */
+
+const OBSOLETE_EFFECT_KEY_RE = /^(system\.modificadores\.pericias\.atr\.|system\.modificadores\.atributos\.(mentais|fisicos)$)/i;
+const RACE_GRANT_UUID_RE = /^Compendium\.[^.]+\.[^.]+\.Item\.[a-zA-Z0-9]{16}$/;
+const JOURNAL_RAW_DUMP_RE = /<h3[^>]*>\s*Refer[eê]ncia\s*[—–-]\s*p\.\s*\d+\s*<\/h3>/i;
+const PDF_WATERMARK_RE = /Felipe Sim[oõ]es de Almeida/i;
+
+function checkV3EffectKeys(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.includes('.effects!') || !doc) continue;
+    for (const ch of doc.changes || []) {
+      const ck = String(ch?.key || '').trim();
+      if (!ck) continue;
+      ok();
+      checked++;
+      if (OBSOLETE_EFFECT_KEY_RE.test(ck)) {
+        bad++;
+        fail(material, `${packName} → ${key}`, `Gate D9: chave obsoleta no tormenta20 1.5.015 ("${ck}") — use system.pericias.<skill>.condi/.outros`);
+      }
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3RaceGrants(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items!') || !doc || doc.type !== 'race') continue;
+    const atr = doc.system?.atributos;
+    ok();
+    checked++;
+    if (!atr || !['for', 'des', 'con', 'int', 'sab', 'car'].every((k) => Number.isFinite(atr[k]))) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, 'Gate D10: raça sem system.atributos numéricos completos (for/des/con/int/sab/car)');
+    }
+    const dyn = doc.system?.atributosDinamicos;
+    ok();
+    checked++;
+    if (!dyn || typeof dyn !== 'object' || typeof dyn.description !== 'string') {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, 'Gate D10: raça sem system.atributosDinamicos válido');
+    }
+    for (const g of doc.system?.grants || []) {
+      for (const ch of g?.choices || []) {
+        const u = String(ch?.uuid || '');
+        ok();
+        checked++;
+        if (!RACE_GRANT_UUID_RE.test(u)) {
+          bad++;
+          fail(material, `${packName} → ${doc.name}`, `Gate D10: grants[].choices[].uuid inválido ("${u}")`);
+        }
+      }
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3JournalQuality(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!journal.pages!') || !doc) continue;
+    const html = String(doc.text?.content || '');
+    ok();
+    checked++;
+    if (JOURNAL_RAW_DUMP_RE.test(html)) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, 'Gate D11: página contém dump bruto do PDF ("Referência — p. N")');
+    }
+    ok();
+    checked++;
+    if (PDF_WATERMARK_RE.test(html)) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, 'Gate D11: página contém marca d\'água residual do PDF');
+    }
+  }
+  return { checked, bad };
+}
+
+/* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
 
@@ -990,6 +1076,9 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3ActiveEffectOrigins(materialId, packName, docs);
     checkV3SpellOnUse(materialId, packName, docs);
     checkV3PowerTaxonomy(materialId, packName, docs);
+    checkV3EffectKeys(materialId, packName, docs);
+    checkV3RaceGrants(materialId, packName, docs);
+    checkV3JournalQuality(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1119,6 +1208,8 @@ async function main() {
       checkV3ActiveEffectOrigins(matId, path.basename(ip.path), docs);
       checkV3SpellOnUse(matId, path.basename(ip.path), docs);
       checkV3PowerTaxonomy(matId, path.basename(ip.path), docs);
+      checkV3EffectKeys(matId, path.basename(ip.path), docs);
+      checkV3RaceGrants(matId, path.basename(ip.path), docs);
       for (const { doc } of docs) {
         if (doc && doc.type) {
           checkItemClassification(matId, path.basename(ip.path), doc);
@@ -1181,6 +1272,9 @@ module.exports = {
   checkV3ActiveEffectOrigins,
   checkV3SpellOnUse,
   checkV3PowerTaxonomy,
+  checkV3EffectKeys,
+  checkV3RaceGrants,
+  checkV3JournalQuality,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };
