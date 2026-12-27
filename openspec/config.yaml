@@ -126,6 +126,24 @@ context: |
       `.bonus.total` — Gate D9 e trava fail-fast em `v3-pack-writer.js`).
       Helpers (`magicWeapon`, `magicArmor`) DEVEM mesclar
       `opts.effects`/`opts.extraEffects` sem sobrescrever com `[]`.
+  29. Magias Embutidas em NPCs, Desambiguação & Reporte Sem Travessão
+      (Gate D18): toda `magia` embutida em NPC (`!actors.items!`) DEVE ter
+      `system.resistencia.pericia === ""` e `system.resistencia.atributo` em
+      `{"int","sab","car"}`, com `resistencia.txt` fiel ao sistema `tormenta20`.
+      Poderes/habilidades homônimos a magias canônicas (ex.: `Proteção Divina`,
+      `Teletransporte`) DEVEM ser desambiguados (`(Sumo-Sacerdote)`,
+      `(Habilidade Planar)`). A 2ª blockquote (`observador` `#006400`) não pode
+      conter travessão `—` no corpo. Scripts sob `scripts/<slug>/` não podem
+      abrir `new ClassicLevel(` diretamente sobre `packs/legado/` (Regra 13:
+      sempre `withReadOnlyPack()`).
+  30. Taxonomia `PUB-DEUSES-DE-ARTON`: publicado em
+      `packs/publicacoes/deuses-de-arton/pub-deuses-art-*` (10 packs, 79
+      atores/perigos, `Frade` + `Proteção Sagrada` + `Cólera Divina`, 36
+      `Fundamentalista:`, 22 heranças `Suraggel`, 20 Autoridades, 16 Dádivas,
+      78 Poderes Concedidos, 23 `Distinção:` × 23 `Marca da Distinção:` + 115
+      poderes, 75 equipamentos/consumíveis/melhorias, 35 Itens Litúrgicos, 6
+      Artefatos Divinos, 29 Magias / 96 `onuse`, 12 RollTables, 7 Diários e 8
+      Macros).
 
 rules:
   proposal:

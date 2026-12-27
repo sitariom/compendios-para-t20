@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.3.3",
+  "version": "3.4.0",
   "authors": [
     {
       "name": "sitariom",
@@ -408,6 +408,76 @@
       "label": "Itens & Poderes (Legado Manual — Truques Mercenários)",
       "path": "packs/legado/legado-truques-mercenarios/legado-truques-mercenarios-itens",
       "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-ameacas",
+      "label": "Ameaças (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-armas",
+      "label": "Armas (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-classes",
+      "label": "Classes (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-consumiveis",
+      "label": "Consumíveis (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-diarios",
+      "label": "Diários (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-equipamentos",
+      "label": "Equipamentos (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-macros",
+      "label": "Macros (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-magias",
+      "label": "Magias (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-poderes",
+      "label": "Poderes (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-deuses-art-tabelas",
+      "label": "Tabelas (Deuses de Arton)",
+      "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-tabelas",
+      "type": "RollTable",
       "system": "tormenta20"
     },
     {
@@ -1216,6 +1286,22 @@
             "pub-herois-art-diarios",
             "pub-herois-art-tabelas",
             "pub-herois-art-macros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Deuses de Arton (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-deuses-art-ameacas",
+            "pub-deuses-art-classes",
+            "pub-deuses-art-poderes",
+            "pub-deuses-art-equipamentos",
+            "pub-deuses-art-consumiveis",
+            "pub-deuses-art-armas",
+            "pub-deuses-art-magias",
+            "pub-deuses-art-diarios",
+            "pub-deuses-art-tabelas",
+            "pub-deuses-art-macros"
           ]
         }
       ]

@@ -6597,13 +6597,13 @@
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Deuses_de_Arton.pdf",
       "tamanho_bytes": 100070893,
       "modificado_em": "2025-05-21T23:38:46.000Z",
-      "hash_fonte": null,
-      "status": "REGISTRADO",
+      "hash_fonte": "sha256:ac45446da85c4ed1d1792c9221265bfca859d972c2bc393538f9c08da531a23a",
+      "status": "EM_DIGESTAO",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
-      "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-27T07:48:50.481Z",
+      "iteracoes_loop": 1,
+      "atualizado_em": "2026-12-27T21:26:46.795Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -6613,7 +6613,19 @@
         "diarios": 0,
         "tabelas": 0,
         "macros": 0,
-        "playlists": 0
+        "playlists": 0,
+        "candidatos": 240
+      },
+      "cobertura_extracao": "94% (305/324)",
+      "sistema_era": "T20",
+      "contagem_candidatos": {
+        "atores": 50,
+        "itens": 0,
+        "magias": 110,
+        "diarios": 54,
+        "tabelas": 26,
+        "macros": 0,
+        "total": 240
       }
     },
     "PUB-DUELO-DE-DRAGOES": {
