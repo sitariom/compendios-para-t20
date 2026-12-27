@@ -119,6 +119,19 @@ In ClassicLevel compendiums (`packs/Itens_T20`) the parent Item document `item.e
 - **THEN** `item.effects` in the parent document stores only string IDs
 - **AND** the child subdocument exists under `!items.effects!${itemId}.${effId}`
 
+### Requirement: Base Property Items (`comodo` and `mobilia`), Cross-Type Name Uniqueness, and Spell Prose Damage Rolls
+Base property items (`Item:comodo`, `Item:mobilia`) in non-legacy packs SHALL declare numeric `system.preco >= 0`, boolean `system.residentes`, and `ActiveEffect` subdocuments with `transfer: false` so attaching a base room or furniture item never corrupts baseline character sheets. Within a single `PUB-*` publication, standalone item names MUST be unique across all `item.type` values so `{{item:<Nome>}}` journal references remain unambiguous. Standalone `Item:magia` documents mentioning dice-based damage or HP loss in prose MUST declare a corresponding `type: "dano"` entry in `system.rolls[]`, and literary trailing ellipses in descriptions MUST use Unicode `…` rather than ASCII `...`.
+
+#### Scenario: Gate D13 rejects invalid base item or transfer=true effect
+- **GIVEN** an `Item:comodo` with negative `preco`, missing boolean `residentes`, or an effect with `transfer: true`
+- **WHEN** `checkV3BaseItems()` runs during `npm run validate:conformance`
+- **THEN** validation fails with a Gate D13 error naming the pack and offending item
+
+#### Scenario: Pre-write validation rejects cross-type name collision and missing spell damage roll
+- **GIVEN** a publication spec containing a `classe` and a `poder` sharing the same name, or a `magia` citing `1d6` HP loss without `system.rolls[]`
+- **WHEN** `v3-pack-writer.js` `validateSpec()` runs
+- **THEN** the build fails before writing LevelDB packs
+
 ### Requirement: Canonical BaseEffect DataModel
 The ActiveEffect schema MUST follow the canonical Tormenta20 `BaseEffect` DataModel: `_id: effId`, `name: string`, `type: "base"`, `system: { identifier: string, targets: ['self'], status: null, abilityUse: { description, automatic: true, aumenta: false, custo: 0, names: [], types: [] } }`, `changes: [...]`, `transfer: true`, `priority: 20`, and `flags.tormenta20: { transfer: true, duration: "passivo", priority: 20 }`. In non-legacy packs, `origin` MUST strictly be a valid Foundry VTT v13 Document UUID reference (`Item.${itemId}` for `!items.effects!` and `Actor.${actorId}.Item.${itemId}` for `!actors.items.effects!`), never a free-text item name or pre-`detId()` identifier.
 

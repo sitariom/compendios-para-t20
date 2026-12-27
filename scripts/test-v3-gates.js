@@ -398,3 +398,134 @@ test('Gate D11 bloqueia dump bruto do PDF e marca d\'água em diários não-lega
   const badDocs = [{ key: `!journal.pages!${jid}.${pid}`, doc: { name: 'Suja', text: { content: '<h3>Referência — p. 170</h3><p>Felipe Simões de Almeida</p>' } } }];
   assert.equal(checkV3JournalQuality('TEST', 'bad', badDocs).bad, 2);
 });
+
+test('Gate D12 valida sincronismo de prefixo PUB-* em module.json', () => {
+  const { checkV3PackPrefixSync } = require('./validate-spec-conformance');
+  const okMod = {
+    packs: [
+      { name: 'pub-herois-art-ameacas', path: 'packs/publicacoes/herois-de-arton/pub-herois-art-ameacas' },
+      { name: 'pub-herois-art-bases', path: 'packs/publicacoes/herois-de-arton/pub-herois-art-bases' }
+    ]
+  };
+  assert.equal(checkV3PackPrefixSync(okMod).bad, 0);
+
+  const badMod = {
+    packs: [
+      { name: 'pub-herois-art-ameacas', path: 'packs/publicacoes/herois-de-arton/pub-herois-art-ameacas' },
+      { name: 'pub-herois-de-arton-bases', path: 'packs/publicacoes/herois-de-arton/pub-herois-de-arton-bases' }
+    ]
+  };
+  assert.equal(checkV3PackPrefixSync(badMod).bad, 1);
+});
+
+test('Gate D13 valida preco, residentes e transfer=false em comodo/mobilia', () => {
+  const { checkV3BaseItems } = require('./validate-spec-conformance');
+  const cid = detId('T:comodo:1');
+  const eid = detId('T:comodo:1:eff');
+  const okDocs = [
+    { key: `!items!${cid}`, doc: { _id: cid, name: 'Biblioteca', type: 'comodo', system: { preco: 1000, residentes: false } } },
+    { key: `!items.effects!${cid}.${eid}`, doc: { _id: eid, transfer: false } }
+  ];
+  assert.equal(checkV3BaseItems('TEST', 'bases-ok', okDocs).bad, 0);
+
+  const badDocs = [
+    { key: `!items!${cid}`, doc: { _id: cid, name: 'Ruim', type: 'comodo', system: { preco: -10, residentes: 'sim' } } },
+    { key: `!items.effects!${cid}.${eid}`, doc: { _id: eid, transfer: true } }
+  ];
+  assert.equal(checkV3BaseItems('TEST', 'bases-bad', badDocs).bad, 3);
+});
+
+test('Gate D14 detecta lacunas e sobreposições em faixas de RollTable', () => {
+  const { checkV3RollTableIntegrity } = require('./validate-spec-conformance');
+  const tid = detId('T:table:1');
+  const okDocs = [
+    { key: `!tables!${tid}`, doc: { _id: tid, name: 'Ok', formula: '1d6' } },
+    { key: `!tables.results!${tid}.${detId('r1')}`, doc: { range: [1, 3] } },
+    { key: `!tables.results!${tid}.${detId('r2')}`, doc: { range: [4, 6] } }
+  ];
+  assert.equal(checkV3RollTableIntegrity('TEST', 'tab-ok', okDocs).bad, 0);
+
+  const gapDocs = [
+    { key: `!tables!${tid}`, doc: { _id: tid, name: 'Gap', formula: '1d6' } },
+    { key: `!tables.results!${tid}.${detId('r1')}`, doc: { range: [1, 3] } },
+    { key: `!tables.results!${tid}.${detId('r2')}`, doc: { range: [5, 6] } }
+  ];
+  assert.equal(checkV3RollTableIntegrity('TEST', 'tab-gap', gapDocs).bad, 1);
+
+  const ovDocs = [
+    { key: `!tables!${tid}`, doc: { _id: tid, name: 'Overlap', formula: '1d6' } },
+    { key: `!tables.results!${tid}.${detId('r1')}`, doc: { range: [1, 4] } },
+    { key: `!tables.results!${tid}.${detId('r2')}`, doc: { range: [4, 6] } }
+  ];
+  assert.equal(checkV3RollTableIntegrity('TEST', 'tab-ov', ovDocs).bad, 1);
+});
+
+test('v3-pack-writer bloqueia colisão de nome entre tipos e magia com dano sem rolls[]', () => {
+  const baseRace = { item: { _id: detId('T:r:X'), name: 'X', type: 'race', img: 'systems/tormenta20/icons/racas/humano.webp', effects: [], system: {} }, effects: [] };
+  const basePow = { item: { _id: detId('T:p:X'), name: 'X', type: 'poder', img: 'systems/tormenta20/icons/poderes/combate.webp', effects: [], system: {} }, effects: [] };
+  const errs = validateSpec({ id: 'TEST', packPrefix: 'test', basePath: 'packs/test', items: [baseRace, basePow] });
+  assert.ok(errs.some((e) => /colisão de nome entre tipos/i.test(e)), `esperava erro de colisão, obteve: ${errs.join('; ')}`);
+
+  const badSpell = {
+    item: {
+      _id: detId('T:m:Bad'),
+      name: 'Magia Dano',
+      type: 'magia',
+      img: 'systems/tormenta20/icons/magias/bola-de-fogo.webp',
+      effects: [],
+      system: { description: { value: '<p>O alvo perde 2d6 PV.</p>' }, rolls: [] }
+    },
+    effects: []
+  };
+  const spErrs = validateSpec({ id: 'TEST', packPrefix: 'test', basePath: 'packs/test', items: [badSpell] });
+  assert.ok(spErrs.some((e) => /system\.rolls\[\] de dano/i.test(e)), `esperava erro de rolls[], obteve: ${spErrs.join('; ')}`);
+});
+
+test('Integridade estrutural de PUB-HEROIS-DE-ARTON (13 packs, bases, encantos, distinções, origens, raças e diários)', async () => {
+  const path = require('node:path');
+  const fs = require('node:fs');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const baseDir = path.resolve('packs/publicacoes/herois-de-arton');
+  if (!fs.existsSync(path.join(baseDir, 'pub-herois-art-poderes', 'CURRENT'))) return;
+
+  const readDocs = async (rel) => {
+    const out = [];
+    await withReadOnlyPack(path.join(baseDir, rel), async (db) => {
+      for await (const [k, v] of db.iterator()) out.push([k, JSON.parse(v)]);
+    });
+    return out;
+  };
+
+  const amDocs = await readDocs('pub-herois-art-ameacas');
+  const actors = amDocs.filter(([k]) => k.startsWith('!actors!')).map(([, d]) => d);
+  assert.equal(actors.filter((a) => a.type === 'npc').length, 5);
+  assert.equal(actors.filter((a) => a.type === 'bases').length, 12);
+
+  const raceDocs = (await readDocs('pub-herois-art-racas')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(raceDocs.length, 5);
+  assert.equal(raceDocs.reduce((s, r) => s + (r.system?.grants?.[0]?.choices?.length || 0), 0), 39);
+
+  const baseItems = (await readDocs('pub-herois-art-bases')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(baseItems.filter((i) => i.type === 'comodo').length, 41);
+  assert.equal(baseItems.filter((i) => i.type === 'mobilia').length, 25);
+
+  const equipItems = (await readDocs('pub-herois-art-equipamentos')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(equipItems.filter((i) => i.name.startsWith('Encanto: ')).length, 76);
+
+  const podItems = (await readDocs('pub-herois-art-poderes')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(podItems.filter((p) => p.name.startsWith('Origem: ')).length, 30);
+  assert.equal(podItems.filter((p) => p.system?.subtipo === 'origem').length, 30);
+  assert.equal(podItems.filter((p) => p.name.startsWith('Distinção: ')).length, 36);
+  assert.equal(podItems.filter((p) => p.name.startsWith('Complicação de Idade: ')).length, 19);
+  assert.ok(podItems.some((p) => p.name === 'Ás da Cozinha') && podItems.some((p) => p.name === 'Bom de Garfo'));
+  assert.ok(podItems.some((p) => p.name === 'Valentia Inata'));
+
+  const tabDocs = await readDocs('pub-herois-art-tabelas');
+  assert.equal(tabDocs.filter(([k]) => k.startsWith('!tables!')).length, 44);
+
+  const diarDocs = await readDocs('pub-herois-art-diarios');
+  assert.equal(diarDocs.filter(([k]) => k.startsWith('!journal!')).length, 5);
+  const pages = diarDocs.filter(([k]) => k.startsWith('!journal.pages!')).map(([, d]) => d);
+  assert.equal(pages.length, 27);
+  assert.ok(pages.every((pg) => /t20-hub-nav|t20-journal-nav/.test(pg.text?.content || '')));
+});

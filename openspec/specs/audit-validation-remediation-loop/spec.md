@@ -198,6 +198,19 @@ Every Actor-embedded `magia`, `poder`, `arma`, and `consumivel` created or adapt
 - **THEN** `system.tipo` is rewritten to a valid `T20.powerType` key
 - **AND** `system.equipado` is rewritten to a numeric `0`, `1` or `2`
 
+### Requirement: Gates D12–D14 (Pack Prefix Sync, Base Items, RollTable Ranges) and Full-PDF Parity Audit
+`scripts/validate-spec-conformance.js` SHALL enforce:
+- **Gate D12 (`checkV3PackPrefixSync`)**: every pack under `packs/publicacoes/` resolves cleanly via `materialIdFromPackName()` to a single canonical `PUB-*` ID per directory slug without mixing prefixes.
+- **Gate D13 (`checkV3BaseItems`)**: every `Item:comodo` and `Item:mobilia` has `preco >= 0`, boolean `residentes`, and zero `transfer: true` ActiveEffects.
+- **Gate D14 (`checkV3RollTableIntegrity`)**: every `RollTable` with a dice formula `NdM` covers the complete integer span `N..N*M` with zero gaps or overlapping ranges.
+
+Additionally, before any `PUB-*` release is approved, an exhaustive **Full-PDF Parity Audit** SHALL cross-check every TOC entry, numbered `Tabela X-Y`, sidebar, enchantment list, complication list (including age complications), optional rule power, and numeric table reproduced in journals against the built packs.
+
+#### Scenario: Gates D12–D14 detect prefix mismatch, transfer=true base effect, and RollTable gap
+- **GIVEN** synthetic test inputs with a mixed publication directory prefix, a `comodo` effect with `transfer: true`, and a `1d6` RollTable missing value `4`
+- **WHEN** `checkV3PackPrefixSync()`, `checkV3BaseItems()`, and `checkV3RollTableIntegrity()` run
+- **THEN** each gate reports the exact defect with non-zero `bad` count
+
 ### Requirement: v3.2 Quality Gates D6–D8 (ActiveEffect Origin, Spell onuse & Power Taxonomy)
 `scripts/validate-spec-conformance.js` SHALL enforce three additional non-legacy conformance gates executed automatically during `npm run validate:conformance` and `npm run ci:v3`:
 - **Gate D6 (`ActiveEffect.origin` UUID):** every `!items.effects!<itemId>.<effId>` subdocument MUST have `origin === "Item.<itemId>"` and every `!actors.items.effects!<actorId>.<itemId>.<effId>` subdocument MUST have `origin === "Actor.<actorId>.Item.<itemId>"`.

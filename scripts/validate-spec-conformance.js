@@ -103,6 +103,7 @@ function materialIdFromPackName(packPath) {
       'pub-ghanor-rpg': 'PUB-GHANOR-RPG',
       'pub-guerra-art': 'PUB-GUERRA-ARTONIANA',
       'pub-guia-npcs': 'PUB-GUIA-DE-NPCS',
+      'pub-herois-art': 'PUB-HEROIS-DE-ARTON',
       'pub-lib-valk': 'PUB-A-LIBERTACAO-DE-VALKARIA',
       'pub-livro-base': 'PUB-LIVRO-BASICO',
       'pub-skyfall': 'PUB-SKYFALL-RPG',
@@ -1053,6 +1054,131 @@ function checkV3JournalQuality(material, packName, docs) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Gates D12–D14 — Qualidade v3.3.0 (sincronismo de prefixos PUB-*,
+ * integridade de Item:comodo/mobilia e integridade de faixas em RollTables)
+ * ------------------------------------------------------------------ */
+
+function checkV3PackPrefixSync(modJson, { wantedMaterial = null } = {}) {
+  let checked = 0;
+  let bad = 0;
+  const packs = (modJson?.packs || []).filter(
+    (p) => p && typeof p.path === 'string' && p.path.startsWith('packs/publicacoes/') && typeof p.name === 'string'
+  );
+  const seenDirs = new Map();
+  const seenPrefixes = new Map();
+  for (const p of packs) {
+    const dirSlug = path.basename(path.dirname(p.path));
+    const matId = materialIdFromPackName(p.name);
+    const prefix = p.name.replace(/-(ameacas|itens|poderes|magias|diarios|tabelas|macros|classes|racas|consumiveis|tesouros|bases|armas|equipamentos)$/i, '').toLowerCase();
+    if (wantedMaterial && matId !== wantedMaterial) continue;
+    ok();
+    checked++;
+    if (!matId || /^PUB-[A-Z0-9-]+$/.test(matId) === false) {
+      bad++;
+      fail(matId || 'GLOBAL', p.name, `Gate D12: materialIdFromPackName("${p.name}") não resolveu para PUB-* válido`);
+      continue;
+    }
+    if (seenDirs.has(dirSlug) && seenDirs.get(dirSlug) !== matId) {
+      bad++;
+      fail(matId, p.name, `Gate D12: diretório "${dirSlug}" mistura IDs (${seenDirs.get(dirSlug)} × ${matId})`);
+    } else if (seenPrefixes.has(dirSlug) && seenPrefixes.get(dirSlug) !== prefix) {
+      bad++;
+      fail(matId, p.name, `Gate D12: diretório "${dirSlug}" mistura prefixos (${seenPrefixes.get(dirSlug)} × ${prefix})`);
+    } else {
+      seenDirs.set(dirSlug, matId);
+      seenPrefixes.set(dirSlug, prefix);
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3BaseItems(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const baseIds = new Set();
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items!') || !doc || !['comodo', 'mobilia'].includes(doc.type)) continue;
+    baseIds.add(doc._id);
+    ok();
+    checked++;
+    if (!Number.isFinite(Number(doc.system?.preco)) || Number(doc.system.preco) < 0) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D13: ${doc.type}.system.preco inválido (${doc.system?.preco})`);
+    }
+    ok();
+    checked++;
+    if (typeof doc.system?.residentes !== 'boolean') {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D13: ${doc.type}.system.residentes deve ser booleano`);
+    }
+  }
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items.effects!') || !doc) continue;
+    const itemId = key.split('!')[2]?.split('.')[0];
+    if (!baseIds.has(itemId)) continue;
+    ok();
+    checked++;
+    if (doc.transfer === true) {
+      bad++;
+      fail(material, `${packName} → ${key}`, 'Gate D13: ActiveEffect em comodo/mobilia não deve usar transfer=true');
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3RollTableIntegrity(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const resultsByTable = new Map();
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!tables.results!') || !doc) continue;
+    const tId = key.split('!')[2]?.split('.')[0];
+    if (!tId) continue;
+    if (!resultsByTable.has(tId)) resultsByTable.set(tId, []);
+    resultsByTable.get(tId).push(doc);
+  }
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!tables!') || !doc) continue;
+    const formula = String(doc.formula || '').trim();
+    const m = formula.match(/^(\d+)d(\d+)$/i);
+    if (!m) continue;
+    const minExp = Number(m[1]);
+    const maxExp = Number(m[1]) * Number(m[2]);
+    const rows = resultsByTable.get(doc._id) || [];
+    if (rows.length === 0) continue;
+    const covered = new Set();
+    let overlap = false;
+    for (const r of rows) {
+      const [lo, hi] = Array.isArray(r.range) ? [Number(r.range[0]), Number(r.range[1])] : [NaN, NaN];
+      if (!Number.isFinite(lo) || !Number.isFinite(hi) || lo > hi) {
+        overlap = true;
+        break;
+      }
+      for (let v = lo; v <= hi; v++) {
+        if (covered.has(v)) overlap = true;
+        covered.add(v);
+      }
+    }
+    ok();
+    checked++;
+    if (overlap) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D14: faixas inválidas ou sobrepostas na tabela (${formula})`);
+      continue;
+    }
+    let gap = null;
+    for (let v = minExp; v <= maxExp; v++) {
+      if (!covered.has(v)) { gap = v; break; }
+    }
+    if (gap !== null) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D14: lacuna no valor ${gap} para fórmula ${formula}`);
+    }
+  }
+  return { checked, bad };
+}
+
+/* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
 
@@ -1079,6 +1205,8 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3EffectKeys(materialId, packName, docs);
     checkV3RaceGrants(materialId, packName, docs);
     checkV3JournalQuality(materialId, packName, docs);
+    checkV3BaseItems(materialId, packName, docs);
+    checkV3RollTableIntegrity(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1227,6 +1355,11 @@ async function main() {
       console.log(`   Gate D5 (Links @UUID em diários não-legado): ${d5.journalPacks} packs, ${d5.checkedLinks} links — ${checks - beforeD5.checks} checagens, ${errors - beforeD5.errors} erros`);
     }
   }
+  {
+    const beforeD12 = { checks, errors };
+    const d12 = checkV3PackPrefixSync(modJson, { wantedMaterial });
+    console.log(`   Gate D12 (Sincronismo de prefixo PUB-*): ${d12.checked} packs — ${checks - beforeD12.checks} checagens, ${errors - beforeD12.errors} erros`);
+  }
 
   const argJson = process.argv.indexOf('--json');
   if (argJson > -1 && process.argv[argJson + 1]) {
@@ -1275,6 +1408,9 @@ module.exports = {
   checkV3EffectKeys,
   checkV3RaceGrants,
   checkV3JournalQuality,
+  checkV3PackPrefixSync,
+  checkV3BaseItems,
+  checkV3RollTableIntegrity,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

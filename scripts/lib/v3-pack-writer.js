@@ -226,6 +226,27 @@ function validateSpec(spec) {
     if (doc.type === 'magia') {
       const txt = `${doc.system?.resistencia?.txt || ''} ${doc.system?.description?.value || ''}`;
       check(!/\bCD\s*\d+/i.test(txt), `[${ctx}] magia não pode conter CD numérica`);
+      const desc = String(doc.system?.description?.value || '');
+      const hasDmgDice = /(?:perde|sofre|causa|dano\s+de)[^.<]{0,40}\b\d+d\d+\b/i.test(desc);
+      if (hasDmgDice) {
+        const hasRoll = Array.isArray(doc.system?.rolls) && doc.system.rolls.some((r) => r && r.type === 'dano');
+        check(hasRoll, `[${ctx}] magia cita dano/perda em dados na descrição mas não possui system.rolls[] de dano`);
+      }
+    }
+    const cleanDesc = String(doc.system?.description?.value || '').replace(/<[^>]+>/g, '').trim();
+    check(!/\.\.\.$/.test(cleanDesc), `[${ctx}] descrição terminando em "..." ASCII (use "…" Unicode para reticências literárias)`);
+  }
+
+  // Unicidade de nome entre tipos de itens standalone (necessária para {{item:Nome}} unívoco nos diários)
+  const seenItemNames = new Map();
+  for (const it of spec.items || []) {
+    const doc = it.item || it;
+    if (!doc?.name) continue;
+    const prevType = seenItemNames.get(doc.name);
+    if (prevType) {
+      errors.push(`[${spec.id}/Item:${doc.name}] colisão de nome entre tipos (${prevType} × ${doc.type}) — desambigue para links {{item:...}} unívocos`);
+    } else {
+      seenItemNames.set(doc.name, doc.type);
     }
   }
 

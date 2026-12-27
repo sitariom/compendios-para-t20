@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.2.1",
+  "version": "3.3.0",
   "authors": [
     {
       "name": "sitariom",
@@ -407,6 +407,97 @@
       "name": "legado-truques-mercenarios-itens",
       "label": "Itens & Poderes (Legado Manual — Truques Mercenários)",
       "path": "packs/legado/legado-truques-mercenarios/legado-truques-mercenarios-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-ameacas",
+      "label": "Ameaças (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-armas",
+      "label": "Armas (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-bases",
+      "label": "Domínios & Bases (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-bases",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-classes",
+      "label": "Classes (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-consumiveis",
+      "label": "Consumíveis (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-diarios",
+      "label": "Diários (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-equipamentos",
+      "label": "Equipamentos (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-macros",
+      "label": "Macros (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-magias",
+      "label": "Magias (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-poderes",
+      "label": "Poderes (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-racas",
+      "label": "Raças (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-tabelas",
+      "label": "Tabelas (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-herois-art-tesouros",
+      "label": "Tesouros (Heróis de Arton)",
+      "path": "packs/publicacoes/herois-de-arton/pub-herois-art-tesouros",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -1106,6 +1197,25 @@
             "pub-livro-base-diarios",
             "pub-livro-base-tabelas",
             "pub-livro-base-macros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Heróis de Arton (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-herois-art-ameacas",
+            "pub-herois-art-racas",
+            "pub-herois-art-classes",
+            "pub-herois-art-poderes",
+            "pub-herois-art-armas",
+            "pub-herois-art-equipamentos",
+            "pub-herois-art-consumiveis",
+            "pub-herois-art-bases",
+            "pub-herois-art-magias",
+            "pub-herois-art-tesouros",
+            "pub-herois-art-diarios",
+            "pub-herois-art-tabelas",
+            "pub-herois-art-macros"
           ]
         }
       ]
