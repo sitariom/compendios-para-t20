@@ -34,6 +34,11 @@ const {
 
 const G = (rel) => safeIcon(`systems/tormenta20/icons/itens/gerais/${rel}`, ICONS.mochila);
 const E = (rel) => safeIcon(`systems/tormenta20/icons/itens/equipamentos/${rel}`, ICONS.espadaLonga);
+const CL = (rel) => safeIcon(`systems/tormenta20/icons/classes/${rel}`, ICONS.svgSkills);
+const AM = (rel) => safeIcon(`systems/tormenta20/icons/ameacas/${rel}`, ICONS.svgSkills);
+const MG = (rel) => safeIcon(`systems/tormenta20/icons/magias/${rel}`, ICONS.svgPotion);
+const PE = (rel) => safeIcon(`systems/tormenta20/icons/poderes/classes/especialistas/${rel}`, ICONS.svgSkills);
+const IM = (rel) => safeIcon(`systems/tormenta20/icons/itens/itens-magicos/${rel}`, ICONS.amuleto);
 
 function eff({ name, img, changes, description, disabled = false, origin = '' }) {
   return buildActiveEffect({
@@ -103,7 +108,17 @@ function buildArmas() {
       espacos: 1,
       img: E('adaga.webp'),
       page: 216,
-      description: '<p>Muito usada por espadachins como arma secundária, possui guarda elaborada para bloqueios. Quando usa uma habilidade que permite fazer um teste de ataque para evitar ou reduzir dano (como o poder <em>Aparar</em>), você recebe <strong>+2</strong> nesse teste.</p>'
+      description: '<p>Muito usada por espadachins como arma secundária, possui guarda elaborada para bloqueios. Quando usa uma habilidade que permite fazer um teste de ataque para evitar ou reduzir dano (como o poder <em>Aparar</em>), você recebe <strong>+2</strong> nesse teste.</p>',
+      effects: [
+        eff({
+          name: 'Adaga Oposta (+2 em testes de ataque para Aparar/bloquear)',
+          img: E('adaga.webp'),
+          disabled: true,
+          origin: 'Adaga Oposta',
+          description: 'Ative ao usar Aparar ou habilidade similar de bloqueio.',
+          changes: [{ key: 'system.modificadores.ataque.geral', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Agulha de Ahlen',
@@ -118,7 +133,17 @@ function buildArmas() {
       espacos: 1,
       img: E('adaga.webp'),
       page: 216,
-      description: '<p>Adaga de ponta fina e lâmina oca, capaz de armazenar uma dose de veneno de contato. Aplicar um veneno nesta arma segue as regras normais de venenos, mas o veneno permanece até você acertar um ataque (não acaba ao fim da cena) e a CD para resistir a ele aumenta em <strong>+2</strong>.</p>'
+      description: '<p>Adaga de ponta fina e lâmina oca, capaz de armazenar uma dose de veneno de contato. Aplicar um veneno nesta arma segue as regras normais de venenos, mas o veneno permanece até você acertar um ataque (não acaba ao fim da cena) e a CD para resistir a ele aumenta em <strong>+2</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Agulha de Ahlen (+2 CD veneno)',
+          img: E('adaga.webp'),
+          disabled: true,
+          origin: 'Agulha de Ahlen',
+          description: 'Ative ao calcular a CD do veneno de contato armazenado na Agulha de Ahlen (+2 na CD).',
+          changes: [{ key: 'system.attributes.cd', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Cinquedea',
@@ -248,8 +273,8 @@ function buildArmas() {
           origin: 'Serrilheira',
           description: 'Ative enquanto empunhar/ostentar a serrilheira.',
           changes: [
-            { key: 'system.pericias.dipl.bonus', mode: 2, value: '-2' },
-            { key: 'system.pericias.enga.bonus', mode: 2, value: '-2' }
+            { key: 'system.pericias.dipl.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.enga.outros', mode: 2, value: '-2' }
           ]
         })
       ]
@@ -269,7 +294,17 @@ function buildArmas() {
       espacos: 2,
       img: E('alabarda.webp'),
       page: 216,
-      description: '<p>Também chamada de “martelo sambur”, consiste em uma haste de 2m com ponta de lança, gancho e cabeça quadrada. Causa dano de <strong>impacto ou perfuração</strong>. É uma arma <strong>alongada</strong> e <strong>versátil</strong> (+2 em testes para derrubar e quebrar).</p>'
+      description: '<p>Também chamada de “martelo sambur”, consiste em uma haste de 2m com ponta de lança, gancho e cabeça quadrada. Causa dano de <strong>impacto ou perfuração</strong>. É uma arma <strong>alongada</strong> e <strong>versátil</strong> (+2 em testes para derrubar e quebrar).</p>',
+      effects: [
+        eff({
+          name: 'Bico de Corvo (+2 derrubar e quebrar)',
+          img: E('alabarda.webp'),
+          disabled: true,
+          origin: 'Bico de Corvo',
+          description: 'Ative em manobras para derrubar ou quebrar.',
+          changes: [{ key: 'system.pericias.luta.outros', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Desmontador',
@@ -284,7 +319,17 @@ function buildArmas() {
       espacos: 2,
       img: E('pique.webp'),
       page: 217,
-      description: '<p>Haste longa com dois arcos metálicos com mola na ponta, usada para prender pescoços de inimigos e puxá-los de montarias. Não causa dano direto, mas pode ser usada para <strong>agarrar</strong>. É uma arma <strong>alongada</strong> e <strong>versátil</strong>, fornecendo <strong>+2 em testes para agarrar, derrubar e empurrar</strong>.</p>'
+      description: '<p>Haste longa com dois arcos metálicos com mola na ponta, usada para prender pescoços de inimigos e puxá-los de montarias. Não causa dano direto, mas pode ser usada para <strong>agarrar</strong>. É uma arma <strong>alongada</strong> e <strong>versátil</strong>, fornecendo <strong>+2 em testes para agarrar, derrubar e empurrar</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Desmontador (+2 agarrar, derrubar e empurrar)',
+          img: E('pique.webp'),
+          disabled: true,
+          origin: 'Desmontador',
+          description: 'Ative em manobras para agarrar, derrubar ou empurrar.',
+          changes: [{ key: 'system.pericias.luta.outros', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Espada de Execução',
@@ -299,7 +344,17 @@ function buildArmas() {
       espacos: 2,
       img: E('montante.webp'),
       page: 217,
-      description: '<p>Espada pesada projetada para decapitar condenados. Você sofre <strong>–5 em testes de ataque</strong> com esta arma, a menos que gaste uma <strong>ação de movimento</strong> para prepará-la (eliminando essa penalidade no próximo ataque feito nesse turno).</p>'
+      description: '<p>Espada pesada projetada para decapitar condenados. Você sofre <strong>–5 em testes de ataque</strong> com esta arma, a menos que gaste uma <strong>ação de movimento</strong> para prepará-la (eliminando essa penalidade no próximo ataque feito nesse turno).</p>',
+      effects: [
+        eff({
+          name: 'Espada de Execução (sem preparar: –5 ataque)',
+          img: E('montante.webp'),
+          disabled: true,
+          origin: 'Espada de Execução',
+          description: 'Ative se atacar sem gastar ação de movimento para prepará-la.',
+          changes: [{ key: 'system.modificadores.ataque.geral', mode: 2, value: '-5' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Lança de Justa',
@@ -329,7 +384,17 @@ function buildArmas() {
       espacos: 2,
       img: E('marreta.webp'),
       page: 220,
-      description: '<p>Martelo de madeira dura e pesada para uso em construções. É uma arma <strong>versátil</strong>, fornecendo <strong>+2 em testes para derrubar ou empurrar</strong>. Por ser feito basicamente de madeira, pode ser fabricado de madeira Tollon.</p>'
+      description: '<p>Martelo de madeira dura e pesada para uso em construções. É uma arma <strong>versátil</strong>, fornecendo <strong>+2 em testes para derrubar ou empurrar</strong>. Por ser feito basicamente de madeira, pode ser fabricado de madeira Tollon.</p>',
+      effects: [
+        eff({
+          name: 'Malho (+2 derrubar ou empurrar)',
+          img: E('marreta.webp'),
+          disabled: true,
+          origin: 'Malho',
+          description: 'Ative em manobras para derrubar ou empurrar.',
+          changes: [{ key: 'system.pericias.luta.outros', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Martelo Longo',
@@ -359,7 +424,17 @@ function buildArmas() {
       espacos: 2,
       img: E('bordao.webp'),
       page: 222,
-      description: '<p>Bastão metálico de formato peculiar usado pela milícia de Gorendill. É uma arma <strong>versátil</strong>, fornecendo <strong>+2 em testes para derrubar ou desarmar</strong>, e pode causar dano <strong>letal ou não letal</strong>, à sua escolha.</p>'
+      description: '<p>Bastão metálico de formato peculiar usado pela milícia de Gorendill. É uma arma <strong>versátil</strong>, fornecendo <strong>+2 em testes para derrubar ou desarmar</strong>, e pode causar dano <strong>letal ou não letal</strong>, à sua escolha.</p>',
+      effects: [
+        eff({
+          name: 'Tan-Korak (+2 derrubar ou desarmar)',
+          img: E('bordao.webp'),
+          disabled: true,
+          origin: 'Tan-Korak',
+          description: 'Ative em manobras para derrubar ou desarmar.',
+          changes: [{ key: 'system.pericias.luta.outros', mode: 2, value: '2' }]
+        })
+      ]
     }),
 
     // === Armas Marciais — Ataque à Distância — Uma Mão (1) ===
@@ -395,7 +470,17 @@ function buildArmas() {
       espacos: 2,
       img: E('arco-curto.webp'),
       page: 216,
-      description: '<p>Arco curto e resistente próprio para arqueiros montados. Você não sofre a penalidade em ataques à distância pelo balanço de sua montaria (<em>Tormenta20</em>, p. 262). Se já possuir uma habilidade que elimina essa penalidade, em vez disso recebe <strong>+2 nas rolagens de dano</strong> enquanto montado. Usa flechas.</p>'
+      description: '<p>Arco curto e resistente próprio para arqueiros montados. Você não sofre a penalidade em ataques à distância pelo balanço de sua montaria (<em>Tormenta20</em>, p. 262). Se já possuir uma habilidade que elimina essa penalidade, em vez disso recebe <strong>+2 nas rolagens de dano</strong> enquanto montado. Usa flechas.</p>',
+      effects: [
+        eff({
+          name: 'Arco Montado (+2 dano montado)',
+          img: E('arco-curto.webp'),
+          disabled: true,
+          origin: 'Arco Montado',
+          description: 'Ative se já possuir habilidade que elimina a penalidade de tiro montado.',
+          changes: [{ key: 'system.modificadores.dano.ad', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Besta Dupla',
@@ -428,7 +513,17 @@ function buildArmas() {
       espacos: 1,
       img: E('foice.webp'),
       page: 219,
-      description: '<p>Faca em formato de meia-lua com argola no cabo. É uma arma <strong>ocultável</strong> (+5 em Ladinagem para ocultar) e <strong>surpreendente</strong>. Quando ataca uma criatura desprevenida com esta arma, você pode usar <strong>Furtividade no lugar de Luta</strong> para o teste de ataque.</p>'
+      description: '<p>Faca em formato de meia-lua com argola no cabo. É uma arma <strong>ocultável</strong> (+5 em Ladinagem para ocultar) e <strong>surpreendente</strong>. Quando ataca uma criatura desprevenida com esta arma, você pode usar <strong>Furtividade no lugar de Luta</strong> para o teste de ataque.</p>',
+      effects: [
+        eff({
+          name: 'Kimbata (+5 Ladinagem para ocultar)',
+          img: E('foice.webp'),
+          disabled: true,
+          origin: 'Kimbata',
+          description: 'Ative em testes de Ladinagem para ocultar a arma.',
+          changes: [{ key: 'system.pericias.ladi.outros', mode: 2, value: '5' }]
+        })
+      ]
     }),
 
     // === Armas Exóticas — Corpo a Corpo — Uma Mão (7) ===
@@ -445,7 +540,17 @@ function buildArmas() {
       espacos: 1,
       img: E('clava.webp'),
       page: 217,
-      description: '<p>Cultivada por druidas a partir de sementes místicas. Ao atacar, você pode aplicar sua <strong>Sabedoria</strong> às rolagens de dano (se já fizer isso por outra habilidade, recebe <strong>+2 nas rolagens de dano</strong>, cumulativo com outros efeitos de itens). Druidas podem usá-la como arma simples.</p>'
+      description: '<p>Cultivada por druidas a partir de sementes místicas. Ao atacar, você pode aplicar sua <strong>Sabedoria</strong> às rolagens de dano (se já fizer isso por outra habilidade, recebe <strong>+2 nas rolagens de dano</strong>, cumulativo com outros efeitos de itens). Druidas podem usá-la como arma simples.</p>',
+      effects: [
+        eff({
+          name: 'Clava-Grão (+2 dano se já aplica Sabedoria)',
+          img: E('clava.webp'),
+          disabled: true,
+          origin: 'Clava-Grão',
+          description: 'Ative se já aplicar Sabedoria no dano por outra habilidade.',
+          changes: [{ key: 'system.modificadores.dano.cac', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Espada Canora',
@@ -490,7 +595,17 @@ function buildArmas() {
       espacos: 1,
       img: E('alfange.webp'),
       page: 219,
-      description: '<p>Antiga espada curva originária de Zarkhass e Nardmyr. É uma arma <strong>versátil</strong>, fornecendo <strong>+2 em testes para derrubar</strong>.</p>'
+      description: '<p>Antiga espada curva originária de Zarkhass e Nardmyr. É uma arma <strong>versátil</strong>, fornecendo <strong>+2 em testes para derrubar</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Khopesh (+2 derrubar)',
+          img: E('alfange.webp'),
+          disabled: true,
+          origin: 'Khopesh',
+          description: 'Ative em manobras para derrubar.',
+          changes: [{ key: 'system.pericias.luta.outros', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Lança de Falange',
@@ -606,7 +721,17 @@ function buildArmas() {
       espacos: 1,
       img: E('azagaia.webp'),
       page: 217,
-      description: '<p>Disco de metal afiado para arremesso. Sempre que acerta um ataque, você pode fazê-lo retornar à sua mão (pegar é uma reação) ou ricochetear em outro alvo com novo ataque à distância e penalidade cumulativa de <strong>–5</strong>, até recuperá-lo ou errar.</p>'
+      description: '<p>Disco de metal afiado para arremesso. Sempre que acerta um ataque, você pode fazê-lo retornar à sua mão (pegar é uma reação) ou ricochetear em outro alvo com novo ataque à distância e penalidade cumulativa de <strong>–5</strong>, até recuperá-lo ou errar.</p>',
+      effects: [
+        eff({
+          name: 'Chakram (Ricochete: –5 ataque)',
+          img: E('azagaia.webp'),
+          disabled: true,
+          origin: 'Chakram',
+          description: 'Ative ao fazer ataques de ricochete com o chakram (penalidade cumulativa de –5 por ricochete).',
+          changes: [{ key: 'system.modificadores.ataque.ad', mode: 2, value: '-5' }]
+        })
+      ]
     }),
 
     // === Armas Exóticas — Ataque à Distância — Duas Mãos (3) ===
@@ -674,7 +799,17 @@ function buildArmas() {
       espacos: 1,
       img: E('pistola.webp'),
       page: 219,
-      description: '<p>Pequena arma de fogo do tamanho de uma mão espalmada. É <strong>ocultável</strong> (+5 em Ladinagem para ocultar) e <strong>surpreendente</strong>. Recarregá-la é uma <strong>ação padrão</strong>. Usa balas.</p>'
+      description: '<p>Pequena arma de fogo do tamanho de uma mão espalmada. É <strong>ocultável</strong> (+5 em Ladinagem para ocultar) e <strong>surpreendente</strong>. Recarregá-la é uma <strong>ação padrão</strong>. Usa balas.</p>',
+      effects: [
+        eff({
+          name: 'Garrucha (+5 Ladinagem para ocultar)',
+          img: E('pistola.webp'),
+          disabled: true,
+          origin: 'Garrucha',
+          description: 'Ative em testes de Ladinagem para ocultar a arma.',
+          changes: [{ key: 'system.pericias.ladi.outros', mode: 2, value: '5' }]
+        })
+      ]
     }),
     makeWeaponEntry({
       name: 'Canhão Portátil',
@@ -763,7 +898,17 @@ function buildMunicoes() {
       page: 223,
       folderPath: ['Munições'],
       tags: ['Munição'],
-      description: '<p>Flechas de ponta mais pesada e afiada. Você sofre <strong>–2 em testes de ataque</strong>, mas ignora <strong>5 pontos da RD</strong> dos alvos.</p>'
+      description: '<p>Flechas de ponta mais pesada e afiada. Você sofre <strong>–2 em testes de ataque</strong>, mas ignora <strong>5 pontos da RD</strong> dos alvos.</p>',
+      effects: [
+        eff({
+          name: 'Flechas Pesadas (–2 ataque, ignora 5 RD)',
+          img: E('flechas.webp'),
+          disabled: true,
+          origin: 'Flechas Pesadas (20)',
+          description: 'Ative ao disparar flechas pesadas.',
+          changes: [{ key: 'system.modificadores.ataque.ad', mode: 2, value: '-2' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Virotes Pesados (20)',
@@ -776,7 +921,17 @@ function buildMunicoes() {
       page: 223,
       folderPath: ['Munições'],
       tags: ['Munição'],
-      description: '<p>Virotes de ponta mais pesada e afiada. Você sofre <strong>–2 em testes de ataque</strong>, mas ignora <strong>5 pontos da RD</strong> dos alvos.</p>'
+      description: '<p>Virotes de ponta mais pesada e afiada. Você sofre <strong>–2 em testes de ataque</strong>, mas ignora <strong>5 pontos da RD</strong> dos alvos.</p>',
+      effects: [
+        eff({
+          name: 'Virotes Pesados (–2 ataque, ignora 5 RD)',
+          img: E('virotes.webp'),
+          disabled: true,
+          origin: 'Virotes Pesados (20)',
+          description: 'Ative ao disparar virotes pesados.',
+          changes: [{ key: 'system.modificadores.ataque.ad', mode: 2, value: '-2' }]
+        })
+      ]
     })
   ];
 }
@@ -833,7 +988,7 @@ function buildArmadurasEscudos() {
           disabled: false,
           origin: 'Armadura de Engenhoqueiro Goblin',
           description: 'Penalidade adicional de –5 em testes de Furtividade.',
-          changes: [{ key: 'system.pericias.furt.bonus', mode: 2, value: '-5' }]
+          changes: [{ key: 'system.pericias.furt.outros', mode: 2, value: '-5' }]
         })
       ]
     }),
@@ -854,7 +1009,7 @@ function buildArmadurasEscudos() {
           disabled: false,
           origin: 'Cota de Moedas',
           description: 'Concede +2 em Diplomacia (pode virar –2 contra quem despreza ostentação).',
-          changes: [{ key: 'system.pericias.dipl.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.pericias.dipl.outros', mode: 2, value: '2' }]
         })
       ]
     }),
@@ -875,7 +1030,7 @@ function buildArmadurasEscudos() {
           disabled: true,
           origin: 'Colete Fora da Lei',
           description: 'Ative contra ataques de armas de disparo.',
-          changes: [{ key: 'system.attributes.defesa.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.attributes.defesa.outros', mode: 2, value: '2' }]
         })
       ]
     }),
@@ -890,7 +1045,17 @@ function buildArmadurasEscudos() {
       preco: 75,
       img: E('cota-malha.webp'),
       page: 225,
-      description: '<p>Vestimenta de couro com pequenas placas metálicas rebitadas. Contra <strong>armas de perfuração</strong>, o bônus na Defesa da brigantina diminui em <strong>–2</strong>.</p>'
+      description: '<p>Vestimenta de couro com pequenas placas metálicas rebitadas. Contra <strong>armas de perfuração</strong>, o bônus na Defesa da brigantina diminui em <strong>–2</strong>.</p>',
+      extraEffects: [
+        eff({
+          name: 'Brigantina (–2 Defesa vs. perfuração)',
+          img: E('cota-malha.webp'),
+          disabled: true,
+          origin: 'Brigantina',
+          description: 'Ative contra ataques de armas de perfuração.',
+          changes: [{ key: 'system.attributes.defesa.outros', mode: 2, value: '-2' }]
+        })
+      ]
     }),
     makeArmorEntry({
       name: 'Armadura de Chumbo',
@@ -938,7 +1103,19 @@ function buildArmadurasEscudos() {
           disabled: true,
           origin: 'Armadura de Justa',
           description: 'Ative contra ataques de perfuração.',
-          changes: [{ key: 'system.attributes.defesa.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.attributes.defesa.outros', mode: 2, value: '2' }]
+        }),
+        eff({
+          name: 'Armadura de Justa (a pé: –2 PDA adicional)',
+          img: E('meia-armadura.webp'),
+          disabled: true,
+          origin: 'Armadura de Justa',
+          description: 'Ative quando não estiver montado (penalidade de armadura aumenta em –2).',
+          changes: [
+            { key: 'system.pericias.acro.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.furt.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.ladi.outros', mode: 2, value: '-2' }
+          ]
         })
       ]
     }),
@@ -971,6 +1148,14 @@ function buildArmadurasEscudos() {
           origin: 'Armadura de Pedra',
           description: 'Redução de dano 2.',
           changes: [{ key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '2' }]
+        }),
+        eff({
+          name: 'Armadura de Pedra (deslocamento pela metade)',
+          img: E('armadura-completa.webp'),
+          disabled: false,
+          origin: 'Armadura de Pedra',
+          description: 'Reduz seu deslocamento pela metade (em vez de em –3m).',
+          changes: [{ key: 'system.attributes.movement.walk.base', mode: 1, value: '0.5' }]
         })
       ]
     }),
@@ -1024,7 +1209,7 @@ function buildEquipamentoAventura() {
   return [
     makeGearEntry({
       name: 'Ábaco',
-      preco: 45, espacos: 1, page: 227, folderPath: fp, img: G('engrenagens.webp'),
+      preco: 45, espacos: 1, page: 227, folderPath: fp, img: PE('comerciante.webp'),
       description: '<p>Requer treinamento em Conhecimento. Se fizer um teste de Ofício para sustento, recebe <strong>TO</strong> em vez de T$. Se possuir <em>Poder Monetário</em>, o limite diário de TO aumenta em +2.</p>'
     }),
     makeGearEntry({
@@ -1035,11 +1220,24 @@ function buildEquipamentoAventura() {
     makeGearEntry({
       name: 'Aparelho de Chá',
       preco: 30, espacos: 1, page: 227, folderPath: fp, img: G('caneca.webp'),
-      description: '<p>Uma vez por cena, você recebe <strong>+1d4</strong> em um teste de Diplomacia ou Enganação feito com alguém que esteja tomando chá com você.</p>'
+      description: '<p>Uma vez por cena, você recebe <strong>+1d4</strong> em um teste de Diplomacia ou Enganação feito com alguém que esteja tomando chá com você.</p>',
+      effects: [
+        eff({
+          name: 'Aparelho de Chá (+1d4 Dipl/Enga)',
+          img: G('caneca.webp'),
+          disabled: true,
+          origin: 'Aparelho de Chá',
+          description: 'Situacional (1×/cena): +1d4 em Diplomacia ou Enganação com alguém tomando chá com você.',
+          changes: [
+            { key: 'system.pericias.dipl.outros', mode: 2, value: '1d4' },
+            { key: 'system.pericias.enga.outros', mode: 2, value: '1d4' }
+          ]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Astrolábio',
-      preco: 90, espacos: 1, page: 227, folderPath: fp, img: G('luneta.webp'),
+      preco: 90, espacos: 1, page: 227, folderPath: fp, img: MG('localizacao.webp'),
       description: '<p>Avançado instrumento de navegação estelar. Você pode usar <strong>Conhecimento</strong> no lugar de Sobrevivência para orientar-se.</p>'
     }),
     makeGearEntry({
@@ -1060,7 +1258,17 @@ function buildEquipamentoAventura() {
     makeGearEntry({
       name: 'Asas do Texugo',
       preco: 200, espacos: 2, page: 227, folderPath: fp, img: G('balao-goblin.webp'),
-      description: '<p>Mochila kobold com asas retráteis. Gastar ação de movimento estende as asas (aumentando seu espaço em 1 categoria). Faça Atletismo para saltar (CD 15; +5 de ponto elevado): se passar, recebe deslocamento de <strong>voo 12m</strong> por 1 rodada (+1 rodada para cada 5 acima da CD), planando depois como <em>Queda Suave</em>. Enquanto voa fica vulnerável e em condição ruim para lançar magias (ignora se treinado em Pilotagem).</p>'
+      description: '<p>Mochila kobold com asas retráteis. Gastar ação de movimento estende as asas (aumentando seu espaço em 1 categoria). Faça Atletismo para saltar (CD 15; +5 de ponto elevado): se passar, recebe deslocamento de <strong>voo 12m</strong> por 1 rodada (+1 rodada para cada 5 acima da CD), planando depois como <em>Queda Suave</em>. Enquanto voa fica vulnerável e em condição ruim para lançar magias (ignora se treinado em Pilotagem).</p>',
+      effects: [
+        eff({
+          name: 'Asas do Texugo (Voo 12m)',
+          img: G('balao-goblin.webp'),
+          disabled: true,
+          origin: 'Asas do Texugo',
+          description: 'Ative ao passar no teste de Atletismo para saltar.',
+          changes: [{ key: 'system.attributes.movement.fly.base', mode: 5, value: '12' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Bainha Adornada',
@@ -1069,7 +1277,7 @@ function buildEquipamentoAventura() {
     }),
     makeGearEntry({
       name: 'Bússola',
-      preco: 45, espacos: 1, page: 227, folderPath: fp, img: G('luneta.webp'),
+      preco: 45, espacos: 1, page: 227, folderPath: fp, img: MG('mapear.webp'),
       description: '<p>Quando faz um teste de <strong>Sobrevivência para orientar-se</strong>, você rola dois dados e usa o melhor resultado.</p>'
     }),
     makeGearEntry({
@@ -1090,7 +1298,18 @@ function buildEquipamentoAventura() {
     makeGearEntry({
       name: 'Diagrama Anatômico',
       preco: 75, espacos: 1, page: 230, folderPath: fp, img: G('livro-formulas.webp'),
-      description: '<p>Quando usa <em>Ataque Furtivo</em>, você recebe <strong>+1 na margem de ameaça</strong>.</p>'
+      description: '<p>Quando usa <em>Ataque Furtivo</em>, você recebe <strong>+1 na margem de ameaça</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Diagrama Anatômico (+1 margem em Ataque Furtivo)',
+          img: G('livro-formulas.webp'),
+          disabled: true,
+          origin: 'Diagrama Anatômico',
+          description: 'Ative ao usar Ataque Furtivo (+1 na margem de ameaça).',
+          flags: { tormenta20: { onuse: true } },
+          changes: [{ key: 'criticoM', mode: 2, value: '1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Espelho Refletor',
@@ -1129,7 +1348,7 @@ function buildEquipamentoAventura() {
     }),
     makeGearEntry({
       name: 'Leque',
-      preco: 3, espacos: 1, page: 230, folderPath: fp, img: G('cosmetico.webp'),
+      preco: 3, espacos: 1, page: 230, folderPath: fp, img: G('veste-de-seda.webp'),
       description: '<p>Uma vez por cena, ao fazer um teste de <strong>Vontade</strong>, você pode se abanar para usar seu <strong>Carisma</strong> em vez de Sabedoria.</p>'
     }),
     makeGearEntry({
@@ -1153,13 +1372,13 @@ function buildEquipamentoAventura() {
           disabled: true,
           origin: 'Mapa',
           description: 'Ative ao orientar-se na região mapeada.',
-          changes: [{ key: 'system.pericias.sobr.bonus', mode: 2, value: '5' }]
+          changes: [{ key: 'system.pericias.sobr.outros', mode: 2, value: '5' }]
         })
       ]
     }),
     makeGearEntry({
       name: 'Mecanismo de Mola',
-      preco: 25, espacos: 1, page: 230, folderPath: fp, img: G('engrenagens.webp'),
+      preco: 25, espacos: 1, page: 230, folderPath: fp, img: IM('bainha-magica.webp'),
       description: '<p>Preso ao antebraço. Comporta uma arma leve <em>ocultável</em>. Ao ativar, saca a arma como <strong>ação livre</strong> e ela recebe a qualidade <strong>surpreendente</strong> para esse ataque.</p>'
     }),
     makeGearEntry({
@@ -1173,7 +1392,7 @@ function buildEquipamentoAventura() {
           disabled: true,
           origin: 'Mochila Discreta',
           description: 'Ative em testes de Ladinagem para ocultar itens no compartimento secreto.',
-          changes: [{ key: 'system.pericias.ladi.bonus', mode: 2, value: '5' }]
+          changes: [{ key: 'system.pericias.ladi.outros', mode: 2, value: '5' }]
         })
       ]
     }),
@@ -1185,7 +1404,17 @@ function buildEquipamentoAventura() {
     makeGearEntry({
       name: 'Sinete',
       preco: 50, espacos: 1, page: 231, folderPath: fp, img: G('anel-sinete.webp'),
-      description: '<p>Estojo com cera, papéis e carimbo pessoal. Reduz em <strong>–1 PM</strong> o custo das habilidades <em>Autoridade Feudal</em>, <em>Favor</em> e outras em que seu símbolo pessoal tenha peso.</p>'
+      description: '<p>Estojo com cera, papéis e carimbo pessoal. Reduz em <strong>–1 PM</strong> o custo das habilidades <em>Autoridade Feudal</em>, <em>Favor</em> e outras em que seu símbolo pessoal tenha peso.</p>',
+      effects: [
+        eff({
+          name: 'Sinete (–1 PM Autoridade Feudal / Favor)',
+          img: G('anel-sinete.webp'),
+          disabled: true,
+          origin: 'Sinete',
+          description: 'Ative ao usar Autoridade Feudal, Favor ou habilidade equivalente em que seu sinete tenha peso.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     })
   ];
 }
@@ -1205,7 +1434,7 @@ function buildFerramentas() {
           img: G('apito.webp'),
           disabled: false,
           origin: 'Apito de Caça',
-          changes: [{ key: 'system.pericias.ades.bonus', mode: 2, value: '1' }]
+          changes: [{ key: 'system.pericias.ades.outros', mode: 2, value: '1' }]
         })
       ]
     }),
@@ -1220,19 +1449,42 @@ function buildFerramentas() {
           disabled: true,
           origin: 'Baralho Marcado',
           description: 'Ative em testes de Jogatina com cartas.',
-          changes: [{ key: 'system.pericias.joga.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.pericias.joga.outros', mode: 2, value: '2' }]
         })
       ]
     }),
     makeGearEntry({
       name: 'Espelho Cirúrgico',
       tipo: 'ferramenta', preco: 12, espacos: 1, page: 231, folderPath: fpGerais, img: G('espelho.webp'),
-      description: '<p>Se estiver usando um espelho cirúrgico, você não sofre a penalidade de <strong>–5 em testes de Cura em si mesmo</strong>.</p>'
+      description: '<p>Se estiver usando um espelho cirúrgico, você não sofre a penalidade de <strong>–5 em testes de Cura em si mesmo</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Espelho Cirúrgico (+5 Cura em si mesmo)',
+          img: G('espelho.webp'),
+          disabled: true,
+          origin: 'Espelho Cirúrgico',
+          description: 'Ative apenas ao fazer testes de Cura em si mesmo (anula a penalidade padrão de –5).',
+          changes: [{ key: 'system.pericias.cura.outros', mode: 2, value: '5' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Estandarte',
       tipo: 'ferramenta', preco: 15, espacos: 1, page: 231, folderPath: fpGerais, img: G('insignia-do-exercito.webp'),
-      description: '<p>Empunhado com uma mão. Enquanto estiver empunhando um estandarte, seus <strong>capangas recebem +1 na Defesa e em rolagens de dano</strong>.</p>'
+      description: '<p>Empunhado com uma mão. Enquanto estiver empunhando um estandarte, seus <strong>capangas recebem +1 na Defesa e em rolagens de dano</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Estandarte (+1 Def e +1 Dano p/ capangas)',
+          img: G('insignia-do-exercito.webp'),
+          disabled: true,
+          origin: 'Estandarte',
+          description: 'Aplique nos seus capangas enquanto você empunhar o estandarte (+1 Defesa e +1 dano).',
+          changes: [
+            { key: 'system.attributes.defesa.outros', mode: 2, value: '1' },
+            { key: 'system.modificadores.dano.geral', mode: 2, value: '1' }
+          ]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Estandarte Portátil',
@@ -1263,12 +1515,32 @@ function buildFerramentas() {
     makeGearEntry({
       name: 'Clarim Deheoni',
       tipo: 'ferramenta', preco: 150, espacos: 1, page: 231, folderPath: fpInst, img: G('instrumento-musical.webp'),
-      description: '<p>Criaturas à sua escolha sob efeito de sua <em>Inspiração</em> recebem <strong>+1 em testes de resistência</strong>.</p>'
+      description: '<p>Criaturas à sua escolha sob efeito de sua <em>Inspiração</em> recebem <strong>+1 em testes de resistência</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Clarim Deheoni (Inspiração: +1 Resistências)',
+          img: G('instrumento-musical.webp'),
+          disabled: true,
+          origin: 'Clarim Deheoni',
+          description: 'Ative em criaturas sob efeito de sua Inspiração.',
+          changes: [{ key: 'system.modificadores.pericias.resistencia', mode: 2, value: '1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Cítara Heptatônica',
       tipo: 'ferramenta', preco: 250, espacos: 1, page: 231, folderPath: fpInst, img: G('alaude-elfico.webp'),
-      description: '<p>Criaturas à sua escolha sob efeito de sua <em>Inspiração</em> recebem <strong>+2 na CD</strong> da primeira habilidade mágica que usarem.</p>'
+      description: '<p>Criaturas à sua escolha sob efeito de sua <em>Inspiração</em> recebem <strong>+2 na CD</strong> da primeira habilidade mágica que usarem.</p>',
+      effects: [
+        eff({
+          name: 'Cítara Heptatônica (Inspiração: +2 CD)',
+          img: G('alaude-elfico.webp'),
+          disabled: true,
+          origin: 'Cítara Heptatônica',
+          description: 'Ative na primeira habilidade mágica sob efeito de sua Inspiração.',
+          changes: [{ key: 'system.attributes.cd', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Cornamusa de Doherimm',
@@ -1281,7 +1553,15 @@ function buildFerramentas() {
           disabled: true,
           origin: 'Cornamusa de Doherimm',
           description: 'Ative enquanto estiver vestindo a cornamusa.',
-          changes: [{ key: 'system.attributes.defesa.bonus', mode: 2, value: '-2' }]
+          changes: [{ key: 'system.attributes.defesa.outros', mode: 2, value: '-2' }]
+        }),
+        eff({
+          name: 'Cornamusa de Doherimm (–1 PM em Inspiração)',
+          img: G('instrumento-musical-exotico.webp'),
+          disabled: true,
+          origin: 'Cornamusa de Doherimm',
+          description: 'Ative ao usar Inspiração enquanto estiver vestindo a cornamusa.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
         })
       ]
     }),
@@ -1296,19 +1576,39 @@ function buildFerramentas() {
           disabled: true,
           origin: 'Flauta Sar-Allan',
           description: 'Ative ao usar Música de bardo contra criaturas reptilianas.',
-          changes: [{ key: 'system.pericias.atua.bonus', mode: 2, value: '5' }]
+          changes: [{ key: 'system.pericias.atua.outros', mode: 2, value: '5' }]
         })
       ]
     }),
     makeGearEntry({
       name: 'Gaita de Foles',
       tipo: 'ferramenta', preco: 500, espacos: 1, page: 231, folderPath: fpInst, img: G('instrumento-musical-exotico.webp'),
-      description: '<p>Ao usar <em>Inspiração</em>, faça um teste de <strong>Atuação (CD 20 + PM gastos)</strong>. Se passar, o bônus aumenta em <strong>+1</strong>. Se falhar, a habilidade não tem efeito, mas os PM são gastos.</p>'
+      description: '<p>Ao usar <em>Inspiração</em>, faça um teste de <strong>Atuação (CD 20 + PM gastos)</strong>. Se passar, o bônus aumenta em <strong>+1</strong>. Se falhar, a habilidade não tem efeito, mas os PM são gastos.</p>',
+      effects: [
+        eff({
+          name: 'Gaita de Foles (+1 Inspiração)',
+          img: G('instrumento-musical-exotico.webp'),
+          disabled: true,
+          origin: 'Gaita de Foles',
+          description: 'Situacional: após passar em Atuação (CD 20 + PM gastos), o bônus de Inspiração aumenta em +1.',
+          changes: [{ key: 'system.modificadores.pericias.geral', mode: 2, value: '1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Lira de Casco de Tartaruga',
       tipo: 'ferramenta', preco: 300, espacos: 1, page: 231, folderPath: fpInst, img: G('alaude-elfico.webp'),
-      description: '<p>Suas Músicas e magias de bardo de cura recuperam <strong>+1 PV por dado de cura</strong>.</p>'
+      description: '<p>Suas Músicas e magias de bardo de cura recuperam <strong>+1 PV por dado de cura</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Lira de Casco de Tartaruga (+1 PV/dado em cura)',
+          img: G('alaude-elfico.webp'),
+          disabled: true,
+          origin: 'Lira de Casco de Tartaruga',
+          description: 'Situacional: some +1 PV por dado ao usar Músicas ou magias de bardo de cura.',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Marionetes',
@@ -1321,7 +1621,15 @@ function buildFerramentas() {
           disabled: true,
           origin: 'Marionetes',
           description: 'Ative ao usar Balada Fascinante ou Fascinar em Massa.',
-          changes: [{ key: 'system.pericias.atua.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.pericias.atua.outros', mode: 2, value: '2' }]
+        }),
+        eff({
+          name: 'Marionetes (+2 CD em Manipular)',
+          img: G('bolas-malabarista.webp'),
+          disabled: true,
+          origin: 'Marionetes',
+          description: 'Ative ao usar Manipular ou Manipular em Massa.',
+          changes: [{ key: 'system.attributes.cd', mode: 2, value: '2' }]
         })
       ]
     }),
@@ -1333,7 +1641,17 @@ function buildFerramentas() {
     makeGearEntry({
       name: 'Tamborete Marcial',
       tipo: 'ferramenta', preco: 80, espacos: 1, page: 232, folderPath: fpInst, img: G('tambor-das-profundezas.webp'),
-      description: '<p>Criaturas à sua escolha sob efeito de sua <em>Inspiração</em> recebem <strong>+3m em deslocamento</strong>.</p>'
+      description: '<p>Criaturas à sua escolha sob efeito de sua <em>Inspiração</em> recebem <strong>+3m em deslocamento</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Tamborete Marcial (Inspiração: +3m deslocamento)',
+          img: G('tambor-das-profundezas.webp'),
+          disabled: true,
+          origin: 'Tamborete Marcial',
+          description: 'Ative em criaturas sob efeito de sua Inspiração.',
+          changes: [{ key: 'system.attributes.movement.walk.bonus', mode: 2, value: '3' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Trombeta Tapistana',
@@ -1343,7 +1661,17 @@ function buildFerramentas() {
     makeGearEntry({
       name: 'Violino Soprano',
       tipo: 'ferramenta', preco: 300, espacos: 1, page: 232, folderPath: fpInst, img: G('alaude-elfico.webp'),
-      description: '<p>Cada criatura à sua escolha sob efeito de sua <em>Inspiração</em> recebe <strong>+1d4</strong> em seu próximo teste de perícia (exceto testes de ataque).</p>'
+      description: '<p>Cada criatura à sua escolha sob efeito de sua <em>Inspiração</em> recebe <strong>+1d4</strong> em seu próximo teste de perícia (exceto testes de ataque).</p>',
+      effects: [
+        eff({
+          name: 'Violino Soprano (+1d4 próximo teste de perícia)',
+          img: G('alaude-elfico.webp'),
+          disabled: true,
+          origin: 'Violino Soprano',
+          description: 'Situacional: +1d4 no próximo teste de perícia (exceto ataques) de criatura sob Inspiração.',
+          changes: [{ key: 'system.modificadores.pericias.geral', mode: 2, value: '1d4' }]
+        })
+      ]
     })
   ];
 }
@@ -1354,7 +1682,17 @@ function buildVestuario() {
     makeGearEntry({
       name: 'Avental de Forja',
       tipo: 'vestuario', preco: 75, espacos: 1, page: 232, folderPath: fp, img: G('avental.webp'),
-      description: '<p>Se estiver usando um avental de forja, você pode perder <strong>1d6 PV</strong> para receber <strong>+1 em um teste de Ofício</strong> (cumulativo com outros itens).</p>'
+      description: '<p>Se estiver usando um avental de forja, você pode perder <strong>1d6 PV</strong> para receber <strong>+1 em um teste de Ofício</strong> (cumulativo com outros itens).</p>',
+      effects: [
+        eff({
+          name: 'Avental de Forja (+1 Ofício, –1d6 PV)',
+          img: G('avental.webp'),
+          disabled: true,
+          origin: 'Avental de Forja',
+          description: 'Situacional: perca 1d6 PV para receber +1 em um teste de Ofício.',
+          changes: [{ key: 'system.pericias.ofic.bonus', mode: 2, value: '1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Camisolão',
@@ -1403,8 +1741,8 @@ function buildVestuario() {
           origin: 'Elmo Leve',
           description: 'Ative se não possuir proficiência com armaduras pesadas.',
           changes: [
-            { key: 'system.pericias.inic.bonus', mode: 2, value: '-2' },
-            { key: 'system.pericias.perc.bonus', mode: 2, value: '-2' }
+            { key: 'system.pericias.inic.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.perc.outros', mode: 2, value: '-2' }
           ]
         })
       ]
@@ -1421,8 +1759,8 @@ function buildVestuario() {
           origin: 'Elmo Pesado',
           description: 'Ative se não possuir proficiência com armaduras pesadas (com proficiência, use –2).',
           changes: [
-            { key: 'system.pericias.inic.bonus', mode: 2, value: '-5' },
-            { key: 'system.pericias.perc.bonus', mode: 2, value: '-5' }
+            { key: 'system.pericias.inic.outros', mode: 2, value: '-5' },
+            { key: 'system.pericias.perc.outros', mode: 2, value: '-5' }
           ]
         }),
         eff({
@@ -1432,8 +1770,8 @@ function buildVestuario() {
           origin: 'Elmo Pesado',
           description: 'Ative se possuir proficiência com armaduras pesadas.',
           changes: [
-            { key: 'system.pericias.inic.bonus', mode: 2, value: '-2' },
-            { key: 'system.pericias.perc.bonus', mode: 2, value: '-2' }
+            { key: 'system.pericias.inic.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.perc.outros', mode: 2, value: '-2' }
           ]
         })
       ]
@@ -1449,7 +1787,7 @@ function buildVestuario() {
           disabled: true,
           origin: 'Jaqueta de Couro',
           description: 'Ative em testes de Investigação para interrogar.',
-          changes: [{ key: 'system.pericias.inve.bonus', mode: 2, value: '1' }]
+          changes: [{ key: 'system.pericias.inve.outros', mode: 2, value: '1' }]
         })
       ]
     }),
@@ -1464,14 +1802,24 @@ function buildVestuario() {
           disabled: true,
           origin: 'Luva de Falcoaria',
           description: 'Ative em testes de Adestramento com aves.',
-          changes: [{ key: 'system.pericias.ades.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.pericias.ades.outros', mode: 2, value: '2' }]
         })
       ]
     }),
     makeGearEntry({
       name: 'Luva Magnética',
       tipo: 'vestuario', preco: 20, espacos: 1, page: 232, folderPath: fp, img: G('luva-de-ferro.webp'),
-      description: '<p>A vítima de um teste de Ladinagem para punga sofre <strong>–5 no teste de Percepção</strong> para notar que foi vítima disso.</p>'
+      description: '<p>A vítima de um teste de Ladinagem para punga sofre <strong>–5 no teste de Percepção</strong> para notar que foi vítima disso.</p>',
+      effects: [
+        eff({
+          name: 'Luva Magnética (–5 Percepção na vítima)',
+          img: G('luva-de-ferro.webp'),
+          disabled: true,
+          origin: 'Luva Magnética',
+          description: 'Aplique na vítima de punga para impor –5 no teste de Percepção.',
+          changes: [{ key: 'system.pericias.perc.outros', mode: 2, value: '-5' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Máscara Bucal',
@@ -1485,7 +1833,7 @@ function buildVestuario() {
     }),
     makeGearEntry({
       name: 'Máscara de Baile',
-      tipo: 'vestuario', preco: 25, espacos: 1, page: 233, folderPath: fp, img: G('cosmetico.webp'),
+      tipo: 'vestuario', preco: 25, espacos: 1, page: 233, folderPath: fp, img: G('traje-artista.webp'),
       description: '<p>Uma vez por cena, em um baile ou festa apropriada, você pode colocar ou trocar a máscara para <strong>repetir um teste de Diplomacia ou Enganação</strong>.</p>'
     }),
     makeGearEntry({
@@ -1495,21 +1843,31 @@ function buildVestuario() {
     }),
     makeGearEntry({
       name: 'Monóculo',
-      tipo: 'vestuario', preco: 50, espacos: 1, page: 233, folderPath: fp, img: G('luneta.webp'),
-      description: '<p>Quando você usa a habilidade <em>Orgulho</em> em um teste de Vontade, o bônus fornecido por ela aumenta em <strong>+2</strong>.</p>'
+      tipo: 'vestuario', preco: 50, espacos: 1, page: 233, folderPath: fp, img: IM('gema-da-luminosidade.webp'),
+      description: '<p>Quando você usa a habilidade <em>Orgulho</em> em um teste de Vontade, o bônus fornecido por ela aumenta em <strong>+2</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Monóculo (Orgulho em Vontade: +2)',
+          img: IM('gema-da-luminosidade.webp'),
+          disabled: true,
+          origin: 'Monóculo',
+          description: 'Ative ao usar Orgulho em um teste de Vontade.',
+          changes: [{ key: 'system.pericias.vont.outros', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Óculos de Aeronauta',
-      tipo: 'vestuario', preco: 15, espacos: 1, page: 233, folderPath: fp, img: G('luneta.webp'),
+      tipo: 'vestuario', preco: 15, espacos: 1, page: 233, folderPath: fp, img: IM('elmo-teletransporte.webp'),
       description: '<p>Fornece <strong>+1 em Pilotagem</strong> (cumulativo com outros bônus de itens). Usar apenas por estilo pode piorar a atitude de aeronautas em uma categoria.</p>',
       effects: [
         eff({
           name: 'Óculos de Aeronauta (+1 Pilotagem)',
-          img: G('luneta.webp'),
+          img: IM('elmo-teletransporte.webp'),
           disabled: true,
           origin: 'Óculos de Aeronauta',
           description: 'Ative enquanto vestir os óculos de aeronauta.',
-          changes: [{ key: 'system.pericias.pilo.bonus', mode: 2, value: '1' }]
+          changes: [{ key: 'system.pericias.pilo.outros', mode: 2, value: '1' }]
         })
       ]
     }),
@@ -1520,7 +1878,7 @@ function buildVestuario() {
     }),
     makeGearEntry({
       name: 'Peruca',
-      tipo: 'vestuario', preco: 20, espacos: 1, page: 233, folderPath: fp, img: G('cosmetico.webp'),
+      tipo: 'vestuario', preco: 20, espacos: 1, page: 233, folderPath: fp, img: G('camisa-bufante.webp'),
       description: '<p>Permite que um personagem com Carisma menor que 0 seja considerado como tendo <strong>Carisma 0</strong> para perícias baseadas em Carisma (exceto Adestramento) durante uma cena. Manutenção exige 1 hora e T$ 10.</p>'
     }),
     makeGearEntry({
@@ -1534,7 +1892,7 @@ function buildVestuario() {
           disabled: true,
           origin: 'Rondel',
           description: 'Ative enquanto vestir o rondel sobre sua armadura.',
-          changes: [{ key: 'system.attributes.defesa.bonus', mode: 2, value: '1' }]
+          changes: [{ key: 'system.attributes.defesa.outros', mode: 2, value: '1' }]
         }),
         eff({
           name: 'Rondel (sem prof. pesada: -2 ataque)',
@@ -1557,7 +1915,7 @@ function buildVestuario() {
           disabled: true,
           origin: 'Roupão Elegante',
           description: 'Ative dentro de sua base, negócio ou domínio sem armadura.',
-          changes: [{ key: 'system.pericias.dipl.bonus', mode: 2, value: '5' }]
+          changes: [{ key: 'system.pericias.dipl.outros', mode: 2, value: '5' }]
         })
       ]
     }),
@@ -1572,7 +1930,7 @@ function buildVestuario() {
           disabled: true,
           origin: 'Rufo',
           description: 'Ative quando combinado com traje da corte.',
-          changes: [{ key: 'system.pericias.dipl.bonus', mode: 2, value: '1' }]
+          changes: [{ key: 'system.pericias.dipl.outros', mode: 2, value: '1' }]
         })
       ]
     }),
@@ -1634,12 +1992,32 @@ function buildEsotericos() {
     makeGearEntry({
       name: 'Mandala Onírica',
       tipo: 'esoterico', preco: 300, espacos: 1, page: 234, folderPath: fp, img: G('seixo-de-ambar.webp'),
-      description: '<p>Quando ao menos um inimigo falha no teste de Vontade de uma de suas magias, você recebe <strong>1 PM temporário</strong> (limitado pelo total de PM gasto na magia).</p>'
+      description: '<p>Quando ao menos um inimigo falha no teste de Vontade de uma de suas magias, você recebe <strong>1 PM temporário</strong> (limitado pelo total de PM gasto na magia).</p>',
+      effects: [
+        eff({
+          name: 'Mandala Onírica (+1 PM temporário)',
+          img: G('seixo-de-ambar.webp'),
+          disabled: true,
+          origin: 'Mandala Onírica',
+          description: 'Ative quando um inimigo falhar na Vontade de uma de suas magias.',
+          changes: [{ key: 'system.attributes.pm.temp', mode: 2, value: '1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Varinha Armamentista',
       tipo: 'esoterico', preco: 600, espacos: 1, page: 234, folderPath: fp, img: G('varinha-arcana.webp'),
-      description: '<p>Aumenta o bônus de dano fornecido pelo poder <em>Arcano de Batalha</em> em <strong>+2</strong>.</p>'
+      description: '<p>Aumenta o bônus de dano fornecido pelo poder <em>Arcano de Batalha</em> em <strong>+2</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Varinha Armamentista (+2 dano em Arcano de Batalha)',
+          img: G('varinha-arcana.webp'),
+          disabled: true,
+          origin: 'Varinha Armamentista',
+          description: 'Ative quando aplicar Arcano de Batalha ao dano de uma magia.',
+          changes: [{ key: 'system.modificadores.dano.mag', mode: 2, value: '2' }]
+        })
+      ]
     })
   ];
 }
@@ -1660,7 +2038,17 @@ function buildAlquimicos() {
       name: 'Analgésico',
       type: 'consumivel', tipo: 'alchemy', preco: 60, espacos: 0.5, page: 234, folderPath: fpPrep, img: G('balsamo-restaurador.webp'),
       tags: ['Alquímico', 'Preparado'],
-      description: '<p>Ação padrão. Role <strong>2d4</strong>: esse é o máximo de PM que você poderá gastar com essa dose. Até o fim da cena (ou atingir esse máximo), sempre que sofrer dano você pode gastar <strong>1 PM</strong> para reduzir esse dano em <strong>5</strong>.</p>'
+      description: '<p>Ação padrão. Role <strong>2d4</strong>: esse é o máximo de PM que você poderá gastar com essa dose. Até o fim da cena (ou atingir esse máximo), sempre que sofrer dano você pode gastar <strong>1 PM</strong> para reduzir esse dano em <strong>5</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Analgésico (RD 5 — 1 PM por uso)',
+          img: G('balsamo-restaurador.webp'),
+          disabled: true,
+          origin: 'Analgésico',
+          description: 'Ative ao gastar 1 PM para reduzir dano em 5 (até o limite de 2d4 PM).',
+          changes: [{ key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '5' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Estalinho Gury',
@@ -1690,7 +2078,17 @@ function buildAlquimicos() {
       name: 'Pó de Cinza',
       type: 'consumivel', tipo: 'alchemy', preco: 5, espacos: 0.5, page: 234, folderPath: fpPrep, img: G('po-de-giz.webp'),
       tags: ['Alquímico', 'Preparado'],
-      description: '<p>Lubrificante para mecanismos. Gastar uma dose fornece <strong>+5 em um teste de Ladinagem</strong> para abrir fechaduras ou sabotar (cumulativo com outros itens).</p>'
+      description: '<p>Lubrificante para mecanismos. Gastar uma dose fornece <strong>+5 em um teste de Ladinagem</strong> para abrir fechaduras ou sabotar (cumulativo com outros itens).</p>',
+      effects: [
+        eff({
+          name: 'Pó de Cinza (+5 Ladinagem — abrir/sabotar)',
+          img: G('po-de-giz.webp'),
+          disabled: true,
+          origin: 'Pó de Cinza',
+          description: 'Ative ao gastar uma dose em teste de Ladinagem para abrir fechaduras ou sabotar.',
+          changes: [{ key: 'system.pericias.ladi.outros', mode: 2, value: '5' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Pó do Aparecimento',
@@ -1710,7 +2108,17 @@ function buildAlquimicos() {
       name: 'Cristal Reflexivo',
       type: 'consumivel', tipo: 'alchemy', preco: 30, espacos: 0.5, page: 234, folderPath: fpCat, img: G('po-de-cristal.webp'),
       tags: ['Alquímico', 'Catalisador'],
-      description: '<p>Quando lança uma magia de <em>adivinhação</em>, você recebe <strong>+1 na Defesa</strong> pela duração da magia.</p>'
+      description: '<p>Quando lança uma magia de <em>adivinhação</em>, você recebe <strong>+1 na Defesa</strong> pela duração da magia.</p>',
+      effects: [
+        eff({
+          name: 'Cristal Reflexivo (+1 Defesa — magia de adivinhação)',
+          img: G('po-de-cristal.webp'),
+          disabled: true,
+          origin: 'Cristal Reflexivo',
+          description: 'Ative pela duração de uma magia de adivinhação lançada com este catalisador.',
+          changes: [{ key: 'system.attributes.defesa.outros', mode: 2, value: '1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Essência Fantasmal',
@@ -1736,7 +2144,17 @@ function buildAlquimicos() {
       name: 'Bolor Hemorrágico',
       type: 'consumivel', tipo: 'alchemy', preco: 60, espacos: 0.5, page: 235, folderPath: fpVen, img: G('musgo-purpura.webp'),
       tags: ['Alquímico', 'Veneno'],
-      description: '<p><strong>Contato:</strong> vítima fica <em>sangrando</em> e a CD para remover essa condição aumenta em +5 (se passar: fica sangrando).</p>'
+      description: '<p><strong>Contato:</strong> vítima fica <em>sangrando</em> e a CD para remover essa condição aumenta em +5 (se passar: fica sangrando).</p>',
+      effects: [
+        eff({
+          name: 'Bolor Hemorrágico (Sangrando, CD +5)',
+          img: G('musgo-purpura.webp'),
+          disabled: true,
+          origin: 'Bolor Hemorrágico',
+          description: 'Aplique na vítima: fica sangrando e a CD para estancar aumenta em +5.',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Fumaça Onírica',
@@ -1764,35 +2182,75 @@ function buildAparatos() {
   const nota = ' <em>(Acoplado a uma engenhoca não ocupa espaço; não acoplado ocupa 1 espaço. Cada engenhoca aceita até 2 aparatos: +2 CD com um, +5 CD com dois. Fabricação: Ofício engenhoqueiro CD 20.)</em>';
   return [
     makeGearEntry({
-      name: 'Captador de Luz', preco: 450, espacos: 1, page: 235, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
-      description: `<p>Toda cura de luz fornecida pela engenhoca aumenta em <strong>+1 por dado</strong>. Funciona apenas com engenhocas de cura de luz.${nota}</p>`
+      name: 'Captador de Luz', preco: 450, espacos: 1, page: 235, folderPath: fp, img: G('lampiao.webp'), tags: ['Aparato'],
+      description: `<p>Toda cura de luz fornecida pela engenhoca aumenta em <strong>+1 por dado</strong>. Funciona apenas com engenhocas de cura de luz.${nota}</p>`,
+      effects: [
+        eff({
+          name: 'Captador de Luz (+1/dado cura de luz)',
+          img: G('lampiao.webp'),
+          disabled: true,
+          origin: 'Captador de Luz',
+          description: 'Situacional: engenhocas de cura de luz curam +1 PV por dado.',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
-      name: 'Comutador', preco: 300, espacos: 1, page: 235, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
-      description: `<p>Diminui o custo total dos aprimoramentos da engenhoca em <strong>–1 PM</strong>.${nota}</p>`
+      name: 'Comutador', preco: 300, espacos: 1, page: 235, folderPath: fp, img: PE('engenhoca.webp'), tags: ['Aparato'],
+      description: `<p>Diminui o custo total dos aprimoramentos da engenhoca em <strong>–1 PM</strong>.${nota}</p>`,
+      effects: [
+        eff({
+          name: 'Comutador (–1 PM nos aprimoramentos da engenhoca)',
+          img: PE('engenhoca.webp'),
+          disabled: true,
+          origin: 'Comutador',
+          description: 'Ative ao pagar aprimoramentos de uma engenhoca com comutador.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Conversor-Alimentador', preco: 300, espacos: 1, page: 235, folderPath: fp, img: G('essencia-mana.webp'), tags: ['Aparato'],
       description: `<p>Comporta 3 doses de essência de mana (ou preparados que forneçam PM). Ao ativar a engenhoca, pode gastar um desses preparados para pagar aprimoramentos e sustentação.${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Engenho de Automação', preco: 600, espacos: 1, page: 235, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Engenho de Automação', preco: 600, espacos: 1, page: 235, folderPath: fp, img: PE('prototipo.webp'), tags: ['Aparato'],
       description: `<p><strong>Pré-requisito:</strong> conversor-alimentador. Uma engenhoca sustentada acoplada não conta no seu limite de magias sustentadas simultâneas (máximo 1 adicional por vez).${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Espera para Melhorias', preco: 150, espacos: 1, page: 235, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Espera para Melhorias', preco: 150, espacos: 1, page: 235, folderPath: fp, img: PE('fabricar-item-superior.webp'), tags: ['Aparato'],
       description: `<p>Permite instalar melhorias de outros itens na engenhoca seguindo as regras e custos normais (múltiplas esperas permitidas, efeitos iguais não acumulam).${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Estabilizador', preco: 900, espacos: 1, page: 235, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
-      description: `<p>Aumenta a <strong>CD para resistir</strong> ao efeito da engenhoca em <strong>+2</strong>.${nota}</p>`
+      name: 'Estabilizador', preco: 900, espacos: 1, page: 235, folderPath: fp, img: PE('obra-prima.webp'), tags: ['Aparato'],
+      description: `<p>Aumenta a <strong>CD para resistir</strong> ao efeito da engenhoca em <strong>+2</strong>.${nota}</p>`,
+      effects: [
+        eff({
+          name: 'Estabilizador (+2 CD da engenhoca)',
+          img: PE('obra-prima.webp'),
+          disabled: true,
+          origin: 'Estabilizador',
+          description: 'Ative ao aplicar a CD da engenhoca equipada com estabilizador.',
+          changes: [{ key: 'system.attributes.cd', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeGearEntry({
-      name: 'Estimulador de Sobrecarga', preco: 750, espacos: 1, page: 235, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
-      description: `<p>Aumenta o dano provocado pela engenhoca em <strong>+1 dado</strong>. Apenas em engenhocas que causam dano.${nota}</p>`
+      name: 'Estimulador de Sobrecarga', preco: 750, espacos: 1, page: 235, folderPath: fp, img: G('fogo-alquimico.webp'), tags: ['Aparato'],
+      description: `<p>Aumenta o dano provocado pela engenhoca em <strong>+1 dado</strong>. Apenas em engenhocas que causam dano.${nota}</p>`,
+      effects: [
+        eff({
+          name: 'Estimulador de Sobrecarga (+1 dado de dano)',
+          img: G('fogo-alquimico.webp'),
+          disabled: true,
+          origin: 'Estimulador de Sobrecarga',
+          description: 'Situacional: aumenta em +1 dado o dano provocado por engenhocas de dano.',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
-      name: 'Gatilho de Corda', preco: 1500, espacos: 1, page: 235, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Gatilho de Corda', preco: 1500, espacos: 1, page: 235, folderPath: fp, img: G('corda.webp'), tags: ['Aparato'],
       description: `<p>Apenas para engenhocas de ação padrão: permite ativar com <strong>ação de movimento</strong>. Depois exige <strong>ação completa</strong> para dar corda antes de ativar novamente.${nota}</p>`
     }),
     makeGearEntry({
@@ -1800,23 +2258,23 @@ function buildAparatos() {
       description: `<p>Você não aplica sua penalidade de armadura <em>por armadura</em> nos testes de ativação da engenhoca.${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Ligação de Convergência', preco: 300, espacos: 1, page: 236, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Ligação de Convergência', preco: 300, espacos: 1, page: 236, folderPath: fp, img: G('algemas.webp'), tags: ['Aparato'],
       description: `<p>Acoplado a duas engenhocas, que contam como uma só para o limite mantido. Ativar uma impede ativar a outra na mesma cena (em cenas seguintes, ativa a outra e dissipa efeito anterior ainda ativo).${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Remontagem de Portabilidade', preco: 300, espacos: 1, page: 236, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Remontagem de Portabilidade', preco: 300, espacos: 1, page: 236, folderPath: fp, img: G('mochila-de-aventureiro.webp'), tags: ['Aparato'],
       description: `<p>Une a engenhoca a um item de vestuário: não ocupa espaço nem conta no limite de itens vestidos (fica visivelmente acoplada). Limite de 1 engenhoca assim por vez.${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Sequenciador de Ativação', preco: 600, espacos: 1, page: 236, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Sequenciador de Ativação', preco: 600, espacos: 1, page: 236, folderPath: fp, img: PE('engenhosidade.webp'), tags: ['Aparato'],
       description: `<p>Acoplado a três engenhocas. Uma vez por cena, gaste uma <strong>ação completa</strong> para ativar: no início de cada um dos seus próximos turnos, uma das três é ativada como <strong>ação livre</strong> em ordem predefinida (falha encerra a sequência).${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Sistema de Refrigeração', preco: 900, espacos: 1, page: 236, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Sistema de Refrigeração', preco: 900, espacos: 1, page: 236, folderPath: fp, img: G('gelo-eterno.webp'), tags: ['Aparato'],
       description: `<p>Uma vez por dia, gaste uma <strong>ação completa e 1 PM</strong> para resfriar a engenhoca, reduzindo sua CD de ativação em <strong>–5</strong>.${nota}</p>`
     }),
     makeGearEntry({
-      name: 'Supressor de Segurança', preco: 300, espacos: 1, page: 236, folderPath: fp, img: G('engrenagens.webp'), tags: ['Aparato'],
+      name: 'Supressor de Segurança', preco: 300, espacos: 1, page: 236, folderPath: fp, img: E('escudo-leve.webp'), tags: ['Aparato'],
       description: `<p>Uma vez por cena, a engenhoca <strong>não enguiça</strong> em uma falha no teste de ativação (não ativa, mas a CD não sobe).${nota}</p>`
     }),
     makeGearEntry({
@@ -1833,9 +2291,19 @@ function buildAlimentacao() {
     // === Pratos Especiais (3) ===
     makeGearEntry({
       name: 'Baga Celeste Cozida',
-      type: 'consumivel', tipo: 'food', preco: 15, espacos: 0, page: 236, folderPath: fpPratos, img: G('prato-aventureiro.webp'),
+      type: 'consumivel', tipo: 'food', preco: 15, espacos: 0, page: 236, folderPath: fpPratos, img: G('gorro-de-ervas.webp'),
       tags: ['Alimentação', 'Prato Especial'],
-      description: '<p>Todo dano de queda que você sofre é reduzido em <strong>–1d6</strong>.</p>'
+      description: '<p>Todo dano de queda que você sofre é reduzido em <strong>–1d6</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Baga Celeste Cozida (–1d6 dano de queda)',
+          img: G('gorro-de-ervas.webp'),
+          disabled: true,
+          origin: 'Baga Celeste Cozida',
+          description: 'Situacional: reduz qualquer dano de queda sofrido em 1d6.',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Cozido de Pimenta',
@@ -1849,7 +2317,7 @@ function buildAlimentacao() {
           disabled: true,
           origin: 'Cozido de Pimenta',
           description: 'Ative enquanto estiver sob o efeito do cozido de pimenta.',
-          changes: [{ key: 'system.pericias.fort.bonus', mode: 2, value: '1' }]
+          changes: [{ key: 'system.pericias.fort.outros', mode: 2, value: '1' }]
         })
       ]
     }),
@@ -1863,19 +2331,29 @@ function buildAlimentacao() {
     // === Bebidas (11) ===
     makeGearEntry({
       name: 'Baba de Troll',
-      type: 'consumivel', tipo: 'food', preco: 30, espacos: 0.5, page: 236, folderPath: fpBeb, img: G('bebida-comum.webp'),
+      type: 'consumivel', tipo: 'food', preco: 30, espacos: 0.5, page: 236, folderPath: fpBeb, img: G('odre.webp'),
       tags: ['Alimentação', 'Bebida'],
-      description: '<p>Bebida não alcoólica (não exige Fortitude). Fornece <strong>+1d4 em um teste</strong> à sua escolha até o fim do dia.</p>'
+      description: '<p>Bebida não alcoólica (não exige Fortitude). Fornece <strong>+1d4 em um teste</strong> à sua escolha até o fim do dia.</p>',
+      effects: [
+        eff({
+          name: 'Baba de Troll (+1d4 em um teste)',
+          img: G('odre.webp'),
+          disabled: true,
+          origin: 'Baba de Troll',
+          description: 'Situacional (até o fim do dia): +1d4 em um teste à sua escolha.',
+          changes: [{ key: 'system.modificadores.pericias.geral', mode: 2, value: '1d4' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Barba Queimada',
-      type: 'consumivel', tipo: 'food', preco: 45, espacos: 0.5, page: 236, folderPath: fpBeb, img: G('bebida-comum.webp'),
+      type: 'consumivel', tipo: 'food', preco: 45, espacos: 0.5, page: 236, folderPath: fpBeb, img: G('caneca.webp'),
       tags: ['Alimentação', 'Bebida'],
       description: '<p>Cerveja anã forte. Fornece <strong>redução de dano 2</strong> por 1 dia. <strong>CD 20</strong> (Fortitude).</p>',
       effects: [
         eff({
           name: 'Barba Queimada (RD 2)',
-          img: G('bebida-comum.webp'),
+          img: G('caneca.webp'),
           disabled: true,
           origin: 'Barba Queimada',
           description: 'Ative após consumir (dura 1 dia).',
@@ -1903,17 +2381,37 @@ function buildAlimentacao() {
       name: 'Dilínio',
       type: 'consumivel', tipo: 'food', preco: 600, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('gorad-quente.webp'),
       tags: ['Alimentação', 'Bebida'],
-      description: '<p>Seu <strong>limite de gasto de PM aumenta em +1</strong> por 1 dia. <strong>CD 20</strong> (Fortitude). Não pode ser fabricado.</p>'
+      description: '<p>Seu <strong>limite de gasto de PM aumenta em +1</strong> por 1 dia. <strong>CD 20</strong> (Fortitude). Não pode ser fabricado.</p>',
+      effects: [
+        eff({
+          name: 'Dilínio (+1 limite de gasto de PM)',
+          img: G('gorad-quente.webp'),
+          disabled: true,
+          origin: 'Dilínio',
+          description: 'Situacional (1 dia; CD 20 Fortitude): limite de gasto de PM aumenta em +1.',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Grogue Negro',
       type: 'consumivel', tipo: 'food', preco: 15, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('bebida-comum.webp'),
       tags: ['Alimentação', 'Bebida'],
-      description: '<p>Quando você usa <em>Audácia</em>, o bônus aumenta em <strong>+1</strong> por 1 dia. <strong>CD 15</strong> (Fortitude).</p>'
+      description: '<p>Quando você usa <em>Audácia</em>, o bônus aumenta em <strong>+1</strong> por 1 dia. <strong>CD 15</strong> (Fortitude).</p>',
+      effects: [
+        eff({
+          name: 'Grogue Negro (+1 em Audácia)',
+          img: G('bebida-comum.webp'),
+          disabled: true,
+          origin: 'Grogue Negro',
+          description: 'Situacional (1 dia; CD 15 Fortitude): +1 adicional ao usar Audácia.',
+          changes: [{ key: 'system.modificadores.pericias.geral', mode: 2, value: '1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Grogue Rubro',
-      type: 'consumivel', tipo: 'food', preco: 45, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('bebida-comum.webp'),
+      type: 'consumivel', tipo: 'food', preco: 45, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('fogo-alquimico.webp'),
       tags: ['Alimentação', 'Bebida'],
       description: '<p>Você pode usar <em>Audácia</em> para <strong>testes de ataque</strong> por 1 dia. <strong>CD 20</strong> (Fortitude).</p>'
     }),
@@ -1937,42 +2435,72 @@ function buildAlimentacao() {
       name: 'Licor Feérico',
       type: 'consumivel', tipo: 'food', preco: 450, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('elixir-do-amor.webp'),
       tags: ['Alimentação', 'Bebida'],
-      description: '<p>Escolha uma habilidade. O custo para ativar essa habilidade diminui em <strong>–1 PM</strong> por 1 dia. <strong>CD 25</strong> (Fortitude).</p>'
+      description: '<p>Escolha uma habilidade. O custo para ativar essa habilidade diminui em <strong>–1 PM</strong> por 1 dia. <strong>CD 25</strong> (Fortitude).</p>',
+      effects: [
+        eff({
+          name: 'Licor Feérico (–1 PM em habilidade escolhida)',
+          img: G('elixir-do-amor.webp'),
+          disabled: true,
+          origin: 'Licor Feérico',
+          description: 'Ative ao usar a habilidade escolhida (dura 1 dia).',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Sidra Ahleniense',
-      type: 'consumivel', tipo: 'food', preco: 45, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('bebida-comum.webp'),
+      type: 'consumivel', tipo: 'food', preco: 45, espacos: 0.5, page: 237, folderPath: fpBeb, img: IM('pocao.webp'),
       tags: ['Alimentação', 'Bebida'],
       description: '<p>Fornece <strong>+2 em testes de perícias originalmente baseadas em Carisma</strong> por 1 dia. <strong>CD 15</strong> (Fortitude).</p>',
       effects: [
         eff({
           name: 'Sidra Ahleniense (+2 perícias de Carisma)',
-          img: G('bebida-comum.webp'),
+          img: IM('pocao.webp'),
           disabled: true,
           origin: 'Sidra Ahleniense',
           description: 'Ative após consumir (dura 1 dia): +2 em Adestramento, Atuação, Diplomacia, Enganação, Intimidação e Jogatina.',
           changes: [
-            { key: 'system.pericias.ades.bonus', mode: 2, value: '2' },
-            { key: 'system.pericias.atua.bonus', mode: 2, value: '2' },
-            { key: 'system.pericias.dipl.bonus', mode: 2, value: '2' },
-            { key: 'system.pericias.enga.bonus', mode: 2, value: '2' },
-            { key: 'system.pericias.inti.bonus', mode: 2, value: '2' },
-            { key: 'system.pericias.joga.bonus', mode: 2, value: '2' }
+            { key: 'system.pericias.ades.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.atua.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.dipl.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.enga.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.inti.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.joga.outros', mode: 2, value: '2' }
           ]
         })
       ]
     }),
     makeGearEntry({
       name: 'Vinho Pruss',
-      type: 'consumivel', tipo: 'food', preco: 60, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('elixir-do-amor.webp'),
+      type: 'consumivel', tipo: 'food', preco: 60, espacos: 0.5, page: 237, folderPath: fpBeb, img: IM('pocao-oleo.webp'),
       tags: ['Alimentação', 'Bebida'],
-      description: '<p>Fornece <strong>3 PM temporários</strong> por 1 dia. <strong>CD 15</strong> (Fortitude).</p>'
+      description: '<p>Fornece <strong>3 PM temporários</strong> por 1 dia. <strong>CD 15</strong> (Fortitude).</p>',
+      effects: [
+        eff({
+          name: 'Vinho Pruss (+3 PM temporários)',
+          img: IM('pocao-oleo.webp'),
+          disabled: true,
+          origin: 'Vinho Pruss',
+          description: 'Ative após consumir (dura 1 dia).',
+          changes: [{ key: 'system.attributes.pm.temp', mode: 2, value: '3' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Vinho Élfico',
-      type: 'consumivel', tipo: 'food', preco: 90, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('elixir-do-amor.webp'),
+      type: 'consumivel', tipo: 'food', preco: 90, espacos: 0.5, page: 237, folderPath: fpBeb, img: G('agua-benta.webp'),
       tags: ['Alimentação', 'Bebida'],
-      description: '<p>Fornece <strong>+1 na CD para resistir a suas habilidades</strong> por 1 dia. <strong>CD 20</strong> (Fortitude).</p>'
+      description: '<p>Fornece <strong>+1 na CD para resistir a suas habilidades</strong> por 1 dia. <strong>CD 20</strong> (Fortitude).</p>',
+      effects: [
+        eff({
+          name: 'Vinho Élfico (+1 CD de habilidades)',
+          img: G('agua-benta.webp'),
+          disabled: true,
+          origin: 'Vinho Élfico',
+          description: 'Ative após consumir (dura 1 dia).',
+          changes: [{ key: 'system.attributes.cd', mode: 2, value: '1' }]
+        })
+      ]
     })
   ];
 }
@@ -1983,17 +2511,47 @@ function buildAnimais() {
     makeGearEntry({
       name: 'Armadura de Montaria Leve',
       tipo: 'animal', preco: 600, espacos: 2, page: 237, folderPath: fp, img: G('sela.webp'),
-      description: '<p>Deve ser vestida pela montaria. Aumenta um bônus numérico fornecido por ela em <strong>+1</strong> (se fixo) ou em <strong>um passo</strong> (se rolado).</p>'
+      description: '<p>Deve ser vestida pela montaria. Aumenta um bônus numérico fornecido por ela em <strong>+1</strong> (se fixo) ou em <strong>um passo</strong> (se rolado).</p>',
+      effects: [
+        eff({
+          name: 'Armadura de Montaria Leve (+1 bônus da montaria)',
+          img: G('sela.webp'),
+          disabled: true,
+          origin: 'Armadura de Montaria Leve',
+          description: 'Situacional: aumenta um bônus numérico fixo da montaria em +1 (ou em um passo, se rolado).',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Armadura de Montaria Pesada',
       tipo: 'animal', preco: 3000, espacos: 5, page: 238, folderPath: fp, img: G('sela.webp'),
-      description: '<p>Como a armadura leve, mas aumenta o bônus em <strong>+2</strong> ou em <strong>dois passos</strong>. Reduz o deslocamento da montaria em <strong>–3m</strong>. Montarias voadoras não podem usar armaduras pesadas.</p>'
+      description: '<p>Como a armadura leve, mas aumenta o bônus em <strong>+2</strong> ou em <strong>dois passos</strong>. Reduz o deslocamento da montaria em <strong>–3m</strong>. Montarias voadoras não podem usar armaduras pesadas.</p>',
+      effects: [
+        eff({
+          name: 'Armadura de Montaria Pesada (–3m deslocamento)',
+          img: G('sela.webp'),
+          disabled: true,
+          origin: 'Armadura de Montaria Pesada',
+          description: 'Ative na montaria que estiver vestindo esta armadura.',
+          changes: [{ key: 'system.attributes.movement.walk.bonus', mode: 2, value: '-3' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Arreios Namalkahnianos',
-      tipo: 'animal', preco: 50, espacos: 1, page: 237, folderPath: fp, img: G('sela.webp'),
-      description: '<p>Contam como item vestido do animal de tração e aumentam o deslocamento de um veículo puxado em <strong>+3m</strong>.</p>'
+      tipo: 'animal', preco: 50, espacos: 1, page: 237, folderPath: fp, img: IM('ferraduras-da-velocidade.webp'),
+      description: '<p>Contam como item vestido do animal de tração e aumentam o deslocamento de um veículo puxado em <strong>+3m</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Arreios Namalkahnianos (+3m deslocamento do veículo)',
+          img: IM('ferraduras-da-velocidade.webp'),
+          disabled: true,
+          origin: 'Arreios Namalkahnianos',
+          description: 'Ative quando puxando um veículo.',
+          changes: [{ key: 'system.attributes.movement.walk.bonus', mode: 2, value: '3' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Caparazão',
@@ -2007,8 +2565,8 @@ function buildAnimais() {
           origin: 'Caparazão',
           description: 'Ative quando sua montaria estiver vestindo um caparazão.',
           changes: [
-            { key: 'system.pericias.dipl.bonus', mode: 2, value: '1' },
-            { key: 'system.pericias.inti.bonus', mode: 2, value: '1' }
+            { key: 'system.pericias.dipl.outros', mode: 2, value: '1' },
+            { key: 'system.pericias.inti.outros', mode: 2, value: '1' }
           ]
         })
       ]
@@ -2029,14 +2587,14 @@ function buildAnimais() {
 function buildServicos() {
   const fpOut = ['Serviços', 'Outros Serviços'];
   const fpMerc = ['Serviços', 'Mercenários'];
-  const merc = (name, desc, preco) => makeGearEntry({
+  const merc = (name, desc, preco, img = G('parceiros.webp')) => makeGearEntry({
     name,
     tipo: 'servico',
     preco,
     espacos: 0,
     page: 238,
     folderPath: fpMerc,
-    img: G('parceiros.webp'),
+    img,
     tags: ['Serviço', 'Mercenário'],
     description: `<p>${desc}</p><p><em>Contratação por uma cena (aventura inteira pelo triplo do preço, a critério do mestre). Conta no limite de parceiros.</em></p>`
   });
@@ -2045,7 +2603,17 @@ function buildServicos() {
     // === Outros Serviços (6) ===
     makeGearEntry({
       name: 'Banho Quente', tipo: 'servico', preco: 10, espacos: 0, page: 239, folderPath: fpOut, img: G('balsamo-restaurador.webp'), tags: ['Serviço'],
-      description: '<p>Você recebe <strong>+1d6 em seu próximo teste de resistência</strong> feito até o fim do próximo dia (cumulativo com bônus de outros itens).</p>'
+      description: '<p>Você recebe <strong>+1d6 em seu próximo teste de resistência</strong> feito até o fim do próximo dia (cumulativo com bônus de outros itens).</p>',
+      effects: [
+        eff({
+          name: 'Banho Quente (+1d6 próxima resistência)',
+          img: G('balsamo-restaurador.webp'),
+          disabled: true,
+          origin: 'Banho Quente',
+          description: 'Situacional: +1d6 no próximo teste de resistência até o fim do próximo dia.',
+          changes: [{ key: 'system.modificadores.pericias.resistencia', mode: 2, value: '1d6' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Bigode Encerado', tipo: 'servico', preco: 20, espacos: 0, page: 239, folderPath: fpOut, img: G('cosmetico.webp'), tags: ['Serviço'],
@@ -2056,12 +2624,22 @@ function buildServicos() {
       description: '<p>Role <strong>1d4</strong> para ganhar essa quantidade em d4 de auxílio. Até o fim da aventura, pode gastar 1d4 e somar a um <strong>teste de ataque</strong> (cumulativo com outros itens).</p>'
     }),
     makeGearEntry({
-      name: 'Maquiagem Profissional', tipo: 'servico', preco: 30, espacos: 0, page: 239, folderPath: fpOut, img: G('cosmetico.webp'), tags: ['Serviço'],
+      name: 'Maquiagem Profissional', tipo: 'servico', preco: 30, espacos: 0, page: 239, folderPath: fpOut, img: G('estojo-de-disfarces.webp'), tags: ['Serviço'],
       description: '<p>Dura 1 dia. No seu primeiro teste de <strong>Diplomacia para mudar atitude</strong> em cada cena, role dois dados e use o melhor.</p>'
     }),
     makeGearEntry({
       name: 'Ópera', tipo: 'servico', preco: 200, espacos: 0, page: 239, folderPath: fpOut, img: G('traje-artista.webp'), tags: ['Serviço'],
-      description: '<p>Se você for treinado em <strong>Atuação ou Conhecimento</strong>, seu total de PM aumenta em <strong>+1d4</strong> até o fim da aventura.</p>'
+      description: '<p>Se você for treinado em <strong>Atuação ou Conhecimento</strong>, seu total de PM aumenta em <strong>+1d4</strong> até o fim da aventura.</p>',
+      effects: [
+        eff({
+          name: 'Ópera (+1d4 PM até o fim da aventura)',
+          img: G('traje-artista.webp'),
+          disabled: true,
+          origin: 'Ópera',
+          description: 'Situacional (treinado em Atuação ou Conhecimento): role 1d4 e some ao total de PM até o fim da aventura.',
+          changes: []
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Sarau Informativo', tipo: 'servico', preco: 150, espacos: 0, page: 239, folderPath: fpOut, img: G('colecao-de-livros.webp'), tags: ['Serviço'],
@@ -2069,22 +2647,22 @@ function buildServicos() {
     }),
 
     // === Mercenários (16) ===
-    merc('Alquimista de Batalha', 'Artesão especializado em preparados alquímicos. <strong>Destruidor veterano.</strong>', 150),
-    merc('Aprendiz de Guilda', 'Auxiliar treinado em ofício. <strong>Ajudante (Conhecimento e Ofício) iniciante.</strong>', 30),
-    merc('Aprendiz de Mago', 'Estudioso das artes arcanas. <strong>Magivocador iniciante.</strong>', 30),
-    merc('Arauto', 'Servo treinado para anunciá-lo solenemente. <strong>Ajudante (Diplomacia, Intuição e Nobreza) veterano.</strong>', 150),
-    merc('Arqueiros', 'Grupamento de arqueiros (requer treinamento em Guerra). <strong>Unidade de arqueiros veterana (capangas).</strong>', 300),
-    merc('Besteiro', 'Combatente especializado em armas de disparo. <strong>Atirador iniciante.</strong>', 30),
-    merc('Bando de Aldeões', 'Grupo de camponeses com armas improvisadas (requer treinamento em Guerra). <strong>Turba de camponeses iniciante (capangas).</strong>', 90),
-    merc('Batedor', 'Guia atento acostumado com os ermos. <strong>Vigilante veterano.</strong>', 150),
-    merc('Bibliotecário Místico', 'Entusiasta de magia com tomos e pergaminhos. <strong>Adepto veterano.</strong>', 150),
-    merc('Conselheiro', 'Estudioso de diversos assuntos. <strong>Ajudante (Conhecimento, Misticismo e Nobreza) veterano.</strong>', 150),
-    merc('Guarda-Costas', 'Mercenário focado em proteção. <strong>Guardião iniciante.</strong>', 30),
-    merc('Herbalista', 'Conhecedor de ervas e unguentos. <strong>Médico iniciante.</strong>', 30),
-    merc('Homem de Armas', 'Soldado treinado em combate corpo a corpo. <strong>Fortão iniciante.</strong>', 30),
-    merc('Irregulares', 'Soldados irregulares (requer treinamento em Guerra). <strong>Pelotão de infantaria veterano (capangas).</strong>', 300),
-    merc('Matador', 'Assassino de aluguel, discreto e letal. <strong>Assassino veterano.</strong>', 150),
-    merc('Sombra', 'Especialista em discrição e segredos. <strong>Ajudante (Enganação, Furtividade e Investigação) veterano.</strong>', 150)
+    merc('Alquimista de Batalha', 'Artesão especializado em preparados alquímicos. <strong>Destruidor veterano.</strong>', 150, AM('goblin-engenhoqueiro.png')),
+    merc('Aprendiz de Guilda', 'Auxiliar treinado em ofício. <strong>Ajudante (Conhecimento e Ofício) iniciante.</strong>', 30, CL('inventor.webp')),
+    merc('Aprendiz de Mago', 'Estudioso das artes arcanas. <strong>Magivocador iniciante.</strong>', 30, CL('arcanista.webp')),
+    merc('Arauto', 'Servo treinado para anunciá-lo solenemente. <strong>Ajudante (Diplomacia, Intuição e Nobreza) veterano.</strong>', 150, CL('nobre.webp')),
+    merc('Arqueiros', 'Grupamento de arqueiros (requer treinamento em Guerra). <strong>Unidade de arqueiros veterana (capangas).</strong>', 300, E('arco-longo.webp')),
+    merc('Besteiro', 'Combatente especializado em armas de disparo. <strong>Atirador iniciante.</strong>', 30, E('besta-pesada.webp')),
+    merc('Bando de Aldeões', 'Grupo de camponeses com armas improvisadas (requer treinamento em Guerra). <strong>Turba de camponeses iniciante (capangas).</strong>', 90, AM('bandido.png')),
+    merc('Batedor', 'Guia atento acostumado com os ermos. <strong>Vigilante veterano.</strong>', 150, CL('cacador.webp')),
+    merc('Bibliotecário Místico', 'Entusiasta de magia com tomos e pergaminhos. <strong>Adepto veterano.</strong>', 150, G('grimorio.webp')),
+    merc('Conselheiro', 'Estudioso de diversos assuntos. <strong>Ajudante (Conhecimento, Misticismo e Nobreza) veterano.</strong>', 150, G('tomo-hermetico.webp')),
+    merc('Guarda-Costas', 'Mercenário focado em proteção. <strong>Guardião iniciante.</strong>', 30, AM('guarda-de-cidade.png')),
+    merc('Herbalista', 'Conhecedor de ervas e unguentos. <strong>Médico iniciante.</strong>', 30, CL('druida.webp')),
+    merc('Homem de Armas', 'Soldado treinado em combate corpo a corpo. <strong>Fortão iniciante.</strong>', 30, CL('guerreiro.webp')),
+    merc('Irregulares', 'Soldados irregulares (requer treinamento em Guerra). <strong>Pelotão de infantaria veterano (capangas).</strong>', 300, AM('falange.png')),
+    merc('Matador', 'Assassino de aluguel, discreto e letal. <strong>Assassino veterano.</strong>', 150, CL('ladino.webp')),
+    merc('Sombra', 'Especialista em discrição e segredos. <strong>Ajudante (Enganação, Furtividade e Investigação) veterano.</strong>', 150, AM('sombra-dos-goblinoides.png'))
   ];
 }
 
@@ -2107,8 +2685,27 @@ function buildMelhorias() {
   return [
     mel('Balístico', 239, E('escudo-pesado.webp'), '<p><strong>Categoria:</strong> Escudos. <strong>Pré-requisito:</strong> reforçado. Comporta 2 balas (recarregar: ação completa). Ao atacar com o escudo, pode gastar 1 bala para causar <strong>+2d6 de dano</strong>.</p>'),
     mel('Brasonado', 239, G('anel-sinete.webp'), '<p><strong>Categoria:</strong> Ferramentas e vestuário (não pode ser discreto). No primeiro teste de Diplomacia para mudar atitude na cena, pode substituí-lo por outra perícia beneficiada pelo item (com quem admira ostentação).</p>'),
-    mel('Deslumbrante', 239, G('joia-familia.webp'), '<p><strong>Categoria:</strong> Armaduras e vestuários (também listado como aplicável a qualquer categoria na Tabela 3-5). <strong>Pré-requisito:</strong> banhado a ouro ou cravejado de gemas. A <strong>CD para resistir às suas habilidades baseadas em Carisma</strong> aumenta em <strong>+1</strong>.</p>'),
-    mel('Farpada', 239, E('espada-longa.webp'), '<p><strong>Categoria:</strong> Armas de corte ou perfuração. <strong>Pré-requisito:</strong> cruel. Acertos críticos deixam a vítima <em>sangrando</em> e impõem <strong>–5 em Constituição</strong> para remover essa condição até o fim da cena.</p>'),
+    mel('Deslumbrante', 239, G('joia-familia.webp'), '<p><strong>Categoria:</strong> Armaduras e vestuários (também listado como aplicável a qualquer categoria na Tabela 3-5). <strong>Pré-requisito:</strong> banhado a ouro ou cravejado de gemas. A <strong>CD para resistir às suas habilidades baseadas em Carisma</strong> aumenta em <strong>+1</strong>.</p>', [
+      eff({
+        name: 'Melhoria Deslumbrante (+1 CD de habilidades de Carisma)',
+        img: G('joia-familia.webp'),
+        disabled: true,
+        origin: 'Deslumbrante',
+        description: 'Ative ao usar habilidades baseadas em Carisma.',
+        changes: [{ key: 'system.attributes.cd', mode: 2, value: '1' }]
+      })
+    ]),
+    mel('Farpada', 239, E('espada-longa.webp'), '<p><strong>Categoria:</strong> Armas de corte ou perfuração. <strong>Pré-requisito:</strong> cruel. Acertos críticos deixam a vítima <em>sangrando</em> e impõem <strong>–5 em Constituição</strong> para remover essa condição até o fim da cena.</p>', [
+      eff({
+        name: 'Melhoria Farpada (Crítico: sangrando e –5 Con)',
+        img: E('espada-longa.webp'),
+        disabled: true,
+        origin: 'Farpada',
+        description: 'Aplique no alvo após acerto crítico: deixa sangrando e impõe –5 em testes de Constituição para estancar.',
+        changes: [],
+        statuses: ['sangrando']
+      })
+    ]),
     mel('Fósforo', 239, E('flechas.webp'), '<p><strong>Categoria:</strong> Munições. O dano da munição diminui em um passo, mas atingir o alvo o deixa <em>ofuscado</em> por 1 rodada.</p>'),
     mel('Guarda', 239, E('florete.webp'), '<p><strong>Categoria:</strong> Armas corpo a corpo. Fornece <strong>+1 na Defesa e em testes contra manobras</strong>.</p>', [
       eff({
@@ -2117,12 +2714,21 @@ function buildMelhorias() {
         disabled: true,
         origin: 'Guarda',
         description: 'Ative ao empunhar arma corpo a corpo com a melhoria Guarda.',
-        changes: [{ key: 'system.attributes.defesa.bonus', mode: 2, value: '1' }]
+        changes: [{ key: 'system.attributes.defesa.outros', mode: 2, value: '1' }]
       })
     ]),
     mel('Incendiária', 239, G('fogo-alquimico.webp'), '<p><strong>Categoria:</strong> Munições. Causa <strong>+1 ponto de dano de fogo</strong> e, se acertar por 5 ou mais, deixa o alvo <em>em chamas</em>.</p>'),
     mel('Injetora', 240, G('balsamo-restaurador.webp'), '<p><strong>Categoria:</strong> Armaduras e escudos (armaduras). Comporta 1 dose de preparado ou poção (carregar: ação completa). Gastar <strong>ação de movimento</strong> aciona o mecanismo para ingeri-la.</p>'),
-    mel('Potencializador', 240, G('orbe-cristalina.webp'), '<p><strong>Categoria:</strong> Esotéricos. <strong>Pré-requisito:</strong> canalizador. O máximo de PM que você pode gastar em magias aumenta em <strong>+2</strong>.</p>'),
+    mel('Potencializador', 240, G('orbe-cristalina.webp'), '<p><strong>Categoria:</strong> Esotéricos. <strong>Pré-requisito:</strong> canalizador. O máximo de PM que você pode gastar em magias aumenta em <strong>+2</strong>.</p>', [
+      eff({
+        name: 'Melhoria Potencializador (+2 limite de PM em magias)',
+        img: G('orbe-cristalina.webp'),
+        disabled: true,
+        origin: 'Potencializador',
+        description: 'Situacional: aumenta em +2 o limite máximo de PM que você pode gastar em magias.',
+        changes: []
+      })
+    ]),
     mel('Pressurizada', 240, E('martelo-de-guerra.webp'), '<p><strong>Categoria:</strong> Armas corpo a corpo de impacto e armas de fogo. Gaste uma <strong>ação completa</strong> para pressurizar; no próximo ataque, recebe <strong>+2 em ataque e dano</strong>.</p>', [
       eff({
         name: 'Melhoria Pressurizada (+2 ataque e dano)',
@@ -2143,7 +2749,7 @@ function buildMelhorias() {
 
 function buildCapangas() {
   const fp = ['Capangas'];
-  const cap = (name, desc, effects = []) => makeGearEntry({
+  const cap = (name, desc, img = G('parceiros.webp'), effects = []) => makeGearEntry({
     name,
     type: 'equipamento',
     tipo: 'geral',
@@ -2151,24 +2757,24 @@ function buildCapangas() {
     espacos: 0,
     page: 241,
     folderPath: fp,
-    img: G('parceiros.webp'),
+    img,
     tags: ['Capanga'],
     description: `${desc}<p><em>Regras de capangas (pp. 240–241): posicionar = ação completa (alcance curto); mover = ação de movimento; dano automático adjacente = ação padrão (1×/rodada). Têm 1 PV, falham em testes opostos e contam como 1 parceiro.</em></p>`,
     effects
   });
 
   return [
-    cap('Bando Duyshidakk', '<p><strong>Iniciante:</strong> 5 duyshidakk (desl. 9m, Def 15, dano 1d6+1 corte cada).<br><strong>Veterano:</strong> 6 duyshidakk infantes.<br><strong>Mestre:</strong> 7 duyshidakk, dano 2d4+2 corte.</p>'),
-    cap('Esqueletos Animados', '<p><strong>Iniciante:</strong> 4 esqueletos (desl. 9m, Def 18, dano 1d6+1 corte cada).<br><strong>Veterano:</strong> 5 esqueletos, RD corte, frio e perfuração 5.<br><strong>Mestre:</strong> 6 esqueletos, dano 1d8+2 corte.</p>'),
-    cap('Pelotão de Infantaria', '<p><strong>Iniciante:</strong> 4 infantes (desl. 9m, Def 16, dano 2d4+1 corte cada).<br><strong>Veterano:</strong> 5 infantes.<br><strong>Mestre:</strong> 6 infantes, Def 18.</p>'),
-    cap('Tripulação', '<p><strong>Iniciante:</strong> 4 tripulantes (desl. 9m, Def 14, dano 1d6 corte cada; <strong>+1 Pilotagem</strong>).<br><strong>Veterano:</strong> 5 tripulantes; <strong>+2 Pilotagem</strong>.<br><strong>Mestre:</strong> 6 tripulantes, dano 1d8; <strong>+5 Pilotagem</strong>.</p>', [
+    cap('Bando Duyshidakk', '<p><strong>Iniciante:</strong> 5 duyshidakk (desl. 9m, Def 15, dano 1d6+1 corte cada).<br><strong>Veterano:</strong> 6 duyshidakk infantes.<br><strong>Mestre:</strong> 7 duyshidakk, dano 2d4+2 corte.</p>', AM('hobgoblin-soldado.png')),
+    cap('Esqueletos Animados', '<p><strong>Iniciante:</strong> 4 esqueletos (desl. 9m, Def 18, dano 1d6+1 corte cada).<br><strong>Veterano:</strong> 5 esqueletos, RD corte, frio e perfuração 5.<br><strong>Mestre:</strong> 6 esqueletos, dano 1d8+2 corte.</p>', AM('esqueleto.png')),
+    cap('Pelotão de Infantaria', '<p><strong>Iniciante:</strong> 4 infantes (desl. 9m, Def 16, dano 2d4+1 corte cada).<br><strong>Veterano:</strong> 5 infantes.<br><strong>Mestre:</strong> 6 infantes, Def 18.</p>', AM('sargento-da-guarda.png')),
+    cap('Tripulação', '<p><strong>Iniciante:</strong> 4 tripulantes (desl. 9m, Def 14, dano 1d6 corte cada; <strong>+1 Pilotagem</strong>).<br><strong>Veterano:</strong> 5 tripulantes; <strong>+2 Pilotagem</strong>.<br><strong>Mestre:</strong> 6 tripulantes, dano 1d8; <strong>+5 Pilotagem</strong>.</p>', CL('bucaneiro.webp'), [
       eff({
         name: 'Tripulação Iniciante (+1 Pilotagem)',
         img: G('veleiro.webp'),
         disabled: true,
         origin: 'Tripulação',
         description: 'Ative quando contar com uma Tripulação Iniciante.',
-        changes: [{ key: 'system.pericias.pilo.bonus', mode: 2, value: '1' }]
+        changes: [{ key: 'system.pericias.pilo.outros', mode: 2, value: '1' }]
       }),
       eff({
         name: 'Tripulação Veterana (+2 Pilotagem)',
@@ -2176,7 +2782,7 @@ function buildCapangas() {
         disabled: true,
         origin: 'Tripulação',
         description: 'Ative quando contar com uma Tripulação Veterana.',
-        changes: [{ key: 'system.pericias.pilo.bonus', mode: 2, value: '2' }]
+        changes: [{ key: 'system.pericias.pilo.outros', mode: 2, value: '2' }]
       }),
       eff({
         name: 'Tripulação Mestre (+5 Pilotagem)',
@@ -2184,11 +2790,11 @@ function buildCapangas() {
         disabled: true,
         origin: 'Tripulação',
         description: 'Ative quando contar com uma Tripulação Mestre.',
-        changes: [{ key: 'system.pericias.pilo.bonus', mode: 2, value: '5' }]
+        changes: [{ key: 'system.pericias.pilo.outros', mode: 2, value: '5' }]
       })
     ]),
-    cap('Turba de Camponeses', '<p><strong>Iniciante:</strong> 6 camponeses (desl. 9m, Def 10, dano 1d6 perfuração cada).<br><strong>Veterano:</strong> 8 camponeses.<br><strong>Mestre:</strong> 10 camponeses, dano 1d6+1 perfuração.</p>'),
-    cap('Unidade de Arqueiros', '<p>Podem causar dano a inimigos em <strong>alcance curto</strong> sem cobertura.<br><strong>Iniciante:</strong> 4 arqueiros (desl. 9m, Def 14, dano 1d6 perfuração cada).<br><strong>Veterano:</strong> 5 arqueiros.<br><strong>Mestre:</strong> 6 arqueiros, dano 1d8 perfuração.</p>')
+    cap('Turba de Camponeses', '<p><strong>Iniciante:</strong> 6 camponeses (desl. 9m, Def 10, dano 1d6 perfuração cada).<br><strong>Veterano:</strong> 8 camponeses.<br><strong>Mestre:</strong> 10 camponeses, dano 1d6+1 perfuração.</p>', AM('recruta-supremacista.png')),
+    cap('Unidade de Arqueiros', '<p>Podem causar dano a inimigos em <strong>alcance curto</strong> sem cobertura.<br><strong>Iniciante:</strong> 4 arqueiros (desl. 9m, Def 14, dano 1d6 perfuração cada).<br><strong>Veterano:</strong> 5 arqueiros.<br><strong>Mestre:</strong> 6 arqueiros, dano 1d8 perfuração.</p>', E('arco-curto.webp'))
   ];
 }
 

@@ -2289,4 +2289,5 @@ for (const [slug, label, list] of ALL_CLASSES) {
   }
 }
 
-module.exports = PODERES_CLASSES;
+const { enrichPowerEntries } = require('./power-enrichment');
+module.exports = enrichPowerEntries(PODERES_CLASSES);

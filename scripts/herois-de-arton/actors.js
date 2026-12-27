@@ -2,12 +2,16 @@
 /**
  * Atores de PUB-HEROIS-DE-ARTON (Tormenta 20 — Heróis de Arton JdA)
  *
- * Contém 17 atores canônicos:
+ * Contém 20 atores canônicos:
  *  - 5 NPCs iniciais "O Melhor Amigo" (1º nível, ND 1/2 — PDF pp. 22–23 / livro pp. 20–21):
  *      Animal, Construto, Espírito, Monstro, Morto-Vivo
- *  - 12 Templates de Base (`type: 'bases'` — PDF pp. 246–248 / livro pp. 244–246):
- *      6 Portes (Tabela 3-6): Mínima, Modesta, Básica, Formidável, Grandiosa, Suprema
- *      6 Tipos (p. 245): Centro de Poder, Empreendimento, Esconderijo, Fortificação, Móvel, Residência
+ *  - 6 Modelos de Base (`type: 'bases'` — Tabela 3-6, PDF p. 246 / livro p. 244, pasta ['Bases', 'Modelos']):
+ *      Base Mínima, Base Modesta, Base Básica, Base Formidável, Base Grandiosa, Base Suprema
+ *  - 9 Modelos de Domínio (`type: 'bases'` — PDF pp. 316–318 & 326–327 / livro pp. 314–316 & 324–325, pasta ['Domínios', 'Modelos']):
+ *      Domínio — Nível 0 (Terras Ermas) .. Domínio — Nível 7 (Reino / Arquiducado) e Domínio Místico
+ *
+ * Nota: os 6 Tipos de Base (Centro de Poder, Empreendimento, Esconderijo, Fortificação, Móvel, Residência)
+ * foram movidos para `scripts/herois-de-arton/items-bases.js` como Item:comodo em ['Bases', 'Tipos de Base'].
  */
 
 const {
@@ -443,8 +447,7 @@ function buildMelhorAmigoActors() {
 
 function buildBasesTemplates() {
   // Tabela 3-6: Características de Bases (PDF p. 246 / livro p. 244)
-  // Tipos de Bases (PDF p. 247 / livro p. 245) — 6 tipos exatos do livro:
-  //   Centro de Poder, Empreendimento, Esconderijo, Fortificação, Móvel, Residência
+  // Os 6 Tipos de Base vivem como Item:comodo em items-bases.js (pasta ['Bases', 'Tipos de Base']).
   const portes = [
     {
       name: 'Base Mínima',
@@ -454,7 +457,7 @@ function buildBasesTemplates() {
       custo: 'T$ 1.000',
       manutencao: 'T$ 100',
       exemplos: 'Quarto em uma estalagem, tenda reforçada, carroça coberta.',
-      img: GE('saco-de-dormir.webp', ICONS.svgChair),
+      img: GE('barraca.webp', ICONS.svgChair),
       token: '2mtt/woodgolem1.png'
     },
     {
@@ -498,7 +501,7 @@ function buildBasesTemplates() {
       custo: 'T$ 15.000',
       manutencao: 'T$ 1.500',
       exemplos: 'Forte, torre grande, galeão.',
-      img: ICONS.coroa,
+      img: safeIcon('systems/tormenta20/icons/itens/itens-magicos/escudo-do-leao.webp', ICONS.coroa),
       token: '2mtt/clocktowergolem11.png'
     },
     {
@@ -514,7 +517,7 @@ function buildBasesTemplates() {
     }
   ];
 
-  const porteEntries = portes.map((p) => makeBaseEntry({
+  return portes.map((p) => makeBaseEntry({
     name: p.name,
     tipo: 'Base',
     porte: p.porte,
@@ -523,91 +526,166 @@ function buildBasesTemplates() {
     segurancaBonus: 0,
     img: p.img,
     token: p.token,
-    folderPath: ['Bases', p.folderLabel],
+    folderPath: ['Bases', 'Modelos'],
     page: 244,
-    biography: `<div style="font-family: Arial, sans-serif; line-height: 1.6;"><p><strong>Modelo de Base — Porte ${p.folderLabel}</strong> (Tabela 3-6: Características de Bases).</p><ul><li><strong>Custo de construção/expansão:</strong> ${p.custo} (comprar pronta custa o triplo).</li><li><strong>Manutenção por aventura:</strong> ${p.manutencao}.</li><li><strong>Capacidade de cômodos:</strong> ${p.rooms}.</li><li><strong>Segurança inicial:</strong> 0 (escala de 0 a 20; pode ser ampliada com tipo e cômodos).</li><li><strong>Exemplos:</strong> ${p.exemplos}</li></ul><p>Escolha um <em>Tipo de Base</em> ao criar a estrutura (p. 245) e expanda o porte gastando a diferença de preço e uma ação entre aventuras com teste de Nobreza (ou perícia aprovada pelo mestre) CD 20 + cômodos do novo porte.</p></div>`
+    biography: `<div style="font-family: Arial, sans-serif; line-height: 1.6;"><p><strong>Modelo de Base — Porte ${p.folderLabel}</strong> (Tabela 3-6: Características de Bases).</p><ul><li><strong>Custo de construção/expansão:</strong> ${p.custo} (comprar pronta custa o triplo).</li><li><strong>Manutenção por aventura:</strong> ${p.manutencao}.</li><li><strong>Capacidade de cômodos:</strong> ${p.rooms}.</li><li><strong>Segurança inicial:</strong> 0 (escala de 0 a 20; pode ser ampliada com tipo e cômodos).</li><li><strong>Exemplos:</strong> ${p.exemplos}</li></ul><p>Arraste um item de <em>Tipos de Base</em> (que não ocupa o limite de cômodos) para definir a natureza da estrutura (p. 245). Para expandir o porte, gaste a diferença de preço e uma ação entre aventuras com teste de Nobreza (ou perícia aprovada pelo mestre) CD 20 + cômodos do novo porte.</p></div>`
   }));
+}
 
-  const tipos = [
+function buildDominiosTemplates() {
+  // Regras Opcionais: Domínios (PDF pp. 316–318 & 326–327 / livro pp. 314–316 & 324–325)
+  // Cada nível normal comporta até 3 × nível construções (campo rooms).
+  const dominios = [
     {
-      name: 'Base — Centro de Poder',
-      tipo: 'Centro de Poder',
-      seguranca: 0,
-      img: ICONS.esoterico,
-      token: '2mtt/crystalgolem1.png',
-      beneficio: 'Os residentes recebem +1 PM.',
-      descricao: 'A base foi construída sobre um centro de energias mágicas, como um bosque feérico, um pedaço de solo sagrado ou uma intersecção de linhas energéticas.'
+      name: 'Domínio — Nível 0 (Terras Ermas)',
+      tipo: 'Domínio (Nível 0)',
+      porte: 'min',
+      rooms: 0,
+      page: 315,
+      img: 'systems/tormenta20/icons/magias/caminhos-da-natureza.webp',
+      token: '2mtt/grassgolem1.png',
+      tabelaDesc: 'Ermos',
+      populacao: 'Sem população residente (não constitui um domínio).',
+      impostos: 'Baixos: — | Médios: — | Altos: —',
+      governar: 'Para fundar um domínio de nível 1 em terras virgens: gaste uma ação de domínio, T$ 5.000 e passe em Nobreza CD 20.',
+      detalhes: 'Terras ermas, desertas ou abandonadas, sem população residente. Não constitui um domínio ativo até ser colonizado e fundado.'
     },
     {
-      name: 'Base — Empreendimento',
-      tipo: 'Empreendimento',
-      seguranca: 0,
-      img: ICONS.gema,
-      token: '2mtt/femalehumanmerchant.png',
-      beneficio: 'Uma vez a cada intervalo entre aventuras, um residente pode fazer um teste de Inteligência, com um bônus igual ao número de cômodos que a base pode ter. A base rende um número de tibares de ouro igual ao resultado do teste (o dobro se gastar sua ação entre aventuras administrando o negócio). Em Fim dos Tempos Arco 2: Valkaria, conta como um negócio de nível 1.',
-      descricao: 'A base é parte de um negócio ativo do grupo, como estalagem, oficina comercial ou guilda mercante.'
+      name: 'Domínio — Nível 1 (Feudo Inicial)',
+      tipo: 'Domínio (Nível 1)',
+      porte: 'mod',
+      rooms: 3,
+      page: 315,
+      img: 'systems/tormenta20/icons/itens/gerais/ferramenta-agricula.webp',
+      token: '2mtt/mossgolem1.png',
+      tabelaDesc: 'Aldeia',
+      populacao: '1.000 a 2.500 pessoas (faixa de níveis 1–2).',
+      impostos: 'Baixos: 1 LO | Médios: 1d3 LO | Altos: 1d3+1 LO',
+      governar: 'Evoluir para Nível 2: ação Governar, teste de Nobreza CD 24, custo 10 LO (máx. 1× por turno de domínio).',
+      detalhes: 'Terras esparsamente povoadas, com fazendas e aldeias. Os habitantes são camponeses, caçadores e outros tipos rústicos. Um domínio recém-criado inicia com corte Inexistente (0 LO, –2 em ações de domínio), popularidade Tolerado (0) e sem tesouro ou construções.'
     },
     {
-      name: 'Base — Esconderijo',
-      tipo: 'Esconderijo',
-      seguranca: 0,
-      img: ICONS.manto,
-      token: '2mtt/dwarfrogue.png',
-      beneficio: 'Os residentes recebem +1 em testes de resistência.',
-      descricao: 'A base está em um local oculto ou disfarçado, longe de olhos indiscretos e patrulhas inimigas.'
+      name: 'Domínio — Nível 2 (Baronato)',
+      tipo: 'Domínio (Nível 2)',
+      porte: 'bas',
+      rooms: 6,
+      page: 315,
+      img: 'systems/tormenta20/icons/itens/gerais/andrajos-de-aldeao.webp',
+      token: '2mtt/pebblegolem1.png',
+      tabelaDesc: 'Vilarejo',
+      populacao: '1.000 a 2.500 pessoas (faixa de níveis 1–2).',
+      impostos: 'Baixos: 1d3 LO | Médios: 1d3+1 LO | Altos: 2d4 LO',
+      governar: 'Evoluir para Nível 3: ação Governar, teste de Nobreza CD 26, custo 15 LO (máx. 1× por turno de domínio).',
+      detalhes: 'Terras esparsamente povoadas, com fazendas e aldeias. As notícias chegam através de mercadores ambulantes; até a feira da colheita ou a passagem de um nobre é um grande evento.'
     },
     {
-      name: 'Base — Fortificação',
-      tipo: 'Fortificação',
-      seguranca: 5,
-      img: ICONS.escudoPesado,
-      token: '2mtt/irongolem.png',
-      beneficio: 'Recebe +5 em segurança (já aplicado em seguranca.base) e seus residentes recebem +1 na Defesa.',
-      descricao: 'A base é uma estrutura fortificada, como uma torre ou um forte, ou está localizada em um ponto de difícil acesso.'
+      name: 'Domínio — Nível 3 (Condado)',
+      tipo: 'Domínio (Nível 3)',
+      porte: 'for',
+      rooms: 9,
+      page: 315,
+      img: 'systems/tormenta20/icons/itens/gerais/tabardo.webp',
+      token: '2mtt/mediumcrownsguard1.png',
+      tabelaDesc: 'Vila pequena ou feudo',
+      populacao: '5.000 a 25.000 pessoas (faixa de níveis 3–5).',
+      impostos: 'Baixos: 1d4 LO | Médios: 2d4 LO | Altos: 2d6 LO',
+      governar: 'Evoluir para Nível 4: ação Governar, teste de Nobreza CD 28, custo 20 LO (máx. 1× por turno de domínio).',
+      detalhes: 'Terras povoadas, com mercados e oficinas. As notícias chegam mais rápido através de arautos, bardos e viajantes. Nobres visitam com frequência e provavelmente há pelo menos um grupo de aventureiros residente.'
     },
     {
-      name: 'Base — Móvel',
-      tipo: 'Móvel',
-      seguranca: 0,
-      img: GE('carroca.webp', ICONS.svgChair),
-      token: '2mtt/femalepiratecaptain.png',
-      movement: { walk: 12, swim: 12 },
-      beneficio: 'É um veículo terrestre (deslocamento 12m) ou aquático (deslocamento de natação 12m). Se for aquático, não pode submergir (a menos que tenha o cômodo Domo Protetor). Por estarem acostumados à estrada, os residentes recebem +1,5m em seu deslocamento.',
-      descricao: 'A base é um veículo como carroça reforçada, barco, veleiro ou galeão capaz de acompanhar o grupo em viagem.'
+      name: 'Domínio — Nível 4 (Viscondado)',
+      tipo: 'Domínio (Nível 4)',
+      porte: 'gra',
+      rooms: 12,
+      page: 315,
+      img: 'systems/tormenta20/icons/itens/gerais/anel-sinete.webp',
+      token: '2mtt/humannoble2.png',
+      tabelaDesc: 'Vila grande ou baronato',
+      populacao: '5.000 a 25.000 pessoas (faixa de níveis 3–5).',
+      impostos: 'Baixos: 1d6 LO | Médios: 2d4+1 LO | Altos: 2d6+2 LO',
+      governar: 'Evoluir para Nível 5: ação Governar, teste de Nobreza CD 30, custo 25 LO (máx. 1× por turno de domínio).',
+      detalhes: 'Terras povoadas, com mercados e oficinas em franca atividade. Na Tabela 4-12 (Impostos), o nível 4 corresponde à faixa de vila grande ou baronato.'
     },
     {
-      name: 'Base — Residência',
-      tipo: 'Residência',
-      seguranca: 0,
-      img: ICONS.svgChair,
+      name: 'Domínio — Nível 5 (Marquesado)',
+      tipo: 'Domínio (Nível 5)',
+      porte: 'sup',
+      rooms: 15,
+      page: 315,
+      img: 'systems/tormenta20/icons/itens/itens-magicos/espada-baronial.webp',
+      token: '2mtt/nobleknight1.png',
+      tabelaDesc: 'Cidade pequena ou condado',
+      populacao: '5.000 a 25.000 pessoas (faixa de níveis 3–5).',
+      impostos: 'Baixos: 1d8 LO | Médios: 2d6 LO | Altos: 2d8+2 LO',
+      governar: 'Evoluir para Nível 6: ação Governar, teste de Nobreza CD 32, custo 30 LO (máx. 1× por turno de domínio).',
+      detalhes: 'Terras povoadas, com mercados, oficinas, visitas constantes de nobres e aventureiros residentes. Na Tabela 4-12 (Impostos), o nível 5 corresponde à faixa de cidade pequena ou condado.'
+    },
+    {
+      name: 'Domínio — Nível 6 (Ducado)',
+      tipo: 'Domínio (Nível 6)',
+      porte: 'sup',
+      rooms: 18,
+      page: 315,
+      img: 'systems/tormenta20/icons/itens/itens-magicos/couraca-do-comando.webp',
       token: '2mtt/humannoble1.png',
-      beneficio: 'Cada residente recebe +3 PV e, uma vez por aventura, pode receber os benefícios de um prato especial descrito em Tormenta20 (p. 162).',
-      descricao: 'A base é um local confortável e aconchegante, onde os aventureiros podem descansar e relaxar entre expedições.'
+      tabelaDesc: 'Cidade grande ou ducado',
+      populacao: '50.000 a 100.000 pessoas (faixa de níveis 6–7).',
+      impostos: 'Baixos: 1d10 LO | Médios: 2d6+1 LO | Altos: 2d10+2 LO',
+      governar: 'Evoluir para Nível 7: ação Governar, teste de Nobreza CD 34, custo 35 LO (máx. 1× por turno de domínio).',
+      detalhes: 'Terras densamente povoadas, com guildas e indústrias prósperas, alquimistas, escribas, nobres e heróis famosos. Notícias chegam por emissários reais ou magos com bolas de cristal.'
+    },
+    {
+      name: 'Domínio — Nível 7 (Reino / Arquiducado)',
+      tipo: 'Domínio (Nível 7)',
+      porte: 'sup',
+      rooms: 21,
+      page: 315,
+      img: 'systems/tormenta20/icons/itens/itens-magicos/tiara.webp',
+      token: '2mtt/humannoble3.png',
+      tabelaDesc: 'Metrópole ou reino pequeno',
+      populacao: '50.000 a 100.000 pessoas (faixa de níveis 6–7).',
+      impostos: 'Baixos: 1d12 LO | Médios: 2d8+1 LO | Altos: 2d12+2 LO',
+      governar: 'Nível máximo padrão da escala de domínios (1 a 7).',
+      detalhes: 'Terras densamente povoadas, com guildas e indústrias prósperas e máxima concentração populacional. Na Tabela 4-12 (Impostos), o nível 7 corresponde à metrópole ou reino pequeno.'
     }
   ];
 
-  const tipoEntries = tipos.map((t) => makeBaseEntry({
-    name: t.name,
-    tipo: t.tipo,
-    porte: 'min',
-    rooms: 0,
-    seguranca: t.seguranca,
+  const normalEntries = dominios.map((d) => makeBaseEntry({
+    name: d.name,
+    tipo: d.tipo,
+    porte: d.porte,
+    rooms: d.rooms,
+    seguranca: 0,
     segurancaBonus: 0,
-    img: t.img,
-    token: t.token,
-    movement: t.movement || null,
-    folderPath: ['Bases', 'Tipos'],
-    page: 245,
-    biography: `<div style="font-family: Arial, sans-serif; line-height: 1.6;"><p><strong>Modelo de Base — Tipo: ${t.tipo}</strong> (inicia no porte <em>Mínima</em>, 0 cômodos, custo T$ 1.000, manutenção T$ 100).</p><p>${t.descricao}</p><p><strong>Benefício de Estrutura:</strong> ${t.beneficio}</p><p>Benefícios de tipo, cômodos e mobílias acumulam-se entre si, mas não com benefícios de outras estruturas (dádivas, domínios e negócios).</p></div>`
+    img: d.img,
+    token: d.token,
+    folderPath: ['Domínios', 'Modelos'],
+    page: d.page,
+    biography: `<div style="font-family: Arial, sans-serif; line-height: 1.6;"><p><strong>Modelo de ${d.name}</strong> — Tabela 4-12: <em>${d.tabelaDesc}</em> (<em>Heróis de Arton</em>, pp. 314–316 e 324).</p><p>${d.detalhes}</p><ul><li><strong>População:</strong> ${d.populacao}</li><li><strong>Máximo de construções (3 × nível):</strong> ${d.rooms}.</li><li><strong>Impostos por turno (Tabela 4-12):</strong> ${d.impostos}.</li><li><strong>Evolução:</strong> ${d.governar}</li><li><strong>Fortificações:</strong> soma do valor de Fortificação das construções defensivas (bônus nos testes de Guerra para defender o domínio).</li><li><strong>Corte:</strong> Inexistente (0 LO, –2), Pobre (1 LO, 0), Comum (3 LO, 1 conselheiro) ou Rica (5 LO, 3 conselheiros e +1 ação de domínio/turno).</li><li><strong>Popularidade:</strong> Adorado (+2), Popular (+1), Tolerado (0), Impopular (–2) ou Odiado (–5; abaixo disso ocorre revolta).</li></ul><p><em>Nota:</em> Um domínio geralmente possui de 30 a 100 km de largura. Cada lingote de ouro (LO) equivale a T$ 1.000 e cada turno concede 2 ações de domínio.</p></div>`
   }));
 
-  return [...porteEntries, ...tipoEntries];
+  const mistico = makeBaseEntry({
+    name: 'Domínio Místico',
+    tipo: 'Domínio Místico',
+    porte: 'bas',
+    rooms: 9,
+    seguranca: 0,
+    segurancaBonus: 0,
+    img: 'systems/tormenta20/icons/magias/semiplano.webp',
+    token: '2mtt/crystalgolem1.png',
+    folderPath: ['Domínios', 'Modelos'],
+    page: 325,
+    biography: `<div style="font-family: Arial, sans-serif; line-height: 1.6;"><p><strong>Modelo de Domínio Místico</strong> (<em>Heróis de Arton</em>, p. 325 / PDF p. 327).</p><p>Torres de magos, templos de clérigos e centros de energias arcanas ou divinas — uma torre de cristal, mansão de ossos ou palácio de folhas. Ao criar um domínio, se possuir níveis em uma classe com a habilidade <em>Magias</em>, pode torná-lo um domínio místico. Este modelo vem pré-configurado com capacidade de <strong>9 construções</strong> (referente ao nível 3; ajuste conforme o nível atual).</p><ul><li><strong>Menos Dinheiro:</strong> não gera impostos; rende <strong>1 LO por nível por turno</strong> (poções, gemas expelidas pela terra ou fonte aprovada pelo mestre).</li><li><strong>Sem Popularidade:</strong> não possui população significativa nem a característica <em>Popularidade</em>.</li><li><strong>Construções Restritas:</strong> só pode ter construções que exijam testes de <strong>Misticismo</strong> ou <strong>Religião</strong> para serem construídas (máximo 3 × nível).</li><li><strong>Poderes Mágicos:</strong> o regente recebe <strong>PM extras = nível²</strong> (Nív. 1: +1 PM | Nív. 2: +4 PM | Nív. 3: +9 PM | Nív. 4: +16 PM | Nív. 5: +25 PM | Nív. 6: +36 PM | Nív. 7: +49 PM | Nív. 8: +64 PM), recebidos mesmo fora do domínio!</li><li><strong>Potencial Mágico:</strong> nível máximo determinado pelo terreno (Tabela 4-9, p. 315: Planície 4, Colinas 5, Deserto/Floresta 6, Montanha/Pântano 7, Subterrâneo 8; +1 para elemento místico).</li><li><strong>Misturando Domínios:</strong> pode coexistir com um domínio normal na mesma terra (gerenciados separadamente, dividindo as 2 ações por turno se tiverem o mesmo regente). Nesse caso, o nível máximo do domínio místico é <strong>Potencial Mágico − nível do domínio normal</strong> (domínios de raças muito ligadas à magia — elfos, eiradaan, qareen, sílfides — não reduzem o potencial mágico).</li></ul></div>`
+  });
+
+  return [...normalEntries, mistico];
 }
 
 function buildActors() {
   return [
     ...buildMelhorAmigoActors(),
-    ...buildBasesTemplates()
+    ...buildBasesTemplates(),
+    ...buildDominiosTemplates()
   ];
 }
 

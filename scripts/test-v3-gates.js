@@ -332,13 +332,13 @@ test('Pastas !folders! determinísticas de PUB-LIVRO-BASICO separam Condições/
   assert.ok(pages.every((pg) => !/<h3[^>]*>\s*Refer[eê]ncia\s*[—–-]\s*p\.\s*\d+\s*<\/h3>/i.test(pg.text?.content || '')), 'Nenhuma página pode conter dump bruto do PDF');
 });
 
-test('Gate D9 bloqueia chaves obsoletas de ActiveEffect no tormenta20 1.5.015', () => {
+test('Gate D9 bloqueia chaves obsoletas e atributos .value em ActiveEffect no tormenta20 1.5.015', () => {
   const { checkV3EffectKeys } = require('./validate-spec-conformance');
   const id = detId('T:eff:d9');
   const okDocs = [
     {
       key: `!items.effects!${id}.${id}`,
-      doc: { changes: [{ key: 'system.pericias.vont.condi', mode: 3, value: '-2' }, { key: 'system.modificadores.atributos.sab', mode: 2, value: '-2' }] }
+      doc: { changes: [{ key: 'system.pericias.vont.condi', mode: 3, value: '-2' }, { key: 'system.modificadores.atributos.sab', mode: 2, value: '-2' }, { key: 'system.atributos.for.bonus', mode: 2, value: '1' }] }
     }
   ];
   assert.equal(checkV3EffectKeys('TEST', 'ok', okDocs).bad, 0);
@@ -346,10 +346,10 @@ test('Gate D9 bloqueia chaves obsoletas de ActiveEffect no tormenta20 1.5.015', 
   const badDocs = [
     {
       key: `!items.effects!${id}.${id}`,
-      doc: { changes: [{ key: 'system.modificadores.pericias.atr.sab', mode: 2, value: '-2' }, { key: 'system.modificadores.atributos.mentais', mode: 2, value: '-2' }] }
+      doc: { changes: [{ key: 'system.modificadores.pericias.atr.sab', mode: 2, value: '-2' }, { key: 'system.modificadores.atributos.mentais', mode: 2, value: '-2' }, { key: 'system.atributos.for.value', mode: 2, value: '2' }] }
     }
   ];
-  assert.equal(checkV3EffectKeys('TEST', 'bad', badDocs).bad, 2);
+  assert.equal(checkV3EffectKeys('TEST', 'bad', badDocs).bad, 3);
 });
 
 test('Gate D10 valida atributos e grants UUID de Item:race', () => {
@@ -499,14 +499,14 @@ test('Integridade estrutural de PUB-HEROIS-DE-ARTON (13 packs, bases, encantos, 
   const amDocs = await readDocs('pub-herois-art-ameacas');
   const actors = amDocs.filter(([k]) => k.startsWith('!actors!')).map(([, d]) => d);
   assert.equal(actors.filter((a) => a.type === 'npc').length, 5);
-  assert.equal(actors.filter((a) => a.type === 'bases').length, 12);
+  assert.equal(actors.filter((a) => a.type === 'bases').length, 15);
 
   const raceDocs = (await readDocs('pub-herois-art-racas')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
   assert.equal(raceDocs.length, 5);
   assert.equal(raceDocs.reduce((s, r) => s + (r.system?.grants?.[0]?.choices?.length || 0), 0), 39);
 
   const baseItems = (await readDocs('pub-herois-art-bases')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
-  assert.equal(baseItems.filter((i) => i.type === 'comodo').length, 41);
+  assert.equal(baseItems.filter((i) => i.type === 'comodo').length, 152);
   assert.equal(baseItems.filter((i) => i.type === 'mobilia').length, 25);
 
   const equipItems = (await readDocs('pub-herois-art-equipamentos')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
@@ -516,6 +516,9 @@ test('Integridade estrutural de PUB-HEROIS-DE-ARTON (13 packs, bases, encantos, 
   assert.equal(podItems.filter((p) => p.name.startsWith('Origem: ')).length, 30);
   assert.equal(podItems.filter((p) => p.system?.subtipo === 'origem').length, 30);
   assert.equal(podItems.filter((p) => p.name.startsWith('Distinção: ')).length, 36);
+  assert.equal(podItems.filter((p) => p.name.startsWith('Marca da Distinção: ')).length, 36);
+  assert.equal(podItems.filter((p) => p.name.startsWith('Faixa Etária: ')).length, 7);
+  assert.equal(podItems.filter((p) => p.name.startsWith('Idade: ')).length, 9);
   assert.equal(podItems.filter((p) => p.name.startsWith('Complicação de Idade: ')).length, 19);
   assert.ok(podItems.some((p) => p.name === 'Ás da Cozinha') && podItems.some((p) => p.name === 'Bom de Garfo'));
   assert.ok(podItems.some((p) => p.name === 'Valentia Inata'));

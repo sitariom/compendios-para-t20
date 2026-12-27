@@ -144,6 +144,19 @@ function normalizeAndTagPower(entry) {
     sys.subtipo = 'geral';
     addTag('Distinção');
     entry.folderPath = ['Geral', 'Geral', 'Distinções'];
+  } else if (name.startsWith('Marca da Distinção: ')) {
+    sys.tipo = 'geral';
+    sys.subtipo = 'distincao';
+    addTag('Distinção');
+    addTag('Marca da Distinção');
+    entry.folderPath = ['Geral', 'Distinção', 'Marcas'];
+  } else if (name.startsWith('Faixa Etária: ') || name.startsWith('Idade: ')) {
+    sys.tipo = 'geral';
+    sys.subtipo = 'geral';
+    addTag('Idades Variadas');
+    if (!Array.isArray(entry.folderPath) || entry.folderPath.length === 0) {
+      entry.folderPath = ['Geral', 'Geral', 'Idades Variadas'];
+    }
   } else if (sys.tipo === 'distincao' || sys.subtipo === 'distincao') {
     sys.tipo = 'geral';
     sys.subtipo = 'distincao';
@@ -286,6 +299,17 @@ function linkRacesAndOrigins(items) {
       );
       delete entry.origemMeta;
     }
+
+    // Vincula cada "Distinção: <Nome>" à sua "Marca da Distinção: ..." independente
+    if (it.type === 'poder' && entry.distMeta?.marcaNome) {
+      const mName = entry.distMeta.marcaNome;
+      const mid = detId(`${MATERIAL_ID}:item:poder:${mName}`);
+      const uuidTag = `@UUID[Compendium.compendios-para-t20.${PACK_PREFIX}-poderes.Item.${mid}]{${mName}}`;
+      if (!it.system.description.value.includes('data-linked-marca')) {
+        it.system.description.value += `<p data-linked-marca="true"><strong>Marca da Distinção:</strong> ${uuidTag}</p>`;
+      }
+      delete entry.distMeta;
+    }
   }
   return items;
 }
@@ -331,9 +355,11 @@ async function main() {
     ...loadModule('./items-distincoes-2.js'),
     ...loadModule('./items-equipamentos.js'),
     ...loadModule('./items-bases.js'),
+    ...loadModule('./items-dominios.js'),
     ...loadModule('./items-magias.js'),
     ...loadModule('./items-encantos.js'),
     ...loadModule('./items-magicos.js'),
+    ...loadModule('./items-idades.js'),
     ...loadModule('./items-opcionais.js')
   ].map(normalizeAndTagPower);
 

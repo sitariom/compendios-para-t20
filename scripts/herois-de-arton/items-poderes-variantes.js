@@ -1176,4 +1176,5 @@ for (const [slug, label, list] of ALL_VARIANTS) {
   }
 }
 
-module.exports = PODERES_VARIANTES;
+const { enrichPowerEntries } = require('./power-enrichment');
+module.exports = enrichPowerEntries(PODERES_VARIANTES);
