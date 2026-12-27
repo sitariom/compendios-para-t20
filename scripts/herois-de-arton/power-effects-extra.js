@@ -344,7 +344,7 @@ const EXTRA_EFFECTS = {
       ['system.atributos.int.bonus', 1]
     ]),
     mk('Visconde: Soldado (+1 PV/nível)', img, 'Ative se escolheu o Caminho do Soldado (ajuste para o nível de vassalo).', o, [
-      ['system.attributes.pv.bonus', '@nivel']
+      ['system.attributes.pv.bonus.total', '@nivel']
     ])
   ],
   'Marquês': (img, o) => [
@@ -358,7 +358,7 @@ const EXTRA_EFFECTS = {
   ],
   'Charme': (img, o) => [
     mk('Charme (+Car em PM)', img, 'Você soma seu Carisma em seu total de PM.', o, [
-      ['system.attributes.pm.bonus', '@car']
+      ['system.attributes.pm.bonus.total', '@car']
     ], { disabled: false })
   ],
 
@@ -392,7 +392,7 @@ const EXTRA_EFFECTS = {
   ],
   'Espiritualista': (img, o) => [
     mk('Espiritualista (+1 PM nível ímpar)', img, 'Você recebe +1 PM a cada nível ímpar.', o, [
-      ['system.attributes.pm.bonus', 'ceil(@nivel / 2)']
+      ['system.attributes.pm.bonus.total', 'ceil(@nivel / 2)']
     ], { disabled: false })
   ],
   'Fúria Elemental': (img, o) => [
@@ -441,7 +441,7 @@ const EXTRA_EFFECTS = {
   ],
   'Triunfo do Amor': (img, o) => [
     mk('Triunfo do Amor (+1 PM/nível)', img, 'Ative após conquistar romanticamente um NPC (até 2× por aventura).', o, [
-      ['system.attributes.pm.bonus', '@nivel']
+      ['system.attributes.pm.bonus.total', '@nivel']
     ])
   ],
   'Dançar nas Cordas': (img, o) => [
@@ -596,7 +596,7 @@ const EXTRA_EFFECTS = {
   ],
   'Xamã Místico': (img, o) => [
     mk('Xamã Místico (+1 PM/nível e +1 CD)', img, 'Você recebe +1 PM por nível de druida e +1 na CD de suas magias.', o, [
-      ['system.attributes.pm.bonus', '@nivel'],
+      ['system.attributes.pm.bonus.total', '@nivel'],
       ['system.attributes.cd', 1]
     ], { disabled: false })
   ],
@@ -768,7 +768,7 @@ const EXTRA_EFFECTS = {
   ],
   'Ciclo da Vida': (img, o) => [
     mk('Ciclo da Vida (+2 PM por cadáver)', img, 'Ação padrão (1×/cena): decompõe cadáver em alcance curto para receber +2 PM.', o, [
-      ['system.attributes.pm.bonus', 2]
+      ['system.attributes.pm.bonus.total', 2]
     ])
   ],
   'Herança Erudita': (img, o) => [

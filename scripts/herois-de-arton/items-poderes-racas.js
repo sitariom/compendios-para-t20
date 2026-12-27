@@ -211,7 +211,7 @@ function buildDuende() {
       description: '<p>Se você criar seu duende de forma aleatória (rolando 1d3 para natureza, 1d4 para tamanho, 2d6 para dons e 3d12 para presentes, re-rolando repetições), começa o jogo com <strong>+2 PM</strong> — um presente de Nimb por sua ousadia. Você ainda recebe as três limitações e precisa definir seu tabu junto com o mestre.</p>',
       effects: [
         fxOff('Sonhos Malucos (+2 PM)', ico, 'Ative se criou seu duende aleatoriamente com Sonhos Malucos.', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '2' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '2' }
         ])
       ]
     }),
@@ -486,7 +486,7 @@ function buildMeioElfo() {
       description: '<p>Você recebe visão na penumbra e +1 ponto de mana a cada nível ímpar (incluindo o 1º). Além disso, é considerado um elfo para efeitos relacionados a raça.</p>',
       effects: [
         fxOn('Sangue Élfico (+1 PM/nível ímpar)', ico, 'Concede +1 ponto de mana em cada nível ímpar, incluindo o 1º (ceil(@nivel / 2)).', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: 'ceil(@nivel / 2)' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: 'ceil(@nivel / 2)' }
         ])
       ]
     })
@@ -756,7 +756,7 @@ function buildNovosPoderesRaca() {
       requisitos: 'Anão ou Medusa.',
       effects: [
         fxOn('Coração de Pedra (+1 PV/nível)', RACE_ICO.anao, 'Concede +1 ponto de vida por nível (@nivel). Também concede imunidade a petrificação.', [
-          { key: 'system.attributes.pv.bonus', mode: 2, value: '@nivel' }
+          { key: 'system.attributes.pv.bonus.total', mode: 2, value: '@nivel' }
         ])
       ]
     }),
@@ -937,7 +937,7 @@ function buildNovosPoderesRaca() {
           { key: 'system.pericias.mist.outros', mode: 2, value: '2' }
         ]),
         fxOn('Estirpe Arcana (+2 PM Iniciante; +2/patamar)', RACE_ICO.concedidoMagia, 'Concede +2 PM por patamar. Ajuste para 4 (veterano), 6 (campeão) ou 8 (lenda).', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '2' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '2' }
         ])
       ]
     }),
@@ -1296,7 +1296,7 @@ function buildNovosPoderesRaca() {
       requisitos: 'Dahllan, Duende, Sátiro ou Sílfide.',
       effects: [
         fxOn('Vitalidade das Fadas (+Car PV iniciais, +1 PV/nível a partir do 2º, +Car Fort)', RACE_ICO.concedidoVida, 'Soma Carisma aos PV iniciais e à Fortitude, mais +1 PV por nível a partir do 2º (@car + @nivel - 1).', [
-          { key: 'system.attributes.pv.bonus', mode: 2, value: '@car + @nivel - 1' },
+          { key: 'system.attributes.pv.bonus.total', mode: 2, value: '@car + @nivel - 1' },
           { key: 'system.pericias.fort.outros', mode: 2, value: '@car' }
         ])
       ]

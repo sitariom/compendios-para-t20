@@ -969,7 +969,7 @@ function buildOrigens() {
       oFx(
         'Coração Heroico (+3 PM por patamar)',
         'Ative se escolher o poder único Coração Heroico (+3 PM no 1º nível e +3 PM adicionais no 5º, 11º e 17º níveis).',
-        [{ key: 'system.attributes.pm.bonus', mode: 2, value: '3 + 3 * floor((@nivel + 1) / 6)' }]
+        [{ key: 'system.attributes.pm.bonus.total', mode: 2, value: '3 + 3 * floor((@nivel + 1) / 6)' }]
       )
     ),
     O(

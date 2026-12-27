@@ -671,7 +671,7 @@ function buildOpcionais() {
     complicacaoIdade('Abatido', {
       page: 290,
       description: 'Seu vigor se foi. Você recebe –2 PV por nível.',
-      changes: [addCh('system.attributes.pv.bonus', '-2 * @nivel')],
+      changes: [addCh('system.attributes.pv.bonus.total', '-2 * @nivel')],
       effDesc: '–2 PV por nível.'
     }),
     complicacaoIdade('Catarata', {
@@ -724,7 +724,7 @@ function buildOpcionais() {
     complicacaoIdade('Melancólico', {
       page: 290,
       description: 'Você já não tem mais tanta motivação para realizar grandes façanhas. Você perde 1 PM por nível.',
-      changes: [addCh('system.attributes.pm.bonus', '-@nivel')],
+      changes: [addCh('system.attributes.pm.bonus.total', '-@nivel')],
       effDesc: '–1 PM por nível.'
     }),
     complicacaoIdade('Memórias Tristes', {
@@ -854,7 +854,7 @@ function buildOpcionais() {
       page: 294,
       description: 'O papel do advogado é simples: ajudar o grupo com regras. O jogador deve conhecer bem o sistema e saber onde encontrar a maior parte das informações, auxiliando novatos, achando regras no livro quando o mestre pede e opinando (quando solicitado) sobre otimização de fichas.',
       beneficio: 'Se for o advogado, você recebe +1 ponto de mana.',
-      changes: [addCh('system.attributes.pm.bonus', 1)]
+      changes: [addCh('system.attributes.pm.bonus.total', 1)]
     }),
     papel('Arquivista', {
       page: 294,
@@ -1353,7 +1353,7 @@ function buildOpcionais() {
           img: 'systems/tormenta20/icons/itens/gerais/refeicao-comum.webp',
           disabled: false,
           description: 'Base +3 PV (patamar iniciante; ajuste manualmente para +6 veterano, +9 campeão, +12 lendário).',
-          changes: [addCh('system.attributes.pv.bonus', 3)]
+          changes: [addCh('system.attributes.pv.bonus.total', 3)]
         })
       ]
     })

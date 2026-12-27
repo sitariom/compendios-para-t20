@@ -248,7 +248,7 @@ function buildEntries() {
         'Adega (+3 PM)',
         'systems/tormenta20/icons/itens/gerais/bebida-comum.webp',
         'Usufruir de uma adega fornece +3 pontos de mana ao regente.',
-        [addCh('system.attributes.pm.bonus', 3)]
+        [addCh('system.attributes.pm.bonus.total', 3)]
       )
     }),
     construcao('Aqueduto', {
@@ -622,7 +622,7 @@ function buildEntries() {
         'Quarto Luxuoso (+5 PV)',
         'systems/tormenta20/icons/itens/gerais/saco-de-dormir.webp',
         'Por estar sempre descansado e bem-disposto, você recebe +5 pontos de vida.',
-        [addCh('system.attributes.pv.bonus', 5)]
+        [addCh('system.attributes.pv.bonus.total', 5)]
       )
     }),
     construcao('Torre de Vigia', {
@@ -879,7 +879,7 @@ function buildEntries() {
         'Mosteiro (+3 PM — conjuradores divinos)',
         'systems/tormenta20/icons/itens/gerais/manto-cerimonial.webp',
         'Ative se o regente for conjurador divino (+3 PM).',
-        [addCh('system.attributes.pm.bonus', 3)],
+        [addCh('system.attributes.pm.bonus.total', 3)],
         { disabled: true }
       )
     }),
@@ -967,7 +967,7 @@ function buildEntries() {
         'Sala de Meditação (+3 PM — conjuradores arcanos)',
         'systems/tormenta20/icons/magias/mente-divina.webp',
         'Ative se o regente for conjurador arcano (+3 PM).',
-        [addCh('system.attributes.pm.bonus', 3)],
+        [addCh('system.attributes.pm.bonus.total', 3)],
         { disabled: true }
       )
     }),

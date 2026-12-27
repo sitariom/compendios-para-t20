@@ -136,7 +136,7 @@ const FAIXAS = [
     effDesc: 'Sab –1 e Ímpeto Juvenil (+3 pontos de mana).',
     changes: [
       addCh('system.atributos.sab.bonus', -1),
-      addCh('system.attributes.pm.bonus', 3)
+      addCh('system.attributes.pm.bonus.total', 3)
     ]
   }),
   faixaEntry('Jovem (18–24 anos)', {
@@ -264,7 +264,7 @@ const TRACOS = [
     effName: 'Ímpeto Juvenil (+3 PM)',
     effDesc: '+3 pontos de mana.',
     changes: [
-      addCh('system.attributes.pm.bonus', 3)
+      addCh('system.attributes.pm.bonus.total', 3)
     ]
   }),
   tracoEntry('Adolescente', 'Origem em Construção', {

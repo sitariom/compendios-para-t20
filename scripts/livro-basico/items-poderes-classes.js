@@ -222,7 +222,7 @@ function buildArcanista() {
       description: 'Um de seus antepassados foi um majestoso dragão. Escolha um tipo de dano entre ácido, eletricidade, fogo ou frio. Você soma seu Carisma em seus pontos de vida iniciais e recebe redução de dano 5 ao tipo escolhido.',
       effects: [
         fxOn('Linhagem Dracônica — Básica (+Car PV iniciais, RD 5)', CLS_ICO.linhagemDrac, 'Soma Carisma nos PV iniciais. Ajuste o tipo de dano elemental da RD 5 conforme sua escolha (padrão: fogo).', [
-          { key: 'system.attributes.pv.bonus', mode: 2, value: '@car' },
+          { key: 'system.attributes.pv.bonus.total', mode: 2, value: '@car' },
           { key: 'system.tracos.resistencias.fogo.bonus', mode: 2, value: '5' }
         ])
       ]
@@ -240,7 +240,7 @@ function buildArcanista() {
       description: 'Você passa a somar o dobro do seu Carisma em seus pontos de vida iniciais e se torna imune a dano do tipo escolhido. Além disso, sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia do tipo escolhido, você recebe uma quantidade de PM temporários igual ao círculo da magia.',
       effects: [
         fxOn('Linhagem Dracônica — Superior (+Car PV adicional)', CLS_ICO.linhagemDrac, 'Passa a somar o dobro do Carisma nos PV iniciais (adiciona +1x Car sobre a Básica) e concede imunidade ao elemento escolhido.', [
-          { key: 'system.attributes.pv.bonus', mode: 2, value: '@car' }
+          { key: 'system.attributes.pv.bonus.total', mode: 2, value: '@car' }
         ])
       ]
     }),
@@ -411,7 +411,7 @@ function buildArcanista() {
       description: 'Você recebe +1 ponto de mana por nível de arcanista. Quando sobe de nível, os PM que recebe por este poder aumentam de acordo. Por exemplo, se escolher este poder no 4º nível, recebe 4 PM. Quando subir para o 5º nível, recebe +1 PM e assim por diante.',
       effects: [
         fxOn('Poder Mágico (+1 PM/nível)', def, 'Soma o nível de arcanista ao total de PM.', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '@niveis.arcanista' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '@niveis.arcanista' }
         ])
       ]
     }),
@@ -640,7 +640,7 @@ function buildBarbaro() {
       description: 'Você soma sua Sabedoria no seu total de pontos de mana. Escolha um animal totêmico. Você aprende e pode lançar uma magia definida pelo animal escolhido (atributo-chave Sabedoria) e pode lançá-la mesmo em fúria.',
       effects: [
         fxOn('Totem Espiritual (+Sab PM)', def, 'Soma sua Sabedoria ao total de PM.', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '@sab' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '@sab' }
         ])
       ]
     }),
@@ -968,7 +968,7 @@ function buildBucaneiro() {
       description: 'Bravata (desafio real com ND igual ou maior que seu nível; só uma de cada tipo ativa por vez; falhar ou desistir faz perder todos os PM até o próximo dia). Você jura fazer uma façanha específica, como roubar o tesouro de Sckhar ou ganhar um beijo do príncipe e da princesa até o fim do baile. Se cumprir a bravata, seus PM aumentam em +2 por nível de bucaneiro até o fim da aventura.',
       effects: [
         fxOff('Bravata Audaz (+2 PM/nível)', def, 'Ative após cumprir a Bravata Audaz até o fim da aventura.', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '2 * @niveis.bucaneiro' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '2 * @niveis.bucaneiro' }
         ])
       ]
     }),
@@ -1228,7 +1228,7 @@ function buildCacador() {
       description: 'Você soma sua Sabedoria em seu total de pontos de mana e aprende e pode lançar Caminhos da Natureza (atributo-chave Sabedoria).',
       effects: [
         fxOn('Elo com a Natureza (+Sab PM)', def, 'Soma Sabedoria ao total de PM.', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '@sab' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '@sab' }
         ])
       ]
     }),
@@ -2911,7 +2911,7 @@ function buildLutador() {
       description: 'Você soma sua Força no seu total de pontos de vida e em Fortitude. Você pode usar Força em vez de Carisma em testes de Diplomacia com pessoas que se atraiam por físicos bem definidos.',
       effects: [
         fxOn('Sarado (+For PV e Fortitude)', def, 'Soma Força ao total de PV e em Fortitude.', [
-          { key: 'system.attributes.pv.bonus', mode: 2, value: '@for' },
+          { key: 'system.attributes.pv.bonus.total', mode: 2, value: '@for' },
           { key: 'system.pericias.fort.outros', mode: 2, value: '@for' }
         ])
       ]
@@ -3185,7 +3185,7 @@ function buildPaladino() {
       description: 'Você soma seu Carisma no seu total de pontos de mana no 1º nível. Além disso, torna-se devoto de um deus disponível para paladinos (Azgher, Khalmyr, Lena, Lin-Wu, Marah, Tanna-Toh, Thyatis ou Valkaria), recebendo dois poderes concedidos em vez de um. Como alternativa, pode ser um paladino do bem: não recebe poderes concedidos, mas não precisa seguir nenhuma Obrigação & Restrição além do Código do Herói.',
       effects: [
         fxOn('Abençoado (+Car PM)', CLS_ICO.abencoado, 'Soma seu Carisma ao total de PM no 1º nível.', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '@car' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '@car' }
         ])
       ]
     }),

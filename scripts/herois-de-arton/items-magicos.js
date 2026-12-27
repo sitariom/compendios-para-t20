@@ -1061,7 +1061,7 @@ function buildItemsMagicos() {
       img: `${IM}bracelete-ouro.webp`,
       page: 264,
       description: '<p>Este bracelete de ouro adornado com um coração fornece +10 PV (somente após um dia de uso). Além disso, quando você é reduzido a 0 PV ou menos, pode gastar 2 PM para curar 2d8+2 PV por luz.</p>',
-      changes: [{ key: 'system.attributes.pv.bonus', value: '10' }],
+      changes: [{ key: 'system.attributes.pv.bonus.total', value: '10' }],
       effectDesc: '+10 PV (somente após um dia de uso).'
     }),
 
@@ -2030,7 +2030,7 @@ function buildItemsMagicos() {
         `${GE}luneta.webp`,
         '+10 PM (após um dia de uso) e +10 em Iniciativa, Intuição e Percepção.',
         [
-          { key: 'system.attributes.pm.bonus', value: '10' },
+          { key: 'system.attributes.pm.bonus.total', value: '10' },
           { key: 'system.pericias.inic.outros', value: '10' },
           { key: 'system.pericias.intu.outros', value: '10' },
           { key: 'system.pericias.perc.outros', value: '10' }
