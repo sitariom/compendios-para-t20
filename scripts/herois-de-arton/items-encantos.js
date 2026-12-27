@@ -112,7 +112,15 @@ function buildEncantosArmas() {
       page: 256,
       img: `${MG}dissipar-magia.webp`,
       description:
-        'A arma enfraquece a magia do adversário. Quando uma criatura é atingida, a CD para resistir às habilidades mágicas dela diminui em –2 por 1 rodada.'
+        'A arma enfraquece a magia do adversário. Quando uma criatura é atingida, a CD para resistir às habilidades mágicas dela diminui em –2 por 1 rodada.',
+      effects: [
+        eff(
+          'Anátema (–2 CD mágica no alvo)',
+          `${MG}dissipar-magia.webp`,
+          'Aplique na criatura atingida por 1 rodada (–2 na CD das habilidades mágicas dela).',
+          [{ key: 'system.attributes.cd', value: '-2' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Brumosa',
@@ -150,7 +158,15 @@ function buildEncantosArmas() {
       page: 256,
       img: `${MG}sopro-das-uivantes.webp`,
       description:
-        'A arma cria fortes correntes de ar ao redor do portador. Você recebe +2 em testes contra manobras. Além disso, uma vez por rodada, pode gastar 1 PM para criar uma rajada de vento em um cone de 9m que empurra todas as criaturas 3m na direção oposta (Fort CD For ou Des evita).'
+        'A arma cria fortes correntes de ar ao redor do portador. Você recebe +2 em testes contra manobras. Além disso, uma vez por rodada, pode gastar 1 PM para criar uma rajada de vento em um cone de 9m que empurra todas as criaturas 3m na direção oposta (Fort CD For ou Des evita).',
+      effects: [
+        eff(
+          'Encanto: Ciclônica (+2 vs. Manobras)',
+          `${MG}sopro-das-uivantes.webp`,
+          'Fornece +2 em testes contra manobras.',
+          [{ key: 'system.pericias.luta.outros', value: '2' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Crescente',
@@ -159,7 +175,15 @@ function buildEncantosArmas() {
       img: `${MG}alterar-tamanho.webp`,
       restricao: 'Apenas armas de combate corpo a corpo',
       description:
-        'Você pode gastar 2 PM para fazer a arma aumentar de tamanho até o fim de seu turno. O dano dela aumenta em um passo e o alcance aumenta em +1,5m. Este encanto só pode ser aplicado a armas de combate corpo a corpo.'
+        'Você pode gastar 2 PM para fazer a arma aumentar de tamanho até o fim de seu turno. O dano dela aumenta em um passo e o alcance aumenta em +1,5m. Este encanto só pode ser aplicado a armas de combate corpo a corpo.',
+      effects: [
+        eff(
+          'Crescente (+1 passo de dano e +1,5m alcance, 2 PM)',
+          `${MG}alterar-tamanho.webp`,
+          'Situacional (2 PM até o fim do turno): aumenta o dano da arma corpo a corpo em 1 passo e seu alcance em +1,5m.',
+          []
+        )
+      ]
     }),
     makeEncanto({
       name: 'Cristalina',
@@ -246,8 +270,14 @@ function buildEncantosArmas() {
         eff(
           'Encanto: Horrenda (+2 Intimidação)',
           `${IM}maca-do-terror.webp`,
-          'Fornece +2 em Intimidação (e reduz o custo de habilidades de medo em –1 PM).',
+          'Fornece +2 em Intimidação.',
           [{ key: 'system.pericias.inti.outros', value: '2' }]
+        ),
+        eff(
+          'Encanto: Horrenda (–1 PM em Habilidades de Medo)',
+          `${IM}maca-do-terror.webp`,
+          'O custo de suas habilidades de medo diminui em –1 PM.',
+          [{ key: 'system.modificadores.custoPM', value: '-1' }]
         )
       ]
     }),
@@ -266,7 +296,15 @@ function buildEncantosArmas() {
       img: `${MG}deflagracao-de-mana.webp`,
       prereq: 'formidável',
       description:
-        'A arma suga energia mágica do alvo. Quando você acerta um ataque com a arma em um inimigo, ele deve fazer um teste de Vontade (CD For ou Des). Se ele falhar, você recebe 1 PM temporário e ele perde 1d4 PM.'
+        'A arma suga energia mágica do alvo. Quando você acerta um ataque com a arma em um inimigo, ele deve fazer um teste de Vontade (CD For ou Des). Se ele falhar, você recebe 1 PM temporário e ele perde 1d4 PM.',
+      effects: [
+        eff(
+          'Encanto: Manáfaga (+1 PM temporário)',
+          `${MG}deflagracao-de-mana.webp`,
+          'Quando o alvo falha no teste de Vontade (CD For ou Des), você recebe 1 PM temporário.',
+          [{ key: 'system.attributes.pm.temp', value: '1' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Indignada',
@@ -331,6 +369,12 @@ function buildEncantosArmas() {
           `${MG}escuridao.webp`,
           'Fornece +2 em Furtividade enquanto empunhar a arma (cumulativo com outros bônus de itens).',
           [{ key: 'system.pericias.furt.outros', value: '2' }]
+        ),
+        eff(
+          'Encanto: Sombria (–1 PM em Escuridão)',
+          `${MG}escuridao.webp`,
+          'Se já puder lançar Escuridão, o custo dessa magia diminui em –1 PM.',
+          [{ key: 'system.modificadores.custoPM', value: '-1' }]
         )
       ]
     }),
@@ -404,7 +448,21 @@ function buildEncantosArmaduras() {
       page: 258,
       img: `${MG}controlar-plantas.webp`,
       description:
-        'Você recebe resistência a magia divina +5. Além disso, pode lançar a magia <em>Controlar Plantas</em> (CD Sab). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.'
+        'Você recebe resistência a magia divina +5. Além disso, pode lançar a magia <em>Controlar Plantas</em> (CD Sab). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.',
+      effects: [
+        eff(
+          'Encanto: Arbóreo (+5 Resistência vs. Magia Divina)',
+          `${MG}controlar-plantas.webp`,
+          'Fornece resistência a magia divina +5 (ative contra magias divinas).',
+          [{ key: 'system.modificadores.pericias.resistencia', value: '5' }]
+        ),
+        eff(
+          'Encanto: Arbóreo (–1 PM em Controlar Plantas)',
+          `${MG}controlar-plantas.webp`,
+          'Se já conhecer Controlar Plantas, reduz o custo em –1 PM.',
+          [{ key: 'system.modificadores.custoPM', value: '-1' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Astuto',
@@ -431,7 +489,15 @@ function buildEncantosArmaduras() {
       page: 258,
       img: `${MG}controlar-gravidade.webp`,
       description:
-        'A armadura gera uma aura de peso e lentidão. Isso reduz o deslocamento de inimigos em alcance curto em –3m. Uma vez por rodada, você pode gastar uma ação de movimento e 2 PM para deixar todos os inimigos em alcance curto abalados e lentos por 1d4 rodadas (CD For ou Des evita).'
+        'A armadura gera uma aura de peso e lentidão. Isso reduz o deslocamento de inimigos em alcance curto em –3m. Uma vez por rodada, você pode gastar uma ação de movimento e 2 PM para deixar todos os inimigos em alcance curto abalados e lentos por 1d4 rodadas (CD For ou Des evita).',
+      effects: [
+        eff(
+          'Densa (–3m deslocamento em inimigos)',
+          `${MG}controlar-gravidade.webp`,
+          'Aplique em inimigos em alcance curto (reduz deslocamento em –3m).',
+          [{ key: 'system.attributes.movement.walk.bonus', value: '-3' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Égide',
@@ -455,7 +521,15 @@ function buildEncantosArmaduras() {
       page: 258,
       img: `${MG}viagem-arborea.webp`,
       description:
-        'A armadura estende filamentos nododos que o mantêm firme no chão. Você recebe +5 em testes para resistir às manobras derrubar e empurrar. Quando faz um teste de resistência contra outro tipo de efeito de movimento, você pode gastar 2 PM para receber +5 no teste.'
+        'A armadura estende filamentos nododos que o mantêm firme no chão. Você recebe +5 em testes para resistir às manobras derrubar e empurrar. Quando faz um teste de resistência contra outro tipo de efeito de movimento, você pode gastar 2 PM para receber +5 no teste.',
+      effects: [
+        eff(
+          'Encanto: Enraizada (+5 vs. Derrubar/Empurrar e Movimento)',
+          `${MG}viagem-arborea.webp`,
+          'Fornece +5 para resistir a derrubar/empurrar (ou contra efeitos de movimento ao gastar 2 PM).',
+          [{ key: 'system.modificadores.pericias.resistencia', value: '5' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Esmérico',
@@ -468,8 +542,14 @@ function buildEncantosArmaduras() {
         eff(
           'Encanto: Esmérico (Redução de Ácido 10)',
           `${GE}gemas-preciosas.webp`,
-          'Fornece redução de ácido 10 (e resistência a veneno +5).',
+          'Fornece redução de ácido 10.',
           [{ key: 'system.tracos.resistencias.acido.bonus', value: '10' }]
+        ),
+        eff(
+          'Encanto: Esmérico (+5 Resistência vs. Veneno)',
+          `${GE}gemas-preciosas.webp`,
+          'Fornece resistência a veneno +5 (ative contra venenos).',
+          [{ key: 'system.modificadores.pericias.resistencia', value: '5' }]
         )
       ]
     }),
@@ -520,7 +600,15 @@ function buildEncantosArmaduras() {
       page: 259,
       img: `${MG}luz.webp`,
       description:
-        'Você pode lançar <em>Luz</em> e usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um clérigo de seu nível (CD Car). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM. Além disso, quando você lança essa magia, além de seus efeitos normais, criaturas com sensibilidade a luz devem passar em um teste de Vontade ou ficam cegas por 1 rodada (apenas uma vez por cena).'
+        'Você pode lançar <em>Luz</em> e usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um clérigo de seu nível (CD Car). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM. Além disso, quando você lança essa magia, além de seus efeitos normais, criaturas com sensibilidade a luz devem passar em um teste de Vontade ou ficam cegas por 1 rodada (apenas uma vez por cena).',
+      effects: [
+        eff(
+          'Encanto: Luminescente (–1 PM em Luz)',
+          `${MG}luz.webp`,
+          'Se já conhecer a magia Luz, seu custo diminui em –1 PM.',
+          [{ key: 'system.modificadores.custoPM', value: '-1' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Prístino',
@@ -528,7 +616,15 @@ function buildEncantosArmaduras() {
       page: 259,
       img: `${MG}purificacao.webp`,
       description:
-        'Você recebe resistência a necromancia e veneno +5. Além disso, pode gastar 2 PM para remover uma condição entre doente, enjoado ou envenenado de uma criatura adjacente.'
+        'Você recebe resistência a necromancia e veneno +5. Além disso, pode gastar 2 PM para remover uma condição entre doente, enjoado ou envenenado de uma criatura adjacente.',
+      effects: [
+        eff(
+          'Encanto: Prístino (+5 vs. Necromancia e Veneno)',
+          `${MG}purificacao.webp`,
+          'Fornece resistência a necromancia e veneno +5 (ative contra esses efeitos).',
+          [{ key: 'system.modificadores.pericias.resistencia', value: '5' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Purificador',
@@ -536,7 +632,15 @@ function buildEncantosArmaduras() {
       page: 259,
       img: `${MG}sopro-da-salvacao.webp`,
       description:
-        'Você recebe resistência a medo e mental +5 e pode gastar 2 PM para permitir que um aliado em alcance curto repita um teste de resistência contra um desses efeitos que o esteja afetando. Se ele passar, cancela o efeito. Você só pode usar essa habilidade uma vez por efeito.'
+        'Você recebe resistência a medo e mental +5 e pode gastar 2 PM para permitir que um aliado em alcance curto repita um teste de resistência contra um desses efeitos que o esteja afetando. Se ele passar, cancela o efeito. Você só pode usar essa habilidade uma vez por efeito.',
+      effects: [
+        eff(
+          'Encanto: Purificador (+5 vs. Medo e Mental)',
+          `${MG}sopro-da-salvacao.webp`,
+          'Fornece resistência a medo e efeitos mentais +5 (ative contra esses efeitos).',
+          [{ key: 'system.modificadores.pericias.resistencia', value: '5' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Reanimador',
@@ -544,7 +648,15 @@ function buildEncantosArmaduras() {
       page: 259,
       img: `${MG}curar-ferimentos.webp`,
       description:
-        'O item possui um brilho pulsante que emana calor reconfortante. Você pode lançar <em>Curar Ferimentos</em> (CD Sab). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.'
+        'O item possui um brilho pulsante que emana calor reconfortante. Você pode lançar <em>Curar Ferimentos</em> (CD Sab). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.',
+      effects: [
+        eff(
+          'Encanto: Reanimador (–1 PM em Curar Ferimentos)',
+          `${MG}curar-ferimentos.webp`,
+          'Se já conhecer Curar Ferimentos, seu custo diminui em –1 PM.',
+          [{ key: 'system.modificadores.custoPM', value: '-1' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Replicante',
@@ -560,7 +672,15 @@ function buildEncantosArmaduras() {
       page: 259,
       img: `${MG}pele-de-pedra.webp`,
       description:
-        'Você recebe resistência a atordoamento, paralisia e petrificação +5. Além disso, pode gastar 1 PM para repetir um teste de resistência contra uma dessas condições que o esteja afetando. Se você passar, cancela o efeito. Você só pode usar essa habilidade uma vez por efeito.'
+        'Você recebe resistência a atordoamento, paralisia e petrificação +5. Além disso, pode gastar 1 PM para repetir um teste de resistência contra uma dessas condições que o esteja afetando. Se você passar, cancela o efeito. Você só pode usar essa habilidade uma vez por efeito.',
+      effects: [
+        eff(
+          'Encanto: Resiliente (+5 vs. Atordoamento, Paralisia e Petrificação)',
+          `${MG}pele-de-pedra.webp`,
+          'Fornece resistência +5 contra atordoamento, paralisia e petrificação (ative contra esses efeitos).',
+          [{ key: 'system.modificadores.pericias.resistencia', value: '5' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Vórtice',
@@ -582,7 +702,15 @@ function buildEncantosEsotericos() {
       page: 260,
       img: `${MG}silencio.webp`,
       description:
-        'O esotérico ergue uma barreira permeável ao redor do alvo da magia, diminuindo as capacidades dele. Se uma criatura falhar num teste de resistência contra uma magia sua, a CD das habilidades dela diminui em –2 por uma rodada.'
+        'O esotérico ergue uma barreira permeável ao redor do alvo da magia, diminuindo as capacidades dele. Se uma criatura falhar num teste de resistência contra uma magia sua, a CD das habilidades dela diminui em –2 por uma rodada.',
+      effects: [
+        eff(
+          'Abafador (–2 CD de habilidades no alvo)',
+          `${MG}silencio.webp`,
+          'Aplique por 1 rodada na criatura que falhou na resistência (–2 na CD das habilidades dela).',
+          [{ key: 'system.attributes.cd', value: '-2' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Bélico',
@@ -598,7 +726,15 @@ function buildEncantosEsotericos() {
       page: 260,
       img: `${MG}bencao.webp`,
       description:
-        'O esotérico emana uma sensação de conforto e união. Quando você lança uma magia em um aliado e gasta pelo menos 1 PM, recebe 1 PM temporário para gastar em aprimoramentos na próxima magia que lançar nessa cena. Esse PM não conta no limite de gasto de pontos de mana.'
+        'O esotérico emana uma sensação de conforto e união. Quando você lança uma magia em um aliado e gasta pelo menos 1 PM, recebe 1 PM temporário para gastar em aprimoramentos na próxima magia que lançar nessa cena. Esse PM não conta no limite de gasto de pontos de mana.',
+      effects: [
+        eff(
+          'Encanto: Caridoso (+1 PM temporário)',
+          `${MG}bencao.webp`,
+          'Ao lançar magia em um aliado gastando ao menos 1 PM, recebe 1 PM temporário para aprimoramentos na próxima magia.',
+          [{ key: 'system.attributes.pm.temp', value: '1' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Chocante',
@@ -630,7 +766,15 @@ function buildEncantosEsotericos() {
       page: 260,
       img: `${MG}disfarce-ilusorio.webp`,
       description:
-        'O esotérico tem a aparência de um item mundano de tamanho equivalente — um cajado arcano pode parecer uma vassoura, enquanto uma varinha pode parecer um cachimbo. Ele permite que você use o poder <em>Magia Discreta</em> (Tormenta20, p. 131). Se você já o possui, em vez disso o custo para usá-lo diminui em –1 PM e você pode somar seu Carisma na CD do teste de Misticismo para perceber que você lançou uma magia.'
+        'O esotérico tem a aparência de um item mundano de tamanho equivalente — um cajado arcano pode parecer uma vassoura, enquanto uma varinha pode parecer um cachimbo. Ele permite que você use o poder <em>Magia Discreta</em> (Tormenta20, p. 131). Se você já o possui, em vez disso o custo para usá-lo diminui em –1 PM e você pode somar seu Carisma na CD do teste de Misticismo para perceber que você lançou uma magia.',
+      effects: [
+        eff(
+          'Encanto: Embusteiro (–1 PM em Magia Discreta)',
+          `${MG}disfarce-ilusorio.webp`,
+          'Se já possuir Magia Discreta, o custo para usá-la diminui em –1 PM.',
+          [{ key: 'system.modificadores.custoPM', value: '-1' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Emergencial',
@@ -714,7 +858,15 @@ function buildEncantosEsotericos() {
       page: 261,
       img: `${MG}bola-de-fogo.webp`,
       description:
-        'O esotérico é adornado com rubis e quente ao toque. Suas magias que causam dano de fogo causam um dado extra de dano do mesmo tipo e deixam o alvo em chamas (se já fizerem isso, o dano causado por essa condição aumenta em +1d6).'
+        'O esotérico é adornado com rubis e quente ao toque. Suas magias que causam dano de fogo causam um dado extra de dano do mesmo tipo e deixam o alvo em chamas (se já fizerem isso, o dano causado por essa condição aumenta em +1d6).',
+      effects: [
+        eff(
+          'Inflamável (+1d6 fogo em magias/chamas)',
+          `${MG}bola-de-fogo.webp`,
+          'Situacional: ative em magias de dano de fogo (+1 dado extra de dano de fogo e deixa em chamas, ou +1d6 na condição em chamas).',
+          [{ key: 'system.modificadores.dano.mag', value: '1d6' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Inquisidor',
@@ -803,7 +955,15 @@ function buildEncantosEsotericos() {
       page: 261,
       img: `${MG}campo-de-forca.webp`,
       description:
-        'Quando você evitar dano de um inimigo (na forma de RD) com o efeito de uma de suas magias, a CD da sua próxima magia de dano lançada até o fim do seu próximo turno aumenta em +1 para cada 10 pontos de dano evitado.'
+        'Quando você evitar dano de um inimigo (na forma de RD) com o efeito de uma de suas magias, a CD da sua próxima magia de dano lançada até o fim do seu próximo turno aumenta em +1 para cada 10 pontos de dano evitado.',
+      effects: [
+        eff(
+          'Encanto: Retaliador (+1 CD por 10 dano evitado)',
+          `${MG}campo-de-forca.webp`,
+          'Aumenta a CD da próxima magia de dano em +1 para cada 10 pontos de dano evitado por RD mágica (ajuste o valor se necessário).',
+          [{ key: 'system.attributes.cd', value: '1' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Sanguessuga',
@@ -811,7 +971,15 @@ function buildEncantosEsotericos() {
       page: 261,
       img: `${MG}roubar-alma.webp`,
       description:
-        'O esotérico possui entalhes de marfim pontiagudos, semelhantes a dentes caninos. Se você lançar uma magia e um ou mais inimigos falharem no teste de resistência contra ela, você recebe 10 PV temporários.'
+        'O esotérico possui entalhes de marfim pontiagudos, semelhantes a dentes caninos. Se você lançar uma magia e um ou mais inimigos falharem no teste de resistência contra ela, você recebe 10 PV temporários.',
+      effects: [
+        eff(
+          'Encanto: Sanguessuga (+10 PV temporários)',
+          `${MG}roubar-alma.webp`,
+          'Quando um ou mais inimigos falham na resistência contra uma magia sua, você recebe 10 PV temporários.',
+          [{ key: 'system.attributes.pv.temp', value: '10' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Traiçoeiro',
@@ -827,7 +995,15 @@ function buildEncantosEsotericos() {
       page: 261,
       img: `${IM}cajado-da-destruicao.webp`,
       description:
-        'O esotérico retira poder da morte de seus inimigos. Na primeira vez em cada cena que você reduz um inimigo a 0 PV ou menos com uma magia lançada com este esotérico, o dano causado por suas magias aumenta em +1 por dado até o fim da cena.'
+        'O esotérico retira poder da morte de seus inimigos. Na primeira vez em cada cena que você reduz um inimigo a 0 PV ou menos com uma magia lançada com este esotérico, o dano causado por suas magias aumenta em +1 por dado até o fim da cena.',
+      effects: [
+        eff(
+          'Verdugo (+1/dado dano mágico até fim da cena)',
+          `${IM}cajado-da-destruicao.webp`,
+          'Situacional: ative após reduzir um inimigo a 0 PV ou menos com magia (+1 por dado de dano mágico até o fim da cena).',
+          []
+        )
+      ]
     })
   ];
 }
@@ -851,7 +1027,15 @@ function buildEncantosAcessorios() {
       tipoItem: 'Ferramenta',
       img: `${GE}instrumentos-de-oficio.webp`,
       description:
-        'A ferramenta realiza movimentos por vontade própria, auxiliando-o. O bônus em uma perícia fornecido pela ferramenta aumenta em +2.'
+        'A ferramenta realiza movimentos por vontade própria, auxiliando-o. O bônus em uma perícia fornecido pela ferramenta aumenta em +2.',
+      effects: [
+        eff(
+          'Ajudante (+2 perícia da ferramenta)',
+          `${GE}instrumentos-de-oficio.webp`,
+          'Ative ao realizar testes com a perícia beneficiada pela ferramenta (+2 adicional).',
+          [{ key: 'system.modificadores.pericias.geral', value: '2' }]
+        )
+      ]
     }),
     makeEncanto({
       name: 'Autoritário',
@@ -865,8 +1049,14 @@ function buildEncantosAcessorios() {
         eff(
           'Encanto: Autoritário (+2 Intimidação)',
           `${IM}couraca-do-comando.webp`,
-          'Fornece +2 em Intimidação (cumulativo com outros bônus do item) e aumenta a CD de seus efeitos de medo em +2.',
+          'Fornece +2 em Intimidação (cumulativo com outros bônus do item).',
           [{ key: 'system.pericias.inti.outros', value: '2' }]
+        ),
+        eff(
+          'Encanto: Autoritário (+2 CD — efeitos de medo)',
+          `${IM}couraca-do-comando.webp`,
+          'Aumenta a CD de seus efeitos de medo em +2.',
+          [{ key: 'system.attributes.cd', value: '2' }]
         )
       ]
     }),
@@ -891,8 +1081,14 @@ function buildEncantosAcessorios() {
         eff(
           'Encanto: Imaculado (+2 Diplomacia)',
           `${GE}traje-da-corte.webp`,
-          'Fornece +2 em Diplomacia (cumulativo com outros bônus do item) e aumenta a CD de Aparência Inofensiva, Presença Aristocrática e similares em +2.',
+          'Fornece +2 em Diplomacia (cumulativo com outros bônus do item).',
           [{ key: 'system.pericias.dipl.outros', value: '2' }]
+        ),
+        eff(
+          'Encanto: Imaculado (+2 CD — Aparência Inofensiva/Presença Aristocrática)',
+          `${GE}traje-da-corte.webp`,
+          'Aumenta a CD de Aparência Inofensiva, Presença Aristocrática e efeitos similares em +2.',
+          [{ key: 'system.attributes.cd', value: '2' }]
         )
       ]
     }),
@@ -908,8 +1104,14 @@ function buildEncantosAcessorios() {
         eff(
           'Encanto: Insinuante (+2 Enganação)',
           `${IM}manto-do-fascinio.webp`,
-          'Fornece +2 em Enganação (cumulativo com outros bônus do item) e aumenta a CD de seus efeitos mentais em +2.',
+          'Fornece +2 em Enganação (cumulativo com outros bônus do item).',
           [{ key: 'system.pericias.enga.outros', value: '2' }]
+        ),
+        eff(
+          'Encanto: Insinuante (+2 CD — efeitos mentais)',
+          `${IM}manto-do-fascinio.webp`,
+          'Aumenta a CD de seus efeitos mentais em +2.',
+          [{ key: 'system.attributes.cd', value: '2' }]
         )
       ]
     }),

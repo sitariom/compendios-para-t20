@@ -3,7 +3,7 @@
  * Regras Opcionais declarativas v3.2.1 — PUB-HEROIS-DE-ARTON
  * Tormenta 20 — Heróis de Arton (JdA), Capítulo 4 (livro pp. 282–327; PDF pp. 284–329).
  *
- * Inventário exato (225 entradas, 0 duplicatas):
+ * Inventário exato (138 entradas, 0 duplicatas):
  *  - Complicações:          54 (32 gerais + 22 de classe — Tabela 4-1, p. 283)
  *  - Complicações de Idade: 19 (O Peso da Idade, pp. 290–291)
  *  - Objetivos Heroicos:     7 (pp. 292–293)
@@ -11,8 +11,9 @@
  *  - Ingredientes:          20 (Tabela 4-7, p. 305)
  *  - Pratos Especiais:      27 (Tabela 4-8, p. 307)
  *  - Poderes de Culinária:   2 (p. 309: Ás da Cozinha, Bom de Garfo)
- *  - Construções:           80 (Tabela 4-10, pp. 318–319: 40 Nobreza, 10 Guerra, 10 Enganação, 10 Religião, 10 Misticismo)
- *  - Unidades Militares:     7 (Tabela 4-11, p. 323)
+ *
+ * Nota: Construções (80) e Unidades Militares (7) foram movidas para
+ * `items-dominios.js` como `Item:comodo` (`pub-herois-art-bases`, `transfer: false`).
  */
 
 const {
@@ -63,9 +64,87 @@ function addCh(key, value) {
   return { key, mode: 2, value: String(value) };
 }
 
+const COMPLICACAO_ICONS = {
+  'Amaldiçoado': 'systems/tormenta20/icons/magias/rogar-maldicao.webp',
+  'Apetitoso': 'systems/tormenta20/icons/poderes/ameacas/veneno.webp',
+  'Assombrado': 'systems/tormenta20/icons/magias/assassino-fantasmagorico.webp',
+  'Cabeça Quente': 'systems/tormenta20/icons/poderes/ameacas/aura-aterradora.webp',
+  'Caolho': 'systems/tormenta20/icons/poderes/ameacas/sensibilidade-luz.webp',
+  'Chato': 'systems/tormenta20/icons/poderes/ameacas/gritador.webp',
+  'Combalido': 'systems/tormenta20/icons/poderes/ameacas/doenca.webp',
+  'Covarde': 'systems/tormenta20/icons/magias/amedrontar.webp',
+  'Cria de Nimb': 'systems/tormenta20/icons/poderes/ameacas/insanidade-tormenta.webp',
+  'Criado na Cidade': 'systems/tormenta20/icons/itens/gerais/andrajos-de-aldeao.webp',
+  'Crise de Fé': 'systems/tormenta20/icons/magias/profanar.webp',
+  'Desprotegido': 'systems/tormenta20/icons/poderes/ameacas/vulnerabilidade.webp',
+  'Distraído': 'systems/tormenta20/icons/magias/nevoa.webp',
+  'Emotivo': 'systems/tormenta20/icons/magias/desespero-esmagador.webp',
+  'Expurgo de Wynna': 'systems/tormenta20/icons/magias/perdicao.webp',
+  'Fracote': 'systems/tormenta20/icons/magias/raio-do-enfraquecimento.webp',
+  'Hedonista': 'systems/tormenta20/icons/itens/gerais/bebida-comum.webp',
+  'Ímpio': 'systems/tormenta20/icons/magias/escuridao.webp',
+  'Impulsivo': 'systems/tormenta20/icons/magias/adaga-mental.webp',
+  'Inculto': 'systems/tormenta20/icons/itens/gerais/farrapos-de-ermitao.webp',
+  'Indolente': 'systems/tormenta20/icons/magias/sono.webp',
+  'Ingênuo': 'systems/tormenta20/icons/magias/sussurros-insanos.webp',
+  'Maneta': 'systems/tormenta20/icons/itens/gerais/algemas.webp',
+  'Marcado pelo Passado': 'systems/tormenta20/icons/magias/toque-da-morte.webp',
+  'Matugo': 'systems/tormenta20/icons/magias/silencio.webp',
+  'Míope': 'systems/tormenta20/icons/magias/visao-da-verdade.webp',
+  'Mouco': 'systems/tormenta20/icons/magias/silencio.webp',
+  'Paladar Infantil': 'systems/tormenta20/icons/poderes/ameacas/fumos-toxicos.webp',
+  'Paranoico': 'systems/tormenta20/icons/poderes/ameacas/insanidade-tormenta.webp',
+  'Temeroso': 'systems/tormenta20/icons/poderes/ameacas/medo-de-altura.webp',
+  'Tolo': 'systems/tormenta20/icons/magias/condicao.webp',
+  'Vagaroso': 'systems/tormenta20/icons/magias/controlar-tempo.webp',
+  // Complicações de Classe (22) — ícones oficiais de cada classe
+  'Arcanista de Rotina': 'systems/tormenta20/icons/classes/arcanista.webp',
+  'Foco Exigente': 'systems/tormenta20/icons/classes/arcanista.webp',
+  'Linhagem Prepotente': 'systems/tormenta20/icons/classes/arcanista.webp',
+  'Mente Cansada': 'systems/tormenta20/icons/classes/arcanista.webp',
+  'De Peito Aberto': 'systems/tormenta20/icons/classes/barbaro.webp',
+  'Totem Gigante': 'systems/tormenta20/icons/classes/barbaro.webp',
+  'Estrelismo': 'systems/tormenta20/icons/classes/bardo.webp',
+  'Falastrão': 'systems/tormenta20/icons/classes/bardo.webp',
+  'Coragem Líquida': 'systems/tormenta20/icons/classes/bucaneiro.webp',
+  'Esbanjador': 'systems/tormenta20/icons/classes/bucaneiro.webp',
+  'Limitado a (Criatura)': 'systems/tormenta20/icons/classes/cacador.webp',
+  'Superprotetor': 'systems/tormenta20/icons/classes/cavaleiro.webp',
+  'Divindade Exigente': 'systems/tormenta20/icons/classes/clerigo.webp',
+  'Preparação Litúrgica': 'systems/tormenta20/icons/classes/clerigo.webp',
+  'Tosco': 'systems/tormenta20/icons/classes/druida.webp',
+  'Precavido': 'systems/tormenta20/icons/classes/guerreiro.webp',
+  'Trabalhador Ocupado': 'systems/tormenta20/icons/classes/inventor.webp',
+  'Honra de Ladrão': 'systems/tormenta20/icons/classes/ladino.webp',
+  'Firula': 'systems/tormenta20/icons/classes/lutador.webp',
+  'Filantropo': 'systems/tormenta20/icons/classes/nobre.webp',
+  'Mimado': 'systems/tormenta20/icons/classes/nobre.webp',
+  'Certinho': 'systems/tormenta20/icons/classes/paladino.webp',
+  // Complicações de Idade (19)
+  'Abatido': 'systems/tormenta20/icons/magias/raio-do-enfraquecimento.webp',
+  'Catarata': 'systems/tormenta20/icons/poderes/ameacas/sensibilidade-luz.webp',
+  'Dedos Trêmulos': 'systems/tormenta20/icons/poderes/ameacas/fraqueza-zumbi.webp',
+  'Definhamento': 'systems/tormenta20/icons/itens/gerais/costela-de-lich.webp',
+  'Desatento': 'systems/tormenta20/icons/magias/nevoa.webp',
+  '"Devagar, Jovem!"': 'systems/tormenta20/icons/magias/controlar-tempo.webp',
+  'Gota': 'systems/tormenta20/icons/poderes/ameacas/doenca.webp',
+  'Juntas Duras': 'systems/tormenta20/icons/itens/gerais/algemas.webp',
+  'Melancólico': 'systems/tormenta20/icons/magias/desespero-esmagador.webp',
+  'Memórias Tristes': 'systems/tormenta20/icons/magias/toque-da-morte.webp',
+  '"No Meu Tempo…"': 'systems/tormenta20/icons/magias/sussurros-insanos.webp',
+  'Pulmão Ruim': 'systems/tormenta20/icons/poderes/ameacas/fumos-toxicos.webp',
+  'Rabugento': 'systems/tormenta20/icons/poderes/ameacas/gritador.webp',
+  'Recurvado': 'systems/tormenta20/icons/itens/gerais/farrapos-de-ermitao.webp',
+  'Sono Ruim': 'systems/tormenta20/icons/magias/sono.webp',
+  'Teimoso': 'systems/tormenta20/icons/poderes/ameacas/aura-aterradora.webp',
+  'Tosse': 'systems/tormenta20/icons/poderes/ameacas/doenca.webp',
+  'Turrão': 'systems/tormenta20/icons/magias/condicao.webp',
+  'Velha Ferida': 'systems/tormenta20/icons/poderes/ameacas/vulnerabilidade.webp'
+};
+
 function complicacao(nome, { page, classe = null, comportamental = false, requisitos = '', description, changes = [], statuses = [], img = null, effDesc = null, disabled = false }) {
   const fullName = `Complicação: ${nome}`;
-  const icon = safeIcon(img, classe ? ICONS.ataqueEsp : VERIFIED.caveira);
+  const icon = safeIcon(img || COMPLICACAO_ICONS[nome], classe ? ICONS.ataqueEsp : VERIFIED.caveira);
   const tags = ['Complicação'];
   if (classe) tags.push(classe);
   if (comportamental) tags.push('Comportamental');
@@ -97,13 +176,14 @@ function complicacao(nome, { page, classe = null, comportamental = false, requis
   });
 }
 
-function complicacaoIdade(nome, { page, description, changes = [], effDesc = null }) {
+function complicacaoIdade(nome, { page, description, changes = [], effDesc = null, img = null, disabled = false }) {
   const fullName = `Complicação de Idade: ${nome}`;
-  const icon = VERIFIED.caveira;
-  const effects = changes.length
+  const icon = safeIcon(img || COMPLICACAO_ICONS[nome], VERIFIED.caveira);
+  const effects = (changes.length || effDesc)
     ? [mkEff({
         name: fullName,
         img: icon,
+        disabled,
         description: effDesc || `Penalidade da complicação de idade ${nome}.`,
         changes
       })]
@@ -152,13 +232,14 @@ function objetivo(nome, { page, conceito, beneficio, penalidade, conclusao, img 
   });
 }
 
-function papel(nome, { page, description, beneficio, img = null, changes = [] }) {
+function papel(nome, { page, description, beneficio, img = null, changes = [], disabled = false }) {
   const fullName = `Papel no Grupo: ${nome}`;
   const icon = safeIcon(img, ICONS.destino);
   const effects = changes.length
     ? [mkEff({
         name: fullName,
         img: icon,
+        disabled,
         description: beneficio,
         changes
       })]
@@ -221,52 +302,6 @@ function prato(nome, { page, preco, custoIngredientes, cd, ingredientes, benefic
     img: icon,
     description: fullDesc,
     effects
-  });
-}
-
-function construcao(nome, { page, categoria, custo, resumo, requisitos = '', description, img = null }) {
-  const catIcons = {
-    Nobreza: VERIFIED.bastiao,
-    Guerra: ICONS.combate,
-    Enganação: ICONS.destino,
-    Religião: ICONS.concedido,
-    Misticismo: ICONS.magiaPoder
-  };
-  const icon = safeIcon(img, catIcons[categoria] || ICONS.svgChair);
-  const fullDesc = [
-    `<p><strong>Perícia / Categoria:</strong> ${categoria} | <strong>Custo:</strong> ${custo}</p>`,
-    `<p><strong>Resumo:</strong> ${resumo}</p>`,
-    `<p>${description}</p>`
-  ].join('');
-  return makePowerEntry({
-    name: `Construção: ${nome}`,
-    tipo: 'geral',
-    subtipo: 'geral',
-    tags: ['Domínio', 'Construção', categoria],
-    folderPath: ['Geral', 'Geral', 'Domínios', 'Construções'],
-    page,
-    requisitos,
-    img: icon,
-    description: fullDesc
-  });
-}
-
-function unidade(nome, { page, construcaoReq, custo, manutencao, poder, deslocamento, defesa, dano, observacao = '' }) {
-  const icon = nome === 'Cavaleiros' ? VERIFIED.cavaleiro : VERIFIED.insignia;
-  const fullDesc = [
-    `<p><strong>Construção Necessária:</strong> ${construcaoReq} | <strong>Custo de Recrutamento:</strong> ${custo} | <strong>Manutenção:</strong> ${manutencao}</p>`,
-    `<p><strong>Poder:</strong> ${poder} | <strong>Deslocamento:</strong> ${deslocamento} | <strong>Defesa:</strong> ${defesa} | <strong>Dano:</strong> ${dano}</p>`,
-    `<p>Unidade militar (10 membros) usada na defesa do domínio e como capanga em aventuras (não conta no limite de parceiros; máximo de unidades igual ao nível do domínio; cada unidade pode ser usada em apenas uma cena por aventura).${observacao ? ` ${observacao}` : ''}</p>`
-  ].join('');
-  return makePowerEntry({
-    name: `Unidade Militar: ${nome}`,
-    tipo: 'geral',
-    subtipo: 'geral',
-    tags: ['Domínio', 'Unidade Militar'],
-    folderPath: ['Geral', 'Geral', 'Domínios', 'Unidades Militares'],
-    page,
-    img: icon,
-    description: fullDesc
   });
 }
 
@@ -382,7 +417,10 @@ function buildOpcionais() {
     }),
     complicacao('Ímpio', {
       page: 284,
-      description: 'Você odeia os deuses — e eles sabem disso. Você sofre –5 em testes de resistência contra magias divinas e não pode se beneficiar de efeitos dessas magias.'
+      description: 'Você odeia os deuses — e eles sabem disso. Você sofre –5 em testes de resistência contra magias divinas e não pode se beneficiar de efeitos dessas magias.',
+      changes: [addCh('system.modificadores.pericias.resistencia', -5)],
+      effDesc: 'Ative apenas em testes de resistência contra magias divinas (–5; também não pode se beneficiar delas).',
+      disabled: true
     }),
     complicacao('Impulsivo', {
       page: 284,
@@ -453,7 +491,10 @@ function buildOpcionais() {
     }),
     complicacao('Paladar Infantil', {
       page: 284,
-      description: 'Você é chato para comer. Não se beneficia de itens da categoria alimentação, nem de poções. Além disso, sofre –2 em testes de perícias baseadas em Carisma durante situações sociais baseadas em refeições, como um banquete no palácio ou uma noite na taverna.'
+      description: 'Você é chato para comer. Não se beneficia de itens da categoria alimentação, nem de poções. Além disso, sofre –2 em testes de perícias baseadas em Carisma durante situações sociais baseadas em refeições, como um banquete no palácio ou uma noite na taverna.',
+      changes: CAR_SKILLS.map((sk) => addCh(`system.pericias.${sk}.outros`, -2)),
+      effDesc: 'Ative apenas em situações sociais envolvendo refeições (–2 em perícias de Carisma).',
+      disabled: true
     }),
     complicacao('Paranoico', {
       page: 284,
@@ -629,7 +670,9 @@ function buildOpcionais() {
   entries.push(
     complicacaoIdade('Abatido', {
       page: 290,
-      description: 'Seu vigor se foi. Você recebe –2 PV por nível.'
+      description: 'Seu vigor se foi. Você recebe –2 PV por nível.',
+      changes: [addCh('system.attributes.pv.bonus', '-2 * @nivel')],
+      effDesc: '–2 PV por nível.'
     }),
     complicacaoIdade('Catarata', {
       page: 290,
@@ -680,7 +723,9 @@ function buildOpcionais() {
     }),
     complicacaoIdade('Melancólico', {
       page: 290,
-      description: 'Você já não tem mais tanta motivação para realizar grandes façanhas. Você perde 1 PM por nível.'
+      description: 'Você já não tem mais tanta motivação para realizar grandes façanhas. Você perde 1 PM por nível.',
+      changes: [addCh('system.attributes.pm.bonus', '-@nivel')],
+      effDesc: '–1 PM por nível.'
     }),
     complicacaoIdade('Memórias Tristes', {
       page: 291,
@@ -719,7 +764,10 @@ function buildOpcionais() {
     }),
     complicacaoIdade('Tosse', {
       page: 291,
-      description: 'Em cenas de ação, role 1d6 no início de cada rodada. Num resultado 1, você tem uma crise de tosse e fica atordoado por 1 rodada. Em cenas de interpretação, role 1d6 sempre que fizer um teste de perícia baseada em Carisma. Num resultado 1, você tem uma crise de tosse e sofre uma penalidade de –5 nesse teste.'
+      description: 'Em cenas de ação, role 1d6 no início de cada rodada. Num resultado 1, você tem uma crise de tosse e fica atordoado por 1 rodada. Em cenas de interpretação, role 1d6 sempre que fizer um teste de perícia baseada em Carisma. Num resultado 1, você tem uma crise de tosse e sofre uma penalidade de –5 nesse teste.',
+      changes: CAR_SKILLS.map((sk) => addCh(`system.pericias.${sk}.outros`, -5)),
+      effDesc: 'Ative durante crise de tosse em cena social (–5 no teste de Carisma; em combate fica atordoado por 1 rodada).',
+      disabled: true
     }),
     complicacaoIdade('Turrão', {
       page: 291,
@@ -774,7 +822,9 @@ function buildOpcionais() {
       conceito: 'Você quer dinheiro, pura e simplesmente. Não é o mesmo que ascensão social, pois não envolve reconhecimento ou legitimidade. Para cumprir este objetivo, você deve acumular uma quantidade de tibares decidida pelo mestre (provavelmente um milhão!). Equipamento, patrimônio, domínios, propriedades e outros bens não contam para o cumprimento do objetivo, apenas dinheiro vivo!',
       beneficio: 'O custo em PM de suas habilidades é reduzido em –1.',
       penalidade: 'Você fica alquebrado.',
-      conclusao: 'Escolha uma habilidade com custo em PM. O custo em PM para usá-la é reduzido em –2 PM (cumulativo com outras reduções). Além disso, agora você pode gastar o dinheiro guardado!'
+      conclusao: 'Escolha uma habilidade com custo em PM. O custo em PM para usá-la é reduzido em –2 PM (cumulativo com outras reduções). Além disso, agora você pode gastar o dinheiro guardado!',
+      effChanges: [addCh('system.modificadores.custoPM', -1)],
+      effDesc: 'Ative para reduzir o custo em PM de habilidades em –1 (lembre-se da penalidade: você fica alquebrado).'
     }),
     objetivo('Salvação', {
       page: 293,
@@ -790,7 +840,9 @@ function buildOpcionais() {
       conceito: 'Você quer matar, prender ou punir uma pessoa ou monstro que lhe fez um grande mal. Seja quem for, deve ser um vilão poderoso: Hermann Von Krauser, Ferren Asloth ou mesmo Gatzvalith!',
       beneficio: 'Uma vez por rodada, você recebe +5 em uma rolagem de dano.',
       penalidade: 'Você fica fraco.',
-      conclusao: 'Você recebe +1 em Força e um poder de combate a sua escolha.'
+      conclusao: 'Você recebe +1 em Força e um poder de combate a sua escolha.',
+      effChanges: [addCh('system.modificadores.dano.geral', 5)],
+      effDesc: 'Ative 1×/rodada em uma rolagem de dano (+5; lembre-se da penalidade: você fica fraco).'
     })
   );
 
@@ -846,7 +898,9 @@ function buildOpcionais() {
     papel('Tesoureiro', {
       page: 295,
       description: 'Responsável por anotar os bens do grupo, dividir o tesouro encontrado igualmente e controlar bens de propriedade coletiva, incluindo quanto cada personagem investiu.',
-      beneficio: 'Se for o tesoureiro, você recebe +1 em Nobreza ou em um Ofício.'
+      beneficio: 'Se for o tesoureiro, você recebe +1 em Nobreza ou em um Ofício.',
+      changes: [addCh('system.pericias.nobr.outros', 1)],
+      disabled: true
     }),
     papel('Xerife', {
       page: 295,
@@ -983,6 +1037,7 @@ function buildOpcionais() {
       cd: 25,
       ingredientes: 'Carne, carne de caça, porco',
       beneficio: '+2 em rolagens de dano corpo a corpo',
+      img: 'systems/tormenta20/icons/itens/gerais/martelo-carne.webp',
       description: 'Um prato muito apreciado no Reinado, mas mal visto no Império de Tauron. Pura proteína, deixa qualquer um mais forte.',
       changes: [addCh('system.modificadores.dano.cac', 2)]
     }),
@@ -1014,6 +1069,7 @@ function buildOpcionais() {
       cd: 15,
       ingredientes: 'Óleo, legume',
       beneficio: '+1d6 em um teste a sua escolha realizado até o fim do dia',
+      img: VERIFIED.racao,
       description: 'Batatas cortadas em tiras e mergulhadas em óleo fervente. Gordurentas e pouco nutritivas, são o tipo de prato que só é servido numa metrópole como Valkaria. Apesar disso, são saborosas e deixam qualquer um empolgado.'
     }),
     prato('Bolo de Cenoura', {
@@ -1023,6 +1079,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Farinha, fruta, óleo',
       beneficio: '+2 em Percepção',
+      img: 'systems/tormenta20/icons/itens/gerais/rolo-macarrao.webp',
       description: 'Uma sobremesa simples, que “faz bem para a vista”, segundo anciões de todo o Reinado.',
       changes: [addCh('system.pericias.perc.outros', 2)]
     }),
@@ -1034,7 +1091,8 @@ function buildOpcionais() {
       ingredientes: 'Açúcar das fadas, avelã de Norba, farinha, gorad',
       beneficio: 'Reduz em –1 PM o custo de uma habilidade escolhida ao comer (mínimo 1)',
       img: VERIFIED.alimentoMag,
-      description: 'Uma sobremesa divina! Este bolo de gorad é preparado com os melhores ingredientes, por isso é caríssimo, servido apenas em banquetes reais — ou em tavernas que atendem aventureiros famosos.'
+      description: 'Uma sobremesa divina! Este bolo de gorad é preparado com os melhores ingredientes, por isso é caríssimo, servido apenas em banquetes reais — ou em tavernas que atendem aventureiros famosos.',
+      changes: [addCh('system.modificadores.custoPM', -1)]
     }),
     prato('Ensopado Reforçado', {
       page: 308,
@@ -1068,6 +1126,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Cereal, peixe',
       beneficio: '+2 em Diplomacia',
+      img: VERIFIED.sopa,
       description: 'Criado no Império de Jade, este prato consiste em um rolo de arroz recheado com peixes, folhas e raízes. Uma refeição elegante, que deixa todos dispostos a dialogar.',
       changes: [addCh('system.pericias.dipl.outros', 2)]
     }),
@@ -1100,6 +1159,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Carne de caça, cogumelo, farinha',
       beneficio: '+2 na Defesa',
+      img: 'systems/tormenta20/icons/itens/gerais/refeicao-comum.webp',
       description: 'Um ensopado de javali cozido em caldo de cerveja escura e mel, servido com pão rústico recheado de cogumelos. Quem experimenta este prato de sabor forte fica mais confiante para encarar qualquer luta.',
       changes: [addCh('system.attributes.defesa.outros', 2)]
     }),
@@ -1110,6 +1170,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Farinha, leite, porco',
       beneficio: '+5 PV temporários',
+      img: 'systems/tormenta20/icons/itens/gerais/macarrao-de-mineiro.webp',
       description: 'Yuvalin é uma cidade mineradora em Zakharov, na fronteira com as Montanhas Uivantes. Seus habitantes criaram este prato reforçado (macarrão, bacon e creme de leite) para encarar suas árduas jornadas de trabalho nas minas.',
       changes: [addCh('system.attributes.pv.temp', 5)]
     }),
@@ -1141,6 +1202,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Farinha, queijo',
       beneficio: '+2 em Fortitude',
+      img: VERIFIED.ovo,
       description: 'Um bom pão de queijo deixa qualquer aventureiro bem nutrido e saudável.',
       changes: [addCh('system.pericias.fort.outros', 2)]
     }),
@@ -1161,6 +1223,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Farinha, fruta, queijo',
       beneficio: '+1 em todos os testes de resistência',
+      img: 'systems/tormenta20/icons/itens/gerais/panela.webp',
       description: 'Um disco de massa coberto com molho de tomate e queijo, criado por Guido Venusto, um nobre de Ahlen que resolveu manipular a corte pela barriga.',
       changes: RESIST_SKILLS.map((sk) => addCh(`system.pericias.${sk}.outros`, 1))
     }),
@@ -1171,6 +1234,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Porco, fruta, legume',
       beneficio: '+1 em testes de ataque corpo a corpo',
+      img: 'systems/tormenta20/icons/itens/gerais/martelo-carne.webp',
       description: 'Um prato típico e popular em Deheon, que já se alastrou pelo Reinado. Comer um porco assado deixa-o valente e brigão.',
       changes: [addCh('system.modificadores.ataque.cac', 1)]
     }),
@@ -1190,6 +1254,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Ave, fruta, legume',
       beneficio: '+1,5m no deslocamento',
+      img: VERIFIED.ervas,
       description: 'Com folhas e carne de frango, esta salada foi criada no Reino sem Deuses, onde a saúde é uma grande preocupação. Uma alimentação leve, mas nutritiva.',
       changes: [addCh('system.attributes.movement.walk.bonus', 1.5)]
     }),
@@ -1200,6 +1265,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Fruta, legume, verdura',
       beneficio: '+1 em testes de ataque à distância',
+      img: 'systems/tormenta20/icons/itens/gerais/liquen-lilas.webp',
       description: 'Esta salada vegetariana leva uma mistura de folhas, frutas e legumes. Inventada em Lenórienn, é leve, equilibrada e inspira disparos precisos.',
       changes: [addCh('system.modificadores.ataque.ad', 1)]
     }),
@@ -1210,6 +1276,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Porco, queijo, verdura',
       beneficio: '+2 em Iniciativa',
+      img: VERIFIED.sal,
       description: 'Uma mistura de folhas com bacon e queijo, esta salada é leve, mas empolgante.',
       changes: [addCh('system.pericias.inic.outros', 2)]
     }),
@@ -1220,6 +1287,7 @@ function buildOpcionais() {
       cd: 25,
       ingredientes: 'Peixe, molho tamuraniano',
       beneficio: '+2 em rolagens de dano à distância',
+      img: VERIFIED.sopa,
       description: 'Uma iguaria da culinária tamuraniana, consistindo de peixes e frutos do mar fatiados em pequenos pedaços e servidos com um molho do Império de Jade.',
       changes: [addCh('system.modificadores.dano.ad', 2)]
     }),
@@ -1251,6 +1319,7 @@ function buildOpcionais() {
       cd: 20,
       ingredientes: 'Farinha, fruta',
       beneficio: 'Resistência a veneno +5',
+      img: 'systems/tormenta20/icons/itens/gerais/rolo-macarrao.webp',
       description: 'Dizem que, após uma bruxa usar uma maçã envenenada para matar uma princesa, Thantalla-Dhaedelin, a Rainha das Fadas, decretou que maçãs nunca mais fariam mal a ninguém.'
     })
   );
@@ -1265,7 +1334,7 @@ function buildOpcionais() {
       folderPath: ['Geral', 'Geral', 'Culinária Avançada'],
       page: 309,
       requisitos: 'Treinado em Ofício (cozinheiro), 5º nível de personagem.',
-      img: VERIFIED.prato,
+      img: 'systems/tormenta20/icons/itens/gerais/panela.webp',
       description: 'Você aprende três novas receitas. Quando atinge o patamar campeão, e novamente quando atinge o patamar lendário, aprende mais três novas receitas. Além disso, quando prepara um prato especial, você pode acumular os benefícios de dois pratos (bônus iguais não se acumulam). Por exemplo, pode preparar um sashimi com salada élfica que fornece +1 em testes de ataque à distância e +2 em rolagens de dano. A CD do teste de Ofício (cozinheiro) é igual à CD do prato mais difícil +5 e você deve gastar os ingredientes de ambos os pratos.'
     }),
     makePowerEntry({
@@ -1276,513 +1345,17 @@ function buildOpcionais() {
       folderPath: ['Geral', 'Geral', 'Culinária Avançada'],
       page: 309,
       requisitos: 'Con 1.',
-      img: VERIFIED.prato,
-      description: 'Você recebe +3 PV por patamar e pode comer até dois pratos especiais por dia, recebendo os benefícios de ambos (bônus iguais não se acumulam).'
-    })
-  );
-
-  // =========================================================================
-  // 5. DOMÍNIOS — CONSTRUÇÕES (PDF pp. 318–324; book pp. 316–322; Tabela 4-10)
-  // =========================================================================
-  // 5a. Construções de Nobreza (40)
-  entries.push(
-    construcao('Adega', {
-      page: 316, categoria: 'Nobreza', custo: '4 LO',
-      resumo: '+3 pontos de mana',
-      description: 'Um espaço no porão com barris e garrafas de vinhos selecionados. Usufruir de uma adega fornece +3 pontos de mana.'
-    }),
-    construcao('Aqueduto', {
-      page: 316, categoria: 'Nobreza', custo: '15 LO',
-      resumo: 'Rola duas vezes para encontros aleatórios e usa o melhor resultado',
-      description: 'Este canal construído sobre arcos de pedra com dezenas de metros de altura traz água para o coração do domínio. Quando você rola encontros aleatórios, rola duas vezes e escolhe um resultado.'
-    }),
-    construcao('Banhos Públicos', {
-      page: 316, categoria: 'Nobreza', custo: '7 LO',
-      resumo: '+5 em testes de governar',
-      description: 'Estas fontes termais trazem conforto e higiene aos habitantes do domínio. Você recebe +5 em testes da ação governar.'
-    }),
-    construcao('Biblioteca', {
-      page: 316, categoria: 'Nobreza', custo: '10 LO',
-      resumo: 'Torna-se treinado em uma perícia',
-      img: VERIFIED.livros,
-      description: 'Com uma coleção de pergaminhos, livros e tomos variados, este lugar tem muito a ensinar. Você se torna treinado em uma perícia.'
-    }),
-    construcao('Universidade', {
-      page: 322, categoria: 'Nobreza', custo: '25 LO',
-      requisitos: 'Biblioteca.',
-      resumo: 'Recebe um poder geral',
-      img: VERIFIED.livros,
-      description: 'Uma instituição de ensino e pesquisa, onde conhecimento é gerado e distribuído. Quando constrói uma universidade, você recebe um poder geral.'
-    }),
-    construcao('Botica', {
-      page: 317, categoria: 'Nobreza', custo: '3 LO',
-      resumo: '+1 em Fortitude',
-      description: 'Esta cabana de madeira possui diversas ervas medicinais, que fortalecem sua saúde ao serem consumidas com sabedoria. Fornece +1 em Fortitude.'
-    }),
-    construcao('Cabana de Caça', {
-      page: 317, categoria: 'Nobreza', custo: '2 LO',
-      resumo: 'Dano de Marca da Presa aumenta em um passo',
-      description: 'Esta choupana permite que você passe dias nos ermos, treinando suas habilidades de caça. O dano de sua Marca da Presa aumenta em um passo (por exemplo, de 1d12 para 3d6).'
-    }),
-    construcao('Cadafalso', {
-      page: 317, categoria: 'Nobreza', custo: '1 LO',
-      resumo: '+2 em Intimidação',
-      description: 'Um palanque de madeira para a execução de condenados. Fornece +2 em Intimidação — todos levam a sério um regente acostumado a executar pessoas em praça pública.'
-    }),
-    construcao('Campo de Treinamento', {
-      page: 317, categoria: 'Nobreza', custo: '2 LO',
-      resumo: 'Recruta milícia',
-      description: 'Um descampado próximo, onde camponeses podem treinar manobras militares básicas. Permite recrutar milícias.'
-    }),
-    construcao('Corte de Lei', {
-      page: 317, categoria: 'Nobreza', custo: '5 LO',
-      resumo: 'Rola dois dados em testes de resistência contra efeitos mentais',
-      description: 'Uma sala ou prédio onde o regente julga disputas entre seus súditos. Quando faz um teste de resistência contra um efeito mental, você rola dois dados e usa o melhor resultado.'
-    }),
-    construcao('Curtume', {
-      page: 317, categoria: 'Nobreza', custo: '4 LO',
-      resumo: '+2 na Defesa de capangas',
-      description: 'Este estabelecimento fornece couro curtido, útil para a produção de armaduras. Seus capangas (incluindo aqueles invocados por poderes) recebem +2 na Defesa.'
-    }),
-    construcao('Estátua', {
-      page: 320, categoria: 'Nobreza', custo: '2 LO',
-      resumo: 'Aumenta gasto máximo de PM em +1',
-      description: 'Este monumento de um herói do passado — ou do próprio regente, se ele não for modesto — o impulsiona a atos impressionantes. O máximo de pontos de mana que você pode gastar em uma habilidade passa a ser seu nível +1.'
-    }),
-    construcao('Estrada', {
-      page: 320, categoria: 'Nobreza', custo: '10 LO',
-      resumo: '+2 em Iniciativa',
-      description: 'Este caminho de terra cruza todo o domínio, conta com marcadores de distância e possui valetas para que não vire um lamaçal. Fornece +2 em Iniciativa.'
-    }),
-    construcao('Estalagem', {
-      page: 320, categoria: 'Nobreza', custo: '8 LO',
-      requisitos: 'Estrada.',
-      resumo: 'Uma ação padrão adicional uma vez por aventura',
-      img: VERIFIED.porta,
-      description: 'Um lugar onde lendas e canções são compartilhadas, fazendo com que todos se sintam mais heroicos. Uma vez por aventura, você pode realizar uma ação padrão adicional.'
-    }),
-    construcao('Fazenda', {
-      page: 320, categoria: 'Nobreza', custo: '2 LO',
-      resumo: '+1d6–2 LO por turno',
-      description: 'Este campo arado aumenta a produção agrícola do domínio e a arrecadação de impostos. Fornece 1d6–2 LO por turno de domínio (sujeito a secas, tempestades e pestes; veja Celeiro).'
-    }),
-    construcao('Celeiro', {
-      page: 317, categoria: 'Nobreza', custo: '3 LO',
-      requisitos: 'Fazenda.',
-      resumo: 'Elimina penalidade no ganho da fazenda',
-      description: 'Este depósito garante que sua produção agrícola não se perca. Elimina a penalidade no ganho da fazenda (torna-se 1d6 LO, ou 1d8 LO se você possuir um moinho).'
-    }),
-    construcao('Moinho', {
-      page: 320, categoria: 'Nobreza', custo: '5 LO',
-      requisitos: 'Fazenda.',
-      resumo: 'Muda dado de ganho da fazenda para d8',
-      description: 'Um engenho movido por vento ou água para moer grãos. O ganho da fazenda aumenta para 1d8–2 LO (ou 1d8 LO, se você também tiver um celeiro).'
-    }),
-    construcao('Feira', {
-      page: 320, categoria: 'Nobreza', custo: '5 LO',
-      resumo: '+1d4 LO por turno',
-      description: 'Um espaço no centro da comunidade onde, uma vez por semana, fazendeiros e artesãos trazem seus produtos. Fornece 1d4 LO por turno de domínio.'
-    }),
-    construcao('Mercado', {
-      page: 320, categoria: 'Nobreza', custo: '10 LO',
-      requisitos: 'Feira.',
-      resumo: 'Muda ganho da feira para 1d8 LO',
-      description: 'Como uma feira, mas com mais produtos e dinheiro circulando, sempre aberto exceto em dias sagrados. Muda o ganho da feira para 1d8 LO.'
-    }),
-    construcao('Forja', {
-      page: 320, categoria: 'Nobreza', custo: '6 LO',
-      resumo: '+1 nas rolagens de dano de capangas',
-      description: 'Possuir uma forja garante que as armas de suas tropas estejam sempre afiadas. Seus capangas recebem +1 nas rolagens de dano.'
-    }),
-    construcao('Forte', {
-      page: 320, categoria: 'Nobreza', custo: '10 LO',
-      resumo: 'Fortificação +2',
-      description: 'Uma torre de madeira erguida em uma posição elevada, símbolo de poder e sede da corte. Fornece +2 em Fortificação.'
-    }),
-    construcao('Armorial', {
-      page: 316, categoria: 'Nobreza', custo: '3 LO',
-      requisitos: 'Forte.',
-      resumo: 'Diminui custo de Orgulho em –1 PM',
-      description: 'Esta sala repleta de brasões heráldicos e livros de genealogia ensina a importância de linhagens distintas. O custo de Orgulho diminui em –1 PM.'
-    }),
-    construcao('Castelo', {
-      page: 317, categoria: 'Nobreza', custo: '25 LO',
-      requisitos: 'Forte.',
-      resumo: 'Muda fortificação do forte para +5',
-      description: 'Esta construção imponente é protegida por fossos, muralhas e torres, servindo de residência para o regente, sua família e seus conselheiros. Muda o bônus de fortificação do forte para +5.'
-    }),
-    construcao('Ordem de Cavalaria', {
-      page: 320, categoria: 'Nobreza', custo: '20 LO',
-      requisitos: 'Forte.',
-      resumo: 'Diminui custo de Baluarte em –1 PM',
-      img: VERIFIED.cavaleiro,
-      description: 'A sede de uma irmandade devotada à honra e à justiça. Estar perto de pessoas tão exemplares motiva-o a defender o bem. O custo de Baluarte diminui em –1 PM.'
-    }),
-    construcao('Sala do Trono', {
-      page: 322, categoria: 'Nobreza', custo: '5 LO',
-      requisitos: 'Forte.',
-      resumo: '+2 em Diplomacia',
-      img: ICONS.coroa,
-      description: 'Uma sala ostentando flâmulas com o brasão do regente e um assento elevado. Fornece +2 em Diplomacia.'
-    }),
-    construcao('Madeireira', {
-      page: 320, categoria: 'Nobreza', custo: '15 LO',
-      requisitos: 'Terreno floresta.',
-      resumo: '+1d8 LO, –10% em eventos, apenas florestas',
-      description: 'Um campo encravado na mata para extração de madeira. Fornece 1d8 LO por turno de domínio, mas impõe –10% nas rolagens de eventos aleatórios.'
-    }),
-    construcao('Masmorra', {
-      page: 320, categoria: 'Nobreza', custo: '20 LO',
-      resumo: '+2 na CD de habilidades de classe (exceto magias)',
-      img: VERIFIED.porta,
-      description: 'Um conjunto de túneis, salas e armadilhas construído para proteger um tesouro. Fornece +2 na CD de suas habilidades (exceto magias).'
-    }),
-    construcao('Mina', {
-      page: 320, categoria: 'Nobreza', custo: '20 LO',
-      requisitos: 'Terreno montanha ou subterrâneo.',
-      resumo: '+1d12 LO, –20% em eventos, apenas montanhas e subterrâneos',
-      description: 'Extrai minérios valiosos da terra. Fornece 1d12 LO por turno de domínio, mas impõe –20% nas rolagens de eventos aleatórios.'
-    }),
-    construcao('Obra de Arte', {
-      page: 320, categoria: 'Nobreza', custo: '3 LO',
-      resumo: '+1 em Vontade',
-      description: 'Um quadro, escultura ou outra criação inspiradora. Fornece +1 em Vontade.'
-    }),
-    construcao('Oficina', {
-      page: 320, categoria: 'Nobreza', custo: '2 LO',
-      resumo: '+2 em Ofício',
-      img: ICONS.ferramenta,
-      description: 'Um galpão repleto de bancadas de trabalho e ferramentas. Fornece +2 em Ofício (qualquer).'
-    }),
-    construcao('Sede de Guilda', {
-      page: 322, categoria: 'Nobreza', custo: '15 LO',
-      requisitos: 'Oficina.',
-      resumo: 'Adiciona uma melhoria a um item, uma vez por aventura',
-      img: ICONS.ferramenta,
-      description: 'Esta associação reúne mestres de diversos ofícios. No início de cada aventura, um item a sua escolha recebe uma melhoria (exceto material especial), até um máximo de quatro.'
-    }),
-    construcao('Palácio', {
-      page: 321, categoria: 'Nobreza', custo: '100 LO',
-      resumo: 'Aumenta limite de parceiros em +1',
-      img: ICONS.coroa,
-      description: 'Esta construção luxuosa é feita para ostentar o poder do regente, influenciando as pessoas a segui-lo. Aumenta seu limite de parceiros em +1.'
-    }),
-    construcao('Paliçada', {
-      page: 321, categoria: 'Nobreza', custo: '4 LO',
-      resumo: 'Fortificação +2',
-      description: 'Uma cerca feita de estacas pontiagudas fincadas no chão. Fornece +2 em Fortificação.'
-    }),
-    construcao('Muralha', {
-      page: 320, categoria: 'Nobreza', custo: '10 LO',
-      requisitos: 'Paliçada.',
-      resumo: 'Muda fortificação da paliçada para +5',
-      description: 'Um muro alto formado por grandes blocos de pedra, com passadiço no topo protegido por merlões e ameias. Muda o bônus de Fortificação da paliçada para +5.'
-    }),
-    construcao('Poço de Piche', {
-      page: 321, categoria: 'Nobreza', custo: '6 LO',
-      requisitos: 'Terreno pântano.',
-      resumo: 'Bônus em alquímicos, apenas pântanos',
-      description: 'Um buraco no chão onde substâncias valiosas emergem da terra. As matérias-primas extraídas do poço fornecem +2 na CD de seus preparados e venenos.'
-    }),
-    construcao('Porto', {
-      page: 321, categoria: 'Nobreza', custo: '10 LO',
-      resumo: 'Ganha 1d6 LO por turno',
-      description: 'Um porto marítimo ou fluvial que permite que barcos e navios atraquem, trazendo pesca e comércio. Fornece 1d6 LO por turno de domínio.'
-    }),
-    construcao('Docas', {
-      page: 317, categoria: 'Nobreza', custo: '4 LO',
-      requisitos: 'Porto.',
-      resumo: 'Bônus de Audácia aumenta em +1 e pode ser usado em ataques',
-      description: 'Aqui marujos se reúnem contando histórias de aventuras. Seu bônus de Audácia aumenta em +1 e pode ser usado em testes de ataque.'
-    }),
-    construcao('Povoado Afastado', {
-      page: 322, categoria: 'Nobreza', custo: '4 LO',
-      resumo: 'Permite uma construção de outro terreno',
-      description: 'Esta pequena comunidade fica afastada do centro do domínio — longe o bastante para estar perto de outro tipo de terreno. Permite erguer uma construção com pré-requisito de terreno diferente do seu.'
-    }),
-    construcao('Quarto Luxuoso', {
-      page: 322, categoria: 'Nobreza', custo: '2 LO',
-      resumo: '+5 pontos de vida',
-      img: ICONS.svgChair,
-      description: 'Um quarto com cama enorme, colchão de plumas de ganso, dossel, penteadeira e espelho. Por estar sempre descansado e bem-disposto, você recebe +5 pontos de vida.'
-    }),
-    construcao('Torre de Vigia', {
-      page: 322, categoria: 'Nobreza', custo: '2 LO',
-      resumo: '+2 em Percepção',
-      description: 'Uma torre na fronteira, perfeita para avistar bandidos, monstros e outros invasores. Fornece +2 em Percepção.'
-    })
-  );
-
-  // 5b. Construções de Guerra (10)
-  entries.push(
-    construcao('Canil', {
-      page: 317, categoria: 'Guerra', custo: '4 LO',
-      resumo: 'Recruta cães de guerra',
-      description: 'Em troca de pulgas e cheiro forte, esta construção fornece companheiros tão ferozes quanto leais. Permite recrutar cães de guerra.'
-    }),
-    construcao('Estrebaria', {
-      page: 320, categoria: 'Guerra', custo: '10 LO',
-      resumo: 'Recebe montaria',
-      img: ICONS.animal,
-      description: 'Você recebe um cavalo de guerra veterano. Caso já possua um, ele muda para mestre ou, se já o for, recebe os benefícios de outro tipo de parceiro iniciante (aprovado pelo mestre).'
-    }),
-    construcao('Pista de Justa', {
-      page: 321, categoria: 'Guerra', custo: '10 LO',
-      requisitos: 'Estrebaria.',
-      resumo: 'Recruta cavaleiros',
-      img: VERIFIED.cavaleiro,
-      description: 'Uma faixa de terra onde torneios de cavalaria são disputados. Permite recrutar cavaleiros.'
-    }),
-    construcao('Pátio de Treinamento', {
-      page: 321, categoria: 'Guerra', custo: '6 LO',
-      resumo: '+1 em testes de ataque (ou uma proficiência)',
-      description: 'Um espaço para guardas praticarem seus golpes. Você recebe uma proficiência a sua escolha ou +1 em testes de ataque.'
-    }),
-    construcao('Liças', {
-      page: 320, categoria: 'Guerra', custo: '2 LO',
-      requisitos: 'Pátio de treinamento.',
-      resumo: 'Aumenta bônus de Fúria em +1',
-      description: 'Um campo de areia onde combates brutais são travados. O bônus que você recebe nos testes de ataque e rolagens de dano quando usa Fúria ou Fúria Divina aumenta em +1.'
-    }),
-    construcao('Salão de Guerreiros', {
-      page: 322, categoria: 'Guerra', custo: '4 LO',
-      requisitos: 'Pátio de treinamento.',
-      resumo: 'Diminui custo de Ataque Especial em –1 PM',
-      description: 'Um salão de madeira comprido, com mesas longas e braseiros no fundo, onde soldados se reúnem. O custo de Ataque Especial diminui em –1 PM.'
-    }),
-    construcao('Pista de Arquearia', {
-      page: 321, categoria: 'Guerra', custo: '2 LO',
-      resumo: 'Recruta arqueiros',
-      description: 'Um campo para a prática de tiro ao alvo. Permite recrutar arqueiros.'
-    }),
-    construcao('Posto de Pedágio', {
-      page: 321, categoria: 'Guerra', custo: '2 LO',
-      requisitos: 'Estrada.',
-      resumo: 'Aumenta ganho de impostos altos (+1 LO/nível)',
-      description: 'Quando você cobra impostos altos, recebe +1 LO por nível do domínio — postos de pedágio não são usados em impostos baixos ou médios.'
-    }),
-    construcao('Sala de Mapas', {
-      page: 322, categoria: 'Guerra', custo: '8 LO',
-      resumo: 'Recebe uma ação de movimento adicional no primeiro turno de cada combate',
-      description: 'Além de mapas dos reinos, esta sala armazena reconstituições de batalhas e relatos de estrategistas. Você recebe uma ação de movimento adicional no primeiro turno de combate.'
-    }),
-    construcao('Torre de Guarnição', {
-      page: 322, categoria: 'Guerra', custo: '5 LO',
-      resumo: 'Recruta guardas',
-      description: 'Esta torre serve de dormitório, área de convivência e depósito de equipamento para as tropas que defendem o domínio. Permite recrutar guardas.'
-    })
-  );
-
-  // 5c. Construções de Enganação (10)
-  entries.push(
-    construcao('Bazar', {
-      page: 316, categoria: 'Enganação', custo: '5 LO',
-      resumo: '+10% ao negociar itens comuns',
-      description: 'Uma loja de artigos variados. Quando compra ou vende itens mundanos (não superiores e não mágicos), você muda o preço em 10% a seu favor.'
-    }),
-    construcao('Caravançará', {
-      page: 317, categoria: 'Enganação', custo: '10 LO',
-      requisitos: 'Bazar, estrada.',
-      resumo: 'Cria caravanas',
-      description: 'Um pátio cercado de hospedarias e armazéns. Você pode gastar uma ação de domínio e até 1d4 LO por nível de domínio para criar uma caravana; na próxima etapa de impostos, faça um teste de Nobreza (CD 20 + dados gastos) para receber 1d4+1 LO por dado (+5: 1d6+1 LO; +10: 2d4+1 LO). Se falhar, a caravana se perde.'
-    }),
-    construcao('Empório', {
-      page: 317, categoria: 'Enganação', custo: '10 LO',
-      requisitos: 'Bazar.',
-      resumo: '+10% ao negociar um item especial, uma vez por aventura',
-      description: 'Uma grande loja onde tudo pode ser encontrado. Uma vez por aventura, você pode comprar ou vender um item superior e mudar o preço em 10% a seu favor.'
-    }),
-    construcao('Esconderijo', {
-      page: 320, categoria: 'Enganação', custo: '8 LO',
-      resumo: 'Recruta bandidos',
-      description: 'Um covil de bandoleiros. Permite que você recrute bandidos.'
-    }),
-    construcao('Taverna', {
-      page: 322, categoria: 'Enganação', custo: '10 LO',
-      resumo: 'Interrogar como ação livre uma vez por aventura',
-      description: 'Este lugar de confraternização, música e bebida é o ambiente perfeito para que as pessoas soltem a língua. Uma vez por aventura, você pode interrogar (T20, p. 120) como uma ação livre e sem gastar dinheiro.'
-    }),
-    construcao('Antro de Jogatina', {
-      page: 316, categoria: 'Enganação', custo: '10 LO',
-      requisitos: 'Taverna.',
-      resumo: '+2 em Enganação',
-      description: 'Uma sala discreta, onde muito ouro pode ser ganho e muito mais que ouro pode ser perdido. Frequentá-la melhora seus blefes, fornecendo +2 em Enganação.'
-    }),
-    construcao('Arena Clandestina', {
-      page: 316, categoria: 'Enganação', custo: '15 LO',
-      requisitos: 'Taverna.',
-      resumo: 'Recebe Ataque Furtivo +1d6',
-      description: 'Esta arena abriga lutas ilegais nas quais a única regra é que não há regras. Frequentá-la fornece Ataque Furtivo +1d6 (cumulativo).'
-    }),
-    construcao('Casa de Prazeres', {
-      page: 317, categoria: 'Enganação', custo: '10 LO',
-      requisitos: 'Taverna.',
-      resumo: 'Recebe um favor uma vez por aventura',
-      description: 'Um lugar onde sonhos podem ser comprados, pelo menos por algumas horas. Uma vez por aventura, você pode usar a habilidade Favor (T20, p. 79). Se já possuí-la, recebe +5 no teste de Diplomacia para usá-la.'
-    }),
-    construcao('Palco', {
-      page: 321, categoria: 'Enganação', custo: '4 LO',
-      resumo: '+2 em Atuação',
-      description: 'Um tablado elevado para espetáculos artísticos. Apresentar-se com frequência mantém suas habilidades afiadas, fornecendo +2 em Atuação.'
-    }),
-    construcao('Trupe de Malabaristas', {
-      page: 322, categoria: 'Enganação', custo: '4 LO',
-      resumo: '+1 em Reflexos',
-      description: 'Estes acrobatas, mágicos e outros artistas podem divertir o regente e toda a sua corte, além de ensinar alguns truques úteis. Fornece +1 em Reflexos.'
-    })
-  );
-
-  // 5d. Construções de Religião (10)
-  entries.push(
-    construcao('Abadia', {
-      page: 316, categoria: 'Religião', custo: '12 LO',
-      resumo: 'Aprende uma magia divina',
-      description: 'Um centro de estudos repleto de livros sagrados que podem lhe ensinar os mistérios da fé. Você aprende uma magia divina de sua lista.'
-    }),
-    construcao('Capela', {
-      page: 317, categoria: 'Religião', custo: '5 LO',
-      resumo: '+2 em Religião',
-      description: 'Uma pequena construção voltada para preces. Fornece +2 em Religião.'
-    }),
-    construcao('Relicário', {
-      page: 322, categoria: 'Religião', custo: '8 LO',
-      requisitos: 'Capela.',
-      resumo: '+5 num teste de resistência uma vez por aventura',
-      description: 'Uma caixa, cofre ou armário onde um objeto sagrado é guardado. Uma vez por aventura, você recebe +5 num teste de resistência.'
-    }),
-    construcao('Mosteiro', {
-      page: 320, categoria: 'Religião', custo: '15 LO',
-      resumo: '+3 pontos de mana (apenas para conjuradores divinos)',
-      description: 'Uma habitação onde monges vivem em isolamento. Você recebe +3 pontos de mana, mas apenas se for um conjurador divino (como um clérigo ou druida).'
-    }),
-    construcao('Santuário', {
-      page: 322, categoria: 'Religião', custo: '4 LO',
-      resumo: 'Fornece um poder de druida',
-      description: 'Um lugar isolado, como uma gruta ou clareira escondida, ideal para venerar espíritos da natureza. Você recebe um poder de druida.'
-    }),
-    construcao('Bosque Sagrado', {
-      page: 317, categoria: 'Religião', custo: '5 LO',
-      requisitos: 'Santuário.',
-      resumo: 'Um companheiro animal não conta no limite de parceiros',
-      description: 'Esta mata isolada possui árvores entalhadas com runas. Se você possuir um ou mais companheiros animais, um deles não conta em seu limite de parceiros.'
-    }),
-    construcao('Círculo de Pedras', {
-      page: 317, categoria: 'Religião', custo: '10 LO',
-      requisitos: 'Santuário.',
-      resumo: 'Aumenta bônus de atributo de Forma Selvagem em +2',
-      description: 'Um círculo de pedras dispostas de forma a canalizar os poderes da natureza. Quando você usa Forma Selvagem, aumenta um dos bônus de atributo em +2.'
-    }),
-    construcao('Templo', {
-      page: 322, categoria: 'Religião', custo: '15 LO',
-      resumo: 'Fornece um poder de clérigo',
-      description: 'Um centro de devoção. Quando constrói um templo, você recebe um poder de clérigo.'
-    }),
-    construcao('Altar', {
-      page: 316, categoria: 'Religião', custo: '3 LO',
-      requisitos: 'Templo.',
-      resumo: 'Canalizar Energia aumenta para d8',
-      description: 'Esta mesa de pedra esculpida com um símbolo sagrado é o centro do culto em um templo. Quando usa a habilidade Canalizar Energia, o tipo de dado que você rola muda para d8.'
-    }),
-    construcao('Catedral', {
-      page: 317, categoria: 'Religião', custo: '20 LO',
-      requisitos: 'Templo.',
-      resumo: 'Dobra os efeitos de uma Missa',
-      description: 'Esta igreja grandiosa sedia grandes ritos. Uma vez por dia, os efeitos de uma de suas Missas são dobrados.'
-    })
-  );
-
-  // 5e. Construções de Misticismo (10)
-  entries.push(
-    construcao('Estante de Pergaminhos', {
-      page: 320, categoria: 'Misticismo', custo: '12 LO',
-      resumo: 'Aprende uma magia arcana',
-      img: ICONS.pergaminho,
-      description: 'Esta coleção de textos místicos permite que você descubra novos mistérios. Você aprende uma magia arcana.'
-    }),
-    construcao('Poço de Adivinhação', {
-      page: 321, categoria: 'Misticismo', custo: '10 LO',
-      resumo: 'Rola 2d20 num teste e usa o melhor uma vez por aventura',
-      description: 'Permite que o regente observe lugares ou épocas distantes. Uma vez por aventura, quando faz um teste, você pode rolar dois dados e usar o melhor resultado.'
-    }),
-    construcao('Salão dos Mistérios', {
-      page: 322, categoria: 'Misticismo', custo: '15 LO',
-      resumo: '+2 em Misticismo',
-      description: 'Um ambiente repleto de objetos do oculto, como livros, pergaminhos, cristais, ervas, runas e ossos. Fornece +2 em Misticismo.'
-    }),
-    construcao('Pedra de Maldições', {
-      page: 321, categoria: 'Misticismo', custo: '6 LO',
-      requisitos: 'Salão dos mistérios.',
-      resumo: 'Alvo sofre –5 em sua próxima resistência uma vez por aventura',
-      description: 'Uma pedra com símbolos pintados em sangue. Uma vez por aventura, uma criatura em alcance curto sofre –5 em seu próximo teste de resistência, se for realizado até o fim de seu próximo turno.'
-    }),
-    construcao('Sala de Meditação', {
-      page: 322, categoria: 'Misticismo', custo: '5 LO',
-      resumo: '+3 pontos de mana (apenas para conjuradores arcanos)',
-      description: 'Uma sala silenciosa onde você pode se conectar com suas energias místicas. Você recebe +3 pontos de mana, mas apenas se for um conjurador arcano (como um arcanista ou bardo).'
-    }),
-    construcao('Torre de Estudos', {
-      page: 322, categoria: 'Misticismo', custo: '10 LO',
-      resumo: 'Fornece um poder de arcanista',
-      description: 'Esta torre isolada permite que você se dedique ao aprendizado místico. Quando constrói uma torre de estudos, recebe um poder de arcanista cujos pré-requisitos cumpra.'
-    }),
-    construcao('Arena Arcana', {
-      page: 316, categoria: 'Misticismo', custo: '6 LO',
-      requisitos: 'Salão dos mistérios (Tabela 4-10 a lista sob Torre de Estudos).',
-      resumo: '+1 ponto de dano por dado de Raio Arcano',
-      description: 'Com espelhos capazes de conter efeitos destrutivos, esta sala é feita para treinar ataques mágicos. Você recebe +1 no dano de cada dado de seu Raio Arcano.'
-    }),
-    construcao('Câmara Mística', {
-      page: 317, categoria: 'Misticismo', custo: '15 LO',
-      requisitos: 'Torre de estudos.',
-      resumo: 'Pode usar um poder de aprimoramento uma vez por aventura',
-      description: 'Uma sala onde espirais de puro poder flutuam. Uma vez por aventura, você pode usar um poder de magia de aprimoramento, mesmo que não o possua, sem pagar PM por isso.'
-    }),
-    construcao('Círculo de Poder', {
-      page: 317, categoria: 'Misticismo', custo: '10 LO',
-      resumo: '+1 na CD de magias arcanas',
-      description: 'Um círculo de runas esculpidas no chão. A CD para resistir às suas magias arcanas aumenta em +1.'
-    }),
-    construcao('Linhas Místicas', {
-      page: 320, categoria: 'Misticismo', custo: '25 LO',
-      resumo: 'Recuperação de PM aumenta em +1/nível',
-      description: 'Você acessa linhas de energia que cruzam a terra e as canaliza para seu domínio. Sempre que você descansa, sua recuperação de pontos de mana aumenta em +1 por nível.'
-    })
-  );
-
-  // =========================================================================
-  // 6. DOMÍNIOS — UNIDADES MILITARES (PDF pp. 324–325; book pp. 322–323; Tabela 4-11) — 7
-  // =========================================================================
-  entries.push(
-    unidade('Camponeses', {
-      page: 323, construcaoReq: '—', custo: 'Convocar camponeses (1 LO gera 1d6 unidades)',
-      manutencao: '—', poder: '1/2', deslocamento: '9m', defesa: '10', dano: '1d6',
-      observacao: 'Convocados com a ação convocar camponeses; ficam disponíveis até o fim do turno e reduzem a popularidade em uma categoria.'
-    }),
-    unidade('Milícia', {
-      page: 323, construcaoReq: 'Campo de treinamento', custo: '1 LO',
-      manutencao: '0,25 LO', poder: '1', deslocamento: '9m', defesa: '16', dano: '1d8+1'
-    }),
-    unidade('Bandidos', {
-      page: 323, construcaoReq: 'Esconderijo', custo: '2 LO',
-      manutencao: '0,5 LO', poder: '1', deslocamento: '9m', defesa: '15', dano: '2d6'
-    }),
-    unidade('Guardas', {
-      page: 323, construcaoReq: 'Torre de guarnição', custo: '2 LO',
-      manutencao: '0,5 LO', poder: '2', deslocamento: '6m', defesa: '19', dano: '1d8+2'
-    }),
-    unidade('Arqueiros', {
-      page: 323, construcaoReq: 'Pista de arquearia', custo: '2 LO',
-      manutencao: '0,5 LO', poder: '2', deslocamento: '9m', defesa: '15', dano: '1d8',
-      observacao: 'Podem causar dano a criaturas em alcance médio.'
-    }),
-    unidade('Cães de Guerra', {
-      page: 323, construcaoReq: 'Canil', custo: '2 LO',
-      manutencao: '0,25 LO', poder: '2', deslocamento: '15m', defesa: '14', dano: '1d6+3'
-    }),
-    unidade('Cavaleiros', {
-      page: 323, construcaoReq: 'Pista de justa', custo: '6 LO',
-      manutencao: '1 LO', poder: '5', deslocamento: '12m', defesa: '24', dano: '1d8+3',
-      observacao: 'Se causarem dano na mesma rodada em que ficarem adjacentes ao alvo, causam +1d8 pontos de dano.'
+      img: 'systems/tormenta20/icons/itens/gerais/refeicao-comum.webp',
+      description: 'Você recebe +3 PV por patamar e pode comer até dois pratos especiais por dia, recebendo os benefícios de ambos (bônus iguais não se acumulam).',
+      effects: [
+        mkEff({
+          name: 'Bom de Garfo (+3 PV por patamar)',
+          img: 'systems/tormenta20/icons/itens/gerais/refeicao-comum.webp',
+          disabled: false,
+          description: 'Base +3 PV (patamar iniciante; ajuste manualmente para +6 veterano, +9 campeão, +12 lendário).',
+          changes: [addCh('system.attributes.pv.bonus', 3)]
+        })
+      ]
     })
   );
 

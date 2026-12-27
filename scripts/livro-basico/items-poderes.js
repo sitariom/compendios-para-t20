@@ -1240,13 +1240,13 @@ function buildPoderesGerais() {
       description: 'Você pode gastar uma ação de movimento e 2 PM para invocar a força, a rapidez ou o vigor dos loucos. Role 1d6 para receber +2 em Força (1 ou 2), Destreza (3 ou 4) ou Constituição (5 ou 6) até o fim da cena. Você pode usar este poder várias vezes, mas bônus no mesmo atributo não são cumulativos.',
       effects: [
         effOff('Poder Oculto (+2 Força)', godIcon(['Nimb']), 'Ative quando rolar 1 ou 2 no 1d6 (+2 em Força até o fim da cena).', [
-          { key: 'system.atributos.for.value', mode: 2, value: '2' }
+          { key: 'system.atributos.for.bonus', mode: 2, value: '2' }
         ]),
         effOff('Poder Oculto (+2 Destreza)', godIcon(['Nimb']), 'Ative quando rolar 3 ou 4 no 1d6 (+2 em Destreza até o fim da cena).', [
-          { key: 'system.atributos.des.value', mode: 2, value: '2' }
+          { key: 'system.atributos.des.bonus', mode: 2, value: '2' }
         ]),
         effOff('Poder Oculto (+2 Constituição)', godIcon(['Nimb']), 'Ative quando rolar 5 ou 6 no 1d6 (+2 em Constituição até o fim da cena).', [
-          { key: 'system.atributos.con.value', mode: 2, value: '2' }
+          { key: 'system.atributos.con.bonus', mode: 2, value: '2' }
         ])
       ]
     }),

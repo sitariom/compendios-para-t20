@@ -1,5 +1,26 @@
 # Changelog
 
+## v3.3.1 - 2026-12-27
+
+- **Evolução estrutural de `PUB-HEROIS-DE-ARTON` (Bases, Domínios, Distinções, Idades Variadas, ActiveEffects & ícones), migração `.value → .bonus` em `PUB-LIVRO-BASICO` e endurecimento do Gate D9**:
+  - **Bases & Domínios (`scripts/herois-de-arton/{actors,items-bases,items-dominios}.js`, `pub-herois-art-ameacas`, `pub-herois-art-bases`)**:
+    - Os **6 Tipos de Base** (`Centro de Poder`, `Empreendimento`, `Esconderijo`, `Fortificação`, `Móvel`, `Residência`) foram movidos de `Actor:bases` para `Item:comodo` (`preco: 0`, pasta `['Bases', 'Tipos de Base']`, tag `Não Ocupa Limite`, `transfer: false`).
+    - Criados **9 modelos de Domínio** (`Actor:bases`, `['Domínios', 'Modelos']`: Nível 0–7 + `Domínio Místico`).
+    - Criados/migrados **105 `Item:comodo` de Domínio** em `pub-herois-art-bases` (`80` Construções, `7` Unidades Militares, `9` Terrenos, `4` Cortes, `5` Popularidades), totalizando **177/177** itens (`152` `comodo` + `25` `mobilia`) com ActiveEffects (`transfer: false`, Gate D13).
+  - **Separação Distinção × Marca da Distinção (`items-distincoes-1.js`, `items-distincoes-2.js`, `build.js`)**:
+    - **36 `Distinção: <Nome>`** (lore + admissão, **0** efeitos, link `@UUID` `data-linked-marca="true"`) separadas de **36 poderes independentes `Marca da Distinção: <Nome>`** em `['Geral', 'Distinção', 'Marcas']`.
+  - **Idades Variadas (`scripts/herois-de-arton/items-idades.js`)**:
+    - Criados **7 poderes gerais de Faixa Etária** (`Criança` a `Ancião`) + **9 traços individuais** (`Idade: <Nome>`) em `['Geral', 'Geral', 'Idades Variadas']`, somando às **19 Complicações de Idade**.
+  - **Revisão de ActiveEffects e ícones em `PUB-HEROIS-DE-ARTON` (`items-magicos.js`, `items-encantos.js`, `items-equipamentos.js`, `items-opcionais.js`, `power-effects-extra.js`, `power-enrichment.js`)**:
+    - Corrigido bug em `magicWeapon`/`magicArmor` que descartava `opts.effects`/`opts.extraEffects` e adicionados **+39 novos ActiveEffects** (`armas`, `equipamentos`, `consumiveis`, `tesouros`, `poderes`) + `changes` situacionais em `Oficina`, `Docas` e `Arena Clandestina`.
+    - Total em `pub-herois-art-*`: **1.780 itens**, **846** com ActiveEffects, **725** com `changes`, **0** ícones SVG.
+    - As **22 Complicações de Classe** passaram a usar ícones oficiais de classe (`ataque-especial.webp`: `24 → 2`); **15 pratos e poderes culinários** diversificados (`prato-aventureiro.webp`: `21 → 4`); complicações de idade diversificadas (`caveira-maldita.webp`: `52 → 1`).
+  - **Migração `system.atributos.<atr>.value` → `.bonus` & Gate D9 (`scripts/validate-spec-conformance.js`, `scripts/test-v3-gates.js`)**:
+    - Migradas **30 linhas na origem / 43 ocorrências nos packs LevelDB** (`6` em `PUB-HEROIS-DE-ARTON` + `37` em `PUB-LIVRO-BASICO`), deixando **0** chaves `.value` em todos os **32 packs não-legado**.
+    - Gate D9 evoluído (`RAW_ATTR_VALUE_KEY_RE`) para bloquear `system.atributos.(for|des|con|int|sab|car).value` em ActiveEffects de qualquer pack não-legado.
+  - **Correção em `scripts/lib/v3-pack-writer.js`**: preserva `title: p.title ?? p.name` ao normalizar páginas de diários.
+  - **Validações**: `test:v3` (**33/33**), `validate-spec-conformance` (**47.634 checagens / 0 erros**, Gate D5 **4.787/4.787 `@UUID`**, Gate D12 **33/33** packs).
+
 ## v3.3.0 - 2026-12-27
 
 - **Adaptação integral de *Tormenta 20 — Heróis de Arton (JdA)* (`PUB-HEROIS-DE-ARTON`), auditoria completa das 332 páginas e evolução SDD / Gates D12–D14**:

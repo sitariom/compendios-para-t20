@@ -59,8 +59,17 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
   const races = itemDocs.filter((i) => i.type === 'race');
   const classes = itemDocs.filter((i) => i.type === 'classe');
   const spells = itemDocs.filter((i) => i.type === 'magia');
-  const comodos = itemDocs.filter((i) => i.type === 'comodo');
+  const comodoEntries = itemEntries.filter((e) => e.item.type === 'comodo');
+  const tiposBase = comodoEntries.filter((e) => e.folderPath?.[1] === 'Tipos de Base').map((e) => e.item);
+  const comodos = comodoEntries.filter((e) => e.folderPath?.[0] === 'Bases' && e.folderPath?.[1] === 'Cômodos').map((e) => e.item);
   const mobilias = itemDocs.filter((i) => i.type === 'mobilia');
+  const construcoes = comodoEntries.filter((e) => e.folderPath?.[0] === 'Domínios' && e.folderPath?.[1] === 'Construções').map((e) => e.item);
+  const unidades = comodoEntries.filter((e) => e.folderPath?.[0] === 'Domínios' && e.folderPath?.[1] === 'Unidades Militares').map((e) => e.item);
+  const terrenos = comodoEntries.filter((e) => e.folderPath?.[0] === 'Domínios' && e.folderPath?.[1] === 'Terrenos').map((e) => e.item);
+  const cortes = comodoEntries.filter((e) => e.folderPath?.[0] === 'Domínios' && e.folderPath?.[1] === 'Corte').map((e) => e.item);
+  const popularidades = comodoEntries.filter((e) => e.folderPath?.[0] === 'Domínios' && e.folderPath?.[1] === 'Popularidade').map((e) => e.item);
+  const baseModelDocs = baseDocs.filter((b) => b.name.startsWith('Base '));
+  const dominioModelDocs = baseDocs.filter((b) => b.name.startsWith('Domínio'));
   const powers = itemEntries.filter((e) => e.item.type === 'poder');
 
   const origensDesc = powers.filter((e) => e.item.name.startsWith('Origem: ')).map((e) => e.item);
@@ -72,6 +81,7 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
   const variantClassPowers = classPowers.filter((e) => !coreClassSlugs.has(e.item.system?.subtipo));
 
   const distSummaries = powers.filter((e) => e.item.name.startsWith('Distinção: ')).map((e) => e.item);
+  const distMarcas = powers.filter((e) => e.item.name.startsWith('Marca da Distinção: ')).map((e) => e.item);
   const distPowers = powers.filter((e) => e.item.system?.subtipo === 'distincao');
 
   const generalCombate = powers.filter((e) => e.item.system?.subtipo === 'combate').map((e) => e.item);
@@ -80,6 +90,8 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
   const generalTormenta = powers.filter((e) => e.item.system?.subtipo === 'tormenta').map((e) => e.item);
   const generalGrupo = powers.filter((e) => (e.item.system?.tags || []).includes('Poder de Grupo')).map((e) => e.item);
 
+  const faixasEtarias = powers.filter((e) => e.item.name.startsWith('Faixa Etária: ')).map((e) => e.item);
+  const idadeTracos = powers.filter((e) => e.item.name.startsWith('Idade: ')).map((e) => e.item);
   const complicacoes = powers.filter((e) => e.item.name.startsWith('Complicação: ')).map((e) => e.item);
   const complicacoesIdade = powers.filter((e) => e.item.name.startsWith('Complicação de Idade: ')).map((e) => e.item);
   const culinariaPoderes = powers
@@ -87,8 +99,6 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
     .map((e) => e.item);
   const papeis = powers.filter((e) => e.item.name.startsWith('Papel no Grupo: ')).map((e) => e.item);
   const objetivos = powers.filter((e) => e.item.name.startsWith('Objetivo Heroico: ')).map((e) => e.item);
-  const construcoes = powers.filter((e) => e.item.name.startsWith('Construção: ')).map((e) => e.item);
-  const unidades = powers.filter((e) => e.item.name.startsWith('Unidade Militar: ')).map((e) => e.item);
 
   const magicEntries = itemEntries.filter((e) => {
     const f0 = e.folderPath?.[0];
@@ -344,8 +354,10 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
             '<p>Construir uma base mínima exige uma <strong>ação entre aventuras</strong>, <strong>T$ 1.000</strong> e um teste de <strong>Nobreza CD 20</strong> (ou perícia justificada). Comprar uma base pronta custa <strong>3× o valor da tabela</strong>.</p>',
             'info'
           ),
-          sectionH2('Tipos de Bases (6)', 6),
-          gridLinks('actor', baseDocs.filter((b) => b.name.startsWith('Base — '))),
+          sectionH2('Tipos de Bases (não ocupam limite)', tiposBase.length),
+          gridLinks('item', tiposBase),
+          sectionH2('Modelos de Domínio (Actor:bases)', dominioModelDocs.length),
+          gridLinks('actor', dominioModelDocs),
           callout(
             'Macro de Gestão',
             `<p>Selecione o token de uma base no mapa ou escolha no seletor usando ${jLink('macro', 'Resumo da Base Selecionada')}.</p>`,
@@ -473,9 +485,15 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
           ),
           sectionH2('Tabelas de Eventos de Domínio', dominioTables.length),
           gridLinks('table', dominioTables),
-          sectionH2('Unidades Militares (Tabela 4-11)', unidades.length),
+          sectionH2('Terrenos (Tabela 4-9, Item:comodo)', terrenos.length),
+          gridLinks('item', terrenos),
+          sectionH2('Cortes (Item:comodo)', cortes.length),
+          gridLinks('item', cortes),
+          sectionH2('Popularidade (Item:comodo)', popularidades.length),
+          gridLinks('item', popularidades),
+          sectionH2('Unidades Militares (Tabela 4-11, Item:comodo)', unidades.length),
           gridLinks('item', unidades),
-          sectionH2('Construções de Domínio (Tabela 4-10)', construcoes.length),
+          sectionH2('Construções de Domínio (Tabela 4-10, Item:comodo)', construcoes.length),
           gridLinks('item', construcoes)
         ].join(''),
         { hubKey: 'bases', prev: '3. Domínios: Terrenos, Impostos & Regras', next: '' }
@@ -553,6 +571,10 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
             '<ul><li><strong>Envelhecendo:</strong> ao subir de faixa etária, ajuste tamanho, atributos, benefícios de origem e habilidades (ex.: criança → adolescente perde <em>Protegido dos Deuses</em> e ganha <em>Ímpeto Juvenil</em>; adolescente → jovem perde <em>Ímpeto Juvenil</em> e completa a origem).</li><li><strong>Histórias de Maioridade:</strong> comece a campanha com personagens crianças e, após algumas aventuras, faça um salto temporal retomando-os crescidos.</li><li><strong>Fonte da Juventude:</strong> opcionalmente, velhos (1 no d20) e anciões (1–3 no d20) rolam no início de cada aventura; se falharem, sofrem +1 complicação aleatória nessa última aventura antes de partir por causas naturais — motivando buscas por rejuvenescimento ou imortalidade.</li></ul>',
             'tip'
           ),
+          sectionH2('Poderes de Faixa Etária', faixasEtarias.length),
+          gridLinks('item', faixasEtarias),
+          sectionH2('Características Individuais de Idade', idadeTracos.length),
+          gridLinks('item', idadeTracos),
           sectionH2('Complicações de Idade (O Peso da Idade)', complicacoesIdade.length),
           gridLinks('item', complicacoesIdade)
         ].join(''),
@@ -755,7 +777,8 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
           sectionH2('Tormenta', generalTormenta.length), gridLinks('item', generalTormenta),
           sectionH2('Poderes de Grupo', generalGrupo.length), gridLinks('item', generalGrupo),
           sectionH2('Culinária Avançada (Poderes Gerais)', culinariaPoderes.length), gridLinks('item', culinariaPoderes),
-          sectionH2('Distinções (Resumo/Marca)', distSummaries.length), gridLinks('item', distSummaries),
+          sectionH2('Distinções (Admissão & Lore)', distSummaries.length), gridLinks('item', distSummaries),
+          sectionH2('Marcas da Distinção (Poderes Independentes)', distMarcas.length), gridLinks('item', distMarcas),
           sectionH2('Poderes de Distinção', distPowers.length), gridLinks('item', distPowers.map((e) => e.item))
         ].join(''),
         { hubKey: 'indice', prev: '5. Treinador & Variantes', next: '7. Equipamentos & Arsenal' }
@@ -789,8 +812,14 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
         'Índice — Cômodos, Mobílias, Complicações, Culinária & Domínios',
         `${comodos.length + mobilias.length} itens de base + ${complicacoes.length + complicacoesIdade.length + objetivos.length + papeis.length + culinariaEntries.length + culinariaPoderes.length + construcoes.length + unidades.length} itens de regras opcionais.`,
         [
+          sectionH2('Tipos de Base (não ocupam limite)', tiposBase.length), gridLinks('item', tiposBase),
           sectionH2('Cômodos (Base)', comodos.length), gridLinks('item', comodos),
           sectionH2('Mobílias (Base)', mobilias.length), gridLinks('item', mobilias),
+          sectionH2('Terrenos (Domínio)', terrenos.length), gridLinks('item', terrenos),
+          sectionH2('Cortes (Domínio)', cortes.length), gridLinks('item', cortes),
+          sectionH2('Popularidade (Domínio)', popularidades.length), gridLinks('item', popularidades),
+          sectionH2('Faixas Etárias (Idades Variadas)', faixasEtarias.length), gridLinks('item', faixasEtarias),
+          sectionH2('Características de Idade', idadeTracos.length), gridLinks('item', idadeTracos),
           sectionH2('Complicações', complicacoes.length), gridLinks('item', complicacoes),
           sectionH2('Complicações de Idade', complicacoesIdade.length), gridLinks('item', complicacoesIdade),
           sectionH2('Objetivos Heroicos', objetivos.length), gridLinks('item', objetivos),

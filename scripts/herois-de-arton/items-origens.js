@@ -683,4 +683,5 @@ function buildOrigens() {
   return entries;
 }
 
-module.exports = buildOrigens;
+const { enrichPowerEntries } = require('./power-enrichment');
+module.exports = () => enrichPowerEntries(buildOrigens());

@@ -376,7 +376,11 @@ async function buildAndWriteMaterial(spec, { apply = false } = {}) {
 
   // Journals
   for (const jSpec of spec.journals || []) {
-    const normPages = (jSpec.pages || []).map((p) => ({ ...p, text: String(p.text ?? p.content ?? '') }));
+    const normPages = (jSpec.pages || []).map((p) => ({
+      ...p,
+      title: p.title ?? p.name,
+      text: String(p.text ?? p.content ?? '')
+    }));
     const journalDoc = buildJournalEntry({ ...jSpec, pages: normPages, folder: null });
     const rawPages = Array.isArray(journalDoc.pages) ? journalDoc.pages : [];
     journalDoc._id = detId(`${spec.id}:journal:${journalDoc.name}`);

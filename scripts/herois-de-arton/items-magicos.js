@@ -29,6 +29,8 @@ const {
 const IM = 'systems/tormenta20/icons/itens/itens-magicos/';
 const EQ = 'systems/tormenta20/icons/itens/equipamentos/';
 const GE = 'systems/tormenta20/icons/itens/gerais/';
+const MG = 'systems/tormenta20/icons/magias/';
+const PE = 'systems/tormenta20/icons/poderes/classes/especialistas/';
 const SVG = 'systems/tormenta20/icons/svg/';
 
 function fmtPreco(preco) {
@@ -67,7 +69,7 @@ function magicWeapon(opts, {
   const entry = makeWeaponEntry({
     ...opts,
     description: `${header}${opts.description}`,
-    effects
+    effects: [...(opts.effects || []), ...effects]
   });
   const rolls = entry.item.system.rolls || [];
   const atk = rolls.find((r) => r.type === 'ataque');
@@ -100,7 +102,7 @@ function magicArmor(opts, {
   const entry = makeArmorEntry({
     ...opts,
     description: `${header}${opts.description}`,
-    extraEffects
+    extraEffects: [...(opts.extraEffects || []), ...extraEffects]
   });
   if (maxAtr !== null && entry.item.system?.armadura) {
     entry.item.system.armadura.maxAtr = maxAtr;
@@ -335,7 +337,21 @@ function buildItemsMagicos() {
       img: `${EQ}clava.webp`,
       page: 257,
       description: '<p><strong>Base:</strong> Clava maciça flamejante formidável.</p><p>Esta clava de madeira escura apresenta fendas que emitem calor e luz alaranjada. É uma clava maciça flamejante formidável; quando acerta um ataque com ela, você pode gastar 1 PM para aumentar o dano de fogo para +3d6.</p>'
-    }, { categoria: 'Maior', atkBonus: 2, dmgBonus: 2, extraDice: { formula: '1d6', tipo: 'fogo' } }),
+    }, {
+      categoria: 'Maior',
+      atkBonus: 2,
+      dmgBonus: 2,
+      extraDice: { formula: '1d6', tipo: 'fogo' },
+      effects: [
+        passiveEffect(
+          'Clava de Lava (+2d6 fogo extra — total +3d6, 1 PM)',
+          `${EQ}clava.webp`,
+          'Ative ao gastar 1 PM ao acertar um ataque (soma +2d6 ao +1d6 base de flamejante, totalizando +3d6 de fogo).',
+          [{ key: 'system.modificadores.dano.cac', value: '2d6' }],
+          { disabled: true }
+        )
+      ]
+    }),
 
     magicWeapon({
       name: 'Espada da Tempestade',
@@ -367,12 +383,21 @@ function buildItemsMagicos() {
       img: `${EQ}espada-longa.webp`,
       page: 257,
       description: '<p><strong>Base:</strong> Espada longa defensora formidável.</p><p>Uma espada longa defensora formidável com um cabo robusto e inscrições rúnicas protetoras. Uma vez por rodada, você pode gastar 3 PM para criar uma barreira que fornece RD 10 a você e todos os aliados em um raio de 6m por 1 rodada.</p>',
-      effects: [passiveEffect(
-        'Espada do Guardião (Defensora)',
-        `${EQ}espada-longa.webp`,
-        'Encanto Defensora: +2 na Defesa.',
-        [{ key: 'system.attributes.defesa.outros', value: '2' }]
-      )]
+      effects: [
+        passiveEffect(
+          'Espada do Guardião (Defensora)',
+          `${EQ}espada-longa.webp`,
+          'Encanto Defensora: +2 na Defesa.',
+          [{ key: 'system.attributes.defesa.outros', value: '2' }]
+        ),
+        passiveEffect(
+          'Espada do Guardião (Barreira: RD 10 — 3 PM, 1 rodada)',
+          `${EQ}espada-longa.webp`,
+          'Gaste 3 PM para fornecer RD 10 a você e aliados em raio de 6m por 1 rodada.',
+          [{ key: 'system.tracos.resistencias.dano.bonus', value: '10' }],
+          { disabled: true }
+        )
+      ]
     }, { categoria: 'Maior', atkBonus: 2, dmgBonus: 2 }),
 
     magicWeapon({
@@ -404,7 +429,23 @@ function buildItemsMagicos() {
       espacos: 0.5,
       img: `${IM}florete-fugaz.webp`,
       page: 258,
-      description: '<p><strong>Base:</strong> Florete leve formidável de mitral.</p><p>Um florete leve formidável de mitral, ornamentado com penas e linhas suaves. Você pode gastar 3 PM para ganhar deslocamento de voo 12m por 2 rodadas. Durante esse tempo, você recebe +5 na Defesa contra ataques à distância.</p>'
+      description: '<p><strong>Base:</strong> Florete leve formidável de mitral.</p><p>Um florete leve formidável de mitral, ornamentado com penas e linhas suaves. Você pode gastar 3 PM para ganhar deslocamento de voo 12m por 2 rodadas. Durante esse tempo, você recebe +5 na Defesa contra ataques à distância.</p>',
+      effects: [
+        passiveEffect(
+          'Florete do Vendaval (Voo 12m — 3 PM, 2 rodadas)',
+          `${IM}florete-fugaz.webp`,
+          'Gaste 3 PM para ganhar deslocamento de voo 12m por 2 rodadas.',
+          [{ key: 'system.attributes.movement.fly.base', mode: 5, value: '12' }],
+          { disabled: true }
+        ),
+        passiveEffect(
+          'Florete do Vendaval (+5 Defesa vs. ataques à distância em voo)',
+          `${IM}florete-fugaz.webp`,
+          'Durante o voo, recebe +5 na Defesa contra ataques à distância.',
+          [{ key: 'system.attributes.defesa.outros', value: '5' }],
+          { disabled: true }
+        )
+      ]
     }, { categoria: 'Média', atkBonus: 2, dmgBonus: 2 }),
 
     magicWeapon({
@@ -534,7 +575,20 @@ function buildItemsMagicos() {
       img: `${IM}punhal-traicoeiro.webp`,
       page: 258,
       description: '<p><strong>Base:</strong> Adaga formidável.</p><p>Uma adaga formidável curva feita de um material escuro e úmido, com cheiro de sal. Quando ataca com este punhal, você pode gastar 1 PM para causar +3d6 pontos de dano de ácido.</p>'
-    }, { categoria: 'Maior', atkBonus: 2, dmgBonus: 2 })
+    }, {
+      categoria: 'Maior',
+      atkBonus: 2,
+      dmgBonus: 2,
+      effects: [
+        passiveEffect(
+          'Punhal das Profundezas (+3d6 ácido, 1 PM)',
+          `${IM}punhal-traicoeiro.webp`,
+          'Ative ao gastar 1 PM ao atacar com este punhal (+3d6 pontos de dano de ácido).',
+          [{ key: 'system.modificadores.dano.geral', value: '3d6' }],
+          { disabled: true }
+        )
+      ]
+    })
   ];
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -573,14 +627,14 @@ function buildItemsMagicos() {
       penalidade: -5,
       espacos: 5,
       preco: 100000,
-      img: `${IM}carapaca-demoniaca.webp`,
+      img: `${IM}loriga-do-centuriao.webp`,
       page: 259,
       description: '<p><strong>Base:</strong> Armadura completa guardiã invulnerável (+10 Def, –5 PDA; guardiã +4 Def; invulnerável RD 5).</p><p>Esta armadura completa guardiã invulnerável feita de escamas douradas iridescentes é incrivelmente resistente. Você recebe redução de eletricidade, fogo e frio 10. Além disso, enquanto estiver com menos da metade dos seus pontos de vida, você pode emitir um rugido dracônico idêntico ao efeito de um item assustador (<em>Tormenta20</em>, p. 338).</p>'
     }, {
       categoria: 'Maior',
       extraEffects: [passiveEffect(
         'Armadura do Dragão Ancião (Resistências)',
-        `${IM}carapaca-demoniaca.webp`,
+        `${IM}loriga-do-centuriao.webp`,
         'RD 5 (invulnerável) e redução de eletricidade, fogo e frio 10.',
         [
           { key: 'system.tracos.resistencias.dano.bonus', value: '5' },
@@ -651,7 +705,7 @@ function buildItemsMagicos() {
         `${IM}armadura-da-luz.webp`,
         '+1 em Carisma (após um dia de uso) e +2 em testes de resistência (encanto protetora).',
         [
-          { key: 'system.atributos.car.value', value: '1' },
+          { key: 'system.atributos.car.bonus', value: '1' },
           { key: 'system.pericias.fort.outros', value: '2' },
           { key: 'system.pericias.refl.outros', value: '2' },
           { key: 'system.pericias.vont.outros', value: '2' }
@@ -733,7 +787,16 @@ function buildItemsMagicos() {
       img: `${IM}escudo-do-leao.webp`,
       page: 260,
       description: '<p><strong>Base:</strong> Escudo pesado defensor (+2 Def, –2 PDA; defensor +2 Def).</p><p>Este escudo pesado defensor é forjado no formato de uma asa gigante. Você recebe redução de dano 10 contra ataques à distância e pode lançar <em>Sopro das Uivantes</em> (CD Sab). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p>'
-    }, { categoria: 'Média' }),
+    }, {
+      categoria: 'Média',
+      extraEffects: [passiveEffect(
+        'Escudo do Grifo (RD 10 vs. ataques à distância)',
+        `${IM}escudo-do-leao.webp`,
+        'Redução de dano 10 contra ataques à distância (ative contra ataques à distância).',
+        [{ key: 'system.tracos.resistencias.dano.bonus', value: '10' }],
+        { disabled: true }
+      )]
+    }),
 
     magicArmor({
       name: 'Escudo do Trovão',
@@ -772,7 +835,10 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${IM}simbolo-abencoado.webp`,
       page: 262,
-      description: '<p>Este cálice pode ser luxuoso ou humilde — de ouro e adornado com gemas, ou de barro e feitio rústico —, conforme a divindade à qual foi consagrado. O custo de suas magias divinas diminui em –2 PM e todos os efeitos variáveis delas aumentam em +1 por dado.</p>'
+      description: '<p>Este cálice pode ser luxuoso ou humilde — de ouro e adornado com gemas, ou de barro e feitio rústico —, conforme a divindade à qual foi consagrado. O custo de suas magias divinas diminui em –2 PM e todos os efeitos variáveis delas aumentam em +1 por dado.</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-2' }],
+      effectDesc: '–2 PM no custo de magias divinas (ative ao lançar magias divinas).',
+      effectDisabled: true
     }),
 
     esotericoEspecifico({
@@ -780,9 +846,12 @@ function buildItemsMagicos() {
       categoria: 'Maior',
       preco: 60000,
       espacos: 1,
-      img: `${GE}orbe-cristalina.webp`,
+      img: `${MG}controlar-tempo.webp`,
       page: 262,
-      description: '<p>Este relógio de bolso com corpo de prata possui símbolos arcanos no lugar de números em seu mostrador, e permite manipular o tempo necessário para lançar magias arcanas. Quando lança uma magia arcana com execução de movimento, padrão ou completa, você pode gastar +4 PM para lançá-la como uma ação livre. Se você possuir o poder Magia Acelerada, em vez disso o custo para usá-lo diminui em –2 PM.</p>'
+      description: '<p>Este relógio de bolso com corpo de prata possui símbolos arcanos no lugar de números em seu mostrador, e permite manipular o tempo necessário para lançar magias arcanas. Quando lança uma magia arcana com execução de movimento, padrão ou completa, você pode gastar +4 PM para lançá-la como uma ação livre. Se você possuir o poder Magia Acelerada, em vez disso o custo para usá-lo diminui em –2 PM.</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-2' }],
+      effectDesc: 'Se possuir Magia Acelerada, reduz seu custo em –2 PM.',
+      effectDisabled: true
     }),
 
     esotericoEspecifico({
@@ -792,7 +861,10 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${GE}varinha-arcana.webp`,
       page: 262,
-      description: '<p><strong>Base:</strong> Varinha arcana.</p><p>Um esotérico ancestral, que já foi usado por diversos arquimagos ao longo da história artoniana… e absorveu um pouco do poder de cada um deles. A varinha milenar conta como uma varinha arcana, mas aumenta a CD para resistir a suas magias arcanas em +4 e aumenta todos os dados de dano de suas magias arcanas em um passo. É um item poderoso, mas exigente: se um inimigo passar em um teste de resistência contra uma magia sua, você perde 1 PV por PM gasto na magia.</p>'
+      description: '<p><strong>Base:</strong> Varinha arcana.</p><p>Um esotérico ancestral, que já foi usado por diversos arquimagos ao longo da história artoniana… e absorveu um pouco do poder de cada um deles. A varinha milenar conta como uma varinha arcana, mas aumenta a CD para resistir a suas magias arcanas em +4 e aumenta todos os dados de dano de suas magias arcanas em um passo. É um item poderoso, mas exigente: se um inimigo passar em um teste de resistência contra uma magia sua, você perde 1 PV por PM gasto na magia.</p>',
+      changes: [{ key: 'system.attributes.cd', value: '4' }],
+      effectDesc: '+4 na CD de magias arcanas (ative ao lançar magias arcanas).',
+      effectDisabled: true
     })
   ];
 
@@ -843,7 +915,10 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${IM}amuleto.webp`,
       page: 263,
-      description: '<p>Este amuleto de cristal translúcido é preso a uma corrente de prata e brilha quando exposto à luz. Você recebe resistência a ilusões +5 e pode lançar <em>Visão Mística</em>. Caso já conheça essa magia, pode lançá-la como uma ação livre.</p>'
+      description: '<p>Este amuleto de cristal translúcido é preso a uma corrente de prata e brilha quando exposto à luz. Você recebe resistência a ilusões +5 e pode lançar <em>Visão Mística</em>. Caso já conheça essa magia, pode lançá-la como uma ação livre.</p>',
+      changes: [{ key: 'system.modificadores.pericias.resistencia', value: '5' }],
+      effectDesc: 'Resistência a ilusões +5 (ative contra efeitos de ilusão).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -853,7 +928,10 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${IM}medalhao-deusa-da-vida.webp`,
       page: 263,
-      description: '<p>Este medalhão forjado em prata traz a figura de uma mão aberta. Quando você faz um teste para ajudar, o bônus que fornece aumenta em +2.</p>'
+      description: '<p>Este medalhão forjado em prata traz a figura de uma mão aberta. Quando você faz um teste para ajudar, o bônus que fornece aumenta em +2.</p>',
+      changes: [{ key: 'system.modificadores.pericias.geral', value: '2' }],
+      effectDesc: 'Ative ao fazer um teste para ajudar (+2 no bônus fornecido).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -882,7 +960,10 @@ function buildItemsMagicos() {
       espacos: 0.5,
       img: `${IM}anel-refletor.webp`,
       page: 263,
-      description: '<p>Um anel de ouro com uma pequena chama mágica viva que nunca se apaga. A chama mágica — na verdade um pequeno elemental — atua como um parceiro vigilante veterano e permite que você lance <em>Controlar Fogo</em> (se já puder lançar essa magia, seu custo diminui em –1 PM).</p>'
+      description: '<p>Um anel de ouro com uma pequena chama mágica viva que nunca se apaga. A chama mágica — na verdade um pequeno elemental — atua como um parceiro vigilante veterano e permite que você lance <em>Controlar Fogo</em> (se já puder lançar essa magia, seu custo diminui em –1 PM).</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-1' }],
+      effectDesc: 'Ative ao lançar Controlar Fogo (se já puder lançá-la: –1 PM). Também atua como parceiro vigilante veterano.',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -892,7 +973,10 @@ function buildItemsMagicos() {
       espacos: 0.5,
       img: `${IM}anel-invisilidade.webp`,
       page: 263,
-      description: '<p>Este anel de platina contém uma pequena pedra lunar que brilha suavemente. Você recebe resistência a efeitos mentais +5.</p>'
+      description: '<p>Este anel de platina contém uma pequena pedra lunar que brilha suavemente. Você recebe resistência a efeitos mentais +5.</p>',
+      changes: [{ key: 'system.modificadores.pericias.resistencia', value: '5' }],
+      effectDesc: 'Resistência a efeitos mentais +5 (ative contra efeitos mentais).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -914,7 +998,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${IM}cajado-da-vida.webp`,
       page: 263,
-      description: '<p>Este bastão de madeira de carvalho é gravado com símbolos antigos e irregulares que irradiam uma energia suave. Você pode gastar uma ação padrão e 3 PM para gerar um pulso de energia tranquilizante em um raio de 9m. Outras criaturas nessa área devem fazer um teste de Vontade (CD Sab); aquelas que falharem largam quaisquer armas que estejam empunhando e ficam pasmas por 1 rodada (apenas uma vez por cena). Além disso, você pode lançar <em>Guardião Divino</em>. Se já puder lançar essa magia, seu custo diminui em –1 PM.</p>'
+      description: '<p>Este bastão de madeira de carvalho é gravado com símbolos antigos e irregulares que irradiam uma energia suave. Você pode gastar uma ação padrão e 3 PM para gerar um pulso de energia tranquilizante em um raio de 9m. Outras criaturas nessa área devem fazer um teste de Vontade (CD Sab); aquelas que falharem largam quaisquer armas que estejam empunhando e ficam pasmas por 1 rodada (apenas uma vez por cena). Além disso, você pode lançar <em>Guardião Divino</em>. Se já puder lançar essa magia, seu custo diminui em –1 PM.</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-1' }],
+      effectDesc: 'Ative ao lançar Guardião Divino (se já puder lançá-la: –1 PM).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -962,8 +1049,8 @@ function buildItemsMagicos() {
       img: `${IM}manoplas-da-forca-do-ogro.webp`,
       page: 264,
       description: '<p>Estas braçadeiras de ferro negro são incrivelmente pesadas, mas fornecem um aumento massivo na força física do portador. Você recebe +4 em Força (somente após um dia de uso). Além disso, uma vez por cena, pode gastar 5 PM para aumentar esse bônus para +8 por 1 rodada.</p>',
-      changes: [{ key: 'system.atributos.for.value', value: '4' }],
-      effectDesc: '+4 em Força (somente após um dia de uso).'
+      changes: [{ key: 'system.atributos.for.bonus', value: '4' }],
+      effectDesc: '+4 em Força (somente após um dia de uso). Ative 5 PM manualmente (+4 Força extra por 1 rodada).'
     }),
 
     acessorioEspecifico({
@@ -973,7 +1060,9 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${IM}bracelete-ouro.webp`,
       page: 264,
-      description: '<p>Este bracelete de ouro adornado com um coração fornece +10 PV (somente após um dia de uso). Além disso, quando você é reduzido a 0 PV ou menos, pode gastar 2 PM para curar 2d8+2 PV por luz.</p>'
+      description: '<p>Este bracelete de ouro adornado com um coração fornece +10 PV (somente após um dia de uso). Além disso, quando você é reduzido a 0 PV ou menos, pode gastar 2 PM para curar 2d8+2 PV por luz.</p>',
+      changes: [{ key: 'system.attributes.pv.bonus', value: '10' }],
+      effectDesc: '+10 PV (somente após um dia de uso).'
     }),
 
     acessorioEspecifico({
@@ -995,7 +1084,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${GE}item-estrangeiro.webp`,
       page: 264,
-      description: '<p>Esta caixa de madeira pequena e simples não aparenta nada especial, sem adereços ou ornamentos. No entanto, quando é aberta, liberta ecos do passado: seus muitos compartimentos contêm partes de memórias antigas, diálogos e fatos históricos. Você pode gastar 3 PM para receber um bônus de +10 em um teste de perícia baseada em Inteligência que, a critério do mestre, se relacione a um evento passado.</p>'
+      description: '<p>Esta caixa de madeira pequena e simples não aparenta nada especial, sem adereços ou ornamentos. No entanto, quando é aberta, liberta ecos do passado: seus muitos compartimentos contêm partes de memórias antigas, diálogos e fatos históricos. Você pode gastar 3 PM para receber um bônus de +10 em um teste de perícia baseada em Inteligência que, a critério do mestre, se relacione a um evento passado.</p>',
+      changes: [{ key: 'system.pericias.conh.outros', value: '10' }],
+      effectDesc: '3 PM: +10 em teste de perícia de Inteligência (ex.: Conhecimento) ligado a evento passado.',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1007,7 +1099,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${GE}caneca.webp`,
       page: 264,
-      description: '<p>Este cálice de prata oferece ao portador o poder de comandar as águas. Você pode lançar <em>Controlar Água</em> (se já puder lançar essa magia, seu custo diminui em –1 PM).</p>'
+      description: '<p>Este cálice de prata oferece ao portador o poder de comandar as águas. Você pode lançar <em>Controlar Água</em> (se já puder lançar essa magia, seu custo diminui em –1 PM).</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-1' }],
+      effectDesc: 'Ative ao lançar Controlar Água (se já puder lançá-la: –1 PM).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1037,7 +1132,10 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${GE}chapeu-arcano.webp`,
       page: 264,
-      description: '<p>Este estranhíssimo “chapéu” na verdade tem o formato triangular de um telhado, com uma chaminé no topo, onde está alojado um ninho de pássaros ruidosos — que dizem ser raros animais planares sagrados de Tanna-Toh. Você recebe a habilidade Engenhosidade (<em>Tormenta20</em>, p. 68); caso já possua essa habilidade, o bônus fornecido por ela aumenta em +2.</p>'
+      description: '<p>Este estranhíssimo “chapéu” na verdade tem o formato triangular de um telhado, com uma chaminé no topo, onde está alojado um ninho de pássaros ruidosos — que dizem ser raros animais planares sagrados de Tanna-Toh. Você recebe a habilidade Engenhosidade (<em>Tormenta20</em>, p. 68); caso já possua essa habilidade, o bônus fornecido por ela aumenta em +2.</p>',
+      changes: [{ key: 'system.modificadores.pericias.geral', value: '2' }],
+      effectDesc: 'Ative ao usar Engenhosidade se já possuir a habilidade (+2 adicional no bônus).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1069,7 +1167,10 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${IM}bracadeiras-do-arqueiro.webp`,
       page: 264,
-      description: '<p>Este cinto de couro ajustável permite ao usuário acelerar seus movimentos com arcos e bestas. Você recebe a habilidade Ataque Extra (<em>Tormenta20</em>, p. 66), mas só pode usá-la com armas de disparo. Se já a possui, em vez disso o custo para usá-la com armas de disparo diminui em –1 PM.</p>'
+      description: '<p>Este cinto de couro ajustável permite ao usuário acelerar seus movimentos com arcos e bestas. Você recebe a habilidade Ataque Extra (<em>Tormenta20</em>, p. 66), mas só pode usá-la com armas de disparo. Se já a possui, em vez disso o custo para usá-la com armas de disparo diminui em –1 PM.</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-1' }],
+      effectDesc: 'Se já possuir Ataque Extra, reduz o custo em –1 PM com armas de disparo.',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1102,8 +1203,11 @@ function buildItemsMagicos() {
       img: `${IM}cinto-da-forca-do-gigante.webp`,
       page: 264,
       description: '<p>Este cinto de couro resistente aumenta a força do usuário para erguer peso. Você recebe +5 em testes de Atletismo para erguer peso e sua capacidade de carga aumenta em 5 espaços.</p>',
-      changes: [{ key: 'system.attributes.carga.bonus', value: '5' }],
-      effectDesc: '+5 espaços de capacidade de carga e +5 em Atletismo para erguer peso.'
+      changes: [
+        { key: 'system.attributes.carga.bonus', value: '5' },
+        { key: 'system.pericias.atle.outros', value: '5' }
+      ],
+      effectDesc: '+5 espaços de capacidade de carga e +5 em Atletismo (para erguer peso).'
     }),
 
     acessorioEspecifico({
@@ -1113,7 +1217,13 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${GE}ossos-de-monstro.webp`,
       page: 264,
-      description: '<p>Este colar rústico, feito com ossos e presas de monstros variados, invoca a fúria primeva de Megalokk. Você adquire a habilidade Fúria do bárbaro; caso já possua essa habilidade, seus bônus em testes de ataque e rolagens de dano aumentam em +1.</p>'
+      description: '<p>Este colar rústico, feito com ossos e presas de monstros variados, invoca a fúria primeva de Megalokk. Você adquire a habilidade Fúria do bárbaro; caso já possua essa habilidade, seus bônus em testes de ataque e rolagens de dano aumentam em +1.</p>',
+      changes: [
+        { key: 'system.modificadores.ataque.geral', value: '1' },
+        { key: 'system.modificadores.dano.geral', value: '1' }
+      ],
+      effectDesc: 'Se já possuir Fúria, +1 em testes de ataque e rolagens de dano durante a Fúria.',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1143,7 +1253,7 @@ function buildItemsMagicos() {
       categoria: 'Média',
       preco: 12000,
       espacos: 1,
-      img: `${IM}pingente.webp`,
+      img: `${MG}bola-de-fogo.webp`,
       page: 266,
       description: '<p>Este colar de ouro possui cinco pequenos rubis incrustados (ou 1d4+1 rubis, se for encontrado num tesouro). Você recebe redução de fogo 10 e pode lançar <em>Bola de Fogo</em> (CD Int ou Car; se já puder lançar essa magia, você recebe 2 PM para gastar em aprimoramentos dela). Quando lança <em>Bola de Fogo</em>, você pode gastar uma ação de movimento para arrancar e quebrar um dos rubis. Se fizer isso, aumenta a CD para resistir à magia em +2 e todos os dados de dano dela em um passo (ambos os efeitos são cumulativos com bônus de outros itens). Se quebrar todos os rubis, o colar perde seus poderes.</p>',
       changes: [{ key: 'system.tracos.resistencias.fogo.bonus', value: '10' }],
@@ -1171,7 +1281,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${IM}corda-da-escalada.webp`,
       page: 266,
-      description: '<p>Esta corda feita de fibras mágicas possui um feitiço de aprisionamento. Quando é usada para amarrar alguém, a CD do teste de Acrobacia para escapar aumenta em +20. Além disso, uma vítima amarrada tem sua força de vontade drenada, e fica alquebrada e esmorecida.</p>'
+      description: '<p>Esta corda feita de fibras mágicas possui um feitiço de aprisionamento. Quando é usada para amarrar alguém, a CD do teste de Acrobacia para escapar aumenta em +20. Além disso, uma vítima amarrada tem sua força de vontade drenada, e fica alquebrada e esmorecida.</p>',
+      changes: [{ key: 'system.attributes.cd', value: '20' }],
+      effectDesc: 'Ative ao calcular a CD de Acrobacia para escapar da corda (+20 CD; vítima fica alquebrada e esmorecida).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1184,24 +1297,34 @@ function buildItemsMagicos() {
       description: '<p>Esta tiara feita de galhos e folhas sempre verdes tem pequenas flores que se abrem ao toque. Ao vesti-la, você é considerado sob efeito da magia <em>Voz Divina</em> e pode lançar <em>Acalmar Animal</em> e <em>Controlar Plantas</em> (CD Sab; se já puder lançar uma dessas magias, pode lançá-la como uma ação de movimento).</p>'
     }),
 
-    acessorioEspecifico({
-      name: 'Coroa da Majestade Distorcida',
-      categoria: 'Média',
-      preco: 25500,
-      espacos: 1,
-      img: `${IM}coroa.webp`,
-      page: 266,
-      description: '<p>Esta coroa de prata escura é adornada com pedras de obsidiana. Usada por alguns monarcas, permite exercer uma aura de autoridade inquestionável. Você recebe +1 de Carisma (somente após um dia de uso) e pode lançar <em>Comando</em> (CD Car) como uma ação de movimento e com um bônus de +2 na CD. Contudo, aqueles que passam em seu teste de resistência uma única vez não podem mais ser afetados — talvez explicando algumas prisões ou banimentos sem motivo aparente…</p>',
-      changes: [{ key: 'system.atributos.car.value', value: '1' }],
-      effectDesc: '+1 em Carisma (somente após um dia de uso).'
-    }),
+    (() => {
+      const e = acessorioEspecifico({
+        name: 'Coroa da Majestade Distorcida',
+        categoria: 'Média',
+        preco: 25500,
+        espacos: 1,
+        img: `${IM}coroa.webp`,
+        page: 266,
+        description: '<p>Esta coroa de prata escura é adornada com pedras de obsidiana. Usada por alguns monarcas, permite exercer uma aura de autoridade inquestionável. Você recebe +1 de Carisma (somente após um dia de uso) e pode lançar <em>Comando</em> (CD Car) como uma ação de movimento e com um bônus de +2 na CD. Contudo, aqueles que passam em seu teste de resistência uma única vez não podem mais ser afetados — talvez explicando algumas prisões ou banimentos sem motivo aparente…</p>',
+        changes: [{ key: 'system.atributos.car.bonus', value: '1' }],
+        effectDesc: '+1 em Carisma (somente após um dia de uso).'
+      });
+      e.effects.push(passiveEffect(
+        'Coroa da Majestade Distorcida (+2 CD em Comando)',
+        `${IM}coroa.webp`,
+        'Bônus de +2 na CD ao lançar Comando através da coroa.',
+        [{ key: 'system.attributes.cd', value: '2' }],
+        { disabled: true }
+      ));
+      return e;
+    })(),
 
     acessorioEspecifico({
       name: 'Cristal da Voz Silenciosa',
       categoria: 'Menor',
       preco: 9000,
       espacos: 0.5,
-      img: `${IM}pingente.webp`,
+      img: `${IM}gema-da-telepatia.webp`,
       page: 266,
       description: '<p>Usado como pingente junto à garganta, este cristal permite ao usuário falar com uma voz mágica, audível apenas para as pessoas que ele selecionar, em alcance curto. Além de muito útil para comunicações secretas, o cristal também permite lançar magias sem necessidade de falar.</p>'
     }),
@@ -1244,6 +1367,9 @@ function buildItemsMagicos() {
       img: `${IM}pocao-oleo.webp`,
       page: 266,
       description: '<p>Este elixir de cor verde esmeralda permite ao usuário dividir sua consciência em duas partes. Quando ingerido, permite executar uma ação de movimento e uma ação padrão adicionais por rodada (esse efeito não se acumula com outros efeitos que concedem ações adicionais) até o fim da cena. Contudo, enquanto sua mente está dividida, você perde a capacidade de se focar plenamente em qualquer tarefa: sofre uma penalidade de –5 em testes de perícia (exceto testes feitos como reação) e é considerado em condição ruim para lançar magias (<em>Tormenta20</em>, p. 170). Além disso, quando o efeito acaba, você fica fatigado por 1 dia.</p>',
+      changes: [{ key: 'system.modificadores.pericias.geral', value: '-5' }],
+      effectDesc: '–5 em testes de perícia (exceto reações) enquanto a mente está dividida.',
+      effectDisabled: true,
       tags: ['Item Mágico', 'Acessório', 'Consumível']
     }),
 
@@ -1256,7 +1382,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${IM}espelho-da-oposicao.webp`,
       page: 266,
-      description: '<p>Este grande espelho é emoldurado em ferro e adornado com figuras de celestiais combatendo abissais. A imagem de qualquer criatura ou objeto refletida no espelho revela sua forma verdadeira, como a magia <em>Visão da Verdade</em> — sendo assim um item muitas vezes encontrado em locais de alta segurança. O espelho também pode ser utilizado por um conjurador como a superfície reflexiva para lançar <em>Vidência</em>, aumentando a CD dessa magia em +5 e estendendo seu efeito de <em>Visão da Verdade</em> ao alvo observado.</p>'
+      description: '<p>Este grande espelho é emoldurado em ferro e adornado com figuras de celestiais combatendo abissais. A imagem de qualquer criatura ou objeto refletida no espelho revela sua forma verdadeira, como a magia <em>Visão da Verdade</em> — sendo assim um item muitas vezes encontrado em locais de alta segurança. O espelho também pode ser utilizado por um conjurador como a superfície reflexiva para lançar <em>Vidência</em>, aumentando a CD dessa magia em +5 e estendendo seu efeito de <em>Visão da Verdade</em> ao alvo observado.</p>',
+      changes: [{ key: 'system.attributes.cd', value: '5' }],
+      effectDesc: '+5 na CD de Vidência lançada através do espelho.',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1280,7 +1409,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${GE}panela.webp`,
       page: 267,
-      description: '<p>Esta enorme frigideira de adamante, gravada com runas dos anões, é amplamente utilizada pelos maiores chefs de Doherimm. É um instrumento de Ofício (cozinheiro) que fornece +5 nessa perícia. Também pode ser usada como uma maça maciça formidável de adamante ou, em situações de emergência, como um escudo pesado defensor de adamante que, por não ter suportes próprios, exige as duas mãos.</p>'
+      description: '<p>Esta enorme frigideira de adamante, gravada com runas dos anões, é amplamente utilizada pelos maiores chefs de Doherimm. É um instrumento de Ofício (cozinheiro) que fornece +5 nessa perícia. Também pode ser usada como uma maça maciça formidável de adamante ou, em situações de emergência, como um escudo pesado defensor de adamante que, por não ter suportes próprios, exige as duas mãos.</p>',
+      changes: [{ key: 'system.pericias.ofic.bonus', value: '5' }],
+      effectDesc: 'Ative para aplicar +5 em Ofício (cozinheiro) — desative se não estiver usando Ofício (cozinheiro).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1304,7 +1436,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${IM}gema-elemental.webp`,
       page: 267,
-      description: '<p>Esta gema preciosa foi abençoada por uma ou mais divindades malignas do Panteão, tipicamente Aharadak, Arsenal, Kallyadranoch e outras que canalizam energia negativa. O custo de suas habilidades mágicas que causam dano de trevas diminui em –2 PM.</p>'
+      description: '<p>Esta gema preciosa foi abençoada por uma ou mais divindades malignas do Panteão, tipicamente Aharadak, Arsenal, Kallyadranoch e outras que canalizam energia negativa. O custo de suas habilidades mágicas que causam dano de trevas diminui em –2 PM.</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-2' }],
+      effectDesc: '–2 PM em habilidades mágicas que causam dano de trevas.',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1316,7 +1451,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${IM}gema-da-luminosidade.webp`,
       page: 267,
-      description: '<p>Esta gema preciosa foi abençoada por Lena, Marah, Thyatis ou outra divindade piedosa. Você pode lançar a magia <em>Purificação</em>. Caso seja devoto de uma divindade que canaliza energia positiva e/ou já conheça essa magia, seu custo diminui em –1 PM (essas reduções são cumulativas entre si).</p>'
+      description: '<p>Esta gema preciosa foi abençoada por Lena, Marah, Thyatis ou outra divindade piedosa. Você pode lançar a magia <em>Purificação</em>. Caso seja devoto de uma divindade que canaliza energia positiva e/ou já conheça essa magia, seu custo diminui em –1 PM (essas reduções são cumulativas entre si).</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-1' }],
+      effectDesc: '–1 PM em Purificação (devoto de energia positiva e/ou já conhece a magia).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1352,7 +1490,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${IM}lanterna-da-revelacao.webp`,
       page: 267,
-      description: '<p>Esta lâmpada de cristal contém uma chama dourada que nunca apaga. Quando sua cobertura é removida, ela projeta ilusões perfeitamente detalhadas de qualquer coisa que o usuário deseje — você pode lançar a magia <em>Criar Ilusão</em>, mas apenas para efeitos visuais (CD Int; se já puder lançar essa magia, recebe 2 PM para gastar em aprimoramentos dela). Contudo, a perfeição absoluta das imagens aumenta a CD para resistir à magia em +5.</p>'
+      description: '<p>Esta lâmpada de cristal contém uma chama dourada que nunca apaga. Quando sua cobertura é removida, ela projeta ilusões perfeitamente detalhadas de qualquer coisa que o usuário deseje — você pode lançar a magia <em>Criar Ilusão</em>, mas apenas para efeitos visuais (CD Int; se já puder lançar essa magia, recebe 2 PM para gastar em aprimoramentos dela). Contudo, a perfeição absoluta das imagens aumenta a CD para resistir à magia em +5.</p>',
+      changes: [{ key: 'system.attributes.cd', value: '5' }],
+      effectDesc: '+5 na CD de Criar Ilusão (efeitos visuais).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1362,24 +1503,37 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${IM}manto-do-fascinio.webp`,
       page: 267,
-      description: '<p>Esta máscara de marfim ornada com linhas em vermelho vivo é muitas vezes vista em representações recentes de Hyninn. Usando-a, você parece estar em vários lugares, e em nenhum. Você pode lançar <em>Imagem Espelhada</em> (se já puder lançar essa magia, pode lançá-la como uma ação de movimento e seu custo diminui em –1 PM).</p>'
-    }),
-
-    acessorioEspecifico({
-      name: 'Máscara do Predador',
-      categoria: 'Média',
-      preco: 22500,
-      espacos: 1,
-      img: `${IM}caveira-maldita.webp`,
-      page: 267,
-      description: '<p>Esta máscara metálica rústica amplifica os sentidos do caçador, facilitando o rastreio de sua presa. Você recebe +5 em testes de Investigação para procurar e em testes de Sobrevivência para rastrear. Você também recebe a habilidade Marca da Presa do caçador. Se já a possui, o custo para usá-la diminui em –1 PM (essa redução não conta para suas habilidades baseadas no total de PM gastos em Marca da Presa).</p>',
-      changes: [
-        { key: 'system.pericias.inve.outros', value: '5' },
-        { key: 'system.pericias.sobr.outros', value: '5' }
-      ],
-      effectDesc: '+5 em Investigação (procurar) e Sobrevivência (rastrear) — ative conforme a situação.',
+      description: '<p>Esta máscara de marfim ornada com linhas em vermelho vivo é muitas vezes vista em representações recentes de Hyninn. Usando-a, você parece estar em vários lugares, e em nenhum. Você pode lançar <em>Imagem Espelhada</em> (se já puder lançar essa magia, pode lançá-la como uma ação de movimento e seu custo diminui em –1 PM).</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-1' }],
+      effectDesc: 'Ative ao lançar Imagem Espelhada (se já puder lançá-la: ação de movimento e –1 PM).',
       effectDisabled: true
     }),
+
+    (() => {
+      const e = acessorioEspecifico({
+        name: 'Máscara do Predador',
+        categoria: 'Média',
+        preco: 22500,
+        espacos: 1,
+        img: `${PE}marca-presa.webp`,
+        page: 267,
+        description: '<p>Esta máscara metálica rústica amplifica os sentidos do caçador, facilitando o rastreio de sua presa. Você recebe +5 em testes de Investigação para procurar e em testes de Sobrevivência para rastrear. Você também recebe a habilidade Marca da Presa do caçador. Se já a possui, o custo para usá-la diminui em –1 PM (essa redução não conta para suas habilidades baseadas no total de PM gastos em Marca da Presa).</p>',
+        changes: [
+          { key: 'system.pericias.inve.outros', value: '5' },
+          { key: 'system.pericias.sobr.outros', value: '5' }
+        ],
+        effectDesc: '+5 em Investigação (procurar) e Sobrevivência (rastrear) — ative conforme a situação.',
+        effectDisabled: true
+      });
+      e.effects.push(passiveEffect(
+        'Máscara do Predador (–1 PM em Marca da Presa)',
+        `${PE}marca-presa.webp`,
+        'Se já possuir Marca da Presa, reduz seu custo em –1 PM.',
+        [{ key: 'system.modificadores.custoPM', value: '-1' }],
+        { disabled: true }
+      ));
+      return e;
+    })(),
 
     acessorioEspecifico({
       name: 'Monóculo da Franqueza',
@@ -1394,19 +1548,29 @@ function buildItemsMagicos() {
       effectDisabled: true
     }),
 
-    acessorioEspecifico({
-      name: 'Ocarina da Melodia Distante',
-      categoria: 'Menor',
-      preco: 9000,
-      espacos: 1,
-      type: 'tesouro',
-      tipo: 'geral',
-      img: `${IM}flauta-fantasma.webp`,
-      page: 267,
-      description: '<p>Este instrumento musical feito de porcelana fornece +2 em Atuação. Contudo, seu verdadeiro potencial só é revelado quando é tocado por um bardo — o bônus em Atuação aumenta para +5 e o alcance de suas Músicas de bardo aumenta em um passo (de curto para médio e de médio para longo).</p>',
-      changes: [{ key: 'system.pericias.atua.outros', value: '2' }],
-      effectDesc: '+2 em Atuação (+5 se for bardo).'
-    }),
+    (() => {
+      const e = acessorioEspecifico({
+        name: 'Ocarina da Melodia Distante',
+        categoria: 'Menor',
+        preco: 9000,
+        espacos: 1,
+        type: 'tesouro',
+        tipo: 'geral',
+        img: `${IM}flauta-fantasma.webp`,
+        page: 267,
+        description: '<p>Este instrumento musical feito de porcelana fornece +2 em Atuação. Contudo, seu verdadeiro potencial só é revelado quando é tocado por um bardo — o bônus em Atuação aumenta para +5 e o alcance de suas Músicas de bardo aumenta em um passo (de curto para médio e de médio para longo).</p>',
+        changes: [{ key: 'system.pericias.atua.outros', value: '2' }],
+        effectDesc: '+2 em Atuação.'
+      });
+      e.effects.push(passiveEffect(
+        'Ocarina da Melodia Distante (Bardo: +3 Atuação extra, total +5)',
+        `${IM}flauta-fantasma.webp`,
+        'Se for bardo, o bônus total em Atuação aumenta para +5 (+3 adicional).',
+        [{ key: 'system.pericias.atua.outros', value: '3' }],
+        { disabled: true }
+      ));
+      return e;
+    })(),
 
     acessorioEspecifico({
       name: 'Óculos da Revelação',
@@ -1435,7 +1599,7 @@ function buildItemsMagicos() {
       espacos: 0.5,
       type: 'tesouro',
       tipo: 'geral',
-      img: `${SVG}scroll-unfurled.svg`,
+      img: `${MG}mapear.webp`,
       page: 268,
       description: '<p>Um pergaminho preto que parece conter constelações em sua superfície. Desenrolado, projeta um mapa celeste mágico que revela localizações ocultas, caminhos seguros ou perigos iminentes. Fornece +5 em testes de Sobrevivência para orientar-se e rastrear, e em testes de Percepção para evitar ser surpreendido por inimigos nos ermos.</p>',
       changes: [
@@ -1465,9 +1629,12 @@ function buildItemsMagicos() {
       espacos: 0.5,
       type: 'tesouro',
       tipo: 'geral',
-      img: `${SVG}scroll-unfurled.svg`,
+      img: `${GE}organizador-de-pergaminhos.webp`,
       page: 268,
-      description: '<p>Esta pena, que brilha em tom roxo escuro, pertencia a um malafex — tipo de corvo mágico sagrado de Nimb. Conta como instrumentos de Ofício (escriba) aprimorado. Uma vez por cena, você pode gastar uma ação completa para desenhar um monstro em um pergaminho ou outra superfície que aceite tinta. Faça um teste de Ofício (escriba) com CD 10. Se passar, você lança o efeito básico de <em>Conjurar Monstro</em> sem gastar PM. Para cada 5 pontos pelos quais o resultado do teste exceder a CD, você recebe +1 PM para gastar em aprimoramentos. Você pode usar esse efeito mesmo sem ser treinado no Ofício apropriado (mas talvez o monstro invocado seja um pouco… esquisito).</p>'
+      description: '<p>Esta pena, que brilha em tom roxo escuro, pertencia a um malafex — tipo de corvo mágico sagrado de Nimb. Conta como instrumentos de Ofício (escriba) aprimorado. Uma vez por cena, você pode gastar uma ação completa para desenhar um monstro em um pergaminho ou outra superfície que aceite tinta. Faça um teste de Ofício (escriba) com CD 10. Se passar, você lança o efeito básico de <em>Conjurar Monstro</em> sem gastar PM. Para cada 5 pontos pelos quais o resultado do teste exceder a CD, você recebe +1 PM para gastar em aprimoramentos. Você pode usar esse efeito mesmo sem ser treinado no Ofício apropriado (mas talvez o monstro invocado seja um pouco… esquisito).</p>',
+      changes: [{ key: 'system.modificadores.pericias.geral', value: '2' }],
+      effectDesc: 'Instrumento de Ofício (escriba) aprimorado: ative apenas em testes de Ofício (escriba) (+2).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1477,7 +1644,7 @@ function buildItemsMagicos() {
       espacos: 0.5,
       type: 'consumivel',
       tipo: 'pergaminho',
-      img: `${SVG}scroll-unfurled.svg`,
+      img: `${IM}tomo-da-compreensao.webp`,
       page: 268,
       description: '<p>Este perigoso pergaminho contém uma revelação divina tão poderosa e terrível que pode destruir a mente do leitor (avisos a esse respeito estão gravados no estojo externo). Abrir e olhar o pergaminho exige fazer um teste de Vontade (CD 40). Nenhum tipo de habilidade ou efeito que conceda sucessos automáticos ou permita escolher 10 funciona para esse teste. Em caso de falha, sua mente se despedaça — você sofre o efeito debilidade de <em>Rogar Maldição</em>, em sua versão permanente. Contudo, em caso de sucesso, você pode imediatamente lançar <em>Intervenção Divina</em>, para qualquer divindade que deseje, sem precisar gastar ou sacrificar PM, independente do efeito que peça. Uma vez utilizado, o pergaminho se desfaz em cinzas; o mesmo acontece com a verdade revelada, sendo impossível uma mente mortal contê-la.</p>',
       tags: ['Item Mágico', 'Acessório', 'Consumível']
@@ -1514,7 +1681,10 @@ function buildItemsMagicos() {
       tipo: 'geral',
       img: `${GE}bolsa-de-po.webp`,
       page: 268,
-      description: '<p>Este saco de algodão cru parece conter uma brisa constante. Quando aberto, libera um vento silencioso que pode ser usado para purificar ambientes, suavizar quedas ou aliviar calor extremo. Você pode lançar <em>Criar Elementos</em> (apenas ar), <em>Queda Suave</em> e <em>Suporte Ambiental</em> (apenas contra calor). Se já puder lançar qualquer dessas magias, seu custo diminui em –1 PM.</p>'
+      description: '<p>Este saco de algodão cru parece conter uma brisa constante. Quando aberto, libera um vento silencioso que pode ser usado para purificar ambientes, suavizar quedas ou aliviar calor extremo. Você pode lançar <em>Criar Elementos</em> (apenas ar), <em>Queda Suave</em> e <em>Suporte Ambiental</em> (apenas contra calor). Se já puder lançar qualquer dessas magias, seu custo diminui em –1 PM.</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '-1' }],
+      effectDesc: 'Ative ao lançar Criar Elementos (ar), Queda Suave ou Suporte Ambiental (calor) se já puder lançá-las (–1 PM).',
+      effectDisabled: true
     }),
 
     acessorioEspecifico({
@@ -1630,43 +1800,59 @@ function buildItemsMagicos() {
   //    (15 maldições de armas + 17 maldições de armaduras, escudos e acessórios)
   // ═══════════════════════════════════════════════════════════════════════════
   const maldicoesArmas = [
-    maldicaoEntry({ name: 'Maldição de Arma: Acalentadora', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>A arma tem a estranha tendência de socorrer os aflitos… mas apenas os aflitos errados. Sempre que você acerta um ataque em um inimigo que esteja sofrendo uma condição negativa, você remove essa condição.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Avarenta', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Reduza todo dano causado pela arma para o múltiplo de 10 mais próximo (ex.: 15 vira 10; 29 vira 20).</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Bailarina', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Sempre que quiser se mover em combate, precisa passar em um teste de Atuação (CD 10 + seu nível) ou não consegue se mover. Além disso, seu deslocamento é diminuído à metade.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Carente', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Se <em>Purificação</em> (+3 PM) for lançada sobre você e você soltar o item, ele reaparece em sua mão 1d4 rodadas depois! <em>Lendas e Histórias</em> revela como livrar-se dele em definitivo.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Frustrante', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Quando você erra um ataque com a arma, fica frustrado; se já estiver frustrado, fica esmorecido. Só é anulado com acerto crítico (um por condição), mas volta ao errar novamente.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Hesitante', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Sempre que fizer um acerto crítico, deve rolar novamente o ataque para confirmá-lo; se errar, vira acerto normal.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Indecisa', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Se houver mais de um inimigo em combate, você deve sempre decidir aleatoriamente qual deles atacar em sua rodada, mesmo que precise gastar toda a rodada se deslocando.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Isenta', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Sempre que você causa uma condição negativa a um inimigo, sofre essa mesma condição.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Mendicante', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 271, description: '<p>Você precisa gastar 1 tibar sempre que fizer um ataque comum com ela, ou 1 TO por ataque se quiser usar qualquer habilidade com a arma.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Preguiçosa', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Você só pode atacar com a arma em rodadas alternadas e não pode fazer nenhum outro tipo de ataque nas rodadas em que não está atacando com ela.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Pró-Criatura', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Sempre que causa dano a um inimigo de um determinado tipo de criatura, a arma em vez disso cura a mesma quantidade de PV.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Pueril/Idosa', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>A cada combate, a arma faz você rejuvenescer ou envelhecer um ano (definido aleatoriamente ao encontrar a arma; veja <em>Tormenta20</em>, p. 108 ou p. 288).</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Acalentadora', scope: 'Arma', img: `${EQ}maca.webp`, page: 271, description: '<p>A arma tem a estranha tendência de socorrer os aflitos… mas apenas os aflitos errados. Sempre que você acerta um ataque em um inimigo que esteja sofrendo uma condição negativa, você remove essa condição.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Avarenta', scope: 'Arma', img: `${EQ}espada-curta.webp`, page: 271, description: '<p>Reduza todo dano causado pela arma para o múltiplo de 10 mais próximo (ex.: 15 vira 10; 29 vira 20).</p>' }),
+    maldicaoEntry({
+      name: 'Maldição de Arma: Bailarina',
+      scope: 'Arma',
+      img: `${EQ}florete.webp`,
+      page: 271,
+      description: '<p>Sempre que quiser se mover em combate, precisa passar em um teste de Atuação (CD 10 + seu nível) ou não consegue se mover. Além disso, seu deslocamento é diminuído à metade.</p>',
+      changes: [{ key: 'system.attributes.movement.walk.base', mode: 1, value: '0.5' }],
+      effectDesc: 'Maldição Bailarina: deslocamento reduzido à metade.'
+    }),
+    maldicaoEntry({ name: 'Maldição de Arma: Carente', scope: 'Arma', img: `${EQ}adaga.webp`, page: 271, description: '<p>Se <em>Purificação</em> (+3 PM) for lançada sobre você e você soltar o item, ele reaparece em sua mão 1d4 rodadas depois! <em>Lendas e Histórias</em> revela como livrar-se dele em definitivo.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Frustrante', scope: 'Arma', img: `${EQ}clava.webp`, page: 271, description: '<p>Quando você erra um ataque com a arma, fica frustrado; se já estiver frustrado, fica esmorecido. Só é anulado com acerto crítico (um por condição), mas volta ao errar novamente.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Hesitante', scope: 'Arma', img: `${EQ}cimitarra.webp`, page: 271, description: '<p>Sempre que fizer um acerto crítico, deve rolar novamente o ataque para confirmá-lo; se errar, vira acerto normal.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Indecisa', scope: 'Arma', img: `${EQ}mangual.webp`, page: 271, description: '<p>Se houver mais de um inimigo em combate, você deve sempre decidir aleatoriamente qual deles atacar em sua rodada, mesmo que precise gastar toda a rodada se deslocando.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Isenta', scope: 'Arma', img: `${EQ}chicote.webp`, page: 271, description: '<p>Sempre que você causa uma condição negativa a um inimigo, sofre essa mesma condição.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Mendicante', scope: 'Arma', img: `${EQ}foice.webp`, page: 271, description: '<p>Você precisa gastar 1 tibar sempre que fizer um ataque comum com ela, ou 1 TO por ataque se quiser usar qualquer habilidade com a arma.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Preguiçosa', scope: 'Arma', img: `${EQ}tacape.webp`, page: 272, description: '<p>Você só pode atacar com a arma em rodadas alternadas e não pode fazer nenhum outro tipo de ataque nas rodadas em que não está atacando com ela.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Pró-Criatura', scope: 'Arma', img: `${EQ}lanca.webp`, page: 272, description: '<p>Sempre que causa dano a um inimigo de um determinado tipo de criatura, a arma em vez disso cura a mesma quantidade de PV.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Pueril/Idosa', scope: 'Arma', img: `${EQ}bordao.webp`, page: 272, description: '<p>A cada combate, a arma faz você rejuvenescer ou envelhecer um ano (definido aleatoriamente ao encontrar a arma; veja <em>Tormenta20</em>, p. 108 ou p. 288).</p>' }),
     maldicaoEntry({
       name: 'Maldição de Arma: Temerária',
       scope: 'Arma',
-      img: `${IM}caveira-maldita.webp`,
+      img: `${EQ}machado-de-guerra.webp`,
       page: 272,
       description: '<p>Esta arma balança em suas mãos, deixando sua guarda aberta no pior momento possível. Você sofre –2 na Defesa.</p>',
       changes: [{ key: 'system.attributes.defesa.outros', value: '-2' }],
       effectDesc: 'Maldição Temerária: –2 na Defesa.'
     }),
-    maldicaoEntry({ name: 'Maldição de Arma: Trágica', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Se o grupo usa a regra de Falhas Críticas (p. 300), role duas vezes e o mestre escolhe o pior resultado. Caso contrário, você é obrigado a usá-la (uma rolagem por falha crítica).</p>' }),
-    maldicaoEntry({ name: 'Maldição de Arma: Vaidosa', scope: 'Arma', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Você precisa gastar 1 hora no início de cada dia bajulando-a e polindo sua lâmina. Caso contrário, não pode atacar com a arma nem de qualquer outra forma (inclui armas naturais e ataques desarmados).</p>' })
+    maldicaoEntry({ name: 'Maldição de Arma: Trágica', scope: 'Arma', img: `${EQ}montante.webp`, page: 272, description: '<p>Se o grupo usa a regra de Falhas Críticas (p. 300), role duas vezes e o mestre escolhe o pior resultado. Caso contrário, você é obrigado a usá-la (uma rolagem por falha crítica).</p>' }),
+    maldicaoEntry({ name: 'Maldição de Arma: Vaidosa', scope: 'Arma', img: `${EQ}espada-longa.webp`, page: 272, description: '<p>Você precisa gastar 1 hora no início de cada dia bajulando-a e polindo sua lâmina. Caso contrário, não pode atacar com a arma nem de qualquer outra forma (inclui armas naturais e ataques desarmados).</p>' })
   ];
 
   const maldicoesProtecoes = [
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Amargo', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Você precisa passar em Vontade (CD 20) para usar qualquer item ingerido e, diariamente, para se alimentar o suficiente (falha impõe fome e sede).</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Antipático', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Todos os NPCs que você encontra pela primeira vez têm atitude uma categoria pior com relação a você.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Carente', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Como a maldição de arma Carente: mesmo após <em>Purificação</em> (+3 PM), o item retorna em 1d4 rodadas.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Cético', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Sempre que lançar uma magia, deve passar em Misticismo (arcana) ou Religião (divina) contra a CD da magia; se falhar, a magia falha e os PM são gastos mesmo assim.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Conspurcador', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Qualquer item consumível imbuído de magia divina (como água benta ou poção divina) que você toque perde suas propriedades permanentemente.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Desastrado', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Em combate, sempre que se mover deve passar em Acrobacia (CD 10 + seu nível) ou fica caído.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Desengonçado', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>O item é muito mais pesado e desajeitado do que deveria: ocupa +2 espaços que o normal.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Amargo', scope: 'Armadura/Escudo/Acessório', img: `${IM}pocao-granada.webp`, page: 272, description: '<p>Você precisa passar em Vontade (CD 20) para usar qualquer item ingerido e, diariamente, para se alimentar o suficiente (falha impõe fome e sede).</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Antipático', scope: 'Armadura/Escudo/Acessório', img: `${IM}coroa.webp`, page: 272, description: '<p>Todos os NPCs que você encontra pela primeira vez têm atitude uma categoria pior com relação a você.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Carente', scope: 'Armadura/Escudo/Acessório', img: `${IM}anel.webp`, page: 272, description: '<p>Como a maldição de arma Carente: mesmo após <em>Purificação</em> (+3 PM), o item retorna em 1d4 rodadas.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Cético', scope: 'Armadura/Escudo/Acessório', img: `${IM}chapeu-do-disfarse.webp`, page: 272, description: '<p>Sempre que lançar uma magia, deve passar em Misticismo (arcana) ou Religião (divina) contra a CD da magia; se falhar, a magia falha e os PM são gastos mesmo assim.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Conspurcador', scope: 'Armadura/Escudo/Acessório', img: `${IM}simbolo-abencoado.webp`, page: 272, description: '<p>Qualquer item consumível imbuído de magia divina (como água benta ou poção divina) que você toque perde suas propriedades permanentemente.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Desastrado', scope: 'Armadura/Escudo/Acessório', img: `${IM}botas-velozes.webp`, page: 272, description: '<p>Em combate, sempre que se mover deve passar em Acrobacia (CD 10 + seu nível) ou fica caído.</p>' }),
+    maldicaoEntry({
+      name: 'Maldição de Proteção/Acessório: Desengonçado',
+      scope: 'Armadura/Escudo/Acessório',
+      img: `${EQ}armadura-completa.webp`,
+      page: 272,
+      description: '<p>O item é muito mais pesado e desajeitado do que deveria: ocupa +2 espaços que o normal.</p>',
+      changes: [{ key: 'system.attributes.carga.bonus', value: '-2' }],
+      effectDesc: 'Maldição Desengonçado: –2 de capacidade de carga (item ocupa +2 espaços).'
+    }),
     maldicaoEntry({
       name: 'Maldição de Proteção/Acessório: Desleixado',
       scope: 'Armadura/Escudo/Acessório',
-      img: `${IM}caveira-maldita.webp`,
+      img: `${GE}andrajos-de-aldeao.webp`,
       page: 272,
       description: '<p>Você sempre parece sujo e descabelado, sofrendo –5 em todas as perícias baseadas em Carisma. Sua entrada pode ser barrada em ambientes refinados.</p>',
       changes: [
@@ -1680,15 +1866,35 @@ function buildItemsMagicos() {
       ],
       effectDesc: 'Maldição Desleixado: –5 em todas as perícias baseadas em Carisma.'
     }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Do Contra', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Quando um aliado lança uma magia em você, é obrigado a fazer um teste de Vontade (CD da magia) sem poder falhar voluntariamente; se passar, evita os efeitos.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Esfomeado', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 272, description: '<p>Você precisa consumir o dobro de comida por dia e duas unidades de qualquer item ingerido (gastando as ações) para que ele tenha efeito.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Exaustivo', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 273, description: '<p>O custo em pontos de mana de suas habilidades aumenta em +1 PM.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Fotofóbico', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 273, description: '<p>Sempre que está em ambiente com iluminação normal, você fica ofuscado e não recebe nenhum bônus para enxergar no escuro.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Ignorante', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 273, description: '<p>Sempre que for fazer qualquer teste (inclui ataques e resistências), deve primeiro passar em Inteligência (CD 10 + seu nível) ou sofre falha automática.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Maroto', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 273, description: '<p>Sempre que for sacar um item, decida aleatoriamente qual item carregado foi sacado (exceto itens vestidos).</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Modesto', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 273, description: '<p>Sempre que fizer um teste da perícia na qual tem o maior modificador (exceto Luta e Pontaria), role dois dados e fique com o pior resultado.</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Perdulário', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 273, description: '<p>Você perde 10% de todo dinheiro carregado a cada semana (ou um item aleatório caso não carregue dinheiro).</p>' }),
-    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Surrupiado', scope: 'Armadura/Escudo/Acessório', img: `${IM}caveira-maldita.webp`, page: 273, description: '<p>O item assume a aparência de algo que pertence a alguém importante no local. Esconder o item exige um teste de Ladinagem para ocultar por cena.</p>' })
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Do Contra', scope: 'Armadura/Escudo/Acessório', img: `${EQ}escudo-pesado.webp`, page: 272, description: '<p>Quando um aliado lança uma magia em você, é obrigado a fazer um teste de Vontade (CD da magia) sem poder falhar voluntariamente; se passar, evita os efeitos.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Esfomeado', scope: 'Armadura/Escudo/Acessório', img: `${IM}cinto-do-campeao.webp`, page: 272, description: '<p>Você precisa consumir o dobro de comida por dia e duas unidades de qualquer item ingerido (gastando as ações) para que ele tenha efeito.</p>' }),
+    maldicaoEntry({
+      name: 'Maldição de Proteção/Acessório: Exaustivo',
+      scope: 'Armadura/Escudo/Acessório',
+      img: `${EQ}loriga-segmentada.webp`,
+      page: 273,
+      description: '<p>O custo em pontos de mana de suas habilidades aumenta em +1 PM.</p>',
+      changes: [{ key: 'system.modificadores.custoPM', value: '1' }],
+      effectDesc: 'Maldição Exaustivo: +1 PM no custo de suas habilidades.'
+    }),
+    maldicaoEntry({
+      name: 'Maldição de Proteção/Acessório: Fotofóbico',
+      scope: 'Armadura/Escudo/Acessório',
+      img: `${IM}elmo-teletransporte.webp`,
+      page: 273,
+      description: '<p>Sempre que está em ambiente com iluminação normal, você fica ofuscado e não recebe nenhum bônus para enxergar no escuro.</p>',
+      changes: [
+        { key: 'system.modificadores.ataque.geral', value: '-2' },
+        { key: 'system.pericias.perc.outros', value: '-2' }
+      ],
+      effectDesc: 'Maldição Fotofóbico (ofuscado em luz normal): –2 em ataque e Percepção.',
+      effectDisabled: true
+    }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Ignorante', scope: 'Armadura/Escudo/Acessório', img: `${IM}tiara.webp`, page: 273, description: '<p>Sempre que for fazer qualquer teste (inclui ataques e resistências), deve primeiro passar em Inteligência (CD 10 + seu nível) ou sofre falha automática.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Maroto', scope: 'Armadura/Escudo/Acessório', img: `${IM}luvas-da-delicadeza.webp`, page: 273, description: '<p>Sempre que for sacar um item, decida aleatoriamente qual item carregado foi sacado (exceto itens vestidos).</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Modesto', scope: 'Armadura/Escudo/Acessório', img: `${IM}manto-elfico.webp`, page: 273, description: '<p>Sempre que fizer um teste da perícia na qual tem o maior modificador (exceto Luta e Pontaria), role dois dados e fique com o pior resultado.</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Perdulário', scope: 'Armadura/Escudo/Acessório', img: `${IM}amuleto.webp`, page: 273, description: '<p>Você perde 10% de todo dinheiro carregado a cada semana (ou um item aleatório caso não carregue dinheiro).</p>' }),
+    maldicaoEntry({ name: 'Maldição de Proteção/Acessório: Surrupiado', scope: 'Armadura/Escudo/Acessório', img: `${IM}manto-da-resistencia.webp`, page: 273, description: '<p>O item assume a aparência de algo que pertence a alguém importante no local. Esconder o item exige um teste de Ladinagem para ocultar por cena.</p>' })
   ];
 
   // ═══════════════════════════════════════════════════════════════════════════
@@ -1761,7 +1967,14 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${EQ}mangual.webp`,
       page: 275,
-      description: '<p><strong>Base:</strong> Boleadeira precisa de arremesso dilacerante flamejante magnífica.</p><p>A icônica arma hynne de Leon e Sandro Galtran. Possui as seguintes habilidades:</p><ul><li><strong>Captura:</strong> +5 em testes de manobra para agarrar à distância; contra criaturas Pequenas ou menores, pode agarrar alvos adjacentes com um único teste.</li><li><strong>Arrastar:</strong> ação de movimento para fazer novo teste de agarrar e arrastar criaturas agarradas até 9m em qualquer direção.</li><li><strong>Nova Arma:</strong> sob comando, transforma-se em maça-estrela anticriatura (mortos-vivos), picareta anticriatura (gigantes) ou lança anticriatura (dragões), mantendo todos os demais encantos e poderes.</li></ul>'
+      description: '<p><strong>Base:</strong> Boleadeira precisa de arremesso dilacerante flamejante magnífica.</p><p>A icônica arma hynne de Leon e Sandro Galtran. Possui as seguintes habilidades:</p><ul><li><strong>Captura:</strong> +5 em testes de manobra para agarrar à distância; contra criaturas Pequenas ou menores, pode agarrar alvos adjacentes com um único teste.</li><li><strong>Arrastar:</strong> ação de movimento para fazer novo teste de agarrar e arrastar criaturas agarradas até 9m em qualquer direção.</li><li><strong>Nova Arma:</strong> sob comando, transforma-se em maça-estrela anticriatura (mortos-vivos), picareta anticriatura (gigantes) ou lança anticriatura (dragões), mantendo todos os demais encantos e poderes.</li></ul>',
+      effects: [passiveEffect(
+        'O Kailash (Captura: +5 agarrar à distância)',
+        `${EQ}mangual.webp`,
+        '+5 em testes de manobra para agarrar à distância (ative ao agarrar).',
+        [{ key: 'system.pericias.pont.outros', value: '5' }],
+        { disabled: true }
+      )]
     }, {
       atkBonus: 4,
       dmgBonus: 4,
@@ -1789,7 +2002,16 @@ function buildItemsMagicos() {
       atkBonus: 5,
       dmgBonus: 5,
       tags: ['Artefato', 'Item Mágico', 'Item Inteligente'],
-      folderPath: ['Artefatos']
+      folderPath: ['Artefatos'],
+      effects: [
+        passiveEffect(
+          'Lorde Enxame — Anticriatura (Humanoides, +2d8)',
+          `${IM}espada-sortuda.webp`,
+          'Ative ao atacar humanoides (encanto anticriatura; +2d8 de dano extra e 1×/rodada pode gastar 2 PM para atacar novamente ou usar efeito venenoso).',
+          [{ key: 'system.modificadores.dano.cac', value: '2d8' }],
+          { disabled: true }
+        )
+      ]
     }),
 
     makeGearEntry({
@@ -1806,8 +2028,9 @@ function buildItemsMagicos() {
       effects: [passiveEffect(
         'O Monóculo da Verdade',
         `${GE}luneta.webp`,
-        '+10 em Iniciativa, Intuição e Percepção (+10 PM após um dia de uso).',
+        '+10 PM (após um dia de uso) e +10 em Iniciativa, Intuição e Percepção.',
         [
+          { key: 'system.attributes.pm.bonus', value: '10' },
           { key: 'system.pericias.inic.outros', value: '10' },
           { key: 'system.pericias.intu.outros', value: '10' },
           { key: 'system.pericias.perc.outros', value: '10' }
@@ -1828,7 +2051,14 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${IM}vingadora-sagrada.webp`,
       page: 276,
-      description: '<p><strong>Base:</strong> Espada longa certeira cruel elétrica formidável.</p><p>Conhecida como “a Iniciadora de Guerras”, Slash Calliber é uma espada sarcástica e inconveniente. Você pode lançar <em>Relâmpago</em> (ou reduz seu custo em –1 PM).</p><p><strong>Arma Inteligente:</strong> Artefato (nível 20); Ego 31, Int 1, Sab –1, Car 5 e 25 PM; Perícias Enganação +21, Intimidação +21, Intuição +18, Percepção +18; Magias <em>Compreensão</em>, <em>Relâmpago</em> (CD 25, atributo-chave Carisma). Capaz de falar (mais do que devia) e possui visão no escuro.</p>'
+      description: '<p><strong>Base:</strong> Espada longa certeira cruel elétrica formidável.</p><p>Conhecida como “a Iniciadora de Guerras”, Slash Calliber é uma espada sarcástica e inconveniente. Você pode lançar <em>Relâmpago</em> (ou reduz seu custo em –1 PM).</p><p><strong>Arma Inteligente:</strong> Artefato (nível 20); Ego 31, Int 1, Sab –1, Car 5 e 25 PM; Perícias Enganação +21, Intimidação +21, Intuição +18, Percepção +18; Magias <em>Compreensão</em>, <em>Relâmpago</em> (CD 25, atributo-chave Carisma). Capaz de falar (mais do que devia) e possui visão no escuro.</p>',
+      effects: [passiveEffect(
+        'Slash Calliber (–1 PM em Relâmpago)',
+        `${IM}vingadora-sagrada.webp`,
+        'Se já puder lançar Relâmpago, reduz seu custo em –1 PM.',
+        [{ key: 'system.modificadores.custoPM', value: '-1' }],
+        { disabled: true }
+      )]
     }, {
       atkBonus: 3,
       dmgBonus: 3,
@@ -1851,7 +2081,29 @@ function buildItemsMagicos() {
       espacos: 2,
       img: `${IM}arco-do-juramento.webp`,
       page: 277,
-      description: '<p><strong>Base:</strong> Arco longo atroz preciso pungente magnífico (+6 em ataque e dano).</p><p>O arco sagrado do último rei élfico de Lenórienn, ofertado pela própria Glórienn. Se você for elfo e/ou devoto de Glórienn, recebe um bônus adicional cumulativo de +1 em testes de ataque e rolagens de dano (+2 se for ambos). Além disso, você soma seu Carisma ao dano.</p>'
+      description: '<p><strong>Base:</strong> Arco longo atroz preciso pungente magnífico (+6 em ataque e dano).</p><p>O arco sagrado do último rei élfico de Lenórienn, ofertado pela própria Glórienn. Se você for elfo e/ou devoto de Glórienn, recebe um bônus adicional cumulativo de +1 em testes de ataque e rolagens de dano (+2 se for ambos). Além disso, você soma seu Carisma ao dano.</p>',
+      effects: [
+        passiveEffect(
+          'A Vingança de Khinlanas (Elfo OU Devoto de Glórienn: +1)',
+          `${IM}arco-do-juramento.webp`,
+          'Se for elfo OU devoto de Glórienn, recebe +1 adicional em ataque e dano.',
+          [
+            { key: 'system.modificadores.ataque.geral', value: '1' },
+            { key: 'system.modificadores.dano.geral', value: '1' }
+          ],
+          { disabled: true }
+        ),
+        passiveEffect(
+          'A Vingança de Khinlanas (Elfo E Devoto de Glórienn: +2)',
+          `${IM}arco-do-juramento.webp`,
+          'Se for elfo E devoto de Glórienn, recebe +2 adicional em ataque e dano.',
+          [
+            { key: 'system.modificadores.ataque.geral', value: '2' },
+            { key: 'system.modificadores.dano.geral', value: '2' }
+          ],
+          { disabled: true }
+        )
+      ]
     }, {
       atkBonus: 6,
       dmgBonus: 6,
@@ -1873,7 +2125,33 @@ function buildItemsMagicos() {
       espacos: 1,
       img: `${EQ}espada-curta.webp`,
       page: 277,
-      description: '<p><strong>Base:</strong> Espada curta formidável.</p><p>A espada sagrada de execução do Império de Jade (脇座死, “morte ao lado”). Qualquer criatura inteligente (Int –3 ou maior) que veja seu reflexo na lâmina enxerga o momento da própria morte e recebe +2 na Defesa e em testes de resistência. Quando o evento profetizado se aproxima, porém, ela sofre –10 na Defesa e em testes de resistência, e qualquer ataque que a acerte é um crítico automático. Quando a morte prevista não envolve combate, os efeitos mudam (ex.: +5 em Fortitude contra doenças, mas falha automaticamente ao contatar a peste profetizada). Caso a causa seja completamente eliminada, o futuro pode mudar.</p>'
+      description: '<p><strong>Base:</strong> Espada curta formidável.</p><p>A espada sagrada de execução do Império de Jade (脇座死, “morte ao lado”). Qualquer criatura inteligente (Int –3 ou maior) que veja seu reflexo na lâmina enxerga o momento da própria morte e recebe +2 na Defesa e em testes de resistência. Quando o evento profetizado se aproxima, porém, ela sofre –10 na Defesa e em testes de resistência, e qualquer ataque que a acerte é um crítico automático. Quando a morte prevista não envolve combate, os efeitos mudam (ex.: +5 em Fortitude contra doenças, mas falha automaticamente ao contatar a peste profetizada). Caso a causa seja completamente eliminada, o futuro pode mudar.</p>',
+      effects: [
+        passiveEffect(
+          'Wakizashi da Morte (Profecia: +2 Def e Resistências)',
+          `${EQ}espada-curta.webp`,
+          'Após ver seu reflexo na lâmina, recebe +2 na Defesa e em testes de resistência.',
+          [
+            { key: 'system.attributes.defesa.outros', value: '2' },
+            { key: 'system.pericias.fort.outros', value: '2' },
+            { key: 'system.pericias.refl.outros', value: '2' },
+            { key: 'system.pericias.vont.outros', value: '2' }
+          ],
+          { disabled: true }
+        ),
+        passiveEffect(
+          'Wakizashi da Morte (Evento Profetizado: –10 Def e Resistências)',
+          `${EQ}espada-curta.webp`,
+          'Quando o evento profetizado se aproxima: –10 na Defesa e em testes de resistência.',
+          [
+            { key: 'system.attributes.defesa.outros', value: '-10' },
+            { key: 'system.pericias.fort.outros', value: '-10' },
+            { key: 'system.pericias.refl.outros', value: '-10' },
+            { key: 'system.pericias.vont.outros', value: '-10' }
+          ],
+          { disabled: true }
+        )
+      ]
     }, {
       atkBonus: 2,
       dmgBonus: 2,

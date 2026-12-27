@@ -767,4 +767,5 @@ function buildPoderesGerais() {
   ];
 }
 
-module.exports = buildPoderesGerais;
+const { enrichPowerEntries } = require('./power-enrichment');
+module.exports = () => enrichPowerEntries(buildPoderesGerais());

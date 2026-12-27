@@ -174,7 +174,7 @@ function aumentoDeAtributo(subtipo, label, page, img) {
     description: 'Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.',
     effects: [
       fxOff(`Aumento de Atributo (${label}) (+1)`, img || CLASS_DEFAULT_ICON[subtipo], 'Ajuste o atributo escolhido (+1). Por padrão aplica em Força.', [
-        { key: 'system.atributos.for.value', mode: 2, value: '1' }
+        { key: 'system.atributos.for.bonus', mode: 2, value: '1' }
       ])
     ]
   });
@@ -267,7 +267,7 @@ function buildArcanista() {
       description: 'Você recebe +2 em Carisma. Se uma criatura passar no teste de resistência contra uma magia de encantamento ou ilusão lançada por você, você fica alquebrado até o final da cena.',
       effects: [
         fxOn('Linhagem Feérica — Superior (+2 Car)', CLS_ICO.linhagemFeer, 'Concede +2 em Carisma.', [
-          { key: 'system.atributos.car.value', mode: 2, value: '2' }
+          { key: 'system.atributos.car.bonus', mode: 2, value: '2' }
         ])
       ]
     }),
@@ -1956,7 +1956,7 @@ function buildDruida() {
       description: '<strong>Básica (3 PM):</strong> Destreza +2 e duas armas naturais (1d6 cada, crítico 19); ao agredir, pode atacar com ambas sofrendo –2 em ataques até o próximo turno. <strong>Aprimorada (6 PM):</strong> Des +4, deslocamento +3m, armas naturais 1d8, tamanho Grande (–2 Furtividade, +2 manobra). <strong>Superior (10 PM):</strong> Des +6, deslocamento +6m, armas naturais 1d10, tamanho Grande.',
       effects: [
         fxOff('Forma Ágil — Básica (+2 Des)', def, 'Forma Ágil básica (ajuste para Aprimorada +4 ou Superior +6).', [
-          { key: 'system.atributos.des.value', mode: 2, value: '2' }
+          { key: 'system.atributos.des.bonus', mode: 2, value: '2' }
         ])
       ]
     }),
@@ -1968,7 +1968,7 @@ function buildDruida() {
       description: '<strong>Básica (3 PM):</strong> Força +3, Defesa +2 e uma arma natural (1d8). <strong>Aprimorada (6 PM):</strong> For +5, Defesa +4, arma natural 2d6, tamanho Grande (–2 Furtividade, +2 manobra). <strong>Superior (10 PM):</strong> For +10, Defesa +6, arma natural 4d6, tamanho Enorme (–5 Furtividade, +5 manobra).',
       effects: [
         fxOff('Forma Feroz — Básica (+3 For, +2 Defesa)', def, 'Forma Feroz básica (ajuste para Aprimorada ou Superior).', [
-          { key: 'system.atributos.for.value', mode: 2, value: '3' },
+          { key: 'system.atributos.for.bonus', mode: 2, value: '3' },
           { key: 'system.attributes.defesa.bonus', mode: 2, value: '2' }
         ])
       ]
@@ -1994,7 +1994,7 @@ function buildDruida() {
       description: '<strong>Básica (3 PM):</strong> Destreza +2, arma natural (1d4), tamanho Pequeno (+2 Furtividade, –2 manobra). <strong>Aprimorada (6 PM):</strong> Des +4, tamanho Minúsculo (+5 Furtividade, –5 manobra). <strong>Superior (10 PM):</strong> Des +6, voo 18m, tamanho Minúsculo.',
       effects: [
         fxOff('Forma Sorrateira — Básica (+2 Des, +2 Furtividade)', def, 'Forma Sorrateira básica (ajuste para Aprimorada ou Superior).', [
-          { key: 'system.atributos.des.value', mode: 2, value: '2' },
+          { key: 'system.atributos.des.bonus', mode: 2, value: '2' },
           { key: 'system.pericias.furt.outros', mode: 2, value: '2' }
         ])
       ]
@@ -2007,7 +2007,7 @@ function buildDruida() {
       description: '<strong>Básica (3 PM):</strong> Destreza +2, arma natural (1d6) e um benefício: deslocamento 15m, escalada 9m ou natação 9m. <strong>Aprimorada (6 PM):</strong> Des +4, arma natural 1d6, deslocamento 18m, escalada 12m ou natação 12m. <strong>Superior (10 PM):</strong> Des +6, arma natural 1d6, natação 18m ou voo 24m.',
       effects: [
         fxOff('Forma Veloz — Básica (+2 Des)', def, 'Forma Veloz básica (ajuste deslocamento e bônus para Aprimorada ou Superior).', [
-          { key: 'system.atributos.des.value', mode: 2, value: '2' }
+          { key: 'system.atributos.des.bonus', mode: 2, value: '2' }
         ])
       ]
     })

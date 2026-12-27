@@ -571,7 +571,7 @@ function buildItemsMagicos() {
       img: `${IM}couraca-do-comando.webp`,
       page: 340,
       description: '<p><strong>Armadura Específica (Maior)</strong> — Base: Couraça banhada a ouro sob medida defensora.</p><p>Irradia uma aura de autoridade. Você recebe +1 em Carisma. Se usar o poder Comandar, o bônus fornecido aumenta para +2.</p>',
-      extraChanges: [{ key: 'system.atributos.car.value', mode: 2, value: '1' }]
+      extraChanges: [{ key: 'system.atributos.car.bonus', mode: 2, value: '1' }]
     }),
 
     magicArmor({
@@ -1020,7 +1020,7 @@ function buildItemsMagicos() {
       img: `${IM}brincos.webp`,
       page: 342,
       description: '<p>Este par de brincos de safira aguça o raciocínio. Você recebe +1 em Inteligência (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.int.value', mode: 2, value: '1' }],
+      changes: [{ key: 'system.atributos.int.bonus', mode: 2, value: '1' }],
       effectDesc: 'Concede +1 em Inteligência (após um dia de uso).'
     }),
     acessorio({
@@ -1030,7 +1030,7 @@ function buildItemsMagicos() {
       img: `${IM}luvas-da-delicadeza.webp`,
       page: 344,
       description: '<p>Estas luvas de tecido fino permitem manipulação delicada. Você recebe +1 em Destreza (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.des.value', mode: 2, value: '1' }],
+      changes: [{ key: 'system.atributos.des.bonus', mode: 2, value: '1' }],
       effectDesc: 'Concede +1 em Destreza (após um dia de uso).'
     }),
     acessorio({
@@ -1040,7 +1040,7 @@ function buildItemsMagicos() {
       img: `${IM}manoplas-da-forca-do-ogro.webp`,
       page: 344,
       description: '<p>Este par de luvas é feito de couro grosso com rebites de ferro. Você recebe +1 em Força (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.for.value', mode: 2, value: '1' }],
+      changes: [{ key: 'system.atributos.for.bonus', mode: 2, value: '1' }],
       effectDesc: 'Concede +1 em Força (após um dia de uso).'
     }),
     acessorio({
@@ -1060,7 +1060,7 @@ function buildItemsMagicos() {
       img: `${IM}manto-do-fascinio.webp`,
       page: 344,
       description: '<p>Este manto de veludo possui bordados de ouro. Você recebe +1 em Carisma (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.car.value', mode: 2, value: '1' }],
+      changes: [{ key: 'system.atributos.car.bonus', mode: 2, value: '1' }],
       effectDesc: 'Concede +1 em Carisma (após um dia de uso).'
     }),
     acessorio({
@@ -1070,7 +1070,7 @@ function buildItemsMagicos() {
       img: `${IM}pingente.webp`,
       page: 345,
       description: '<p>Esta pequena pérola com uma corrente leve é usada como colar. Você recebe +1 em Sabedoria (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.sab.value', mode: 2, value: '1' }],
+      changes: [{ key: 'system.atributos.sab.bonus', mode: 2, value: '1' }],
       effectDesc: 'Concede +1 em Sabedoria (após um dia de uso).'
     }),
     acessorio({
@@ -1080,7 +1080,7 @@ function buildItemsMagicos() {
       img: `${IM}torque-do-vigor.webp`,
       page: 345,
       description: '<p>O acabamento deste colar ou bracelete remete a um animal poderoso, como um urso ou lobo. Você recebe +1 em Constituição (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.con.value', mode: 2, value: '1' }],
+      changes: [{ key: 'system.atributos.con.bonus', mode: 2, value: '1' }],
       effectDesc: 'Concede +1 em Constituição (após um dia de uso).'
     }),
     acessorio({
@@ -1262,7 +1262,7 @@ function buildItemsMagicos() {
       img: `${IM}amuleto.webp`,
       page: 342,
       description: '<p>Este disco com corrente de ouro é usado como colar. Você recebe +2 em Constituição (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.con.value', mode: 2, value: '2' }],
+      changes: [{ key: 'system.atributos.con.bonus', mode: 2, value: '2' }],
       effectDesc: 'Concede +2 em Constituição (após um dia de uso).'
     }),
     acessorio({
@@ -1282,7 +1282,7 @@ function buildItemsMagicos() {
       img: `${IM}cinto-da-forca-do-gigante.webp`,
       page: 343,
       description: '<p>Este cinto largo é feito de couro com rebites de ferro. Você recebe +2 em Força (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.for.value', mode: 2, value: '2' }],
+      changes: [{ key: 'system.atributos.for.bonus', mode: 2, value: '2' }],
       effectDesc: 'Concede +2 em Força (após um dia de uso).'
     }),
     acessorio({
@@ -1292,7 +1292,7 @@ function buildItemsMagicos() {
       img: `${IM}coroa.webp`,
       page: 344,
       description: '<p>Esta coroa de ouro possui dezenas de pedras preciosas. Você recebe +2 em Carisma (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.car.value', mode: 2, value: '2' }],
+      changes: [{ key: 'system.atributos.car.bonus', mode: 2, value: '2' }],
       effectDesc: 'Concede +2 em Carisma (após um dia de uso).'
     }),
     acessorio({
@@ -1302,7 +1302,7 @@ function buildItemsMagicos() {
       img: `${IM}estola-da-serenidade.webp`,
       page: 344,
       description: '<p>Esta faixa de pano com inscrições mágicas é usada sobre a nuca. Você recebe +2 em Sabedoria (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.sab.value', mode: 2, value: '2' }],
+      changes: [{ key: 'system.atributos.sab.bonus', mode: 2, value: '2' }],
       effectDesc: 'Concede +2 em Sabedoria (após um dia de uso).'
     }),
     acessorio({
@@ -1322,7 +1322,7 @@ function buildItemsMagicos() {
       img: `${IM}pulseiras-da-celeridade.webp`,
       page: 345,
       description: '<p>Esta pulseira de platina aguça todos os seus movimentos. Você recebe +2 em Destreza (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.des.value', mode: 2, value: '2' }],
+      changes: [{ key: 'system.atributos.des.bonus', mode: 2, value: '2' }],
       effectDesc: 'Concede +2 em Destreza (após um dia de uso).'
     }),
     acessorio({
@@ -1332,7 +1332,7 @@ function buildItemsMagicos() {
       img: `${IM}tiara.webp`,
       page: 345,
       description: '<p>Esta tiara delicada possui uma gema que descansa sobre a testa. Você recebe +2 em Inteligência (somente após um dia de uso).</p>',
-      changes: [{ key: 'system.atributos.int.value', mode: 2, value: '2' }],
+      changes: [{ key: 'system.atributos.int.bonus', mode: 2, value: '2' }],
       effectDesc: 'Concede +2 em Inteligência (após um dia de uso).'
     })
   ];
@@ -1436,7 +1436,7 @@ function buildItemsMagicos() {
       img: `${IM}cinto-do-campeao.webp`,
       page: 343,
       description: '<p>Cinturão de ouro cravejado de joias com gravuras de gladiadores e pugilistas minotauros. Você recebe +1 em Força e a habilidade Briga (p. 76; somente após um dia de uso). Caso já a possua, seu dano desarmado é calculado como se possuísse quatro níveis de lutador a mais (máximo 2d12). Caso possua o poder Torcida, seu bônus aumenta para +3.</p>',
-      changes: [{ key: 'system.atributos.for.value', mode: 2, value: '1' }],
+      changes: [{ key: 'system.atributos.for.bonus', mode: 2, value: '1' }],
       effectDesc: 'Concede +1 em Força (após um dia de uso).'
     }),
     acessorio({
@@ -1543,7 +1543,7 @@ function buildItemsMagicos() {
       page: 346,
       espacos: 0.5,
       description: '<p>Gema indestrutível e semitransparente, lapidada com vinte faces iguais — um resíduo primordial anterior ao nascimento dos deuses.</p><p><strong>Poderes:</strong> Qualquer um que toque a Joia recupera instantaneamente todas as memórias de sua vida enquanto a segurar. Portar a Joia fornece <strong>+3 em Inteligência</strong> (somente após um dia de uso). Para magos, o custo para lançar magias arcanas diminui para <strong>0 PM</strong> (custos de aprimoramentos ainda precisam ser pagos).</p><p><strong>Risco:</strong> Empunhar a Joia exige um teste de Vontade (CD 25). Falha deixa atordoado por 1 rodada e faz largá-la. O teste deve ser repetido no início de cada dia, com CD aumentando cumulativamente em +1 por dia: 1ª falha fica frustrado; 2ª falha fica esmorecido; 3ª falha perde a sanidade (torna-se NPC sob controle do mestre).</p>',
-      changes: [{ key: 'system.atributos.int.value', mode: 2, value: '3' }],
+      changes: [{ key: 'system.atributos.int.bonus', mode: 2, value: '3' }],
       effectDesc: 'Concede +3 em Inteligência (somente após um dia de uso). Atenção ao teste diário de Vontade.'
     }),
 

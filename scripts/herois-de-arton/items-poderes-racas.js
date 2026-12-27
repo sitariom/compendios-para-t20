@@ -1315,4 +1315,5 @@ function buildPoderesRacas() {
   ];
 }
 
-module.exports = () => buildPoderesRacas();
+const { enrichPowerEntries } = require('./power-enrichment');
+module.exports = () => enrichPowerEntries(buildPoderesRacas());
