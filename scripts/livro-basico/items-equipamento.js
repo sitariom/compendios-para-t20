@@ -1407,7 +1407,14 @@ function buildItensGerais() {
           'Andrajos de aldeão (–2 Car. classe social)',
           GE_ICON('andrajos-de-aldeao.webp'),
           'Ative contra pessoas que se importam com classe social (–2 em perícias baseadas em Carisma).',
-          [{ key: 'system.modificadores.pericias.atr.car', mode: 2, value: '-2' }],
+          [
+            { key: 'system.pericias.ades.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.atua.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.dipl.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.enga.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.inti.outros', mode: 2, value: '-2' },
+            { key: 'system.pericias.joga.outros', mode: 2, value: '-2' }
+          ],
           { disabled: true }
         )
       ]
@@ -1981,7 +1988,14 @@ function buildItensGerais() {
           'Cosmético (+2 perícias de Carisma)',
           GE_ICON('cosmetico.webp'),
           'Uso (ação completa): fornece +2 em testes de perícias baseadas em Carisma até o fim da cena.',
-          [{ key: 'system.modificadores.pericias.atr.car', mode: 2, value: '2' }],
+          [
+            { key: 'system.pericias.ades.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.atua.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.dipl.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.enga.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.inti.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.joga.outros', mode: 2, value: '2' }
+          ],
           { disabled: true }
         )
       ]
@@ -2307,9 +2321,14 @@ function buildItensGerais() {
           GE_ICON('veneno.webp'),
           'Contato (Fortitude CD Int; CD fabricar 20). Falha: debilitada (–5 em testes de Força, Destreza e Constituição e perícias baseadas nesses atributos). Sucesso: fraca (–2). Condição envenenada.',
           [
-            { key: 'system.modificadores.pericias.atr.for', mode: 2, value: '-5' },
-            { key: 'system.modificadores.pericias.atr.des', mode: 2, value: '-5' },
-            { key: 'system.modificadores.pericias.atr.con', mode: 2, value: '-5' }
+            { key: 'system.modificadores.atributos.for', mode: 2, value: '-5' },
+            { key: 'system.modificadores.atributos.des', mode: 2, value: '-5' },
+            { key: 'system.modificadores.atributos.con', mode: 2, value: '-5' },
+            ...['acro', 'atle', 'cava', 'furt', 'inic', 'ladi', 'luta', 'pilo', 'pont', 'refl', 'fort', 'ofic'].map((sk) => ({
+              key: `system.pericias.${sk}.condi`,
+              mode: 3,
+              value: '-5'
+            }))
           ],
           { disabled: true, statuses: ['envenenado', 'debilitado'] }
         )

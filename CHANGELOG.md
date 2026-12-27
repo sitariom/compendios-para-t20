@@ -1,5 +1,29 @@
 # Changelog
 
+## v3.2.1 - 2026-12-27
+
+- **Evolução estrutural de `PUB-LIVRO-BASICO` (pastas de atores por ND, separação de origens, raças com `grants`, 2 novos diários completos e revisão geral dos 4 diários), chaves oficiais `tormenta20` `1.5.015`, `screen-audit.js` e Gates D9–D11**:
+  - **Atores em pastas hierárquicas por ND (`scripts/livro-basico/build.js`, `pub-livro-base-ameacas`)**:
+    - **36 `!folders!`** (`867` entradas): `Atores` (19 subpastas de ND), `Perigos` (10 subpastas de ND / `Sem ND`) e `Perigos Complexos` (4 subpastas de ND).
+  - **Separação de Origens × Poderes Exclusivos (`scripts/livro-basico/items-racas-classes.js`, `build.js`, `pub-livro-base-poderes`)**:
+    - **35 `Origem: <Nome>`** (`Geral / Geral / Origens`, `tags: ['Origem']`) linkadas via `@UUID` a **35 poderes exclusivos de origem** (`Geral / Origem`, `subtipo: "origem"`, detentores dos **9 `ActiveEffects`**).
+    - `pub-livro-base-poderes`: **760 poderes** em **47 `!folders!`**.
+  - **Raças com atributos oficiais e vínculos `grants` (`scripts/livro-basico/helpers.js`, `items-racas-classes.js`, `build.js`, `pub-livro-base-racas`)**:
+    - Todas as **17 raças** preenchidas com `system.atributos`, `system.atributosDinamicos`, `system.skills` e `system.grants` vinculando **55/55 poderes raciais** via `@UUID` (verificado contra o DataModel ao vivo do `tormenta20` `1.5.015`).
+  - **Revisão completa e 2 novos diários (`scripts/livro-basico/{journal-theme,journals,journal-pericias,journal-condicoes}.js`, `pub-livro-base-diarios`)**:
+    - **`Livro Básico (JdA) — Guia de Referência do Mestre & Jogador`** (6 páginas estruturadas, zero dumps brutos, tabela verificada dos **20 Deuses de Arton**, melhorias/materiais/encantos, atitudes/parceiros/doenças e 29 tabelas categorizadas).
+    - **`Livro Básico (JdA) — Índice Completo de Compêndios`** (11 páginas em grade multi-colunas espelhando `!folders!`, eliminando a página única de 77k chars).
+    - **`Livro Básico (JdA) — Guia Completo de Perícias e Usos`** (7 páginas cobrindo **29/29 perícias**, todos os usos, CDs e especializações de Ofício).
+    - **`Livro Básico (JdA) — Guia Completo de Condições`** (5 páginas cobrindo **35/35 condições**, cadeias de agravamento e **70 links `@UUID`**).
+    - Barra de navegação cruzada `t20-hub-nav` + rodapé `← →` em **29/29 páginas** (`0` dumps brutos, Gate D5 **1.812/1.812 `@UUID`** em `PUB-LIVRO-BASICO`).
+  - **Chaves oficiais `ActiveEffect` & Playwright `screen-audit.js`**:
+    - Zero chaves obsoletas `system.modificadores.pericias.atr.*` ou `modificadores.atributos.(mentais|fisicos)` em `scripts/livro-basico/*.js`; migradas para `system.modificadores.atributos.{int,sab,car|for,des,con}` + `system.pericias.<skill>.condi` (`mode: 3`) e `system.pericias.<skill>.outros`.
+    - `scripts/lib/screen-audit.js`: confirma `AbilityUseDialog` (`.window-app`/`.application`, `"Usar Habilidade"`/`"Lançar Magia"`, `data-action="use"`) e ignora `<input>` desabilitado computado `atributosDinamicos.description`.
+  - **OpenSpec / SDD & Gates D9–D11 (`openspec/`, `scripts/validate-spec-conformance.js`, `scripts/test-v3-gates.js`)**:
+    - Regras **18–20** em `openspec/config.yaml`, `journals-specification` e `audit-validation-remediation-loop` atualizados e change `2026-12-27-v3-2-1-gates-d9-d11-and-journals`.
+    - Novos **Gates D9–D11** (`checkV3EffectKeys`, `checkV3RaceGrants`, `checkV3JournalQuality`).
+    - Validações: `openspec validate --specs` (**14/14**), `npm run test:v3` (**28/28**), `npm run audit` (**0 erros**), `npm run validate:conformance` (**33.636 checagens / 0 erros**, Gate D5 **1.939/1.939 `@UUID`**), `codegraph sync` OK, `qmd update` OK.
+
 ## v3.2.0 - 2026-12-26
 
 - **Adaptação integral de *Tormenta 20 — Jogo do Ano (Livro Básico)* (`PUB-LIVRO-BASICO`), organização hierárquica `!folders!`, correção de origens/efeitos `onuse` e evolução SDD / Gates D6–D8**:

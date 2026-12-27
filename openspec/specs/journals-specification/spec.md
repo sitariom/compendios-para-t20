@@ -105,3 +105,18 @@ In `scripts/lib/v3-pack-writer.js`, journal placeholder tokens (`{{actor|item|ta
 - **GIVEN** a published v3 module loaded in Foundry VTT
 - **WHEN** Playwright executes `await fromUuid(uuid)` on every `@UUID` found in the adventure journals
 - **THEN** 100% of links resolve to non-null Foundry documents with 0 errors
+
+### Requirement: Structured Navigation, Grids & Zero Raw PDF Dumps
+Non-legacy reference and index journals SHALL present clean, scannable HTML free of raw PDF page dumps (`<h3>Referência — p. N</h3>`) and PDF watermarks (`Felipe Simões de Almeida`). Multi-journal publications (such as `PUB-LIVRO-BASICO`) MUST connect journals via a shared cross-navigation hub bar (`t20-hub-nav`), provide previous/next footers (`t20-journal-nav`) on every page, format dense indexes in responsive multi-column grids (`t20-index-grid`) mirroring compendium `!folders!` hierarchies, and dedicate standalone journals to *Perícias e Usos* and *Condições* when published in the source PDF.
+
+#### Scenario: Gate D11 rejects raw PDF dumps or watermarks in journals
+- **GIVEN** a non-legacy journal page containing `<h3>Referência — p. 170</h3>` or a residual PDF watermark
+- **WHEN** `checkV3JournalQuality()` runs during `npm run validate:conformance`
+- **THEN** validation fails naming the journal pack, page, and offending artifact
+
+#### Scenario: PUB-LIVRO-BASICO journals expose complete navigation
+- **GIVEN** the 4 journals (29 pages) in `pub-livro-base-diarios`
+- **WHEN** inspected by `npm run test:v3` and `npm run validate:pub:livro-basico`
+- **THEN** 29/29 pages contain navigation markup (`t20-hub-nav` or `t20-journal-nav`)
+- **AND** 0 pages contain raw PDF dumps or watermarks
+- **AND** 100% of `@UUID` links resolve cleanly under Gate D5

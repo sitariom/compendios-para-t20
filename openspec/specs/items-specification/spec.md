@@ -142,6 +142,34 @@ For every standalone `magia` item in non-legacy packs, every enhancement in `sys
 - **WHEN** Gate D7 runs
 - **THEN** validation fails identifying the spell, effect name, and offending field
 
+### Requirement: Race DataModel Attributes, Dynamic Attributes & Linked Racial Powers
+Every standalone `Item:race` document in non-legacy packs SHALL populate `system.atributos` (`for`, `des`, `con`, `int`, `sab`, `car` integer modifiers), `system.atributosDinamicos` (`{ value: {}, description }`), `system.skills`, and `system.grants` containing `[{ title: "Habilidades de Raça", desc: "", type: "multi", choices: [{ uuid }] }]` linking directly to every racial power item in `*-poderes`.
+
+#### Scenario: Race item exposes attributes and linked racial powers
+- **GIVEN** the 17 races of *Livro Básico (JdA)* in `pub-livro-base-racas`
+- **WHEN** each `Item:race` is inspected or dragged onto a character sheet
+- **THEN** `system.atributos` reflects the official attribute modifiers
+- **AND** `system.grants[0].choices` links all 55 racial powers in `pub-livro-base-poderes` via `@UUID`
+
+### Requirement: Separation of Origin Descriptions from Exclusive Origin Powers
+Origins MUST be split into two distinct `Item:poder` documents:
+1. `Origem: <Nome>` (`system.tipo: "geral"`, `system.subtipo: "geral"`, `tags: ["Origem"]`, folder `Geral / Geral / Origens`) describing starting items, eligible skills/powers, and linking to its exclusive power via `@UUID`.
+2. `<Nome do Poder Exclusivo>` (`system.tipo: "geral"`, `system.subtipo: "origem"`, `tags: ["Poder de Origem", "<Nome>"]`, folder `Geral / Origem`) holding the exclusive power's mechanics and any `ActiveEffects`.
+
+#### Scenario: Origin and exclusive origin power are separated
+- **GIVEN** the 35 origins of *Livro Básico (JdA)*
+- **WHEN** `pub-livro-base-poderes` is inspected
+- **THEN** there are 35 `Origem: <Nome>` description items in `Geral / Geral / Origens`
+- **AND** 35 distinct exclusive power items in `Geral / Origem` carrying the 9 origin `ActiveEffects`
+
+### Requirement: Official Tormenta20 v1.5.015 Mental & Physical Condition Modifier Keys
+Condition, disease, and poison `ActiveEffects` penalizing mental or physical skills MUST use official `tormenta20` `1.5.015` keys (`system.modificadores.atributos.{int,sab,car|for,des,con}` mode `2` and `system.pericias.<skill>.condi` mode `3` DOWNGRADE), never obsolete `system.modificadores.pericias.atr.*` keys. Powers and gear granting attribute-group skill bonuses MUST target explicit `system.pericias.<skill>.outros` keys.
+
+#### Scenario: Frustrada and Esmorecida keys match official system statusEffects
+- **GIVEN** conditions (*Frustrado*, *Esmorecido*, *Cego*, *Fraco*, *Debilitado*) or diseases (*Febre do Riso*, *Febre Mental*)
+- **WHEN** their `ActiveEffect.changes` are inspected
+- **THEN** zero legacy `system.modificadores.pericias.atr.*` or `system.modificadores.atributos.{mentais,fisicos}` keys remain
+
 ### Requirement: Source Tree Subdocument Serialization
 In the source tree (`src/packs/Itens_T20/`) the serialized JSON MUST retain `_subdocuments: { effects: [effObj, ...] }` so the JSON tree stays in bidirectional sync with the LevelDB database.
 

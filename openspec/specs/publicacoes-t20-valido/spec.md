@@ -74,19 +74,21 @@ Every `PUB-*` publication with extracted statblocks, equipment tables, prose mag
 
 ### Requirement: Tormenta 20 — Jogo do Ano: Livro Básico (`PUB-LIVRO-BASICO`)
 All playable rules content of the 407-page `Tormenta_20-JdA_livro_basico.pdf` (`PDF page = printed page + 6`) SHALL reside under `packs/publicacoes/livro-basico/pub-livro-base-*` (12 packs), built exclusively via modular declarative scripts under `scripts/livro-basico/`:
-- `pub-livro-base-ameacas`: 120 actors (80 NPCs, 3 Troll variants, 23 Armadilhas, 10 Perigos Simples/Ambientais, 4 Perigos Complexos; mindless undead with `int: -5`; canonical observer `Grunk Ferroforja, Goblin Escriba`).
+- `pub-livro-base-ameacas`: 120 actors (80 NPCs, 3 Troll variants, 23 Armadilhas, 10 Perigos Simples/Ambientais, 4 Perigos Complexos; mindless undead with `int: -5`; canonical observer `Grunk Ferroforja, Goblin Escriba`), organized in **36 `!folders!`** under `Atores` (19 ND subfolders), `Perigos` (10 ND subfolders), and `Perigos Complexos` (4 ND subfolders).
 - `pub-livro-base-armas`, `pub-livro-base-consumiveis`, `pub-livro-base-equipamentos`, `pub-livro-base-tesouros`: weapons, ammo, armors/shields, general gear, poisons, magic items, artifacts, improvements, special materials, and enchantments.
-- `pub-livro-base-racas` (17 races) and `pub-livro-base-classes` (14 classes).
-- `pub-livro-base-poderes`: 725 powers organized across 46 `!folders!` (`racial` 55, `classe` 402, `geral` 268 including `combate`, `concedido`, `destino`, `magia`, `tormenta`, and `geral` with separated `Condições` 35, `Doenças` 8, `Familiares` 10, `Montarias` 6, `Origens` 35, `Parceiros` 12).
+- `pub-livro-base-racas` (17 races with canonical `system.atributos`, `system.atributosDinamicos`, and `system.grants` linked to all 55 racial powers via `@UUID`) and `pub-livro-base-classes` (14 classes).
+- `pub-livro-base-poderes`: 760 powers organized across **47 `!folders!`** (`racial` 55, `classe` 402, `geral` 303 including `combate` 40, `concedido` 72, `destino` 20, `magia` 8, `origem` 35 exclusive origin powers with ActiveEffects, `tormenta` 22, and `geral` 106 separating `Condições` 35, `Doenças` 8, `Familiares` 10, `Montarias` 6, `Origens` 35 descriptions linked via `@UUID`, and `Parceiros` 12).
 - `pub-livro-base-magias`: 198 unique spells (95 arc, 74 div, 29 uni) organized across 45 `!folders!` (`1º Círculo`..`5º Círculo` × 8 schools), 516 structured `aprimoramentos`, 713 `BaseEffects` (544 `onuse: true` + 169 base/duration), 0 `CD <n>`, 0 missing `custo`, 0 stale `origin`s.
-- `pub-livro-base-diarios` (2 Journals / 12 pages with 100% resolved `@UUID` links), `pub-livro-base-tabelas` (29 RollTables / 473 results), and `pub-livro-base-macros` (4 Foundry v13-safe `async try/catch` macros).
+- `pub-livro-base-diarios` (**4 Journals / 29 pages**: Guia de Referência [6 pages, zero raw dumps, 20 Gods table, Melhorias/Encantos, Atitudes/Parceiros/Doenças, 29 RollTables], Índice Completo [11 multi-column grid pages mirroring exact `!folders!` hierarchies], Guia Completo de Perícias e Usos [7 pages, 29/29 skills], and Guia Completo de Condições [5 pages, 35/35 conditions + escalation chains], all connected via cross-journal hub navigation and 100% resolved `@UUID` links), `pub-livro-base-tabelas` (29 RollTables / 473 results), and `pub-livro-base-macros` (4 Foundry v13-safe `async try/catch` macros).
 *Note:* Subsystems `cômodo`, `mobília`, `base`, and `domínio` do NOT exist in *Livro Básico (JdA)* (they belong to supplements such as *Heróis de Arton* and *Dragão Brasil #211*).
 
 #### Scenario: Auditing PUB-LIVRO-BASICO conformance and folder organization
 - **GIVEN** the 12 packs under `packs/publicacoes/livro-basico/` built by `node scripts/livro-basico/build.js --apply`
 - **WHEN** `npm run ci:v3` runs
 - **THEN** `PUB-LIVRO-BASICO` passes all Gate A/B/C/D1–D8 checks with 0 errors
-- **AND** `pub-livro-base-poderes` has 46 deterministic `!folders!` separating `Condições` from `Doenças`
+- **AND** `pub-livro-base-ameacas` has 36 deterministic `!folders!` (`Atores`, `Perigos`, `Perigos Complexos` × ND)
+- **AND** `pub-livro-base-poderes` has 47 deterministic `!folders!` separating `Condições` from `Doenças` and `Origens` from exclusive `Origem` powers
+- **AND** `pub-livro-base-racas` links all 55 racial powers across 17 races via `system.grants`
 - **AND** `pub-livro-base-magias` has 45 deterministic `!folders!` organized by Circle → School
 
 ### Requirement: OneDrive Cloud-Only PDF Stat Preservation

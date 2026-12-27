@@ -372,7 +372,9 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     }
     const elemento = metaTela[nome] || null;
     const semRenderizacao = elemento ? !elemento.visivel || elemento.tipo === 'hidden' : false;
-    if (semRenderizacao) {
+    const campoComputadoDesabilitado =
+      elemento?.desabilitado && caminho === 'atributosDinamicos.description' && b === '';
+    if (semRenderizacao || campoComputadoDesabilitado) {
       ignorados++;
       continue;
     }
@@ -415,8 +417,17 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
   // Alguns fluxos do sistema abrem um modal ("Configuração de uso de arma"): a rolagem
   // só conclui depois do clique, então o gate confirma o diálogo como um usuário faria.
   const acharDialogo = () => {
-    const candidatos = [...document.querySelectorAll('dialog[open], .dialog, .application.dialog')];
-    return candidatos.find((el) => el.getClientRects().length) || null;
+    const candidatos = [
+      ...document.querySelectorAll('dialog[open], .dialog, .application.dialog, .window-app.dialog, .window-app, .application')
+    ];
+    return (
+      candidatos.find((el) => {
+        if (!el.getClientRects().length) return false;
+        if (el.matches('dialog[open], .dialog, .application.dialog, .window-app.dialog')) return true;
+        const titulo = (el.querySelector('.window-title, .dialog-title, h3')?.textContent || '').trim();
+        return /configura[cç][aã]o de uso|uso de (arma|magia|habilidade|poder|per[ií]cia)/i.test(titulo);
+      }) || null
+    );
   };
 
   const confirmarDialogo = (el) => {
@@ -425,7 +436,10 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
       .trim();
     const botoes = [...el.querySelectorAll('button, .dialog-button')].filter((b) => b.getClientRects().length);
     const alvoBotao =
-      botoes.find((b) => /confirmar|aplicar|rolar|atacar|usar|^ok$/i.test((b.textContent || '').trim())) || botoes[0];
+      botoes.find((b) => /^(use|roll|yes|confirm|ok)$/i.test(String(b.dataset?.action || b.dataset?.button || ''))) ||
+      botoes.find((b) => /confirmar|aplicar|rolar|atacar|usar|lan[cç]ar|^ok$/i.test((b.textContent || '').trim())) ||
+      botoes.find((b) => b.classList.contains('use')) ||
+      botoes[0];
     const rotulo = (alvoBotao?.textContent || '').replace(/\s+/g, ' ').trim();
     alvoBotao?.click();
     return { titulo: titulo.slice(0, 90), botao: rotulo.slice(0, 40), botoes: botoes.map((b) => (b.textContent || '').trim()).slice(0, 8) };
@@ -455,7 +469,7 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
     const avisosAntes = avisos.length;
     // Modal da rolagem anterior pode continuar no DOM durante a animação: só vale o que
     // aparecer depois deste ponto, senão o clique cai no diálogo errado e a rolagem trava.
-    const dialogosAntes = new Set([...document.querySelectorAll('dialog[open], .dialog, .application.dialog')]);
+    const dialogosAntes = new Set([...document.querySelectorAll('dialog[open], .dialog, .application.dialog, .window-app, .application')]);
     let pronto = false;
     let dialogo = null;
     let erro = null;

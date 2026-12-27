@@ -1,0 +1,486 @@
+{
+  "generatedAt": "2026-12-27T03:34:02.014Z",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpErrors": [],
+  "moduleVersion": "3.2.0",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "totalPacksLoaded": 100,
+  "packs": {
+    "pub-livro-base-ameacas": {
+      "docs": 120,
+      "folders": 0
+    },
+    "pub-livro-base-armas": {
+      "docs": 58,
+      "folders": 0
+    },
+    "pub-livro-base-consumiveis": {
+      "docs": 82,
+      "folders": 0
+    },
+    "pub-livro-base-equipamentos": {
+      "docs": 254,
+      "folders": 0
+    },
+    "pub-livro-base-tesouros": {
+      "docs": 11,
+      "folders": 0
+    },
+    "pub-livro-base-racas": {
+      "docs": 17,
+      "folders": 0
+    },
+    "pub-livro-base-classes": {
+      "docs": 14,
+      "folders": 0
+    },
+    "pub-livro-base-poderes": {
+      "docs": 725,
+      "folders": 46
+    },
+    "pub-livro-base-magias": {
+      "docs": 198,
+      "folders": 45
+    },
+    "pub-livro-base-diarios": {
+      "docs": 2,
+      "folders": 0
+    },
+    "pub-livro-base-tabelas": {
+      "docs": 29,
+      "folders": 0
+    },
+    "pub-livro-base-macros": {
+      "docs": 4,
+      "folders": 0
+    },
+    "pub-voz-mares-ameacas": {
+      "docs": 9,
+      "folders": 0
+    },
+    "pub-voz-mares-armas": {
+      "docs": 6,
+      "folders": 0
+    },
+    "pub-voz-mares-equipamentos": {
+      "docs": 5,
+      "folders": 0
+    },
+    "pub-voz-mares-consumiveis": {
+      "docs": 6,
+      "folders": 0
+    },
+    "rt20-025-ameacas": {
+      "docs": 9,
+      "folders": 0
+    },
+    "rt20-025-armas": {
+      "docs": 3,
+      "folders": 0
+    },
+    "rt20-025-equipamentos": {
+      "docs": 7,
+      "folders": 0
+    },
+    "rt20-025-poderes": {
+      "docs": 1,
+      "folders": 0
+    }
+  },
+  "folders": {
+    "pub-livro-base-poderes": {
+      "count": 46,
+      "hasCondicoes": true,
+      "hasDoencas": true,
+      "hasCirculos": false
+    },
+    "pub-livro-base-magias": {
+      "count": 45,
+      "hasCondicoes": false,
+      "hasDoencas": false,
+      "hasCirculos": true
+    }
+  },
+  "originsCheck": {
+    "checked": 258,
+    "bad": []
+  },
+  "mediaHttpCheck": {
+    "checked": 200,
+    "broken": []
+  },
+  "uuidCheck": {
+    "checked": 1512,
+    "broken": [],
+    "fromUuidSpot": [
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-macros.Macro.48CljwVfG1lYy5h4",
+        "ok": true,
+        "name": "Buscador Rápido — Livro Básico (JdA)"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-tabelas.RollTable.EWhdvaZNZwsYiPx2",
+        "ok": true,
+        "name": "O Baralho do Caos"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-ameacas.Actor.ummKxdZKuIk69OvA",
+        "ok": true,
+        "name": "Aparição"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-racas.Item.p31uLmASTVXWjhLu",
+        "ok": true,
+        "name": "Anão"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-classes.Item.MnLrhpqAjkI3AmVt",
+        "ok": true,
+        "name": "Arcanista"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-poderes.Item.fpoO3sJq2MLg8ya5",
+        "ok": true,
+        "name": "Conhecimento das Rochas"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-magias.Item.EJ9woVe9N6aHHzLA",
+        "ok": true,
+        "name": "Abençoar Alimentos"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-armas.Item.JaeiEBwzfDCYGbFW",
+        "ok": true,
+        "name": "Adaga"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-equipamentos.Item.XrMIz0c6qCGyEdu4",
+        "ok": true,
+        "name": "Alaúde élfico"
+      },
+      {
+        "uuid": "Compendium.compendios-para-t20.pub-livro-base-consumiveis.Item.jMyx7GcTGEddbb8D",
+        "ok": true,
+        "name": "Ácido"
+      }
+    ]
+  },
+  "sheetsCheck": {
+    "opened": 0,
+    "errors": []
+  },
+  "effectsTest": [
+    {
+      "label": "Poder Geral: Esquiva",
+      "item": "Esquiva",
+      "ok": false,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 0,
+        "itemEffs": 1,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Condição: Abalado",
+      "ok": false,
+      "error": "Documento não encontrado"
+    },
+    {
+      "label": "Doença: Peste Rubra / Calafrios / Febre",
+      "item": "Zumbificar",
+      "ok": false,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 0,
+        "itemEffs": 0,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Parceiro: Combatente",
+      "item": "Parceiro: Combatente",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 0,
+        "itemEffs": 3,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Poder Racial: Casca Grossa / Visão",
+      "item": "Couro Rígido",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3,
+        "itemEffs": 1,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Poder de Classe: Aumento de Atributo",
+      "item": "Aumento de Atributo (Bucaneiro)",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3,
+        "itemEffs": 1,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Magia: Armadura Arcana (onuse +5 Defesa)",
+      "item": "Armadura Arcana",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3,
+        "itemEffs": 4,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Magia: Armamento da Natureza (execucao=movimento)",
+      "item": "Armamento da Natureza",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3,
+        "itemEffs": 5,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Magia: Alterar Destino (custo=\"0\", 1 efeito)",
+      "item": "Alterar Destino",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3,
+        "itemEffs": 1,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Magia: Animar Objetos (walk.base & disabled=true)",
+      "item": "Animar Objetos",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3,
+        "itemEffs": 11,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Magia: Transmutar Objetos (duracao=\"instantânea\")",
+      "item": "Transmutar Objetos",
+      "ok": true,
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "effs": 3,
+        "itemEffs": 7,
+        "standaloneOriginOk": true
+      }
+    },
+    {
+      "label": "Equipamento: Couraça equipada",
+      "item": "Couraça",
+      "ok": true,
+      "before": {
+        "def": 10
+      },
+      "after": {
+        "def": 20,
+        "itemEffs": 1
+      }
+    }
+  ],
+  "rollsTest": [
+    {
+      "label": "Arma NPC (Turba Zumbi / [Bando] Mordida)",
+      "ok": false,
+      "clickedDialog": false,
+      "error": "timeout 8000ms em Arma NPC (Turba Zumbi / [Bando] Mordida)"
+    },
+    {
+      "label": "Magia (Bola de Fogo)",
+      "ok": false,
+      "clickedDialog": false,
+      "error": "timeout 8000ms em Magia (Bola de Fogo)"
+    },
+    {
+      "label": "Arma (Espada longa)",
+      "ok": false,
+      "clickedDialog": false,
+      "error": "timeout 8000ms em Arma (Espada longa)"
+    },
+    {
+      "label": "Perícia (Fortitude)",
+      "ok": false,
+      "clickedDialog": false,
+      "error": "timeout 8000ms em Perícia (Fortitude)"
+    },
+    {
+      "label": "Roll 1d20+10",
+      "ok": true,
+      "clickedDialog": false,
+      "hasResult": true
+    }
+  ],
+  "tablesTest": [
+    {
+      "label": "Tabela 8-12: Poções",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "label": "Tabela 6-5: Eventos de Perseguições",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "label": "Tabela 8-15: Acessórios Maiores",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "label": "O Baralho do Caos",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "label": "Tabela 8-2: Riquezas Maiores",
+      "ok": true,
+      "count": 1
+    }
+  ],
+  "macrosTest": [
+    {
+      "name": "Buscador Rápido — Livro Básico (JdA)",
+      "ok": true,
+      "len": 7245
+    },
+    {
+      "name": "Gerador de Tesouro por ND (Tabela 8-1)",
+      "ok": true,
+      "len": 21829
+    },
+    {
+      "name": "Guia Rápido de Condições & Dificuldades (JdA)",
+      "ok": true,
+      "len": 16335
+    },
+    {
+      "name": "Gerador de Aventuras & Perigos (Tabelas 6-2 a 6-6)",
+      "ok": true,
+      "len": 14028
+    }
+  ],
+  "errors": [],
+  "chatMessagesCreated": 0
+}

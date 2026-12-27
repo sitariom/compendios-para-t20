@@ -10,7 +10,34 @@
 
 const fs = require('fs');
 const path = require('path');
-const { buildAndWriteMaterial } = require('../lib/v3-pack-writer');
+const { buildAndWriteMaterial, detId } = require('../lib/v3-pack-writer');
+
+const COMPLEX_HAZARDS = new Set([
+  'Avalanche',
+  'Jornada pelos Ermos',
+  'Sala Esmagadora',
+  'Tempestade em Alto Mar'
+]);
+
+const RACE_NAME_TO_SLUG = {
+  'Anão': 'anao',
+  'Dahllan': 'dahllan',
+  'Elfo': 'elfo',
+  'Goblin': 'goblin',
+  'Golem': 'golem',
+  'Humano': 'humano',
+  'Hynne': 'hynne',
+  'Kliren': 'kliren',
+  'Lefou': 'lefou',
+  'Medusa': 'medusa',
+  'Minotauro': 'minotauro',
+  'Osteon': 'osteon',
+  'Qareen': 'qareen',
+  'Sereia/Tritão': 'sereia',
+  'Sílfide': 'silfide',
+  'Suraggel': 'suraggel',
+  'Trog': 'trog'
+};
 
 const ESCOLA_LABELS = {
   abj: 'Abjuração',
@@ -111,11 +138,16 @@ function normalizeAndTagPower(entry) {
     sys.subtipo = 'geral';
     addTag('Familiar');
     entry.folderPath = ['Geral', 'Geral', 'Familiares'];
-  } else if (sys.tipo === 'origem' || sys.subtipo === 'origem') {
+  } else if (name.startsWith('Origem: ')) {
     sys.tipo = 'geral';
     sys.subtipo = 'geral';
     addTag('Origem');
     entry.folderPath = ['Geral', 'Geral', 'Origens'];
+  } else if (sys.tipo === 'origem' || sys.subtipo === 'origem') {
+    sys.tipo = 'geral';
+    sys.subtipo = 'origem';
+    addTag('Poder de Origem');
+    entry.folderPath = ['Geral', 'Origem'];
   } else if (sys.tipo === 'racial') {
     const label = RACA_LABELS[sys.subtipo] || sys.subtipo || 'Outras';
     entry.folderPath = ['Racial', label];
@@ -134,9 +166,82 @@ function normalizeAndTagPower(entry) {
   return entry;
 }
 
+function formatNdFolder(rawNd) {
+  const nd = String(rawNd ?? '').trim();
+  if (!nd) return 'Sem ND';
+  return /^ND\s+/i.test(nd) ? nd : `ND ${nd}`;
+}
+
+function linkRacesAndOrigins(items) {
+  const materialId = 'PUB-LIVRO-BASICO';
+  const racialPowersBySlug = new Map();
+  for (const entry of items) {
+    const it = entry.item;
+    if (it && it.type === 'poder' && it.system?.tipo === 'racial') {
+      const slug = it.system.subtipo;
+      if (!racialPowersBySlug.has(slug)) racialPowersBySlug.set(slug, []);
+      racialPowersBySlug.get(slug).push(it);
+    }
+  }
+
+  for (const entry of items) {
+    const it = entry.item;
+    if (!it) continue;
+
+    // Vincula poderes raciais a cada Item:race via system.grants + links @UUID na descrição
+    if (it.type === 'race') {
+      const slug = RACE_NAME_TO_SLUG[it.name];
+      const powers = (racialPowersBySlug.get(slug) || []).sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
+      if (powers.length > 0) {
+        const choices = powers.map((p) => {
+          const pid = detId(`${materialId}:item:poder:${p.name}`);
+          return { uuid: `Compendium.compendios-para-t20.pub-livro-base-poderes.Item.${pid}` };
+        });
+        it.system.grants = [
+          {
+            title: 'Habilidades de Raça',
+            desc: '',
+            type: 'multi',
+            choices
+          }
+        ];
+        const linksHtml = powers
+          .map((p) => {
+            const pid = detId(`${materialId}:item:poder:${p.name}`);
+            return `<li>@UUID[Compendium.compendios-para-t20.pub-livro-base-poderes.Item.${pid}]{${p.name}}</li>`;
+          })
+          .join('');
+        if (!it.system.description.value.includes('data-linked-race-powers')) {
+          it.system.description.value += `<h4 data-linked-race-powers="true">Poderes de Raça Vinculados</h4><ul>${linksHtml}</ul>`;
+        }
+      }
+    }
+
+    // Vincula cada descrição "Origem: <Nome>" ao seu poder exclusivo em Geral / Origem
+    if (it.type === 'poder' && entry.origemMeta?.poderUnico) {
+      const pName = entry.origemMeta.poderUnico;
+      const pid = detId(`${materialId}:item:poder:${pName}`);
+      const uuidTag = `@UUID[Compendium.compendios-para-t20.pub-livro-base-poderes.Item.${pid}]{${pName}}`;
+      it.system.description.value = it.system.description.value.replace(
+        `<p><strong>Poder Único Exclusivo:</strong> ${pName} — `,
+        `<p><strong>Poder Único Exclusivo:</strong> ${uuidTag} — `
+      );
+      delete entry.origemMeta;
+    }
+  }
+  return items;
+}
+
 function resolveLivroBaseFolder(docType, doc, entry) {
   if (Array.isArray(entry?.folderPath) && entry.folderPath.length > 0) {
     return entry.folderPath;
+  }
+  if (docType === 'Actor') {
+    const ndFolder = formatNdFolder(doc.system?.attributes?.nd);
+    if (doc.type === 'hazard') {
+      return [COMPLEX_HAZARDS.has(doc.name) ? 'Perigos Complexos' : 'Perigos', ndFolder];
+    }
+    return ['Atores', ndFolder];
   }
   if (docType === 'Item' && doc.type === 'magia') {
     const circ = Number(doc.system?.circulo || 1);
@@ -156,7 +261,7 @@ async function main() {
     ...loadModule('./actors-extras.js')
   ];
 
-  const items = [
+  const items = linkRacesAndOrigins([
     ...loadModule('./items-equipamento.js'),
     ...loadModule('./items-magicos.js'),
     ...loadModule('./items-aprimoramentos.js'),
@@ -168,7 +273,7 @@ async function main() {
     ...loadModule('./items-condicoes.js'),
     ...loadModule('./items-doencas.js'),
     ...loadModule('./items-magias.js')
-  ].map(normalizeAndTagPower);
+  ].map(normalizeAndTagPower));
 
   const tables = loadModule('./tables.js');
   const macros = loadModule('./macros.js');

@@ -63,6 +63,25 @@ context: |
   17. Proteção de Metadados Cloud-Only (OneDrive): `catalogo-init.js` preserva
       tamanho/data válidos anteriores via `mergePdfStat()` quando `fs.statSync`
       retornar `0` bytes ou timestamp stub.
+  18. Chaves Oficiais de `ActiveEffect` (`tormenta20` `1.5.015`): proibido usar
+      chaves obsoletas `system.modificadores.pericias.atr.*` ou
+      `system.modificadores.atributos.(mentais|fisicos)`. Condições, doenças e
+      venenos usam `system.modificadores.atributos.{int,sab,car|for,des,con}`
+      (`mode: 2`) + `system.pericias.<skill>.condi` (`mode: 3` DOWNGRADE);
+      poderes e equipamentos usam `system.pericias.<skill>.outros` explícitos.
+  19. `Item:race` DataModel & Origens Separadas: toda raça preenche
+      `system.atributos`, `system.atributosDinamicos`, `system.skills` e
+      `system.grants` vinculando seus poderes raciais via `@UUID`. Origens são
+      sempre divididas entre `Origem: <Nome>` (`Geral / Geral / Origens`) e
+      poder exclusivo (`Geral / Origem`, `subtipo: "origem"`, detentor dos
+      `ActiveEffects`).
+  20. Diários Estruturados (Zero Dump Bruto): proibido despejar páginas cruas
+      do PDF (`<h3>Referência — p. N</h3>`) ou marcas d'água nos diários. Todo
+      diário de referência/índice adota tema compartilhado (`journal-theme.js`),
+      barra de navegação cruzada (`t20-hub-nav`), rodapé `← →`, grades
+      multi-colunas (`t20-index-grid`) e guias dedicados para Perícias e
+      Condições quando o livro definir esses subsistemas. Atores são agrupados
+      em `Atores`, `Perigos` e `Perigos Complexos` com subpastas por `ND`.
 
 rules:
   proposal:

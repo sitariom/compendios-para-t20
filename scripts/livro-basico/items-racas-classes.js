@@ -18,6 +18,8 @@ function buildRacas() {
       name: 'Humano',
       page: 19,
       img: R('humano'),
+      atributos: { for: 0, des: 0, con: 0, int: 0, sab: 0, car: 0 },
+      atributosDinamicos: { value: {}, description: '+1 em Três Atributos Diferentes' },
       description: [
         '<p>O povo mais numeroso em Arton, humanos são considerados os escolhidos dos deuses. Em sua variedade e adaptabilidade, são encontrados em quase todos os pontos do continente, atuando como exploradores e desbravadores ambiciosos.</p>',
         '<p><strong>Modificadores de Atributo:</strong> +1 em três atributos diferentes.</p>',
@@ -34,6 +36,7 @@ function buildRacas() {
       name: 'Anão',
       page: 20,
       img: R('anao'),
+      atributos: { for: 0, des: -1, con: 2, int: 0, sab: 1, car: 0 },
       description: [
         '<p>Anões são o mais resiliente dos povos. Em suas cidadelas subterrâneas, trabalham duro escavando minas e forjando metal em belas armas, armaduras e joias. São honestos e determinados, honrando a família e a tradição.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Constituição +2, Sabedoria +1, Destreza –1.</p>',
@@ -52,6 +55,7 @@ function buildRacas() {
       name: 'Dahllan',
       page: 21,
       img: R('dahllan'),
+      atributos: { for: 0, des: 1, con: 0, int: -1, sab: 2, car: 0 },
       description: [
         '<p>Parte humanas, parte fadas, as dahllan são uma raça de mulheres com a seiva de árvores correndo nas veias. Falam com os animais, controlam as plantas e também são ferozes em batalha, retorcendo madeira para formar armaduras.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Sabedoria +2, Destreza +1, Inteligência –1.</p>',
@@ -69,6 +73,7 @@ function buildRacas() {
       name: 'Elfo',
       page: 22,
       img: R('elfo'),
+      atributos: { for: 0, des: 1, con: -1, int: 2, sab: 0, car: 0 },
       description: [
         '<p>Elfos são seres feitos para a beleza e para a guerra, tão habilidosos com magia quanto com espadas e arcos. Elegantes, astutos e de vidas quase eternas, hoje buscam um novo caminho independente após a queda de Glórienn.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Inteligência +2, Destreza +1, Constituição –1.</p>',
@@ -86,6 +91,7 @@ function buildRacas() {
       name: 'Goblin',
       page: 23,
       img: R('goblin'),
+      atributos: { for: 0, des: 2, con: 0, int: 1, sab: 0, car: -1 },
       description: [
         '<p>Pequenos, perseverantes e inventivos, os goblins vivem nas frestas do mundo civilizado e dos ermos, prosperando como espiões, aeronautas e engenhoqueiros onde outros hesitariam.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Destreza +2, Inteligência +1, Carisma –1.</p>',
@@ -104,6 +110,8 @@ function buildRacas() {
       name: 'Lefou',
       page: 24,
       img: R('lefou'),
+      atributos: { for: 0, des: 0, con: 0, int: 0, sab: 0, car: -1 },
+      atributosDinamicos: { value: {}, description: '+1 em Três Atributos Diferentes (exceto Carisma)' },
       description: [
         '<p>Com a influência macabra da Tormenta permeando cada vez mais o mundo, surgiram os lefou. Nascidos em famílias de outras raças com marcas e deformidades aberrantes, manifestam poderes da tempestade rubra com facilidade.</p>',
         '<p><strong>Modificadores de Atributo:</strong> +1 em três atributos diferentes (exceto Carisma), Carisma –1.</p>',
@@ -120,6 +128,7 @@ function buildRacas() {
       name: 'Minotauro',
       page: 25,
       img: R('minotauro'),
+      atributos: { for: 2, des: 0, con: 1, int: 0, sab: -1, car: 0 },
       description: [
         '<p>Povo guerreiro, orgulhoso e poderoso, criadores de uma civilização avançada marcada pela disciplina e pela força. Após a morte de Tauron e a decadência de seu Império, lutam para recuperar a glória perdida ou encontrar um novo papel no mundo.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Força +2, Constituição +1, Sabedoria –1.</p>',
@@ -138,6 +147,7 @@ function buildRacas() {
       name: 'Qareen',
       page: 26,
       img: R('qareen'),
+      atributos: { for: 0, des: 0, con: 0, int: 1, sab: -1, car: 2 },
       description: [
         '<p>Descendentes de poderosos gênios, os qareen são otimistas, generosos e prestativos, sempre ansiosos por ajudar. Consideram-se abençoados por Wynna e exibem tatuagens místicas em seus corpos.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Carisma +2, Inteligência +1, Sabedoria –1.</p>',
@@ -155,6 +165,7 @@ function buildRacas() {
       name: 'Golem',
       page: 27,
       img: R('golem'),
+      atributos: { for: 2, des: 0, con: 1, int: 0, sab: 0, car: -1 },
       description: [
         '<p>Raça extra. Construtos movidos por espíritos elementais selvagens, capturados e lacrados por meios mágicos em corpos de pedra e metal. Muitos demonstram alta inteligência, personalidade e iniciativa.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Força +2, Constituição +1, Carisma –1.</p>',
@@ -173,6 +184,7 @@ function buildRacas() {
       name: 'Hynne',
       page: 27,
       img: R('hynne'),
+      atributos: { for: -1, des: 2, con: 0, int: 0, sab: 0, car: 1 },
       description: [
         '<p>Raça extra. Também conhecidos como halflings ou pequeninos, os hynne apreciam boa comida e casas aconchegantes. Quando se aventuram, recorrem à agilidade, encanto e precisão com arremessos para superar perigos.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Destreza +2, Carisma +1, Força –1.</p>',
@@ -190,6 +202,7 @@ function buildRacas() {
       name: 'Kliren',
       page: 28,
       img: R('kliren'),
+      atributos: { for: -1, des: 0, con: 0, int: 2, sab: 0, car: 1 },
       description: [
         '<p>Raça extra. Visitantes de outro mundo nascidos da combinação entre humanos e gnomos, os kliren somam alta inteligência e curiosidade, destacando-se por sua engenhosidade, criatividade e talento com aparatos mecânicos.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Inteligência +2, Carisma +1, Força –1.</p>',
@@ -208,6 +221,7 @@ function buildRacas() {
       name: 'Medusa',
       page: 28,
       img: R('medusa'),
+      atributos: { for: 0, des: 2, con: 0, int: 0, sab: 0, car: 1 },
       description: [
         '<p>Raça extra. Criaturas reclusas de cabelos feitos de serpentes; jovens medusas por vezes rejeitam a solidão e crueldade racial, aventurando-se no Reinado e integrando grupos de heróis.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Destreza +2, Carisma +1.</p>',
@@ -225,6 +239,8 @@ function buildRacas() {
       name: 'Osteon',
       page: 29,
       img: R('osteon'),
+      atributos: { for: 0, des: 0, con: -1, int: 0, sab: 0, car: 0 },
+      atributosDinamicos: { value: {}, description: '+1 em Três Atributos Diferentes (exceto Constituição)' },
       description: [
         '<p>Raça extra. Esqueletos dotados da inteligência e consciência das raças vivas, capazes de adotar quaisquer profissões e devoções.</p>',
         '<p><strong>Modificadores de Atributo:</strong> +1 em três atributos diferentes (exceto Constituição), Constituição –1.</p>',
@@ -243,6 +259,8 @@ function buildRacas() {
       name: 'Sereia/Tritão',
       page: 29,
       img: R('sereia'),
+      atributos: { for: 0, des: 0, con: 0, int: 0, sab: 0, car: 0 },
+      atributosDinamicos: { value: {}, description: '+1 em Três Atributos Diferentes' },
       description: [
         '<p>Raça extra. Seres de torso humanoide e corpo de peixe — sereias quando femininas e tritões quando masculinos — capazes de adotar forma bípede para caminhar em terra firme.</p>',
         '<p><strong>Modificadores de Atributo:</strong> +1 em três atributos diferentes.</p>',
@@ -260,6 +278,7 @@ function buildRacas() {
       name: 'Sílfide',
       page: 30,
       img: R('silfide'),
+      atributos: { for: -2, des: 1, con: 0, int: 0, sab: 0, car: 2 },
       description: [
         '<p>Raça extra. As mais numerosas fadas de Arton, criaturas esvoaçantes com delicadas asas de inseto e grandes olhos escuros, curiosas, brincalhonas e naturalmente mágicas.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Carisma +2, Destreza +1, Força –2.</p>',
@@ -277,6 +296,8 @@ function buildRacas() {
       name: 'Suraggel',
       page: 30,
       img: R('suraggel'),
+      atributos: { for: 0, des: 0, con: 0, int: 0, sab: 2, car: 1 },
+      atributosDinamicos: { value: {}, description: 'Aggelus: Sab +2, Car +1 | Sulfure: Des +2, Int +1' },
       description: [
         '<p>Raça extra. Descendentes de extraplanares divinos com traços angelicais (aggelus) ou demoníacos (sulfure). O jogador escolhe uma das duas ascendências na criação do personagem.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Sabedoria +2, Carisma +1 (Aggelus); Destreza +2, Inteligência +1 (Sulfure).</p>',
@@ -294,6 +315,7 @@ function buildRacas() {
       name: 'Trog',
       page: 31,
       img: R('trog'),
+      atributos: { for: 1, des: 0, con: 2, int: -1, sab: 0, car: 0 },
       description: [
         '<p>Raça extra. Trogloditas são homens-lagarto primitivos e subterrâneos; alguns divergem da crueldade e selvageria da tribo, abandonando-a para trilhar caminhos próprios como aventureiros.</p>',
         '<p><strong>Modificadores de Atributo:</strong> Constituição +2, Força +1, Inteligência –1.</p>',
@@ -712,20 +734,37 @@ function buildOrigens() {
     })
   ];
 
-  const O = (name, page, itens, beneficios, poderUnico, descPoderUnico, effects = []) =>
-    makePowerEntry({
-      name,
-      tipo: 'origem',
-      subtipo: 'origem',
+  const O = (name, page, itens, beneficios, poderUnico, descPoderUnico, effects = []) => {
+    const origemDesc = makePowerEntry({
+      name: `Origem: ${name}`,
+      tipo: 'geral',
+      subtipo: 'geral',
       img: ICONS.origem,
       page,
       description: [
         `<p><strong>Itens:</strong> ${itens}</p>`,
-        `<p><strong>Benefícios:</strong> ${beneficios}</p>`,
-        `<p><strong>Poder Único — ${poderUnico}:</strong> ${descPoderUnico}</p>`
+        `<p><strong>Benefícios (perícias e poderes):</strong> ${beneficios}</p>`,
+        `<p><strong>Poder Único Exclusivo:</strong> ${poderUnico} — <em>${descPoderUnico}</em></p>`
       ].join(''),
+      effects: []
+    });
+    origemDesc.item.system.tags = ['Origem'];
+    origemDesc.origemMeta = { nomeOrigem: name, poderUnico };
+
+    const poderExclusivo = makePowerEntry({
+      name: poderUnico,
+      tipo: 'geral',
+      subtipo: 'origem',
+      img: ICONS.origem,
+      page,
+      requisitos: `Origem: ${name}`,
+      description: `<p>${descPoderUnico}</p>`,
       effects
     });
+    poderExclusivo.item.system.tags = ['Poder de Origem', name];
+
+    return [origemDesc, poderExclusivo];
+  };
 
   return [
     O(
@@ -1061,7 +1100,7 @@ function buildOrigens() {
 }
 
 module.exports = function buildRacasClassesOrigens() {
-  const entries = [...buildRacas(), ...buildClasses(), ...buildOrigens()];
+  const entries = [...buildRacas(), ...buildClasses(), ...buildOrigens().flat()];
   // buildItem aplica fallback `<p>${name}</p>` quando chatFlavor é vazio;
   // garante chatFlavor vazio em itens de regra standalone sem editar helpers.js.
   for (const e of entries) {

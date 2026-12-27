@@ -596,7 +596,12 @@ function buildPoderesGerais() {
       requisitos: 'Car 1.',
       effects: [
         effOff('Atraente (+2 perícias de Carisma)', ICONS.destino, 'Ative contra criaturas que possam se sentir fisicamente atraídas por você (+2 em perícias baseadas em Carisma).', [
-          { key: 'system.modificadores.pericias.atr.car', mode: 2, value: '2' }
+          { key: 'system.pericias.ades.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.atua.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.dipl.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.enga.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.inti.outros', mode: 2, value: '2' },
+          { key: 'system.pericias.joga.outros', mode: 2, value: '2' }
         ])
       ]
     }),

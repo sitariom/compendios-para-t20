@@ -425,7 +425,16 @@ function makeSpellEntry({
   return { item, effects: [] };
 }
 
-function makeRaceEntry({ name, description, page = null, img = null }) {
+function makeRaceEntry({
+  name,
+  description,
+  page = null,
+  img = null,
+  atributos = { for: 0, des: 0, con: 0, int: 0, sab: 0, car: 0 },
+  atributosDinamicos = { value: {}, description: '' },
+  grants = [],
+  skills = []
+}) {
   const chosenImg = safeIcon(img || pickIconBySlug('systems/tormenta20/icons/racas/', name, ICONS.svgSkills), ICONS.svgSkills);
   const item = buildItem({
     name,
@@ -434,7 +443,22 @@ function makeRaceEntry({ name, description, page = null, img = null }) {
     description: description.startsWith('<p>') ? description : `<p>${description}</p>`,
     system: {
       source: page ? `${FONTE_LABEL}, p. ${page}` : FONTE_LABEL,
-      chatFlavor: ''
+      chatFlavor: '',
+      atributos: {
+        for: 0,
+        des: 0,
+        con: 0,
+        int: 0,
+        sab: 0,
+        car: 0,
+        ...atributos
+      },
+      atributosDinamicos: {
+        value: atributosDinamicos?.value && typeof atributosDinamicos.value === 'object' ? atributosDinamicos.value : {},
+        description: String(atributosDinamicos?.description || '')
+      },
+      grants: Array.isArray(grants) ? grants : [],
+      skills: Array.isArray(skills) ? skills : []
     }
   });
   item.system.chatFlavor = '';
