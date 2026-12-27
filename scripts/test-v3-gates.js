@@ -164,3 +164,121 @@ test('Gate D5 detecta tipo incompatível em @UUID de diário não-legado', async
     fs.rmSync(tmp, { recursive: true, force: true });
   }
 });
+
+test('Gate D6 valida ActiveEffect.origin como UUID canônico de Item e Actor.Item', () => {
+  const { checkV3ActiveEffectOrigins } = require('./validate-spec-conformance');
+  const aId = detId('T:actor:A');
+  const iId = detId('T:item:I');
+  const eId1 = detId('T:eff:1');
+  const eId2 = detId('T:eff:2');
+  const eId3 = detId('T:eff:3');
+  const eId4 = detId('T:eff:4');
+
+  const okDocs = [
+    { key: `!items.effects!${iId}.${eId1}`, doc: { _id: eId1, origin: `Item.${iId}` } },
+    { key: `!actors.items.effects!${aId}.${iId}.${eId2}`, doc: { _id: eId2, origin: `Actor.${aId}.Item.${iId}` } }
+  ];
+  assert.deepEqual(checkV3ActiveEffectOrigins('TEST', 'pack-ok', okDocs), { checked: 2, bad: 0 });
+
+  const badDocs = [
+    { key: `!items.effects!${iId}.${eId3}`, doc: { _id: eId3, origin: 'Item.STALEID000000000' } },
+    { key: `!actors.items.effects!${aId}.${iId}.${eId4}`, doc: { _id: eId4, origin: 'Nome Livre' } }
+  ];
+  const badRes = checkV3ActiveEffectOrigins('TEST', 'pack-bad', badDocs);
+  assert.equal(badRes.checked, 2);
+  assert.equal(badRes.bad, 2);
+});
+
+test('Gate D7 detecta defeitos em efeitos onuse de magias standalone', () => {
+  const { checkV3SpellOnUse } = require('./validate-spec-conformance');
+  const spId = detId('T:magia:Ok');
+  const efOk = detId('T:magia:Ok:eff:1');
+  const okDocs = [
+    { key: `!items!${spId}`, doc: { _id: spId, name: 'Magia Ok', type: 'magia', system: { aprimoramentos: [{ custo: 0, descricao: 'Truque' }] } } },
+    {
+      key: `!items.effects!${spId}.${efOk}`,
+      doc: {
+        _id: efOk,
+        name: 'Truque',
+        system: { onuse: true },
+        flags: { tormenta20: { onuse: true, custo: '0' } },
+        changes: [{ key: 'duracao', mode: 5, value: 'instantânea', priority: 0 }]
+      }
+    }
+  ];
+  assert.equal(checkV3SpellOnUse('TEST', 'magias-ok', okDocs).bad, 0);
+
+  const spBad = detId('T:magia:Bad');
+  const efBad = detId('T:magia:Bad:eff:1');
+  const badDocs = [
+    { key: `!items!${spBad}`, doc: { _id: spBad, name: 'Magia Ruim', type: 'magia', system: { aprimoramentos: [{ custo: 0 }, { custo: 2 }] } } },
+    {
+      key: `!items.effects!${spBad}.${efBad}`,
+      doc: {
+        _id: efBad,
+        name: 'Apr Bad',
+        system: { onuse: false },
+        flags: { tormenta20: { onuse: true, custo: '' } },
+        changes: [
+          { key: 'system.attibutes.movement.walk', mode: 5, value: '15' },
+          { key: 'resistência', mode: 5, value: 'Vontade anula' },
+          { key: 'duracao', mode: 5, value: 'in' },
+          { key: 'execucao', mode: 5, value: '' },
+          { key: 'system.attributes.defesa.bonus', mode: 2, value: '0' }
+        ]
+      }
+    }
+  ];
+  // 1 (onuse<apr) + 1 (sys!=flag) + 1 (custo vazio) + 5 (changes ruins) = 8 falhas
+  assert.equal(checkV3SpellOnUse('TEST', 'magias-bad', badDocs).bad, 8);
+});
+
+test('Gate D8 valida taxonomia de poderes e subtipos de geral', () => {
+  const { checkV3PowerTaxonomy } = require('./validate-spec-conformance');
+  const p1 = detId('T:poder:1');
+  const p2 = detId('T:poder:2');
+  const p3 = detId('T:poder:3');
+  const p4 = detId('T:poder:4');
+  const okDocs = [
+    { key: `!items!${p1}`, doc: { _id: p1, name: 'Racial', type: 'poder', system: { tipo: 'racial', subtipo: 'elfo' } } },
+    { key: `!items!${p2}`, doc: { _id: p2, name: 'Geral', type: 'poder', system: { tipo: 'geral', subtipo: 'combate' } } },
+    { key: `!items!${p3}`, doc: { _id: p3, name: 'Condição', type: 'poder', system: { tipo: 'geral', subtipo: 'geral' } } }
+  ];
+  assert.equal(checkV3PowerTaxonomy('TEST', 'poderes-ok', okDocs).bad, 0);
+
+  const badDocs = [
+    { key: `!items!${p4}`, doc: { _id: p4, name: 'Invalido', type: 'poder', system: { tipo: 'poder', subtipo: '' } } },
+    { key: `!items!${p1}`, doc: { _id: p1, name: 'SubRuim', type: 'poder', system: { tipo: 'geral', subtipo: 'inventado' } } }
+  ];
+  assert.equal(checkV3PowerTaxonomy('TEST', 'poderes-bad', badDocs).bad, 2);
+});
+
+test('Pastas !folders! determinísticas de PUB-LIVRO-BASICO separam Condições/Doenças e Círculo/Escola', async () => {
+  const path = require('node:path');
+  const fs = require('node:fs');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const podDir = path.resolve('packs/publicacoes/livro-basico/pub-livro-base-poderes');
+  const magDir = path.resolve('packs/publicacoes/livro-basico/pub-livro-base-magias');
+  if (!fs.existsSync(path.join(podDir, 'CURRENT')) || !fs.existsSync(path.join(magDir, 'CURRENT'))) return;
+
+  const podFolders = [];
+  await withReadOnlyPack(podDir, async (db) => {
+    for await (const [k, v] of db.iterator()) {
+      if (k.startsWith('!folders!')) podFolders.push(JSON.parse(v));
+    }
+  });
+  assert.equal(podFolders.length, 46);
+  const condF = podFolders.find((f) => f.name === 'Condições');
+  const doenF = podFolders.find((f) => f.name === 'Doenças');
+  assert.ok(condF && doenF && condF._id !== doenF._id, 'Condições e Doenças devem estar em pastas separadas');
+
+  const magFolders = [];
+  await withReadOnlyPack(magDir, async (db) => {
+    for await (const [k, v] of db.iterator()) {
+      if (k.startsWith('!folders!')) magFolders.push(JSON.parse(v));
+    }
+  });
+  assert.equal(magFolders.length, 45);
+  assert.ok(magFolders.some((f) => f.name === '1º Círculo' && f.folder === null));
+  assert.ok(magFolders.some((f) => f.name === '5º Círculo' && f.folder === null));
+});

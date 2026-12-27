@@ -198,6 +198,36 @@ Every Actor-embedded `magia`, `poder`, `arma`, and `consumivel` created or adapt
 - **THEN** `system.tipo` is rewritten to a valid `T20.powerType` key
 - **AND** `system.equipado` is rewritten to a numeric `0`, `1` or `2`
 
+### Requirement: v3.2 Quality Gates D6–D8 (ActiveEffect Origin, Spell onuse & Power Taxonomy)
+`scripts/validate-spec-conformance.js` SHALL enforce three additional non-legacy conformance gates executed automatically during `npm run validate:conformance` and `npm run ci:v3`:
+- **Gate D6 (`ActiveEffect.origin` UUID):** every `!items.effects!<itemId>.<effId>` subdocument MUST have `origin === "Item.<itemId>"` and every `!actors.items.effects!<actorId>.<itemId>.<effId>` subdocument MUST have `origin === "Actor.<actorId>.Item.<itemId>"`.
+- **Gate D7 (Spell `onuse` integrity):** every standalone `magia` MUST have `onuse` count `>= system.aprimoramentos.length`, synchronized `system.onuse === flags.tormenta20.onuse`, non-empty string `flags.tormenta20.custo` on every `onuse: true` effect (`"0"` for Truques), zero typoed/empty/truncated `changes` (`system.attibutes.*`, `resistência`, `duracao: "in"`, `execucao: ""`), and zero `"0"` placeholder bonuses on `system.attributes.defesa.bonus`.
+- **Gate D8 (Power taxonomy):** every standalone `poder` MUST declare a valid `system.tipo` (`ability`, `classe`, `concedido`, `geral`, `origem`, `racial`, `distincao`, `complicacao`) and, when `system.tipo === "geral"`, a valid `system.subtipo` (`combate`, `concedido`, `tormenta`, `destino`, `magia`, `distincao`, `origem`, `parceiro`, `geral`).
+
+#### Scenario: Gates D6–D8 pass cleanly across all non-legacy packs
+- **GIVEN** all non-legacy packs (`pub-*`, `rt20-*`, `db-*`) built by `v3-pack-writer.js`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** Gates D6, D7, and D8 report 0 errors
+- **AND** unit tests in `scripts/test-v3-gates.js` and `scripts/test-catalogo-init.js` pass under `npm run test:v3`
+
+#### Scenario: Gate D6 fails on stale ActiveEffect origin
+- **GIVEN** a non-legacy pack containing an `!items.effects!<itemId>.<effId>` record with `origin: "Item.OLDID00000000000"` or a free-text string
+- **WHEN** `checkV3ActiveEffectOrigins()` executes
+- **THEN** it reports a Gate D6 error identifying the pack, key, actual origin, and expected origin
+
+#### Scenario: Gate D7 fails on incomplete spell onuse effect
+- **GIVEN** a standalone `magia` whose `onuse: true` effect has `custo: ""` or `duracao: "in"` or fewer `onuse` effects than `system.aprimoramentos`
+- **WHEN** `checkV3SpellOnUse()` executes
+- **THEN** it reports a Gate D7 error naming the spell and specific defect
+
+### Requirement: Unified v3 Test Suite Coverage
+`npm run test:v3` in `package.json` SHALL include `scripts/test-catalogo-init.js` alongside `scripts/test-normalize-nd.js`, `scripts/test-weapon-attack.js`, `scripts/test-v3-gates.js`, and `scripts/test-packs-coerencia.js` so OneDrive cloud-only stat guards, folder determinism, and Gates D1–D8 are verified on every CI run.
+
+#### Scenario: Running unified v3 tests
+- **GIVEN** a clean or modified repository
+- **WHEN** `npm run test:v3` executes
+- **THEN** all five test files execute and pass with exit code 0
+
 ### Requirement: Descriptive Dice Require Rolls
 
 Any `magia` or `poder` in `STRICT_ACTOR_IDS` whose description cites damage or healing dice MUST carry a non-empty `rolls[]`, and that entry MUST have `parts[1][0]` set to a canonical skill key for `ataque` rolls and to a canonical damage type for `dano` rolls.

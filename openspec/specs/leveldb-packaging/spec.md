@@ -88,9 +88,18 @@ Every Revista Tormenta 20 edition directory under `packs/revistas/revista-tormen
 - **AND** all Duelo de Dragões editions use `edicao-01`..`edicao-20` and Fúlgor dos Deuses editions use `edicao-21`..`edicao-33`
 
 ### Requirement: Non-Mutating Read-Only Pack Validation
-All read-only audit, fidelity, conformance, and test scripts SHALL inspect LevelDB packs via isolated temporary copies rather than opening `packs/` directly in write/compact mode, preventing spurious `CURRENT`/`MANIFEST`/`LOG` churn during validation.
+All read-only audit, fidelity, conformance, utility (`stats`, `search`, `diff-pack-content`, `audit-pack-churn`, `unpack`), and test scripts SHALL inspect LevelDB packs via isolated temporary copies using `withReadOnlyPack()` from `scripts/pack-discovery.js` rather than opening `packs/` directly in write/compact mode, preventing spurious `CURRENT`/`MANIFEST`/`LOG` churn during validation.
 
 #### Scenario: Running validation suite without git churn in packs/
 - **GIVEN** a clean git state under `packs/`
 - **WHEN** `npm run audit`, `npm run validate:fidelity`, `npm run validate:conformance`, and `npm run test:packs` run
 - **THEN** zero LevelDB files under `packs/` are modified or created
+
+### Requirement: Hierarchical Compendium Folders (!folders!)
+`scripts/lib/v3-pack-writer.js` SHALL support deterministic `!folders!` creation via `entry.folderPath` or `spec.folderResolver`. Folder IDs MUST be 16-character alphanumeric identifiers derived from `detId("${materialId}:folder:${packName}:${cacheKey}")`. Powers compendiums with multiple subtypes SHALL organize items by `tipo → subtipo → (raça|classe|subgrupo)`, and Spells compendiums SHALL organize spells by `Círculo → Escola` (`1º Círculo`..`5º Círculo` × 8 schools).
+
+#### Scenario: Rebuilding a pack with folderPath produces deterministic folder hierarchy
+- **GIVEN** a material spec defining `folderPath` arrays or `folderResolver`
+- **WHEN** `buildAndWriteMaterial()` runs twice
+- **THEN** every `!folders!` document keeps an identical 16-character `_id`
+- **AND** `scripts/audit.js` reports 0 orphan folders and 0 invalid folder IDs

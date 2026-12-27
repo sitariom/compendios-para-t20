@@ -1,17 +1,18 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-27T00:44:08.307Z`
+> Atualizado em: `2026-12-27T02:23:22.552Z`
 
 ## Resumo Executivo
-- **Total de Artefatos nos Compêndios:** 5620 (**62** processados pelo agente em compêndios hierárquicos; **5558** no acervo legado manual)
-- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
+- **Total de Artefatos nos Compêndios:** 7134 (**1576** processados pelo agente em compêndios hierárquicos; **5558** no acervo legado manual)
+- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 1
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
-- **Fontes Descobertas a Processar (`REGISTRADO`):** 160
+- **Fontes Descobertas a Processar (`REGISTRADO`):** 159
 - **Materiais com Intake Concluído (`EM_DIGESTAO`):** 0 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
 
 ## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)
 | ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|---|---|
+| `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | 120 | 1161 | 198 | 2 | 29 | 4 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
 | `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 20 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 | `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 9 | 16 | 0 | 1 | 1 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 
@@ -120,7 +121,6 @@
 | `PUB-GUIA-DE-DEUSES-MENORES` | Guia de Deuses Menores | Tormenta 20 — Livros & Aventuras → Guia de Deuses Menores | `REGISTRADO` |
 | `PUB-GUIA-DE-NPCS` | Guia de NPCs | Tormenta 20 — Livros & Aventuras → Guia de NPCs | `REGISTRADO` |
 | `PUB-HEROIS-DE-ARTON` | Heróis de Arton | Tormenta 20 — Livros & Aventuras → Heróis de Arton | `REGISTRADO` |
-| `PUB-LIVRO-BASICO` | Tormenta 20 — Livro Básico (JdA) | Tormenta 20 — Livros & Aventuras → Tormenta 20 — Livro Básico (JdA) | `REGISTRADO` |
 | `PUB-SKYFALL-RPG` | Skyfall RPG | Cenários Compatíveis (T20 JdA) → Skyfall RPG | `REGISTRADO` |
 | `PUB-SO-AVENTURAS-T20` | Só Aventuras T20 | Tormenta 20 — Livros & Aventuras → Só Aventuras T20 | `REGISTRADO` |
 | `PUB-TORMENTA-20-JDA-TORRE-DOS-PESADELOS` | Tormenta_20_JdA_Torre-dos-Pesadelos | Tormenta 20 — Livros & Aventuras → Tormenta_20_JdA_Torre-dos-Pesadelos | `REGISTRADO` |

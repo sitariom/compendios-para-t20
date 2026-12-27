@@ -117,6 +117,7 @@ function assignDeterministicSubIds(materialId, scope, actorOrItemDoc, embedded) 
       const newEffId = detId(`${materialId}:actor:${actorOrItemDoc.name}:eff:${newItemId}:${e.doc.name}`);
       e._oldEffId = e.doc._id;
       e.doc._id = newEffId;
+      e.doc.origin = `Actor.${actorOrItemDoc._id}.Item.${newItemId}`;
       e.key = `!actors.items.effects!${actorOrItemDoc._id}.${newItemId}.${newEffId}`;
       const parentItem = embedded.find((x) => x.typePath === '!actors.items!' && x.doc._id === newItemId);
       if (parentItem && Array.isArray(parentItem.doc.effects)) {
@@ -257,17 +258,77 @@ async function writePack(packDir, entries) {
 
 async function buildAndWriteMaterial(spec, { apply = false } = {}) {
   const buckets = new Map();
+  const folderCaches = new Map();
+  const nowMs = Date.now();
   const push = (docType, subtype, key, doc) => {
     const slug = DOC_TYPE_TO_SLUG[docType](subtype);
     if (!buckets.has(slug)) buckets.set(slug, { docType, entries: [] });
     buckets.get(slug).entries.push([key, doc]);
+  };
+  const ensureFolderPath = (docType, subtype, pathArr) => {
+    if (!Array.isArray(pathArr) || pathArr.length === 0) return null;
+    const slug = DOC_TYPE_TO_SLUG[docType](subtype);
+    const packName = `${spec.packPrefix}-${slug}`;
+    if (!folderCaches.has(slug)) folderCaches.set(slug, new Map());
+    const cache = folderCaches.get(slug);
+    let parentId = null;
+    const acc = [];
+    for (const rawName of pathArr) {
+      const name = String(rawName || '').trim();
+      if (!name) continue;
+      acc.push(name);
+      const cacheKey = acc.join('/');
+      if (cache.has(cacheKey)) {
+        parentId = cache.get(cacheKey);
+        continue;
+      }
+      const fid = detId(`${spec.id}:folder:${packName}:${cacheKey}`);
+      cache.set(cacheKey, fid);
+      const folderDoc = {
+        type: docType,
+        folder: parentId,
+        name,
+        color: null,
+        sorting: 'a',
+        _id: fid,
+        description: '',
+        sort: 0,
+        flags: {},
+        _stats: {
+          compendiumSource: null,
+          duplicateSource: null,
+          exportSource: null,
+          coreVersion: '13.351',
+          systemId: 'tormenta20',
+          systemVersion: '1.5.015',
+          createdTime: nowMs,
+          modifiedTime: nowMs,
+          lastModifiedBy: 'kL8nfmJOQTqjeU2x'
+        }
+      };
+      push(docType, subtype, `!folders!${fid}`, folderDoc);
+      parentId = fid;
+    }
+    return parentId;
+  };
+  const resolveDocFolder = (docType, doc, entry) => {
+    if (Array.isArray(entry?.folderPath) && entry.folderPath.length > 0) {
+      return ensureFolderPath(docType, doc.type, entry.folderPath);
+    }
+    if (typeof spec.folderResolver === 'function') {
+      const res = spec.folderResolver(docType, doc, entry);
+      if (Array.isArray(res) && res.length > 0) {
+        return ensureFolderPath(docType, doc.type, res);
+      }
+    }
+    return null;
   };
 
   // Actors (NPCs & Hazards)
   for (const entry of spec.actors || []) {
     const doc = entry.actorDoc || entry.actor || entry;
     const embedded = entry.embeddedDocs || entry.embedded || [];
-    doc.folder = null;
+    doc.folder = resolveDocFolder('Actor', doc, entry);
     assignDeterministicSubIds(spec.id, 'actor', doc, embedded);
     push('Actor', doc.type, `!actors!${doc._id}`, doc);
     for (const sub of embedded) {
@@ -279,11 +340,12 @@ async function buildAndWriteMaterial(spec, { apply = false } = {}) {
   for (const entry of spec.items || []) {
     const doc = entry.item;
     const effs = entry.effects || [];
-    doc.folder = null;
+    doc.folder = resolveDocFolder('Item', doc, entry);
     doc._id = detId(`${spec.id}:item:${doc.type}:${doc.name}`);
     const effIds = [];
     for (const ef of effs) {
       ef._id = detId(`${spec.id}:item:${doc.type}:${doc.name}:eff:${ef.name}`);
+      ef.origin = `Item.${doc._id}`;
       effIds.push(ef._id);
       push('Item', doc.type, `!items.effects!${doc._id}.${ef._id}`, ef);
     }
