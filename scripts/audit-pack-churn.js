@@ -19,7 +19,7 @@ const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
 const { execFileSync } = require('child_process');
-const { ClassicLevel } = require('classic-level');
+const { withReadOnlyPack } = require('./pack-discovery');
 
 const ROOT = path.resolve(__dirname, '..');
 
@@ -49,15 +49,14 @@ function changedPackDirs() {
 }
 
 async function hashPack(dir) {
-  const db = new ClassicLevel(dir, { valueEncoding: 'json' });
-  await db.open();
-  const keys = [];
-  for await (const [k, v] of db.iterator()) keys.push(k + '=' + JSON.stringify(v).length);
-  await db.close();
-  return {
-    keys: keys.length,
-    hash: crypto.createHash('sha256').update(keys.sort().join('|')).digest('hex').slice(0, 16),
-  };
+  return withReadOnlyPack(dir, { valueEncoding: 'json' }, async (db) => {
+    const keys = [];
+    for await (const [k, v] of db.iterator()) keys.push(k + '=' + JSON.stringify(v).length);
+    return {
+      keys: keys.length,
+      hash: crypto.createHash('sha256').update(keys.sort().join('|')).digest('hex').slice(0, 16),
+    };
+  });
 }
 
 async function main() {

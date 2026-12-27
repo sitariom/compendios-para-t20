@@ -1,4 +1,5 @@
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const { ClassicLevel } = require('classic-level');
 
@@ -58,7 +59,13 @@ function discoverPacksFromModuleJson(rootDir = path.resolve(__dirname, '..')) {
 function openMergedPackView(docType, rootDir = path.resolve(__dirname, '..'), options = {}) {
   const valueEncoding = options.valueEncoding || 'json';
   const packs = discoverPacksFromModuleJson(rootDir).filter(p => p.type === docType && fs.existsSync(p.absPath));
-  const dbs = packs.map(p => ({ meta: p, db: new ClassicLevel(p.absPath, { valueEncoding }) }));
+  // Regra 13 (OpenSpec): nunca abrir ClassicLevel diretamente em packs/; copiar para os.tmpdir()
+  // evita churn de compactação/MANIFEST em leituras de auditoria e validação.
+  const dbs = packs.map((p) => {
+    const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'pack-view-'));
+    fs.cpSync(p.absPath, tmpDir, { recursive: true, filter: (src) => path.basename(src) !== 'LOCK' });
+    return { meta: p, tmpDir, db: new ClassicLevel(tmpDir, { valueEncoding }) };
+  });
   const hierarchicalIds = new Set();
   let opened = false;
 
@@ -110,13 +117,38 @@ function openMergedPackView(docType, rootDir = path.resolve(__dirname, '..'), op
       }
     },
     async close() {
-      if (!opened) return;
       for (const entry of dbs) {
-        await entry.db.close().catch(() => {});
+        if (opened) await entry.db.close().catch(() => {});
+        if (entry.tmpDir) fs.rmSync(entry.tmpDir, { recursive: true, force: true });
       }
       opened = false;
     }
   };
+}
+
+/**
+ * Regra 13 (OpenSpec): abre um pack LevelDB em cópia temporária (os.tmpdir(), sem LOCK)
+ * para garantir leitura pura sem churn de compactação/MANIFEST em `packs/`.
+ */
+async function withReadOnlyPack(packPath, options, fn) {
+  if (typeof options === 'function') {
+    fn = options;
+    options = {};
+  }
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 't20-ro-'));
+  let db = null;
+  try {
+    fs.cpSync(packPath, tmpDir, {
+      recursive: true,
+      filter: (src) => path.basename(src) !== 'LOCK'
+    });
+    db = new ClassicLevel(tmpDir, options || { valueEncoding: 'utf8' });
+    await db.open();
+    return await fn(db);
+  } finally {
+    if (db) await db.close().catch(() => {});
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 }
 
 module.exports = {
@@ -124,5 +156,6 @@ module.exports = {
   DEFAULT_PACKS,
   LEGACY_ROOT_PACKS,
   discoverPacksFromModuleJson,
-  openMergedPackView
+  openMergedPackView,
+  withReadOnlyPack
 };

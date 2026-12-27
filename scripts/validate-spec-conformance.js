@@ -767,7 +767,8 @@ function checkV3NpcSubdocsAndLore(material, packName, docs) {
   }
 }
 
-async function checkV3JournalUuidLinks(modJson) {
+async function checkV3JournalUuidLinks(modJson, { wantedMaterial = null, rootDir = ROOT_DIR } = {}) {
+  const startErrors = errors;
   const packs = modJson.packs || [];
   const byName = new Map(packs.map((p) => [p.name, p]));
   const docIdCache = new Map();
@@ -776,7 +777,7 @@ async function checkV3JournalUuidLinks(modJson) {
     const meta = byName.get(packName);
     const ids = new Set();
     if (meta && meta.path) {
-      const dir = path.join(ROOT_DIR, meta.path);
+      const dir = path.join(rootDir, meta.path);
       if (fs.existsSync(path.join(dir, 'CURRENT'))) {
         const docs = await readPack(dir);
         for (const { key, doc } of docs) {
@@ -793,10 +794,11 @@ async function checkV3JournalUuidLinks(modJson) {
   for (const p of packs) {
     if (!p || p.type !== 'JournalEntry' || typeof p.path !== 'string') continue;
     if (p.path.startsWith('packs/legado/') || p.path === 'packs/Diarios_T20') continue;
-    const jDir = path.join(ROOT_DIR, p.path);
+    const matId = materialIdFromPackName(p.path) || p.name.toUpperCase();
+    if (wantedMaterial && matId !== wantedMaterial) continue;
+    const jDir = path.join(rootDir, p.path);
     if (!fs.existsSync(path.join(jDir, 'CURRENT'))) continue;
     journalPacks++;
-    const matId = materialIdFromPackName(p.path) || p.name.toUpperCase();
     const docs = await readPack(jDir);
     for (const { key, doc } of docs) {
       if (!key.startsWith('!journal.pages!') || !doc?.text?.content) continue;
@@ -804,6 +806,15 @@ async function checkV3JournalUuidLinks(modJson) {
         const [, targetPack, targetType, targetId] = m;
         ok();
         checkedLinks++;
+        const targetMeta = byName.get(targetPack);
+        if (!targetMeta) {
+          fail(matId, `${p.name} → ${doc.name}`, `Gate D5: pack inexistente em @UUID → ${targetPack}.${targetType}.${targetId}`);
+          continue;
+        }
+        if (targetMeta.type !== targetType) {
+          fail(matId, `${p.name} → ${doc.name}`, `Gate D5: tipo incompatível em @UUID (${targetType} ≠ ${targetMeta.type}) → ${targetPack}.${targetType}.${targetId}`);
+          continue;
+        }
         const ids = await loadPackIds(targetPack);
         if (!ids.has(targetId)) {
           fail(matId, `${p.name} → ${doc.name}`, `Gate D5: link @UUID quebrado → ${targetPack}.${targetType}.${targetId}`);
@@ -811,7 +822,7 @@ async function checkV3JournalUuidLinks(modJson) {
       }
     }
   }
-  return { journalPacks, checkedLinks };
+  return { journalPacks, checkedLinks, errors: errors - startErrors };
 }
 
 /* ------------------------------------------------------------------ *
@@ -971,10 +982,12 @@ async function main() {
     console.log(`   Gate A (Itens fora de packs/publicacoes): ${extraItemPacks.length} packs, ${extraItems} itens — ${checks - beforeGateA.checks} checagens, ${errors - beforeGateA.errors} erros`);
   }
 
-  if (!wantedMaterial) {
+  {
     const beforeD5 = { checks, errors };
-    const d5 = await checkV3JournalUuidLinks(modJson);
-    console.log(`   Gate D5 (Links @UUID em diários não-legado): ${d5.journalPacks} packs, ${d5.checkedLinks} links — ${checks - beforeD5.checks} checagens, ${errors - beforeD5.errors} erros`);
+    const d5 = await checkV3JournalUuidLinks(modJson, { wantedMaterial });
+    if (d5.journalPacks > 0 || !wantedMaterial) {
+      console.log(`   Gate D5 (Links @UUID em diários não-legado): ${d5.journalPacks} packs, ${d5.checkedLinks} links — ${checks - beforeD5.checks} checagens, ${errors - beforeD5.errors} erros`);
+    }
   }
 
   const argJson = process.argv.indexOf('--json');
@@ -998,7 +1011,7 @@ async function main() {
     for (const f of failures.slice(0, 400)) {
       console.log(`  ❌ [${f.material}] ${f.where}: ${f.message}`);
     }
-    if (failures.length > 60) console.log(`  … e mais ${failures.length - 400} falhas.`);
+    if (failures.length > 400) console.log(`  … e mais ${failures.length - 400} falhas.`);
     process.exit(1);
   }
   console.log('🎉 100% APROVADO — todas as publicações em conformidade com os specs.');
@@ -1011,4 +1024,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { validateMaterial, parseStatblock, findStatblock, blocosDeBiografia, errosDeVozes, SIGN_OBSERVADOR, BIO_MARKERS };
+module.exports = { validateMaterial, parseStatblock, findStatblock, blocosDeBiografia, errosDeVozes, checkV3JournalUuidLinks, SIGN_OBSERVADOR, BIO_MARKERS };

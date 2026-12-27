@@ -1,8 +1,7 @@
 #!/usr/bin/env node
-const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
 const path = require('path');
-const { discoverPacksFromModuleJson } = require('./pack-discovery');
+const { discoverPacksFromModuleJson, withReadOnlyPack } = require('./pack-discovery');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -11,45 +10,42 @@ async function searchPack(packDef, term, typeFilter, limit) {
   const packPath = typeof packDef === 'string' ? path.join(ROOT_DIR, 'packs', packDef) : packDef.absPath;
   if (!fs.existsSync(packPath)) return [];
 
-  const db = new ClassicLevel(packPath, { valueEncoding: 'utf8' });
-  await db.open();
-
   const results = [];
   const lowerTerm = term.toLowerCase();
 
-  for await (const [key, value] of db.iterator()) {
-    if (key.startsWith('!folders!')) continue;
+  await withReadOnlyPack(packPath, { valueEncoding: 'utf8' }, async (db) => {
+    for await (const [key, value] of db.iterator()) {
+      if (key.startsWith('!folders!')) continue;
 
-    try {
-      const doc = JSON.parse(value);
-      const name = doc.name || '';
-      const docType = doc.type || '';
+      try {
+        const doc = JSON.parse(value);
+        const name = doc.name || '';
+        const docType = doc.type || '';
 
-      if (typeFilter && docType.toLowerCase() !== typeFilter.toLowerCase()) {
-        continue;
-      }
+        if (typeFilter && docType.toLowerCase() !== typeFilter.toLowerCase()) {
+          continue;
+        }
 
-      if (name.toLowerCase().includes(lowerTerm)) {
-        let details = '';
-        if (doc.system?.nd !== undefined) details += ` | ND: ${doc.system.nd}`;
-        if (doc.system?.preco !== undefined) details += ` | Preço: ${doc.system.preco} T$`;
-        if (doc.type) details += ` | Tipo: ${doc.type}`;
+        if (name.toLowerCase().includes(lowerTerm)) {
+          let details = '';
+          if (doc.system?.nd !== undefined) details += ` | ND: ${doc.system.nd}`;
+          if (doc.system?.preco !== undefined) details += ` | Preço: ${doc.system.preco} T$`;
+          if (doc.type) details += ` | Tipo: ${doc.type}`;
 
-        results.push({
-          pack: packName,
-          key,
-          id: doc._id || key.split('!').pop(),
-          name,
-          type: docType,
-          details
-        });
+          results.push({
+            pack: packName,
+            key,
+            id: doc._id || key.split('!').pop(),
+            name,
+            type: docType,
+            details
+          });
 
-        if (results.length >= limit) break;
-      }
-    } catch (e) {}
-  }
-
-  await db.close();
+          if (results.length >= limit) break;
+        }
+      } catch (e) {}
+    }
+  });
   return results;
 }
 

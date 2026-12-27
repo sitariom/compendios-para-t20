@@ -117,3 +117,50 @@ test('detId é estável e buildCanonicalBiography suporta múltiplos parágrafos
   assert.ok(bio.includes('Primeiro parágrafo.</p><p'));
   assert.ok(bio.includes('Segundo parágrafo.</p>'));
 });
+
+test('Gate D5 detecta tipo incompatível em @UUID de diário não-legado', async () => {
+  const fs = require('node:fs');
+  const os = require('node:os');
+  const path = require('node:path');
+  const { ClassicLevel } = require('classic-level');
+  const { checkV3JournalUuidLinks } = require('./validate-spec-conformance');
+
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'gate-d5-'));
+  try {
+    const jRel = 'packs/publicacoes/teste/pub-teste-diarios';
+    const aRel = 'packs/publicacoes/teste/pub-teste-ameacas';
+    fs.mkdirSync(path.join(tmp, jRel), { recursive: true });
+    fs.mkdirSync(path.join(tmp, aRel), { recursive: true });
+
+    const targetId = detId('TESTE:actor:Alvo');
+    const jId = detId('TESTE:journal:Diario');
+    const pId = detId('TESTE:journal:Diario:page:P1');
+
+    const aDb = new ClassicLevel(path.join(tmp, aRel), { valueEncoding: 'json' });
+    await aDb.open();
+    await aDb.put(`!actors!${targetId}`, { _id: targetId, name: 'Alvo', type: 'npc' });
+    await aDb.close();
+
+    const jDb = new ClassicLevel(path.join(tmp, jRel), { valueEncoding: 'json' });
+    await jDb.open();
+    await jDb.put(`!journal.pages!${jId}.${pId}`, {
+      _id: pId,
+      name: 'P1',
+      text: { content: `@UUID[Compendium.compendios-para-t20.pub-teste-ameacas.Item.${targetId}]{Errado}` }
+    });
+    await jDb.close();
+
+    const modJson = {
+      packs: [
+        { name: 'pub-teste-ameacas', type: 'Actor', path: aRel },
+        { name: 'pub-teste-diarios', type: 'JournalEntry', path: jRel }
+      ]
+    };
+    const res = await checkV3JournalUuidLinks(modJson, { wantedMaterial: 'PUB-TESTE', rootDir: tmp });
+    assert.equal(res.journalPacks, 1);
+    assert.equal(res.checkedLinks, 1);
+    assert.equal(res.errors, 1);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+});

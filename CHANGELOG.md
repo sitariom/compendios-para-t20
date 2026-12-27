@@ -1,5 +1,21 @@
 # Changelog
 
+## v3.1.1 - 2026-12-26
+
+- **Aprovação do piloto `PUB-VOZ-DAS-MARES`, endurecimento do Gate D5, reconciliação do catálogo e segurança LevelDB (Regra 13)**:
+  - **Gate D5 (`scripts/validate-spec-conformance.js`, `scripts/test-v3-gates.js`)**:
+    - Valida existência do pack de destino e compatibilidade `targetMeta.type === targetType` em links `@UUID` de diários não-legado, suporta `--material <ID>` e corrige typo do limite de log (`> 400`).
+    - Novo teste unitário cobrindo incompatibilidade de tipo em `@UUID` (`test:v3`: **16/16 pass**).
+  - **Reconciliação do catálogo e proteção contra metadados zerados (`scripts/catalogo-init.js`, `scripts/test-catalogo-init.js`, `catalogo/`)**:
+    - Materiais pré-reset sem packs no disco retornam à fila (`REGISTRADO`), zerando falsos pendentes (`230` materiais: `2` `PUBLICADO`, `68` `LEGADO_MANUAL`, `160` `REGISTRADO`, `0` pendentes).
+    - Adicionado `isPassingV3PlaywrightReport()` promovendo `PUB-VOZ-DAS-MARES` e `RT20-025` a `PUBLICADO`/`CONCLUIDA`/`APROVADO`.
+    - Adicionado `mergePdfStat(prev, st)` para impedir que respostas `0` bytes / data stub de arquivos OneDrive sobrescrevam `tamanho_bytes` e `modificado_em` válidos; restaurados os metadados reais dos 160 PDFs (`zeroed: 0`, `badDate: 0`).
+  - **Segurança LevelDB Read-Only / Regra 13 (`scripts/pack-discovery.js` + utilitários)**:
+    - `openMergedPackView()` e novo helper compartilhado `withReadOnlyPack()` copiam packs para `os.tmpdir()` (filtrando `LOCK`) com limpeza em `finally`.
+    - Migrados `scripts/stats.js`, `scripts/search.js`, `scripts/diff-pack-content.js`, `scripts/audit-pack-churn.js` e `scripts/unpack.js` (**0** churn em `packs/`).
+  - **Evidências Playwright `v3.1.0` (`catalogo/materiais/{PUB-VOZ-DAS-MARES,RT20-025}/playwright-evidencias/v3-full-report.json`, `catalogo/playwright-smoke.{json,png}`)**:
+    - Aprovação oficial de `PUB-VOZ-DAS-MARES` (`0` erros, `0` pageErrors, `0` links quebrados, `69/69` mídias HTTP 200).
+
 ## v3.1.0 - 2026-12-22
 
 - **Evolução do OpenSpec/SDD, Gates D1–D5, defaults do `v3-pack-writer.js` e suíte `test:v3` / `ci:v3`**:

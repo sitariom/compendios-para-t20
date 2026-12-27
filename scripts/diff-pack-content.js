@@ -13,17 +13,16 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');
-const { ClassicLevel } = require('classic-level');
+const { withReadOnlyPack } = require('./pack-discovery');
 
 const ROOT = path.resolve(__dirname, '..');
 
 async function readPack(dir) {
-  const db = new ClassicLevel(dir, { valueEncoding: 'json' });
-  await db.open();
-  const docs = new Map();
-  for await (const [k, v] of db.iterator()) docs.set(k, v);
-  await db.close();
-  return docs;
+  return withReadOnlyPack(dir, { valueEncoding: 'json' }, async (db) => {
+    const docs = new Map();
+    for await (const [k, v] of db.iterator()) docs.set(k, v);
+    return docs;
+  });
 }
 
 function summarize(v) {
