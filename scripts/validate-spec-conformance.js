@@ -29,6 +29,7 @@ const PUBS_DIR = path.join(ROOT_DIR, 'packs', 'publicacoes');
 const MATERIAIS_DIR = path.join(ROOT_DIR, 'catalogo', 'materiais');
 
 const VALID_POWER_TYPES = new Set(['ability', 'classe', 'concedido', 'geral', 'origem', 'racial', 'distincao', 'complicacao']);
+const VALID_GENERAL_POWER_SUBTYPES = new Set(['combate', 'concedido', 'tormenta', 'destino', 'magia', 'distincao', 'origem', 'parceiro', 'geral']);
 const VALID_SPELL_TIPO = new Set(['arc', 'div', 'uni']);
 const VALID_SPELL_ESCOLA = new Set(['abj', 'adv', 'con', 'enc', 'evo', 'ilu', 'nec', 'tra']);
 const VALID_EXECUCAO = new Set(['passive', 'action', 'move', 'full', 'reaction', 'free', 'minute', 'hour', 'day', 'special']);
@@ -149,7 +150,10 @@ async function validateActorPack(pack, extraction) {
   const legado = pack.materialId.startsWith('LEGADO-');
   const mode = legado ? 'debt' : 'gate';
   const packName = path.basename(pack.dir);
-  if (!legado) checkV3NpcSubdocsAndLore(pack.materialId, packName, docs);
+  if (!legado) {
+    checkV3NpcSubdocsAndLore(pack.materialId, packName, docs);
+    checkV3ActiveEffectOrigins(pack.materialId, packName, docs);
+  }
   let atores = 0;
   for (const { doc } of docs) {
     checkItemAtaqueRolls(pack.materialId, packName, doc);
@@ -289,12 +293,13 @@ function checkItemClassification(material, packName, item) {
     if (!desc.trim()) fail(material, `${packName} → ${item.name}`, 'magia sem system.description.value');
 
     // Descrição que cita dados DE DANO/CURA exige rolls (duração de condição em dados não conta)
-    const dice = desc.match(/\d+d\d+(?:[+-]\d+)?/);
-    const isDamageText = /(pontos de dano|de dano|dano de|perde\s+\d|perdem\s+\d|recupera|pontos de vida|\bPV\b)/i.test(desc);
-    if (dice && isDamageText) {
+    const cleanDesc = desc.replace(/<[^>]+>/g, ' ');
+    const dmgDiceMatch = cleanDesc.match(/(?:causa(?:m|ndo)?|sofre(?:m|ndo)?|recebe(?:m)?|recupera(?:m)?|perde(?:m)?|\+)\s*(?:até\s+)?(\d+d\d+(?:[+-]\d+)?)\s*(?:pontos\s+de\s+dano|de\s+dano|PV\b|pontos\s+de\s+vida)|(\d+d\d+(?:[+-]\d+)?)\s*(?:pontos\s+de\s+dano|de\s+dano|PV\b|pontos\s+de\s+vida)/i);
+    const dmgDice = dmgDiceMatch ? (dmgDiceMatch[1] || dmgDiceMatch[2]) : null;
+    if (dmgDice) {
       ok();
       const rolls = Array.isArray(sys.rolls) ? sys.rolls.filter((r) => r.type === 'dano' || r.type === 'ataque') : [];
-      if (!rolls.length) fail(material, `${packName} → ${item.name}`, `magia cita "${dice[0]}" de dano na descrição mas não tem rolls[]`);
+      if (!rolls.length) fail(material, `${packName} → ${item.name}`, `magia cita "${dmgDice}" de dano na descrição mas não tem rolls[]`);
     }
 
     // Gate A2 — convenção canônica de system.resistencia
@@ -322,8 +327,13 @@ function checkItemClassification(material, packName, item) {
     }
     if (canonicaMagia) {
       ok();
+      const normRes = (s) => String(s || '')
+        .trim()
+        .toLowerCase()
+        .replace(/\brelfexos\b/g, 'reflexos')
+        .replace(/\bvontade anual\b/g, 'vontade anula');
       const canonico = String(canonicaMagia.resistencia?.txt || '');
-      if (String(res.txt || '') !== canonico) {
+      if (normRes(res.txt) !== normRes(canonico)) {
         fail(
           material,
           `${packName} → ${item.name}`,
@@ -541,15 +551,7 @@ function checkCastingDc(material, actor) {
   const atual = Number(actor.system?.attributes?.cd ?? 0);
   const pdf = pdfNormalizado(material);
   const nomeCompleto = normDoc(actor.name).replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
-  const candidatos = [nomeCompleto, nomeCompleto.split(' ')[0]].filter(Boolean);
-  let idx = -1;
-  for (const candidato of candidatos) {
-    const pos = pdf.indexOf(`${candidato} lanca magias`);
-    if (pos >= 0) {
-      idx = pos;
-      break;
-    }
-  }
+  const idx = nomeCompleto ? pdf.indexOf(`${nomeCompleto} lanca magias`) : -1;
   if (idx < 0) return;
   const trecho = pdf.slice(idx, idx + 160);
   const achado = trecho.match(/cd (\d+)/);
@@ -606,7 +608,10 @@ function findStatblock(extraction, actorName) {
         idx = text.indexOf(target, idx + 1);
         continue;
       }
-      const seg = text.slice(idx, idx + 1500);
+      const rawSeg = text.slice(idx, idx + 1500);
+      // Interrompe o bloco antes do próximo statblock (evita vazar Pontos de Mana/atributos da criatura seguinte)
+      const nextNdRel = rawSeg.slice(120).search(/\bnd\s+(?:\d+|1\/\d+|s\+?)\b/);
+      const seg = nextNdRel >= 0 ? rawSeg.slice(0, 120 + nextNdRel) : rawSeg;
       const after = seg.slice(target.length).trim();
       const isHeader = /^(?:nd\s*[\d/]+|(?:monstro|humanoide|animal|construto|morto-vivo|espirito|aberr\s*acao|aberracao|vegetal)\b)/.test(after);
       const hasNd = /nd\s*\d/.test(seg.slice(0, 350));
@@ -826,6 +831,142 @@ async function checkV3JournalUuidLinks(modJson, { wantedMaterial = null, rootDir
 }
 
 /* ------------------------------------------------------------------ *
+ * Gates D6–D8 — Qualidade v3.2 (ActiveEffect.origin UUID, integridade
+ * `onuse` de magias e taxonomia de poderes)
+ * ------------------------------------------------------------------ */
+
+function checkV3ActiveEffectOrigins(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.includes('.effects!') || !doc) continue;
+    let expected = null;
+    if (key.startsWith('!items.effects!')) {
+      const itemId = key.slice('!items.effects!'.length).split('.')[0];
+      expected = `Item.${itemId}`;
+    } else if (key.startsWith('!actors.items.effects!')) {
+      const parts = key.slice('!actors.items.effects!'.length).split('.');
+      if (parts.length >= 2) expected = `Actor.${parts[0]}.Item.${parts[1]}`;
+    }
+    if (!expected) continue;
+    ok();
+    checked++;
+    if (doc.origin !== expected) {
+      bad++;
+      fail(material, `${packName} → ${key}`, `Gate D6: ActiveEffect.origin inválido ("${doc.origin}" ≠ "${expected}")`);
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3SpellOnUse(material, packName, docs) {
+  const spells = [];
+  const effectsByItem = new Map();
+  for (const { key, doc } of docs) {
+    if (!doc) continue;
+    if (key.startsWith('!items!') && doc.type === 'magia') {
+      spells.push(doc);
+    } else if (key.startsWith('!items.effects!')) {
+      const itemId = key.slice('!items.effects!'.length).split('.')[0];
+      if (!effectsByItem.has(itemId)) effectsByItem.set(itemId, []);
+      effectsByItem.get(itemId).push(doc);
+    }
+  }
+
+  let checked = 0;
+  let bad = 0;
+  for (const sp of spells) {
+    const effs = effectsByItem.get(sp._id) || [];
+    const apr = Array.isArray(sp.system?.aprimoramentos) ? sp.system.aprimoramentos : [];
+    const onUse = effs.filter((e) => e.flags?.tormenta20?.onuse === true);
+
+    ok();
+    checked++;
+    if (onUse.length < apr.length) {
+      bad++;
+      fail(material, `${packName} → ${sp.name}`, `Gate D7: menos efeitos onuse (${onUse.length}) que aprimoramentos (${apr.length})`);
+    }
+
+    for (const ef of effs) {
+      const fOn = ef.flags?.tormenta20?.onuse === true;
+      const sOn = ef.system?.onuse === true;
+      ok();
+      checked++;
+      if (fOn !== sOn) {
+        bad++;
+        fail(material, `${packName} → ${sp.name} / ${ef.name}`, `Gate D7: divergência system.onuse (${sOn}) ≠ flags.tormenta20.onuse (${fOn})`);
+      }
+
+      if (fOn) {
+        const custo = ef.flags?.tormenta20?.custo;
+        ok();
+        checked++;
+        if (custo === null || custo === undefined || String(custo).trim() === '') {
+          bad++;
+          fail(material, `${packName} → ${sp.name} / ${ef.name}`, 'Gate D7: efeito onuse sem flags.tormenta20.custo (use "0" para Truques/toggles)');
+        }
+      }
+
+      for (const ch of ef.changes || []) {
+        const ck = String(ch?.key || '');
+        const cv = ch?.value;
+        if (/^system\.attibutes\./i.test(ck) || ck === 'resistência') {
+          ok();
+          checked++;
+          bad++;
+          fail(material, `${packName} → ${sp.name} / ${ef.name}`, `Gate D7: chave com typo em changes: "${ck}"`);
+        }
+        if (ck === 'duracao' && String(cv).trim().toLowerCase() === 'in') {
+          ok();
+          checked++;
+          bad++;
+          fail(material, `${packName} → ${sp.name} / ${ef.name}`, 'Gate D7: duracao truncada "in" (esperado "instantânea")');
+        }
+        if (ck === 'execucao' && String(cv ?? '').trim() === '') {
+          ok();
+          checked++;
+          bad++;
+          fail(material, `${packName} → ${sp.name} / ${ef.name}`, 'Gate D7: execucao vazia em changes');
+        }
+        if (fOn && ck === 'system.attributes.defesa.bonus' && String(cv).trim() === '0') {
+          ok();
+          checked++;
+          bad++;
+          fail(material, `${packName} → ${sp.name} / ${ef.name}`, 'Gate D7: placeholder "0" em system.attributes.defesa.bonus de efeito onuse');
+        }
+      }
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3PowerTaxonomy(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items!') || !doc || doc.type !== 'poder') continue;
+    const tipo = String(doc.system?.tipo || '');
+    const subtipo = String(doc.system?.subtipo || '');
+    ok();
+    checked++;
+    if (!VALID_POWER_TYPES.has(tipo)) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D8: poder com system.tipo inválido ("${tipo}")`);
+      continue;
+    }
+    if (tipo === 'geral') {
+      ok();
+      checked++;
+      if (!VALID_GENERAL_POWER_SUBTYPES.has(subtipo)) {
+        bad++;
+        fail(material, `${packName} → ${doc.name}`, `Gate D8: poder geral com system.subtipo inválido ("${subtipo}")`);
+      }
+    }
+  }
+  return { checked, bad };
+}
+
+/* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
 
@@ -846,6 +987,9 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
   for (const packName of packs) {
     const docs = await readPack(path.join(pubDir, packName));
     checkV3NpcSubdocsAndLore(materialId, packName, docs);
+    checkV3ActiveEffectOrigins(materialId, packName, docs);
+    checkV3SpellOnUse(materialId, packName, docs);
+    checkV3PowerTaxonomy(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -972,6 +1116,9 @@ async function main() {
       if (!fs.existsSync(path.join(ipDir, 'CURRENT'))) continue;
       const matId = materialIdFromPackName(ip.path) || path.basename(ip.path).toUpperCase();
       const docs = await readPack(ipDir);
+      checkV3ActiveEffectOrigins(matId, path.basename(ip.path), docs);
+      checkV3SpellOnUse(matId, path.basename(ip.path), docs);
+      checkV3PowerTaxonomy(matId, path.basename(ip.path), docs);
       for (const { doc } of docs) {
         if (doc && doc.type) {
           checkItemClassification(matId, path.basename(ip.path), doc);
@@ -979,7 +1126,7 @@ async function main() {
         }
       }
     }
-    console.log(`   Gate A (Itens fora de packs/publicacoes): ${extraItemPacks.length} packs, ${extraItems} itens — ${checks - beforeGateA.checks} checagens, ${errors - beforeGateA.errors} erros`);
+    console.log(`   Gate A/D6–D8 (Itens fora de packs/publicacoes): ${extraItemPacks.length} packs, ${extraItems} itens — ${checks - beforeGateA.checks} checagens, ${errors - beforeGateA.errors} erros`);
   }
 
   {
@@ -1024,4 +1171,16 @@ if (require.main === module) {
   });
 }
 
-module.exports = { validateMaterial, parseStatblock, findStatblock, blocosDeBiografia, errosDeVozes, checkV3JournalUuidLinks, SIGN_OBSERVADOR, BIO_MARKERS };
+module.exports = {
+  validateMaterial,
+  parseStatblock,
+  findStatblock,
+  blocosDeBiografia,
+  errosDeVozes,
+  checkV3JournalUuidLinks,
+  checkV3ActiveEffectOrigins,
+  checkV3SpellOnUse,
+  checkV3PowerTaxonomy,
+  SIGN_OBSERVADOR,
+  BIO_MARKERS
+};

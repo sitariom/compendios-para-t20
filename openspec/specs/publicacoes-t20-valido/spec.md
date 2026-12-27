@@ -71,3 +71,28 @@ Every `PUB-*` publication with extracted statblocks, equipment tables, prose mag
 - **WHEN** the publication runners execute with `--apply`
 - **THEN** missing documents are created in `pub-*` packs without duplicating existing entries
 - **AND** `npm run avrl` and `npm run validate:all` pass with 0 errors
+
+### Requirement: Tormenta 20 — Jogo do Ano: Livro Básico (`PUB-LIVRO-BASICO`)
+All playable rules content of the 407-page `Tormenta_20-JdA_livro_basico.pdf` (`PDF page = printed page + 6`) SHALL reside under `packs/publicacoes/livro-basico/pub-livro-base-*` (12 packs), built exclusively via modular declarative scripts under `scripts/livro-basico/`:
+- `pub-livro-base-ameacas`: 120 actors (80 NPCs, 3 Troll variants, 23 Armadilhas, 10 Perigos Simples/Ambientais, 4 Perigos Complexos; mindless undead with `int: -5`; canonical observer `Grunk Ferroforja, Goblin Escriba`).
+- `pub-livro-base-armas`, `pub-livro-base-consumiveis`, `pub-livro-base-equipamentos`, `pub-livro-base-tesouros`: weapons, ammo, armors/shields, general gear, poisons, magic items, artifacts, improvements, special materials, and enchantments.
+- `pub-livro-base-racas` (17 races) and `pub-livro-base-classes` (14 classes).
+- `pub-livro-base-poderes`: 725 powers organized across 46 `!folders!` (`racial` 55, `classe` 402, `geral` 268 including `combate`, `concedido`, `destino`, `magia`, `tormenta`, and `geral` with separated `Condições` 35, `Doenças` 8, `Familiares` 10, `Montarias` 6, `Origens` 35, `Parceiros` 12).
+- `pub-livro-base-magias`: 198 unique spells (95 arc, 74 div, 29 uni) organized across 45 `!folders!` (`1º Círculo`..`5º Círculo` × 8 schools), 516 structured `aprimoramentos`, 713 `BaseEffects` (544 `onuse: true` + 169 base/duration), 0 `CD <n>`, 0 missing `custo`, 0 stale `origin`s.
+- `pub-livro-base-diarios` (2 Journals / 12 pages with 100% resolved `@UUID` links), `pub-livro-base-tabelas` (29 RollTables / 473 results), and `pub-livro-base-macros` (4 Foundry v13-safe `async try/catch` macros).
+*Note:* Subsystems `cômodo`, `mobília`, `base`, and `domínio` do NOT exist in *Livro Básico (JdA)* (they belong to supplements such as *Heróis de Arton* and *Dragão Brasil #211*).
+
+#### Scenario: Auditing PUB-LIVRO-BASICO conformance and folder organization
+- **GIVEN** the 12 packs under `packs/publicacoes/livro-basico/` built by `node scripts/livro-basico/build.js --apply`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** `PUB-LIVRO-BASICO` passes all Gate A/B/C/D1–D8 checks with 0 errors
+- **AND** `pub-livro-base-poderes` has 46 deterministic `!folders!` separating `Condições` from `Doenças`
+- **AND** `pub-livro-base-magias` has 45 deterministic `!folders!` organized by Circle → School
+
+### Requirement: OneDrive Cloud-Only PDF Stat Preservation
+`scripts/catalogo-init.js` SHALL merge PDF file stats via `mergePdfStat(prev, st)` so that transient zero-byte or stub-date (`2009-04-22`) results returned by Windows `fs.statSync` on OneDrive cloud-only ReparsePoints never overwrite previously recorded valid `tamanho_bytes` or `modificado_em` metadata.
+
+#### Scenario: Cloud-only file returns zero bytes during catalogo-init
+- **GIVEN** a catalog entry with valid `tamanho_bytes > 0`
+- **WHEN** `mergePdfStat(prev, { size: 0, mtime: new Date('2009-04-22T19:24:48.000Z') })` executes
+- **THEN** the previous valid `tamanho_bytes` and `modificado_em` are preserved intact

@@ -1,6 +1,6 @@
 {
   "name": "compendios-para-t20",
-  "version": "3.1.1",
+  "version": "3.2.0",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20 no Foundry VTT.",
   "scripts": {
     "stats": "node scripts/stats.js",
@@ -20,6 +20,7 @@
     "validate:fullgor32": "node scripts/validate-fullgor32-compliance.js",
     "validate:fullgor33": "node scripts/validate-fullgor33-compliance.js",
     "validate:pub:voz-mares": "node scripts/validate-pub-voz-mares-compliance.js",
+    "validate:pub:livro-basico": "node scripts/validate-spec-conformance.js --material PUB-LIVRO-BASICO",
     "validate:pub:faq-123": "node scripts/validate-pub-faq-123-compliance.js",
     "validate:pub:colecao-arton-encartes": "node scripts/validate-pub-colecao-arton-encartes-compliance.js",
     "validate:pub:ghanor-so-aventuras": "node scripts/validate-pub-ghanor-so-aventuras-compliance.js",
@@ -80,7 +81,7 @@
     "triagem": "node scripts/triagem-tipos.js",
     "test:triagem": "node --test scripts/test-triagem-tipos.js",
     "test:packs": "node --test scripts/test-packs-coerencia.js",
-    "test:v3": "node --test scripts/test-normalize-nd.js scripts/test-weapon-attack.js scripts/test-v3-gates.js scripts/test-packs-coerencia.js",
+    "test:v3": "node --test scripts/test-normalize-nd.js scripts/test-weapon-attack.js scripts/test-v3-gates.js scripts/test-packs-coerencia.js scripts/test-catalogo-init.js",
     "ci:v3": "npm run test:v3 && npm run audit && npm run validate:conformance",
     "test:medir-fila": "node --test scripts/test-medir-fila.js",
     "test:itens": "node --test scripts/test-extrair-itens.js",

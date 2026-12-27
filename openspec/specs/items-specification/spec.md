@@ -6,7 +6,7 @@ The items-specification capability defines the authoritative specification and q
 ## Requirements
 
 ### Requirement: General and Combat Powers Schema
-Every power item SHALL conform to the Tormenta20 Item Creator Macro V8 schemas. Powers MUST specify `system.tipo: "geral"`, a valid `system.subtipo` (`combate`, `concedido`, `tormenta`, `destino`, `magia`, `distincao`, or `origem`), execution action type (`padrao`, `movimento`, `reacao`, `livre`, or `passiva`), PM activation cost, prerequisites, and cleanly formatted HTML description faithfully reproducing the verbatim text from the source PDF.
+Every power item SHALL conform to the Tormenta20 Item Creator Macro V8 schemas. Standalone powers MUST specify `system.tipo` (`racial`, `classe`, or `geral` — legacy `ability`/`concedido`/`origem`/`distincao`/`complicacao` remain accepted for older packs), and when `system.tipo === "geral"` a valid `system.subtipo` (`combate`, `concedido`, `tormenta`, `destino`, `magia`, `distincao`, `origem`, `parceiro`, or `geral`). Assignable rules traits that do not map to another Foundry Item type (e.g., *Condições*, *Doenças*, *Parceiros*, *Montarias*, *Familiares*, *Origens*) SHALL be modeled as `Item:poder` with `system.tipo: "geral"`, `system.subtipo: "geral"`, descriptive `system.tags`, and dedicated subfolders. Execution action type (`padrao`, `movimento`, `reacao`, `livre`, or `passiva`), PM activation cost, prerequisites, and cleanly formatted HTML description faithfully reproducing the verbatim text from the source PDF MUST be populated.
 
 #### Scenario: Creating a combat power from Caverna do Saber
 - **GIVEN** a new combat power published in Dragão Brasil
@@ -15,6 +15,12 @@ Every power item SHALL conform to the Tormenta20 Item Creator Macro V8 schemas. 
 - **AND** `system.subtipo` is set to `combate`
 - **AND** `system.ativacao.execucao` and `system.ativacao.custo` reflect the published rule text
 - **AND** `system.description.value` contains the verbatim PDF description text with prerequisites in bold
+
+#### Scenario: Assignable rules traits stored as general powers
+- **GIVEN** conditions, diseases, partners, mounts, familiars, or origins from a publication such as *Livro Básico (JdA)*
+- **WHEN** they are authored into `*-poderes`
+- **THEN** each item uses `type: "poder"`, `system.tipo: "geral"`, and `system.subtipo: "geral"`
+- **AND** conditions and diseases are kept in separate source modules (`items-condicoes.js` vs `items-doencas.js`) and distinct subfolders (`Condições` vs `Doenças`)
 
 ### Requirement: Prohibition of Invented Power Flavor Text (Standalone Rule Items)
 For **standalone** player/rule items (e.g. `packs/*-poderes`, `packs/*-magias`, `packs/Itens_T20`), artificial, invented, or homebrew roleplay quotes and decorative blockquotes MUST NOT be injected into `system.description.value` or `system.chatFlavor`; `system.chatFlavor` SHALL stay empty unless the published source explicitly provides flavor text (and MUST NEVER contain `"Habilidade especial ativada!"`).
@@ -114,14 +120,27 @@ In ClassicLevel compendiums (`packs/Itens_T20`) the parent Item document `item.e
 - **AND** the child subdocument exists under `!items.effects!${itemId}.${effId}`
 
 ### Requirement: Canonical BaseEffect DataModel
-The ActiveEffect schema MUST follow the canonical Tormenta20 `BaseEffect` DataModel: `_id: effId`, `name: string`, `type: "base"`, `system: { identifier: string, targets: ['self'], status: null, abilityUse: { description, automatic: true, aumenta: false, custo: 0, names: [], types: [] } }`, `changes: [...]`, `transfer: true`, `origin: item.name`, `priority: 20`, and `flags.tormenta20: { transfer: true, duration: "passivo", origin: item.name, priority: 20 }`.
+The ActiveEffect schema MUST follow the canonical Tormenta20 `BaseEffect` DataModel: `_id: effId`, `name: string`, `type: "base"`, `system: { identifier: string, targets: ['self'], status: null, abilityUse: { description, automatic: true, aumenta: false, custo: 0, names: [], types: [] } }`, `changes: [...]`, `transfer: true`, `priority: 20`, and `flags.tormenta20: { transfer: true, duration: "passivo", priority: 20 }`. In non-legacy packs, `origin` MUST strictly be a valid Foundry VTT v13 Document UUID reference (`Item.${itemId}` for `!items.effects!` and `Actor.${actorId}.Item.${itemId}` for `!actors.items.effects!`), never a free-text item name or pre-`detId()` identifier.
 
-#### Scenario: Effect subdocument validated against BaseEffect
-- **GIVEN** an item effect subdocument read from `Itens_T20`
-- **WHEN** its schema is validated
-- **THEN** `type` is `"base"` and `system.targets` is `['self']`
-- **AND** `system.abilityUse` carries `automatic: true`, `custo: 0`, and empty `names`/`types`
-- **AND** `priority` is `20` and `flags.tormenta20.duration` is `"passivo"`
+#### Scenario: Effect subdocument validated against BaseEffect and origin UUID
+- **GIVEN** an item or embedded actor-item effect subdocument in a non-legacy pack
+- **WHEN** its schema is validated by `v3-pack-writer.js` and Gate D6 (`validate-spec-conformance.js`)
+- **THEN** `type` is `"base"` and `_id` is a 16-character alphanumeric identifier
+- **AND** `origin` equals `Item.${itemId}` (for `!items.effects!`) or `Actor.${actorId}.Item.${itemId}` (for `!actors.items.effects!`)
+
+### Requirement: Spell Enhancement (onuse) ActiveEffect Integrity
+For every standalone `magia` item in non-legacy packs, every enhancement in `system.aprimoramentos` SHALL have a corresponding `ActiveEffect` subdocument with `flags.tormenta20.onuse === true` and synchronized `system.onuse === true`. Every `onuse: true` effect MUST declare a non-empty string `flags.tormenta20.custo` (`"0"` for *Truques* and zero-extra-cost toggles), MUST NOT contain typoed or empty `changes` keys/values (`system.attibutes.*`, `resistência`, `duracao: "in"`, `execucao: ""`), and MUST NOT carry placeholder `"0"` modifiers on Defense bonuses where the rule text states a numeric bonus. Mutually exclusive partner/elemental `onuse` variants SHALL default to `disabled: true`.
+
+#### Scenario: Spell enhancement effects pass Gate D7
+- **GIVEN** a standalone `magia` pack such as `pub-livro-base-magias`
+- **WHEN** Gate D7 runs inside `npm run validate:conformance`
+- **THEN** `onuse` count is at least `system.aprimoramentos.length`
+- **AND** zero `onuse: true` effects have empty `flags.tormenta20.custo`, `sys.onuse !== flags.onuse`, typoed change keys, truncated `duracao: "in"`, empty `execucao`, or Defense `"0"` placeholders
+
+#### Scenario: Gate D7 rejects blank custo or typoed change key
+- **GIVEN** a standalone `magia` with an `onuse: true` effect having `custo: ""` or key `system.attibutes.movement.walk`
+- **WHEN** Gate D7 runs
+- **THEN** validation fails identifying the spell, effect name, and offending field
 
 ### Requirement: Source Tree Subdocument Serialization
 In the source tree (`src/packs/Itens_T20/`) the serialized JSON MUST retain `_subdocuments: { effects: [effObj, ...] }` so the JSON tree stays in bidirectional sync with the LevelDB database.

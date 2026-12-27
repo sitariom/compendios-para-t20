@@ -1,5 +1,28 @@
 # Changelog
 
+## v3.2.0 - 2026-12-26
+
+- **Adaptação integral de *Tormenta 20 — Jogo do Ano (Livro Básico)* (`PUB-LIVRO-BASICO`), organização hierárquica `!folders!`, correção de origens/efeitos `onuse` e evolução SDD / Gates D6–D8**:
+  - **`PUB-LIVRO-BASICO` (`packs/publicacoes/livro-basico/pub-livro-base-*`, 12 packs, `module.json`: `73 → 85` packs)**:
+    - **1.514 documentos raiz**, **1.517 `ActiveEffects`** (`BaseEffect`), **91 pastas `!folders!`**:
+      - `pub-livro-base-ameacas`: **120 atores** (80 NPCs, 3 variantes de Troll, 23 Armadilhas, 10 Perigos Simples/Ambientais, 4 Perigos Complexos; observador canônico `Grunk Ferroforja, Goblin Escriba`; mortos-vivos sem mente com `int: -5`).
+      - `pub-livro-base-armas` (**58**), `pub-livro-base-consumiveis` (**82**), `pub-livro-base-equipamentos` (**254**), `pub-livro-base-tesouros` (**11**): armas, munições, armaduras/escudos, equipamento geral, venenos, itens mágicos, artefatos, melhorias, materiais especiais e encantos.
+      - `pub-livro-base-racas` (**17** raças) e `pub-livro-base-classes` (**14** classes).
+      - `pub-livro-base-poderes`: **725 poderes** em **46 pastas `!folders!`** (`racial` 55, `classe` 402, `geral` 268 com `combate` 40, `concedido` 72, `destino` 20, `magia` 8, `tormenta` 22 e `geral` 106 separando `Condições` 35, `Doenças` 8, `Familiares` 10, `Montarias` 6, `Origens` 35 e `Parceiros` 12).
+      - `pub-livro-base-magias`: **198 magias** em **45 pastas `!folders!`** (`1º`–`5º Círculo` × 8 escolas), **516 aprimoramentos**, **713 `BaseEffects`** (**544** `onuse: true` + **169** base/duração), `0` `CD <n>`, `0` custos vazios e `0` origens inválidas.
+      - `pub-livro-base-diarios` (**2 diários / 12 páginas**, 100% links `@UUID`), `pub-livro-base-tabelas` (**29 tabelas / 473 resultados**) e `pub-livro-base-macros` (**4 macros** v13-safe com `async try/catch`).
+    - Scripts modulares declarativos em `scripts/livro-basico/`.
+    - **138/138 tokens 2-Minute Tabletop PNG** sincronizados com `tamanho` (`126` únicos) e **100%** dos ícones/retratos verificados em `systems/tormenta20/` (`0` placeholders / `0` `icons/svg/*`).
+  - **Correções estruturais de `ActiveEffect.origin` e `onuse` (`scripts/lib/v3-pack-writer.js`, `scripts/livro-basico/items-magias.js`)**:
+    - `v3-pack-writer.js` agora suporta `!folders!` determinísticas (`folderPath`/`folderResolver`) e reescreve `ef.origin` como UUID Foundry v13 (`Item.<id>` / `Actor.<id>.Item.<id>`).
+    - Reconstruídos `PUB-VOZ-DAS-MARES` (`18/18`) e `RT20-025` (`34/34`) zerando origens antigas em **100%** dos packs não-legado (`1.569/1.569` válidas).
+    - Corrigidos em `items-magias.js`: `15` `custo`s vazios → `"0"`, efeito base morto de *Alterar Destino*, *Armadura Arcana* (`+0` → `+5`), *Armamento da Natureza* (`execucao: ""` → `"movimento"`), typos (`system.attibutes.movement.walk`, `resistência`, `duracao: "in"`, `"ação padrão"`), `6` variantes `onuse` mutuamente exclusivas padronizadas como `disabled: true`, e **31** aprimoramentos mecânicos enriquecidos com `changes` determinísticos.
+  - **Evolução OpenSpec / SDD & Gates D6–D8 (`openspec/`, `scripts/validate-spec-conformance.js`, `scripts/test-v3-gates.js`, `package.json`)**:
+    - Regras 14–17 em `openspec/config.yaml`, 4 specs evoluídas (`items-specification`, `leveldb-packaging`, `publicacoes-t20-valido`, `audit-validation-remediation-loop`) e change `2026-12-26-v3-2-quality-gates-and-livro-basico`.
+    - Novos **Gates D6–D8** (`origin` UUID, integridade `onuse` de magias, taxonomia de poderes) e testes unitários (+4 em `test-v3-gates.js` + `test-catalogo-init.js` em `test:v3`).
+    - Atalho `npm run validate:pub:livro-basico`.
+  - **Validações**: `openspec validate --specs` (**14/14**), `npm run test:v3` (**25/25**), `npm run audit` (**0 erros**), `npm run validate:conformance` (**30.741 checagens / 0 erros**, Gate D5 **1.639/1.639 `@UUID`**).
+
 ## v3.1.1 - 2026-12-26
 
 - **Aprovação do piloto `PUB-VOZ-DAS-MARES`, endurecimento do Gate D5, reconciliação do catálogo e segurança LevelDB (Regra 13)**:

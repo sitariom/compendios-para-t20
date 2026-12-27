@@ -41,7 +41,28 @@ context: |
       todo diário de aventura deve substituir o PDF com links `@UUID` 100%
       resolvíveis (`requireFullJournalLinks: true` por padrão).
   13. Segurança LevelDB Read-Only: nenhum script de auditoria/leitura pode abrir
-      `ClassicLevel` diretamente em `packs/`; sempre copiar para `os.tmpdir()`.
+      `ClassicLevel` diretamente em `packs/`; sempre copiar para `os.tmpdir()`
+      (helper canônico `withReadOnlyPack()` em `scripts/pack-discovery.js`).
+  14. `ActiveEffect.origin` Canônico (UUID): todo `ActiveEffect` persistido em
+      compêndios não-legado DEVE usar `origin` como referência de documento
+      Foundry v13 (`Item.<itemId>` em `!items.effects!` e
+      `Actor.<actorId>.Item.<itemId>` em `!actors.items.effects!`), nunca nomes
+      livres ou IDs pré-`detId()`; `v3-pack-writer.js` reescreve automaticamente.
+  15. Integridade de Aprimoramentos (`onuse`) em Magias: todo aprimoramento
+      estruturado de `magia` DEVE possuir efeito `onuse: true` correspondente com
+      `flags.tormenta20.custo` string não-vazia (`"0"` para Truques), sem
+      chaves com typo (`attibutes`, `resistência`), sem `duracao` truncada
+      (`"in"`), sem `execucao: ""` e sem placeholders `"0"` em bônus numéricos.
+  16. Taxonomia de Poderes, Separação Condição×Doença e Pastas `!folders!`:
+      poderes standalone seguem `tipo` (`racial`, `classe`, `geral`) e
+      `subtipo` (`combate`, `concedido`, `destino`, `magia`, `tormenta`,
+      `geral` para traços atribuíveis como Condições, Doenças, Parceiros,
+      Montarias, Familiares e Origens). Condições e Doenças vivem em módulos
+      separados. Pastas `!folders!` usam IDs determinísticos via
+      `folderPath`/`folderResolver` (magias organizadas por Círculo → Escola).
+  17. Proteção de Metadados Cloud-Only (OneDrive): `catalogo-init.js` preserva
+      tamanho/data válidos anteriores via `mergePdfStat()` quando `fs.statSync`
+      retornar `0` bytes ou timestamp stub.
 
 rules:
   proposal:

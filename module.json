@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.1.1",
+  "version": "3.2.0",
   "authors": [
     {
       "name": "sitariom",
@@ -407,6 +407,90 @@
       "name": "legado-truques-mercenarios-itens",
       "label": "Itens & Poderes (Legado Manual — Truques Mercenários)",
       "path": "packs/legado/legado-truques-mercenarios/legado-truques-mercenarios-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-ameacas",
+      "label": "Ameaças (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-armas",
+      "label": "Armas (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-classes",
+      "label": "Classes (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-classes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-consumiveis",
+      "label": "Consumíveis (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-diarios",
+      "label": "Diários (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-equipamentos",
+      "label": "Equipamentos (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-macros",
+      "label": "Macros (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-magias",
+      "label": "Magias (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-poderes",
+      "label": "Poderes (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-racas",
+      "label": "Raças (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-tabelas",
+      "label": "Tabelas (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-livro-base-tesouros",
+      "label": "Tesouros (Livro Básico JdA)",
+      "path": "packs/publicacoes/livro-basico/pub-livro-base-tesouros",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -1004,6 +1088,24 @@
             "pub-voz-mares-diarios",
             "pub-voz-mares-tabelas",
             "pub-voz-mares-macros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Livro Básico (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-livro-base-ameacas",
+            "pub-livro-base-armas",
+            "pub-livro-base-consumiveis",
+            "pub-livro-base-equipamentos",
+            "pub-livro-base-tesouros",
+            "pub-livro-base-racas",
+            "pub-livro-base-classes",
+            "pub-livro-base-poderes",
+            "pub-livro-base-magias",
+            "pub-livro-base-diarios",
+            "pub-livro-base-tabelas",
+            "pub-livro-base-macros"
           ]
         }
       ]
