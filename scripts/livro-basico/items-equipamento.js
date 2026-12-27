@@ -2698,7 +2698,7 @@ function buildItensGerais() {
       tipo: 'servico',
       preco: 0.5,
       espacos: 0,
-      img: SVG_ICON('armchair.svg'),
+      img: 'systems/tormenta20/icons/itens/gerais/saco-de-dormir.webp',
       page: 163,
       tags: ['Serviço', 'Hospedagem'],
       description: 'Um espaço no salão comunal. Se tiver sorte, o taverneiro deixará a lareira acesa para que você não passe frio. Inclui refeição simples (pão, sopa e água). Recupera 1 PV e 1 PM por nível.'
@@ -2708,7 +2708,7 @@ function buildItensGerais() {
       tipo: 'servico',
       preco: 4,
       espacos: 0,
-      img: SVG_ICON('armchair.svg'),
+      img: 'systems/tormenta20/icons/itens/gerais/barraca.webp',
       page: 163,
       tags: ['Serviço', 'Hospedagem'],
       description: 'Um quarto pequeno, mas privativo, com uma cama com colchão de palha e um baú para guardar seus pertences. Inclui pão, queijo, cozido de galinha com legumes e cerveja ou vinho (aguado). Recupera 2 PV e 2 PM por nível.'
@@ -2718,7 +2718,7 @@ function buildItensGerais() {
       tipo: 'servico',
       preco: 20,
       espacos: 0,
-      img: SVG_ICON('armchair.svg'),
+      img: 'systems/tormenta20/icons/itens/gerais/traje-da-corte.webp',
       page: 163,
       tags: ['Serviço', 'Hospedagem'],
       description: 'Um quarto grande, com colchão de algodão ou penas, cortinas nas janelas, bacia de água quente para banho e outros luxos. Inclui carne, frutas, doces e vinho de boa safra. Disponível apenas nas melhores estalagens, normalmente em cidades e metrópoles. Recupera 3 PV e 3 PM por nível.'
@@ -2768,7 +2768,7 @@ function buildItensGerais() {
       tipo: 'servico',
       preco: 10,
       espacos: 0,
-      img: SVG_ICON('scroll-unfurled.svg'),
+      img: 'systems/tormenta20/icons/itens/gerais/organizador-de-pergaminhos.webp',
       page: 163,
       tags: ['Serviço', 'Magia'],
       description: 'Preço para um conjurador lançar uma magia de 1º círculo em uma situação comum (você vai até o conjurador e o lançamento não oferece risco para ele).'
@@ -2778,7 +2778,7 @@ function buildItensGerais() {
       tipo: 'servico',
       preco: 90,
       espacos: 0,
-      img: SVG_ICON('scroll-unfurled.svg'),
+      img: 'systems/tormenta20/icons/itens/gerais/livro-formulas.webp',
       page: 163,
       tags: ['Serviço', 'Magia'],
       description: 'Preço para um conjurador lançar uma magia de 2º círculo em uma situação comum (você vai até o conjurador e o lançamento não oferece risco para ele).'
@@ -2788,7 +2788,7 @@ function buildItensGerais() {
       tipo: 'servico',
       preco: 360,
       espacos: 0,
-      img: SVG_ICON('scroll-unfurled.svg'),
+      img: 'systems/tormenta20/icons/itens/gerais/grimorio.webp',
       page: 163,
       tags: ['Serviço', 'Magia'],
       description: 'Preço para um conjurador lançar uma magia de 3º círculo em uma situação comum (você vai até o conjurador e o lançamento não oferece risco para ele).'
