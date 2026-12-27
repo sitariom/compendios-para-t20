@@ -103,7 +103,7 @@ function buildEntries() {
           'Centro de Poder (+1 PM)',
           'systems/tormenta20/icons/magias/engenho-de-mana.webp',
           'Os residentes recebem +1 PM.',
-          [{ key: 'system.attributes.pm.bonus', mode: 2, value: '1' }],
+          [{ key: 'system.attributes.pm.bonus.total', mode: 2, value: '1' }],
           false
         )
       ]
@@ -195,7 +195,7 @@ function buildEntries() {
           'Residência (+3 PV)',
           'systems/tormenta20/icons/magias/santuario.webp',
           'Cada residente recebe +3 pontos de vida (além de 1 prato especial de Tormenta20, p. 162, uma vez por aventura).',
-          [{ key: 'system.attributes.pv.bonus', mode: 2, value: '3' }],
+          [{ key: 'system.attributes.pv.bonus.total', mode: 2, value: '3' }],
           false
         )
       ]
@@ -833,7 +833,7 @@ function buildEntries() {
           'Suíte (+3 PV)',
           'systems/tormenta20/icons/itens/gerais/saco-de-dormir.webp',
           'Até dois residentes que durmam na suíte recebem +3 pontos de vida (e descanso confortável na base).',
-          [{ key: 'system.attributes.pv.bonus', mode: 2, value: '3' }],
+          [{ key: 'system.attributes.pv.bonus.total', mode: 2, value: '3' }],
           false
         )
       ]
@@ -952,7 +952,7 @@ function buildEntries() {
           'Bar (+1 PM)',
           'systems/tormenta20/icons/itens/gerais/gorad-quente.webp',
           'Fornece +1 PM para os residentes.',
-          [{ key: 'system.attributes.pm.bonus', mode: 2, value: '1' }],
+          [{ key: 'system.attributes.pm.bonus.total', mode: 2, value: '1' }],
           false
         )
       ]
@@ -1003,7 +1003,7 @@ function buildEntries() {
           'Colchão de Penas Exóticas (+3 PV — condicional em suíte)',
           'systems/tormenta20/icons/itens/itens-magicos/estola-da-serenidade.webp',
           'Condicional (instalado em uma suíte): aumenta os PV extras da suíte em +3.',
-          [{ key: 'system.attributes.pv.bonus', mode: 2, value: '3' }],
+          [{ key: 'system.attributes.pv.bonus.total', mode: 2, value: '3' }],
           true
         )
       ]

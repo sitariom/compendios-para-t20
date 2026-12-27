@@ -872,7 +872,7 @@ function buildPoderesGerais() {
       description: 'Você recebe +1 PM a cada nível ímpar.',
       effects: [
         effOn('Bênção do Mana (+1 PM por nível ímpar)', godIcon(['Wynna']), 'Você recebe +1 PM a cada nível ímpar (ceil(@nivel / 2)).', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: 'ceil(@nivel / 2)' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: 'ceil(@nivel / 2)' }
         ])
       ]
     }),
@@ -967,7 +967,7 @@ function buildPoderesGerais() {
           { key: 'system.tracos.ic.value', mode: 2, value: 'frustrado' }
         ]),
         effOff('Dom da Esperança (Sab no lugar de Con nos PV)', godIcon(['Marah']), 'Ative para substituir Constituição por Sabedoria nos PV (ajuste se já aplicado manualmente).', [
-          { key: 'system.attributes.pv.bonus', mode: 2, value: '@sab - @con' }
+          { key: 'system.attributes.pv.bonus.total', mode: 2, value: '@sab - @con' }
         ])
       ]
     }),

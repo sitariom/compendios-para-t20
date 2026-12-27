@@ -1260,7 +1260,7 @@ function buildCavaleiroFeerico() {
       description: '<p>O cavaleiro feérico vive em harmonia com o mundo natural. Você recebe a habilidade <em>Empatia Selvagem</em> (Tormenta20, p. 21) e +1 PM para cada poder da distinção que possuir.</p>',
       effects: [
         effOn('Conexão Feérica (+1 PM por poder)', P.empatiaSelvagem, 'Recebe +1 PM para cada poder da distinção que possuir (ajuste o valor conforme adquire novos poderes).', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '1' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '1' }
         ])
       ]
     }),

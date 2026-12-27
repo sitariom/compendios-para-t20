@@ -503,8 +503,8 @@ const ORIGENS = [
         'Concede +5 pontos de vida e +2 pontos de mana.',
         'Instinto de Ilha Deserta',
         [
-          ['system.attributes.pv.bonus', 5],
-          ['system.attributes.pm.bonus', 2]
+          ['system.attributes.pv.bonus.total', 5],
+          ['system.attributes.pm.bonus.total', 2]
         ],
         { disabled: false }
       )

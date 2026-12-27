@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.3.3 - 2026-12-27
+
+- **Correção crítica de `ActiveEffects` de PV/PM (`tormenta20 1.5.015`) detectada via Playwright ao vivo**:
+  - **Causa raiz:** em `tormenta20 1.5.015`, `system.attributes.pv.bonus` e `system.attributes.pm.bonus` são objetos `{ nivel, nivelPar, nivelImpar, total }` (arrays), não números. Usar `mode: 2` na chave nua convertia o objeto em string e quebrava `ActorT20.prepareData()` (`Cannot read properties of undefined (reading 'reduce')`), zerando PV e PM da ficha.
+  - **Correção (16 arquivos / 48 ocorrências):** migradas 100% das chaves `system.attributes.(pv|pm).bonus` para `system.attributes.(pv|pm).bonus.total` em `PUB-HEROIS-DE-ARTON` (`34` ocorrências) e `PUB-LIVRO-BASICO` (`14` ocorrências). Validado ao vivo no Foundry (`pv: 115 → 118 → 138`, `pm: 60 → 65 → 75`, 0 erros).
+  - **Prevenção permanente:** endurecidos **Gate D9** (`BARE_POOL_BONUS_KEY_RE` em `scripts/validate-spec-conformance.js`), trava fail-fast em `scripts/lib/v3-pack-writer.js`, teste unitário em `scripts/test-v3-gates.js` e Regra 28 em `openspec/config.yaml`.
+
 ## v3.3.2 - 2026-12-27
 
 - **Evolução SDD / OpenSpec, travas fail-fast em `v3-pack-writer.js`, Gates D15–D17 e correção de 7 ícones SVG em `PUB-LIVRO-BASICO`**:

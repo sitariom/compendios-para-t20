@@ -1558,7 +1558,7 @@ function buildItensGerais() {
           'Chapéu arcano (+1 PM — Arcanista)',
           GE_ICON('chapeu-arcano.webp'),
           'Ative apenas se possuir a habilidade de classe Caminho do Arcanista (+1 PM).',
-          [{ key: 'system.attributes.pm.bonus', mode: 2, value: '1' }],
+          [{ key: 'system.attributes.pm.bonus.total', mode: 2, value: '1' }],
           { disabled: true }
         )
       ]

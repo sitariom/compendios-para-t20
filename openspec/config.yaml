@@ -119,10 +119,12 @@ context: |
       Etária:` e para cada traço individual (`Idade:`). Proibido usar
       `icons/svg/*` em itens v3; complicações de classe usam ícones oficiais de
       classe (Gate D17).
-  28. Atributos `.bonus` & Preservação de `opts.effects`: proibido usar
-      `system.atributos.(for|des|con|int|sab|car).value` em `ActiveEffects`
-      não-legado (usar `.bonus` — Gate D9 e trava fail-fast em
-      `v3-pack-writer.js`). Helpers (`magicWeapon`, `magicArmor`) DEVEM mesclar
+  28. Atributos `.bonus`, PV/PM `.bonus.total` & Preservação de `opts.effects`:
+      proibido usar `system.atributos.(for|des|con|int|sab|car).value` (usar
+      `.bonus`) e proibido usar `system.attributes.(pv|pm).bonus` nu (é objeto
+      `{nivel, nivelPar, nivelImpar, total}` no `tormenta20 1.5.015`; usar
+      `.bonus.total` — Gate D9 e trava fail-fast em `v3-pack-writer.js`).
+      Helpers (`magicWeapon`, `magicArmor`) DEVEM mesclar
       `opts.effects`/`opts.extraEffects` sem sobrescrever com `[]`.
 
 rules:

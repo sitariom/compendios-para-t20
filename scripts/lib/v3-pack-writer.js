@@ -221,7 +221,9 @@ function validateSpec(spec) {
       check(effs.every((ef) => ef.type === 'base' && /^[a-zA-Z0-9]{16}$/.test(ef._id)), `[${ctx}] ActiveEffect fora do BaseEffect DataModel`);
       for (const ef of effs) {
         for (const ch of ef.changes || []) {
-          check(!/^system\.atributos\.(for|des|con|int|sab|car)\.value$/i.test(String(ch?.key || '')), `[${ctx}] ActiveEffect "${ef.name}" usa "${ch?.key}" — use system.atributos.<atr>.bonus no tormenta20 1.5.015`);
+          const ck = String(ch?.key || '');
+          check(!/^system\.atributos\.(for|des|con|int|sab|car)\.value$/i.test(ck), `[${ctx}] ActiveEffect "${ef.name}" usa "${ck}" — use system.atributos.<atr>.bonus no tormenta20 1.5.015`);
+          check(!/^system\.attributes\.(pv|pm)\.bonus$/i.test(ck), `[${ctx}] ActiveEffect "${ef.name}" usa "${ck}" — use ${ck}.total no tormenta20 1.5.015 (objeto {nivel,nivelPar,nivelImpar,total})`);
         }
       }
     }

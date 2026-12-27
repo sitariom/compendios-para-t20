@@ -967,7 +967,7 @@ function buildArmadurasEscudos() {
           disabled: true,
           origin: 'Armadura de Folhas',
           description: 'Ative após 1 dia de uso se for treinado em Sobrevivência.',
-          changes: [{ key: 'system.attributes.pm.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.attributes.pm.bonus.total', mode: 2, value: '2' }]
         })
       ]
     }),
@@ -1337,7 +1337,7 @@ function buildEquipamentoAventura() {
           disabled: false,
           origin: 'Favor da Pessoa Amada',
           description: 'Concede +2 PM enquanto mantido e o vínculo permanecer intacto.',
-          changes: [{ key: 'system.attributes.pm.bonus', mode: 2, value: '2' }]
+          changes: [{ key: 'system.attributes.pm.bonus.total', mode: 2, value: '2' }]
         })
       ]
     }),

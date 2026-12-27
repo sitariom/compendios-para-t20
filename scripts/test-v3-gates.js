@@ -332,13 +332,13 @@ test('Pastas !folders! determinísticas de PUB-LIVRO-BASICO separam Condições/
   assert.ok(pages.every((pg) => !/<h3[^>]*>\s*Refer[eê]ncia\s*[—–-]\s*p\.\s*\d+\s*<\/h3>/i.test(pg.text?.content || '')), 'Nenhuma página pode conter dump bruto do PDF');
 });
 
-test('Gate D9 bloqueia chaves obsoletas e atributos .value em ActiveEffect no tormenta20 1.5.015', () => {
+test('Gate D9 bloqueia chaves obsoletas, atributos .value e pv/pm.bonus nus no tormenta20 1.5.015', () => {
   const { checkV3EffectKeys } = require('./validate-spec-conformance');
   const id = detId('T:eff:d9');
   const okDocs = [
     {
       key: `!items.effects!${id}.${id}`,
-      doc: { changes: [{ key: 'system.pericias.vont.condi', mode: 3, value: '-2' }, { key: 'system.modificadores.atributos.sab', mode: 2, value: '-2' }, { key: 'system.atributos.for.bonus', mode: 2, value: '1' }] }
+      doc: { changes: [{ key: 'system.pericias.vont.condi', mode: 3, value: '-2' }, { key: 'system.modificadores.atributos.sab', mode: 2, value: '-2' }, { key: 'system.atributos.for.bonus', mode: 2, value: '1' }, { key: 'system.attributes.pv.bonus.total', mode: 2, value: '3' }] }
     }
   ];
   assert.equal(checkV3EffectKeys('TEST', 'ok', okDocs).bad, 0);
@@ -346,10 +346,10 @@ test('Gate D9 bloqueia chaves obsoletas e atributos .value em ActiveEffect no to
   const badDocs = [
     {
       key: `!items.effects!${id}.${id}`,
-      doc: { changes: [{ key: 'system.modificadores.pericias.atr.sab', mode: 2, value: '-2' }, { key: 'system.modificadores.atributos.mentais', mode: 2, value: '-2' }, { key: 'system.atributos.for.value', mode: 2, value: '2' }] }
+      doc: { changes: [{ key: 'system.modificadores.pericias.atr.sab', mode: 2, value: '-2' }, { key: 'system.modificadores.atributos.mentais', mode: 2, value: '-2' }, { key: 'system.atributos.for.value', mode: 2, value: '2' }, { key: 'system.attributes.pv.bonus', mode: 2, value: '3' }, { key: 'system.attributes.pm.bonus', mode: 2, value: '2' }] }
     }
   ];
-  assert.equal(checkV3EffectKeys('TEST', 'bad', badDocs).bad, 3);
+  assert.equal(checkV3EffectKeys('TEST', 'bad', badDocs).bad, 5);
 });
 
 test('Gate D10 valida atributos e grants UUID de Item:race', () => {

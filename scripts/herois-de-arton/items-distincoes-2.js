@@ -811,7 +811,7 @@ function buildMedicoDeSalistick() {
           'Concede +1 Constituição e +2 PM por poder da distinção (ajuste o bônus de PM conforme o total de poderes da distinção).',
           [
             { key: 'system.atributos.con.bonus', mode: 2, value: '1' },
-            { key: 'system.attributes.pm.bonus', mode: 2, value: '2' }
+            { key: 'system.attributes.pm.bonus.total', mode: 2, value: '2' }
           ]
         )
       ]

@@ -975,6 +975,7 @@ function checkV3PowerTaxonomy(material, packName, docs) {
 
 const OBSOLETE_EFFECT_KEY_RE = /^(system\.modificadores\.pericias\.atr\.|system\.modificadores\.atributos\.(mentais|fisicos)$)/i;
 const RAW_ATTR_VALUE_KEY_RE = /^system\.atributos\.(for|des|con|int|sab|car)\.value$/i;
+const BARE_POOL_BONUS_KEY_RE = /^system\.attributes\.(pv|pm)\.bonus$/i;
 const RACE_GRANT_UUID_RE = /^Compendium\.[^.]+\.[^.]+\.Item\.[a-zA-Z0-9]{16}$/;
 const JOURNAL_RAW_DUMP_RE = /<h3[^>]*>\s*Refer[eê]ncia\s*[—–-]\s*p\.\s*\d+\s*<\/h3>/i;
 const PDF_WATERMARK_RE = /Felipe Sim[oõ]es de Almeida/i;
@@ -995,6 +996,9 @@ function checkV3EffectKeys(material, packName, docs) {
       } else if (RAW_ATTR_VALUE_KEY_RE.test(ck)) {
         bad++;
         fail(material, `${packName} → ${key}`, `Gate D9: chave "${ck}" modifica o atributo base — use system.atributos.<atr>.bonus no tormenta20 1.5.015`);
+      } else if (BARE_POOL_BONUS_KEY_RE.test(ck)) {
+        bad++;
+        fail(material, `${packName} → ${key}`, `Gate D9: chave "${ck}" corrompe o objeto bonus no tormenta20 1.5.015 — use ${ck}.total`);
       }
     }
   }

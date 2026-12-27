@@ -138,7 +138,7 @@ function buildAnao() {
       description: 'Você recebe +3 pontos de vida no 1º nível e +1 por nível seguinte.',
       effects: [
         fxOn('Duro como Pedra (+3 PV no 1º nível, +1/nível)', ico, 'Concede +3 pontos de vida no 1º nível e +1 PV por nível seguinte (2 + @nivel).', [
-          { key: 'system.attributes.pv.bonus', mode: 2, value: '2 + @nivel' }
+          { key: 'system.attributes.pv.bonus.total', mode: 2, value: '2 + @nivel' }
         ])
       ]
     }),
@@ -205,7 +205,7 @@ function buildElfo() {
       description: 'Você recebe +1 ponto de mana por nível.',
       effects: [
         fxOn('Sangue Mágico (+1 PM/nível)', ico, 'Concede +1 ponto de mana por nível (@nivel).', [
-          { key: 'system.attributes.pm.bonus', mode: 2, value: '@nivel' }
+          { key: 'system.attributes.pm.bonus.total', mode: 2, value: '@nivel' }
         ])
       ]
     }),
