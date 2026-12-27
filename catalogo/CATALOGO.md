@@ -1,45 +1,19 @@
 # Catálogo Cumulativo de Adaptações — Tormenta 20 → Foundry VTT
 
-> Atualizado em: `2026-12-22T00:08:24.378Z`
+> Atualizado em: `2026-12-27T00:44:08.307Z`
 
 ## Resumo Executivo
 - **Total de Artefatos nos Compêndios:** 5620 (**62** processados pelo agente em compêndios hierárquicos; **5558** no acervo legado manual)
-- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 28
+- **Publicações Processadas pelo Agente (aguardando Auditoria Cega + Playwright):** 0
 - **Publicações / Coleções Legado Manual (catalogadas retroativamente):** 68
-- **Fontes Descobertas a Processar (`REGISTRADO`):** 134
+- **Fontes Descobertas a Processar (`REGISTRADO`):** 160
 - **Materiais com Intake Concluído (`EM_DIGESTAO`):** 0 (extração + digesto + mapa de candidatos; **0** com `EXTRACAO_INSUFICIENTE`)
 
 ## 1. Edições e Publicações Processadas pelo Agente (Migração Hierárquica + Validação Dual)
 | ID | Material | Série / Campanha | Atores | Itens | Magias | Diários | Tabelas | Macros | Auditoria Cega | Playwright | Status |
 |---|---|---|---:|---:|---:|---:|---:|---:|---|---|---|
-| `DB-0210` | Dragão Brasil #210 | Dragão Brasil → Edição 210 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0211` | Dragão Brasil #211 | Dragão Brasil → Edição 211 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0226` | Dragão Brasil #226 | Dragão Brasil → Edição 226 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0227` | Dragão Brasil #227 | Dragão Brasil → Edição 227 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0228` | Dragão Brasil #228 | Dragão Brasil → Edição 228 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0229` | Dragão Brasil #229 | Dragão Brasil → Edição 229 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0230` | Dragão Brasil #230 | Dragão Brasil → Edição 230 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0231` | Dragão Brasil #231 | Dragão Brasil → Edição 231 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0232` | Dragão Brasil #232 | Dragão Brasil → Edição 232 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `DB-0233` | Dragão Brasil #233 | Dragão Brasil → Edição 233 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 20 | 0 | 1 | 3 | 1 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-021` | Fúlgor dos Deuses — Edição 21 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 21 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-022` | Fúlgor dos Deuses — Edição 22 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 22 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-023` | Fúlgor dos Deuses — Edição 23 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 23 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-024` | Fúlgor dos Deuses — Edição 24 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 24 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 9 | 16 | 0 | 1 | 1 | 1 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-026` | Fúlgor dos Deuses — Edição 26: Forja da Vingança | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 26 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-027` | Fúlgor dos Deuses — Edição 27: Dia e Noite | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 27 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-028` | Fúlgor dos Deuses — Edição 28: Aço e Arcano | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 28 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-029` | Fúlgor dos Deuses — Edição 29: Dor Profunda | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 29 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-030` | Fúlgor dos Deuses — Edição 30: Guerra e Paz | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 30 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-031` | Fúlgor dos Deuses — Edição 31: Pecados do Pai | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 31 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-032` | Fúlgor dos Deuses — Edição 32: Como um Deus | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 32 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
-| `RT20-033` | Fúlgor dos Deuses — Edição 33: Visita à Memória | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 33 | 0 | 0 | 0 | 0 | 0 | 0 | `PENDENTE` | `PENDENTE` | `PROCESSADO_VALIDACAO_PENDENTE` |
+| `PUB-VOZ-DAS-MARES` | A Voz das Marés | Tormenta 20 — Livros & Aventuras → A Voz das Marés | 9 | 20 | 0 | 1 | 3 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
+| `RT20-025` | Fúlgor dos Deuses — Edição 25 | Revista Tormenta 20 → Fúlgor dos Deuses → Edição 25 | 9 | 16 | 0 | 1 | 1 | 1 | `CONCLUIDA` | `APROVADO` | `PUBLICADO` |
 
 ## 2. Acervo Legado Manual (Catalogado Retroativamente — Preservado nos Packs Base)
 | ID | Coleção / Publicação | Atores | Itens | Magias | Diários | Tabelas | Macros | Playlists | Status |
@@ -130,14 +104,18 @@
 | `PUB-ATLAS-DE-ARTON` | Atlas de Arton | Tormenta 20 — Livros & Aventuras → Atlas de Arton | `REGISTRADO` |
 | `PUB-BESTIARIO-DE-ARTON` | Bestiário de Arton | Tormenta 20 — Livros & Aventuras → Bestiário de Arton | `REGISTRADO` |
 | `PUB-BESTIARIO-FOLCLORE` | Bestiário do Folclore Brasileiro | Cenários Compatíveis (T20 JdA) → Bestiário do Folclore Brasileiro | `REGISTRADO` |
+| `PUB-COLECAO-ARTON-ENCARTES` | Coleção Arton — Encartes | Tormenta 20 — Livros & Aventuras → Coleção Arton — Encartes | `REGISTRADO` |
 | `PUB-CORACAO-DE-RUBI` | Coração de Rubi | Tormenta 20 — Livros & Aventuras → Coração de Rubi | `REGISTRADO` |
 | `PUB-DEUSES-DE-ARTON` | Deuses de Arton | Tormenta 20 — Livros & Aventuras → Deuses de Arton | `REGISTRADO` |
 | `PUB-DUELO-DE-DRAGOES` | Duelo de Dragões | Tormenta 20 — Livros & Aventuras → Duelo de Dragões | `REGISTRADO` |
+| `PUB-ENCARTES-MUNDOS-DOS-DEUSES` | Encartes Mundos dos Deuses | Tormenta 20 — Livros & Aventuras → Encartes Mundos dos Deuses | `REGISTRADO` |
+| `PUB-FAQ-123` | Tormenta 20 FAQ 1.2 (v3) | Tormenta 20 — Livros & Aventuras → Tormenta 20 FAQ 1.2 (v3) | `REGISTRADO` |
 | `PUB-FIM-DOS-TEMPOS-1` | Fim dos Tempos — Arco 1 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 1 | `REGISTRADO` |
 | `PUB-FIM-DOS-TEMPOS-2` | Fim dos Tempos — Arco 2 | Tormenta 20 — Livros & Aventuras → Fim dos Tempos — Arco 2 | `REGISTRADO` |
 | `PUB-FULLGOR-DOS-DEUSES` | Fúlgor dos Deuses (Compilado) | Tormenta 20 — Livros & Aventuras → Fúlgor dos Deuses (Compilado) | `REGISTRADO` |
 | `PUB-GHANOR-LIVRO-DAS-BUSCAS` | A Lenda de Ghanor — O Livro das Buscas | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — O Livro das Buscas | `REGISTRADO` |
 | `PUB-GHANOR-RPG` | A Lenda de Ghanor RPG | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor RPG | `REGISTRADO` |
+| `PUB-GHANOR-SO-AVENTURAS` | A Lenda de Ghanor — Só Aventuras | Cenários Compatíveis (T20 JdA) → A Lenda de Ghanor — Só Aventuras | `REGISTRADO` |
 | `PUB-GUERRA-ARTONIANA` | Guerra Artoniana | Tormenta 20 — Livros & Aventuras → Guerra Artoniana | `REGISTRADO` |
 | `PUB-GUIA-DE-DEUSES-MENORES` | Guia de Deuses Menores | Tormenta 20 — Livros & Aventuras → Guia de Deuses Menores | `REGISTRADO` |
 | `PUB-GUIA-DE-NPCS` | Guia de NPCs | Tormenta 20 — Livros & Aventuras → Guia de NPCs | `REGISTRADO` |
@@ -212,4 +190,4 @@
 | `DB-0170` | Dragão Brasil #170 | Dragão Brasil → Edição 170 | `REGISTRADO` |
 | `DB-0171` | Dragão Brasil #171 | Dragão Brasil → Edição 171 | `REGISTRADO` |
 
-_... e mais 52 edições da Dragão Brasil em `catalogo/catalogo.json`._
+_... e mais 74 edições da Dragão Brasil em `catalogo/catalogo.json`._

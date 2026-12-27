@@ -1,8 +1,7 @@
 #!/usr/bin/env node
-const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
 const path = require('path');
-const { discoverPacksFromModuleJson } = require('./pack-discovery');
+const { discoverPacksFromModuleJson, withReadOnlyPack } = require('./pack-discovery');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -23,9 +22,6 @@ async function getPackStats(pack) {
   const packPath = pack.absPath || path.join(ROOT_DIR, 'packs', pack.name);
   if (!fs.existsSync(packPath)) return null;
 
-  const db = new ClassicLevel(packPath, { valueEncoding: 'utf8' });
-  await db.open();
-
   let totalKeys = 0;
   let folders = 0;
   let rootDocs = 0;
@@ -35,34 +31,34 @@ async function getPackStats(pack) {
   const coreVersions = new Set();
   const sysVersions = new Set();
 
-  for await (const [key, value] of db.iterator()) {
-    totalKeys++;
-    if (key.startsWith('!folders!')) {
-      folders++;
-      continue;
+  await withReadOnlyPack(packPath, { valueEncoding: 'utf8' }, async (db) => {
+    for await (const [key, value] of db.iterator()) {
+      totalKeys++;
+      if (key.startsWith('!folders!')) {
+        folders++;
+        continue;
+      }
+
+      if (key.includes('.effects!')) {
+        effects++;
+        continue;
+      }
+
+      if (key.includes('.')) {
+        subDocs++;
+        continue;
+      }
+
+      rootDocs++;
+      try {
+        const doc = JSON.parse(value);
+        const t = doc.type || (pack.type === 'RollTable' ? 'table' : pack.type === 'Playlist' ? 'playlist' : 'document');
+        docTypes[t] = (docTypes[t] || 0) + 1;
+        if (doc._stats?.coreVersion) coreVersions.add(doc._stats.coreVersion);
+        if (doc._stats?.systemVersion) sysVersions.add(doc._stats.systemVersion);
+      } catch (e) {}
     }
-
-    if (key.includes('.effects!')) {
-      effects++;
-      continue;
-    }
-
-    if (key.includes('.')) {
-      subDocs++;
-      continue;
-    }
-
-    rootDocs++;
-    try {
-      const doc = JSON.parse(value);
-      const t = doc.type || (pack.type === 'RollTable' ? 'table' : pack.type === 'Playlist' ? 'playlist' : 'document');
-      docTypes[t] = (docTypes[t] || 0) + 1;
-      if (doc._stats?.coreVersion) coreVersions.add(doc._stats.coreVersion);
-      if (doc._stats?.systemVersion) sysVersions.add(doc._stats.systemVersion);
-    } catch (e) {}
-  }
-
-  await db.close();
+  });
 
   return {
     name: pack.name,

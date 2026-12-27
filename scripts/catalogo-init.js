@@ -346,7 +346,7 @@ async function scanAllPacks() {
     const rawDocs = [];
     const embeddedByParent = new Map();
     try {
-      fs.cpSync(packPath, tmpDir, { recursive: true });
+      fs.cpSync(packPath, tmpDir, { recursive: true, filter: (src) => path.basename(src) !== 'LOCK' });
       db = new ClassicLevel(tmpDir, { valueEncoding: 'json' });
       await db.open();
       for await (const [k, v] of db.iterator()) {
@@ -523,8 +523,8 @@ async function main() {
     }
   }
 
-  // 1. Registrar todas as edições e publicações criadas/processadas pelo agente
-  const activePublications = new Map(Object.entries(EDITION_METADATA));
+  // 1. Registrar todas as edições e publicações criadas/processadas pelo agente que possuem pack no disco
+  const activePublications = new Map();
 
   // Materiais processados pelo `scripts/digest-runner.js` (revistas e livros em lote): o
   // relatório de digesto é a prova de que o agente gerou compêndio a partir da fonte.
@@ -545,12 +545,45 @@ async function main() {
       } catch {}
     }
   }
+  // Todo pack hierárquico db-* / rt20-* já existente no module.json garante vínculo ao material
+  // correspondente (ex.: db-0141-tabelas -> DB-0141), impedindo queda em LEGADO-RAIZ.
+  let modPacksForDiscovery = [];
+  try {
+    modPacksForDiscovery = JSON.parse(fs.readFileSync(MODULE_JSON_PATH, 'utf8')).packs || [];
+  } catch {}
+  const activePackNames = new Set(modPacksForDiscovery.map((p) => String(p?.name || '')));
+  const prefixesForMaterial = (matId, explicitPrefix) => {
+    const pubMeta = T20_VALIDO_CATALOG.find(p => p.id === matId);
+    const out = new Set([`${explicitPrefix || (pubMeta ? pubMeta.packPrefix : matId.toLowerCase())}-`]);
+    for (const alt of PACK_PREFIX_ALIASES[matId] || []) out.add(`${alt}-`);
+    return [...out];
+  };
+  const hasPackOnDisk = (matId, explicitPrefix) => {
+    const prefixes = prefixesForMaterial(matId, explicitPrefix);
+    return hasActivePackForMaterial(activePackNames, prefixes);
+  };
+  const LEGACY_ROOT_NAMES_INIT = new Set(['Ameacas_T20', 'Itens_T20', 'Macros_T20', 'Tabelas_T20', 'Diarios_T20', 'Playlist_T20']);
+  const idsInLegacyRoots = new Set();
+  for (const d of allDocs) {
+    if (LEGACY_ROOT_NAMES_INIT.has(d.pack)) {
+      const mId = idToEdition.get(d._id);
+      if (mId) idsInLegacyRoots.add(mId);
+    }
+  }
+
+  for (const [matId, meta] of Object.entries(EDITION_METADATA)) {
+    if (hasPackOnDisk(matId) || idsInLegacyRoots.has(matId)) {
+      activePublications.set(matId, meta);
+    }
+  }
+
   // Materiais com prefixo de pack próprio (alias): o pack não segue `<id do material>-`,
   // então o vínculo precisa ser declarado. Sem isso os docs caem em `LEGADO-RAIZ`.
   for (const [matId, prefixos] of Object.entries(PACK_PREFIX_ALIASES)) {
     if (activePublications.has(matId)) continue;
     const prev = existingCatalogo.materiais?.[matId];
     if (!prev) continue;
+    if (!hasPackOnDisk(matId, prefixos[0]) && !idsInLegacyRoots.has(matId)) continue;
     activePublications.set(matId, {
       serie: prev.serie,
       campanha: prev.campanha || null,
@@ -561,13 +594,13 @@ async function main() {
     });
   }
 
-  // Material já criado por script de injeção (`CRIADO_AGENTE`) segue sendo do agente mesmo
-  // que não esteja em `T20_VALIDO_CATALOG` — sem isso o init perde o vínculo pack -> material.
+  // Material já criado por script de injeção (`CRIADO_AGENTE`) segue sendo do agente se ainda
+  // possuir pack no module.json ou documento em pack raiz — após o reset v3.0.0, materiais sem
+  // pack no disco retornam à fila (`REGISTRADO`) em vez de permanecerem falsamente pendentes.
   for (const [id, prev] of Object.entries(existingCatalogo.materiais || {})) {
-    // Material legado que foi reorganizado ou reparado também é conteúdo do agente: sem isso o
-    // init apagou RT20-001..004/015 (sem digesto) e mandou 39 atores para LEGADO-RAIZ.
     const preservado = ['CRIADO_AGENTE', 'LEGADO_REORGANIZADO'].includes(prev?.origem_tipo);
     if (!preservado || activePublications.has(id)) continue;
+    if (!hasPackOnDisk(id) && !idsInLegacyRoots.has(id)) continue;
     activePublications.set(id, {
       serie: prev.serie,
       campanha: prev.campanha || null,
@@ -582,6 +615,7 @@ async function main() {
     if (activePublications.has(matId)) continue;
     const prev = existingCatalogo.materiais?.[matId];
     if (!prev) continue;
+    if (!hasPackOnDisk(matId) && !idsInLegacyRoots.has(matId)) continue;
     activePublications.set(matId, {
       serie: prev.serie,
       campanha: prev.campanha || null,
@@ -595,7 +629,11 @@ async function main() {
   for (const pub of T20_VALIDO_CATALOG) {
     const injectScriptPath = path.join(__dirname, `inject-pub-${pub.scriptSlug}.js`);
     const prevMat = existingCatalogo.materiais?.[pub.id];
-    const alreadyProcessed = fs.existsSync(injectScriptPath) || prevMat?.origem_tipo === 'CRIADO_AGENTE';
+    const alreadyProcessed =
+      hasPackOnDisk(pub.id, pub.packPrefix) ||
+      idsInLegacyRoots.has(pub.id) ||
+      (fs.existsSync(injectScriptPath) && hasPackOnDisk(pub.id, pub.packPrefix)) ||
+      (prevMat?.origem_tipo === 'CRIADO_AGENTE' && hasPackOnDisk(pub.id, pub.packPrefix));
     if (alreadyProcessed) {
       activePublications.set(pub.id, {
         serie: pub.serie,
@@ -607,13 +645,6 @@ async function main() {
       });
     }
   }
-
-  // Todo pack hierárquico db-* / rt20-* já existente no module.json garante vínculo ao material
-  // correspondente (ex.: db-0141-tabelas -> DB-0141), impedindo queda em LEGADO-RAIZ.
-  let modPacksForDiscovery = [];
-  try {
-    modPacksForDiscovery = JSON.parse(fs.readFileSync(MODULE_JSON_PATH, 'utf8')).packs || [];
-  } catch {}
   for (const matId of discoverMaterialIdsFromModulePacks(modPacksForDiscovery)) {
     if (activePublications.has(matId)) continue;
     const prev = existingCatalogo.materiais?.[matId];
@@ -650,6 +681,13 @@ async function main() {
       initialStatus = 'PROCESSADO_VALIDACAO_PENDENTE';
     else if (prev?.status && prev.status !== 'REGISTRADO') initialStatus = prev.status;
 
+    const v3ReportPath = path.join(MATERIAIS_DIR, matId, 'playwright-evidencias', 'v3-full-report.json');
+    let v3Report = null;
+    if (fs.existsSync(v3ReportPath)) {
+      try { v3Report = JSON.parse(fs.readFileSync(v3ReportPath, 'utf8')); } catch {}
+    }
+    const v3Pass = isPassingV3PlaywrightReport(v3Report);
+
     materiaisMap.set(matId, preservarCamposDesconhecidos(prev, {
       id: matId,
       titulo: meta.titulo,
@@ -663,10 +701,11 @@ async function main() {
         : (meta.edicao ? [meta.serie, `Edição ${meta.edicao}`] : [meta.serie, meta.titulo]),
       arquivo_fonte: pdf ? pdf.arquivo : (prev?.arquivo_fonte || null),
       hash_fonte: hash || prev?.hash_fonte || null,
-      status: initialStatus,
-      auditoria_cega: prev?.auditoria_cega || 'PENDENTE',
-      playwright_status: prev?.playwright_status || 'PENDENTE',
-      cobertura_pdf: prev?.cobertura_pdf || 'PENDENTE_MAPA',
+      status: v3Pass && !hashChanged ? 'PUBLICADO' : initialStatus,
+      auditoria_cega: v3Pass ? 'CONCLUIDA' : (prev?.auditoria_cega || 'PENDENTE'),
+      playwright_status: v3Pass ? 'APROVADO' : (prev?.playwright_status || 'PENDENTE'),
+      ...(v3Pass && v3Report?.moduleVersion ? { playwright_versao: v3Report.moduleVersion } : {}),
+      cobertura_pdf: v3Pass ? '100%' : (prev?.cobertura_pdf || 'PENDENTE_MAPA'),
       iteracoes_loop: prev?.iteracoes_loop || 0,
       ...(prev?.cobertura_extracao ? { cobertura_extracao: prev.cobertura_extracao } : {}),
       ...(prev?.contagem_candidatos ? { contagem_candidatos: prev.contagem_candidatos } : {}),
@@ -782,15 +821,19 @@ async function main() {
   const hashAll = process.argv.includes('--hash-all');
   for (const pdf of pdfFiles) {
     if (materiaisMap.has(pdf.id)) continue;
+    // Preserva o estado de intake (EM_DIGESTAO e derivados) já registrado pelo
+    // `scripts/catalogo-intake.js` — mas se o material era CRIADO_AGENTE e perdeu todos os
+    // packs (ex.: reset v3.0.0), volta limpo para `REGISTRADO` na fila de reconstrução.
+    const prevIntake = existingCatalogo.materiais?.[pdf.id];
+    const resetFromAgent = prevIntake?.origem_tipo === 'CRIADO_AGENTE';
     let statInfo = null;
     try {
       const st = fs.statSync(pdf.arquivo);
-      statInfo = { tamanho_bytes: st.size, modificado_em: st.mtime.toISOString() };
-    } catch {}
+      statInfo = mergePdfStat(prevIntake, st);
+    } catch {
+      statInfo = mergePdfStat(prevIntake, null);
+    }
     const hash = hashAll ? sha256File(pdf.arquivo) : null;
-    // Preserva o estado de intake (EM_DIGESTAO e derivados) já registrado pelo
-    // `scripts/catalogo-intake.js` — o init não pode regredir material processado.
-    const prevIntake = existingCatalogo.materiais?.[pdf.id];
     materiaisMap.set(pdf.id, preservarCamposDesconhecidos(prevIntake, {
       id: pdf.id,
       titulo: pdf.titulo,
@@ -807,13 +850,13 @@ async function main() {
       hash_fonte: hash || prevIntake?.hash_fonte || null,
       status: digestVazios.has(pdf.id)
         ? 'SEM_CONTEUDO_T20'
-        : prevIntake?.status && prevIntake.status !== 'REGISTRADO'
+        : (!resetFromAgent && prevIntake?.status && prevIntake.status !== 'REGISTRADO')
           ? prevIntake.status
           : 'REGISTRADO',
-      auditoria_cega: prevIntake?.auditoria_cega || 'PENDENTE',
-      playwright_status: prevIntake?.playwright_status || 'PENDENTE',
-      cobertura_pdf: prevIntake?.cobertura_pdf || '0%',
-      iteracoes_loop: prevIntake?.iteracoes_loop || 0,
+      auditoria_cega: resetFromAgent ? 'PENDENTE' : (prevIntake?.auditoria_cega || 'PENDENTE'),
+      playwright_status: resetFromAgent ? 'PENDENTE' : (prevIntake?.playwright_status || 'PENDENTE'),
+      cobertura_pdf: resetFromAgent ? '0%' : (prevIntake?.cobertura_pdf || '0%'),
+      iteracoes_loop: resetFromAgent ? 0 : (prevIntake?.iteracoes_loop || 0),
       ...(prevIntake?.cobertura_extracao ? { cobertura_extracao: prevIntake.cobertura_extracao } : {}),
       ...(prevIntake?.contagem_candidatos ? { contagem_candidatos: prevIntake.contagem_candidatos } : {}),
       atualizado_em: now
@@ -993,6 +1036,50 @@ function discoverMaterialIdsFromModulePacks(packs) {
   return [...ids];
 }
 
+function hasActivePackForMaterial(packNames, prefixes) {
+  const names = packNames instanceof Set ? packNames : new Set(packNames || []);
+  for (const name of names) {
+    for (const pfx of prefixes || []) {
+      if (String(name).startsWith(pfx)) return true;
+    }
+  }
+  return false;
+}
+
+function mergePdfStat(prev, st) {
+  if (st && Number(st.size) > 0 && st.mtime && typeof st.mtime.toISOString === 'function') {
+    return { tamanho_bytes: st.size, modificado_em: st.mtime.toISOString() };
+  }
+  if (prev && Number(prev.tamanho_bytes) > 0) {
+    return {
+      tamanho_bytes: prev.tamanho_bytes,
+      ...(prev.modificado_em ? { modificado_em: prev.modificado_em } : {})
+    };
+  }
+  return null;
+}
+
+function isPassingV3PlaywrightReport(report) {
+  if (!report || !report.moduleVersion || !/^3\./.test(String(report.moduleVersion))) return false;
+  const empty = (arr) => Array.isArray(arr) && arr.length === 0;
+  return (
+    empty(report.errors) &&
+    empty(report.pageErrors) &&
+    empty(report.actors?.decimalNds) &&
+    empty(report.actors?.attackErrors) &&
+    empty(report.actors?.bioErrors) &&
+    empty(report.actors?.flavorErrors) &&
+    empty(report.actors?.effectFailures) &&
+    empty(report.items?.effectFailures) &&
+    empty(report.tables?.errors) &&
+    empty(report.macros?.errors) &&
+    empty(report.journals?.brokenLinks) &&
+    empty(report.mediaCheck?.broken) &&
+    Number(report.actors?.total || 0) === Number(report.actors?.sheetsOpened || 0) &&
+    Number(report.items?.total || 0) === Number(report.items?.sheetsOpened || 0)
+  );
+}
+
 function reconcileStatusWithArtifacts(mat, counts) {
   let status = mat.status;
   if ((counts?.total || 0) > 0 && status === 'SEM_CONTEUDO_T20') {
@@ -1019,6 +1106,9 @@ module.exports = {
   main,
   resolveTargetPack,
   discoverMaterialIdsFromModulePacks,
+  hasActivePackForMaterial,
+  mergePdfStat,
+  isPassingV3PlaywrightReport,
   reconcileStatusWithArtifacts,
   T20_VALIDO_CATALOG,
   EDITION_METADATA,

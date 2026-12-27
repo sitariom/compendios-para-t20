@@ -1,8 +1,7 @@
 #!/usr/bin/env node
-const { ClassicLevel } = require('classic-level');
 const fs = require('fs');
 const path = require('path');
-const { discoverPacksFromModuleJson } = require('./pack-discovery');
+const { discoverPacksFromModuleJson, withReadOnlyPack } = require('./pack-discovery');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -21,9 +20,6 @@ async function unpackPack(packDef, outDir) {
   const targetDir = path.join(outDir, packName);
   fs.mkdirSync(targetDir, { recursive: true });
 
-  const db = new ClassicLevel(packPath, { valueEncoding: 'utf8' });
-  await db.open();
-
   console.log(`\n📦 Extraindo ${packName} para ${targetDir}...`);
 
   const folders = [];
@@ -31,33 +27,33 @@ async function unpackPack(packDef, outDir) {
   const subDocs = new Map(); // parentId -> array of subdocs
   let totalEntries = 0;
 
-  for await (const [key, value] of db.iterator()) {
-    totalEntries++;
-    let doc;
-    try {
-      doc = JSON.parse(value);
-    } catch (e) {
-      continue;
-    }
+  await withReadOnlyPack(packPath, { valueEncoding: 'utf8' }, async (db) => {
+    for await (const [key, value] of db.iterator()) {
+      totalEntries++;
+      let doc;
+      try {
+        doc = JSON.parse(value);
+      } catch (e) {
+        continue;
+      }
 
-    if (key.startsWith('!folders!')) {
-      folders.push(doc);
-    } else if (!key.includes('.')) {
-      // Root document
-      const id = doc._id || key.split('!').pop();
-      rootDocs.set(id, { key, doc });
-    } else {
-      // Embedded sub-document: e.g. !actors.items!parentId.subId
-      const parts = key.split('!');
-      const typePath = parts[1];
-      const idChain = parts[2].split('.');
-      const parentId = idChain[0];
-      if (!subDocs.has(parentId)) subDocs.set(parentId, []);
-      subDocs.get(parentId).push({ key, typePath, doc });
+      if (key.startsWith('!folders!')) {
+        folders.push(doc);
+      } else if (!key.includes('.')) {
+        // Root document
+        const id = doc._id || key.split('!').pop();
+        rootDocs.set(id, { key, doc });
+      } else {
+        // Embedded sub-document: e.g. !actors.items!parentId.subId
+        const parts = key.split('!');
+        const typePath = parts[1];
+        const idChain = parts[2].split('.');
+        const parentId = idChain[0];
+        if (!subDocs.has(parentId)) subDocs.set(parentId, []);
+        subDocs.get(parentId).push({ key, typePath, doc });
+      }
     }
-  }
-
-  await db.close();
+  });
 
   // Write folders
   fs.writeFileSync(path.join(targetDir, '_folders.json'), JSON.stringify(folders, null, 2), 'utf8');
