@@ -82,6 +82,26 @@ context: |
       multi-colunas (`t20-index-grid`) e guias dedicados para Perícias e
       Condições quando o livro definir esses subsistemas. Atores são agrupados
       em `Atores`, `Perigos` e `Perigos Complexos` com subpastas por `ND`.
+  21. Sincronismo de Prefixo de Pack (`PUB_ALIASES` × `catalogo-init.js`):
+      todo `packPrefix` usado em `scripts/<slug>/build.js` DEVE corresponder
+      exatamente ao registrado em `scripts/catalogo-init.js` e resolver de volta
+      ao mesmo `PUB-*` via `materialIdFromPackName()` (Gate D12).
+  22. Integridade de `Item:comodo`, `Item:mobilia`, `Actor:bases` e Tabelas:
+      itens de base (`comodo`/`mobilia`) exigem `preco >= 0`, `residentes`
+      booleano e `ActiveEffects` com `transfer: false` (para não distorcer
+      fichas de PC), e toda `RollTable` não-legado deve cobrir `1..max` sem
+      lacunas ou sobreposições (Gates D13–D14).
+  23. Unicidade de Nome Entre Tipos e Tipografia Limpa: no mesmo material,
+      nomes de itens standalone NÃO podem colidir entre tipos diferentes
+      (ex.: `classe` vs `poder`), garantindo links `{{item:<Nome>}}` unívocos.
+      Reticências literárias ao final de parágrafos usam `…` (Unicode), nunca
+      `...` ASCII. Magias que citam dano/perda em dados na descrição exigem
+      `rolls[]` correspondente.
+  24. Auditoria de Paridade Completa Pós-Build (PDF × Packs): nenhuma
+      publicação `PUB-*` pode ser promovida ou liberada sem revisão integral de
+      todas as entradas do TOC, todas as `Tabela X-Y`, quadros laterais,
+      Encantos, Complicações (incluindo de Idade), Poderes Opcionais e custos
+      numéricos replicados em diários.
 
 rules:
   proposal:

@@ -98,3 +98,20 @@ All playable rules content of the 407-page `Tormenta_20-JdA_livro_basico.pdf` (`
 - **GIVEN** a catalog entry with valid `tamanho_bytes > 0`
 - **WHEN** `mergePdfStat(prev, { size: 0, mtime: new Date('2009-04-22T19:24:48.000Z') })` executes
 - **THEN** the previous valid `tamanho_bytes` and `modificado_em` are preserved intact
+
+### Requirement: Tormenta 20 — Jogo do Ano: Heróis de Arton (`PUB-HEROIS-DE-ARTON`)
+All playable content of the 332-page `Tormenta_20_JdA_Herois_de_Arton.pdf` (`PDF page = printed page + 2`) SHALL reside under `packs/publicacoes/herois-de-arton/pub-herois-art-*` (13 packs matching `packPrefix: "pub-herois-art"` in `scripts/catalogo-init.js` and `PUB_ALIASES`), built exclusively via modular declarative scripts under `scripts/herois-de-arton/`:
+- `pub-herois-art-ameacas`: 5 starter NPC companions (*O Melhor Amigo*, `ND 1/2`, dual-voice biographies, `Grunk Ferroforja, Goblin Escriba`, 2MTT PNG tokens) + 12 `Actor:bases` templates covering all 6 portes (`Mínima`..`Suprema`) and 6 real PDF base types (`Centro de Poder`, `Empreendimento`, `Esconderijo`, `Fortificação`, `Móvel`, `Residência`).
+- `pub-herois-art-racas` (5 new races with full `atributos`, `atributosDinamicos`, and `system.grants` `@UUID` links) and `pub-herois-art-classes` (*Treinador* + 14 variant classes).
+- `pub-herois-art-poderes`: 30 split origins (`Origem: <Nome>` + 30 exclusive origin powers), racial abilities & Tabela 1-22 powers (+ *Ginete de Javali*), 14 core class powers (+ 7 *Golpe Pessoal* effects), *Treinador* (incl. 22 Truques) & 14 variant class powers, general powers (Combate, Destino, Magia, Tormenta, Grupo), 36 *Distinções* (summary + 191 powers), 54 *Complicações*, 19 *Complicações de Idade*, 2 *Culinária Avançada* general powers, 7 *Objetivos Heroicos*, 9 *Papéis no Grupo*, 80 *Construções*, and 7 *Unidades Militares*.
+- `pub-herois-art-armas`, `pub-herois-art-equipamentos`, `pub-herois-art-consumiveis`, `pub-herois-art-tesouros`: Tabelas 3-1 to 3-5, *Capangas*, *Veículos*, *Culinária Avançada* (20 Ingredientes + 27 Pratos), 76 *Encantos Mágicos* (22 Armas, 20 Armaduras/Escudos, 26 Esotéricos, 8 Acessórios), Tabelas 3-9 to 3-12 magic items, *Itens Inteligentes*, 32 *Itens Amaldiçoados*, and 8 *Artefatos*.
+- `pub-herois-art-bases`: 41 *Cômodos* (`Item:comodo`, Tabela 3-7) and 25 *Mobílias* (`Item:mobilia`, Tabela 3-8) with `transfer: false` ActiveEffects.
+- `pub-herois-art-magias`: 22 new spells (18 arc, 4 uni) organized by Circle → School with 58 `onuse` effects and `rolls[]` for prose damage (*Ossos de Adamante*).
+- `pub-herois-art-diarios` (5 themed Journals connected via `t20-hub-nav`, footers `← →`, zero raw PDF dumps, 100% resolved `@UUID` links covering Tabela 3-6 corrected maintenance costs, Tabela 4-2, Exploração de Masmorras, Domínios Tabelas 4-9 & 4-12, and all Cap. 4 optional rules), `pub-herois-art-tabelas` (44 RollTables covering 1..max with zero gaps/overlaps incl. *Templo do Conflito Eterno*), and `pub-herois-art-macros` (7 Foundry v13-safe `async try/catch` macros).
+
+#### Scenario: Auditing PUB-HEROIS-DE-ARTON conformance and full PDF parity
+- **GIVEN** the 13 packs under `packs/publicacoes/herois-de-arton/` built by `node scripts/herois-de-arton/build.js --apply`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** `PUB-HEROIS-DE-ARTON` passes Gates A/B/C/D1–D14 with 0 errors
+- **AND** `pub-herois-art-bases` stores all 41 `comodo` and 25 `mobilia` items with `transfer: false` effects
+- **AND** `pub-herois-art-equipamentos` and sibling item packs contain all 76 `Encanto: <Nome>` entries

@@ -1,0 +1,655 @@
+#!/usr/bin/env node
+/**
+ * Capítulo 1 de Tormenta 20 — Heróis de Arton (JdA):
+ * 5 Novas Raças, 1 Nova Classe (Treinador) e 14 Classes Variantes
+ * (20 itens de regra standalone).
+ *
+ * Sem chatFlavor, sem watermarks, sem placeholders.
+ * Todos os ícones são verificados em scripts/valid-system-icons.json via safeIcon.
+ */
+
+const { makeRaceEntry, makeClassEntry } = require('./helpers');
+
+const R = (slug) => `systems/tormenta20/icons/racas/${slug}.webp`;
+const C = (slug) => `systems/tormenta20/icons/classes/${slug}.webp`;
+
+function buildRacas() {
+  return [
+    makeRaceEntry({
+      name: 'Duende',
+      page: 8,
+      img: R('silfide'),
+      atributos: { for: 0, des: 0, con: 0, int: 0, sab: 0, car: 0 },
+      atributosDinamicos: {
+        value: {},
+        description: '+1 em dois atributos diferentes (Dons); +1 em um atributo (Natureza Animal, pode acumular com Dons); –1 em Força (se Minúsculo); –1 em Destreza (se Grande).'
+      },
+      description: [
+        '<p>Seres feéricos de tamanhos, formas e aparências tão diversas quanto o humor da Rainha das Fadas. Não seguem nenhum padrão físico e dedicam-se a tarefas bizarras que levam muito a sério. Todo duende possui um tabu secreto e não vive em sociedade fora da Pondsmânia.</p>',
+        '<p><strong>Modificadores de Atributo:</strong> Definidos em Dons (+1 em dois atributos diferentes), Natureza Animal (+1 em um atributo, pode acumular com Dons) e Tamanho (–1 em Força se Minúsculo; –1 em Destreza se Grande).</p>',
+        '<p><strong>Tipo:</strong> Espírito | <strong>Tamanho:</strong> Minúsculo, Pequeno, Médio ou Grande (escolhido) | <strong>Deslocamento:</strong> 6m (Minúsculo/Pequeno) ou 9m (Médio/Grande)</p>',
+        '<p><strong>Longevidade:</strong> Variável. | <strong>Devoção:</strong> Allihanna, Hyninn, Nimb, Wynna.</p>',
+        '<p><strong>Regra Opcional — Sonhos Malucos:</strong> Role 1d3 (natureza), 1d4 (tamanho), 2d6 (atributos de Dons, 1=For até 6=Car) e 3d12 (presentes), rerrolando repetições. Se criado aleatoriamente, começa com <strong>+2 PM</strong>.</p>',
+        '<h3>Passo 1: Natureza</h3>',
+        '<ul>',
+        '<li><strong>Animal.</strong> Feito de carne e osso (humanoide, animal bípede ou mistura). Recebe +1 em um atributo a sua escolha.</li>',
+        '<li><strong>Vegetal.</strong> Feito de folhas, vinhas, cortiça ou madeira. Recebe <em>Natureza Vegetal</em> (imune a atordoamento e metamorfose, mas afetado por efeitos que afetam plantas monstruosas, com direito a teste de Fortitude se não houver resistência) e <em>Florescer Feérico</em> (1/rodada, gasta até Con PM para curar 2d8 PV por PM gasto no início do próximo turno).</li>',
+        '<li><strong>Mineral.</strong> Feito de material inorgânico (argila, rocha, cristal ou vidro). Recebe imunidade a efeitos de metabolismo e redução de corte, fogo e perfuração 5, mas não se beneficia de itens da categoria alimentação.</li>',
+        '</ul>',
+        '<h3>Passo 2: Tamanho</h3>',
+        '<ul>',
+        '<li><strong>Minúsculo.</strong> +5 em Furtividade, –5 em manobras de combate, usa armas reduzidas, deslocamento base 6m e –1 em Força.</li>',
+        '<li><strong>Pequeno.</strong> +2 em Furtividade, –2 em manobras de combate e deslocamento base 6m.</li>',
+        '<li><strong>Médio.</strong> Sem modificadores de tamanho e deslocamento base 9m.</li>',
+        '<li><strong>Grande.</strong> –2 em Furtividade, +2 em manobras de combate, usa armas aumentadas, deslocamento base 9m e –1 em Destreza.</li>',
+        '</ul>',
+        '<h3>Passo 3: Dons</h3>',
+        '<ul>',
+        '<li><strong>Dons.</strong> Escolha dois atributos diferentes para receber +1 em cada (não pode ser +2 no mesmo atributo, exceto somando com o +1 de Natureza Animal).</li>',
+        '</ul>',
+        '<h3>Passo 4: Presentes de Magia e de Caos (escolha 3; mágicos, CD Car)</h3>',
+        '<p>Uma vez por patamar, você pode escolher um presente adicional no lugar de um poder de classe.</p>',
+        '<ul>',
+        '<li><strong>Afinidade Elemental.</strong> Escolha água (natação igual ao deslocamento base; <em>Criar Elementos</em> [água] e <em>Névoa</em>), fogo (RD fogo 5; <em>Criar Elementos</em> [fogo] e <em>Explosão de Chamas</em>) ou vegetação (ignora terreno difícil natural; <em>Armamento da Natureza</em> e <em>Controlar Plantas</em>). Atributo-chave Carisma; se aprender de novo, custo –1 PM.</li>',
+        '<li><strong>Encantar Objetos.</strong> Ação de movimento e 3 PM: toca um item e aplica um encanto pertinente sem pré-requisitos até o fim da cena ou próximo uso.</li>',
+        '<li><strong>Enfeitiçar.</strong> Lança <em>Enfeitiçar</em> usando aprimoramentos como arcanista de seu nível.</li>',
+        '<li><strong>Invisibilidade.</strong> Lança <em>Invisibilidade</em> usando aprimoramentos como arcanista de seu nível.</li>',
+        '<li><strong>Língua da Natureza.</strong> +2 em Adestramento e Sobrevivência e fala com animais e plantas (como <em>Voz Divina</em>).</li>',
+        '<li><strong>Maldição.</strong> Ação padrão e 3 PM em criatura em alcance curto (Fort ou Vontade, escolhido na criação; permanente, 1 por vez, curável por <em>Purificação</em> +7 PM; passar dá imunidade por 1 dia). Efeitos: <em>Apatia Profunda</em> (alquebrado e frustrado), <em>Coração de Geleia</em> (abalado; perde ação hostil se falhar novamente), <em>Envelhecimento Súbito</em> (fraco e lenta), <em>Loucura do Verão</em> (confuso a cada cena se falhar), <em>Mil Verrugas</em> (–2 Car; piora atitude de outros em alcance curto se falharem em Vontade) ou <em>Ruína do Corpo</em> (fatigado e vulnerável).</li>',
+        '<li><strong>Mais Lá do que Aqui.</strong> Ação padrão e 2 PM: desaparece exceto uma parte do corpo pela cena, recebendo camuflagem leve e +5 em Furtividade.</li>',
+        '<li><strong>Metamorfose Animal.</strong> Ação completa e 3 PM: assume uma forma selvagem básica fixa do druida (pode falar e lançar magias).</li>',
+        '<li><strong>Sonhos Proféticos.</strong> 1/cena, 3 PM: rola 1d20 e pode substituir o resultado do d20 de um teste em alcance curto até o fim da cena.</li>',
+        '<li><strong>Velocidade do Pensamento.</strong> No 1º turno da cena, gasta 2 PM para uma ação padrão adicional, mas pula seu turno na 2ª rodada.</li>',
+        '<li><strong>Visão Feérica.</strong> Visão na penumbra e efeito permanente de <em>Visão Mística</em> com aprimoramento de ver invisíveis.</li>',
+        '<li><strong>Voo.</strong> Flutua a 1,5m do chão com deslocamento base +3m (ignora terreno difícil e dano de queda consciente) e pode gastar 1 PM/rodada para voar com deslocamento base +6m.</li>',
+        '</ul>',
+        '<h3>Passo 5: Limitações</h3>',
+        '<ul>',
+        '<li><strong>Aversão a Ferro.</strong> Sofre +1 de dano por dado de armas de ferro/aço e 1d6 de dano por rodada se empunhar ou vestir item de ferro/aço.</li>',
+        '<li><strong>Aversão a Sinos.</strong> Ao ouvir um sino (1 em 1d6 ao iniciar cena urbana com igrejas/templos), fica alquebrado e esmorecido até o fim da cena.</li>',
+        '<li><strong>Tabu.</strong> Crie um tabu secreto com o mestre. Impõe –5 em Diplomacia, Iniciativa, Luta ou Percepção (a escolha). Desrespeitar deixa fatigado (1º dia, incurável), exausto (2º dia) e causa morte (3º dia).</li>',
+        '</ul>'
+      ].join('')
+    }),
+
+    makeRaceEntry({
+      name: 'Eiradaan',
+      page: 12,
+      img: R('elfo'),
+      atributos: { for: -1, des: 0, con: 0, int: 0, sab: 2, car: 1 },
+      atributosDinamicos: { value: {}, description: '' },
+      description: [
+        '<p>Seres feéricos ancestrais criados pelo Panteão para proteger Vitalia e banidos após uma tragédia misteriosa que entristeceu Lena. Lembram elfos de traços delicados, mas ostentam galhadas ramificadas na cabeça e carregam uma melancolia profunda nos olhos.</p>',
+        '<p><strong>Modificadores de Atributo:</strong> Sabedoria +2, Carisma +1, Força –1.</p>',
+        '<p><strong>Tipo:</strong> Espírito | <strong>Tamanho:</strong> Médio | <strong>Deslocamento:</strong> 9m</p>',
+        '<p><strong>Longevidade:</strong> x5. | <strong>Devoção:</strong> Allihanna, Lena, Thyatis, Wynna.</p>',
+        '<h3>Habilidades de Raça</h3>',
+        '<ul>',
+        '<li><strong>Essência Feérica.</strong> Você é uma criatura do tipo espírito, recebe visão na penumbra e pode falar com animais livremente.</li>',
+        '<li><strong>Magia Instintiva.</strong> Você pode usar Sabedoria no lugar de seu atributo-chave de magias arcanas e Misticismo. Além disso, quando lança uma magia, recebe +1 PM para gastar em aprimoramentos (não cumulativo com outros efeitos que fornecem PM para aprimoramentos, como bolsa de pó).</li>',
+        '<li><strong>Sentidos Místicos.</strong> Você está sempre sob o efeito básico da magia <em>Visão Mística</em>.</li>',
+        '<li><strong>Canção da Melancolia.</strong> Quando faz um teste de Vontade contra efeitos mentais, você rola dois dados e usa o pior resultado.</li>',
+        '</ul>'
+      ].join('')
+    }),
+
+    makeRaceEntry({
+      name: 'Galokk',
+      page: 13,
+      img: R('humano'),
+      atributos: { for: 1, des: 0, con: 1, int: 0, sab: 0, car: -1 },
+      atributosDinamicos: { value: {}, description: '+1 em um atributo a sua escolha.' },
+      description: [
+        '<p>Também chamados de meios-gigantes, os galokk não formam um povo isolado: surgem de forma não natural em famílias humanas, por bênçãos de Megalokk, acidentes alquímicos ou maldições. Podem chegar a três metros de altura com proporções humanas e corpo duro feito rocha.</p>',
+        '<p><strong>Modificadores de Atributo:</strong> Força +1, Constituição +1, +1 em um atributo a sua escolha, Carisma –1.</p>',
+        '<p><strong>Tipo:</strong> Humanoide (gigante) | <strong>Tamanho:</strong> Grande | <strong>Deslocamento:</strong> 9m</p>',
+        '<p><strong>Longevidade:</strong> Normal. | <strong>Devoção:</strong> Allihanna, Arsenal, Megalokk.</p>',
+        '<h3>Habilidades de Raça</h3>',
+        '<ul>',
+        '<li><strong>Força dos Titãs.</strong> Quando acerta um ataque corpo a corpo ou de arremesso, você pode gastar 1 PM. Se fizer isso, sempre que rolar o resultado máximo em um dado de dano da arma, role um dado extra, até um limite de dados extras igual à sua Força.</li>',
+        '<li><strong>Meio-Gigante.</strong> Você é uma criatura do tipo humanoide (gigante). Seu tamanho é Grande e você pode usar Força como atributo-chave de Intimidação.</li>',
+        '<li><strong>Infância entre os Pequenos.</strong> Você se torna treinado em uma perícia a sua escolha.</li>',
+        '</ul>'
+      ].join('')
+    }),
+
+    makeRaceEntry({
+      name: 'Meio-Elfo',
+      page: 14,
+      img: R('elfo'),
+      atributos: { for: 0, des: 0, con: 0, int: 1, sab: 0, car: 0 },
+      atributosDinamicos: { value: {}, description: '+1 em dois atributos diferentes (exceto Constituição).' },
+      description: [
+        '<p>Fruto do convívio entre humanos e elfos após a queda de Lenórienn, os meios-elfos unem a adaptabilidade humana à elegância e afinidade mágica élfica. Tolerantes e sociáveis, costumam aventurar-se em busca de identidade e de seu próprio lugar em Arton.</p>',
+        '<p><strong>Modificadores de Atributo:</strong> Inteligência +1, +1 em dois atributos diferentes (exceto Constituição).</p>',
+        '<p><strong>Tamanho:</strong> Médio | <strong>Deslocamento:</strong> 9m</p>',
+        '<p><strong>Longevidade:</strong> x2. | <strong>Devoção:</strong> Qualquer.</p>',
+        '<h3>Habilidades de Raça</h3>',
+        '<ul>',
+        '<li><strong>Ambição Herdada.</strong> Você recebe um poder geral ou poder único de origem (<em>Tormenta20</em>, p. 85) a sua escolha.</li>',
+        '<li><strong>Entre Dois Mundos.</strong> Você recebe +1 em perícias baseadas em Carisma.</li>',
+        '<li><strong>Sangue Élfico.</strong> Você recebe visão na penumbra e +1 ponto de mana a cada nível ímpar (incluindo o 1º). Além disso, é considerado um elfo para efeitos relacionados a raça.</li>',
+        '</ul>'
+      ].join('')
+    }),
+
+    makeRaceEntry({
+      name: 'Sátiro',
+      page: 15,
+      img: R('silfide'),
+      atributos: { for: 0, des: 1, con: 0, int: 0, sab: -1, car: 2 },
+      atributosDinamicos: { value: {}, description: '' },
+      description: [
+        '<p>Humanoides feéricos de baixa estatura com tronco e cabeça humanos, chifres recurvados, pelagem castanha e pernas de bode. Bem-humorados, joviais e amantes da festa, música e caçada, raramente vivem em comunidades humanas, mas encaram aventuras como grandes diversões.</p>',
+        '<p><strong>Modificadores de Atributo:</strong> Carisma +2, Destreza +1, Sabedoria –1.</p>',
+        '<p><strong>Tipo:</strong> Espírito | <strong>Tamanho:</strong> Médio | <strong>Deslocamento:</strong> 12m</p>',
+        '<p><strong>Longevidade:</strong> Normal. | <strong>Devoção:</strong> Allihanna, Hyninn, Marah, Nimb, Wynna.</p>',
+        '<h3>Habilidades de Raça</h3>',
+        '<ul>',
+        '<li><strong>Festeiro Feérico.</strong> Você é uma criatura do tipo espírito, recebe visão na penumbra e +2 em Atuação e Fortitude.</li>',
+        '<li><strong>Instrumentista Mágico (mágica).</strong> Se estiver empunhando um instrumento musical, você pode lançar <em>Amedrontar</em>, <em>Enfeitiçar</em>, <em>Hipnotismo</em> e <em>Sono</em> (atributo-chave Carisma). Caso aprenda novamente uma dessas magias, seu custo diminui em –1 PM.</li>',
+        '<li><strong>Marrada.</strong> Você possui uma arma natural de marrada (dano 1d6, crítico x2, impacto). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a marrada.</li>',
+        '<li><strong>Pernas Caprinas.</strong> Seu deslocamento é 12m e você pode usar Destreza como atributo-chave de Atletismo (em vez de Força).</li>',
+        '</ul>'
+      ].join('')
+    })
+  ];
+}
+
+function buildClasses() {
+  return [
+    // === NOVA CLASSE (PDF pp. 18–23 / livro pp. 16–21) ===
+    makeClassEntry({
+      name: 'Treinador',
+      page: 16,
+      img: C('cacador'),
+      pvPorNivel: 3,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Nova Classe'],
+      description: [
+        '<p>Mestre das criaturas ferais, capaz de convocar, acalmar, domar e coordenar animais, monstros, construtos, espíritos ou mortos-vivos em batalha. Nunca luta sozinho: seu vínculo com um ou mais <em>melhores amigos</em> faz com que valha por dois heróis — no mínimo.</p>',
+        '<p><strong>Atributo Principal:</strong> Carisma</p>',
+        '<p><strong>Pontos de Vida:</strong> 12 + Constituição no 1º nível; +3 PV + Constituição por nível seguinte.</p>',
+        '<p><strong>Pontos de Mana:</strong> 4 PM por nível.</p>',
+        '<p><strong>Perícias:</strong> Adestramento (Car) e Vontade (Sab), mais 4 entre Atletismo (For), Cavalgar (Des), Diplomacia (Car), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Luta (For), Ofício (Int), Percepção (Sab), Pontaria (Des), Reflexos (Des), Religião (Sab) e Sobrevivência (Sab).</p>',
+        '<p><strong>Proficiências:</strong> Nenhuma.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Direcionar (1º nível).</strong> Se o melhor amigo estiver em alcance curto e fizer um teste de perícia, gasta 2 PM para somar seu Carisma no teste dele.</li>',
+        '<li><strong>Melhor Amigo (1º nível).</strong> Recebe um parceiro especial com ficha própria (Pequeno, Médio ou Grande; For 1, Des 1, Con 1, Int –4, Sab 1, Car 0; 16 + Con PV, +4 + Con/nível; Defesa 10 + Des + Car do treinador + metade do nível; deslocamento 12m; arma natural 1d8 x2; tipo animal, construto, espírito, monstro ou morto-vivo). Começa com 2 truques e ganha +1 a cada 3 níveis (4º, 7º, 10º, 13º, 16º, 19º). Se morrer, você fica atordoado por 1d4 rodadas (1 mês para treinar outro).</li>',
+        '<li><strong>Domar Criatura (2º nível).</strong> Ação de movimento e 1 PM: Adestramento oposto a Vontade contra criatura não inteligente em alcance curto causa 2d8 de dano psíquico não letal (metade se perder; +2d8 por +1 PM nos níveis 6º, 10º, 14º, 18º). Reduzir a 0 PV faz a criatura se render. No 5º nível, gasta PM = ND (≤ nível) para controlá-la até o fim da cena; no 8º, se ND ≤ nível –3, até o fim do dia (conta no limite de parceiros).</li>',
+        '<li><strong>Poder de Treinador (2º ao 20º nível).</strong> A cada nível a partir do 2º, escolhe um poder de Treinador (incluindo Mascotes como Águia Real, Bicho Preguiça, Camundongo Espiritual, Fada-Borboleta, Gekko Malhado, Mico-Leão Dourado, Minivaca e Ossinhos) ou poder geral.</li>',
+        '<li><strong>Treino Especializado (5º nível).</strong> Escolha <em>Conquistar pelos Números</em> (segundo melhor amigo; 1/rodada gasta 3 PM para ação padrão com o outro) ou <em>Treino Intensivo</em> (+4 PV/nível, RD 5/10/15 no 5º/11º/17º e +1 truque no 5º e 11º).</li>',
+        '<li><strong>Sincronia de Combate (6º nível).</strong> 1/rodada, quando o melhor amigo acerta um ataque com a ação agredir, gasta 2 PM para atacar o mesmo alvo.</li>',
+        '<li><strong>Sincronia Perfeita (20º nível).</strong> Ação de movimento e 6 PM até o fim da cena: tamanho do melhor amigo aumenta em uma categoria e, 1/rodada, ao usar uma ação padrão consigo mesmo, recebe uma ação padrão extra para usar com ele.</li>',
+        '</ul>',
+        '<h3>O Melhor Amigo &amp; Truques (p. 20–21)</h3>',
+        '<p><strong>Tipos:</strong> Animal (+1 For/Des/Sab, faro, penumbra, Percepção e Sobrevivência, +1 margem de ameaça), Construto (+2 Con, visão no escuro, imunidades de construto, cura via Ofício [artesão]), Espírito (+1 Sab/Car, forma incorpórea Minúscula com voo 9m e +2 em Sab ou Car), Monstro (+1 For/Des, visão no escuro, 2ª arma natural por 1 PM), Morto-Vivo (+2 Con, visão no escuro, imunidades de morto-vivo, cura por trevas).</p>',
+        '<p><strong>Truques disponíveis:</strong> Alado, Amigão, Amigo Feroz, Amigo Protetor, Amigo Veterano, Amigo Mestre, Anatomia Humanoide, Arma Natural Adicional, Asas, Bote, Condicionamento Especial, Deslocamento Especial, Magia Inata, Manobra Ensaiada, Reanimação Sombria, Redução de Dano, Sopro, Táticas de Matilha, Treinamento de Companhia, Treinamento Defensivo, Treinamento Marcial e Veloz.</p>',
+        '<p><strong>Progressão (Tabela 1-1):</strong> 1º Direcionar, melhor amigo (2 truques); 2º Domar criatura (2d8), poder de treinador; 4º/7º/10º/13º/16º/19º Melhor amigo (3 a 8 truques); 5º Domar criatura (cena), treino especializado; 6º Sincronia de combate; 6º/10º/14º/18º Domar criatura (4d8/6d8/8d8/10d8); 8º Domar criatura (dia); 20º Sincronia perfeita.</p>'
+      ].join('')
+    }),
+
+    // === 14 CLASSES VARIANTES (PDF pp. 24–47 / livro pp. 22–45) ===
+    makeClassEntry({
+      name: 'Alquimista',
+      page: 22,
+      img: C('inventor'),
+      pvPorNivel: 3,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Inventor'],
+      description: [
+        '<p><strong>Classe Variante de Inventor.</strong> Funciona como o Inventor básico para pré-requisitos e lista de poderes (não permite multiclasse com Inventor). Um inventor que vê a alquimia como arte transcendental, transformando matéria e espírito com preparados, poções e emulsões mágicas.</p>',
+        '<p><strong>Atributo Principal:</strong> Inteligência</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Inventor básico (12 + Constituição no 1º nível; +3 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Inventor básico (4 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Como Inventor básico, mas seu Ofício inicial é obrigatoriamente <em>Alquimista</em>.</p>',
+        '<p><strong>Proficiências:</strong> Nenhuma.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Engenhosidade (1º nível).</strong> Como o inventor básico.</li>',
+        '<li><strong>Laboratório Pessoal (1º nível).</strong> Começa com instrumentos de alquimista aprimorados e 10 itens alquímicos totalizando até T$ 300.</li>',
+        '<li><strong>Alquimista Iniciado (2º nível).</strong> Recebe o poder <em>Alquimista Iniciado</em>.</li>',
+        '<li><strong>Poder de Inventor (2º ao 20º nível).</strong> Como o inventor básico.</li>',
+        '<li><strong>Mistura Básica (3º nível).</strong> Pode usar catalisadores em itens alquímicos como se fossem magias.</li>',
+        '<li><strong>Aplicação Rápida (5º nível).</strong> Ação completa e 2 PM: usa dois preparados alquímicos ao mesmo tempo.</li>',
+        '<li><strong>Magia Engarrafada (7º nível).</strong> Pode usar <em>Mistura Básica</em> e <em>Aplicação Rápida</em> em poções.</li>',
+        '<li><strong>Odores Alquímicos (8º nível).</strong> Ação completa: detecta itens alquímicos e poções em alcance médio, identificando tipo/uso ou magia/PM gastos.</li>',
+        '<li><strong>Fabricar Emulsão (9º/13º/17º nível).</strong> Fabrica óleos voláteis que concedem 1/2/3 encantos a um item até o fim da cena (ação padrão; não comercializáveis): 1 encanto (T$ 250, CD 25), 2 encantos (T$ 750, CD 30), 3 encantos (T$ 1.500, CD 35).</li>',
+        '<li><strong>Mestre Alquimista (10º nível).</strong> Recebe o poder <em>Mestre Alquimista</em>.</li>',
+        '<li><strong>Bombardeio Eficiente (11º nível).</strong> Ao usar preparado ou poção de dano, gasta 1 PM para ignorar 10 pontos de RD.</li>',
+        '<li><strong>Pedra Filosofal (20º nível).</strong> Concede Cura Acelerada 10 e rolar 2 dados (melhor) em Fortitude. Pode ser sacrificada para salvar você ou aliado em alcance curto reduzido a 0 PV ou morto (como <em>Segunda Chance</em>, reconstruindo corpo). Refazer: 1 semana e T$ 18.000.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-3):</strong> 1º Engenhosidade, laboratório pessoal; 2º Alquimista iniciado; 2º–20º Poder de inventor; 3º Mistura básica; 5º Aplicação rápida; 7º Magia engarrafada; 8º Odores alquímicos; 9º/13º/17º Fabricar emulsão (1/2/3 encantos); 10º Mestre alquimista; 11º Bombardeio eficiente; 20º Pedra filosofal.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Atleta',
+      page: 24,
+      img: C('lutador'),
+      pvPorNivel: 5,
+      pmPorNivel: 3,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Lutador'],
+      description: [
+        '<p><strong>Classe Variante de Lutador.</strong> Funciona como o Lutador básico para pré-requisitos e lista de poderes (não permite multiclasse com Lutador). Um cultor do próprio corpo que leva força, velocidade, salto e resistência física ao ápice mortal.</p>',
+        '<p><strong>Atributo Principal:</strong> Força</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Lutador básico (20 + Constituição no 1º nível; +5 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Lutador básico (3 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Atletismo (For) e Luta (For), mais 4 entre Acrobacia (Des), Adestramento (Car), Cavalgar (Des), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pilotagem (Des), Pontaria (Des) e Reflexos (Des).</p>',
+        '<p><strong>Proficiências:</strong> Nenhuma.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Briga (1º nível).</strong> Como o lutador básico (1d6 no 1º, 1d8 no 5º, 1d10 no 9º, 2d6 no 13º, 2d8 no 17º, 2d10 no 20º).</li>',
+        '<li><strong>Façanha Atlética (1º nível).</strong> Em um teste de perícia, gasta até sua Força em PM para receber +2 no teste por PM gasto.</li>',
+        '<li><strong>Arremesso Atlético (2º nível).</strong> Alcance de armas de arremesso sobe em um passo e pode usar o dano de <em>Briga</em>. No 10º nível, contam como ataques desarmados para habilidades de lutador.</li>',
+        '<li><strong>Poder de Lutador (2º ao 20º nível).</strong> Como o lutador básico.</li>',
+        '<li><strong>Poderio Muscular (2º nível).</strong> Aprende e lança <em>Primor Atlético</em> apenas em si mesmo (magia simulada).</li>',
+        '<li><strong>Casca Grossa (3º nível).</strong> Como o lutador básico (Con na Defesa no 3º; +1 a +4 nos níveis 7º, 11º, 15º e 19º).</li>',
+        '<li><strong>Mais Alto e Mais Rápido (5º nível).</strong> Deslocamento +3m; recebe escalada e natação iguais à metade do deslocamento (ou +3m se já tiver). Soma seu nível às rodadas prendendo respiração.</li>',
+        '<li><strong>Disciplina Atlética (9º nível).</strong> Ao falhar em teste de resistência, gasta 2 PM para rolar novamente usando Atletismo.</li>',
+        '<li><strong>Corpo Ideal (20º nível).</strong> Imune a cansaço, metabolismo e veneno; RD 10; dano desarmado e de arremesso sobe para 2d10 (Médio).</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-4):</strong> 1º Briga (1d6), façanha atlética; 2º Arremesso atlético, poderio muscular; 2º–20º Poder de lutador; 3º/7º/11º/15º/19º Casca grossa (Con a Con+4); 5º Briga (1d8), mais alto e mais rápido; 9º Briga (1d10), disciplina atlética; 13º/17º Briga (2d6/2d8); 20º Corpo ideal (2d10).</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Burguês',
+      page: 25,
+      img: C('nobre'),
+      pvPorNivel: 3,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Nobre'],
+      description: [
+        '<p><strong>Classe Variante de Nobre.</strong> Funciona como o Nobre básico para pré-requisitos e lista de poderes (não permite multiclasse com Nobre). Plebeu enriquecido pelo comércio e trabalho que acredita que tudo — inclusive a vitória e a mana — pode ser comprado.</p>',
+        '<p><strong>Atributo Principal:</strong> Carisma</p>',
+        '<p><strong>Pontos de Vida:</strong> 12 + Constituição no 1º nível; +3 PV + Constituição por nível seguinte.</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Nobre básico (4 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Diplomacia (Car) e Vontade (Sab), mais 6 entre Adestramento (Car), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Jogatina (Car), Luta (For), Nobreza (Int), Ofício (Int), Percepção (Sab) e Pontaria (Des).</p>',
+        '<p><strong>Proficiências:</strong> Nenhuma.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Meios de Produção (1º nível).</strong> Início de cada aventura: recebe T$ 100 (T$ 300 veterano, T$ 600 campeão, T$ 1.000 lenda) em dinheiro, itens mundanos ou poções.</li>',
+        '<li><strong>Orgulho (1º nível).</strong> Como o nobre básico.</li>',
+        '<li><strong>Poder Monetário (1º nível).</strong> Ao usar habilidade com custo em PM, pode consumir até Car TO (1 TO = 1 PM). Limite diário: nível em TO (dobro do nível a partir do 5º).</li>',
+        '<li><strong>Desmoralizar (2º nível).</strong> Aprende e lança <em>Perdição</em> (magia simulada, mental, apenas criaturas com Int –3 ou maior), usando aprimoramentos como clérigo de seu nível.</li>',
+        '<li><strong>Poder de Nobre (2º ao 20º nível).</strong> Como o nobre básico.</li>',
+        '<li><strong>Negociante Nato (3º nível).</strong> Ao chegar a nova comunidade, gasta 1 dia e testa Diplomacia (CD 20) para vender itens por 60% do preço (+10% a cada 10 pontos acima da CD, até 100%; não acumula com barganha).</li>',
+        '<li><strong>Suborno (4º nível).</strong> Aprende e lança <em>Enfeitiçar</em> (Car; magia simulada); +2 na CD se gastar ao menos 1 TO no custo.</li>',
+        '<li><strong>Ostentação (5º nível).</strong> +1 item vestido adicional; +1 na CD de habilidades de burguês por modificação ostentosa possuída (banhado a ouro, cravejado de gemas ou de mitral — até +3).</li>',
+        '<li><strong>Novo Rico (9º nível).</strong> +1 PM por nível de poder de cada item mágico vestido (após 1 dia de uso).</li>',
+        '<li><strong>Magnata (20º nível).</strong> A penalidade de <em>Desmoralizar</em> também se aplica à CD das habilidades dos alvos. Cada TO consumido por <em>Poder Monetário</em> concede 10 PV temporários cumulativos até o fim da cena.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-5):</strong> 1º Meios de produção, orgulho, poder monetário; 2º/6º/10º/14º/18º Desmoralizar –1 a –5; 2º–19º Poder de nobre; 3º Negociante nato; 4º Suborno; 5º Ostentação; 9º Novo rico; 20º Magnata.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Duelista',
+      page: 27,
+      img: C('bucaneiro'),
+      pvPorNivel: 4,
+      pmPorNivel: 3,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Bucaneiro'],
+      description: [
+        '<p><strong>Classe Variante de Bucaneiro.</strong> Funciona como o Bucaneiro básico para pré-requisitos e lista de poderes (não permite multiclasse com Bucaneiro). Um esgrimista austero, orgulhoso e dramático que brilha em salões de baile, ruelas e palácios com sua escola de duelo.</p>',
+        '<p><strong>Atributo Principal:</strong> Destreza ou Carisma</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Bucaneiro básico (16 + Constituição no 1º nível; +4 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Bucaneiro básico (3 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Luta (For) ou Pontaria (Des) e Reflexos (Des), mais 2 entre Acrobacia (Des), Atletismo (For), Atuação (Car), Diplomacia (Car), Fortitude (Con), Iniciativa (Des), Intimidação (Car), Luta (For), Ofício (Int), Percepção (Sab), Pilotagem (Des) e Pontaria (Des).</p>',
+        '<p><strong>Proficiências:</strong> Como Bucaneiro básico (armas marciais).</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Duelo (1º nível).</strong> Gasta 2 PM em um oponente em alcance curto para +2 em ataques e dano contra ele até o fim da cena (+1 por +1 PM nos níveis 6º, 11º e 16º). Termina se atacar outro alvo.</li>',
+        '<li><strong>Insolência (1º nível).</strong> Como o bucaneiro básico.</li>',
+        '<li><strong>Escola de Duelo (2º nível).</strong> Escolha permanente: <em>Ambidestra</em> (duas armas, sendo ao menos uma leve: +2 Defesa e Reflexos), <em>Clássica</em> (arma corpo a corpo em uma mão e nada na outra: +2 dano) ou <em>De Tiro</em> (proficiência em armas de fogo leves e de uma mão; se já tiver, usa habilidades de bucaneiro com elas).</li>',
+        '<li><strong>Poder de Bucaneiro (2º ao 20º nível).</strong> Como o bucaneiro básico.</li>',
+        '<li><strong>Esquiva Sagaz (3º nível).</strong> Como o bucaneiro básico (+1 a +5 nos níveis 3º, 7º, 11º, 15º e 19º).</li>',
+        '<li><strong>Truques de Capa (4º nível).</strong> Usando capa esvoaçante e gastando 2 PM: <em>Capa Inoportuna</em> (livre: fintar –1 passo), <em>Distração Oportuna</em> (reação: +5 Ref ou Von), <em>Efeito Dramático</em> (livre: +5 em perícia de Car), <em>Impulso</em> (livre: +9m deslocamento, +5 Acr/Atl por 1 rodada), <em>Paraquedas</em> (reação: –6d6 dano de queda) ou <em>Rasgar a Capa</em> (reação: dano pela metade, destrói a capa).</li>',
+        '<li><strong>Técnica Avançada (10º nível).</strong> <em>Ambidestra</em> (1/rodada, se errarem ataque, 1 PM para contra-atacar), <em>Clássica</em> (dano +5; 1/rodada, 1 PM em agredir para ataque extra se houver crítico) ou <em>De Tiro</em> (+1 passo dano e +1 categoria alcance com armas de fogo).</li>',
+        '<li><strong>Duelista Lendário (20º nível).</strong> Usando sua escola: 1 PM para rerrolar seu ataque ou 1 PM para forçar atacante a rerrolar (1/ataque).</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-6):</strong> 1º Duelo +2, insolência; 2º Escola de duelo; 2º–20º Poder de bucaneiro; 3º/7º/11º/15º/19º Esquiva sagaz +1 a +5; 4º Truques de capa; 6º/11º/16º Duelo +3/+4/+5; 10º Técnica avançada; 20º Duelista lendário.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Ermitão',
+      page: 29,
+      img: C('druida'),
+      pvPorNivel: 3,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Druida'],
+      description: [
+        '<p><strong>Classe Variante de Druida.</strong> Funciona como o Druida básico para pré-requisitos e lista de poderes (não permite multiclasse com Druida). O mais radical e recluso dos druidas, guardião de um <em>sítio sagrado</em> de 5 km de raio nos ermos.</p>',
+        '<p><strong>Atributo Principal:</strong> Sabedoria</p>',
+        '<p><strong>Pontos de Vida:</strong> 12 + Constituição no 1º nível; +3 PV + Constituição por nível seguinte.</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Druida básico (4 PM por nível; soma Sabedoria no total de PM).</p>',
+        '<p><strong>Perícias:</strong> Sobrevivência (Sab) e Vontade (Sab), mais 2 entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Conhecimento (Int), Cura (Sab), Fortitude (Con), Iniciativa (Des), Intuição (Sab), Luta (For), Misticismo (Int), Ofício (Int), Percepção (Sab) e Religião (Sab).</p>',
+        '<p><strong>Proficiências:</strong> Nenhuma.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Devoto Fiel (1º nível).</strong> Como o druida básico.</li>',
+        '<li><strong>Empatia Selvagem (1º nível).</strong> Como o druida básico, mas também comunica-se com plantas não inteligentes (Int –4 ou –5) e espíritos.</li>',
+        '<li><strong>Magias (1º nível).</strong> Como o druida básico (1º círculo no 1º, 2º no 6º, 3º no 10º, 4º no 14º).</li>',
+        '<li><strong>Poder de Druida (2º ao 20º nível).</strong> Como o druida básico, mas não pode escolher <em>Forma Selvagem</em> nem poderes que a tenham como pré-requisito.</li>',
+        '<li><strong>Sítio Sagrado (3º nível).</strong> Área erma de 5 km de raio (conta como base básica; paga metade para ampliar/construir cômodos). Se destruído, perde todos os PM até criar novo entre aventuras. Concede <em>Terreno Associado</em> (+Sab [mín. +1] em Fur, Per, Mis, Rel, Sob; no 7º e a cada 4 níveis, novo terreno ou +2), <em>Caminhos Sagrados</em> (ignora terreno difícil natural; +10 CD para rastrear) e <em>Aliados da Natureza</em> (7º/15º: criaturas defendem o sítio).</li>',
+        '<li><strong>Vínculo com a Terra (5º nível).</strong> Em terreno associado ao sítio, magias custam –1 PM (–2 PM dentro do sítio sagrado).</li>',
+        '<li><strong>Temperado pelo Clima (11º nível).</strong> RD 5 ao tipo de dano do(s) terreno(s) associado(s): aquático (eletricidade), ártico (frio), colina (impacto), deserto (fogo), floresta (corte), montanha (perfuração), pântano (ácido), planície (luz), subterrâneo (trevas).</li>',
+        '<li><strong>Eixo de Pedras (20º nível).</strong> 1/aventura, carrega magias até (nível + Sab) PM no eixo de pedras; em terreno associado, descarrega 1/rodada como ação livre sem custo.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-7):</strong> 1º Devoto fiel, empatia selvagem, magias (1º); 2º–20º Poder de druida; 3º Sítio sagrado; 5º Vínculo com a terra; 6º/10º/14º Magias (2º/3º/4º); 11º Temperado pelo clima; 20º Eixo de pedras.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Inovador',
+      page: 30,
+      img: C('guerreiro'),
+      pvPorNivel: 5,
+      pmPorNivel: 3,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Guerreiro'],
+      description: [
+        '<p><strong>Classe Variante de Guerreiro.</strong> Funciona como o Guerreiro básico para pré-requisitos e lista de poderes (não permite multiclasse com Guerreiro). Um mestre do inédito que rejeita estilos clichês, apostando em armas superiores, sequências dinâmicas e acrobacias.</p>',
+        '<p><strong>Atributo Principal:</strong> Força ou Destreza</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Guerreiro básico (20 + Constituição no 1º nível; +5 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Guerreiro básico (3 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Luta (For) ou Pontaria (Des) e Acrobacia (Des), mais 2 entre Adestramento (Car), Atletismo (For), Conhecimento (Int), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intimidação (Car), Investigação (Int), Luta (For), Ofício (Int), Pontaria (Des) e Reflexos (Des).</p>',
+        '<p><strong>Proficiências:</strong> Como Guerreiro básico (armas marciais, armaduras pesadas e escudos).</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Do Bom e do Melhor (1º nível).</strong> Começa com uma arma, armadura ou escudo superior de até T$ 500, mas é considerado não proficiente em itens comuns (não superiores nem mágicos).</li>',
+        '<li><strong>Sequência Especial (1º nível).</strong> Gasta 2 PM para iniciar sequência: cada ataque com arma ainda não usada na sequência concede +1 cumulativo em ataque e dano (até +2). A cada 4 níveis (5º, 9º, 13º, 17º), gasta +1 PM para elevar o limite em +2 (até +10). Termina se ficar 1 rodada sem trocar ao menos uma arma.</li>',
+        '<li><strong>Bombardeio Sequencial (2º nível).</strong> Usa <em>Sequência Especial</em> com alquímicos/poções (aplica o bônus acumulado na CD).</li>',
+        '<li><strong>Poder de Guerreiro (2º ao 20º nível).</strong> Como o guerreiro básico.</li>',
+        '<li><strong>Acrobacia Defensiva (3º nível).</strong> Ao sofrer dano, gasta 2 PM para fazer teste de Acrobacia e subtrair o resultado do dano.</li>',
+        '<li><strong>Domínio Excêntrico (4º nível).</strong> Carregar por 1 semana uma arma exótica ou de fogo superior/mágica concede proficiência nela.</li>',
+        '<li><strong>Técnica Revolucionária (7º nível).</strong> Gasta 2 PM até o fim do combate para tratar armas empunhadas como tendo uma habilidade de arma: <em>adaptável</em>, <em>ágil</em>, <em>alongada</em>, <em>dupla</em> ou <em>versátil</em> (para uma manobra). (Listada na Tabela 1-8 como "técnica excêntrica".)</li>',
+        '<li><strong>Estilo Único (20º nível).</strong> Escolhe 2 poderes de guerreiro ou combate e ignora todos os requisitos/restrições relacionados a armas nesses poderes.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-8):</strong> 1º Do bom e do melhor, sequência especial +2; 2º Bombardeio sequencial; 2º–20º Poder de guerreiro; 3º Acrobacia defensiva; 4º Domínio excêntrico; 5º/9º/13º/17º Sequência especial +4/+6/+8/+10; 7º Técnica revolucionária; 20º Estilo único.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Machado de Pedra',
+      page: 32,
+      img: C('barbaro'),
+      pvPorNivel: 6,
+      pmPorNivel: 3,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Bárbaro'],
+      description: [
+        '<p><strong>Classe Variante de Bárbaro.</strong> Funciona como o Bárbaro básico para pré-requisitos e lista de poderes (não permite multiclasse com Bárbaro). O mais primitivo dos bárbaros, oriundo de comunidades isoladas que confiam em pedra, osso, cicatrizes e fúria indomável.</p>',
+        '<p><strong>Atributo Principal:</strong> Força e Constituição</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Bárbaro básico (24 + Constituição no 1º nível; +6 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Bárbaro básico (3 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Fortitude (Con) e Luta (For), mais 2 entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Iniciativa (Des), Intimidação (Car), Ofício (Int), Percepção (Sab), Pontaria (Des), Sobrevivência (Sab) e Vontade (Sab).</p>',
+        '<p><strong>Proficiências:</strong> Escudos.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Fúria (1º nível).</strong> Como o bárbaro básico (+2 no 1º; +3/+4/+5 nos níveis 6º/11º/16º).</li>',
+        '<li><strong>Grunhidos (1º nível).</strong> Conhece apenas o idioma rústico natal; aprende 1 palavra em valkar por nível de machado de pedra.</li>',
+        '<li><strong>Machado de Pedra (1º nível).</strong> Sem proficiência geral em armas simples: sabe usar apenas adaga, azagaia, clava, funda, lança, machadinha e tacape (+1 arma simples ou marcial no 9º nível). Com essas armas, armas naturais ou ataques desarmados, recebe +1 em ataque e dano.</li>',
+        '<li><strong>Tanga de Peles (1º nível).</strong> Sem proficiência em armaduras leves; sem armadura, soma Constituição na Defesa e recebe +1 na Defesa no 3º nível e a cada 4 níveis (até +5 no 19º).</li>',
+        '<li><strong>Fúria Primitiva (2º nível).</strong> Sem armadura e empunhando arma da habilidade <em>Machado de Pedra</em>, custo da Fúria cai em –1 PM. 1/cena, ao entrar em fúria, ganha PV temporários iguais a nível + Con.</li>',
+        '<li><strong>Poder de Bárbaro (2º ao 20º nível).</strong> Como o bárbaro básico.</li>',
+        '<li><strong>Instinto Selvagem (3º nível).</strong> Como o bárbaro básico (+1/+2/+3 nos níveis 3º/9º/15º).</li>',
+        '<li><strong>Resiliência Primal (5º nível).</strong> RD 3, aumentando em +3 a cada 3 níveis (6 no 8º, 9 no 11º, 12 no 14º, 15 no 17º).</li>',
+        '<li><strong>Fúria Rústica (20º nível).</strong> Ao entrar em fúria, gasta 5 PM para receber Cura Acelerada 10 (cumulativa) e +1 ataque desarmado extra em cada ação agredir.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-9):</strong> 1º Fúria +2, grunhidos, machado de pedra, tanga de peles (Con); 2º Fúria primitiva; 2º–20º Poder de bárbaro; 3º/9º/15º Instinto selvagem +1/+2/+3; 3º/7º/11º/15º/19º Tanga de peles (Def +1 a +5); 5º/8º/11º/14º/17º Resiliência primal 3/6/9/12/15; 6º/11º/16º Fúria +3/+4/+5; 20º Fúria rústica.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Magimarcialista',
+      page: 33,
+      img: C('bardo'),
+      pvPorNivel: 4,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Bardo'],
+      description: [
+        '<p><strong>Classe Variante de Bardo.</strong> Funciona como o Bardo básico para pré-requisitos e lista de poderes (não permite multiclasse com Bardo). Bardo combatente e espalhafatoso que funde golpes marciais e magia arcana em um ritmo de cargas arcanas e marciais.</p>',
+        '<p><strong>Atributo Principal:</strong> Carisma e Força/Destreza</p>',
+        '<p><strong>Pontos de Vida:</strong> 16 + Constituição no 1º nível; +4 PV + Constituição por nível seguinte.</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Bardo básico (4 PM por nível; soma Carisma no total de PM).</p>',
+        '<p><strong>Perícias:</strong> Atuação (Car) e Luta (For), mais 6 entre Acrobacia (Des), Atletismo (For), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Jogatina (Car), Misticismo (Int) e Reflexos (Des).</p>',
+        '<p><strong>Proficiências:</strong> Como Bardo básico (armas marciais).</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Cadência Magimarcial (1º nível).</strong> Lançar magia de bardo gera 1 carga arcana; usar a ação agredir gera 1 carga marcial. Máximo de cada tipo igual ao Carisma; duram até o fim da cena.</li>',
+        '<li><strong>Magias (1º nível).</strong> Como o bardo básico (1º círculo no 1º, 2º no 6º, 3º no 10º, 4º no 14º).</li>',
+        '<li><strong>Magificação (1º nível).</strong> Com ao menos 1 carga arcana e 1 marcial, recebe +2 em ataques e dano (+1 a cada 5 níveis: +3 no 6º, +4 no 11º, +5 no 16º) e conta como sob <em>Inspiração</em>.</li>',
+        '<li><strong>Bravado Magimarcial (2º nível).</strong> Ao lançar magia, gasta 1 carga marcial para –1 PM (cumulativo). Ao atacar, gasta 1 carga arcana para +1d6 no dano.</li>',
+        '<li><strong>Poder de Bardo (2º ao 20º nível).</strong> Como o bardo básico.</li>',
+        '<li><strong>Dança Defensiva (3º nível).</strong> Em teste de resistência, gasta 1 carga marcial para +5; ao sofrer dano, gasta 1 carga arcana para RD 10 contra esse dano.</li>',
+        '<li><strong>Arte Sublime (7º nível).</strong> Pode gastar uma carga adicional do tipo exigido em <em>Bravado Magimarcial</em> ou <em>Dança Defensiva</em> para dobrar seu efeito.</li>',
+        '<li><strong>Crescendo Vitorioso (20º nível).</strong> Inicia combates com 1 carga arcana e 1 marcial. Soma cargas marciais à CD das habilidades de bardo e cargas arcanas a ataques e dano.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-10):</strong> 1º Cadência magimarcial, magificação +2, magias (1º); 2º Bravado magimarcial; 2º–20º Poder de bardo; 3º Dança defensiva; 6º/10º/14º Magias (2º/3º/4º); 6º/11º/16º Magificação +3/+4/+5; 7º Arte sublime; 20º Crescendo vitorioso.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Necromante',
+      page: 34,
+      img: C('arcanista'),
+      pvPorNivel: 2,
+      pmPorNivel: 6,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Arcanista'],
+      description: [
+        '<p><strong>Classe Variante de Arcanista.</strong> Funciona como o Arcanista básico para pré-requisitos e lista de poderes (não permite multiclasse com Arcanista). Estudioso das fronteiras entre vida e morte que paga com PV para conectar-se às trevas e comandar cadáveres — podendo culminar no <em>Ritual do Lich</em>.</p>',
+        '<p><strong>Atributo Principal:</strong> Inteligência</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Arcanista básico (8 + Constituição no 1º nível; +2 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Arcanista básico (6 PM por nível; soma Inteligência no total de PM).</p>',
+        '<p><strong>Perícias:</strong> Misticismo (Int) e Vontade (Sab), mais 2 entre Conhecimento (Int), Cura (Sab), Diplomacia (Car), Enganação (Car), Fortitude (Con), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Nobreza (Int), Ofício (Int) e Percepção (Sab).</p>',
+        '<p><strong>Proficiências:</strong> Como Arcanista básico (nenhuma).</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Caminho do Necromante (1º nível).</strong> Aprende magias de necromancia divinas como arcanas, não pode aprender encantamento e ao menos metade das magias deve ser de necromancia. Ativar a conexão com a morte exige gastar PV iguais ao círculo máximo que deseja lançar na cena. Atributo-chave: Inteligência.</li>',
+        '<li><strong>Falar com Mortos (1º nível).</strong> Usa Misticismo para mudar atitude/persuasão de mortos-vivos. No 3º nível, ação padrão e 1 PM para falar com cadáver em alcance curto (como <em>Voz Divina</em>).</li>',
+        '<li><strong>Magias (1º nível).</strong> Como o arcanista básico (1º a 5º círculo nos níveis 1º/5º/9º/13º/17º).</li>',
+        '<li><strong>Animar Cadáver (2º nível).</strong> Ação completa e 3 PM: anima cadáver (Pequeno, Médio ou Grande) em alcance curto como parceiro iniciante sem ocupar limite (máx. 1; sacrificar reduz um dano à metade). No 7º nível, 6 PM cria veterano; no 11º, 9 PM cria mestre.</li>',
+        '<li><strong>Poder de Arcanista (2º ao 20º nível).</strong> Como o arcanista básico. Inclui poder exclusivo <em>Ritual do Lich</em> (pré-req.: Celebrar Ritual, Escrever Pergaminho, Preparar Poção, 17º nível de necromante; filactério T$ 20.000, poção do sono eterno CD 35).</li>',
+        '<li><strong>Necrologia (3º nível).</strong> +2 em Cura, Fortitude e CD de magias de necromancia (+1 a cada 5 níveis: +3 no 8º, +4 no 13º, +5 no 18º).</li>',
+        '<li><strong>Distorção Necrótica (4º nível).</strong> Troca a escola de uma magia conhecida de 1º círculo para necromancia.</li>',
+        '<li><strong>Necropotência (5º nível).</strong> Pode pagar o dobro de PV na conexão com a morte para ganhar 2 PM temporários ao reduzir inimigo vivo a 0 PV com necromancia (máx. nível/cena).</li>',
+        '<li><strong>Domínio Sobre a Morte (20º nível).</strong> Custo em PM de magias de necromancia cai pela metade (após aprimoramentos e reduções). Matar criatura viva com necromancia permite gastar 2 PM para erguê-la como <em>Servo Morto-Vivo</em> (sem componente material nem limite durante a cena).</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-11):</strong> 1º Caminho do necromante, falar com mortos, magias (1º); 2º Animar cadáver; 2º–20º Poder de arcanista; 3º/8º/13º/18º Necrologia +2 a +5; 4º Distorção necrótica; 5º Necropotência; 5º/9º/13º/17º Magias (2º/3º/4º/5º); 20º Domínio sobre a morte.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Santo',
+      page: 37,
+      img: C('paladino'),
+      pvPorNivel: 5,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Paladino'],
+      description: [
+        '<p><strong>Classe Variante de Paladino.</strong> Funciona como o Paladino básico para pré-requisitos e lista de poderes (não permite multiclasse com Paladino). O mais altruísta dos paladinos, um veículo quase absoluto da vontade divina em Arton.</p>',
+        '<p><strong>Atributo Principal:</strong> Carisma e Força</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Paladino básico (20 + Constituição no 1º nível; +5 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> 4 PM por nível (soma Carisma no total de PM via Abençoado).</p>',
+        '<p><strong>Perícias:</strong> Religião (Sab) e Vontade (Sab), mais 2 entre Adestramento (Car), Atletismo (For), Conhecimento (Int), Cura (Sab), Diplomacia (Car), Fortitude (Con), Guerra (Int), Iniciativa (Des), Intuição (Sab), Luta (For), Ofício (Int) e Percepção (Sab).</p>',
+        '<p><strong>Proficiências:</strong> Como Paladino básico (armas marciais, armaduras pesadas e escudos).</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Abençoado (1º nível).</strong> Como o paladino básico, mas não pode escolher ser um santo do bem (deve ter divindade).</li>',
+        '<li><strong>Código do Herói (1º nível).</strong> Como o paladino básico.</li>',
+        '<li><strong>Ladainha de Combate (1º nível).</strong> Ação padrão e 2 PM (sustentada): aura de 9m dando +1 em ataque, dano e Defesa para você e aliados (+1 por +2 PM nos níveis 5º, 9º, 13º, 17º). Conta como <em>Aura Sagrada</em>. No 5º nível, +1d8 de dano de luz contra devotos de energia negativa e criaturas malignas; no 9º, armas na aura ganham encanto <em>veloz</em>.</li>',
+        '<li><strong>Poder de Paladino (2º ao 20º nível).</strong> Como o paladino básico.</li>',
+        '<li><strong>Santo Curandeiro (2º nível).</strong> Ação de movimento e até Car PM: o aliado em alcance médio com maior redução de PV cura 2d8 PV de luz por PM gasto. No 6º nível, também remove uma condição (abalado, apavorado, atordoado, cego, doente, exausto, fatigado ou surdo).</li>',
+        '<li><strong>Vaso do Espírito (3º nível).</strong> Ao fazer teste de resistência, gasta 1 PM para somar seu Carisma. (Listada na Tabela 1-12 como "vaso sagrado".)</li>',
+        '<li><strong>Mártir (6º nível).</strong> Quando aliado em alcance médio faz teste de resistência, gasta 1 PM para dar +Car no teste. No 12º nível (1/cena), se ele ainda falhar, você pode sofrer o efeito no lugar (mesmo se imune).</li>',
+        '<li><strong>Pira Santa (8º nível).</strong> Sob <em>Ladainha de Combate</em>, ação de movimento e até Car PM: o inimigo de maior ND em alcance médio sofre 2d8 de dano de luz/PM e fica ofuscado por 1 rodada (Fort CD Car reduz à metade).</li>',
+        '<li><strong>Vingador Santificado (20º nível).</strong> Pode gastar +5 PM em <em>Ladainha de Combate</em> para dobrar bônus numéricos e conceder imunidade a críticos e RD igual a 5 + Car na aura.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-12):</strong> 1º Abençoado, código do herói, ladainha de combate +1; 2º Santo curandeiro; 2º–20º Poder de paladino; 3º Vaso do espírito; 5º/9º/13º/17º Ladainha +2 (sacra)/+3 (veloz)/+4/+5; 6º Mártir; 8º Pira santa; 20º Vingador santificado.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Seteiro',
+      page: 38,
+      img: C('cacador'),
+      pvPorNivel: 4,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Caçador'],
+      description: [
+        '<p><strong>Classe Variante de Caçador.</strong> Funciona como o Caçador básico para pré-requisitos e lista de poderes (não permite multiclasse com Caçador). Franco-atirador e mestre absoluto de arcos e bestas, mais ligado a exércitos e companhias mercenárias do que aos ermos.</p>',
+        '<p><strong>Atributo Principal:</strong> Destreza</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Caçador básico (16 + Constituição no 1º nível; +4 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Caçador básico (4 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Pontaria (Des) e Sobrevivência (Sab), mais 6 entre Adestramento (Car), Atletismo (For), Cavalgar (Des), Cura (Sab), Fortitude (Con), Furtividade (Des), Iniciativa (Des), Investigação (Int), Luta (For), Ofício (Int), Percepção (Sab) e Reflexos (Des).</p>',
+        '<p><strong>Proficiências:</strong> Armas marciais.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Caminho do Atirador (1º nível).</strong> Habilidades de seteiro relacionadas a ataques e armas funcionam apenas com arcos e bestas.</li>',
+        '<li><strong>Marca da Presa (1º nível).</strong> Como o caçador básico (+1d4 no 1º, +1d8 no 5º, +1d12 no 9º, +2d8 no 13º, +2d10 no 17º).</li>',
+        '<li><strong>Tiro de Supressão (1º nível).</strong> Causar dano com arco ou besta em alvo sob <em>Marca da Presa</em> impõe –1 cumulativo em rolagens de dano do alvo até o fim da cena (máx. PM gastos na marca).</li>',
+        '<li><strong>Poder de Caçador (2º ao 20º nível).</strong> Como o caçador básico.</li>',
+        '<li><strong>Evasão (3º nível) &amp; Evasão Aprimorada (13º nível).</strong> Zero dano se passar em Reflexos para metade (metade se falhar no 13º; exige liberdade de movimentos).</li>',
+        '<li><strong>Disparo Constritor (5º nível).</strong> Ao usar a ação mirar, paga 2 PM para executar desarmar, empurrar ou quebrar com um ataque à distância no mesmo turno.</li>',
+        '<li><strong>Rajada de Flechas (10º nível).</strong> Ação completa e 2 PM: escolhe um ponto no alcance e compara um único ataque contra inimigos num raio de 3m; rola dano com +2 cumulativo por acerto gastando só 1 munição.</li>',
+        '<li><strong>Sentinela (15º nível).</strong> 1/rodada, quando alvo da marca acerta um aliado, gasta 1 PM para atacá-lo.</li>',
+        '<li><strong>Mestre do Disparo (20º nível).</strong> Usa <em>Marca da Presa</em> como ação livre; 1/rodada, faz um ataque extra com arco/besta contra o alvo marcado.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-13):</strong> 1º Caminho do atirador, marca da presa +1d4, tiro de supressão; 2º–20º Poder de caçador; 3º Evasão; 5º Disparo constritor; 5º/9º/13º/17º Marca da presa +1d8/+1d12/+2d8/+2d10; 10º Rajada de flechas; 13º Evasão aprimorada; 15º Sentinela; 20º Mestre do disparo.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Usurpador',
+      page: 40,
+      img: C('clerigo'),
+      pvPorNivel: 4,
+      pmPorNivel: 5,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Clérigo'],
+      description: [
+        '<p><strong>Classe Variante de Clérigo.</strong> Funciona como o Clérigo básico para pré-requisitos e lista de poderes (não permite multiclasse com Clérigo). Herege que rouba milagres e poderes concedidos dos deuses por meio de pura enganação, sem nunca se curvar a uma divindade.</p>',
+        '<p><strong>Atributo Principal:</strong> Carisma</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Clérigo básico (16 + Constituição no 1º nível; +4 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Clérigo básico (5 PM por nível; soma Carisma em vez de Sabedoria no total de PM).</p>',
+        '<p><strong>Perícias:</strong> Enganação (Car) e Vontade (Sab), mais 2 entre Atuação (Car), Conhecimento (Int), Cura (Sab), Diplomacia (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Misticismo (Int), Nobreza (Int), Ofício (Int), Percepção (Sab), Reflexos (Des) e Religião (Sab).</p>',
+        '<p><strong>Proficiências:</strong> Nenhuma.</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Inimigo dos Deuses (1º nível).</strong> Você não pode ter nenhuma devoção.</li>',
+        '<li><strong>Magias (1º nível).</strong> Acessa círculos divinos nos níveis 1º/5º/9º/13º/17º, mas não aprende magias automaticamente. Atributo-chave: Carisma (soma Car aos PM).</li>',
+        '<li><strong>Usurpar (1º nível).</strong> Pode lançar qualquer magia divina de círculo acessível passando em Enganação (CD 15 + custo em PM; sem escolher 10; sofre penalidade de armadura e –5 perto de símbolo sagrado visível). Falha perde magia e gasta PM.</li>',
+        '<li><strong>Canalização Falsa (2º nível).</strong> Pode canalizar tanto energia positiva quanto negativa.</li>',
+        '<li><strong>Poder de Clérigo (2º ao 20º nível).</strong> Como o clérigo básico, exceto <em>Conhecimento Mágico</em>. Substitui Sabedoria por Carisma nos poderes de clérigo e concedidos.</li>',
+        '<li><strong>Discrição Divina (3º nível).</strong> +1 em Furtividade e testes de resistência (+2 no 9º, +3 no 15º).</li>',
+        '<li><strong>Poder Capturado (4º nível).</strong> Por nível, escolhe 1 deus maior e 1 poder concedido (sem exclusivos de classe). Com 1 hora e teste de Enganação (CD 20, +5 por uso adicional no dia), conta como devoto e usa o poder até o fim do dia sem Obrigações &amp; Restrições (falha perde 3 PM).</li>',
+        '<li><strong>Roubo Divino (20º nível).</strong> Em <em>Usurpar</em>, cada 10 pontos no teste de Enganação reduz o custo em –1 PM (cumulativo) e aumenta a CD em +1.</li>',
+        '</ul>',
+        '<p><strong>Progressão (Tabela 1-14):</strong> 1º Inimigo dos deuses, magias (1º), usurpar; 2º Canalização falsa; 2º–20º Poder de clérigo; 3º/9º/15º Discrição divina +1/+2/+3; 4º Poder capturado; 5º/9º/13º/17º Magias (2º/3º/4º/5º); 20º Roubo divino.</p>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Vassalo',
+      page: 41,
+      img: C('cavaleiro'),
+      pvPorNivel: 5,
+      pmPorNivel: 3,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Cavaleiro'],
+      description: [
+        '<p><strong>Classe Variante de Cavaleiro.</strong> Funciona como o Cavaleiro básico para pré-requisitos e lista de poderes (não permite multiclasse com Cavaleiro). Uma classe de progressão narrativa fixa: começa como jovem pajem a serviço de um suserano e ascende na aristocracia até tornar-se imperador.</p>',
+        '<p><strong>Atributo Principal:</strong> Força e Carisma</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Cavaleiro básico (20 + Constituição no 1º nível; +5 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Cavaleiro básico (3 PM por nível).</p>',
+        '<p><strong>Perícias:</strong> Como Cavaleiro básico (treinamentos repetidos concedidos pela classe viram +2 na perícia).</p>',
+        '<p><strong>Proficiências:</strong> Armas marciais e escudos (armaduras pesadas no 3º nível).</p>',
+        '<h3>Habilidades e Ascensão de Classe</h3>',
+        '<ul>',
+        '<li><strong>1º — Baluarte +2, Código de Honra, Jovem Pajem &amp; Suserano.</strong> Treinado em Adestramento ou Ofício (armeiro). Serve a um nobre: +5 em Diplomacia/Intimidação com vassalos de nível inferior e alojamento/alimentação grátis nas terras dele; abandonar o suserano faz perder todos os PM.</li>',
+        '<li><strong>2º — Valete.</strong> Treinado em Diplomacia ou Nobreza + 1 poder de cavaleiro.</li>',
+        '<li><strong>3º — Escudeiro Aprendiz.</strong> Treinado em Cavalgar + proficiência com armaduras pesadas (ou +2 Def com armadura pesada se já tiver).</li>',
+        '<li><strong>4º — Guarda do Castelo.</strong> Treinado em Intuição + 1 poder de cavaleiro.</li>',
+        '<li><strong>5º — Baluarte +4 &amp; Vigilante das Estradas.</strong> Recebe <em>Montaria</em> + treinado em Percepção.</li>',
+        '<li><strong>6º — Cavaleiro do Reino.</strong> Título de sir/dame; recebe arma, armadura ou escudo superior com 2 melhorias + 1 poder de cavaleiro.</li>',
+        '<li><strong>7º — Sargento do Reino.</strong> 1 poder de cavaleiro ou de guerreiro.</li>',
+        '<li><strong>8º — Capitão do Reino.</strong> Poder <em>Escudeiro</em> e habilidade <em>Golpe Divino</em> (magia simulada).</li>',
+        '<li><strong>9º — Baluarte +6 &amp; Lorde.</strong> Poder <em>Autoridade Feudal</em> (ou parceiro veterano) e escolha entre <em>Caminho do Soldado</em> (+1 poder de guerreiro) ou <em>Caminho do Governante</em> (+1 poder de nobre).</li>',
+        '<li><strong>10º — Barão.</strong> Poder <em>Título</em> e domínio de nível 1 (ou +1 construção).</li>',
+        '<li><strong>11º — Visconde.</strong> Soldado: +1 PV/nível | Governante: +1 Int.</li>',
+        '<li><strong>12º — Conde.</strong> Orçamento de T$ 30.000 em itens mágicos por aventura (emprestados) + 1 poder de cavaleiro ou geral.</li>',
+        '<li><strong>13º — Baluarte +8 &amp; Marquês.</strong> Soldado: RD 5 e +2 Def | Governante: soma Car em resistências.</li>',
+        '<li><strong>14º — Duque.</strong> <em>Autoridade Feudal</em> sobe um passo + 1 poder de cavaleiro.</li>',
+        '<li><strong>15º — Arquiduque.</strong> 1/rodada, gasta 5 PM para reduzir a 0 dano de criatura inteligente.</li>',
+        '<li><strong>16º — Conselheiro Real.</strong> 1 poder de cavaleiro + 1 magia divina até 4º círculo (Car).</li>',
+        '<li><strong>17º — Baluarte +10 &amp; Rei Mercenário.</strong> +3 pontos de atributo em For/Des/Con (Soldado) ou Int/Sab/Car (Governante).</li>',
+        '<li><strong>18º — Rei.</strong> +1 Car + 1 poder de cavaleiro.</li>',
+        '<li><strong>19º — Alto Rei.</strong> Orçamento de itens mágicos sobe para T$ 100.000 e limite de parceiros +2.</li>',
+        '<li><strong>20º — Imperador.</strong> +1 em dois atributos diferentes + 1 magia divina até 5º círculo (Car).</li>',
+        '</ul>'
+      ].join('')
+    }),
+
+    makeClassEntry({
+      name: 'Ventanista',
+      page: 44,
+      img: C('ladino'),
+      pvPorNivel: 3,
+      pmPorNivel: 4,
+      niveis: 20,
+      inicial: true,
+      tags: ['Heróis de Arton', 'JdA', 'Classe Variante', 'Base: Ladino'],
+      description: [
+        '<p><strong>Classe Variante de Ladino.</strong> Funciona como o Ladino básico para pré-requisitos e lista de poderes (não permite multiclasse com Ladino). Ladrão de casaca sutil, galante e teatral, que invade pela janela sem violência e engana até a realidade com <em>magias simuladas</em>.</p>',
+        '<p><strong>Atributo Principal:</strong> Carisma e Inteligência/Destreza</p>',
+        '<p><strong>Pontos de Vida:</strong> Como Ladino básico (12 + Constituição no 1º nível; +3 PV + Constituição por nível seguinte).</p>',
+        '<p><strong>Pontos de Mana:</strong> Como Ladino básico (4 PM por nível; soma Carisma no total de PM via Charme).</p>',
+        '<p><strong>Perícias:</strong> Ladinagem (Des) e Reflexos (Des), mais 8 entre Acrobacia (Des), Atletismo (For), Atuação (Car), Cavalgar (Des), Conhecimento (Int), Diplomacia (Car), Enganação (Car), Furtividade (Des), Iniciativa (Des), Intimidação (Car), Intuição (Sab), Investigação (Int), Jogatina (Car), Nobreza (Int), Ofício (Int), Percepção (Sab) e Pilotagem (Des).</p>',
+        '<p><strong>Proficiências:</strong> Como Ladino básico (nenhuma).</p>',
+        '<h3>Habilidades de Classe</h3>',
+        '<ul>',
+        '<li><strong>Charme (1º nível).</strong> Soma Carisma aos PM totais. Em testes de perícia (exceto ataque), gasta até Car PM para +2 por PM gasto.</li>',
+        '<li><strong>Truques do Ofício (1º nível).</strong> Lança magias arcanas de encantamento e ilusão como <em>magias simuladas</em> (não mágicas, sem teste em armadura leve; atributo-chave Inteligência; 1º círculo no 1º, 2º no 6º, 3º no 10º, 4º no 14º). Começa com 2 magias e aprende 1 a cada nível par.</li>',
+        '<li><strong>Evasão (2º), Esquiva Sobrenatural (4º), Olhos nas Costas (8º) &amp; Evasão Aprimorada (10º).</strong> Como o ladino básico.</li>',
+        '<li><strong>Poder de Ladino (2º ao 20º nível).</strong> Como o ladino básico.</li>',
+        '<li><strong>Disfarce Elaborado (3º nível).</strong> Ao disfarçar-se com Enganação, assume penalidade de –3 PM para usar 1 poder (exceto Tormenta) cujos pré-requisitos cumpra. Sobe para 2 poderes (–6 PM) no 9º nível e 3 poderes (–9 PM) no 15º.</li>',
+        '<li><strong>Virar a Casaca (7º nível).</strong> Gasta 1 PM para remover disfarce e fazer teste de esconder-se usando Enganação, mesmo sem camuflagem ou cobertura.</li>',
+        '<li><strong>Provocação Ousada (11º nível).</strong> No 1º turno da cena, ação completa para alertar/provocar inimigos (+2 Percepção, Sobrevivência e Vontade contra você), recuperando 2 PM por turno (máx. nível/cena, havendo risco real).</li>',
+        '<li><strong>O Grande Golpe (20º nível).</strong> No início da aventura, escolhe um número de magias (arcanas ou divinas) igual à sua Inteligência, associadas a cenas (ação, exploração ou interpretação); pode lançá-las sem gastar PM (limite 20 PM, Int, magia simulada).</li>',
+        '</ul>',
+        '<p><strong>Nota sobre Magias Simuladas (p. 44):</strong> Habilidades não mágicas que reproduzem magias; não se beneficiam de esotéricos/catalisadores, não exigem testes de concentração, mas não se acumulam com outras magias.</p>',
+        '<p><strong>Progressão (Tabela 1-16):</strong> 1º Charme, truques do ofício; 2º Evasão; 2º–20º Poder de ladino; 3º/9º/15º Disfarce elaborado (1/2/3 poderes); 4º Esquiva sobrenatural; 7º Virar a casaca; 8º Olhos nas costas; 10º Evasão aprimorada; 11º Provocação ousada; 20º O grande golpe.</p>'
+      ].join('')
+    })
+  ];
+}
+
+module.exports = () => [...buildRacas(), ...buildClasses()];

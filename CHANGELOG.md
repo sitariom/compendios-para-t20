@@ -1,5 +1,25 @@
 # Changelog
 
+## v3.3.0 - 2026-12-27
+
+- **Adaptação integral de *Tormenta 20 — Heróis de Arton (JdA)* (`PUB-HEROIS-DE-ARTON`), auditoria completa das 332 páginas e evolução SDD / Gates D12–D14**:
+  - **`PUB-HEROIS-DE-ARTON` (`packs/publicacoes/herois-de-arton/pub-herois-art-*`, 13 packs, `module.json`: `85 → 98` packs)**:
+    - **17 atores/bases** (`pub-herois-art-ameacas`): 5 NPCs *O Melhor Amigo* (`ND 1/2`, biografia dupla voz com `Grunk Ferroforja, Goblin Escriba`, tokens 2MTT PNG) e 12 modelos `Actor:bases` (6 portes `Mínima`–`Suprema` + 6 tipos reais: `Centro de Poder`, `Empreendimento`, `Esconderijo`, `Fortificação`, `Móvel`, `Residência`).
+    - **5 novas raças** (`pub-herois-art-racas`, atributos + `atributosDinamicos` + `system.grants` vinculando **39 poderes raciais** via `@UUID`) e **15 classes** (`pub-herois-art-classes`: *Treinador* + 14 classes variantes).
+    - **1.704 itens únicos** com **480+ `ActiveEffects`** (`BaseEffect`, chaves oficiais `tormenta20` `1.5.015`):
+      - `pub-herois-art-poderes`: 30 `Origem: <Nome>` + 30 poderes exclusivos (`Geral / Origem`), 115 poderes/habilidades raciais (76/76 Tabela 1-22 + *Ginete de Javali*, **22 Tabus de Duendes**, *Valentia Inata*), 295 poderes das 14 classes básicas (+7 *Golpe Pessoal*), 156 poderes de *Treinador* (22 Truques) e variantes, 78 poderes gerais/grupo, 36 *Distinções* + 191 poderes, 54 *Complicações*, 19 *Complicações de Idade*, 2 poderes de *Culinária Avançada* (*Ás da Cozinha*, *Bom de Garfo*), 7 *Objetivos Heroicos*, 9 *Papéis no Grupo*, 80 *Construções* e 7 *Unidades Militares*.
+      - `pub-herois-art-armas`, `pub-herois-art-equipamentos`, `pub-herois-art-consumiveis`, `pub-herois-art-tesouros`: equipamentos/armas/armaduras/melhorias/capangas/veículos, **76 Novos Encantos Mágicos**, Culinária Avançada (20 ingredientes + 27 pratos), itens mágicos (Tabelas 3-9 a 3-12), itens inteligentes, 32 itens amaldiçoados e 8 artefatos.
+      - `pub-herois-art-bases`: **41/41 Cômodos** (`Item:comodo`, Tabela 3-7) e **25/25 Mobílias** (`Item:mobilia`, Tabela 3-8) com efeitos `transfer: false`.
+      - `pub-herois-art-magias`: **22 magias** (18 Arcanas, 4 Universais) organizadas por Círculo → Escola, **58 aprimoramentos `onuse`**, `rolls[]` em *Ossos de Adamante* e zero `CD <n>`.
+    - **`pub-herois-art-diarios`**: **5 diários / 27 páginas** (`t20-hub-nav`, rodapés `← →`, grades `t20-index-grid`, Tabela 3-6 corrigida, Tabelas 4-2/4-9/4-12, *Exploração de Masmorras*, *Combate Avançado*, *Idades Variadas*, *Tempero Especial*, sidebars do Cap. 1 e zero dumps brutos).
+    - **`pub-herois-art-tabelas`**: **44 tabelas roláveis** (incl. *Templo do Conflito Eterno*, zero lacunas/sobreposições).
+    - **`pub-herois-art-macros`**: **7 macros** Foundry v13-safe (`async try/catch`).
+  - **OpenSpec / SDD & Gates D12–D14 (`openspec/`, `scripts/lib/v3-pack-writer.js`, `scripts/validate-spec-conformance.js`, `scripts/test-v3-gates.js`)**:
+    - Regras **21–24** em `openspec/config.yaml`, specs atualizadas (`publicacoes-t20-valido`, `items-specification`, `audit-validation-remediation-loop`) e change `2026-12-27-v3-3-0-herois-de-arton-and-gates-d12-d14`.
+    - Travas fail-fast em `v3-pack-writer.js` (colisão de nome entre tipos, magia com dano em prosa sem `rolls[]`, reticências ASCII `...` finais).
+    - Novos **Gates D12–D14**: `checkV3PackPrefixSync`, `checkV3BaseItems` e `checkV3RollTableIntegrity`.
+    - Validações: `openspec validate --specs` (**14/14**), `npm run test:v3` (**33/33**), `npm run audit` (**0 erros**, 98 packs), `npm run validate:conformance` (**45.791 checagens / 0 erros**, Gate D5 **4.593/4.593 `@UUID`**, Gate D12 **33/33** packs), `catalogo-init.js` (**8.948** artefatos).
+
 ## v3.2.1 - 2026-12-27
 
 - **Evolução estrutural de `PUB-LIVRO-BASICO` (pastas de atores por ND, separação de origens, raças com `grants`, 2 novos diários completos e revisão geral dos 4 diários), chaves oficiais `tormenta20` `1.5.015`, `screen-audit.js` e Gates D9–D11**:

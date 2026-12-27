@@ -1,0 +1,211 @@
+{
+  "moduleVersion": "3.2.1",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "folders": {
+    "ameacas": {
+      "total": 36,
+      "top": [
+        "Atores",
+        "Perigos",
+        "Perigos Complexos"
+      ]
+    },
+    "poderes": {
+      "total": 47
+    },
+    "magias": {
+      "total": 45
+    }
+  },
+  "racesCheck": {
+    "total": 17,
+    "totalGrants": 55,
+    "brokenGrants": [],
+    "sampleAnao": {
+      "atr": {
+        "for": 0,
+        "des": -1,
+        "con": 2,
+        "int": 0,
+        "sab": 1,
+        "car": 0
+      },
+      "grants": 4
+    }
+  },
+  "originsCheck": {
+    "descCount": 35,
+    "powerCount": 35
+  },
+  "journalsCheck": {
+    "count": 4,
+    "pages": 29,
+    "pagesWithNav": 29,
+    "rawDumps": 0,
+    "watermarks": 0,
+    "uuidsChecked": 1812,
+    "brokenUuids": []
+  },
+  "diagEffects": [
+    {
+      "label": "Esquiva",
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "ades": 0,
+        "adesOutros": 0
+      },
+      "after": {
+        "def": 12,
+        "fort": 0,
+        "refl": 2,
+        "vont": 0,
+        "vontCondi": 0,
+        "vontSabMod": [],
+        "ades": 0,
+        "adesOutros": 0,
+        "appliedCount": 1,
+        "appliedNames": [
+          "Esquiva (+2 Def / +2 Ref)"
+        ]
+      }
+    },
+    {
+      "label": "Condição: Abalado",
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "ades": 0,
+        "adesOutros": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": -2,
+        "refl": -2,
+        "vont": -2,
+        "vontCondi": 0,
+        "vontSabMod": [],
+        "ades": -2,
+        "adesOutros": 0,
+        "appliedCount": 1,
+        "appliedNames": [
+          "Condição: Abalado"
+        ]
+      }
+    },
+    {
+      "label": "Doença: Febre do Riso Estágio 1 Frustrada",
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "ades": 0,
+        "adesOutros": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "vontSabMod": [
+          "-2"
+        ],
+        "ades": 0,
+        "adesOutros": 0,
+        "appliedCount": 1,
+        "appliedNames": [
+          "Doença: Febre do Riso — Estágio 1: Frustrada"
+        ]
+      }
+    },
+    {
+      "label": "Doença: Febre Mental Estágio 2 Esmorecida",
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "ades": 0,
+        "adesOutros": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "vontSabMod": [
+          "-5"
+        ],
+        "ades": 0,
+        "adesOutros": 0,
+        "appliedCount": 1,
+        "appliedNames": [
+          "Doença: Febre Mental — Estágio 2: Esmorecida"
+        ]
+      }
+    },
+    {
+      "label": "Origem: Amigo Especial",
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "ades": 0,
+        "adesOutros": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "vontSabMod": [],
+        "ades": 5,
+        "adesOutros": 5,
+        "appliedCount": 1,
+        "appliedNames": [
+          "Amigo Especial (+5 Adestramento)"
+        ]
+      }
+    },
+    {
+      "label": "Equipamento: Couraça",
+      "before": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "ades": 0,
+        "adesOutros": 0
+      },
+      "after": {
+        "def": 10,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "vontCondi": 0,
+        "vontSabMod": [],
+        "ades": 0,
+        "adesOutros": 0,
+        "appliedCount": 0,
+        "appliedNames": []
+      }
+    }
+  ],
+  "rolls": []
+}
