@@ -102,6 +102,28 @@ context: |
       todas as entradas do TOC, todas as `Tabela X-Y`, quadros laterais,
       Encantos, Complicações (incluindo de Idade), Poderes Opcionais e custos
       numéricos replicados em diários.
+  25. Tipos de Base & Domínios (`Actor:bases` + `Item:comodo`): Tipos de Base
+      vivem como `Item:comodo` (`preco: 0`, pasta `['Bases', 'Tipos de Base']`,
+      tag `Não Ocupa Limite`, `transfer: false`). Domínios sem tipo nativo usam
+      `Actor:bases` (`['Domínios', 'Modelos']`, Nível 0–7 + `Domínio Místico`)
+      e `Item:comodo` para Construções, Unidades Militares, Terrenos, Cortes e
+      Popularidades (Gate D16).
+  26. Separação `Distinção:` × `Marca da Distinção:`: `Distinção: <Nome>` guarda
+      apenas lore, quadros/regras e Admissão (`0` efeitos, sem heading de marca
+      embutido, link `@UUID` `data-linked-marca="true"`). A marca é sempre um
+      poder independente `Marca da Distinção: <Nome>` (`subtipo: "distincao"`,
+      pasta `['Geral', 'Distinção', 'Marcas']`, detentor dos `ActiveEffects` —
+      Gate D15).
+  27. Idades Variadas & Diversidade de Ícones v3: regras de faixas etárias geram
+      poderes gerais (`tipo: "geral"`, `subtipo: "geral"`) para cada `Faixa
+      Etária:` e para cada traço individual (`Idade:`). Proibido usar
+      `icons/svg/*` em itens v3; complicações de classe usam ícones oficiais de
+      classe (Gate D17).
+  28. Atributos `.bonus` & Preservação de `opts.effects`: proibido usar
+      `system.atributos.(for|des|con|int|sab|car).value` em `ActiveEffects`
+      não-legado (usar `.bonus` — Gate D9 e trava fail-fast em
+      `v3-pack-writer.js`). Helpers (`magicWeapon`, `magicArmor`) DEVEM mesclar
+      `opts.effects`/`opts.extraEffects` sem sobrescrever com `[]`.
 
 rules:
   proposal:

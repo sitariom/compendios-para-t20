@@ -470,3 +470,27 @@ The module SHALL extract and persist all verifiable remaining Tormenta20 structu
 - **GIVEN** all newly populated packs registered in `module.json`
 - **WHEN** `npm run avrl`, `npm run validate:all`, unit tests, and `openspec validate complete-all-remaining-extractions` run
 - **THEN** zero errors occur across schema, icon, spell/power classification, biography, and statblock fidelity gates.
+
+### Requirement: Base Types and Domain Elements as Non-Slot Rooms
+Base types and Domain characteristics/units/constructions SHALL be authored as `Item:comodo` with `transfer: false` ActiveEffects (Gate D16). Base types MUST carry `preco: 0` and tag `Não Ocupa Limite`.
+
+#### Scenario: Validating a Base Type room item
+- **GIVEN** an `Item:comodo` tagged `Tipo de Base`
+- **WHEN** Gate D16 runs
+- **THEN** `preco === 0`, tag `Não Ocupa Limite` is present, and at least one `ActiveEffect` exists with `transfer: false`
+
+### Requirement: Distinction Summary and Independent Brand Separation
+Every `Distinção: <Nome>` summary power MUST hold zero `ActiveEffects`, omit embedded brand headings, and link via `@UUID` (`data-linked-marca="true"`) to an independent `Marca da Distinção: <Nome>` power (`subtipo: "distincao"`, Gate D15).
+
+#### Scenario: Validating a separated Distinction and Brand
+- **GIVEN** a `Distinção:` power and its sibling `Marca da Distinção:` power
+- **WHEN** Gate D15 runs
+- **THEN** the summary has 0 effects and a valid link while the brand uses `tipo: "geral"` and `subtipo: "distincao"`
+
+### Requirement: Varied Ages Powers and No Generic SVG Item Icons
+Optional age brackets (`Faixa Etária:`) and individual traits (`Idade:`) SHALL be authored as `tipo: "geral"`, `subtipo: "geral"` powers. Standalone v3 items MUST NOT use `icons/svg/*` placeholders (Gate D17), and `ActiveEffects` MUST use `system.atributos.<atr>.bonus` rather than `.value`.
+
+#### Scenario: Rejecting generic SVG icon or raw attribute value key
+- **GIVEN** a v3 item using `icons/svg/sword.svg` or an effect modifying `system.atributos.for.value`
+- **WHEN** `validateSpec` or Gate D9/D17 runs
+- **THEN** validation fails with a clear remediation message

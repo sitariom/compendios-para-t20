@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.3.2 - 2026-12-27
+
+- **Evolução SDD / OpenSpec, travas fail-fast em `v3-pack-writer.js`, Gates D15–D17 e correção de 7 ícones SVG em `PUB-LIVRO-BASICO`**:
+  - **OpenSpec / SDD (`openspec/`):** adicionadas **Regras 25–28** em `openspec/config.yaml`, atualizadas `publicacoes-t20-valido`, `items-specification` e `audit-validation-remediation-loop`, e registrada a change `2026-12-27-v3-3-1-gates-d15-d17-and-sdd-sync`.
+  - **Pipeline (`scripts/lib/v3-pack-writer.js`):** travas fail-fast para `system.atributos.<atr>.value` em `ActiveEffects`, ícones `icons/svg/*` em itens v3 standalone e resumos `Distinção:` com efeitos ou sem `data-linked-marca`.
+  - **Conformidade (`scripts/validate-spec-conformance.js`):** adicionados **Gate D15** (`checkV3DistinctionSeparation`), **Gate D16** (`checkV3BaseAndDomainCoverage`) e **Gate D17** (`checkV3AgesAndIcons`).
+  - **Testes (`scripts/test-v3-gates.js`):** adicionados 3 testes unitários cobrindo Gates D15–D17 e travas de `v3-pack-writer.js` (`test:v3`: **36/36**).
+  - **Correção Gate D17 em `PUB-LIVRO-BASICO` (`scripts/livro-basico/{items-equipamento,items-magicos}.js`, `pub-livro-base-*`):** substituídos os 7 ícones `icons/svg/*` detectados (`Pergaminho Mágico`, `Magia de 1º/2º/3º círculo`, `Estadia comum/confortável/luxuosa`) por `.webp` verificados do sistema.
+  - **Re-auditoria PDF × Packs (`PUB-HEROIS-DE-ARTON`):** 332 páginas / 56 `Tabela X-Y` verificadas com 100% de paridade (`openspec validate --specs` **14/14**, `validate-spec-conformance` **0 erros** em `PUB-VOZ-DAS-MARES`, `PUB-HEROIS-DE-ARTON` e `PUB-LIVRO-BASICO`).
+
 ## v3.3.1 - 2026-12-27
 
 - **Evolução estrutural de `PUB-HEROIS-DE-ARTON` (Bases, Domínios, Distinções, Idades Variadas, ActiveEffects & ícones), migração `.value → .bonus` em `PUB-LIVRO-BASICO` e endurecimento do Gate D9**:

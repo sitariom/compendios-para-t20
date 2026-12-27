@@ -532,3 +532,87 @@ test('Integridade estrutural de PUB-HEROIS-DE-ARTON (13 packs, bases, encantos, 
   assert.equal(pages.length, 27);
   assert.ok(pages.every((pg) => /t20-hub-nav|t20-journal-nav/.test(pg.text?.content || '')));
 });
+
+test('Gate D15 valida separação entre Distinção e Marca da Distinção', () => {
+  const { checkV3DistinctionSeparation } = require('./validate-spec-conformance');
+  const dOk = detId('T:dist:ok');
+  const mOk = detId('T:marca:ok');
+  const okDocs = [
+    { key: `!items!${dOk}`, doc: { _id: dOk, name: 'Distinção: Teste', type: 'poder', system: { description: { value: '<p data-linked-marca="true">Link</p>' } } } },
+    { key: `!items!${mOk}`, doc: { _id: mOk, name: 'Marca da Distinção: Marca Teste', type: 'poder', system: { tipo: 'geral', subtipo: 'distincao' } } }
+  ];
+  assert.equal(checkV3DistinctionSeparation('TEST', 'dist-ok', okDocs).bad, 0);
+
+  const dBad = detId('T:dist:bad');
+  const eBad = detId('T:dist:bad:eff');
+  const mBad = detId('T:marca:bad');
+  const badDocs = [
+    { key: `!items!${dBad}`, doc: { _id: dBad, name: 'Distinção: Ruim', type: 'poder', system: { description: { value: '<h3>Marca da Distinção</h3>' } } } },
+    { key: `!items.effects!${dBad}.${eBad}`, doc: { _id: eBad } },
+    { key: `!items!${mBad}`, doc: { _id: mBad, name: 'Marca da Distinção: Ruim', type: 'poder', system: { tipo: 'geral', subtipo: 'geral' } } }
+  ];
+  // 3 erros em Distinção (efeito + heading embutido + sem link) + 1 em Marca (subtipo != distincao) = 4
+  assert.equal(checkV3DistinctionSeparation('TEST', 'dist-bad', badDocs).bad, 4);
+});
+
+test('Gate D16 valida efeitos em comodo/mobilia e regras de Tipo de Base', () => {
+  const { checkV3BaseAndDomainCoverage } = require('./validate-spec-conformance');
+  const cOk = detId('T:base:ok');
+  const eOk = detId('T:base:ok:eff');
+  const okDocs = [
+    { key: `!items!${cOk}`, doc: { _id: cOk, name: 'Centro de Poder', type: 'comodo', system: { preco: 0, tags: ['Base', 'Tipo de Base', 'Não Ocupa Limite'] } } },
+    { key: `!items.effects!${cOk}.${eOk}`, doc: { _id: eOk, transfer: false } }
+  ];
+  assert.equal(checkV3BaseAndDomainCoverage('TEST', 'base-ok', okDocs).bad, 0);
+
+  const cBad = detId('T:base:bad');
+  const badDocs = [
+    { key: `!items!${cBad}`, doc: { _id: cBad, name: 'Tipo Ruim', type: 'comodo', system: { preco: 1000, tags: ['Tipo de Base'] } } }
+  ];
+  // sem efeito + preco/tag inválidos = 2
+  assert.equal(checkV3BaseAndDomainCoverage('TEST', 'base-bad', badDocs).bad, 2);
+});
+
+test('Gate D17 e v3-pack-writer bloqueiam ícones SVG, Idades fora de geral/geral e atributos .value', () => {
+  const { checkV3AgesAndIcons } = require('./validate-spec-conformance');
+  const iOk = detId('T:age:ok');
+  const okDocs = [
+    { key: `!items!${iOk}`, doc: { _id: iOk, name: 'Faixa Etária: Jovem (18–24 anos)', type: 'poder', img: 'systems/tormenta20/icons/itens/gerais/traje-de-viajante.webp', system: { tipo: 'geral', subtipo: 'geral' } } }
+  ];
+  assert.equal(checkV3AgesAndIcons('TEST', 'age-ok', okDocs).bad, 0);
+
+  const iBad = detId('T:age:bad');
+  const badDocs = [
+    { key: `!items!${iBad}`, doc: { _id: iBad, name: 'Idade: Ruim', type: 'poder', img: 'systems/tormenta20/icons/svg/sword.svg', system: { tipo: 'geral', subtipo: 'destino' } } }
+  ];
+  assert.equal(checkV3AgesAndIcons('TEST', 'age-bad', badDocs).bad, 2);
+
+  const writerErrs = validateSpec({
+    id: 'TEST',
+    packPrefix: 'test',
+    basePath: 'packs/test',
+    items: [
+      {
+        item: {
+          _id: detId('T:w:svg'),
+          name: 'Distinção: Falha',
+          type: 'poder',
+          img: 'systems/tormenta20/icons/svg/sword.svg',
+          effects: [],
+          system: { description: { value: '<p>Sem link</p>' } }
+        },
+        effects: [
+          {
+            _id: detId('T:w:eff'),
+            type: 'base',
+            changes: [{ key: 'system.atributos.for.value', mode: 2, value: '1' }]
+          }
+        ]
+      }
+    ]
+  });
+  assert.ok(writerErrs.some((e) => /system\.atributos\.<atr>\.bonus/i.test(e)));
+  assert.ok(writerErrs.some((e) => /ícone genérico SVG/i.test(e)));
+  assert.ok(writerErrs.some((e) => /resumo de Distinção não pode conter ActiveEffects/i.test(e)));
+  assert.ok(writerErrs.some((e) => /data-linked-marca/i.test(e)));
+});

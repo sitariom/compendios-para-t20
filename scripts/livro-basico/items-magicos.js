@@ -934,7 +934,7 @@ function buildItemsMagicos() {
     pocaoEntry({
       name: 'Pergaminho Mágico',
       preco: 30,
-      img: `${SVG}scroll-unfurled.svg`,
+      img: 'systems/tormenta20/icons/itens/gerais/organizador-de-pergaminhos.webp',
       forma: 'pergaminho',
       description: '<p>Um pergaminho mágico pode conter qualquer magia (preço: T$ 30 × custo em PM da magia ao quadrado; fabricação exige CD 20 + custo em PM). Para ativá-lo, leia-o em voz alta (ação padrão ou o tempo de execução da magia, o que for maior). Você deve conhecer a magia escrita ou passar em um teste de Misticismo (CD 20 + custo em PM da magia). Caso conheça a magia, pode aplicar aprimoramentos pagando apenas o custo deles em PM. Após ativado, o pergaminho se desfaz em cinzas.</p>'
     })

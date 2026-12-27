@@ -437,3 +437,11 @@ Any audit, inspection, or conformance script performing read-only scans of `pack
 - **WHEN** `npm run audit` or `npm run validate:conformance` executes
 - **THEN** all LevelDB reads occur on temporary copies under `os.tmpdir()`
 - **AND** zero files under `packs/` are modified by the scan
+
+### Requirement: Declarative v3 Quality Gates (D15–D17) and Attribute .bonus Enforcement
+For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-conformance.js` SHALL enforce Gates D15 (`checkV3DistinctionSeparation`), D16 (`checkV3BaseAndDomainCoverage`), and D17 (`checkV3AgesAndIcons`), alongside Gate D9 rejecting `system.atributos.(for|des|con|int|sab|car).value`.
+
+#### Scenario: Detecting regressions via Gates D15–D17
+- **GIVEN** a publication pack with an embedded Distinction effect, a `comodo` missing effects, or an item using `icons/svg/*`
+- **WHEN** `validate-spec-conformance.js` executes
+- **THEN** Gates D15–D17 report errors and exit non-zero

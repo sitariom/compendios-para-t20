@@ -1130,6 +1130,105 @@ function checkV3BaseItems(material, packName, docs) {
   return { checked, bad };
 }
 
+/* ------------------------------------------------------------------ *
+ * Gates D15–D17 — Qualidade v3.3.1 (separação Distinção×Marca,
+ * cobertura de efeitos em Bases/Domínios, Idades Variadas & ícones v3)
+ * ------------------------------------------------------------------ */
+
+function checkV3DistinctionSeparation(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const effCountByItem = new Map();
+  for (const { key } of docs) {
+    if (!key.startsWith('!items.effects!')) continue;
+    const iid = key.split('!')[2]?.split('.')[0];
+    if (iid) effCountByItem.set(iid, (effCountByItem.get(iid) || 0) + 1);
+  }
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items!') || !doc || doc.type !== 'poder') continue;
+    const name = String(doc.name || '');
+    if (name.startsWith('Distinção: ')) {
+      ok();
+      checked++;
+      const desc = String(doc.system?.description?.value || '');
+      if ((effCountByItem.get(doc._id) || 0) > 0) {
+        bad++;
+        fail(material, `${packName} → ${name}`, 'Gate D15: resumo de Distinção não pode conter ActiveEffects (mova para Marca da Distinção)');
+      }
+      if (/<h[23][^>]*>\s*Marca da Distin/i.test(desc)) {
+        bad++;
+        fail(material, `${packName} → ${name}`, 'Gate D15: Marca da Distinção ainda embutida no resumo da Distinção');
+      }
+      if (!desc.includes('data-linked-marca')) {
+        bad++;
+        fail(material, `${packName} → ${name}`, 'Gate D15: resumo de Distinção sem link @UUID (data-linked-marca)');
+      }
+    } else if (name.startsWith('Marca da Distinção: ')) {
+      ok();
+      checked++;
+      if (doc.system?.tipo !== 'geral' || doc.system?.subtipo !== 'distincao') {
+        bad++;
+        fail(material, `${packName} → ${name}`, `Gate D15: Marca da Distinção deve ter tipo=geral e subtipo=distincao (recebido ${doc.system?.tipo}/${doc.system?.subtipo})`);
+      }
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3BaseAndDomainCoverage(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const effCountByItem = new Map();
+  for (const { key } of docs) {
+    if (!key.startsWith('!items.effects!')) continue;
+    const iid = key.split('!')[2]?.split('.')[0];
+    if (iid) effCountByItem.set(iid, (effCountByItem.get(iid) || 0) + 1);
+  }
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items!') || !doc || !['comodo', 'mobilia'].includes(doc.type)) continue;
+    ok();
+    checked++;
+    if ((effCountByItem.get(doc._id) || 0) === 0) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D16: ${doc.type} sem ActiveEffect associado`);
+    }
+    const tags = Array.isArray(doc.system?.tags) ? doc.system.tags : [];
+    if (tags.includes('Tipo de Base')) {
+      ok();
+      checked++;
+      if (Number(doc.system?.preco) !== 0 || !tags.includes('Não Ocupa Limite')) {
+        bad++;
+        fail(material, `${packName} → ${doc.name}`, 'Gate D16: Tipo de Base deve ter preco=0 e tag "Não Ocupa Limite"');
+      }
+    }
+  }
+  return { checked, bad };
+}
+
+function checkV3AgesAndIcons(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items!') || !doc) continue;
+    const name = String(doc.name || '');
+    ok();
+    checked++;
+    if (String(doc.img || '').includes('icons/svg/')) {
+      bad++;
+      fail(material, `${packName} → ${name}`, `Gate D17: ícone genérico SVG não permitido em item v3 ("${doc.img}")`);
+    }
+    if (/^(Faixa Etária|Idade|Complicação de Idade): /.test(name)) {
+      ok();
+      checked++;
+      if (doc.type !== 'poder' || doc.system?.tipo !== 'geral' || doc.system?.subtipo !== 'geral') {
+        bad++;
+        fail(material, `${packName} → ${name}`, `Gate D17: item de Idades Variadas deve ser poder geral/geral (recebido ${doc.type} ${doc.system?.tipo}/${doc.system?.subtipo})`);
+      }
+    }
+  }
+  return { checked, bad };
+}
+
 function checkV3RollTableIntegrity(material, packName, docs) {
   let checked = 0;
   let bad = 0;
@@ -1210,6 +1309,9 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3RaceGrants(materialId, packName, docs);
     checkV3JournalQuality(materialId, packName, docs);
     checkV3BaseItems(materialId, packName, docs);
+    checkV3DistinctionSeparation(materialId, packName, docs);
+    checkV3BaseAndDomainCoverage(materialId, packName, docs);
+    checkV3AgesAndIcons(materialId, packName, docs);
     checkV3RollTableIntegrity(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
@@ -1414,6 +1516,9 @@ module.exports = {
   checkV3JournalQuality,
   checkV3PackPrefixSync,
   checkV3BaseItems,
+  checkV3DistinctionSeparation,
+  checkV3BaseAndDomainCoverage,
+  checkV3AgesAndIcons,
   checkV3RollTableIntegrity,
   SIGN_OBSERVADOR,
   BIO_MARKERS

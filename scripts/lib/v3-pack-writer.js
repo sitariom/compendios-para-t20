@@ -219,6 +219,16 @@ function validateSpec(spec) {
     check(Array.isArray(doc.effects) && doc.effects.every((x) => typeof x === 'string'), `[${ctx}] item.effects deve conter apenas IDs string`);
     if (effs.length > 0) {
       check(effs.every((ef) => ef.type === 'base' && /^[a-zA-Z0-9]{16}$/.test(ef._id)), `[${ctx}] ActiveEffect fora do BaseEffect DataModel`);
+      for (const ef of effs) {
+        for (const ch of ef.changes || []) {
+          check(!/^system\.atributos\.(for|des|con|int|sab|car)\.value$/i.test(String(ch?.key || '')), `[${ctx}] ActiveEffect "${ef.name}" usa "${ch?.key}" — use system.atributos.<atr>.bonus no tormenta20 1.5.015`);
+        }
+      }
+    }
+    check(!String(doc.img || '').includes('icons/svg/'), `[${ctx}] ícone genérico SVG não permitido em item v3 ("${doc.img}")`);
+    if (doc.type === 'poder' && String(doc.name || '').startsWith('Distinção: ')) {
+      check(effs.length === 0, `[${ctx}] resumo de Distinção não pode conter ActiveEffects (mova para Marca da Distinção)`);
+      check(String(doc.system?.description?.value || '').includes('data-linked-marca'), `[${ctx}] resumo de Distinção deve linkar Marca da Distinção via data-linked-marca`);
     }
     if (doc.type === 'poder') {
       check(!String(doc.system?.chatFlavor || '').includes('Habilidade especial ativada!'), `[${ctx}] chatFlavor inventado`);
