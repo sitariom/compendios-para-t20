@@ -164,6 +164,14 @@ context: |
       papéis de clero. Armas/armaduras/artefatos nomeados dentro de Avatares e
       entidades (ex.: *Armadura de Arsenal*, *Martelo dos Trovões*, *Kazidhaan*)
       são extraídos também como itens standalone.
+  33. Paridade Bidirecional de Parceiros, Montarias e Familiares (Gate D20):
+      todo ator que possua característica de **Parceiro**, **Montaria** ou
+      **Familiar** DEVE tê-la embutida na própria ficha (`!actors.items!`) E
+      contar com um poder independente arrastável em `*-poderes`
+      (`Parceiro: <Nome>`, `Montaria: <Nome>` ou `Familiar: <Nome>`,
+      `tipo: "geral"`, `subtipo: "geral"`, pastas `['Geral', 'Geral',
+      'Parceiros' | 'Montarias' | 'Familiares']`, `ActiveEffects` por nível
+      `disabled: true, transfer: true` com chaves oficiais).
 
 rules:
   proposal:

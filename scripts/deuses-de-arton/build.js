@@ -185,6 +185,7 @@ async function main() {
     ...(await loadModule('./items-indumentarias.js')),
     ...(await loadModule('./items-liturgicos-artefatos.js')),
     ...(await loadModule('./items-artefatos-atores.js')),
+    ...(await loadModule('./items-parceiros.js')),
     ...(await loadModule('./items-magias.js'))
   ].map(normalizeAndTagPower);
 

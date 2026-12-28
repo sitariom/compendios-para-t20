@@ -198,6 +198,7 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
             [1, 2]
           ),
           sectionH2('Fichas Prontas — O Melhor Amigo (ND 1/2)', npcDocs.length),
+          `<p>Poder independente de parceiro especial: ${jLink('item', 'Parceiro: Melhor Amigo')}</p>`,
           gridLinks('actor', npcDocs),
           sectionH2('Quadros & Regras de Classe (Cap. 1)'),
           callout(

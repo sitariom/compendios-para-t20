@@ -748,3 +748,36 @@ test('Gate D19 bloqueia attr.base!=value, cd=0 em conjuradores e citações dupl
   // attr desincronizado + cd<=0 + citação duplicada = 3
   assert.equal(bad.bad, 3);
 });
+
+test('Gate D20 valida paridade bidirecional entre traços Parceiro/Montaria/Familiar e poderes standalone', () => {
+  const { checkV3PartnerBidirectionalParity } = require('./validate-spec-conformance');
+  const a1 = detId('T:d20:a1');
+  const p1 = detId('T:d20:p1');
+  const s1 = detId('T:d20:s1');
+
+  const bad = checkV3PartnerBidirectionalParity(
+    'TEST',
+    'd20-bad',
+    [
+      { key: `!actors!${a1}`, doc: { _id: a1, name: 'Grifo Dourado', type: 'npc' } },
+      { key: `!actors.items!${a1}.${p1}`, doc: { _id: p1, name: 'Montaria (Grifo Dourado)', type: 'poder' } }
+    ],
+    [
+      { key: `!items!${s1}`, doc: { _id: s1, name: 'Montaria: Outro Animal', type: 'poder', system: { tipo: 'geral', subtipo: 'geral' } } }
+    ]
+  );
+  assert.equal(bad.bad, 1);
+
+  const okRes = checkV3PartnerBidirectionalParity(
+    'TEST',
+    'd20-ok',
+    [
+      { key: `!actors!${a1}`, doc: { _id: a1, name: 'Grifo Dourado', type: 'npc' } },
+      { key: `!actors.items!${a1}.${p1}`, doc: { _id: p1, name: 'Montaria (Grifo Dourado)', type: 'poder' } }
+    ],
+    [
+      { key: `!items!${s1}`, doc: { _id: s1, name: 'Montaria: Grifo Dourado', type: 'poder', system: { tipo: 'geral', subtipo: 'geral' } } }
+    ]
+  );
+  assert.equal(okRes.bad, 0);
+});

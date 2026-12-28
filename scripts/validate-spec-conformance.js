@@ -1357,6 +1357,64 @@ function checkV3ActorAttrAndCdIntegrity(material, packName, docs) {
   return { checked, bad };
 }
 
+function checkV3PartnerBidirectionalParity(material, packLabel, actorDocs, powerDocs) {
+  let checked = 0;
+  let bad = 0;
+  const standaloneEntries = [];
+  for (const { key, doc } of powerDocs) {
+    if (!key.startsWith('!items!') || doc?.type !== 'poder') continue;
+    const nm = String(doc.name || '');
+    const m = nm.match(/^(Parceiro|Montaria|Familiar):\s*(.+)$/i);
+    if (!m) continue;
+    ok();
+    checked++;
+    const core = norm(m[2]);
+    standaloneEntries.push({ name: nm, core, kind: norm(m[1]), tipo: doc.system?.tipo, subtipo: doc.system?.subtipo });
+    if (doc.system?.tipo !== 'geral' || doc.system?.subtipo !== 'geral') {
+      bad++;
+      fail(material, `${packLabel} → ${nm}`, `Gate D20: poder standalone de parceiro/montaria/familiar deve usar tipo="geral" e subtipo="geral" (recebido ${doc.system?.tipo}/${doc.system?.subtipo})`);
+    }
+  }
+
+  const actors = new Map();
+  const actorTraits = new Map();
+  for (const { key, doc } of actorDocs) {
+    if (key.startsWith('!actors!') && doc?.type === 'npc') {
+      actors.set(doc._id, doc);
+    } else if (key.startsWith('!actors.items!') && doc?.type === 'poder') {
+      const aid = key.slice('!actors.items!'.length).split('.')[0];
+      const nm = String(doc.name || '');
+      if (/^(Parceiro|Montaria|Familiar)\b/i.test(nm)) {
+        if (!actorTraits.has(aid)) actorTraits.set(aid, []);
+        actorTraits.get(aid).push(nm);
+      }
+    }
+  }
+
+  for (const [aid, traits] of actorTraits) {
+    const actor = actors.get(aid);
+    if (!actor) continue;
+    ok();
+    checked++;
+    const candidates = [norm(actor.name)];
+    for (const tr of traits) {
+      const pm = tr.match(/\(([^)]+)\)/);
+      if (pm && norm(pm[1]).length >= 3) candidates.push(norm(pm[1]));
+      const cm = tr.match(/:\s*(.+)$/);
+      if (cm && norm(cm[1]).length >= 3) candidates.push(norm(cm[1]));
+    }
+    const matched = standaloneEntries.some((st) =>
+      candidates.some((c) => c.length >= 3 && (st.core === c || st.core.includes(c) || c.includes(st.core)))
+    );
+    if (!matched) {
+      bad++;
+      fail(material, `${packLabel} → ${actor.name}`, `Gate D20: ator possui traço [${traits.join(', ')}] sem poder standalone correspondente (Parceiro:/Montaria:/Familiar:) em *-poderes`);
+    }
+  }
+
+  return { checked, bad };
+}
+
 /* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
@@ -1374,9 +1432,13 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
 
   let items = 0;
   let actors = 0;
+  const actorPackDocs = [];
+  const powerPackDocs = [];
 
   for (const packName of packs) {
     const docs = await readPack(path.join(pubDir, packName));
+    if (packName.endsWith('-ameacas')) actorPackDocs.push(...docs);
+    if (packName.endsWith('-poderes')) powerPackDocs.push(...docs);
     checkV3NpcSubdocsAndLore(materialId, packName, docs);
     checkV3ActiveEffectOrigins(materialId, packName, docs);
     checkV3SpellOnUse(materialId, packName, docs);
@@ -1407,6 +1469,10 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
         }
       }
     }
+  }
+
+  if (actorPackDocs.length && powerPackDocs.length) {
+    checkV3PartnerBidirectionalParity(materialId, `${slug} (ameacas↔poderes)`, actorPackDocs, powerPackDocs);
   }
 
   return { packs: packs.length, actors, items };
@@ -1600,6 +1666,7 @@ module.exports = {
   checkV3RollTableIntegrity,
   checkV3NpcSpellResistencia,
   checkV3ActorAttrAndCdIntegrity,
+  checkV3PartnerBidirectionalParity,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

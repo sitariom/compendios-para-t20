@@ -1026,6 +1026,14 @@ function buildActorsPart1() {
           description: '<p>Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).</p>',
           flavorPhrase: 'Snarl!',
           flavorAction: 'A coordenação do bando transforma cada abertura em bote mortal.'
+        }),
+        buildSpecialPower({
+          name: 'Montaria (Lobo)',
+          img: ICONS.animal,
+          execucao: 'passive',
+          description: '<p>Um lobo adestrado (tamanho Médio) pode ser usado como parceiro montaria seguindo as estatísticas de <em>Montaria: Lobo-das-Cavernas</em> (p. 262): Iniciante (deslocamento 12m + ação de movimento extra), Veterano (deslocamento 15m + ação de movimento extra + 1d8 dano corpo a corpo 1×/rodada), Mestre (como Veterano + derrubar livre 1×/rodada ao acertar).</p>',
+          flavorPhrase: 'O lobo abaixa os ombros para aceitar a sela.',
+          flavorAction: 'Domesticado desde filhote, o predador acompanha o passo do cavaleiro como montaria veloz.'
         })
       ]
     }),
@@ -1454,6 +1462,14 @@ function buildActorsPart1() {
           description: '<p>Se o gorlogg acerta um ataque de mordida, pode usar a manobra agarrar (teste +13).</p>',
           flavorPhrase: 'Grrr... não solta!',
           flavorAction: 'Os dentes cravados impedem a presa de escapar da fera.'
+        }),
+        buildSpecialPower({
+          name: 'Montaria (Gorlogg)',
+          img: ICONS.animal,
+          execucao: 'passive',
+          description: '<p>Esta besta primitiva (tamanho Grande) é usada como parceiro montaria pelos mais selvagens (veja poder independente <em>Montaria: Gorlogg</em>, p. 262): Iniciante (12m, +1d6 dano corpo a corpo 1×/rodada), Veterano (12m, +1d10), Mestre (15m, +2d8).</p>',
+          flavorPhrase: 'O rugido gutural vibra sob a sela reforçada.',
+          flavorAction: 'A fera pré-histórica investe carregando seu cavaleiro contra as linhas inimigas.'
         })
       ]
     }),
@@ -1595,6 +1611,14 @@ function buildActorsPart1() {
           description: '<p>Quando flanqueia um inimigo, o lobo-das-cavernas recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).</p>',
           flavorPhrase: 'Rrrr-cercam!',
           flavorAction: 'A fera sincroniza o bote com o restante da alcateia.'
+        }),
+        buildSpecialPower({
+          name: 'Montaria (Lobo-das-Cavernas)',
+          img: ICONS.animal,
+          execucao: 'passive',
+          description: '<p>Parceiro montaria (Grande) muito usado por goblinoides e aventureiros selvagens (veja poder independente <em>Montaria: Lobo-das-Cavernas</em>, p. 262): Iniciante (12m + ação de movimento extra), Veterano (15m + ação de movimento extra + 1d8 dano corpo a corpo 1×/rodada), Mestre (como Veterano + derrubar livre 1×/rodada ao acertar).</p>',
+          flavorPhrase: 'A fera gigante rosna baixo sob o arreio de couro.',
+          flavorAction: 'O lobo-das-cavernas avança a grandes passadas obedecendo ao cavaleiro.'
         })
       ]
     }),
@@ -1719,6 +1743,14 @@ function buildActorsPart1() {
           description: '<p>O grifo faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.</p>',
           flavorPhrase: 'Asas fecham... mergulho mortal!',
           flavorAction: 'O grifo despenca dos céus desferindo bico e garras de uma só vez.'
+        }),
+        buildSpecialPower({
+          name: 'Montaria (Grifo)',
+          img: ICONS.animal,
+          execucao: 'passive',
+          description: '<p>Esta fera majestosa (tamanho Grande) é cobiçada por heróis como parceiro montaria (veja poder independente <em>Montaria: Grifo</em>, p. 262): Iniciante (+1d8 dano corpo a corpo 1×/rodada; filhote, não pode ser montado), Veterano (voo 18m + 1d8 dano corpo a corpo 1×/rodada), Mestre (como Veterano + ação de movimento extra).</p>',
+          flavorPhrase: 'As asas abrem largas para alçar voo com o cavaleiro.',
+          flavorAction: 'Criado desde filhote, o grifo obedece ao comando e leva seu mestre aos céus.'
         })
       ]
     }),

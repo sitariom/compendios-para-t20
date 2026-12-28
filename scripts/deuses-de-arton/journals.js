@@ -347,6 +347,7 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
   // =========================================================================
   // 6. Bestiário Divino & Perigos
   // =========================================================================
+  const parceirosList = powers.filter((e) => /^(Parceiro|Montaria|Familiar): /i.test(e.item.name)).map((e) => e.item);
   const actorGroups = groupBy(actors, (e) => e.folderPath?.[0] || 'Outros');
   const jBestiario = {
     name: JOURNAL_NAMES.bestiario,
@@ -361,6 +362,13 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
               'Perigos Complexos & Encontros',
               `Rolar eventos ou encontros diretamente: ${jLink('table', 'Eventos do Pântano Amaldiçoado')} • ${jLink('table', 'Eventos do Cataclismo')} • ${jLink('macro', 'Gerar Encontro Divino por Patamar')}`
             ),
+            ...(parceirosList.length > 0
+              ? [
+                  sectionH2('Parceiros, Montarias & Familiares (Itens Standalone)', parceirosList.length),
+                  '<p>Todas as criaturas que atuam como parceiro, montaria ou familiar possuem tanto a característica na própria ficha quanto um poder independente arrastável para fichas de personagem.</p>',
+                  gridLinks('item', parceirosList)
+                ]
+              : []),
             ...actorGroups.map(([grp, list]) => {
               const docs = list.map((e) => e.actorDoc || e);
               return `${sectionH2(grp, docs.length)}${gridLinks('actor', docs)}`;
