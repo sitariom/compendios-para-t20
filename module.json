@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.4.3",
+  "version": "3.5.0",
   "authors": [
     {
       "name": "sitariom",
@@ -407,6 +407,83 @@
       "name": "legado-truques-mercenarios-itens",
       "label": "Itens & Poderes (Legado Manual — Truques Mercenários)",
       "path": "packs/legado/legado-truques-mercenarios/legado-truques-mercenarios-itens",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-ameacas",
+      "label": "Ameaças (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-armas",
+      "label": "Armas (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-consumiveis",
+      "label": "Consumíveis (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-diarios",
+      "label": "Diários (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-equipamentos",
+      "label": "Equipamentos (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-macros",
+      "label": "Macros (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-magias",
+      "label": "Magias (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-poderes",
+      "label": "Poderes (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-racas",
+      "label": "Raças (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-tabelas",
+      "label": "Tabelas (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-ameacas-art-tesouros",
+      "label": "Tesouros (Ameaças de Arton)",
+      "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-tesouros",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -1302,6 +1379,23 @@
             "pub-deuses-art-diarios",
             "pub-deuses-art-tabelas",
             "pub-deuses-art-macros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Ameaças de Arton (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-ameacas-art-ameacas",
+            "pub-ameacas-art-armas",
+            "pub-ameacas-art-equipamentos",
+            "pub-ameacas-art-consumiveis",
+            "pub-ameacas-art-tesouros",
+            "pub-ameacas-art-magias",
+            "pub-ameacas-art-poderes",
+            "pub-ameacas-art-racas",
+            "pub-ameacas-art-diarios",
+            "pub-ameacas-art-tabelas",
+            "pub-ameacas-art-macros"
           ]
         }
       ]

@@ -809,3 +809,214 @@ test('Gate D21 bloqueia pastas com profundidade > 3 e rolls type="ataque" com so
   ]);
   assert.equal(okRes.bad, 0);
 });
+
+test('Gate D22 bloqueia saves zerados (all-3 ND>=4 e >=2 ND>=2 PV>1) e v3-pack-writer exige atributosDinamicos.description em Item:race', () => {
+  const { checkV3NpcSaveSanity } = require('./validate-spec-conformance');
+  const aBad = detId('T:d22:bad');
+  const aPartialBad = detId('T:d22:partial');
+  const aMinionOk = detId('T:d22:minion');
+  const aOk = detId('T:d22:ok');
+  const badRes = checkV3NpcSaveSanity('TEST', 'd22-bad', [
+    {
+      key: `!actors!${aBad}`,
+      doc: {
+        _id: aBad,
+        name: 'Dragão Sem Saves',
+        type: 'npc',
+        system: {
+          attributes: { nd: '15', pv: { max: 400 } },
+          pericias: {
+            fort: { treinado: false, outros: 0 },
+            refl: { treinado: false, outros: 0 },
+            vont: { treinado: false, outros: 0 }
+          }
+        }
+      }
+    }
+  ]);
+  assert.equal(badRes.bad, 1);
+
+  const partialRes = checkV3NpcSaveSanity('TEST', 'd22-partial', [
+    {
+      key: `!actors!${aPartialBad}`,
+      doc: {
+        _id: aPartialBad,
+        name: 'Elemental Parcialmente Zerado',
+        type: 'npc',
+        system: {
+          attributes: { nd: '2', pv: { max: 21 } },
+          pericias: {
+            fort: { treinado: false, outros: 0 },
+            refl: { treinado: false, outros: 0 },
+            vont: { treinado: true, outros: 2 }
+          }
+        }
+      }
+    }
+  ]);
+  assert.equal(partialRes.bad, 1);
+
+  const minionRes = checkV3NpcSaveSanity('TEST', 'd22-minion', [
+    {
+      key: `!actors!${aMinionOk}`,
+      doc: {
+        _id: aMinionOk,
+        name: 'Ninhada Invocada (PV 1)',
+        type: 'npc',
+        system: {
+          attributes: { nd: '2', pv: { max: 1 } },
+          pericias: {
+            fort: { treinado: false, outros: 0 },
+            refl: { treinado: false, outros: 0 },
+            vont: { treinado: false, outros: 0 }
+          }
+        }
+      }
+    }
+  ]);
+  assert.equal(minionRes.bad, 0);
+
+  const okRes = checkV3NpcSaveSanity('TEST', 'd22-ok', [
+    {
+      key: `!actors!${aOk}`,
+      doc: {
+        _id: aOk,
+        name: 'Dragão Correto',
+        type: 'npc',
+        system: {
+          attributes: { nd: '15', pv: { max: 400 } },
+          pericias: {
+            fort: { treinado: true, outros: 10 },
+            refl: { treinado: false, outros: 0 },
+            vont: { treinado: true, outros: 8 }
+          }
+        }
+      }
+    }
+  ]);
+  assert.equal(okRes.bad, 0);
+
+  const writerErrs = validateSpec({
+    id: 'TEST',
+    packPrefix: 'test',
+    basePath: 'packs/test',
+    items: [
+      {
+        item: {
+          _id: detId('T:d22:race'),
+          name: 'Raça Sem Descrição Dinâmica',
+          type: 'race',
+          img: 'systems/tormenta20/icons/racas/humano.webp',
+          effects: [],
+          system: { atributosDinamicos: { qtd: 1, valor: 1 }, grants: ['Compendium.x.y.z'] }
+        },
+        effects: []
+      }
+    ]
+  });
+  assert.ok(writerErrs.some((e) => /atributosDinamicos/i.test(e)));
+  assert.ok(writerErrs.some((e) => /grants\[\]/i.test(e)));
+});
+
+test('Gate D23 bloqueia duplicatas exatas e semânticas de atores (mesmo radical/ND/PV/Def)', () => {
+  const { checkV3NoDuplicateActors } = require('./validate-spec-conformance');
+  const id1 = detId('T:d23:a1');
+  const id2 = detId('T:d23:a2');
+  const id3 = detId('T:d23:a3');
+  const dupRes = checkV3NoDuplicateActors('TEST', 'd23-dup', [
+    { key: `!actors!${id1}`, doc: { _id: id1, name: 'Enxame Estirge', type: 'npc', system: { attributes: { nd: '5', pv: { max: 40 }, defesa: { value: 23 } } } } },
+    { key: `!actors!${id2}`, doc: { _id: id2, name: 'Enxame de Estirges', type: 'npc', system: { attributes: { nd: '5', pv: { max: 40 }, defesa: { value: 23 } } } } }
+  ]);
+  assert.equal(dupRes.bad, 1);
+
+  const okRes = checkV3NoDuplicateActors('TEST', 'd23-ok', [
+    { key: `!actors!${id1}`, doc: { _id: id1, name: 'Oxxdon', type: 'npc', system: { attributes: { nd: '2', pv: { max: 72 }, defesa: { value: 20 } } } } },
+    { key: `!actors!${id3}`, doc: { _id: id3, name: 'Oxxdon Imenso', type: 'npc', system: { attributes: { nd: '10', pv: { max: 400 }, defesa: { value: 36 } } } } }
+  ]);
+  assert.equal(okRes.bad, 0);
+
+  const wErrs = validateSpec({
+    id: 'TEST',
+    packPrefix: 'test',
+    basePath: 'packs/test',
+    actors: [
+      { actorDoc: { _id: id1, name: 'Enxame Estirge', type: 'npc', img: 'modules/compendios-para-t20/assets/tokens/2mtt/swarmofinsects.png', prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/2mtt/swarmofinsects.png' } }, items: [], system: { attributes: { nd: '5', pv: { max: 40 }, defesa: { base: 23, value: 23 }, movement: { walk: 9, burrow: 0, climb: 0, fly: 0, swim: 0 } }, atributos: { for: { base: 0, value: 0 }, des: { base: 0, value: 0 }, con: { base: 0, value: 0 }, int: { base: 0, value: 0 }, sab: { base: 0, value: 0 }, car: { base: 0, value: 0 } }, pericias: {} } }, embeddedDocs: [] },
+      { actorDoc: { _id: id2, name: 'Enxame de Estirges', type: 'npc', img: 'modules/compendios-para-t20/assets/tokens/2mtt/swarmofinsects.png', prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/2mtt/swarmofinsects.png' } }, items: [], system: { attributes: { nd: '5', pv: { max: 40 }, defesa: { base: 23, value: 23 }, movement: { walk: 9, burrow: 0, climb: 0, fly: 0, swim: 0 } }, atributos: { for: { base: 0, value: 0 }, des: { base: 0, value: 0 }, con: { base: 0, value: 0 }, int: { base: 0, value: 0 }, sab: { base: 0, value: 0 }, car: { base: 0, value: 0 } }, pericias: {} } }, embeddedDocs: [] }
+    ]
+  });
+  assert.ok(wErrs.some((e) => /Gate D23/i.test(e)));
+});
+
+test('Integridade estrutural de PUB-AMEACAS-DE-ARTON (11 packs, 492 atores/perigos, 29 raças, 69 parceiros, 32 tabelas, 6 diários)', async () => {
+  const pathMod = require('path');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const base = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'ameacas-de-arton');
+  const readDocs = async (packName) => withReadOnlyPack(pathMod.join(base, packName), async (db) => {
+    const out = [];
+    for await (const [k, raw] of db.iterator()) {
+      out.push([k, typeof raw === 'string' ? JSON.parse(raw) : raw]);
+    }
+    return out;
+  });
+
+  const actorDocs = await readDocs('pub-ameacas-art-ameacas');
+  const npcs = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'npc').map(([, d]) => d);
+  const hazards = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'hazard').map(([, d]) => d);
+  assert.equal(npcs.length, 436);
+  assert.equal(hazards.length, 56);
+  assert.ok(hazards.some((h) => h.name === 'Vagalhão Kobold'));
+  assert.ok(npcs.some((a) => a.name === 'Enxame de Estirges'));
+  assert.ok(!npcs.some((a) => a.name === 'Enxame Estirge'));
+  assert.ok(npcs.some((a) => a.name === 'Górgona Matriarca'));
+  assert.ok(npcs.some((a) => a.name === 'Oxxdon'));
+  assert.ok(npcs.some((a) => a.name === 'Avatar de Kallyadranoch'));
+  assert.ok(npcs.some((a) => a.name === 'Goblin de Sombreiro'));
+  assert.ok(npcs.some((a) => a.name === 'Líder Goblin de Sombreiro'));
+  assert.ok(!npcs.some((a) => /Sombrero/i.test(a.name)));
+  const sckhar = npcs.find((a) => a.name === 'Sckhar, Dragão-Rei do Fogo');
+  assert.equal(sckhar.system.pericias.fort.value, 38);
+  assert.equal(sckhar.system.pericias.refl.value, 25);
+  assert.equal(sckhar.system.pericias.vont.value, 33);
+  const ferren = npcs.find((a) => a.name === 'Arquilich Ferren Asloth');
+  assert.equal(ferren.system.pericias.fort.value, 31);
+  assert.equal(ferren.system.pericias.refl.value, 27);
+  assert.equal(ferren.system.pericias.vont.value, 39);
+  const tSarana = npcs.find((a) => a.name === 'Totem de Sarana');
+  assert.equal(tSarana.system.attributes.defesa.value, 34);
+  assert.equal(tSarana.system.pericias.fort.value, 10);
+  assert.equal(tSarana.system.pericias.vont.value, 24);
+  const tSerp = npcs.find((a) => a.name === 'Totem da Divina Serpente');
+  assert.equal(tSerp.system.attributes.defesa.value, 42);
+  assert.equal(tSerp.system.pericias.fort.value, 27);
+  assert.equal(tSerp.system.pericias.vont.value, 15);
+  const tPai = npcs.find((a) => a.name === 'Totem do Pai-de-Tudo');
+  assert.equal(tPai.system.attributes.defesa.value, 41);
+  assert.equal(tPai.system.pericias.refl.value, 10);
+  const tRei = npcs.find((a) => a.name === 'Totem do Rei-Tirano');
+  assert.equal(tRei.system.attributes.defesa.value, 50);
+  assert.equal(tRei.system.pericias.fort.value, 28);
+  const vRainha = npcs.find((a) => a.name === 'Voracis Rainha');
+  assert.equal(vRainha.system.attributes.defesa.value, 41);
+  assert.equal(vRainha.system.pericias.refl.value, 24);
+  const tigre = npcs.find((a) => a.name === 'Tigre-de-Hyninn Primordial');
+  assert.equal(tigre.system.attributes.defesa.value, 42);
+  const ocaso = npcs.find((a) => a.name === 'Dragão Jovem do Ocaso');
+  assert.equal(ocaso.system.pericias.perc.value, 12);
+  assert.equal(ocaso.system.pericias.vont.value, 15);
+
+  const raceDocs = (await readDocs('pub-ameacas-art-racas')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(raceDocs.length, 29);
+  assert.ok(raceDocs.every((r) => typeof r.system?.atributosDinamicos?.description === 'string'));
+  assert.ok(raceDocs.every((r) => Array.isArray(r.system?.grants) && r.system.grants[0]?.choices?.length > 0));
+
+  const podDocs = (await readDocs('pub-ameacas-art-poderes')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(podDocs.filter((p) => /^(Parceiro|Montaria|Familiar): /.test(p.name)).length, 69);
+
+  const tabDocs = await readDocs('pub-ameacas-art-tabelas');
+  assert.equal(tabDocs.filter(([k]) => k.startsWith('!tables!')).length, 32);
+
+  const diarDocs = await readDocs('pub-ameacas-art-diarios');
+  assert.equal(diarDocs.filter(([k]) => k.startsWith('!journal!')).length, 6);
+  const macDocs = await readDocs('pub-ameacas-art-macros');
+  assert.equal(macDocs.filter(([k]) => k.startsWith('!macros!')).length, 8);
+});

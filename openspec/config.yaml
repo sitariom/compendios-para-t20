@@ -182,6 +182,45 @@ context: |
       `type: "formula"` com `1d20+<bônus>`). Perícias secundárias de NPCs v3
       não podem herdar `outros` corrompidos de packs legados (usar mapa PDF
       verificado como `verified-extra-skills.json`).
+  35. Taxonomia `PUB-AMEACAS-DE-ARTON`: publicado em
+      `packs/publicacoes/ameacas-de-arton/pub-ameacas-art-*` (11 packs, 492
+      atores/perigos: 436 NPCs de ND ? a S+ incl. 9 criados direto do PDF
+      [*Slark*, *Cavaleiro Finntroll*, *Coletor de Arsenal*, *Coruja Druida*,
+      *Finntroll Senhor de Estábulo*, *Enxame de Estirges*, *Górgona
+      Matriarca*, *Oxxdon* ND 2 e *Avatar de Kallyadranoch* ND S] + 159
+      overrides PDF-verificados de defesa/saves/perícias + duplicatas *Brawar*
+      e *Enxame Estirge* removidas + *Goblin de Sombrero* / *Líder Goblin de
+      Sombrero* renomeados para *Sombreiro* + 56 Hazards incl. *Vagalhão
+      Kobold*, 448 itens standalone: 21 armas/armaduras, 45 itens gerais, 18
+      materiais/melhorias/recursos naturais, 8 itens mágicos/artefatos, 7 novas
+      magias + `Aprimoramentos: Conjurar Mortos-vivos`, 29 `Item:race` com
+      `grants` `@UUID` + 187 poderes raciais, 69 parceiros/montarias/familiares
+      com 200 ActiveEffects por nível `disabled: true, transfer: true`, 63
+      poderes de doenças/maldições/fenômenos rubros/dádivas/regras, 32
+      RollTables contínuas `1..max`, 6 diários temáticos com links `@UUID` e 8
+      macros Foundry v13).
+  36. Integridade de Saves de NPCs, Schema `Item:race` & Sync de Magias
+      (Gate D22): nenhum NPC não-legado com `ND >= 4` pode manter
+      `Fort/Ref/Von` simultaneamente com `outros=0` e `treinado=false`, e
+      nenhum NPC com `ND >= 2` e `PV > 1` pode manter `>= 2` saves zerados
+      (pega saves total ou parcialmente zerados de packs legados como *Sckhar*,
+      *Arquilich Ferren Asloth*, *Totens*, *Voracis*, *Homens-Piranhas*,
+      *Aquin'ne*, *Mercenário de Aslothia*, *Chacal-Zumbi*; lacaios de `PV 1`
+      como *Ninhada de Kobolds* ficam isentos; *Perigos Complexos* como
+      *Vagalhão Kobold* devem ser `Actor:hazard`). `v3-pack-writer.js` exige
+      `atributosDinamicos: { value: {}, description }` e
+      `grants[].choices[].uuid` em `Item:race`, e construtores PDF-direto
+      (`buildPdfNpcEntry`) sincronizam magias canônicas via `spell-library.js`
+      (`resistencia.txt`, `rolls[]`, `ActiveEffects`). `parseStatblock()`
+      ignora atributos de lacaios invocados (`tem For X, Des Y`).
+  37. Deduplicação Semântica de Atores & Paridade de Apêndices B/C (Gate D23):
+      nenhum pack de atores não-legado pode conter nomes normalizados
+      duplicados nem duplicatas semânticas de grafia/preposição/plural com
+      mesmo radical, `ND`, `PV` e `Defesa` (ex.: *Enxame Estirge* × *Enxame
+      de Estirges*). `actors-shared.js` aplica `pdfFix.{def,pv,pm}` além de
+      perícias/saves/CD, e toda publicação de bestiário exige checagem
+      integral contra os Apêndices B/C (nomes canônicos, duplicatas e
+      ausências).
 
 rules:
   proposal:

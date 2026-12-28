@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-27T06:17:01.134Z",
+  "executado_em": "2026-12-28T05:11:42.859Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "3.2.0",
+    "versionBefore": "3.4.2",
     "confirmedDialog": false,
-    "versionAfter": "3.2.1",
+    "versionAfter": "3.4.2",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "3.2.1",
+      "version": "3.4.3",
       "active": true
     },
-    "packsCount": 85,
+    "packsCount": 108,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -485,6 +485,190 @@
         "indexSize": 6
       },
       {
+        "collection": "compendios-para-t20.pub-deuses-art-ameacas",
+        "name": "pub-deuses-art-ameacas",
+        "label": "Ameaças (Deuses de Arton)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 79
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-armas",
+        "name": "pub-deuses-art-armas",
+        "label": "Armas (Deuses de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 39
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-classes",
+        "name": "pub-deuses-art-classes",
+        "label": "Classes (Deuses de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-consumiveis",
+        "name": "pub-deuses-art-consumiveis",
+        "label": "Consumíveis (Deuses de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 34
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-diarios",
+        "name": "pub-deuses-art-diarios",
+        "label": "Diários (Deuses de Arton)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-equipamentos",
+        "name": "pub-deuses-art-equipamentos",
+        "label": "Equipamentos (Deuses de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 109
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-macros",
+        "name": "pub-deuses-art-macros",
+        "label": "Macros (Deuses de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-magias",
+        "name": "pub-deuses-art-magias",
+        "label": "Magias (Deuses de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 29
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-poderes",
+        "name": "pub-deuses-art-poderes",
+        "label": "Poderes (Deuses de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 582
+      },
+      {
+        "collection": "compendios-para-t20.pub-deuses-art-tabelas",
+        "name": "pub-deuses-art-tabelas",
+        "label": "Tabelas (Deuses de Arton)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 12
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-ameacas",
+        "name": "pub-herois-art-ameacas",
+        "label": "Ameaças (Heróis de Arton)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 20
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-armas",
+        "name": "pub-herois-art-armas",
+        "label": "Armas (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 61
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-bases",
+        "name": "pub-herois-art-bases",
+        "label": "Domínios & Bases (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 177
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-classes",
+        "name": "pub-herois-art-classes",
+        "label": "Classes (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 15
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-consumiveis",
+        "name": "pub-herois-art-consumiveis",
+        "label": "Consumíveis (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 81
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-diarios",
+        "name": "pub-herois-art-diarios",
+        "label": "Diários (Heróis de Arton)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-equipamentos",
+        "name": "pub-herois-art-equipamentos",
+        "label": "Equipamentos (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 280
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-macros",
+        "name": "pub-herois-art-macros",
+        "label": "Macros (Heróis de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-magias",
+        "name": "pub-herois-art-magias",
+        "label": "Magias (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 22
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-poderes",
+        "name": "pub-herois-art-poderes",
+        "label": "Poderes (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1075
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-racas",
+        "name": "pub-herois-art-racas",
+        "label": "Raças (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-tabelas",
+        "name": "pub-herois-art-tabelas",
+        "label": "Tabelas (Heróis de Arton)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 44
+      },
+      {
+        "collection": "compendios-para-t20.pub-herois-art-tesouros",
+        "name": "pub-herois-art-tesouros",
+        "label": "Tesouros (Heróis de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 65
+      },
+      {
         "collection": "compendios-para-t20.pub-livro-base-ameacas",
         "name": "pub-livro-base-ameacas",
         "label": "Ameaças (Livro Básico JdA)",
@@ -554,7 +738,7 @@
         "label": "Poderes (Livro Básico JdA)",
         "type": "Item",
         "locked": true,
-        "indexSize": 760
+        "indexSize": 820
       },
       {
         "collection": "compendios-para-t20.pub-livro-base-racas",
@@ -717,11 +901,11 @@
         "indexSize": 1
       }
     ],
-    "packFoldersCount": 285
+    "packFoldersCount": 287
   },
   "local_manifest": {
-    "version": "3.2.1",
-    "packsCount": 85
+    "version": "3.4.3",
+    "packsCount": 108
   },
   "pack_sync_match": true,
   "sample_doc_check": {

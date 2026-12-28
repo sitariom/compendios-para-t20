@@ -1,0 +1,95 @@
+{
+  "moduleVersion": "3.4.3",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "totalPacks": 123,
+  "world": "teste-compendios-para-t20",
+  "checks": {
+    "folderDepths": {
+      "deusesPoderes": {
+        "totalFolders": 80,
+        "maxDepth": 3,
+        "deepCount": 0
+      },
+      "livroBasicoPoderes": {
+        "totalFolders": 51,
+        "maxDepth": 3,
+        "deepCount": 0
+      },
+      "heroisPoderes": {
+        "totalFolders": 115,
+        "maxDepth": 3,
+        "deepCount": 0
+      }
+    },
+    "hygiene": {
+      "badOut": 0,
+      "badAtk": 0
+    },
+    "actors": {
+      "giganteMaximoAgarrar": {
+        "type": "formula",
+        "parts": [
+          [
+            "1d20+75",
+            "",
+            ""
+          ]
+        ],
+        "rollTotal": 86
+      },
+      "allihannaTentaculoManobra": {
+        "type": "formula",
+        "parts": [
+          [
+            "1d20+59",
+            "",
+            ""
+          ]
+        ]
+      },
+      "khalmyrSkills": {
+        "cava": 24,
+        "conh": 30,
+        "dipl": 38,
+        "guer": 34,
+        "intu": 40,
+        "inve": 34,
+        "nobr": 34,
+        "reli": 40
+      },
+      "aucharaiTrained": [
+        "acro:10",
+        "atle:9",
+        "fort:8",
+        "furt:15",
+        "inic:10",
+        "ladi:8",
+        "luta:20",
+        "perc:6",
+        "refl:18",
+        "vont:10"
+      ]
+    },
+    "compendiumUiObrigacoesVisible": true,
+    "compendiumUiObrigacoesCount": 8,
+    "compendiumUiObrigacoesSample": [
+      "Obrigações & Restrições: Aharadak",
+      "Obrigações & Restrições: Allihanna",
+      "Obrigações & Restrições: Arsenal",
+      "Obrigações & Restrições: Azgher",
+      "Obrigações & Restrições: Hyninn",
+      "Obrigações & Restrições: Kallyadranoch",
+      "Obrigações & Restrições: Khalmyr",
+      "Obrigações & Restrições: Lena"
+    ]
+  },
+  "errors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": [],
+  "failed404s": [
+    "https://lipesrpg.com.br/designer-(56).webp"
+  ]
+}

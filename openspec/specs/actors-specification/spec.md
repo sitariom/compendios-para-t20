@@ -509,3 +509,21 @@ In `tormenta20 1.5.015`, any embedded `arma` or `poder` roll with `type: "ataque
 - **WHEN** `checkV3FolderMaxDepthAndAttackRolls()` or `validateSpec()` runs
 - **THEN** validation fails reporting double addition with `@luta`
 - **AND** converting to `{ type: "formula", parts: [["1d20+75","",""]] }` passes with 0 errors
+
+### Requirement: NPC Save Sanity (Gate D22)
+Every non-legacy `npc` actor with `ND >= 4` SHALL NOT have all three saving throws (`fort`, `refl`, `vont`) simultaneously untrained with `outros === 0`. Every non-legacy `npc` with `ND >= 2` and `pv.max > 1` SHALL NOT have two or more saving throws simultaneously untrained with `outros === 0`. Summoned auto-fail minions with `pv.max === 1` are exempt.
+
+#### Scenario: Gate D22 catches wiped and partially wiped legacy saves
+- **GIVEN** a pack containing an `ND 15` NPC with all three saves wiped and an `ND 2` (`pv: 21`) NPC with `fort` and `refl` wiped
+- **WHEN** `checkV3NpcSaveSanity()` executes
+- **THEN** both actors are reported with Gate D22 errors
+- **AND** a summoned `pv: 1` minion with untrained saves is accepted
+
+### Requirement: Semantic Actor Deduplication and Canonical PDF Naming (Gate D23)
+Every non-legacy actor pack MUST reject exact normalized name duplicates and semantic stem duplicates (ignoring Portuguese prepositions and simple trailing plurals) sharing the same `ND`, `PV`, and `Defesa`. Canonical PDF spelling takes precedence over legacy typos (e.g., *Goblin de Sombreiro*, not *Sombrero*).
+
+#### Scenario: Gate D23 catches preposition/plural duplicate actors
+- **GIVEN** an actor pack containing both `Enxame Estirge` and `Enxame de Estirges` with `ND 5`, `PV 40`, and `Defesa 23`
+- **WHEN** `checkV3NoDuplicateActors()` or `validateSpec()` runs
+- **THEN** validation fails with a Gate D23 duplicate error
+- **AND** distinct variants (`Oxxdon` ND 2 vs `Oxxdon Imenso` ND 10) pass with 0 errors
