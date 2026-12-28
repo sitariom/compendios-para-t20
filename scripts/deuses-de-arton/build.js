@@ -174,12 +174,17 @@ async function main() {
 
   const rawItems = [
     ...(await loadModule('./items-classe-frade.js')),
+    ...(await loadModule('./items-deuses-devocao.js')),
+    ...(await loadModule('./items-deuses-menores-sistema.js')),
     ...(await loadModule('./items-fundamentalistas.js')),
     ...(await loadModule('./items-poderes-concedidos.js')),
     ...(await loadModule('./items-distincoes-1.js')),
     ...(await loadModule('./items-distincoes-2.js')),
+    ...(await loadModule('./items-distincoes-subpoderes.js')),
     ...(await loadModule('./items-equipamentos.js')),
+    ...(await loadModule('./items-indumentarias.js')),
     ...(await loadModule('./items-liturgicos-artefatos.js')),
+    ...(await loadModule('./items-artefatos-atores.js')),
     ...(await loadModule('./items-magias.js'))
   ].map(normalizeAndTagPower);
 

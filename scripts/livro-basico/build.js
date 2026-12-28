@@ -113,7 +113,14 @@ function normalizeAndTagPower(entry) {
   const name = String(item.name || '');
 
   // Características/habilidades atribuíveis a atores sem tipo próprio entram como Geral/Geral
-  if (name.startsWith('Condição: ')) {
+  if (name.startsWith('Devoção: ') || name.startsWith('Crenças & Objetivos: ') || name.startsWith('Obrigações & Restrições: ')) {
+    sys.tipo = 'geral';
+    sys.subtipo = 'geral';
+    addTag('Devoção');
+    if (!Array.isArray(entry.folderPath) || entry.folderPath.length === 0) {
+      entry.folderPath = ['Geral', 'Geral', 'Devoções'];
+    }
+  } else if (name.startsWith('Condição: ')) {
     sys.tipo = 'geral';
     sys.subtipo = 'geral';
     addTag('Condição');
@@ -269,6 +276,7 @@ async function main() {
     ...loadModule('./items-poderes-racas.js'),
     ...loadModule('./items-poderes-classes.js'),
     ...loadModule('./items-poderes.js'),
+    ...loadModule('./items-deuses-devocao.js'),
     ...loadModule('./items-parceiros.js'),
     ...loadModule('./items-condicoes.js'),
     ...loadModule('./items-doencas.js'),

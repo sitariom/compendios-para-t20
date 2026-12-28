@@ -267,7 +267,7 @@ test('Pastas !folders! determinísticas de PUB-LIVRO-BASICO separam Condições/
       if (k.startsWith('!folders!')) podFolders.push(JSON.parse(v));
     }
   });
-  assert.equal(podFolders.length, 47);
+  assert.equal(podFolders.length, 51); // 47 + 4 pastas de Devoções (Maiores/Crenças/Obrigações)
   const condF = podFolders.find((f) => f.name === 'Condições');
   const doenF = podFolders.find((f) => f.name === 'Doenças');
   const origF = podFolders.find((f) => f.name === 'Origens');
@@ -733,4 +733,18 @@ test('Integridade estrutural de PUB-DEUSES-DE-ARTON (10 packs, 79 atores/perigos
   assert.equal(macros, 8);
   assert.equal(svgItems, 0);
   assert.equal(badEffKeys, 0);
+});
+
+test('Gate D19 bloqueia attr.base!=value, cd=0 em conjuradores e citações duplicadas entre NPCs', () => {
+  const { checkV3ActorAttrAndCdIntegrity } = require('./validate-spec-conformance');
+  const a1 = detId('T:d19:a1');
+  const a2 = detId('T:d19:a2');
+  const m1 = detId('T:d19:m1');
+  const bad = checkV3ActorAttrAndCdIntegrity('TEST', 'd19-bad', [
+    { key: `!actors!${a1}`, doc: { _id: a1, name: 'NPC A', type: 'npc', system: { atributos: { for: { base: 5, value: 0 }, des: { base: 1, value: 1 } }, attributes: { cd: 0 }, detalhes: { biography: { value: '<blockquote>"Mesma fala!"</blockquote>' } } } } },
+    { key: `!actors!${a2}`, doc: { _id: a2, name: 'NPC B', type: 'npc', system: { atributos: { for: { base: 2, value: 2 }, des: { base: 1, value: 1 } }, attributes: { cd: 20 }, detalhes: { biography: { value: '<blockquote>"Mesma fala!"</blockquote>' } } } } },
+    { key: `!actors.items!${a1}.${m1}`, doc: { _id: m1, name: 'Luz', type: 'magia' } }
+  ]);
+  // attr desincronizado + cd<=0 + citação duplicada = 3
+  assert.equal(bad.bad, 3);
 });

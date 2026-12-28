@@ -4,14 +4,14 @@
  * Tormenta 20 — Deuses de Arton (JdA)
  * Capítulo 2: Distinções (PDF pp. 72–109; livro pp. 70–107)
  *
- * Cobre as primeiras 12 Distinções (12 Distinções + 12 Marcas + 57 poderes = 81 itens):
+ * Cobre as primeiras 12 Distinções (12 Distinções + 12 Marcas + 73 poderes = 97 itens):
  *  1. Bufão de Hyninn (pp. 70–72) — 5 poderes
  *  2. Cavaleiro da Luz (pp. 73–75) — 5 poderes
  *  3. Cavaleiro de Khalmyr (pp. 76–78) — 5 poderes
  *  4. Colecionador Monstruoso (pp. 79–81) — 5 poderes
  *  5. Dançarina de Marah (pp. 82–84) — 5 poderes
  *  6. Detetive de Tanna-Toh (pp. 85–87) — 5 poderes
- *  7. Exegeta do Akzath (pp. 88–91) — 2 poderes
+ *  7. Exegeta do Akzath (pp. 88–91) — 2 poderes-base + 16 conceitos independentes (8 Círculo Externo + 8 Círculo Interno)
  *  8. Forjador Litúrgico (pp. 92–94) — 5 poderes
  *  9. Guardião da Realidade (pp. 95–97) — 5 poderes
  * 10. Herói Henshin (pp. 98–101) — 5 poderes
@@ -25,6 +25,12 @@
  */
 
 const { makePowerEntry, buildActiveEffect, deityIcon, ICONS, safeIcon } = require('./helpers');
+const { detId } = require('../lib/v3-pack-writer');
+
+function akzathLink(name) {
+  const id = detId(`PUB-DEUSES-DE-ARTON:item:poder:${name}`);
+  return `@UUID[Compendium.compendios-para-t20.pub-deuses-art-poderes.Item.${id}]{${name}}`;
+}
 
 // Ícones .webp verificados em scripts/valid-system-icons.json (zero icons/svg/)
 const P = {
@@ -614,7 +620,10 @@ function buildDistincoes1() {
       marcaNome: 'Compreender o Akzath',
       lore: '<p><em>“Outros povos não goblinoides já seguem o Akzath. Logo todos serão duyshidakk.”</em></p><p>O Akzath é a filosofia cosmológica codificada por Thwor Khoshkothruk, que entende a Criação como um círculo de conceitos interligados onde tempo e causalidade linear não vigoram. Os exegetas do Akzath interpretam esses textos sagrados, lendo “previsões” e até deslocando pessoas e fatos no círculo para reescrever o passado.</p>',
       admissao: '<p>Não há um roteiro fixo: tudo depende de onde o candidato se encontra no círculo do Akzath. Aproximar-se de <em>Conhecimento</em>, <em>Eles</em> (afastamento radical, imersão em outra cultura), <em>Fora</em> (peregrinação ou experiência de quase morte), <em>Movimento</em> e <em>Continuidade</em> (vida errante de aventureiro) ou <em>Mudança</em> (isolamento meditativo ou prisão, evitando <em>Ignorância</em>) pode arrastar qualquer criatura — duyshidakk ou não — para esse destino.</p><p>Frequentemente, o candidato “descobre” em seu passado um evento ou mentor que se altera retrospectivamente ao deslocar-se no círculo, revelando sua vocação como exegeta.</p>',
-      poderes: ['Círculo Externo', 'Círculo Interno']
+      poderes: [
+        'Círculo Externo (8 conceitos independentes: Vida, Ignorância, Mudança, Fim, Morte, Conhecimento, Continuidade, Início)',
+        'Círculo Interno (8 conceitos independentes: Nós, Dentro, Estagnação, Trevas, Fora, Eles, Movimento, Luz)'
+      ]
     }),
     distMarca('Exegeta do Akzath', 'Compreender o Akzath', {
       page: 90,
@@ -625,13 +634,93 @@ function buildDistincoes1() {
       page: 90,
       img: P.controlarTempo,
       requisitos: 'treinado em Religião, devoto de Thwor.',
-      description: '<p><em>Há várias abordagens para o Akzath, todas igualmente libertadoras.</em></p><p>Escolha um dos conceitos abaixo presentes na roda externa do Akzath. Você recebe a habilidade relacionada. Você pode escolher este poder até três vezes para conceitos diferentes, mas a cada vez adicional deve escolher um conceito adjacente a outro que já possua de acordo com o diagrama do Akzath. Uma vez por dia você pode alterar todos os poderes desta distinção que tiver:</p><ul><li><strong>Vida.</strong> Quando você ou um aliado em alcance curto morre, você pode gastar 3 PM para que a criatura se mantenha viva por mais 1 rodada. Ela ainda sofre os demais efeitos do evento que a matou (dano, condições etc.) e irá morrer na rodada seguinte, a menos que eles sejam revertidos ou dissipados. Você pode usar esta habilidade mesmo que esteja inconsciente. <em>Efeito mágico.</em></li><li><strong>Ignorância.</strong> Quando uma criatura em alcance curto faz um teste de perícia ou usa uma habilidade com CD, você pode gastar 3 PM para impor uma penalidade de –5 nesse teste ou nessa CD (apenas para esse uso). <em>Efeito mágico.</em></li><li><strong>Mudança.</strong> Você pode rezar uma Missa (<em>Tormenta20</em>, p. 58) especial. Cada participante pode escolher uma característica que possui um atributo-chave (como Defesa, uma habilidade, uma perícia ou o modificador de dano de um item) e substituir esse atributo por outro a sua escolha pela duração do efeito da Missa.</li><li><strong>Fim.</strong> Você pode gastar uma ação completa e 5 PM para encerrar a cena atual e iniciar uma nova imediatamente. Isso encerra todos os efeitos com duração cena ou de até 10 minutos, mas permite que habilidades com usos limitados pela cena possam ser usadas novamente. Se os participantes da cena haviam rolado Iniciativa, ela deverá ser rolada novamente. Não afeta eventos narrativos, apenas a duração da cena, e não pode ser usada em uma cena iniciada por ela mesma. <em>Efeito mágico.</em></li><li><strong>Morte.</strong> Quando passa em um teste de Constituição para remover a condição sangrando, você recupera 1d8 PV para cada teste desses já feito nessa mesma cena. Além disso, sempre que faz um acerto crítico em combate ou reduz um inimigo a 0 PV, você recupera 1d8 PV. Se ultrapassar seu máximo, o excedente vira PV temporários (cumulativo até o dobro de seu nível de personagem). <em>Efeito mágico.</em></li><li><strong>Conhecimento.</strong> Você pode gastar 3 PM para expandir o conhecimento do Akzath a outros. Escolha uma perícia que exija treinamento. Até o fim da cena, você e seus aliados em alcance curto recebem os benefícios de ser treinado nela.</li><li><strong>Continuidade.</strong> Uma vez por rodada, quando uma habilidade ou item com duração instantânea é usada em um alvo em alcance curto, você pode gastar 3 PM para que esse efeito seja usado novamente na rodada seguinte sobre o mesmo alvo. Não pode ser usada em um efeito que já tenha sido repetido por ela. <em>Efeito mágico.</em></li><li><strong>Início.</strong> Você pode gastar 3 PM para criar uma bolha temporal, dentro da qual o tempo passa mais devagar. Funciona como congelar o tempo da magia <em>Controlar o Tempo</em> (<em>Tormenta20</em>, p. 187), exceto que fornece apenas 1 turno extra. Só funciona na primeira rodada de cada cena.</li></ul>'
+      description: `<p><em>Há várias abordagens para o Akzath, todas igualmente libertadoras.</em></p><p>Escolha um dos conceitos abaixo presentes na roda externa do Akzath. Você recebe a habilidade relacionada. Você pode escolher este poder até três vezes para conceitos diferentes, mas a cada vez adicional deve escolher um conceito adjacente a outro que já possua de acordo com o diagrama do Akzath. Uma vez por dia você pode alterar todos os poderes desta distinção que tiver:</p><ul><li>${akzathLink('Círculo Externo: Vida')} — Mantém você ou um aliado vivo por mais 1 rodada após morrer (3 PM).</li><li>${akzathLink('Círculo Externo: Ignorância')} — Impõe –5 em um teste ou CD de uma criatura em alcance curto (3 PM).</li><li>${akzathLink('Círculo Externo: Mudança')} — Reza uma Missa especial que troca o atributo-chave de uma característica.</li><li>${akzathLink('Círculo Externo: Fim')} — Encerra a cena atual e inicia uma nova imediatamente (ação completa, 5 PM).</li><li>${akzathLink('Círculo Externo: Morte')} — Recupera 1d8 PV ao remover sangrando, acertar crítico ou reduzir inimigo a 0 PV.</li><li>${akzathLink('Círculo Externo: Conhecimento')} — Torna você e aliados em alcance curto treinados em uma perícia (3 PM).</li><li>${akzathLink('Círculo Externo: Continuidade')} — Repete na rodada seguinte um efeito instantâneo usado em alcance curto (3 PM).</li><li>${akzathLink('Círculo Externo: Início')} — Cria uma bolha temporal que concede 1 turno extra na primeira rodada da cena (3 PM).</li></ul>`
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Vida', {
+      page: 90, execucao: 'reaction', custo: 3, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.', magico: true,
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Quando você ou um aliado em alcance curto morre, você pode gastar 3 PM para que a criatura se mantenha viva por mais 1 rodada. Ela ainda sofre os demais efeitos do evento que a matou (como dano, condições etc.) e irá morrer na rodada seguinte, a menos que eles sejam revertidos ou dissipados. Você pode usar esta habilidade mesmo que esteja inconsciente.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Ignorância', {
+      page: 90, execucao: 'reaction', custo: 3, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.', magico: true,
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Quando uma criatura em alcance curto faz um teste de perícia ou usa uma habilidade com CD, você pode gastar 3 PM para impor uma penalidade de –5 nesse teste ou nessa CD (apenas para esse uso).</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Mudança', {
+      page: 90, execucao: 'special', custo: 0, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.',
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Você pode rezar uma Missa (<em>Tormenta20</em>, p. 58) especial. Cada participante pode escolher uma característica que possui um atributo-chave (como Defesa, uma habilidade, uma perícia ou o modificador de dano de um item) e substituir esse atributo por outro a sua escolha pela duração do efeito da Missa.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Fim', {
+      page: 90, execucao: 'full', custo: 5, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.', magico: true,
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Você pode gastar uma ação completa e 5 PM para encerrar a cena atual e iniciar uma nova imediatamente. Isso encerra todos os efeitos com duração cena ou de até 10 minutos, mas permite que habilidades com usos limitados pela cena possam ser usadas novamente. Se os participantes da cena haviam rolado Iniciativa, ela deverá ser rolada novamente. Esta habilidade não afeta os eventos narrativos, apenas a duração da cena, e não pode ser usada em uma cena iniciada por ela mesma.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Morte', {
+      page: 90, execucao: 'passive', custo: 0, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.', magico: true,
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Quando passa em um teste de Constituição para remover a condição sangrando, você recupera 1d8 PV para cada teste desses já feito nessa mesma cena. Além disso, sempre que faz um acerto crítico em combate ou reduz um inimigo a 0 PV, você recupera 1d8 PV. Se recuperar mais pontos de vida dessa forma que o seu máximo, o excedente se torna PV temporários (cumulativo até o dobro de seu nível de personagem).</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Conhecimento', {
+      page: 90, execucao: 'free', custo: 3, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.',
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Você pode gastar 3 PM para expandir o conhecimento do Akzath a outros. Escolha uma perícia que exija treinamento. Até o fim da cena, você e seus aliados em alcance curto recebem os benefícios de ser treinado nela.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Continuidade', {
+      page: 90, execucao: 'reaction', custo: 3, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.', magico: true,
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Uma vez por rodada, quando uma habilidade ou item com duração instantânea é usada em um alvo em alcance curto, você pode gastar 3 PM para que esse efeito seja usado novamente na rodada seguinte sobre o mesmo alvo. Você não pode usar este poder em um efeito que já tenha sido repetido por ela.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Externo: Início', {
+      page: 90, execucao: 'free', custo: 3, img: P.controlarTempo,
+      requisitos: 'treinado em Religião, devoto de Thwor.',
+      description: '<p><em>Conceito da roda externa do Akzath.</em></p><p>Você pode gastar 3 PM para criar uma bolha temporal, dentro da qual o tempo passa mais devagar. Isso funciona como congelar o tempo da magia <em>Controlar o Tempo</em> (<em>Tormenta20</em>, p. 187), exceto que fornece apenas 1 turno extra. Este efeito só funciona na primeira rodada de cada cena.</p>'
     }),
     distPower('Exegeta do Akzath', 'Círculo Interno', {
       page: 91,
       img: P.maoDivindade,
       requisitos: 'conceito correspondente do Círculo Externo.',
-      description: '<p><em>A proximidade com todos os aspectos do Akzath é uma consequência natural para o exegeta.</em></p><p>Escolha um dos conceitos abaixo presentes na roda interna do Akzath. Você recebe a habilidade relacionada. Você pode escolher este poder até duas vezes para conceitos diferentes. Quando troca os poderes do Círculo Externo, você também pode trocar os do Círculo Interno:</p><ul><li><strong>Nós.</strong> No início de cada dia, escolha um número de aliados até o valor de sua Sabedoria. Até o final do dia, você e esses aliados compartilham um total de PV igual à soma dos PV de cada um. Dano, recuperação e perda de vida são aplicados a esse total (após RD e habilidades do alvo original). Se o total acabar, todos sofrem os efeitos de 0 PV ou menos (e cada um morre em seu limite individual). <em>Pré-requisito:</em> Vida.</li><li><strong>Dentro.</strong> Quando lança uma magia com alcance pessoal, você recebe +2 PM para gastar em aprimoramentos. <em>Pré-requisito:</em> Ignorância.</li><li><strong>Estagnação.</strong> Você pode gastar uma ação padrão e 3 PM para gerar um pulso de estagnação em uma esfera de 6m em alcance médio. Cada criatura nessa área sob um efeito com duração maior que instantânea deve fazer um teste de Vontade (CD Sab). Se falhar, todos estes efeitos são dissipados. <em>Pré-requisito:</em> Mudança.</li><li><strong>Trevas.</strong> Quando usa uma habilidade mágica que possui teste de resistência, você pode gastar 1 PM. Alvos que falharem na resistência não podem recuperar PV por 1 rodada. <em>Pré-requisito:</em> Fim.</li><li><strong>Fora.</strong> Quando usa uma habilidade mágica com efeito em área, você pode gastar 1 PM para excluir da área afetada uma quantidade de alvos igual à sua Sabedoria. <em>Pré-requisito:</em> Morte.</li><li><strong>Eles.</strong> Inimigos em alcance curto que você possa perceber sofrem penalidade de –2 em testes de ataque e rolagens de dano contra você (–5 se estiverem em alcance médio). <em>Pré-requisito:</em> Conhecimento.</li><li><strong>Movimento.</strong> Uma vez por rodada, quando uma criatura em alcance curto vai fazer uma ação de movimento para se deslocar, você pode gastar 2 PM. Ela deve fazer um teste de Fortitude (CD Sab); se falhar, perde a ação de movimento e você recebe uma ação de movimento adicional em seu próximo turno. <em>Pré-requisito:</em> Continuidade.</li><li><strong>Luz.</strong> Sempre que rolar o resultado máximo em um dado de cura ou dano de luz, role um dado extra e some ao resultado, repetindo até um limite de dados extras igual ao valor máximo do dado. <em>Pré-requisito:</em> Início.</li></ul>'
+      description: `<p><em>A proximidade com todos os aspectos do Akzath é uma consequência natural para o exegeta.</em></p><p>Escolha um dos conceitos abaixo presentes na roda interna do Akzath. Você recebe a habilidade relacionada. Você pode escolher este poder até duas vezes para conceitos diferentes. Cada conceito possui como pré-requisito um dos conceitos do Círculo Externo. Quando troca os poderes do Círculo Externo, você também pode trocar os do Círculo Interno:</p><ul><li>${akzathLink('Círculo Interno: Nós')} — Compartilha um único total de PV com aliados (pré-requisito: Vida).</li><li>${akzathLink('Círculo Interno: Dentro')} — +2 PM para aprimoramentos em magias de alcance pessoal (pré-requisito: Ignorância).</li><li>${akzathLink('Círculo Interno: Estagnação')} — Dissipa efeitos com duração maior que instantânea em esfera de 6m (3 PM; pré-requisito: Mudança).</li><li>${akzathLink('Círculo Interno: Trevas')} — Alvos que falhem na resistência não recuperam PV por 1 rodada (1 PM; pré-requisito: Fim).</li><li>${akzathLink('Círculo Interno: Fora')} — Exclui até Sab alvos de uma habilidade mágica em área (1 PM; pré-requisito: Morte).</li><li>${akzathLink('Círculo Interno: Eles')} — Inimigos sofrem –2 em ataque e dano contra você em alcance curto (–5 médio; pré-requisito: Conhecimento).</li><li>${akzathLink('Círculo Interno: Movimento')} — Anula deslocamento de criatura e ganha ação de movimento extra (2 PM; pré-requisito: Continuidade).</li><li>${akzathLink('Círculo Interno: Luz')} — Dados máximos de cura ou dano de luz explodem em dados extras (pré-requisito: Início).</li></ul>`
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Nós', {
+      page: 91, execucao: 'passive', custo: 0, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Vida.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>No início de cada dia, escolha um número de aliados até o valor de sua Sabedoria. Até o final do dia, em vez de pontos de vida individuais, você e esses aliados compartilham de um total de PV igual à soma dos PV de cada um. Dano, recuperação e perda de vida são aplicados a esse total (após aplicar quaisquer habilidades, como RD, do alvo original do dano). Entretanto, se o total de PV acabar, todos os personagens sofrem os efeitos de serem reduzidos a 0 PV ou menos (e cada um ainda morre no seu limite individual de pontos de vida).</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Dentro', {
+      page: 91, execucao: 'passive', custo: 0, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Ignorância.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>Quando lança uma magia com alcance pessoal, você recebe +2 PM para gastar em aprimoramentos.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Estagnação', {
+      page: 91, execucao: 'action', custo: 3, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Mudança.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>Você pode gastar uma ação padrão e 3 PM para gerar um pulso de estagnação em uma esfera de 6m em alcance médio. Cada criatura nessa área sob um efeito com duração maior que instantânea deve fazer um teste de Vontade (CD Sab). Se falhar, todos estes efeitos são dissipados.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Trevas', {
+      page: 91, execucao: 'free', custo: 1, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Fim.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>Quando usa uma habilidade mágica que possui teste de resistência, você pode gastar 1 PM. Se fizer isso, alvos que falharem na resistência não podem recuperar pontos de vida por 1 rodada.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Fora', {
+      page: 91, execucao: 'free', custo: 1, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Morte.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>Quando usa uma habilidade mágica com efeito em área, você pode gastar 1 PM. Se fizer isso, você pode excluir da área afetada uma quantidade de alvos igual à sua Sabedoria.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Eles', {
+      page: 91, execucao: 'passive', custo: 0, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Conhecimento.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>Inimigos em alcance curto que você possa perceber sofrem uma penalidade de –2 em testes de ataque e rolagens de dano contra você. Essa penalidade aumenta para –5 se estiverem em alcance médio.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Movimento', {
+      page: 91, execucao: 'reaction', custo: 2, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Continuidade.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>Uma vez por rodada, quando uma criatura em alcance curto vai fazer uma ação de movimento para se deslocar, você pode gastar 2 PM. Se fizer isso, a criatura deve fazer um teste de Fortitude (CD Sab). Se falhar, ela perde a ação de movimento e você recebe uma ação de movimento adicional em seu próximo turno.</p>'
+    }),
+    distPower('Exegeta do Akzath', 'Círculo Interno: Luz', {
+      page: 91, execucao: 'passive', custo: 0, img: P.maoDivindade,
+      requisitos: 'Círculo Externo: Início.',
+      description: '<p><em>Conceito da roda interna do Akzath.</em></p><p>Sempre que rolar o resultado máximo em um dado de cura ou dano de luz, role um dado extra e some ao resultado, repetindo até um limite de dados extras igual ao valor máximo do dado.</p>'
     }),
 
     // =========================================================================

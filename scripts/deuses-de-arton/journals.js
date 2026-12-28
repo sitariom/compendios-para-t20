@@ -90,14 +90,19 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
   const suraggelPowers = powers.filter((e) => e.item.system?.tipo === 'racial' && e.item.system?.subtipo === 'suraggel').map((e) => e.item);
   const autoridades = powers.filter((e) => e.folderPath?.[2] === 'Autoridades Divinas').map((e) => e.item);
   const fundamentalistas = powers.filter((e) => e.folderPath?.[2] === 'Fundamentalistas').map((e) => e.item);
+  const devocoes = powers.filter((e) => e.folderPath?.[2] === 'Devoções').map((e) => e.item);
+  const ordensClero = powers.filter((e) => e.folderPath?.[2] === 'Ordens & Clero').map((e) => e.item);
+  const menoresSistema = powers.filter((e) => e.folderPath?.[2] === 'Deuses Menores').map((e) => e.item);
   const dadivas = powers.filter((e) => e.folderPath?.[2] === 'Dádivas de Deuses Menores').map((e) => e.item);
   const concedidos = powers.filter((e) => e.item.system?.subtipo === 'concedido').map((e) => e.item);
   const distResumos = powers.filter((e) => e.item.name.startsWith('Distinção: ')).map((e) => e.item);
   const distMarcas = powers.filter((e) => e.item.name.startsWith('Marca da Distinção: ')).map((e) => e.item);
   const distPoderes = powers.filter((e) => e.item.system?.subtipo === 'distincao' && !e.item.name.startsWith('Marca da Distinção: ')).map((e) => e.item);
 
+  const indumentarias = itemEntries.filter((e) => e.folderPath?.[1] === 'Indumentárias Religiosas').map((e) => e.item);
   const liturgicos = itemEntries.filter((e) => e.folderPath?.[0] === 'Itens Litúrgicos').map((e) => e.item);
   const artefatos = itemEntries.filter((e) => e.folderPath?.[0] === 'Artefatos Divinos').map((e) => e.item);
+  const arsenalAvatares = itemEntries.filter((e) => e.folderPath?.[0] === 'Arsenal dos Avatares').map((e) => e.item);
 
   // =========================================================================
   // 1. Panteão & Guia do Devoto
@@ -194,6 +199,12 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
             sectionH2('Dogmas Fundamentalistas (Sacerdotes, Druidas & Paladinos)', fundamentalistas.length),
             '<p>Seguidores fanáticos recebem <strong>um poder concedido adicional</strong>, mas devem cumprir dogmas rígidos e empunhar apenas a arma favorita de sua divindade (pp. 11–32).</p>',
             gridLinks('item', fundamentalistas),
+            sectionH2('Devoções, Crenças & Obrigações (Maiores, Menores & Antigos)', devocoes.length),
+            gridLinks('item', devocoes),
+            sectionH2('Ordens & Clero (Sacerdotes, Druidas & Paladinos)', ordensClero.length),
+            gridLinks('item', ordensClero),
+            sectionH2('Indumentárias Religiosas', indumentarias.length),
+            gridLinks('item', indumentarias),
             sectionH2('Magias Divinas & Universais', spells.length),
             ...groupBy(spells, (s) => `${s.system?.circulo || 1}º Círculo — ${ESCOLA_LABELS[s.system?.escola] || 'Outras'}`).map(([grp, list]) => (
               `<h3>${escapeHtml(grp)}</h3>${gridLinks('item', list)}`
@@ -301,6 +312,8 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
             sectionH2('Dádivas de Deuses Menores', dadivas.length),
             '<p>Deuses menores em ascensão acumulam dádivas divinas conforme seu status divino (até 2 × status).</p>',
             gridLinks('item', dadivas),
+            sectionH2('Naturezas, Status Divino, Papéis & Parceiros de Deuses Menores', menoresSistema.length),
+            gridLinks('item', menoresSistema),
             sectionH2('Os 5 Antigos Deuses'),
             styledTable(
               ['Divindade', 'Antigo Título', 'Destino'],
@@ -319,6 +332,8 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
           [
             sectionH2('Artefatos Divinos', artefatos.length),
             gridLinks('item', artefatos),
+            sectionH2('Arsenal dos Avatares & Entidades', arsenalAvatares.length),
+            gridLinks('item', arsenalAvatares),
             sectionH2('Itens Litúrgicos', liturgicos.length),
             '<p>Itens litúrgicos são identificados exclusivamente com <strong>Religião</strong> (devotos do deus associado recebem +5).</p>',
             gridLinks('item', liturgicos)

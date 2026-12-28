@@ -483,3 +483,11 @@ Every non-legacy `npc` actor biography MUST provide an immersive background/lore
 - **WHEN** `rodar-atores.js --apply` runs on those publications
 - **THEN** extracted actors use 2-Minute Tabletop `.png` tokens and verbatim PDF two-voice biographies
 - **AND** `validate:conformance` passes with 0 errors
+
+### Requirement: Synchronized NPC Attributes, Caster CD & Unique Quotes (Gate D19)
+Every `npc` actor in a v3 publication pack MUST synchronize `system.atributos.<atr>.base === system.atributos.<atr>.value`, declare `system.attributes.cd > 0` whenever embedded spells exist, carry a unique 1st-blockquote quote (`#800000`) within its pack, and provide a real lore description rather than a repeated template.
+
+#### Scenario: Gate D19 rejects desynchronized attributes, zero CD casters, and repeated quotes
+- **GIVEN** a synthetic NPC pack with `for.base: 5, for.value: 0`, an embedded spell with `attributes.cd: 0`, and two NPCs sharing the same quote
+- **WHEN** `checkV3ActorAttrAndCdIntegrity()` or `validateSpec()` runs
+- **THEN** validation fails with 3 explicit Gate D19 errors identifying each defect

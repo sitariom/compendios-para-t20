@@ -277,7 +277,15 @@ module.exports = function buildPoderesConcedidos() {
       deities: ['Megalokk'],
       page: 43,
       magico: true,
-      description: 'Você aprende e pode lançar Conjurar Monstro e pode lançar e sustentar essa magia sem violar suas Obrigações & Restrições. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.'
+      description: 'Você aprende e pode lançar Conjurar Monstro e pode lançar e sustentar essa magia sem violar suas Obrigações & Restrições. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.',
+      effects: [
+        effOff(
+          'Chamado Monstruoso (–1 PM Conjurar Monstro)',
+          deityIcon('Megalokk'),
+          'Ative ao lançar Conjurar Monstro caso tenha aprendido a magia novamente.',
+          [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        )
+      ]
     }),
 
     power('Companheiro Celeste', {
@@ -676,7 +684,15 @@ module.exports = function buildPoderesConcedidos() {
       deities: ['Tanna-Toh'],
       page: 46,
       magico: true,
-      description: 'Você aprende e pode lançar Comando. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.'
+      description: 'Você aprende e pode lançar Comando. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.',
+      effects: [
+        effOff(
+          'Palavra de Poder (–1 PM Comando)',
+          deityIcon('Tanna-Toh'),
+          'Ative ao lançar Comando caso tenha aprendido a magia novamente.',
+          [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        )
+      ]
     }),
 
     power('Passo Sombrio', {
@@ -835,8 +851,14 @@ module.exports = function buildPoderesConcedidos() {
         effOn(
           'Terror Profundo (+2 Intimidação)',
           deityIcon('Kallyadranoch'),
-          'Concede +2 em Intimidação (e +2 na CD de seus efeitos de medo).',
+          'Concede +2 em Intimidação.',
           [{ key: 'system.pericias.inti.outros', mode: 2, value: '2' }]
+        ),
+        effOff(
+          'Terror Profundo (+2 CD efeitos de medo)',
+          deityIcon('Kallyadranoch'),
+          'Ative ao usar efeitos de medo (+2 na CD).',
+          [{ key: 'system.attributes.cd', mode: 2, value: '2' }]
         )
       ]
     }),
@@ -860,7 +882,15 @@ module.exports = function buildPoderesConcedidos() {
       deities: ['Allihanna'],
       page: 47,
       magico: true,
-      description: 'Você aprende e pode lançar a magia Caminhos da Natureza. Se aprender essa magia, o custo dela diminui em –1 PM.'
+      description: 'Você aprende e pode lançar a magia Caminhos da Natureza. Se aprender essa magia, o custo dela diminui em –1 PM.',
+      effects: [
+        effOff(
+          'Trilha Desimpedida (–1 PM Caminhos da Natureza)',
+          deityIcon('Allihanna'),
+          'Ative ao lançar Caminhos da Natureza caso tenha aprendido a magia novamente.',
+          [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        )
+      ]
     }),
 
     power('Ushultt', {

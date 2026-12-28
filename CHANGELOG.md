@@ -1,5 +1,29 @@
 # Changelog
 
+## v3.4.1 - 2026-12-27
+
+- **Correções integrais de atores (`PUB-DEUSES-DE-ARTON`), taxonomia divina & Deuses Menores, poderes multi-uso, artefatos standalone, retroatividade em `PUB-LIVRO-BASICO`, Gate D19 e evolução OpenSpec/SDD (Regras 30–32)**:
+  - **Fidelidade de todos os 76 NPCs (`scripts/deuses-de-arton/actors-shared.js`, `scripts/data/biografias-voz-e-reporte.json`)**:
+    - Corrigidos os 8 NPCs legados com `atributos.<atr>.base !== value` (`Aucharai`, `Eiradaan Guardião`, `Eiradaan Nobre`, `Lamashtu, Rainha dos Massacres`, `Sátiro Arqueiro`, `Sílfide Encantadora`, `Sílfide Travessa`, `Velha Bruxa`) → `0` divergências nos 76 NPCs.
+    - Recalculados `defesa`, `cd`, `nd`, `pv/pm`, `pericias` e ataques exatos do PDF (ex.: *Lamashtu* Def `65` / CD `51` / 6 armas `+58`, *Abahddon* Def `64` / CD `51` / *Kazidhaan* `+64`, *Avatar de Khalmyr* Def `66` / CD `52` / perícias `22/32/30/22/38/58/58`, *Avatar de Arsenal* Ref `17` / CD `47`, *Allaraz* CD `40`, *Gizzehi* CD `35`, *Aspecto de Lin-Wu* CD `20`, *Gigante Máximo* `Tapa +65` / CD `55`, *Avatar de Nimb* ND `S+` / CD `55`).
+    - Reescritas **76/76 citações únicas** (`#800000`), **76 descrições reais do PDF** (≥ 180 chars, sem templates/citações coladas na biografia) e **76/76 reportes únicos** de Grunk (`#006400`, zero travessão).
+  - **Novos módulos `PUB-DEUSES-DE-ARTON` (`519 → 776` itens standalone em `pub-deuses-art-*`)**:
+    - `scripts/deuses-de-arton/items-deuses-devocao.js`: **120 poderes** de Devoção, Crenças & Objetivos, Obrigações & Restrições e clero (20 Deuses Maiores, 3 Deuses Menores em destaque [`Gwendolynn`, `Mauziell`, `Tibar`], 5 Deuses Antigos/Depostos [`Glórienn`, `Keenn`, `Ragnar`, `Tauron`, `Tilliann`], 21 Sacerdotes, 6 Druidas e 9 Paladinos).
+    - `scripts/deuses-de-arton/items-indumentarias.js`: **36 `equipamento` (`vestuario`)** de Indumentária litúrgica (21 Sacerdotes, 6 Druidas, 9 Paladinos) com 36 `ActiveEffects` situacionais.
+    - `scripts/deuses-de-arton/items-deuses-menores-sistema.js`: **19 poderes** do subsistema de Deuses Menores (5 Naturezas, 5 Status Divinos 1–5, 5 Papéis & Culto incl. `Guardião Divino (Deus Menor)` desambiguado da magia canônica, 4 Parceiros Divinos; 8 `ActiveEffects`).
+    - `scripts/deuses-de-arton/items-artefatos-atores.js`: **30 itens standalone** extraídos de atores (13 *Artefatos Divinos* incl. *Armadura de Arsenal*, *Martelo dos Trovões*, *Belo Presente (Adaga)* + 17 *Arsenal dos Avatares* incl. *Kazidhaan* e 6 armas de *Lamashtu*; 9 `ActiveEffects`).
+    - `scripts/deuses-de-arton/items-distincoes-1.js`: *Exegeta do Akzath* desdobrado em **16 poderes independentes** (`Círculo Externo` ×8 + `Círculo Interno` ×8) com links `@UUID`.
+    - `scripts/deuses-de-arton/items-distincoes-subpoderes.js`: **36 sub-poderes independentes** extraídos dos 5 poderes de Distinção multi-opção restantes (`Cabriolas de Bobo` ×8, `Forma Monstruosa` ×11, `Informantes` ×6, `Pose de Combate` ×7, `Barganha Planar` ×4; 3 `ActiveEffects`).
+    - Auditoria e enriquecimento de `ActiveEffects` em `items-{equipamentos,liturgicos-artefatos,poderes-concedidos,distincoes-2}.js` (`89 → 119`, +30 efeitos; correção de `Penas do Predador Primal` para `walk.bonus`).
+  - **Retroativo em `PUB-LIVRO-BASICO` (`scripts/livro-basico/items-deuses-devocao.js`, `build.js`, `journals.js`)**:
+    - **60 poderes** (`Devoção:`, `Crenças & Objetivos:`, `Obrigações & Restrições:` dos 20 Deuses Maiores) linkados no diário *4. Deuses do Panteão (20 Deuses)* (`pub-livro-base-poderes`: `760 → 820` poderes, `47 → 51` pastas; `1.454` itens standalone no livro).
+  - **Gate D19, Travas Fail-Fast & OpenSpec / SDD**:
+    - `scripts/validate-spec-conformance.js`: **Gate D19 (`checkV3ActorAttrAndCdIntegrity`)** bloqueando `attr.base !== attr.value`, conjuradores com `cd <= 0` e citações duplicadas entre NPCs.
+    - `scripts/lib/v3-pack-writer.js`: travas fail-fast correspondentes durante a gravação dos packs.
+    - `scripts/test-v3-gates.js`: teste do Gate D19 + atualização de contagem de pastas de `PUB-LIVRO-BASICO` (`47 → 51`).
+    - `openspec/config.yaml` (Regras **30–32**), 3 specs atualizados com cenários BDD (`actors-specification`, `audit-validation-remediation-loop`, `publicacoes-t20-valido`) e change `2026-12-27-v3-4-1-gate-d19-actors-and-deities`.
+  - **Documentação & Validações**: `README.md` atualizado com os números reais (`9.969` docs principais / `56.240` registros LevelDB, Gates D1–D19, Regras 1–32); `openspec validate --specs` (**14/14**), `qmd update` (**10/10**), `npm run ci:v3` (**39/39** testes · `audit` **100%** · **66.020 checagens, 0 erros**, Gate D5 **5.969 links, 0 erros**, Gate D12 **43/43** packs).
+
 ## v3.4.0 - 2026-12-27
 
 - **Processamento integral de *Tormenta 20 — Deuses de Arton (JdA)* (`PUB-DEUSES-DE-ARTON`), re-auditoria completa das 324 páginas, Gate D18 e atualização do `README.md`**:

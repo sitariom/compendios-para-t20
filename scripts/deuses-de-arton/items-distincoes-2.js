@@ -313,7 +313,15 @@ function buildDistincoes2() {
     distMarca('Numeromante', 'Matemágica para Iniciantes', {
       page: 114,
       img: P.grimorio,
-      description: '<p>Um numeromante enxerga a magia escondida nos números.</p><p>Sempre que você lançar uma magia com um custo em PM igual a um quadrado perfeito (1, 4, 9, 16, 25, 36 etc.), o custo de sua próxima magia lançada até o fim da cena diminui em –1 PM.</p>'
+      description: '<p>Um numeromante enxerga a magia escondida nos números.</p><p>Sempre que você lançar uma magia com um custo em PM igual a um quadrado perfeito (1, 4, 9, 16, 25, 36 etc.), o custo de sua próxima magia lançada até o fim da cena diminui em –1 PM.</p>',
+      effects: [
+        effOff(
+          'Matemágica para Iniciantes (–1 PM)',
+          P.grimorio,
+          'Ative na próxima magia lançada até o fim da cena após lançar uma magia com custo em PM igual a um quadrado perfeito.',
+          [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        )
+      ]
     }),
     distPower('Numeromante', 'Aplicar Constante M', {
       page: 114,
@@ -514,7 +522,15 @@ function buildDistincoes2() {
       custo: 0,
       img: P.joia,
       requisitos: 'Sincretismo Oportuno.',
-      description: '<p>O perdão dos deuses tem um preço. E na mão do pregador é mais barato.</p><p>Quando um aliado em alcance curto faz um teste de perícia, ele pode gastar 3 PM para rolar novamente esse teste. Se ele fizer isso, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena igual ao total de poderes da distinção que possui. Esses pontos temporários desaparecem no fim da cena.</p>'
+      description: '<p>O perdão dos deuses tem um preço. E na mão do pregador é mais barato.</p><p>Quando um aliado em alcance curto faz um teste de perícia, ele pode gastar 3 PM para rolar novamente esse teste. Se ele fizer isso, você recebe 1 PM temporário cumulativo. Você pode ganhar um máximo de PM temporários por cena igual ao total de poderes da distinção que possui. Esses pontos temporários desaparecem no fim da cena.</p>',
+      effects: [
+        effOff(
+          'Vender Indulgências (+1 PM temp)',
+          P.joia,
+          'Ative quando um aliado em alcance curto gastar 3 PM para rolar novamente um teste de perícia (cumulativo até o total de poderes da distinção).',
+          [{ key: 'system.attributes.pm.temp', mode: 2, value: '1' }]
+        )
+      ]
     }),
 
     // =========================================================================
@@ -538,7 +554,15 @@ function buildDistincoes2() {
     distMarca('Sombra de Tenebra', 'Ameaça das Sombras', {
       page: 123,
       img: P.ataqueFurtivoEsp,
-      description: '<p>Para o sombra de Tenebra, as trevas revelam as fraquezas dos inimigos.</p><p>Se estiver em uma área de escuridão, você pode usar a habilidade Ataque Furtivo +1d6. Se já possui a habilidade, o bônus é cumulativo.</p>'
+      description: '<p>Para o sombra de Tenebra, as trevas revelam as fraquezas dos inimigos.</p><p>Se estiver em uma área de escuridão, você pode usar a habilidade Ataque Furtivo +1d6. Se já possui a habilidade, o bônus é cumulativo.</p>',
+      effects: [
+        effOff(
+          'Ameaça das Sombras (+1d6 Ataque Furtivo)',
+          P.ataqueFurtivoEsp,
+          'Ative ao realizar um Ataque Furtivo em uma área de escuridão.',
+          [{ key: 'system.modificadores.dano.geral', mode: 2, value: '1d6' }]
+        )
+      ]
     }),
     distPower('Sombra de Tenebra', 'Caminhar nas Trevas', {
       page: 123,
@@ -733,7 +757,15 @@ function buildDistincoes2() {
       page: 129,
       img: P.cajadoPoder,
       requisitos: 'Bênção do Patrono.',
-      description: '<p>Qualquer que seja sua origem, todo sumo-sacerdote é um canal para os milagres divinos.</p><p>Você recebe a habilidade Magias, como um clérigo de nível igual ao dobro dos poderes da distinção que você possui. Se já possui essa habilidade, em vez disso soma sua Sabedoria no limite de PM que pode gastar em magias divinas e em seu total de PM (cumulativo com efeitos que já o fazem).</p>'
+      description: '<p>Qualquer que seja sua origem, todo sumo-sacerdote é um canal para os milagres divinos.</p><p>Você recebe a habilidade Magias, como um clérigo de nível igual ao dobro dos poderes da distinção que você possui. Se já possui essa habilidade, em vez disso soma sua Sabedoria no limite de PM que pode gastar em magias divinas e em seu total de PM (cumulativo com efeitos que já o fazem).</p>',
+      effects: [
+        effOff(
+          'Presente dos Deuses (+Sab em PM)',
+          P.cajadoPoder,
+          'Ative se já possuir a habilidade Magias (soma Sabedoria ao total de PM e ao limite de PM em magias divinas).',
+          [{ key: 'system.attributes.pm.bonus.total', mode: 2, value: '@sab' }]
+        )
+      ]
     }),
     distPower('Sumo-Sacerdote', 'Punição Divina', {
       page: 129,
@@ -948,7 +980,15 @@ function buildDistincoes2() {
       page: 141,
       img: P.imunidadeDraconica,
       requisitos: 'devoto de Kallyadranoch, treinado em Cavalgar.',
-      description: '<p>O corpo do tirano manifesta o elemento de seu companheiro dragão.</p><p>Você se torna imune à Aura Aterradora de dragões e recebe redução de dano 10 contra o tipo de dano do sopro do seu companheiro dragão. Além disso, se possuir o poder Escamas Dracônicas, os bônus fornecidos por ele aumentam para +5.</p>'
+      description: '<p>O corpo do tirano manifesta o elemento de seu companheiro dragão.</p><p>Você se torna imune à Aura Aterradora de dragões e recebe redução de dano 10 contra o tipo de dano do sopro do seu companheiro dragão. Além disso, se possuir o poder Escamas Dracônicas, os bônus fornecidos por ele aumentam para +5.</p>',
+      effects: [
+        effOff(
+          'Aspecto de Kallyadranoch (RD 10 — Elemento do Dragão)',
+          P.imunidadeDraconica,
+          'Ative e ajuste a chave de resistência para o tipo de dano do sopro do companheiro dragão (ácido, eletricidade, fogo ou frio).',
+          [{ key: 'system.tracos.resistencias.fogo.bonus', mode: 2, value: '10' }]
+        )
+      ]
     }),
     distPower('Tirano do Terceiro', 'Apoteose do Terceiro', {
       page: 141,
@@ -960,14 +1000,15 @@ function buildDistincoes2() {
       description: '<p>Graças à magia do Terceiro, o tirano e seu dragão podem se tornar verdadeiramente um.</p><p>Se estiver com seu companheiro dragão e sob efeito de Ira Dracônica, você pode gastar uma ação completa e 10 PM para se fundir a ele com duração sustentada. Você continua recebendo os benefícios de seu dragão, mas seu tipo muda para monstro e seu tamanho muda para Grande, e você recebe imunidade contra o tipo de dano do seu parceiro, deslocamento de voo 18m e +2 em Força, Constituição, Inteligência e Carisma (esse aumento não oferece PV, PM ou perícias adicionais). Além disso, recebe uma arma natural de mordida (1d8, crítico x2, perfuração); uma vez por rodada, quando usa a ação agredir para atacar com outra arma, você pode gastar 1 PM para fazer um ataque corpo a corpo de mordida (se já possuir uma mordida, em vez disso seu dano aumenta em dois passos).</p>',
       effects: [
         effOff(
-          'Apoteose do Terceiro (+2 For, Con, Int, Car)',
+          'Apoteose do Terceiro (+2 For, Con, Int, Car; voo 18m)',
           P.metamorfoseDraconica,
-          'Ative enquanto fundido ao companheiro dragão (não oferece PV, PM ou perícias adicionais; também concede tamanho Grande, voo 18m, imunidade elemental e mordida 1d8).',
+          'Ative enquanto fundido ao companheiro dragão (não oferece PV, PM ou perícias adicionais; também concede tamanho Grande, imunidade elemental e mordida 1d8).',
           [
             { key: 'system.atributos.for.bonus', mode: 2, value: '2' },
             { key: 'system.atributos.con.bonus', mode: 2, value: '2' },
             { key: 'system.atributos.int.bonus', mode: 2, value: '2' },
-            { key: 'system.atributos.car.bonus', mode: 2, value: '2' }
+            { key: 'system.atributos.car.bonus', mode: 2, value: '2' },
+            { key: 'system.attributes.movement.fly.base', mode: 5, value: '18' }
           ]
         )
       ]
