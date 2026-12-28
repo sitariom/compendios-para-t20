@@ -118,7 +118,17 @@ function buildAventura() {
       page: 48,
       folderPath,
       tags: ['Deuses de Arton', 'Religioso', 'Aventura'],
-      description: '<p>Este item parece uma maça, mas sua cabeça é um reservatório de água benta feito de metal perfurado. Você pode gastar uma ação padrão para dispersar uma dose de água benta (normal ou concentrada) em um <strong>cone de 4,5m</strong>; a CD para resistir à água benta aumenta em <strong>+2</strong>. Um aspersório pode armazenar até 3 doses de água benta. Carregá-lo exige uma ação completa e o gasto das doses.</p>'
+      description: '<p>Este item parece uma maça, mas sua cabeça é um reservatório de água benta feito de metal perfurado. Você pode gastar uma ação padrão para dispersar uma dose de água benta (normal ou concentrada) em um <strong>cone de 4,5m</strong>; a CD para resistir à água benta aumenta em <strong>+2</strong>. Um aspersório pode armazenar até 3 doses de água benta. Carregá-lo exige uma ação completa e o gasto das doses.</p>',
+      effects: [
+        eff({
+          name: 'Aspersório (+2 CD água benta)',
+          img: EQ('maca.webp'),
+          disabled: true,
+          origin: 'Aspersório',
+          description: 'Ative ao dispersar água benta com o aspersório (+2 na CD para resistir).',
+          changes: [{ key: 'system.attributes.cd', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Cajado de Pastor',
@@ -130,7 +140,20 @@ function buildAventura() {
       page: 48,
       folderPath,
       tags: ['Deuses de Arton', 'Religioso', 'Aventura'],
-      description: '<p>Um cajado comprido, com uma extremidade reta e a outra em semicírculo. Usado originalmente para guiar ovelhas, é símbolo de algumas religiões pacíficas e campestres. Se você rezar uma <em>Missa</em> (<em>Tormenta20</em>, p. 58) usando um cajado de pastor, cada participante recebe <strong>5 PV e 1 PM temporários</strong> (cumulativos com os efeitos da missa).</p>'
+      description: '<p>Um cajado comprido, com uma extremidade reta e a outra em semicírculo. Usado originalmente para guiar ovelhas, é símbolo de algumas religiões pacíficas e campestres. Se você rezar uma <em>Missa</em> (<em>Tormenta20</em>, p. 58) usando um cajado de pastor, cada participante recebe <strong>5 PV e 1 PM temporários</strong> (cumulativos com os efeitos da missa).</p>',
+      effects: [
+        eff({
+          name: 'Cajado de Pastor (+5 PV e +1 PM temporários)',
+          img: GE('cajado-arcano.webp'),
+          disabled: true,
+          origin: 'Cajado de Pastor',
+          description: 'Ative em participantes de uma Missa rezada com o cajado de pastor.',
+          changes: [
+            { key: 'system.attributes.pv.temp', mode: 2, value: '5' },
+            { key: 'system.attributes.pm.temp', mode: 2, value: '1' }
+          ]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Cálice Consagrado',
@@ -209,8 +232,11 @@ function buildAventura() {
           img: IM('amuleto.webp'),
           disabled: true,
           origin: 'Patuá',
-          description: 'Ative se possuir uma devoção (RD 2/mundano; resistência a magia +1 é situacional).',
-          changes: [{ key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '2' }]
+          description: 'Ative se possuir uma devoção (RD 2/mundano e resistência a magia +1).',
+          changes: [
+            { key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '2' },
+            { key: 'system.tracos.resistencias.magia.bonus', mode: 2, value: '1' }
+          ]
         })
       ]
     }),
@@ -361,7 +387,24 @@ function buildVestuario() {
       page: 49,
       folderPath,
       tags: ['Deuses de Arton', 'Religioso', 'Vestuário'],
-      description: '<p>Para o sacerdote que dedica sua vida à fé, mas não de forma tão extrema quanto os monges, uma roupa mais atraente e confortável. A aparência desta batina varia muito de acordo com a religião do devoto, mas ela sempre concede <strong>+2 em testes de perícias baseadas em Carisma</strong> com devotos da mesma divindade.</p>'
+      description: '<p>Para o sacerdote que dedica sua vida à fé, mas não de forma tão extrema quanto os monges, uma roupa mais atraente e confortável. A aparência desta batina varia muito de acordo com a religião do devoto, mas ela sempre concede <strong>+2 em testes de perícias baseadas em Carisma</strong> com devotos da mesma divindade.</p>',
+      effects: [
+        eff({
+          name: 'Hábito Sacerdotal (+2 Carisma vs. mesma devoção)',
+          img: GE('traje-de-sacerdote.webp'),
+          disabled: true,
+          origin: 'Hábito Sacerdotal',
+          description: 'Ative em testes de perícias baseadas em Carisma com devotos da mesma divindade.',
+          changes: [
+            { key: 'system.pericias.ades.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.atua.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.dipl.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.enga.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.inti.outros', mode: 2, value: '2' },
+            { key: 'system.pericias.joga.outros', mode: 2, value: '2' }
+          ]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Manto de Alto Sacerdote',
@@ -405,7 +448,7 @@ function buildVestuario() {
           description: 'Ative enquanto estiver em forma selvagem.',
           changes: [
             { key: 'system.pericias.atle.outros', mode: 2, value: '2' },
-            { key: 'system.attributes.movement.walk.base', mode: 2, value: '3' }
+            { key: 'system.attributes.movement.walk.bonus', mode: 2, value: '3' }
           ]
         })
       ]
@@ -652,7 +695,17 @@ function buildAlquimicosPreparados() {
       page: 52,
       folderPath,
       tags: ['Deuses de Arton', 'Alquímico', 'Preparado'],
-      description: '<p>Estes bastões delgados podem ser acesos, lentamente liberando um cheiro agradável no ambiente. Como alternativa, incensos podem ser grânulos queimados em braseiros. Seja como for, a atmosfera criada pela queima de um incenso facilita a conexão com os deuses. Se gastar um incenso como parte de uma <em>Missa</em>, cada participante recebe <strong>2 PM temporários</strong> (cumulativos com os efeitos da Missa).</p>'
+      description: '<p>Estes bastões delgados podem ser acesos, lentamente liberando um cheiro agradável no ambiente. Como alternativa, incensos podem ser grânulos queimados em braseiros. Seja como for, a atmosfera criada pela queima de um incenso facilita a conexão com os deuses. Se gastar um incenso como parte de uma <em>Missa</em>, cada participante recebe <strong>2 PM temporários</strong> (cumulativos com os efeitos da Missa).</p>',
+      effects: [
+        eff({
+          name: 'Incenso (+2 PM temporários)',
+          img: GE('bomba-fumaca.webp'),
+          disabled: true,
+          origin: 'Incenso',
+          description: 'Ative em participantes de uma Missa na qual o incenso foi gasto.',
+          changes: [{ key: 'system.attributes.pm.temp', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Lucidílico',
@@ -749,7 +802,17 @@ function buildAlquimicosCatalisadores() {
       page: 52,
       folderPath,
       tags: ['Deuses de Arton', 'Alquímico', 'Catalisador'],
-      description: '<p>Este pequeno frasco cristalino contém uma gota de um líquido luminoso. Fornece <strong>+2 na CD de magias de luz</strong>.</p>'
+      description: '<p>Este pequeno frasco cristalino contém uma gota de um líquido luminoso. Fornece <strong>+2 na CD de magias de luz</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Frasco de Luz (+2 CD magias de luz)',
+          img: IM('gema-da-luminosidade.webp'),
+          disabled: true,
+          origin: 'Frasco de Luz',
+          description: 'Ative ao usar o frasco como catalisador em uma magia de luz.',
+          changes: [{ key: 'system.attributes.cd', mode: 2, value: '2' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Lantejoula',
@@ -762,7 +825,17 @@ function buildAlquimicosCatalisadores() {
       page: 52,
       folderPath,
       tags: ['Deuses de Arton', 'Alquímico', 'Catalisador'],
-      description: '<p>Um pequeno pedaço de um material reflexivo, que é consumido como parte da magia. Diminui o custo de <strong>magias de ilusão em –1 PM</strong>.</p>'
+      description: '<p>Um pequeno pedaço de um material reflexivo, que é consumido como parte da magia. Diminui o custo de <strong>magias de ilusão em –1 PM</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Lantejoula (–1 PM magias de ilusão)',
+          img: GE('po-de-cristal.webp'),
+          disabled: true,
+          origin: 'Lantejoula',
+          description: 'Ative ao usar a lantejoula como catalisador em uma magia de ilusão.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Pena de Anjo',
@@ -788,7 +861,17 @@ function buildAlquimicosCatalisadores() {
       page: 52,
       folderPath,
       tags: ['Deuses de Arton', 'Alquímico', 'Catalisador'],
-      description: '<p>Este fragmento de escuridão sólida reduz em <strong>–1 PM</strong> o custo de magias de trevas.</p>'
+      description: '<p>Este fragmento de escuridão sólida reduz em <strong>–1 PM</strong> o custo de magias de trevas.</p>',
+      effects: [
+        eff({
+          name: 'Pedra de Sombras (–1 PM magias de trevas)',
+          img: GE('terra-de-cemiterio.webp'),
+          disabled: true,
+          origin: 'Pedra de Sombras',
+          description: 'Ative ao usar a pedra de sombras como catalisador em uma magia de trevas.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Vela Eclesiástica',
@@ -850,7 +933,15 @@ function buildAlimentacao() {
     prato('Frescor de Nimb', 1, 'Nimb', GE('refeicao-comum.webp'), 53,
       '<p>Mesmo os paladares mais refinados têm dificuldade em descrever o frescor de Nimb. Ao ingerir este prato, escolha um deus aleatoriamente. Você recebe o benefício do prato desse deus (se for Nimb, role novamente duas vezes, repetindo isso sempre que rolar o Deus do Caos).</p>'),
     prato('Joia do Deserto', 5, 'Azgher', GE('refeicao-comum.webp'), 53,
-      '<p>Este doce a base de tâmaras mostra o amor do povo de Azgher por seu patrono. Uma vez até o fim do dia, você pode fazer uma arma corpo a corpo de corte que esteja empunhando se cobrir de chamas. Ela causa <strong>+1d6 pontos de dano de fogo</strong> (ou +2d6 contra mortos-vivos). As chamas duram até você acertar três ataques ou até o fim da cena (o que acontecer primeiro).</p>'),
+      '<p>Este doce a base de tâmaras mostra o amor do povo de Azgher por seu patrono. Uma vez até o fim do dia, você pode fazer uma arma corpo a corpo de corte que esteja empunhando se cobrir de chamas. Ela causa <strong>+1d6 pontos de dano de fogo</strong> (ou +2d6 contra mortos-vivos). As chamas duram até você acertar três ataques ou até o fim da cena (o que acontecer primeiro).</p>',
+      [eff({
+        name: 'Joia do Deserto (+1d6 fogo CaC)',
+        img: GE('refeicao-comum.webp'),
+        disabled: true,
+        origin: 'Joia do Deserto',
+        description: 'Ative com arma corpo a corpo de corte (+1d6 de fogo, ou +2d6 contra mortos-vivos, por até 3 acertos ou fim da cena).',
+        changes: [{ key: 'system.modificadores.dano.cac', mode: 2, value: '1d6' }]
+      })]),
     prato('Justos de Khalmyr', 2, 'Khalmyr', GE('racao-viagem.webp'), 53,
       '<p>Assim como a justiça, este biscoitinho foi criado para chegar a todos. Até o fim do dia, quando fizer um teste de perícia, você pode gastar o efeito deste prato para <strong>escolher 10</strong> nesse teste (em vez de usar o valor rolado no d20).</p>'),
     prato('Justos Virtuosos', 6, 'Sszzaas', GE('racao-viagem.webp'), 53,
@@ -876,9 +967,25 @@ function buildAlimentacao() {
     prato('Renascer Gentil', 30, 'Thyatis', GE('baga-de-fogo.webp'), 54,
       '<p>Esta pastilha refrescante e ardida, tradicionalmente distribuída por devotos a pessoas em dificuldade, é carregada de esperanças. A primeira vez até o fim do dia em que seus PV forem reduzidos a 0 ou menos por dano, em vez disso eles são reduzidos a <strong>1</strong>.</p>'),
     prato('Suflê Rubro', 3, 'Aharadak', GE('materia-vermelha.webp'), 54,
-      '<p>Quase um alimento ritualístico, este prato oferece um vislumbre do raciocínio alienígena e incompreensível dos lefeu. No início de qualquer cena de ação, role <strong>1d6</strong>. Com um resultado ímpar, você fica <em>fascinado</em> na primeira rodada, perdido em devaneios sobre a futilidade da vida. Com um resultado par, entretanto, você enxerga falhas na Criação que podem ser exploradas a seu favor. Você recebe <strong>+5 em um teste de perícia</strong> a sua escolha feito até o fim de seu próximo turno.</p>'),
+      '<p>Quase um alimento ritualístico, este prato oferece um vislumbre do raciocínio alienígena e incompreensível dos lefeu. No início de qualquer cena de ação, role <strong>1d6</strong>. Com um resultado ímpar, você fica <em>fascinado</em> na primeira rodada, perdido em devaneios sobre a futilidade da vida. Com um resultado par, entretanto, você enxerga falhas na Criação que podem ser exploradas a seu favor. Você recebe <strong>+5 em um teste de perícia</strong> a sua escolha feito até o fim de seu próximo turno.</p>',
+      [eff({
+        name: 'Suflê Rubro (+5 em um teste de perícia)',
+        img: GE('materia-vermelha.webp'),
+        disabled: true,
+        origin: 'Suflê Rubro',
+        description: 'Ative se rolar resultado par em 1d6 no início de cena de ação (+5 em um teste de perícia até o fim do próximo turno).',
+        changes: [{ key: 'system.modificadores.pericias.geral', mode: 2, value: '5' }]
+      })]),
     prato('Tesouro de Valkaria', 2, 'Valkaria', GE('prato-aventureiro.webp'), 54,
-      '<p>Este prato, que mistura grãos com carnes menos nobres e temperos fortes, é popular entre viajantes, sendo frequentemente preparado em acampamentos à beira das estradas. Uma vez nesse dia, você recebe <strong>+5 em um teste de resistência contra efeitos de movimento</strong>.</p>')
+      '<p>Este prato, que mistura grãos com carnes menos nobres e temperos fortes, é popular entre viajantes, sendo frequentemente preparado em acampamentos à beira das estradas. Uma vez nesse dia, você recebe <strong>+5 em um teste de resistência contra efeitos de movimento</strong>.</p>',
+      [eff({
+        name: 'Tesouro de Valkaria (+5 resistência vs. movimento)',
+        img: GE('prato-aventureiro.webp'),
+        disabled: true,
+        origin: 'Tesouro de Valkaria',
+        description: 'Ative uma vez no dia em um teste de resistência contra efeitos de movimento.',
+        changes: [{ key: 'system.modificadores.pericias.resistencia', mode: 2, value: '5' }]
+      })])
   ];
 }
 
@@ -973,7 +1080,17 @@ function buildMelhorias() {
       page: 54,
       folderPath,
       tags: ['Deuses de Arton', 'Item Superior', 'Melhoria'],
-      description: '<p><strong>Categoria:</strong> Armas (segue o custo padrão de melhorias de itens superiores em <em>Tormenta20</em>, p. 164).</p><p>A empunhadura da arma é ornamentada com uma medalha ou outro objeto minúsculo de significado religioso que a torna mais propícia para receber bênçãos. O custo para usar o poder <em>Abençoar Arma</em> nela é reduzido em <strong>–1 PM</strong>.</p>'
+      description: '<p><strong>Categoria:</strong> Armas (segue o custo padrão de melhorias de itens superiores em <em>Tormenta20</em>, p. 164).</p><p>A empunhadura da arma é ornamentada com uma medalha ou outro objeto minúsculo de significado religioso que a torna mais propícia para receber bênçãos. O custo para usar o poder <em>Abençoar Arma</em> nela é reduzido em <strong>–1 PM</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Melhoria: Conduíte (–1 PM em Abençoar Arma)',
+          img: GE('simbolo-sagrado.webp'),
+          disabled: true,
+          origin: 'Melhoria: Conduíte',
+          description: 'Ative ao usar o poder Abençoar Arma nesta arma.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Melhoria: Devotado',
@@ -985,7 +1102,17 @@ function buildMelhorias() {
       page: 54,
       folderPath,
       tags: ['Deuses de Arton', 'Item Superior', 'Melhoria'],
-      description: '<p><strong>Categoria:</strong> Armas, armaduras, escudos, ferramentas e vestuários (segue o custo padrão de melhorias de itens superiores em <em>Tormenta20</em>, p. 164). <strong>Pré-requisito:</strong> Inscrito.</p><p>O item foi banhado em água abençoada e sintonizado com o espírito de seu usuário. Escolha um <strong>poder concedido</strong> com custo em PM. Esse custo é reduzido em <strong>–1 PM</strong>.</p>'
+      description: '<p><strong>Categoria:</strong> Armas, armaduras, escudos, ferramentas e vestuários (segue o custo padrão de melhorias de itens superiores em <em>Tormenta20</em>, p. 164). <strong>Pré-requisito:</strong> Inscrito.</p><p>O item foi banhado em água abençoada e sintonizado com o espírito de seu usuário. Escolha um <strong>poder concedido</strong> com custo em PM. Esse custo é reduzido em <strong>–1 PM</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Melhoria: Devotado (–1 PM poder concedido)',
+          img: IM('medalhao-deusa-da-vida.webp'),
+          disabled: true,
+          origin: 'Melhoria: Devotado',
+          description: 'Ative ao usar o poder concedido escolhido sintonizado ao item.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Melhoria: Diligente',
@@ -997,7 +1124,17 @@ function buildMelhorias() {
       page: 54,
       folderPath,
       tags: ['Deuses de Arton', 'Item Superior', 'Melhoria'],
-      description: '<p><strong>Categoria:</strong> Armaduras, escudos, ferramentas e vestuários (segue o custo padrão de melhorias de itens superiores em <em>Tormenta20</em>, p. 164).</p><p>O item é decorado com símbolos que evocam aspectos divinos de combate ou proteção. Reduz o custo do poder <em>Prece de Combate</em> em <strong>–1 PM</strong>.</p>'
+      description: '<p><strong>Categoria:</strong> Armaduras, escudos, ferramentas e vestuários (segue o custo padrão de melhorias de itens superiores em <em>Tormenta20</em>, p. 164).</p><p>O item é decorado com símbolos que evocam aspectos divinos de combate ou proteção. Reduz o custo do poder <em>Prece de Combate</em> em <strong>–1 PM</strong>.</p>',
+      effects: [
+        eff({
+          name: 'Melhoria: Diligente (–1 PM em Prece de Combate)',
+          img: GE('manto-cerimonial.webp'),
+          disabled: true,
+          origin: 'Melhoria: Diligente',
+          description: 'Ative ao usar o poder Prece de Combate.',
+          changes: [{ key: 'system.modificadores.custoPM', mode: 2, value: '-1' }]
+        })
+      ]
     }),
     makeGearEntry({
       name: 'Melhoria: Inscrito',

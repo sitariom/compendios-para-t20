@@ -239,7 +239,17 @@ function buildLiturgicos() {
       deity: 'Arsenal',
       categoria: 'Menor',
       atkBonus: 3,
-      dmgBonus: 4
+      dmgBonus: 4,
+      effects: [
+        eff({
+          name: 'Machado da Bravura (+1 PM temp por investida)',
+          img: EQ('machado-de-batalha.webp'),
+          disabled: true,
+          origin: 'Machado da Bravura',
+          description: 'Ative ao realizar uma investida como devoto de Arsenal (cumulativo; máx/dia igual à Sabedoria).',
+          changes: [{ key: 'system.attributes.pm.temp', mode: 2, value: '1' }]
+        })
+      ]
     }),
 
     // === AZGHER ===
@@ -304,7 +314,17 @@ function buildLiturgicos() {
       deity: 'Hyninn',
       categoria: 'Menor',
       atkBonus: 2,
-      dmgBonus: 2
+      dmgBonus: 2,
+      effects: [
+        eff({
+          name: 'Adaga Sorrateira (+5 em um teste/rolagem)',
+          img: EQ('adaga.webp'),
+          disabled: true,
+          origin: 'Adaga Sorrateira',
+          description: 'Ative na primeira vez que passar em Enganação ou Furtividade na cena como devoto de Hyninn.',
+          changes: [{ key: 'system.modificadores.pericias.geral', mode: 2, value: '5' }]
+        })
+      ]
     }),
     litigGear({
       name: 'Cubo Armadilha',
@@ -436,7 +456,25 @@ function buildLiturgicos() {
       description: '<p>Esta grande panela de ferro é abençoada com o poder de Lena e permite preparar refeições únicas. Gaste 1 hora, T$ 5 e faça um teste de Ofício (cozinheiro) contra CD 15. Se passar, prepara comida suficiente para até 5 criaturas Médias ou Pequenas (Minúscula metade, Grande/Enorme dobro, Colossal quádruplo). Todos que se alimentarem recebem <strong>+2 nos testes de resistência</strong> por um dia e, se forem devotos de Lena, recebem também <strong>10 PV temporários</strong>. Também permite preparar um prato especial (CD +5, somando o custo), acumulando os benefícios.</p>'
     }, {
       deity: 'Lena',
-      categoria: 'Médio'
+      categoria: 'Médio',
+      effects: [
+        eff({
+          name: 'Caldeirão da Vida (+2 Resistências)',
+          img: GE('panela.webp'),
+          disabled: true,
+          origin: 'Caldeirão da Vida',
+          description: 'Ative após consumir a refeição preparada no Caldeirão da Vida (dura 1 dia).',
+          changes: [{ key: 'system.modificadores.pericias.resistencia', mode: 2, value: '2' }]
+        }),
+        eff({
+          name: 'Caldeirão da Vida — Devoto de Lena (+10 PV temp)',
+          img: deityIcon('Lena'),
+          disabled: true,
+          origin: 'Caldeirão da Vida',
+          description: 'Ative se for devoto de Lena após consumir a refeição preparada no Caldeirão da Vida.',
+          changes: [{ key: 'system.attributes.pv.temp', mode: 2, value: '10' }]
+        })
+      ]
     }),
 
     // === LIN-WU ===
@@ -527,6 +565,14 @@ function buildLiturgicos() {
       categoria: 'Médio',
       effects: [
         eff({
+          name: 'Véu Diáfano (+1 Enganação)',
+          img: GE('veste-de-seda.webp'),
+          disabled: false,
+          origin: 'Véu Diáfano',
+          description: 'Bônus contínuo de veste de seda aprimorada.',
+          changes: [{ key: 'system.pericias.enga.outros', mode: 2, value: '1' }]
+        }),
+        eff({
           name: 'Véu Diáfano — Devoto de Marah (+1 Carisma, +2 Defesa)',
           img: GE('veste-de-seda.webp'),
           disabled: true,
@@ -562,6 +608,17 @@ function buildLiturgicos() {
           changes: [
             { key: 'system.pericias.inti.outros', mode: 2, value: '2' },
             { key: 'system.pericias.dipl.outros', mode: 2, value: '-2' }
+          ]
+        }),
+        eff({
+          name: 'Colar de Presas — Devoto de Megalokk (+2 Ataque/Dano natural)',
+          img: deityIcon('Megalokk'),
+          disabled: true,
+          origin: 'Colar de Presas',
+          description: 'Ative se for devoto de Megalokk ao atacar com armas naturais.',
+          changes: [
+            { key: 'system.modificadores.ataque.cac', mode: 2, value: '2' },
+            { key: 'system.modificadores.dano.cac', mode: 2, value: '2' }
           ]
         })
       ]
@@ -686,7 +743,17 @@ function buildLiturgicos() {
       deity: 'Tanna-Toh',
       categoria: 'Maior',
       atkBonus: 2,
-      dmgBonus: 2
+      dmgBonus: 2,
+      effects: [
+        eff({
+          name: 'Bordão Sabichão (+Sab em teste de perícia)',
+          img: IM('cajado-do-poder.webp'),
+          disabled: true,
+          origin: 'Bordão Sabichão',
+          description: 'Ative ao gastar 2 PM como devoto de Tanna-Toh para somar sua Sabedoria a um teste de perícia.',
+          changes: [{ key: 'system.modificadores.pericias.geral', mode: 2, value: '@sab' }]
+        })
+      ]
     }),
     litigGear({
       name: 'Escrivaninha Consagrada',
@@ -913,14 +980,16 @@ function buildArtefatos() {
       description: '<p><strong>Categoria:</strong> Artefato Divino (Único)</p><p>Moldado em metal reluzente e adornado com as divindades do antigo Panteão (incluindo Glórienn, Keenn, Ragnar e Tauron). Qualquer líquido despejado em seu interior — mesmo o mais tóxico veneno, embora preferencialmente hidromel — é purificado e transformado em uma versão límpida, potável e mágica. Quem bebe desse licor recebe por <strong>24 horas</strong> (cumulativo com itens, não pode ser encerrado nem suprimido): <strong>+5 em todos os testes e rolagens de dano</strong>, <strong>50 PV temporários</strong>, <strong>20 PM temporários</strong> e <strong>imunidade a medo</strong>. Contudo, é tomado por confiança desmedida e <strong>não pode usar Furtividade, preparar ações ou escolher 10 ou 20 em testes</strong>.</p>',
       effects: [
         eff({
-          name: 'Licor do Cálice dos Deuses (+5 testes e dano)',
+          name: 'Licor do Cálice dos Deuses (+5 testes/dano, +50 PV/+20 PM temp)',
           img: GE('caneca.webp'),
           disabled: true,
           origin: 'O Cálice dos Deuses',
-          description: 'Ative após beber do Cálice dos Deuses (dura 24 horas; adicione 50 PV e 20 PM temporários).',
+          description: 'Ative após beber do Cálice dos Deuses (dura 24 horas; também concede imunidade a medo).',
           changes: [
             { key: 'system.modificadores.pericias.geral', mode: 2, value: '5' },
-            { key: 'system.modificadores.dano.geral', mode: 2, value: '5' }
+            { key: 'system.modificadores.dano.geral', mode: 2, value: '5' },
+            { key: 'system.attributes.pv.temp', mode: 2, value: '50' },
+            { key: 'system.attributes.pm.temp', mode: 2, value: '20' }
           ]
         })
       ]
@@ -1036,7 +1105,21 @@ function buildArtefatos() {
       page: 249,
       folderPath,
       tags: ['Deuses de Arton', 'Artefato Divino', 'Ermos Púrpuras'],
-      description: '<p><strong>Categoria:</strong> Artefato Divino (Único)</p><p>Esculpida por mãos mortais em um ritual na Clareira dos Mistérios, nos Ermos Púrpuras, com ossos de feras e tendões de guerreiros. Funciona apenas para o Rei das Tribos escolhido no ritual (ou desafiante que o mate em combate ritual):</p><ul><li>Concede a habilidade <em>Fúria</em> do bárbaro. Se já a possuir, reduz o custo em <strong>–1 PM</strong> e aumenta os bônus em <strong>+2</strong>.</li><li>Você se torna treinado em <strong>Diplomacia, Enganação e Intimidação</strong>.</li><li>Concede o poder <em>Comandar</em>; o bônus fornecido por ele aumenta em <strong>+2</strong>.</li><li>A atitude de todos os membros dos Ermos Púrpuras melhora uma categoria em relação a você.</li><li>Ação de movimento e <strong>2 PM</strong>: invoca <strong>2d6+1 capangas guerreiros púrpuras</strong> em alcance curto (Desl. 12m, Def 17, 1 PV, dano 1d8+5 perfuração; ação livre para mover, ação de movimento para causar dano; desaparecem ao morrer ou no fim da cena).</li><li>Trair ou abandonar os princípios da Coroa remove todos os benefícios e piora em uma categoria a atitude dos membros dos Ermos Púrpuras.</li></ul>'
+      description: '<p><strong>Categoria:</strong> Artefato Divino (Único)</p><p>Esculpida por mãos mortais em um ritual na Clareira dos Mistérios, nos Ermos Púrpuras, com ossos de feras e tendões de guerreiros. Funciona apenas para o Rei das Tribos escolhido no ritual (ou desafiante que o mate em combate ritual):</p><ul><li>Concede a habilidade <em>Fúria</em> do bárbaro. Se já a possuir, reduz o custo em <strong>–1 PM</strong> e aumenta os bônus em <strong>+2</strong>.</li><li>Você se torna treinado em <strong>Diplomacia, Enganação e Intimidação</strong>.</li><li>Concede o poder <em>Comandar</em>; o bônus fornecido por ele aumenta em <strong>+2</strong>.</li><li>A atitude de todos os membros dos Ermos Púrpuras melhora uma categoria em relação a você.</li><li>Ação de movimento e <strong>2 PM</strong>: invoca <strong>2d6+1 capangas guerreiros púrpuras</strong> em alcance curto (Desl. 12m, Def 17, 1 PV, dano 1d8+5 perfuração; ação livre para mover, ação de movimento para causar dano; desaparecem ao morrer ou no fim da cena).</li><li>Trair ou abandonar os princípios da Coroa remove todos os benefícios e piora em uma categoria a atitude dos membros dos Ermos Púrpuras.</li></ul>',
+      effects: [
+        eff({
+          name: 'A Coroa da União Púrpura — Fúria Melhorada (–1 PM, +2 bônus)',
+          img: IM('coroa.webp'),
+          disabled: true,
+          origin: 'A Coroa da União Púrpura',
+          description: 'Ative apenas para o Rei das Tribos se já possuir Fúria e estiver em fúria (–1 PM no custo e +2 nos bônus de ataque e dano corpo a corpo).',
+          changes: [
+            { key: 'system.modificadores.custoPM', mode: 2, value: '-1' },
+            { key: 'system.modificadores.ataque.cac', mode: 2, value: '2' },
+            { key: 'system.modificadores.dano.cac', mode: 2, value: '2' }
+          ]
+        })
+      ]
     })
   ];
 }

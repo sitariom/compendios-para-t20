@@ -190,6 +190,7 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] } = {
   // Poderes categorizados exatamente como nas pastas !folders! de pub-livro-base-poderes
   const condicoes = powers.filter((p) => p.name.startsWith('Condição: '));
   const doencas = powers.filter((p) => p.name.startsWith('Doença: '));
+  const devocoes = powers.filter((p) => p.name.startsWith('Devoção: ') || p.name.startsWith('Crenças & Objetivos: ') || p.name.startsWith('Obrigações & Restrições: '));
   const parceiros = powers.filter((p) => p.name.startsWith('Parceiro: '));
   const montarias = powers.filter((p) => p.name.startsWith('Montaria: '));
   const familiares = powers.filter((p) => p.name.startsWith('Familiar: '));
@@ -380,7 +381,7 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] } = {
             escapeHtml(crencasMap.get(deus) || 'Consulte o Livro Básico.')
           ]),
           [1]
-        ),
+        ) + (devocoes.length ? `${sectionH2('Poderes de Devoção, Crenças & Obrigações', devocoes.length)}${gridLinks('item', devocoes)}` : ''),
         { hubKey: 'guia', prev: '3. Regras de NPCs, Parceiros & Perigos', next: '5. Tabelas de Rolagem & Geradores' }
       )
     },

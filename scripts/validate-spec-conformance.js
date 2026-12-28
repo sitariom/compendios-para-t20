@@ -1307,6 +1307,56 @@ function checkV3NpcSpellResistencia(material, packName, docs) {
   return { checked, bad };
 }
 
+function checkV3ActorAttrAndCdIntegrity(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const spellActors = new Set();
+  for (const { key, doc } of docs) {
+    if (key.startsWith('!actors.items!') && doc?.type === 'magia') {
+      spellActors.add(key.slice('!actors.items!'.length).split('.')[0]);
+    }
+  }
+  const seenQuotes = new Map();
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!actors!') || !doc || doc.type !== 'npc') continue;
+    for (const ak of ['for', 'des', 'con', 'int', 'sab', 'car']) {
+      const ao = doc.system?.atributos?.[ak];
+      if (!ao || ao.base === undefined || ao.value === undefined) continue;
+      ok();
+      checked++;
+      if (Number(ao.base) !== Number(ao.value)) {
+        bad++;
+        fail(material, `${packName} → ${doc.name}`, `Gate D19: atributo "${ak}" dessincronizado (base=${ao.base} ≠ value=${ao.value})`);
+      }
+    }
+    if (spellActors.has(doc._id)) {
+      ok();
+      checked++;
+      if (!(Number(doc.system?.attributes?.cd || 0) > 0)) {
+        bad++;
+        fail(material, `${packName} → ${doc.name}`, 'Gate D19: NPC com magias embutidas possui attributes.cd <= 0');
+      }
+    }
+    const bio = String(doc.system?.detalhes?.biography?.value || '');
+    const bq = bio.match(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/i);
+    if (bq) {
+      const qNorm = bq[1].split(/<br\s*\/?>/i)[0].replace(/<[^>]+>/g, '').replace(/^[\s"\u201c\u201d]+|[\s"\u201c\u201d]+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+      if (qNorm.length > 0) {
+        ok();
+        checked++;
+        const prev = seenQuotes.get(qNorm);
+        if (prev && prev !== doc.name) {
+          bad++;
+          fail(material, `${packName} → ${doc.name}`, `Gate D19: citação da biografia duplicada com "${prev}"`);
+        } else {
+          seenQuotes.set(qNorm, doc.name);
+        }
+      }
+    }
+  }
+  return { checked, bad };
+}
+
 /* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
@@ -1340,6 +1390,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3AgesAndIcons(materialId, packName, docs);
     checkV3RollTableIntegrity(materialId, packName, docs);
     checkV3NpcSpellResistencia(materialId, packName, docs);
+    checkV3ActorAttrAndCdIntegrity(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1548,6 +1599,7 @@ module.exports = {
   checkV3AgesAndIcons,
   checkV3RollTableIntegrity,
   checkV3NpcSpellResistencia,
+  checkV3ActorAttrAndCdIntegrity,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

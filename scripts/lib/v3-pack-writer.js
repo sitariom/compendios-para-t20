@@ -137,6 +137,7 @@ function validateSpec(spec) {
 
   check(spec.id && spec.packPrefix && spec.basePath, 'Metadados obrigatórios: id, packPrefix, basePath');
 
+  const seenNpcQuotes = new Map();
   for (const a of spec.actors || []) {
     const doc = a.actorDoc || a.actor || a;
     const emb = a.embeddedDocs || a.embedded || [];
@@ -148,8 +149,30 @@ function validateSpec(spec) {
     check(!/^0[.,]\d+$/.test(ndVal), `[${ctx}] ND menor que 1 deve usar fração (ex.: "1/2", "1/4"), recebido: "${ndVal}"`);
 
     if (doc.type === 'npc') {
+      for (const ak of ['for', 'des', 'con', 'int', 'sab', 'car']) {
+        const ao = doc.system?.atributos?.[ak];
+        if (ao && ao.base !== undefined && ao.value !== undefined) {
+          check(Number(ao.base) === Number(ao.value), `[${ctx}] atributo "${ak}" dessincronizado (base=${ao.base} ≠ value=${ao.value})`);
+        }
+      }
       const bio = doc.system?.detalhes?.biography?.value || '';
       check(bio.includes('#800000') && bio.includes('#006400') && /Fonte:/i.test(bio), `[${ctx}] biografia sem contrato dupla voz + Fonte`);
+      const firstBq = bio.match(/<blockquote[^>]*>([\s\S]*?)<\/blockquote>/i);
+      if (firstBq) {
+        const qNorm = firstBq[1].split(/<br\s*\/?>/i)[0].replace(/<[^>]+>/g, '').replace(/^[\s"\u201c\u201d]+|[\s"\u201c\u201d]+$/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+        if (qNorm.length > 0) {
+          const prevOwner = seenNpcQuotes.get(qNorm);
+          if (prevOwner && prevOwner !== doc.name) {
+            errors.push(`[${ctx}] citação da biografia duplicada com "${prevOwner}"`);
+          } else {
+            seenNpcQuotes.set(qNorm, doc.name);
+          }
+        }
+      }
+      const hasEmbeddedSpells = emb.some((e) => e.typePath === '!actors.items!' && e.doc?.type === 'magia');
+      if (hasEmbeddedSpells) {
+        check(Number(doc.system?.attributes?.cd || 0) > 0, `[${ctx}] NPC com magias embutidas exige attributes.cd > 0`);
+      }
       const des = Number(doc.system?.atributos?.des?.value ?? 0);
       const def = doc.system?.attributes?.defesa;
       check(def && Number(def.base) + des === Number(def.value), `[${ctx}] defesa incoerente (${def?.base}+${des}!=${def?.value})`);

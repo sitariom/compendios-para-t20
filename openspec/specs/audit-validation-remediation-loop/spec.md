@@ -454,3 +454,11 @@ For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-con
 - **WHEN** `checkV3NpcSpellResistencia()` and `validateSpec()` run
 - **THEN** both reject the offending document with explicit error messages
 - **AND** `scripts/test-v3-gates.js` confirms zero direct `new ClassicLevel(` calls in `scripts/deuses-de-arton/` and `scripts/herois-de-arton/`
+
+### Requirement: Declarative v3 Quality Gate D19 (Attribute Sync, Caster CD & Unique Quotes)
+For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-conformance.js` SHALL enforce Gate D19 (`checkV3ActorAttrAndCdIntegrity`), and `scripts/lib/v3-pack-writer.js` SHALL fail fast when any NPC has `atributos.<atr>.base !== value`, any spellcasting NPC has `attributes.cd <= 0`, or two NPCs in the same pack share an identical primary blockquote quote.
+
+#### Scenario: Gate D19 enforces actor integrity across all publications
+- **GIVEN** all built packs under `packs/publicacoes/`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** Gate D19 reports 0 errors across `PUB-VOZ-DAS-MARES`, `PUB-DEUSES-DE-ARTON`, `PUB-HEROIS-DE-ARTON`, and `PUB-LIVRO-BASICO`

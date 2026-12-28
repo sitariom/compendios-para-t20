@@ -138,12 +138,32 @@ context: |
       sempre `withReadOnlyPack()`).
   30. Taxonomia `PUB-DEUSES-DE-ARTON`: publicado em
       `packs/publicacoes/deuses-de-arton/pub-deuses-art-*` (10 packs, 79
-      atores/perigos, `Frade` + `Proteção Sagrada` + `Cólera Divina`, 36
-      `Fundamentalista:`, 22 heranças `Suraggel`, 20 Autoridades, 16 Dádivas,
-      78 Poderes Concedidos, 23 `Distinção:` × 23 `Marca da Distinção:` + 115
-      poderes, 75 equipamentos/consumíveis/melhorias, 35 Itens Litúrgicos, 6
-      Artefatos Divinos, 29 Magias / 96 `onuse`, 12 RollTables, 7 Diários e 8
-      Macros).
+      atores/perigos, 776 itens standalone: `Frade` + `Proteção Sagrada` +
+      `Cólera Divina`, 36 `Fundamentalista:`, 22 heranças `Suraggel`, 20
+      Autoridades, 16 Dádivas, 78 Poderes Concedidos, 23 `Distinção:` × 23
+      `Marca da Distinção:` + 115 poderes + 16 *Exegeta do Akzath* + 36
+      sub-poderes multi-uso, 120 poderes de Devoção/Crenças/Obrigações/Clero,
+      19 poderes do subsistema de Deuses Menores, 36 `Indumentária:`, 75
+      equipamentos/consumíveis/melhorias, 35 Itens Litúrgicos, 19 Artefatos
+      Divinos + 17 Arsenal dos Avatares, 29 Magias / 96 `onuse`, 12 RollTables,
+      7 Diários e 8 Macros).
+  31. Integridade de Atributos, CD de Conjuradores & Citações Únicas
+      (Gate D19): todo ator `npc` DEVE manter
+      `system.atributos.<atr>.base === system.atributos.<atr>.value` (evita
+      dupla soma de atributos/treino em Defesa e Perícias no `tormenta20
+      1.5.015`), possuir `system.attributes.cd > 0` quando tiver magias
+      embutidas, e ter citação própria (1ª blockquote `#800000`) única no pack
+      + descrição real do PDF (nunca template repetido).
+  32. Poderes Multi-Uso, Taxonomia Divina & Artefatos de Atores: habilidades
+      multi-opção de Distinção geram poderes independentes arrastáveis (ex.:
+      *Exegeta do Akzath*, *Cabriolas de Bobo*, *Forma Monstruosa*,
+      *Informantes*, *Pose de Combate*, *Barganha Planar*). Cada divindade
+      (Maiores, Menores em destaque e Antigos/Depostos) possui `Devoção:`,
+      `Crenças & Objetivos:` e `Obrigações & Restrições:` (também retroativos
+      em `PUB-LIVRO-BASICO`), além de `Indumentária:`, `Fundamentalista:` e
+      papéis de clero. Armas/armaduras/artefatos nomeados dentro de Avatares e
+      entidades (ex.: *Armadura de Arsenal*, *Martelo dos Trovões*, *Kazidhaan*)
+      são extraídos também como itens standalone.
 
 rules:
   proposal:
