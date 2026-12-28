@@ -781,3 +781,31 @@ test('Gate D20 valida paridade bidirecional entre traços Parceiro/Montaria/Fami
   );
   assert.equal(okRes.bad, 0);
 });
+
+test('Gate D21 bloqueia pastas com profundidade > 3 e rolls type="ataque" com soma dupla', () => {
+  const { checkV3FolderMaxDepthAndAttackRolls } = require('./validate-spec-conformance');
+  const f1 = detId('T:d21:f1');
+  const f2 = detId('T:d21:f2');
+  const f3 = detId('T:d21:f3');
+  const f4 = detId('T:d21:f4');
+  const a1 = detId('T:d21:a1');
+  const p1 = detId('T:d21:p1');
+  const p2 = detId('T:d21:p2');
+
+  const bad = checkV3FolderMaxDepthAndAttackRolls('TEST', 'd21-bad', [
+    { key: `!folders!${f1}`, doc: { _id: f1, name: 'Geral', folder: null } },
+    { key: `!folders!${f2}`, doc: { _id: f2, name: 'Geral', folder: f1 } },
+    { key: `!folders!${f3}`, doc: { _id: f3, name: 'Devoções', folder: f2 } },
+    { key: `!folders!${f4}`, doc: { _id: f4, name: 'Deuses Maiores', folder: f3 } },
+    { key: `!actors.items!${a1}.${p1}`, doc: { _id: p1, name: 'Agarrar (Braço)', type: 'poder', system: { rolls: [{ name: 'Agarrar', type: 'ataque', parts: [['1d20', ''], ['', ''], ['75', '']] }] } } }
+  ]);
+  assert.equal(bad.bad, 2);
+
+  const okRes = checkV3FolderMaxDepthAndAttackRolls('TEST', 'd21-ok', [
+    { key: `!folders!${f1}`, doc: { _id: f1, name: 'Geral', folder: null } },
+    { key: `!folders!${f3}`, doc: { _id: f3, name: 'Devoções', folder: f1 } },
+    { key: `!folders!${f4}`, doc: { _id: f4, name: 'Deuses Maiores', folder: f3 } },
+    { key: `!actors.items!${a1}.${p2}`, doc: { _id: p2, name: 'Agarrar (Braço)', type: 'poder', system: { rolls: [{ name: 'Agarrar', type: 'formula', parts: [['1d20+75', '', '']] }] } } }
+  ]);
+  assert.equal(okRes.bad, 0);
+});

@@ -103,3 +103,12 @@ All read-only audit, fidelity, conformance, utility (`stats`, `search`, `diff-pa
 - **WHEN** `buildAndWriteMaterial()` runs twice
 - **THEN** every `!folders!` document keeps an identical 16-character `_id`
 - **AND** `scripts/audit.js` reports 0 orphan folders and 0 invalid folder IDs
+
+### Requirement: Maximum Compendium Folder Depth (`CONST.FOLDER_MAX_DEPTH = 3`, Gate D21)
+Foundry VTT v12/v13 silently hides compendium folders deeper than **3 levels** from the Compendium directory tree (items remain findable only in global sidebar search). `scripts/lib/v3-pack-writer.js` SHALL throw on any `folderPath.length > 3`, and Gate D21 (`checkV3FolderMaxDepthAndAttackRolls`) SHALL fail on any `!folders!` node with depth > 3 across all v3 publication packs.
+
+#### Scenario: Rejecting depth-4 folders across all packs
+- **GIVEN** a synthetic pack with `Geral → Geral → Devoções → Deuses Maiores` (depth 4)
+- **WHEN** `checkV3FolderMaxDepthAndAttackRolls()` or `ensureFolderPath()` executes
+- **THEN** the build/gate fails with an explicit `CONST.FOLDER_MAX_DEPTH=3` error
+- **AND** flattening to `Geral → Devoções → Deuses Maiores` (depth 3) passes with 0 errors

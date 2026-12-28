@@ -69,7 +69,7 @@ module.exports = function buildFundamentalistas() {
       page: f.page,
       img: icon,
       tags: ['Fundamentalista', f.classe, f.deus],
-      folderPath: ['Geral', 'Geral', 'Fundamentalistas', `${f.classe}s`],
+      folderPath: ['Geral', 'Fundamentalistas', `${f.classe}s`],
       description: `<p><strong>Dogma (${f.classe} ${label}):</strong> ${f.text}</p><p><strong>Regra Geral:</strong> ${REGRA_GERAL}</p>`
     });
   });

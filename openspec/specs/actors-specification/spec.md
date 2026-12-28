@@ -500,3 +500,12 @@ Every `npc` actor possessing a **Parceiro**, **Montaria**, or **Familiar** chara
 - **WHEN** `checkV3PartnerBidirectionalParity()` executes
 - **THEN** validation fails reporting the missing standalone power
 - **AND** when `Montaria: Grifo Dourado` (`geral/geral`) is present, Gate D20 reports 0 errors
+
+### Requirement: Non-Doubled Attack/Maneuver Rolls & PDF-Exact Secondary Skills (Gate D21)
+In `tormenta20 1.5.015`, any embedded `arma` or `poder` roll with `type: "ataque"` and an empty `parts[1][0]` defaults to `@luta` and double-adds `parts[2][0]`. Fixed-bonus maneuvers/tests MUST use `type: "formula"` with `1d20+<bonus>` (e.g., *Gigante Máximo* `Agarrar (Braço)` → `1d20+75`). Secondary NPC skills MUST NOT inherit corrupted legacy `outros` (`value` stored without base/attr/training) or spurious `treinado: true` flags; use PDF-verified mappings (e.g., `scripts/deuses-de-arton/verified-extra-skills.json`).
+
+#### Scenario: Gate D21 blocks doubled attack/maneuver rolls
+- **GIVEN** an embedded `poder` with `rolls: [{ type: "ataque", parts: [["1d20",""], ["",""], ["75",""]] }]`
+- **WHEN** `checkV3FolderMaxDepthAndAttackRolls()` or `validateSpec()` runs
+- **THEN** validation fails reporting double addition with `@luta`
+- **AND** converting to `{ type: "formula", parts: [["1d20+75","",""]] }` passes with 0 errors

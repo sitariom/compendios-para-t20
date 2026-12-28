@@ -5,9 +5,9 @@
  *
  * Total: 60 itens standalone `Item:poder` (`tipo: 'geral'`, `subtipo: 'geral'`,
  * `execucao: 'passive'`, `custo: 0`, `chatFlavor: ''`, zero `icons/svg/*`):
- *  - 20 `Devoção: <Deus>`                 -> ['Geral', 'Geral', 'Devoções', 'Deuses Maiores']
- *  - 20 `Crenças & Objetivos: <Deus>`     -> ['Geral', 'Geral', 'Devoções', 'Crenças & Objetivos']
- *  - 20 `Obrigações & Restrições: <Deus>` -> ['Geral', 'Geral', 'Devoções', 'Obrigações & Restrições']
+ *  - 20 `Devoção: <Deus>`                 -> ['Geral', 'Devoções', 'Deuses Maiores']
+ *  - 20 `Crenças & Objetivos: <Deus>`     -> ['Geral', 'Devoções', 'Crenças & Objetivos']
+ *  - 20 `Obrigações & Restrições: <Deus>` -> ['Geral', 'Devoções', 'Obrigações & Restrições']
  */
 
 const { makePowerEntry, safeIcon } = require('./helpers');
@@ -310,7 +310,7 @@ function buildDeusesDevocaoLB() {
       ].join('')
     });
     devEntry.item.system.tags = ['Livro Básico', 'JdA', 'Devoção', 'Deus Maior', d.name];
-    devEntry.folderPath = ['Geral', 'Geral', 'Devoções', 'Deuses Maiores'];
+    devEntry.folderPath = ['Geral', 'Devoções', 'Deuses Maiores'];
     entries.push(devEntry);
 
     const crencasEntry = makePowerEntry({
@@ -324,7 +324,7 @@ function buildDeusesDevocaoLB() {
       description: `<p><strong>Crenças &amp; Objetivos — ${d.name}:</strong> ${d.crencas}</p>`
     });
     crencasEntry.item.system.tags = ['Livro Básico', 'JdA', 'Devoção', 'Crenças & Objetivos', d.name];
-    crencasEntry.folderPath = ['Geral', 'Geral', 'Devoções', 'Crenças & Objetivos'];
+    crencasEntry.folderPath = ['Geral', 'Devoções', 'Crenças & Objetivos'];
     entries.push(crencasEntry);
 
     const obrigEntry = makePowerEntry({
@@ -341,7 +341,7 @@ function buildDeusesDevocaoLB() {
       ].join('')
     });
     obrigEntry.item.system.tags = ['Livro Básico', 'JdA', 'Devoção', 'Obrigações & Restrições', d.name];
-    obrigEntry.folderPath = ['Geral', 'Geral', 'Devoções', 'Obrigações & Restrições'];
+    obrigEntry.folderPath = ['Geral', 'Devoções', 'Obrigações & Restrições'];
     entries.push(obrigEntry);
   }
 

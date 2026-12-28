@@ -1,5 +1,24 @@
 # Changelog
 
+## v3.4.3 - 2026-12-28
+
+- **Correção de pastas ocultas (`FOLDER_MAX_DEPTH = 3`), eliminação de rolls dobrados (`Gigante Máximo` `Agarrar 140 → 75`), restauração de perícias secundárias em 33 NPCs, **Gate D21** e evolução OpenSpec/SDD (Regra 34)**:
+  - **Hierarquia de pastas ≤ 3 em todos os livros (`244` documentos visíveis novamente na árvore do compêndio)**:
+    - **`PUB-DEUSES-DE-ARTON` (`15` pastas / `175` docs):** `items-deuses-devocao.js`, `items-deuses-menores-sistema.js`, `items-fundamentalistas.js` e `journals.js` (`folderPath?.[2] → [1]`).
+    - **`PUB-LIVRO-BASICO` (`3` pastas / `60` docs):** `items-deuses-devocao.js`, `build.js`.
+    - **`PUB-HEROIS-DE-ARTON` (`6` pastas / `9` docs):** `items-idades.js`, `build.js`.
+    - Auditoria pós-rebuild (`audit-folders-depth.js`): **0 pastas acima de profundidade 3** em todos os **108 packs**.
+  - **Eliminação de soma dupla em ataques/manobras (`scripts/deuses-de-arton/actors-shared.js`)**:
+    - Convertidos para `type: "formula"` (`1d20+<bônus>`) todos os rolls que tinham `type: "ataque"` com `parts[1][0]` vazio (evita soma automática de `@luta` no `tormenta20 1.5.015`): *Gigante Máximo* `Agarrar (Braço)` (`140 → 75`), *Avatar de Azgher* `Escaramuça Vigilante` (`116 → 58`), *Avatar de Arsenal* `Extinção` (`98 → 49`), *Avatar de Hyninn* `Roubar Essência` (`88 → 38`), *Yazzu* `Turbilhão` (`54 → 29`), *Fado* `Derrubar e Desarmar` (`1d20+29`) e *Avatar de Allihanna* `[Arsenal] Tentáculo/Mordida` (ataque `luta +54` + manobras `formula 1d20+59`).
+  - **Perícias secundárias & flags `treinado: true` fiéis ao PDF (`scripts/deuses-de-arton/verified-extra-skills.json`, `actors-shared.js`)**:
+    - Restaurados todos os **33 NPCs** de *Deuses de Arton* que tinham `outros` corrompidos (`-5` a `-35`) do legado (ex.: *Avatar de Khalmyr* `cava: 24, conh: 30, dipl: 38, guer: 34, intu: 40, inve: 34, nobr: 34, reli: 40`) e removidas flags `treinado: true` indevidas. `badOut <= -10: 0` e `badAtk: 0` em todos os 4 livros v3.
+  - **Gate D21, Travas Fail-Fast & OpenSpec / SDD**:
+    - `scripts/validate-spec-conformance.js`: novo **Gate D21 (`checkV3FolderMaxDepthAndAttackRolls`)** bloqueando profundidade `> 3`, rolls `type: "ataque"` com `parts[1]` vazio e bônus não-zero, e perícias treinadas de NPC com `outros <= -10`.
+    - `scripts/lib/v3-pack-writer.js`: travas fail-fast correspondentes em `ensureFolderPath()` e `validateSpec()`.
+    - `scripts/test-v3-gates.js`: teste unitário do Gate D21 (`test:v3`: `40/40 → 41/41`).
+    - `openspec/config.yaml` (Regra **34**), 4 specs atualizados com cenários BDD (`leveldb-packaging`, `actors-specification`, `audit-validation-remediation-loop`, `publicacoes-t20-valido`) e change `2026-12-28-v3-4-3-gate-d21-depth-rolls-skills`.
+  - **Documentação & Validações**: `README.md` atualizado (`9.988` docs principais, `56.311` registros LevelDB, Gates **D1–D21**, Regras **1–34**); `openspec validate --specs` (**14/14**), `qmd update` (**10/10**), `npm run ci:v3` (**41/41** testes · `audit` **100%** · **68.080 checagens, 0 erros**, Gate D5 **5.985 links, 0 erros**, Gate D12 **43/43** packs).
+
 ## v3.4.2 - 2026-12-27
 
 - **Paridade bidirecional **Parceiro / Montaria / Familiar** nas 3 publicações v3, **Gate D20** e evolução OpenSpec/SDD (Regra 33)**:

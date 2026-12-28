@@ -118,7 +118,7 @@ function normalizeAndTagPower(entry) {
     sys.subtipo = 'geral';
     addTag('Devoção');
     if (!Array.isArray(entry.folderPath) || entry.folderPath.length === 0) {
-      entry.folderPath = ['Geral', 'Geral', 'Devoções'];
+      entry.folderPath = ['Geral', 'Devoções'];
     }
   } else if (name.startsWith('Condição: ')) {
     sys.tipo = 'geral';

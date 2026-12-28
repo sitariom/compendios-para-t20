@@ -6,19 +6,19 @@
  * Total: 120 itens standalone `Item:poder` (`tipo: 'geral'`, `subtipo: 'geral'`,
  * `execucao: 'passive'`, `custo: 0`, `chatFlavor: ''`, zero `icons/svg/*`):
  *  - 20 Deuses Maiores × 3 (60):
- *      - `Devoção: <Deus>`                 -> ['Geral', 'Geral', 'Devoções', 'Deuses Maiores']
- *      - `Crenças & Objetivos: <Deus>`     -> ['Geral', 'Geral', 'Devoções', 'Crenças & Objetivos']
- *      - `Obrigações & Restrições: <Deus>` -> ['Geral', 'Geral', 'Devoções', 'Obrigações & Restrições']
+ *      - `Devoção: <Deus>`                 -> ['Geral', 'Devoções', 'Deuses Maiores']
+ *      - `Crenças & Objetivos: <Deus>`     -> ['Geral', 'Devoções', 'Crenças & Objetivos']
+ *      - `Obrigações & Restrições: <Deus>` -> ['Geral', 'Devoções', 'Obrigações & Restrições']
  *  - 3 Deuses Menores em destaque × 3 (9): Gwendolynn, Mauziell, Tibar
- *      -> ['Geral', 'Geral', 'Devoções', 'Deuses Menores']
+ *      -> ['Geral', 'Devoções', 'Deuses Menores']
  *  - 5 Antigos Deuses × 3 (15): Glórienn, Keenn, Ragnar, Tauron, Tilliann
- *      -> ['Geral', 'Geral', 'Devoções', 'Antigos Deuses']
+ *      -> ['Geral', 'Devoções', 'Antigos Deuses']
  *  - 21 Sacerdotes (20 Maiores + Sacerdote do Panteão)
- *      -> ['Geral', 'Geral', 'Ordens & Clero', 'Sacerdotes']
+ *      -> ['Geral', 'Ordens & Clero', 'Sacerdotes']
  *  - 6 Druidas (Aharadak, Allihanna, Megalokk, Oceano, Tenebra, Arton)
- *      -> ['Geral', 'Geral', 'Ordens & Clero', 'Druidas']
+ *      -> ['Geral', 'Ordens & Clero', 'Druidas']
  *  - 9 Paladinos (Azgher, Khalmyr, Lena, Lin-Wu, Marah, Tanna-Toh, Thyatis, Valkaria, do Bem)
- *      -> ['Geral', 'Geral', 'Ordens & Clero', 'Paladinos']
+ *      -> ['Geral', 'Ordens & Clero', 'Paladinos']
  *
  * Nota de fonte: Em Deuses de Arton (Cap. 3, pp. 148–226), as divindades maiores trazem
  * lore expandido, Outros Nomes, Áreas de Influência, Símbolo Sagrado, Canalizar Energia,
@@ -781,7 +781,7 @@ function buildDeusesDevocao() {
       page: d.page,
       img: icon,
       tags: commonTags,
-      folderPath: ['Geral', 'Geral', 'Devoções', 'Deuses Maiores'],
+      folderPath: ['Geral', 'Devoções', 'Deuses Maiores'],
       description: [
         `<p><strong>${d.name} — ${d.titulo}</strong></p>`,
         `<p>${d.resumo}</p>`,
@@ -806,7 +806,7 @@ function buildDeusesDevocao() {
       page: d.page,
       img: icon,
       tags: [...commonTags, 'Crenças & Objetivos'],
-      folderPath: ['Geral', 'Geral', 'Devoções', 'Crenças & Objetivos'],
+      folderPath: ['Geral', 'Devoções', 'Crenças & Objetivos'],
       description: [
         `<p><strong>Crenças &amp; Objetivos — ${d.name} (${d.titulo}):</strong> ${d.crencas}</p>`,
         `<p><strong>Lema:</strong> <em>${d.lema}</em></p>`,
@@ -823,7 +823,7 @@ function buildDeusesDevocao() {
       page: d.page,
       img: icon,
       tags: [...commonTags, 'Obrigações & Restrições'],
-      folderPath: ['Geral', 'Geral', 'Devoções', 'Obrigações & Restrições'],
+      folderPath: ['Geral', 'Devoções', 'Obrigações & Restrições'],
       description: [
         `<p><strong>Obrigações &amp; Restrições — ${d.name} (${d.titulo}):</strong> ${d.obrigacoes}</p>`,
         '<p><strong>Penalidade por Violação:</strong> Se violar suas Obrigações &amp; Restrições, você perde todos os seus PM e só pode recuperá-los a partir do próximo dia. Se violá-las novamente na mesma aventura, perde todos os seus PM até cumprir uma penitência (veja a perícia Religião).</p>',
@@ -836,7 +836,7 @@ function buildDeusesDevocao() {
   for (const d of DEUSES_MENORES) {
     const icon = safeIcon(d.img, ICONS.concedido);
     const commonTags = ['Deuses de Arton', 'JdA', 'Devoção', 'Deus Menor', d.name];
-    const fp = ['Geral', 'Geral', 'Devoções', 'Deuses Menores'];
+    const fp = ['Geral', 'Devoções', 'Deuses Menores'];
 
     entries.push(makePowerEntry({
       name: `Devoção: ${d.name}`,
@@ -894,7 +894,7 @@ function buildDeusesDevocao() {
   for (const d of ANTIGOS_DEUSES) {
     const icon = safeIcon(d.img, ICONS.coroa);
     const commonTags = ['Deuses de Arton', 'JdA', 'Devoção', 'Antigo Deus', d.name];
-    const fp = ['Geral', 'Geral', 'Devoções', 'Antigos Deuses'];
+    const fp = ['Geral', 'Devoções', 'Antigos Deuses'];
 
     entries.push(makePowerEntry({
       name: `Devoção: ${d.name}`,
@@ -963,7 +963,7 @@ function buildDeusesDevocao() {
       page: s.page,
       img: icon,
       tags: ['Deuses de Arton', 'JdA', 'Ordens & Clero', 'Sacerdote', s.deus],
-      folderPath: ['Geral', 'Geral', 'Ordens & Clero', 'Sacerdotes'],
+      folderPath: ['Geral', 'Ordens & Clero', 'Sacerdotes'],
       description: [
         `<p><strong>${name} (Clérigo ou Frade):</strong> ${s.desc}</p>`,
         `<p><strong>Indumentária:</strong> ${s.indumentaria}</p>`,
@@ -984,7 +984,7 @@ function buildDeusesDevocao() {
       page: dr.page,
       img: icon,
       tags: ['Deuses de Arton', 'JdA', 'Ordens & Clero', 'Druida', dr.deus],
-      folderPath: ['Geral', 'Geral', 'Ordens & Clero', 'Druidas'],
+      folderPath: ['Geral', 'Ordens & Clero', 'Druidas'],
       description: [
         `<p><strong>${dr.label}:</strong> ${dr.desc}</p>`,
         dr.extra,
@@ -1006,7 +1006,7 @@ function buildDeusesDevocao() {
       page: p.page,
       img: icon,
       tags: ['Deuses de Arton', 'JdA', 'Ordens & Clero', 'Paladino', p.deus],
-      folderPath: ['Geral', 'Geral', 'Ordens & Clero', 'Paladinos'],
+      folderPath: ['Geral', 'Ordens & Clero', 'Paladinos'],
       description: [
         `<p><strong>${p.label}:</strong> ${p.desc}</p>`,
         p.extra,

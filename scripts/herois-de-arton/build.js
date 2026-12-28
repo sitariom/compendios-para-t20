@@ -155,7 +155,7 @@ function normalizeAndTagPower(entry) {
     sys.subtipo = 'geral';
     addTag('Idades Variadas');
     if (!Array.isArray(entry.folderPath) || entry.folderPath.length === 0) {
-      entry.folderPath = ['Geral', 'Geral', 'Idades Variadas'];
+      entry.folderPath = ['Geral', 'Idades Variadas'];
     }
   } else if (sys.tipo === 'distincao' || sys.subtipo === 'distincao') {
     sys.tipo = 'geral';
