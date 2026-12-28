@@ -172,6 +172,16 @@ context: |
       `tipo: "geral"`, `subtipo: "geral"`, pastas `['Geral', 'Geral',
       'Parceiros' | 'Montarias' | 'Familiares']`, `ActiveEffects` por nível
       `disabled: true, transfer: true` com chaves oficiais).
+  34. Profundidade Máxima de Pastas & Rolls de Ataque/Manobra (Gate D21):
+      nenhum pack pode criar pastas `!folders!` com profundidade maior que
+      **3** (`CONST.FOLDER_MAX_DEPTH = 3` do Foundry VTT — pastas de nível 4+
+      ocultam seus itens na árvore do compêndio). Todo roll de `arma`/`poder`
+      com `type: "ataque"` DEVE declarar `parts[1][0]` em `{"luta","pont"}`
+      (nunca vazio com bônus numérico em `parts[2][0]`, o que soma `@luta` em
+      dobro no `tormenta20 1.5.015`; manobras/testes fixos usam
+      `type: "formula"` com `1d20+<bônus>`). Perícias secundárias de NPCs v3
+      não podem herdar `outros` corrompidos de packs legados (usar mapa PDF
+      verificado como `verified-extra-skills.json`).
 
 rules:
   proposal:

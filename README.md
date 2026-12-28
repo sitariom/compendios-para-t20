@@ -1,10 +1,10 @@
 # Compêndios para T20
 
-Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.015`) no **Foundry VTT** (`v12–v14`), construído com pipeline declarativo v3, **OpenSpec (Spec-Driven Development)**, validação automatizada **Gates D1–D20** e testes em interface real via **Playwright**.
+Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.015`) no **Foundry VTT** (`v12–v14`), construído com pipeline declarativo v3, **OpenSpec (Spec-Driven Development)**, validação automatizada **Gates D1–D21** e testes em interface real via **Playwright**.
 
-- **Versão atual:** `v3.4.2`
+- **Versão atual:** `v3.4.3`
 - **Total de compêndios:** **108 packs LevelDB** (`43` publicações v3 · `9` revistas · `6` acervo geral · `50` acervo legado) — **9.988 documentos principais** (`56.311` registros LevelDB)
-- **Qualidade verificada:** `66.368` checagens de conformidade (`0` erros · `5.988` links `@UUID`) · `40/40` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos
+- **Qualidade verificada:** `68.080` checagens de conformidade (`0` erros · `5.985` links `@UUID`) · `41/41` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos
 
 ---
 
@@ -40,32 +40,32 @@ https://github.com/sitariom/compendios-para-t20/releases/latest/download/module.
 
 ## 🏗️ Arquitetura & Garantia de Qualidade
 
-O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yaml`, Regras 1–33) e uma suíte automatizada de **20 Quality Gates (`D1–D20`)**:
+O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yaml`, Regras 1–34) e uma suíte automatizada de **21 Quality Gates (`D1–D21`)**:
 
-- **Pipeline declarativo v3:** `scripts/lib/v3-pack-writer.js` com IDs determinísticos (`detId`), tokens **2-Minute Tabletop** obrigatórios (`assets/tokens/`), zero `icons/svg/*` em itens v3 e travas fail-fast.
+- **Pipeline declarativo v3:** `scripts/lib/v3-pack-writer.js` com IDs determinísticos (`detId`), pastas `!folders!` limitadas a **profundidade ≤ 3** (`CONST.FOLDER_MAX_DEPTH = 3`), tokens **2-Minute Tabletop** obrigatórios (`assets/tokens/`), zero `icons/svg/*` em itens v3 e travas fail-fast.
 - **Regras de `ActiveEffects` (`tormenta20 1.5.015`):**
   - Atributos: `system.atributos.<atr>.bonus` (nunca `.value`).
   - Pools PV/PM: `system.attributes.(pv|pm).bonus.total` (nunca `.bonus` nu).
   - Itens de base/domínio (`comodo`/`mobilia`): `transfer: false` e `preco: 0` + `Não Ocupa Limite` para Tipos de Base.
 - **Separação canônica & granularidade:** `Origem:` × poder exclusivo, `Distinção:` (0 efeitos + `@UUID`) × `Marca da Distinção:` independente, `Condição` × `Doença`, poderes multi-uso de Distinção desdobrados em itens arrastáveis independentes, artefatos/armas nomeados de atores extraídos como itens standalone e paridade bidirecional **Parceiro / Montaria / Familiar** (ficha ↔ poder independente).
 - **Segurança LevelDB:** leituras sempre via `withReadOnlyPack()` (cópia em `os.tmpdir()` — Regra 13), nunca rotacionando arquivos em `packs/`.
-- **Gates D1–D20 (`scripts/validate-spec-conformance.js`):** ND fracionário, perícia de ataque treinada, `chatFlavor` imersivo, biografia dupla voz (`≥ 180` chars, sem travessão no reporte), resolução de `@UUID` em diários (`5.988` links), `ActiveEffect.origin` UUID, integridade `onuse`, taxonomia de poderes, chaves oficiais, `grants` de raças, diários sem dump bruto, sincronismo `PUB-*` (`43` packs), `comodo`/`mobilia`, faixas de `RollTable`, `Distinção×Marca`, Bases/Domínios, Idades/SVG, `resistencia.{pericia,atributo}` em magias embutidas de NPCs, **Gate D19** (`attr.base === attr.value`, `cd > 0` para conjuradores e citações únicas entre NPCs) e **Gate D20** (paridade bidirecional `Parceiro`/`Montaria`/`Familiar`).
+- **Gates D1–D21 (`scripts/validate-spec-conformance.js`):** ND fracionário, perícia de ataque treinada, `chatFlavor` imersivo, biografia dupla voz (`≥ 180` chars, sem travessão no reporte), resolução de `@UUID` em diários (`5.985` links), `ActiveEffect.origin` UUID, integridade `onuse`, taxonomia de poderes, chaves oficiais, `grants` de raças, diários sem dump bruto, sincronismo `PUB-*` (`43` packs), `comodo`/`mobilia`, faixas de `RollTable`, `Distinção×Marca`, Bases/Domínios, Idades/SVG, `resistencia.{pericia,atributo}` em magias embutidas de NPCs, **Gate D19** (`attr.base === attr.value`, `cd > 0` para conjuradores e citações únicas entre NPCs), **Gate D20** (paridade bidirecional `Parceiro`/`Montaria`/`Familiar`) e **Gate D21** (`depth <= 3`, zero rolls `type: "ataque"` com soma dupla e `outros > -10` em perícias treinadas).
 
 ---
 
 ## 🧪 Comandos de Desenvolvimento e Validação
 
 ```bash
-# Suíte completa v3 (testes unitários + auditoria LevelDB + Gates D1–D20)
+# Suíte completa v3 (testes unitários + auditoria LevelDB + Gates D1–D21)
 npm run ci:v3
 
-# Apenas testes unitários e estruturais (40 testes)
+# Apenas testes unitários e estruturais (41 testes)
 npm run test:v3
 
 # Auditoria estrutural de todos os 108 packs
 npm run audit
 
-# Conformidade de spec (Gates A/A2/B/C/D1–D20)
+# Conformidade de spec (Gates A/A2/B/C/D1–D21)
 npm run validate:conformance
 
 # Reconstruir uma publicação declarativa (dry-run / aplicar)
@@ -81,4 +81,4 @@ openspec validate --specs
 npm run validate:playwright:smoke
 ```
 
-Consulte [CHANGELOG.md](CHANGELOG.md) para o histórico completo de versões e [openspec/config.yaml](openspec/config.yaml) para as 33 regras arquiteturais.
+Consulte [CHANGELOG.md](CHANGELOG.md) para o histórico completo de versões e [openspec/config.yaml](openspec/config.yaml) para as 34 regras arquiteturais.

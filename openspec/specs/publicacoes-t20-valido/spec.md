@@ -147,3 +147,11 @@ Every v3 publication with `Parceiro`, `Montaria`, or `Familiar` creatures SHALL 
 - **GIVEN** rebuilt `PUB-DEUSES-DE-ARTON`, `PUB-LIVRO-BASICO`, and `PUB-HEROIS-DE-ARTON` packs
 - **WHEN** `npm run ci:v3` executes
 - **THEN** Gate D20 passes with 0 errors and all standalone powers resolve cleanly via `@UUID` in Gate D5
+
+### Requirement: Compendium Depth <= 3, Clean Maneuvers & Verified Secondary Skills (Gate D21)
+All v3 publications MUST keep every `!folders!` tree within depth `<= 3` (`PUB-DEUSES-DE-ARTON`: 175 docs unhidden; `PUB-LIVRO-BASICO`: 60 docs unhidden; `PUB-HEROIS-DE-ARTON`: 9 docs unhidden), avoid doubled `type: "ataque"` rolls on embedded maneuvers/powers (e.g., *Gigante Máximo* `Agarrar` `+75`, *Avatar de Allihanna* `[Arsenal]` `+54` / maneuvers `+59`), and apply PDF-exact secondary skill values and `treinado` flags (`scripts/deuses-de-arton/verified-extra-skills.json`, 33 legacy NPCs restored).
+
+#### Scenario: Auditing Gate D21 across all v3 publications
+- **GIVEN** rebuilt `PUB-DEUSES-DE-ARTON`, `PUB-LIVRO-BASICO`, and `PUB-HEROIS-DE-ARTON` packs
+- **WHEN** `npm run ci:v3` executes
+- **THEN** Gate D21 passes with 0 errors and 0 hidden depth-4 folders exist across all 108 packs

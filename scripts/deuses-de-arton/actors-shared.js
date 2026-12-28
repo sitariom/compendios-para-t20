@@ -36,6 +36,7 @@ const {
 } = require('./helpers');
 const { withReadOnlyPack } = require('../pack-discovery');
 const { detId } = require('../lib/v3-pack-writer');
+const VERIFIED_EXTRA_SKILLS = require('./verified-extra-skills.json');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const LEGACY_PACK = path.join(ROOT, 'packs', 'legado', 'legado-deuses-de-arton', 'legado-deuses-de-arton-ameacas');
@@ -968,20 +969,28 @@ function buildCanonicalActorEntry(rec, { grupo, pageOverride = null, extraMeta =
 
     if (it.type === 'arma') {
       it.system.rolls = Array.isArray(it.system.rolls) ? it.system.rolls : [];
-      const rAtk = it.system.rolls.find((r) => r && r.type === 'ataque');
-      if (rAtk) {
-        if (!Array.isArray(rAtk.parts)) rAtk.parts = [['1d20', ''], ['luta', ''], ['0', '']];
-        if (!rAtk.parts[1]) rAtk.parts[1] = ['luta', ''];
-        const currentSkill = rAtk.parts[1][0];
-        if (!['luta', 'pont'].includes(currentSkill)) {
-          const guessed = /arco|besta|raio|zarab|arrem|pedra|javel|funda|pist|mosq|jato|sopro/i.test(it.name) ? 'pont' : 'luta';
-          rAtk.parts[1][0] = guessed;
-          // Evita soma dupla (ex: Gigante Máximo Tapa tinha parts[1]='' e parts[2]='65'!)
-          if (rAtk.parts[2] && Number(rAtk.parts[2][0]) > 20) {
-            rAtk.parts[2][0] = '0';
+      const atkRolls = it.system.rolls.filter((r) => r && r.type === 'ataque');
+      if (atkRolls.length > 0) {
+        for (const rAtk of atkRolls) {
+          if (!Array.isArray(rAtk.parts)) rAtk.parts = [['1d20', ''], ['luta', ''], ['0', '']];
+          if (!rAtk.parts[1]) rAtk.parts[1] = ['luta', ''];
+          const currentSkill = String(rAtk.parts[1][0] || '').trim();
+          if (!['luta', 'pont'].includes(currentSkill)) {
+            const p2Raw = String(rAtk.parts[2]?.[0] || '').trim();
+            const p2Num = Number(p2Raw);
+            if (/manobra|agarrar|derrubar|desarmar|empurrar|quebrar/i.test(rAtk.name || '') && p2Raw !== '' && Number.isFinite(p2Num) && p2Num !== 0) {
+              rAtk.type = 'formula';
+              rAtk.parts = [[`1d20${p2Num >= 0 ? '+' : ''}${p2Num}`, '', '']];
+              continue;
+            }
+            const guessed = /arco|besta|raio|zarab|arrem|pedra|javel|funda|pist|mosq|jato|sopro/i.test(it.name) ? 'pont' : 'luta';
+            rAtk.parts[1][0] = guessed;
+            if (rAtk.parts[2] && Number(rAtk.parts[2][0]) > 20) {
+              rAtk.parts[2][0] = '0';
+            }
           }
+          trainedNeeded.add(rAtk.parts[1][0]);
         }
-        trainedNeeded.add(rAtk.parts[1][0]);
       } else {
         const guessed = /arco|besta|raio|arrem|pedra|funda|pist|mosq/i.test(it.name) ? 'pont' : 'luta';
         it.system.rolls.unshift({
@@ -990,6 +999,24 @@ function buildCanonicalActorEntry(rec, { grupo, pageOverride = null, extraMeta =
           parts: [['1d20', ''], [guessed, ''], ['0', '']]
         });
         trainedNeeded.add(guessed);
+      }
+    }
+
+    if (it.type === 'poder' && Array.isArray(it.system.rolls)) {
+      for (const r of it.system.rolls) {
+        if (!r || !Array.isArray(r.parts)) continue;
+        const p1 = String(r.parts[1]?.[0] || '').trim();
+        const p2Raw = String(r.parts[2]?.[0] || '').trim();
+        const p2Num = Number(p2Raw);
+        if (r.type === 'ataque' && !['luta', 'pont'].includes(p1) && p2Raw !== '' && Number.isFinite(p2Num) && p2Num !== 0) {
+          // Evita soma dupla com @luta no tormenta20 1.5.015 (ex.: Gigante Máximo Agarrar 65+75=140!)
+          r.type = 'formula';
+          r.parts = [[`1d20${p2Num >= 0 ? '+' : ''}${p2Num}`, '', '']];
+        } else if (r.type === 'formula' && r.parts.length >= 3 && !p1 && p2Raw !== '' && Number.isFinite(p2Num) && p2Num !== 0) {
+          r.parts = [[`${String(r.parts[0]?.[0] || '1d20').trim()}${p2Num >= 0 ? '+' : ''}${p2Num}`, '', '']];
+        } else if (r.type === 'ataque' && ['luta', 'pont'].includes(p1)) {
+          trainedNeeded.add(p1);
+        }
       }
     }
 
@@ -1034,7 +1061,11 @@ function buildCanonicalActorEntry(rec, { grupo, pageOverride = null, extraMeta =
 
   // 5. Recalcula TODAS as perícias segundo fórmula exata do tormenta20 1.5.015:
   //    outros = targetValue - meionivel - atr - (treinado ? treino : 0)
+  //    Remove flags `treinado: true` indevidas e corrige perícias secundárias corrompidas do legado
+  //    usando `verified-extra-skills.json` extraído diretamente do PDF oficial.
   sys.pericias = sys.pericias || {};
+  const extraPdf = VERIFIED_EXTRA_SKILLS[name] || {};
+  const INTRINSIC_SKILLS = new Set(['inic', 'perc', 'fort', 'refl', 'vont']);
   for (const sk of trainedNeeded) {
     if (sys.pericias[sk]) sys.pericias[sk].treinado = true;
   }
@@ -1042,18 +1073,36 @@ function buildCanonicalActorEntry(rec, { grupo, pageOverride = null, extraMeta =
     if (!skObj || typeof skObj !== 'object') continue;
     const atrKey = skObj.atributo || 'des';
     const atrVal = Number(sys.atributos?.[atrKey]?.value ?? 0);
-    if (CORE_SKILLS.includes(sk) && vs[sk] !== undefined && vs[sk] !== null) {
-      const targetVal = Number(vs[sk]);
-      if (targetVal > meionivel + atrVal && (sk !== 'luta' && sk !== 'pont' || trainedNeeded.has(sk))) {
-        skObj.treinado = true;
-      }
-      const isTr = Boolean(skObj.treinado);
+    if (INTRINSIC_SKILLS.has(sk)) {
+      const targetVal = vs[sk] !== undefined && vs[sk] !== null ? Number(vs[sk]) : Number(skObj.value ?? 0);
+      skObj.treinado = true;
       skObj.value = targetVal;
-      skObj.outros = targetVal - meionivel - atrVal - (isTr ? treino : 0);
+      skObj.outros = targetVal - meionivel - atrVal - treino;
+    } else if (sk === 'luta' || sk === 'pont') {
+      const isUsed = trainedNeeded.has(sk);
+      const pdfHas = Object.prototype.hasOwnProperty.call(extraPdf, sk);
+      if (isUsed || pdfHas) {
+        const targetVal = pdfHas ? Number(extraPdf[sk]) : (vs[sk] !== undefined && vs[sk] !== null ? Number(vs[sk]) : Number(skObj.value ?? 0));
+        skObj.treinado = true;
+        skObj.value = targetVal;
+        skObj.outros = targetVal - meionivel - atrVal - treino;
+      } else {
+        skObj.treinado = false;
+        skObj.outros = 0;
+        skObj.value = meionivel + atrVal;
+      }
+    } else if (Object.prototype.hasOwnProperty.call(extraPdf, sk)) {
+      const targetVal = Number(extraPdf[sk]);
+      skObj.treinado = true;
+      skObj.value = targetVal;
+      skObj.outros = targetVal - meionivel - atrVal - treino;
+    } else if (/^of[ií]cio/i.test(sk) && Number(skObj.value ?? 0) > 0 && Number(skObj.outros ?? 0) >= -4) {
+      const targetVal = Number(skObj.value);
+      skObj.outros = targetVal - meionivel - atrVal - (skObj.treinado ? treino : 0);
     } else {
-      const targetVal = Number(skObj.value ?? 0);
-      const isTr = Boolean(skObj.treinado);
-      skObj.outros = targetVal - meionivel - atrVal - (isTr ? treino : 0);
+      skObj.treinado = false;
+      skObj.outros = 0;
+      skObj.value = meionivel + atrVal;
     }
   }
 

@@ -59,7 +59,7 @@ function mkEff({
 }
 
 function buildNaturezas() {
-  const fp = ['Geral', 'Geral', 'Deuses Menores', 'Naturezas'];
+  const fp = ['Geral', 'Deuses Menores', 'Naturezas'];
   const baseTags = ['Deuses de Arton', 'JdA', 'Deus Menor', 'Natureza Divina'];
   const nat = (name, img, desc, extraTags = []) => makePowerEntry({
     name,
@@ -134,7 +134,7 @@ function buildNaturezas() {
 }
 
 function buildStatusDivino() {
-  const fp = ['Geral', 'Geral', 'Deuses Menores', 'Status Divino'];
+  const fp = ['Geral', 'Deuses Menores', 'Status Divino'];
   const baseTags = ['Deuses de Arton', 'JdA', 'Deus Menor', 'Status Divino'];
   const statusCard = ({ level, title, page, img, alcance, resumo, extras, maxDadivas, pmDevoto, desafioNota }) => {
     const desc = [
@@ -258,7 +258,7 @@ function buildStatusDivino() {
 }
 
 function buildPapeisECulto() {
-  const fp = ['Geral', 'Geral', 'Deuses Menores', 'Papéis & Culto'];
+  const fp = ['Geral', 'Deuses Menores', 'Papéis & Culto'];
   const baseTags = ['Deuses de Arton', 'JdA', 'Deus Menor', 'Regras de Culto'];
 
   return [
@@ -383,7 +383,7 @@ function buildPapeisECulto() {
 }
 
 function buildParceiros() {
-  const fp = ['Geral', 'Geral', 'Deuses Menores', 'Parceiros'];
+  const fp = ['Geral', 'Deuses Menores', 'Parceiros'];
   const baseTags = ['Deuses de Arton', 'JdA', 'Deus Menor', 'Parceiro'];
 
   return [

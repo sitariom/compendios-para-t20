@@ -1415,6 +1415,58 @@ function checkV3PartnerBidirectionalParity(material, packLabel, actorDocs, power
   return { checked, bad };
 }
 
+function checkV3FolderMaxDepthAndAttackRolls(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const folders = new Map();
+  for (const { key, doc } of docs) {
+    if (key.startsWith('!folders!') && doc?._id) folders.set(doc._id, doc);
+  }
+  for (const [fid, f] of folders) {
+    ok();
+    checked++;
+    let depth = 0;
+    let cur = f;
+    const seen = new Set();
+    while (cur && !seen.has(cur._id) && depth < 12) {
+      seen.add(cur._id);
+      depth++;
+      cur = cur.folder ? folders.get(cur.folder) : null;
+    }
+    if (depth > 3) {
+      bad++;
+      fail(material, `${packName} → pasta "${f.name}"`, `Gate D21: profundidade ${depth} excede CONST.FOLDER_MAX_DEPTH=3 do Foundry VTT (itens ficam ocultos na árvore do compêndio)`);
+    }
+  }
+  for (const { key, doc } of docs) {
+    if (key.startsWith('!actors!') && doc?.type === 'npc') {
+      for (const [sk, sv] of Object.entries(doc.system?.pericias || {})) {
+        if (!sv?.treinado) continue;
+        ok();
+        checked++;
+        if (Number(sv.outros ?? 0) <= -10) {
+          bad++;
+          fail(material, `${packName} → ${doc.name}`, `Gate D21: perícia treinada "${sk}" possui outros=${sv.outros} (value=${sv.value}) — provável valor legado sem base/atributos/treino`);
+        }
+      }
+      continue;
+    }
+    if (!key.startsWith('!actors.items!') || !['arma', 'poder'].includes(doc?.type)) continue;
+    for (const r of doc.system?.rolls || []) {
+      if (r?.type !== 'ataque') continue;
+      ok();
+      checked++;
+      const sk = String(r.parts?.[1]?.[0] || '').trim();
+      const bVal = Number(r.parts?.[2]?.[0] || 0);
+      if (!sk && Number.isFinite(bVal) && bVal !== 0) {
+        bad++;
+        fail(material, `${packName} → ${doc.name}`, `Gate D21: roll "${r.name || 'ataque'}" com type="ataque", parts[1] vazio e bônus ${bVal} causa soma dupla com @luta no tormenta20 1.5.015`);
+      }
+    }
+  }
+  return { checked, bad };
+}
+
 /* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
@@ -1453,6 +1505,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3RollTableIntegrity(materialId, packName, docs);
     checkV3NpcSpellResistencia(materialId, packName, docs);
     checkV3ActorAttrAndCdIntegrity(materialId, packName, docs);
+    checkV3FolderMaxDepthAndAttackRolls(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1667,6 +1720,7 @@ module.exports = {
   checkV3NpcSpellResistencia,
   checkV3ActorAttrAndCdIntegrity,
   checkV3PartnerBidirectionalParity,
+  checkV3FolderMaxDepthAndAttackRolls,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

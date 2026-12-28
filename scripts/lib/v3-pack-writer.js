@@ -201,13 +201,22 @@ function validateSpec(spec) {
           check(['int', 'sab', 'car'].includes(resAtr), `[${sc}] magia embutida: resistencia.atributo deve ser int|sab|car (recebido "${resAtr}")`);
         }
         if (si.doc.type === 'arma') {
-          const rAtk = (si.doc.system?.rolls || []).find((r) => r.type === 'ataque');
-          check(Boolean(rAtk), `[${sc}] arma sem rolagem de ataque`);
-          if (rAtk) {
+          const atkRolls = (si.doc.system?.rolls || []).filter((r) => r.type === 'ataque');
+          check(atkRolls.length > 0, `[${sc}] arma sem rolagem de ataque`);
+          for (const rAtk of atkRolls) {
             const p1 = rAtk.parts?.[1]?.[0];
             check(['luta', 'pont'].includes(p1), `[${sc}] parts[1][0] inválido: "${p1}"`);
             const skillObj = doc.system?.pericias?.[p1];
             check(Boolean(skillObj && skillObj.treinado === true), `[${sc}] perícia de ataque "${p1}" não marcada como treinada no ator (verifique bônus de ataque!)`);
+          }
+        }
+        if (si.doc.type === 'poder') {
+          for (const r of si.doc.system?.rolls || []) {
+            if (r?.type === 'ataque') {
+              const p1 = String(r.parts?.[1]?.[0] || '').trim();
+              const bVal = Number(r.parts?.[2]?.[0] || 0);
+              check(Boolean(p1) || bVal === 0, `[${sc}] poder roll "${r.name || 'ataque'}" com type="ataque", parts[1] vazio e bônus ${bVal} causa soma dupla com @luta`);
+            }
           }
         }
         if (spec.requireImmersiveFlavor !== false && ['arma', 'poder', 'magia'].includes(si.doc.type)) {
@@ -332,6 +341,9 @@ async function buildAndWriteMaterial(spec, { apply = false } = {}) {
   };
   const ensureFolderPath = (docType, subtype, pathArr) => {
     if (!Array.isArray(pathArr) || pathArr.length === 0) return null;
+    if (pathArr.length > 3) {
+      throw new Error(`[${spec.id}] folderPath excede CONST.FOLDER_MAX_DEPTH=3 do Foundry VTT: ${JSON.stringify(pathArr)}`);
+    }
     const slug = DOC_TYPE_TO_SLUG[docType](subtype);
     const packName = `${spec.packPrefix}-${slug}`;
     if (!folderCaches.has(slug)) folderCaches.set(slug, new Map());

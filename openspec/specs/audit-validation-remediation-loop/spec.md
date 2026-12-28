@@ -470,3 +470,11 @@ For all publication packs under `packs/publicacoes/` containing both `*-ameacas`
 - **GIVEN** all built publication packs under `packs/publicacoes/`
 - **WHEN** `npm run ci:v3` runs
 - **THEN** Gate D20 reports 0 errors across `PUB-DEUSES-DE-ARTON`, `PUB-LIVRO-BASICO`, and `PUB-HEROIS-DE-ARTON`
+
+### Requirement: Declarative v3 Quality Gate D21 (Folder Max Depth & Attack Roll Integrity)
+For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-conformance.js` SHALL execute Gate D21 (`checkV3FolderMaxDepthAndAttackRolls`), and `scripts/lib/v3-pack-writer.js` SHALL fail fast on any `folderPath.length > 3` (`CONST.FOLDER_MAX_DEPTH = 3`) or any embedded `arma`/`poder` roll with `type: "ataque"`, empty `parts[1][0]`, and non-zero `parts[2][0]`.
+
+#### Scenario: Gate D21 protects all v3 publications from hidden folders and doubled maneuvers
+- **GIVEN** all built publication packs under `packs/publicacoes/`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** Gate D21 reports 0 errors (0 folders > depth 3, 0 doubled `type: "ataque"` rolls)

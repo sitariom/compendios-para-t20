@@ -89,10 +89,10 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
   const linhagemAbencoada = powers.filter((e) => e.item.system?.tipo === 'classe' && e.item.system?.subtipo === 'arcanista').map((e) => e.item);
   const suraggelPowers = powers.filter((e) => e.item.system?.tipo === 'racial' && e.item.system?.subtipo === 'suraggel').map((e) => e.item);
   const autoridades = powers.filter((e) => e.folderPath?.[2] === 'Autoridades Divinas').map((e) => e.item);
-  const fundamentalistas = powers.filter((e) => e.folderPath?.[2] === 'Fundamentalistas').map((e) => e.item);
-  const devocoes = powers.filter((e) => e.folderPath?.[2] === 'Devoções').map((e) => e.item);
-  const ordensClero = powers.filter((e) => e.folderPath?.[2] === 'Ordens & Clero').map((e) => e.item);
-  const menoresSistema = powers.filter((e) => e.folderPath?.[2] === 'Deuses Menores').map((e) => e.item);
+  const fundamentalistas = powers.filter((e) => e.folderPath?.[1] === 'Fundamentalistas').map((e) => e.item);
+  const devocoes = powers.filter((e) => e.folderPath?.[1] === 'Devoções').map((e) => e.item);
+  const ordensClero = powers.filter((e) => e.folderPath?.[1] === 'Ordens & Clero').map((e) => e.item);
+  const menoresSistema = powers.filter((e) => e.folderPath?.[1] === 'Deuses Menores').map((e) => e.item);
   const dadivas = powers.filter((e) => e.folderPath?.[2] === 'Dádivas de Deuses Menores').map((e) => e.item);
   const concedidos = powers.filter((e) => e.item.system?.subtipo === 'concedido').map((e) => e.item);
   const distResumos = powers.filter((e) => e.item.name.startsWith('Distinção: ')).map((e) => e.item);
