@@ -491,3 +491,12 @@ Every `npc` actor in a v3 publication pack MUST synchronize `system.atributos.<a
 - **GIVEN** a synthetic NPC pack with `for.base: 5, for.value: 0`, an embedded spell with `attributes.cd: 0`, and two NPCs sharing the same quote
 - **WHEN** `checkV3ActorAttrAndCdIntegrity()` or `validateSpec()` runs
 - **THEN** validation fails with 3 explicit Gate D19 errors identifying each defect
+
+### Requirement: Bidirectional Partner, Mount & Familiar Parity (Gate D20)
+Every `npc` actor possessing a **Parceiro**, **Montaria**, or **Familiar** characteristic MUST embed that trait inside `!actors.items!` AND have a matching standalone drag-and-drop power (`Parceiro: <Nome>`, `Montaria: <Nome>`, or `Familiar: <Nome>`, `tipo: "geral"`, `subtipo: "geral"`) inside the publication's `*-poderes` pack.
+
+#### Scenario: Gate D20 enforces actor-to-power partner parity
+- **GIVEN** an NPC actor with an embedded `Montaria (Grifo Dourado)` trait and no matching standalone power in `*-poderes`
+- **WHEN** `checkV3PartnerBidirectionalParity()` executes
+- **THEN** validation fails reporting the missing standalone power
+- **AND** when `Montaria: Grifo Dourado` (`geral/geral`) is present, Gate D20 reports 0 errors

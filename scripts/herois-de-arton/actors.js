@@ -162,6 +162,14 @@ function buildMelhorAmigoActors() {
         description: '<p>Benefícios do tipo Animal: +1 em Força, Destreza e Sabedoria (já aplicados), faro, visão na penumbra, treinamento em Percepção e Sobrevivência (já aplicados) e +1 na margem de ameaça com armas naturais (já aplicado em Mordida).</p>',
         flavorPhrase: 'Narinas vibram e pupilas dilatam no crepúsculo.',
         flavorAction: 'Os sentidos aguçados do companheiro antecipam emboscadas e direcionam mordidas precisas.'
+      }),
+      buildSpecialPower({
+        name: 'Parceiro Especial (Melhor Amigo)',
+        img: PA('taticas-alcateia.webp', ICONS.animal),
+        execucao: 'passive',
+        description: '<p>Atua como parceiro especial do treinador em alcance curto (veja poder independente <em>Parceiro: Melhor Amigo</em> e habilidade de classe <em>Melhor Amigo</em>, pp. 20–21). Começa com 2 truques e recebe +1 truque a cada 3 níveis do treinador.</p>',
+        flavorPhrase: 'Um assobio basta para o companheiro responder de imediato.',
+        flavorAction: 'Ligado por afinidade singular ao treinador, age como parceiro dedicado em campo.'
       })
     ]
   });
@@ -228,6 +236,14 @@ function buildMelhorAmigoActors() {
         description: '<p>Benefícios do tipo Construto: +2 em Constituição (já aplicado), visão no escuro e imunidade a efeitos de cansaço, metabólicos e de veneno. Não respira, alimenta-se ou dorme; não é afetado por condições de descanso, não se beneficia de cura mundana e itens de alimentação e a perícia Cura não funciona com ele, mas Ofício (artesão) pode ser usada com os mesmos efeitos.</p>',
         flavorPhrase: 'Molas tensas e placas rebitadas rangem sem sinal de fadiga.',
         flavorAction: 'O organismo artificial ignora toxinas, fome e exaustão, exigindo manutenção de artesão.'
+      }),
+      buildSpecialPower({
+        name: 'Parceiro Especial (Melhor Amigo)',
+        img: PA('forma.webp', ICONS.resist),
+        execucao: 'passive',
+        description: '<p>Atua como parceiro especial do treinador em alcance curto (veja poder independente <em>Parceiro: Melhor Amigo</em> e habilidade de classe <em>Melhor Amigo</em>, pp. 20–21). Começa com 2 truques e recebe +1 truque a cada 3 níveis do treinador.</p>',
+        flavorPhrase: 'Sinal de comando reconhecido; engrenagens em posição.',
+        flavorAction: 'Calibrado pelo treinador, o autômato acompanha cada manobra como parceiro especial.'
       })
     ]
   });
@@ -292,6 +308,14 @@ function buildMelhorAmigoActors() {
         description: '<p>Benefício do tipo Espírito: pode assumir uma forma incorpórea Minúscula de energia positiva ou negativa (escolhida ao ser criado) com deslocamento de voo 9m, que não pode atacar ou usar habilidades. Nessa forma, fornece +2 em perícias baseadas em Sabedoria (energia positiva) ou +2 em perícias baseadas em Carisma (energia negativa). O treinador pode gastar uma ação de movimento para fazê-lo alternar entre sua forma normal e sua forma incorpórea.</p>',
         flavorPhrase: 'Vuuush! A silhueta se desfaz em centelhas serenas e ergue voo.',
         flavorAction: 'O espírito reduz-se a uma faísca intangível para sobrevoar obstáculos e inspirar o treinador.'
+      }),
+      buildSpecialPower({
+        name: 'Parceiro Especial (Melhor Amigo)',
+        img: PA('asas.webp', ICONS.magiaPoder),
+        execucao: 'passive',
+        description: '<p>Atua como parceiro especial do treinador em alcance curto (veja poder independente <em>Parceiro: Melhor Amigo</em> e habilidade de classe <em>Melhor Amigo</em>, pp. 20–21). Começa com 2 truques e recebe +1 truque a cada 3 níveis do treinador.</p>',
+        flavorPhrase: 'A centelha espiritual paira atenta junto ao ombro.',
+        flavorAction: 'Unido ao treinador por laço etéreo, o espírito age como parceiro especial em campo.'
       })
     ]
   });
@@ -370,6 +394,14 @@ function buildMelhorAmigoActors() {
         description: '<p>Benefício do tipo Monstro: possui +1 em Força e Destreza (já aplicados), visão no escuro e uma segunda arma natural. Quando o melhor amigo faz a ação agredir com outra arma, o treinador pode gastar 1 PM (de seus próprios PM) para que ele faça um ataque corpo a corpo extra com sua segunda arma natural.</p>',
         flavorPhrase: 'Raaawr! Nem deu tempo de respirar e o segundo golpe já vem.',
         flavorAction: 'O treinador gasta 1 PM para coordenar um ataque extra imediato com a garra.'
+      }),
+      buildSpecialPower({
+        name: 'Parceiro Especial (Melhor Amigo)',
+        img: PA('garras.webp', ICONS.garra),
+        execucao: 'passive',
+        description: '<p>Atua como parceiro especial do treinador em alcance curto (veja poder independente <em>Parceiro: Melhor Amigo</em> e habilidade de classe <em>Melhor Amigo</em>, pp. 20–21). Começa com 2 truques e recebe +1 truque a cada 3 níveis do treinador.</p>',
+        flavorPhrase: 'A fera obedece ao comando e flanqueia o alvo.',
+        flavorAction: 'Criado junto ao treinador, o monstro luta como parceiro especial inseparável.'
       })
     ]
   });
@@ -437,6 +469,14 @@ function buildMelhorAmigoActors() {
         description: '<p>Benefícios do tipo Morto-Vivo: +2 em Constituição (já aplicado), visão no escuro e imunidade a efeitos de cansaço, metabólicos, de trevas e de veneno. Não respira, alimenta-se ou dorme; não é afetado por condições de descanso, sofre dano por efeitos mágicos de cura de luz e recupera PV com dano de trevas.</p>',
         flavorPhrase: 'Nenhuma batida de coração, apenas obediência silenciosa na penumbra.',
         flavorAction: 'O corpo reanimado resiste a toxinas e trevas, mas teme a claridade sagrada da cura de luz.'
+      }),
+      buildSpecialPower({
+        name: 'Parceiro Especial (Melhor Amigo)',
+        img: PA('fraqueza-zumbi.webp', ICONS.resist),
+        execucao: 'passive',
+        description: '<p>Atua como parceiro especial do treinador em alcance curto (veja poder independente <em>Parceiro: Melhor Amigo</em> e habilidade de classe <em>Melhor Amigo</em>, pp. 20–21). Começa com 2 truques e recebe +1 truque a cada 3 níveis do treinador.</p>',
+        flavorPhrase: 'O servo pálido atende à vontade do treinador sem hesitar.',
+        flavorAction: 'Mantido além da morte pela ligação com o treinador, atua como parceiro especial fiel.'
       })
     ]
   });

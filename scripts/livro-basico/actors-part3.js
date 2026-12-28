@@ -190,6 +190,14 @@ function buildActorsPart3() {
           description: '<p>Perde 1d12 pontos de vida (Fort CD 16 evita).</p>',
           flavorPhrase: 'Um ardor gélido sobe pelas veias em poucos batimentos.',
           flavorAction: 'A peçonha inoculada pela mordida exige resistência imediata de Fortitude.'
+        }),
+        buildSpecialPower({
+          name: 'Familiar (Cobra)',
+          img: PA('veneno.webp'),
+          execucao: 'passive',
+          description: '<p>A cascavel pode atuar como familiar arcano (veja poder independente <em>Familiar: Cobra</em>, p. 38): a CD dos testes de <strong>Fortitude</strong> para resistir às suas magias aumenta em <strong>+1</strong>. Você pode se comunicar telepaticamente com ela em alcance longo.</p>',
+          flavorPhrase: 'O guizo cala e os olhos verticais sintonizam com a mente do mestre.',
+          flavorAction: 'Enroscada ao redor do antebraço, a serpente fortalece as magias de resistência corporal do conjurador.'
         })
       ]
     }),

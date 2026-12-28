@@ -136,3 +136,14 @@ All playable content of the 324-page `Tormenta_20_JdA_Deuses_de_Arton.pdf` (`PDF
 - **GIVEN** `pub-livro-base-poderes` rebuilt via `node scripts/livro-basico/build.js --apply`
 - **WHEN** `npm run ci:v3` executes
 - **THEN** all 60 deity devotion powers resolve cleanly via `@UUID` and pass Gates D1–D19 with 0 errors
+
+### Requirement: Bidirectional Partner, Mount & Familiar Coverage (Gate D20)
+Every v3 publication with `Parceiro`, `Montaria`, or `Familiar` creatures SHALL provide both the embedded actor trait and a matching standalone power (`Parceiro:/Montaria:/Familiar:`) with tiered `ActiveEffects` (`disabled: true, transfer: true`) using official `tormenta20 1.5.015` keys:
+- **`PUB-DEUSES-DE-ARTON`:** 18 embedded traits ↔ 18 standalone powers (`Familiar: Diabrete`, 4 `Montaria:`, 13 `Parceiro:`), linked in *Bestiário Divino & Perigos* (`794` standalone items total; *Dabbus* intentionally excluded per PDF p. 304).
+- **`PUB-LIVRO-BASICO`:** `Lobo`, `Gorlogg`, `Lobo-das-Cavernas`, `Grifo`, and `Cascavel` embed their respective traits matching the existing standalone `Montaria:` / `Familiar:` powers.
+- **`PUB-HEROIS-DE-ARTON`:** all 5 `Melhor Amigo` NPCs embed `Parceiro Especial (Melhor Amigo)` matching the standalone `Parceiro: Melhor Amigo` power (`1,781` standalone items total).
+
+#### Scenario: Auditing Gate D20 across all v3 publications
+- **GIVEN** rebuilt `PUB-DEUSES-DE-ARTON`, `PUB-LIVRO-BASICO`, and `PUB-HEROIS-DE-ARTON` packs
+- **WHEN** `npm run ci:v3` executes
+- **THEN** Gate D20 passes with 0 errors and all standalone powers resolve cleanly via `@UUID` in Gate D5

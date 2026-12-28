@@ -1,5 +1,20 @@
 # Changelog
 
+## v3.4.2 - 2026-12-27
+
+- **Paridade bidirecional **Parceiro / Montaria / Familiar** nas 3 publicações v3, **Gate D20** e evolução OpenSpec/SDD (Regra 33)**:
+  - **`PUB-DEUSES-DE-ARTON` (`scripts/deuses-de-arton/items-parceiros.js`, `build.js`, `journals.js`)**:
+    - Criados **18 poderes standalone** espelhando as 18 fichas com traços `Parceiro`/`Montaria`/`Familiar` (`1` Familiar: `Diabrete`; `4` Montarias: `Aspecto de Lin-Wu`, `Gamo Celestial`, `Pégaso`, `Pégaso de Khalmyr`; `13` Parceiros: `Aspecto de Allihanna/Kallyadranoch/Khalmyr/Marah/Valkaria`, `Pilly`, `Luminar`, `Dragonete`, `Yazzu`, `Jairuan`, `Gizzehi`, `Allaraz`, `Kemooz`), com `ActiveEffects` por nível (`disabled: true`, `transfer: true`, chaves oficiais) e links no diário *Bestiário Divino & Perigos* (`776 → 794` itens standalone; `pub-deuses-art-poderes`: `759 → 818` chaves). *Dabbus (Gênio das Trevas)* permanece excluído conforme PDF (p. 304).
+  - **`PUB-LIVRO-BASICO` (`scripts/livro-basico/actors-part{1,3}.js`)**:
+    - Embutidos os traços correspondentes aos poderes standalone já existentes em **5 NPCs**: `Lobo` (`Montaria (Lobo)`), `Gorlogg` (`Montaria (Gorlogg)`), `Lobo-das-Cavernas` (`Montaria (Lobo-das-Cavernas)`), `Grifo` (`Montaria (Grifo)`) e `Cascavel` (`Familiar (Cobra)`). `pub-livro-base-ameacas`: `867 → 872` chaves.
+  - **`PUB-HEROIS-DE-ARTON` (`scripts/herois-de-arton/actors.js`, `items-poderes-gerais.js`, `journals.js`)**:
+    - Adicionado `Parceiro Especial (Melhor Amigo)` nos **5 NPCs *Melhor Amigo*** (*Animal*, *Construto*, *Espírito*, *Monstro*, *Morto-Vivo*) e criado/linkado o poder standalone **`Parceiro: Melhor Amigo`** (`['Geral', 'Geral', 'Parceiros']`; `1.780 → 1.781` itens standalone).
+  - **Gate D20, Testes & OpenSpec / SDD**:
+    - `scripts/validate-spec-conformance.js`: novo **Gate D20 (`checkV3PartnerBidirectionalParity`)** garantindo que todo traço embutido `Parceiro`/`Montaria`/`Familiar` em `*-ameacas` possua poder standalone `geral/geral` correspondente em `*-poderes`.
+    - `scripts/test-v3-gates.js`: teste unitário do Gate D20 (`test:v3`: `39/39 → 40/40`).
+    - `openspec/config.yaml` (Regra **33**), 3 specs atualizados com cenários BDD (`actors-specification`, `audit-validation-remediation-loop`, `publicacoes-t20-valido`) e change `2026-12-27-v3-4-2-gate-d20-partners-parity`.
+  - **Documentação & Validações**: `README.md` atualizado com métricas reais (**9.988** documentos principais, **56.311** registros LevelDB, Gates **D1–D20**, Regras **1–33**); `openspec validate --specs` (**14/14**), `qmd update` (**10/10**), `npm run ci:v3` (**40/40** testes · `audit` **100%** · **66.368 checagens, 0 erros**, Gate D5 **5.988 links, 0 erros**, Gate D12 **43/43** packs).
+
 ## v3.4.1 - 2026-12-27
 
 - **Correções integrais de atores (`PUB-DEUSES-DE-ARTON`), taxonomia divina & Deuses Menores, poderes multi-uso, artefatos standalone, retroatividade em `PUB-LIVRO-BASICO`, Gate D19 e evolução OpenSpec/SDD (Regras 30–32)**:

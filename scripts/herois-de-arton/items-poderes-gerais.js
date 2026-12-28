@@ -763,6 +763,18 @@ function buildPoderesGerais() {
       custo: 1,
       description: '<p>É sempre mais fácil encarar desafios cercado de companheiros. Mesmo quando tudo parece perdido, basta uma olhada para seus amigos para saber que tudo ficará bem. Quando faz um teste de perícia, você pode gastar 1 PM para rolar novamente esse teste. Você pode usar este poder um número de vezes por cena igual ao total de membros do grupo com este poder. Este poder não funciona em cenas de combate.</p>',
       requisitos: 'Mão Amiga.'
+    }),
+    makePowerEntry({
+      name: 'Parceiro: Melhor Amigo',
+      tipo: 'geral',
+      subtipo: 'geral',
+      execucao: 'passive',
+      custo: 0,
+      page: 20,
+      img: 'systems/tormenta20/icons/poderes/ameacas/taticas-alcateia.webp',
+      folderPath: ['Geral', 'Geral', 'Parceiros'],
+      tags: ['Heróis de Arton', 'Parceiro', 'Treinador'],
+      description: '<p><strong>Parceiro Especial (Treinador, pp. 20–21):</strong> O melhor amigo é um parceiro especial com ficha própria (<em>Animal</em>, <em>Construto</em>, <em>Espírito</em>, <em>Monstro</em> ou <em>Morto-Vivo</em>; porte Pequeno, Médio ou Grande). Age em alcance curto, começa com <strong>2 truques</strong> e recebe +1 truque a cada 3 níveis do treinador (4º, 7º, 10º, 13º, 16º e 19º). Se morrer, você fica atordoado por 1d4 rodadas e precisa de 1 mês de trabalho para treinar um novo.</p>'
     })
   ];
 }

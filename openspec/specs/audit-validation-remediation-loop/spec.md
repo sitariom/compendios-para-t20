@@ -462,3 +462,11 @@ For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-con
 - **GIVEN** all built packs under `packs/publicacoes/`
 - **WHEN** `npm run ci:v3` runs
 - **THEN** Gate D19 reports 0 errors across `PUB-VOZ-DAS-MARES`, `PUB-DEUSES-DE-ARTON`, `PUB-HEROIS-DE-ARTON`, and `PUB-LIVRO-BASICO`
+
+### Requirement: Declarative v3 Quality Gate D20 (Bidirectional Partner, Mount & Familiar Parity)
+For all publication packs under `packs/publicacoes/` containing both `*-ameacas` and `*-poderes`, `scripts/validate-spec-conformance.js` SHALL execute Gate D20 (`checkV3PartnerBidirectionalParity`), enforcing that every embedded `Parceiro`/`Montaria`/`Familiar` trait on an NPC maps to a standalone `geral/geral` power (`Parceiro:`, `Montaria:`, or `Familiar:`).
+
+#### Scenario: Gate D20 verifies partner parity across v3 publications
+- **GIVEN** all built publication packs under `packs/publicacoes/`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** Gate D20 reports 0 errors across `PUB-DEUSES-DE-ARTON`, `PUB-LIVRO-BASICO`, and `PUB-HEROIS-DE-ARTON`
