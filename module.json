@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.5.1",
+  "version": "3.6.0",
   "authors": [
     {
       "name": "sitariom",
@@ -484,6 +484,69 @@
       "name": "pub-ameacas-art-tesouros",
       "label": "Tesouros (Ameaças de Arton)",
       "path": "packs/publicacoes/ameacas-de-arton/pub-ameacas-art-tesouros",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-ameacas",
+      "label": "Ameaças (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-armas",
+      "label": "Armas (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-consumiveis",
+      "label": "Consumíveis (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-diarios",
+      "label": "Diários (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-equipamentos",
+      "label": "Equipamentos (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-macros",
+      "label": "Macros (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-poderes",
+      "label": "Poderes (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-tabelas",
+      "label": "Tabelas (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-atlas-art-tesouros",
+      "label": "Tesouros (Atlas de Arton)",
+      "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-tesouros",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -1396,6 +1459,21 @@
             "pub-ameacas-art-diarios",
             "pub-ameacas-art-tabelas",
             "pub-ameacas-art-macros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Atlas de Arton (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-atlas-art-ameacas",
+            "pub-atlas-art-poderes",
+            "pub-atlas-art-armas",
+            "pub-atlas-art-equipamentos",
+            "pub-atlas-art-consumiveis",
+            "pub-atlas-art-tesouros",
+            "pub-atlas-art-diarios",
+            "pub-atlas-art-tabelas",
+            "pub-atlas-art-macros"
           ]
         }
       ]

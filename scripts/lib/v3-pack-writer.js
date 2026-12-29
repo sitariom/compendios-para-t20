@@ -19,6 +19,7 @@ const { registrarPack } = require('./packs');
 const { isVerifiedIconPath } = require('../icon-resolver');
 const { buildRollTable, buildJournalEntry, buildMacro } = require('../create-entry');
 const { D24_STRICT_MATERIALS, checkActorTokenRules } = require('./d24-token-rules');
+const { D25_STRICT_MATERIALS, checkOriginAndResistanceEffects } = require('./d25-origin-rules');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const MODULE_PATH = path.join(ROOT, 'module.json');
@@ -311,6 +312,11 @@ function validateSpec(spec) {
       }
     }
     check(!String(doc.img || '').includes('icons/svg/'), `[${ctx}] ícone genérico SVG não permitido em item v3 ("${doc.img}")`);
+    if (D25_STRICT_MATERIALS.has(spec.id)) {
+      for (const d25Msg of checkOriginAndResistanceEffects(doc, effs)) {
+        errors.push(`[${ctx}] ${d25Msg}`);
+      }
+    }
     if (doc.type === 'poder' && String(doc.name || '').startsWith('Distinção: ')) {
       check(effs.length === 0, `[${ctx}] resumo de Distinção não pode conter ActiveEffects (mova para Marca da Distinção)`);
       check(String(doc.system?.description?.value || '').includes('data-linked-marca'), `[${ctx}] resumo de Distinção deve linkar Marca da Distinção via data-linked-marca`);

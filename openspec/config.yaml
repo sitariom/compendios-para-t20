@@ -250,6 +250,39 @@ context: |
       tabelas `Tabela X-Y`. Nota intencional: em `PUB-LIVRO-BASICO`, `img !=
       prototypeToken.texture.src` nos 83 NPCs preserva retratos oficiais
       `systems/tormenta20/icons/ameacas/*.png` combinados com tokens 2MTT.
+  40. Taxonomia `PUB-ATLAS-DE-ARTON`: publicado em
+      `packs/publicacoes/atlas-de-arton/pub-atlas-art-*` (9 packs: `ameacas`,
+      `armas`, `equipamentos`, `consumiveis`, `tesouros`, `poderes`, `tabelas`,
+      `diarios`, `macros`). O PDF (484 páginas, `PDF = livro + 2`) é um
+      gazetteer com 0 statblocks de NPC e 0 magias novas: gera 5 perigos
+      ambientais/regionais (`Actor:hazard`, `Perigos Regionais → ND X`, 100%
+      PNGs quadrados `2mtt/` sob Gate D24), 66 Origens Regionais únicas em
+      `Origens Regionais → <Região>` (paridade 1-a-1 com `Tabela: Origens
+      Regionais` p. 473; *Amazona de Hippion* unificada em *Deheon* citando
+      *Namalkah*), 6 `Parceiro: Alikunhá (<Elemento>)` + 4 parceiros regionais,
+      3 poderes de regras em quadro (*Encontrando-se Consigo Mesmo*, *Por um
+      Punhado de Tibares*, *Personagens Puristas*), 14 itens/armas/alimentos/
+      materiais (*Ferramenta Agrícola*, 3 *Tatuagem Mística*, *Aparato Mágico*,
+      *Lupa*, *Títulos de Terras Expirados*, *Fragmento de Estandarte*,
+      *Tatuagem de Tripulação*, *Macarrão de Caravana* T$ 5, *Assado Deheoni*
+      T$ 10, *Buquê de Thantalla* T$ 150, *Treckod* T$ 50, *Fardo de Madeira
+      Tollon*), 6 RollTables contínuas `1..max`, 7 diários cartográficos com
+      100% de links `@UUID` (incl. *O Vigintílogo* completo e *Calendário
+      Artoniano*) e 5 macros Foundry v13. Zero `icons/svg/*`.
+  41. Gate D25 & `audit:pdf` v2 (ActiveEffects de Origens/Equipamentos e
+      Quadros Fora do Apêndice): as regras do Gate D25 vivem em fonte única
+      (`scripts/lib/d25-origin-rules.js`) compartilhada entre
+      `scripts/lib/v3-pack-writer.js` (write-time) e
+      `scripts/validate-spec-conformance.js` (pós-build), garantindo que
+      Origens Regionais e Equipamentos (`PUB-ATLAS-DE-ARTON` e
+      `PUB-LIVRO-BASICO`) que declaram `+1 PV por nível`, `redução de <tipo> N`
+      ou `resistência a (magia|medo|mental) +N` possuam as chaves oficiais
+      correspondentes (`system.attributes.pv.bonus.total = '@nivel'`,
+      `system.tracos.resistencias.<tipo>.bonus`), e que bônus de Defesa
+      condicionais permaneçam `disabled: true`. `audit-pdf-completeness.js`
+      varre também `Efeitos em Jogo`, `Em termos de jogo`, `Preço: T$`,
+      `teste estendido`, `perigo complexo` e páginas `<80` chars (mapas/capas/
+      falhas de OCR).
 
 rules:
   proposal:

@@ -1,5 +1,23 @@
 # Changelog
 
+## v3.6.0 - 2026-12-29
+
+- **Processamento integral de *Tormenta 20 — Atlas de Arton (JdA)* (`PUB-ATLAS-DE-ARTON`), re-auditoria exaustiva das 484 páginas, correções retroativas em `PUB-LIVRO-BASICO`, **Gate D25**, `audit:pdf` v2 e evolução OpenSpec/SDD (Regras 40–41)**:
+  - **`PUB-ATLAS-DE-ARTON` (`packs/publicacoes/atlas-de-arton/pub-atlas-art-*`, 9 novos packs, `module.json`: `119 → 128` packs, `116` docs raiz, `349` chaves LevelDB)**:
+    - **`pub-atlas-art-ameacas` (`5` perigos ambientais/regionais `Actor:hazard`):** *Área de Caos Arcano* (ND 6), *Campo de Restrição de Vectora* (ND 5), *Fiscalização da Milícia de Vectora* (ND 3), *Extração de Madeira Tollon* (ND 8) e *Campo de Energia Positiva de Galrasia* (ND 5), organizados em `Perigos Regionais → ND X` (profundidade `2 <= 3`), 100% PNGs quadrados `assets/tokens/2mtt/*.png` sob Gate D24 estrito. (O PDF possui `0` statblocks de NPC e `0` magias novas.)
+    - **`pub-atlas-art-poderes` (`79` poderes, `148` chaves LevelDB, `0` SVG):** **66 Origens Regionais** únicas em `Origens Regionais → <Região>` (paridade 1-a-1 com `Tabela: Origens Regionais` p. 473; *Amazona de Hippion* unificada em *Deheon* citando *Namalkah*), incluindo ActiveEffects canônicos (`tormenta20 1.5.015`: `@nivel` em `pv.bonus.total` e `system.tracos.resistencias.*.bonus`) em *Bandoleiro da Fortaleza* (`medo +5`), *Cativo das Fadas* (`magia +2`, `pv @nivel`), *Guardião Glacial* (`frio +5`), *Insurgente Tapistano* (`pv 2 + @nivel`), *Querido Filho* (`frio +5`, `trevas +5`), *Recruta da Fênix* (`pv @nivel`, `fogo +5`) e *Turista da Academia* (`magia +2`); **6** `Parceiro: Alikunhá (<Elemento>)`; **4** parceiros regionais (*Irmão Cavalo*, *Kami Incorpóreo*, *Animal Convocado*, *Povo Comum*); **3** regras em quadro (*Encontrando-se Consigo Mesmo*, *Por um Punhado de Tibares*, *Personagens Puristas*).
+    - **`pub-atlas-art-armas` (`1`), `equipamentos` (`8`), `consumiveis` (`4`) e `tesouros` (`1`) — `14` itens standalone:** *Ferramenta Agrícola*, 3 *Tatuagem Mística* (corrigido AE `RM +2`), *Aparato Mágico*, *Lupa*, *Títulos de Terras Expirados*, *Fragmento de Estandarte*, *Tatuagem de Tripulação*, *Macarrão de Caravana* (preço corrigido `T$ 2 → T$ 5` + efeito em jogo), *Assado Deheoni* (`T$ 10`), *Buquê de Thantalla* (`T$ 150`), *Treckod* (`T$ 50`, p. 254) e *Fardo de Madeira Tollon*.
+    - **`pub-atlas-art-tabelas` (`6` RollTables contínuas `1..max`), `pub-atlas-art-diarios` (`7` diários cartográficos incl. *O Vigintílogo* completo, *Calendário Artoniano* e *Índice Completo* 100% `@UUID`, typo `rarely → raramente` corrigido) e `pub-atlas-art-macros` (`5` macros assíncronas Foundry v13).**
+  - **Correções retroativas capturadas pelo Gate D25 em `PUB-LIVRO-BASICO`**:
+    - *Encanto de Armadura: Abascanto* (`scripts/livro-basico/items-aprimoramentos.js`): adicionado AE ausente `system.tracos.resistencias.magia.bonus = 5`.
+    - *Enfeite de elmo* (`scripts/livro-basico/items-equipamento.js`): corrigida chave errada `system.modificadores.pericias.resistencia` → `system.tracos.resistencias.medo.bonus = 2`.
+  - **Evolução de SDD, Pipeline & Auditoria (`D25`, `audit:pdf` v2, Regras 40–41)**:
+    - Criada fonte única **`scripts/lib/d25-origin-rules.js`** (Gate D25) compartilhada entre `v3-pack-writer.js` (*write-time*) e `validate-spec-conformance.js` (pós-build), garantindo ActiveEffects de `+1 PV/nível`, RD e RM em Origens e Equipamentos e Defesa condicional `disabled: true`.
+    - `PUB-ATLAS-DE-ARTON` incluído em `D24_STRICT_MATERIALS` (`scripts/lib/d24-token-rules.js`).
+    - Evoluído **`scripts/audit-pdf-completeness.js` v2** (`PUB-ATLAS-DE-ARTON` explícito no `slugMap`, detecção de quadros `Efeitos em Jogo`/`Em termos de jogo`/`Preço: T$`/`teste estendido`/`perigo complexo` e páginas `<80` chars — reportou automaticamente `PDF p.171`, `p.280`, `p.466` e `40` páginas `<80` chars).
+    - `openspec/config.yaml` (Regras **40–41**), specs `publicacoes-t20-valido` e `audit-validation-remediation-loop`, changes `2026-12-29-pub-atlas-de-arton` e `2026-12-29-pub-atlas-de-arton-reaudit`.
+  - **Verificação:** `test:v3` (**47/47**), `audit` (**100%** em **128** packs / **11.092** docs raiz / **63.729** chaves LevelDB), `audit:pdf --strict` (**0 issues**), `validate:conformance` (**111.371 checagens, 0 erros**, Gate D5 **7.828 links `@UUID`**, Gate D12 **63/63 packs `PUB-*`**), `openspec validate --specs` (**14/14**).
+
 ## v3.5.1 - 2026-12-29
 
 - **Revisão integral de tokens 2-Minute Tabletop (`492/492` substituídos), reorganização `Categoria → ND` em `PUB-AMEACAS-DE-ARTON` e retroativamente em `PUB-LIVRO-BASICO`, versões expandidas de `Conjurar Monstro` e `Conjurar Mortos-vivos`, **Gate D24**, `npm run audit:pdf` e evolução OpenSpec/SDD (Regras 38–39)**:

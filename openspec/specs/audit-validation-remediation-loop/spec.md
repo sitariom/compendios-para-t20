@@ -519,3 +519,15 @@ Before closing any PDF publication processing, operators SHALL run `node scripts
 - **GIVEN** `PUB-AMEACAS-DE-ARTON` built with 492 actors/hazards and expanded `Conjurar` spells
 - **WHEN** `node scripts/audit-pdf-completeness.js --material PUB-AMEACAS-DE-ARTON --strict` runs
 - **THEN** it reports PDF p. 183 and p. 407 spell enhancement sidebars, lists all `Tabela X-Y` / `A-D` references, reports 0 Gate D24 issues, 0 generic `Atores` folders, and 0 redundant `detalhes.movimento` speed strings
+
+### Requirement: Declarative v3 Quality Gate D25 (Origin & Equipment ActiveEffect Integrity)
+Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-conformance.js` (post-build) SHALL enforce Gate D25 via the single shared rules module `scripts/lib/d25-origin-rules.js` for `PUB-ATLAS-DE-ARTON` and `PUB-LIVRO-BASICO`:
+- Any `Item:poder` (`subtipo: "origem"`) declaring `+1 PV por nível` MUST carry an `ActiveEffect` modifying `system.attributes.pv.bonus.total` (e.g., `@nivel`).
+- Any `Item:poder` (`origem`) or `Item:equipamento` declaring `redução de <tipo> N` or `resistência a (magia|medo|mental) +N` MUST carry `system.tracos.resistencias.<tipo>.bonus`.
+- Any `Item:poder` (`origem`) with conditional Defense (`Empunhando ... recebe` / `Caso já tenha ... aumenta em`) MUST NOT leave a `system.attributes.defesa.bonus` `ActiveEffect` with `disabled: false`.
+- `scripts/audit-pdf-completeness.js` (`v2`) MUST also report non-appendix pages with `Efeitos em Jogo`, `Em termos de jogo`, `Preço: T$`, `teste estendido`, `perigo complexo`, and pages with `< 80` extracted characters.
+
+#### Scenario: Gate D25 catches missing resistance/PV-per-level effects and always-on conditional Defense
+- **GIVEN** a synthetic `PUB-ATLAS-DE-ARTON` origin stating `Resistência a magia +2 e +1 PV por nível` with no `ActiveEffects`, and a conditional-Defense origin with `disabled: false`
+- **WHEN** `checkV3OriginEffects()` runs
+- **THEN** it reports all 3 Gate D25 errors and passes with 0 errors once the canonical effects are attached and conditional Defense stays `disabled: true`
