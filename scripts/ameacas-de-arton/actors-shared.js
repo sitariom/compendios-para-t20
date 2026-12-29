@@ -47,6 +47,9 @@ const { findSpell } = require('../spell-library');
 
 const LEGACY_PACK = path.join(ROOT, 'packs', 'legado', 'legado-ameacas-de-arton', 'legado-ameacas-de-arton-ameacas');
 const VERIFIED_PDF_STATS = require('./verified-pdf-stats.json');
+const { ACTOR_TOKEN_MAP } = require('./actor-tokens');
+const { resolveAmeacasActorFolder } = require('./actor-categories');
+const { stripRedundantSpeedText } = require('../lib/d24-token-rules');
 const DUPLICATE_DROP_IDS = new Set([
   'xG6Z7w4AOzIgZKWW', // Brawar duplicado (4 itens; mantém aBQZmoUEZZtajtId com 5)
   'YRSLqOq97tx5P30Y'  // Enxame Estirge legado (3 itens; mantém canônico "Enxame de Estirges" com 4 itens)
@@ -268,20 +271,17 @@ function normalizeNdString(rawNd) {
   return s;
 }
 
-function resolveActorTokenPath(actorName, existingTok, existingImg) {
-  // Prioriza mapeamento curado (garante zero lynel errado e zero SVG/tokenizer)
+function resolveActorTokenPath(actorName) {
+  // Descarta integralmente qualquer token legado/raiz/tokenizer:
+  // usa exclusivamente o mapeamento explícito 2-Minute Tabletop (`assets/tokens/2mtt/*.png`).
+  if (ACTOR_TOKEN_MAP[actorName]) {
+    return T(`2mtt/${ACTOR_TOKEN_MAP[actorName]}`);
+  }
   if (CURATED_ACTOR_TOKENS[actorName]) {
-    return T(CURATED_ACTOR_TOKENS[actorName]);
+    const c = CURATED_ACTOR_TOKENS[actorName];
+    if (c.startsWith('2mtt/')) return T(c);
   }
-  const prefix = 'modules/compendios-para-t20/';
-  for (const candidate of [existingTok, existingImg]) {
-    const s = String(candidate || '').trim();
-    if (!s || !s.startsWith(prefix)) continue;
-    if (s.includes('icons/svg/') || /lynel\.png/i.test(s) || /tokenizer\//i.test(s)) continue;
-    const disk = path.join(ROOT, s.slice(prefix.length));
-    if (fs.existsSync(disk)) return s;
-  }
-  // Fallback semântico seguro baseado no nome
+  // Fallback semântico seguro baseado exclusivamente em `assets/tokens/2mtt/`
   const n = slugify(actorName);
   if (/dragao|draco|wyvern/.test(n)) return T('2mtt/reddragon.png');
   if (/goblin/.test(n)) return T('2mtt/goblinbarbarian.png');
@@ -292,16 +292,16 @@ function resolveActorTokenPath(actorName, existingTok, existingImg) {
   if (/zumbi|zombie/.test(n)) return T('2mtt/zombie4.png');
   if (/golem/.test(n)) return T('2mtt/stonegolem.png');
   if (/elemental/.test(n)) return T('2mtt/earthelemental.png');
-  if (/minotauro/.test(n)) return T('2mtt/minotaur2.png');
+  if (/minotauro/.test(n)) return T('2mtt/minotaur.png');
   if (/lobo|cao|warg/.test(n)) return T('2mtt/direwolf.png');
-  if (/urso/.test(n)) return T('2mtt/bear3.png');
+  if (/urso/.test(n)) return T('2mtt/brownbearwildshape1.png');
   if (/serpente|cobra|nagah/.test(n)) return T('2mtt/bigsnake1.png');
   if (/aranha|inseto|enxame|besouro/.test(n)) return T('2mtt/swarmofinsects.png');
   if (/fada|silfide|duende/.test(n)) return T('2mtt/insectfairy3.png');
   if (/demonio|diabo|abissal/.test(n)) return T('2mtt/demonguard2.png');
   if (/pirata|marinheiro/.test(n)) return T('2mtt/pirate.png');
-  if (/mago|arcanista|bruxo|feiticeir/.test(n)) return T('2mtt/humanwizard1.png');
-  if (/clerigo|sacerdote|cultista/.test(n)) return T('2mtt/halfelfcleric2.png');
+  if (/mago|arcanista|bruxo|feiticeir/.test(n)) return T('2mtt/classicwizard.png');
+  if (/clerigo|sacerdote|cultista/.test(n)) return T('2mtt/cultist.png');
   if (/soldado|guarda|cavaleiro|guerreir/.test(n)) return T('2mtt/soldier1.png');
   return T('2mtt/bandit2.png');
 }
@@ -679,9 +679,10 @@ function normalizeLegacyNpcActor(rec) {
     }
   }
 
-  // 4. Biografia dupla voz + Fonte
+  // 4. Biografia dupla voz + Fonte + remove velocidade redundante em detalhes.movimento
   sys.detalhes = sys.detalhes || {};
   sys.detalhes.source = sourceLabel(page);
+  sys.detalhes.movimento = stripRedundantSpeedText(sys.detalhes.movimento);
   let rawBioHtml = sys.detalhes.biography?.value;
   if (rawName !== name && typeof rawBioHtml === 'string') {
     rawBioHtml = rawBioHtml.split(rawName).join(name);
@@ -922,14 +923,10 @@ function normalizeLegacyNpcActor(rec) {
   actorDoc.items = itemIds;
   actorDoc.system = sys;
 
-  const ndFolder = (!ndStr || ndStr === '?' || ndStr === '-')
-    ? 'Sem ND'
-    : (/^varia/i.test(ndStr) ? 'ND Variável' : (/^ND\s+/i.test(ndStr) ? ndStr : `ND ${ndStr}`));
-
   return {
     actorDoc,
     embeddedDocs,
-    folderPath: ['Atores', ndFolder]
+    folderPath: resolveAmeacasActorFolder(name, 'npc', ndStr)
   };
 }
 
@@ -1040,6 +1037,7 @@ function buildPdfNpcEntry({
 
   sys.detalhes = sys.detalhes || {};
   sys.detalhes.source = sourceLabel(page);
+  sys.detalhes.movimento = ''; // Evita texto residual ", 9m (6q)" além de attributes.movement
   sys.detalhes.biography = { value: bio };
 
   const embeddedDocs = [];
@@ -1225,7 +1223,7 @@ function buildPdfNpcEntry({
   return {
     actorDoc,
     embeddedDocs,
-    folderPath: ['Atores', /^ND\s+/i.test(ndStr) ? ndStr : `ND ${ndStr}`]
+    folderPath: resolveAmeacasActorFolder(name, 'npc', ndStr)
   };
 }
 

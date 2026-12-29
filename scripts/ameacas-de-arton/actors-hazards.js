@@ -17,22 +17,8 @@ const {
   resolveActorTokenPath,
   loadLegacyActors
 } = require('./actors-shared');
+const { resolveAmeacasActorFolder } = require('./actor-categories');
 const { detId } = require('../lib/v3-pack-writer');
-
-function resolveHazardFolder(name, ndStr) {
-  const ndFolder = (!ndStr || ndStr === '?' || ndStr === '-')
-    ? 'Sem ND'
-    : (/^varia/i.test(ndStr) ? 'ND Variável' : (/^ND\s+/i.test(ndStr) ? ndStr : `ND ${ndStr}`));
-  if (/^(Doença:|Febre|Gripe|Podridão|Pulmão|Rinite|Infecção|Praga|Tremedeira|Náusea|Alergia|Doença de|Extrato|Peste|Malária|Bócio|Zumbificação)/i.test(name)) {
-    return ['Perigos', 'Doenças'];
-  }
-  if (/^Maldição/i.test(name)) return ['Perigos', 'Maldições'];
-  if (/^Fenômeno Rubro/i.test(name)) return ['Perigos', 'Fenômenos Rubros'];
-  if (/^(Naufrágio|Tempestade|Pesquisa|Inundação|Labirinto|Biblioteca|Construção|Briga|Ciclone|Incêndio|Perseguição|Travessia|Invasão)/i.test(name)) {
-    return ['Perigos Complexos', ndFolder];
-  }
-  return ['Perigos', ndFolder];
-}
 
 async function buildHazardActors() {
   const legacy = await loadLegacyActors();
@@ -81,7 +67,7 @@ async function buildHazardActors() {
     hazards.push({
       actorDoc,
       embeddedDocs: [],
-      folderPath: resolveHazardFolder(name, ndStr)
+      folderPath: resolveAmeacasActorFolder(name, 'hazard', ndStr)
     });
   }
 
@@ -100,6 +86,12 @@ async function buildHazardActors() {
     });
     const vkDoc = vkBuilt.actorDoc || vkBuilt.actor || vkBuilt;
     vkDoc._id = detId('PUB-AMEACAS-DE-ARTON:actor:Vagalhão Kobold');
+    vkDoc.img = vkTok;
+    vkDoc.prototypeToken = {
+      ...(vkDoc.prototypeToken || {}),
+      name: 'Vagalhão Kobold',
+      texture: { ...(vkDoc.prototypeToken?.texture || {}), src: vkTok }
+    };
     hazards.push({
       actorDoc: vkDoc,
       embeddedDocs: [],

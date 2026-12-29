@@ -13,6 +13,7 @@
 const fs = require('fs');
 const path = require('path');
 const { buildAndWriteMaterial, detId } = require('../lib/v3-pack-writer');
+const { resolveAmeacasActorFolder } = require('./actor-categories');
 
 const MATERIAL_ID = 'PUB-AMEACAS-DE-ARTON';
 const PACK_PREFIX = 'pub-ameacas-art';
@@ -90,20 +91,8 @@ function resolveAmeacasFolder(docType, doc, entry) {
     return entry.folderPath.slice(0, 3);
   }
   if (docType === 'Actor') {
-    const ndFolder = formatNdFolder(doc.system?.attributes?.nd);
-    if (doc.type === 'hazard') {
-      const name = String(doc.name || '');
-      if (/^(Doença:|Febre|Gripe|Podridão|Pulmão|Rinite|Infecção|Praga|Tremedeira|Náusea|Alergia|Doença de)/i.test(name)) {
-        return ['Perigos', 'Doenças'];
-      }
-      if (/^Maldição/i.test(name)) return ['Perigos', 'Maldições'];
-      if (/^Fenômeno Rubro/i.test(name)) return ['Perigos', 'Fenômenos Rubros'];
-      if (/^(Naufrágio|Tempestade|Pesquisa|Inundação|Labirinto|Biblioteca|Construção|Briga|Ciclone)/i.test(name)) {
-        return ['Perigos Complexos', ndFolder];
-      }
-      return ['Perigos', ndFolder];
-    }
-    return ['Atores', ndFolder];
+    const ndStr = doc.system?.attributes?.nd;
+    return resolveAmeacasActorFolder(doc.name, doc.type, ndStr);
   }
   if (docType === 'Item') {
     if (doc.type === 'magia') {

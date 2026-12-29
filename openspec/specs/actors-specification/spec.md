@@ -527,3 +527,12 @@ Every non-legacy actor pack MUST reject exact normalized name duplicates and sem
 - **WHEN** `checkV3NoDuplicateActors()` or `validateSpec()` runs
 - **THEN** validation fails with a Gate D23 duplicate error
 - **AND** distinct variants (`Oxxdon` ND 2 vs `Oxxdon Imenso` ND 10) pass with 0 errors
+
+### Requirement: 2MTT Square Token Hygiene & Category → ND Folders (Gate D24)
+In `PUB-AMEACAS-DE-ARTON` and `PUB-LIVRO-BASICO`, 100% of actors (`npc` and `hazard`) SHALL use valid square PNG tokens under `assets/tokens/2mtt/*.png` (excluding root legacy tokens, distorted aspect ratios such as `wolf1/2/3.png`, `dragonlich.png`, `minotaur2.png`, `orderangel.png`, `clockworkdragon.png`, `seamonster13.png`, and gross name×token archetype mismatches). Actor folder trees MUST organize NPCs under `<Book Category> → ND X` (depth `2 <= 3`), prohibiting the generic root folder `Atores`.
+
+#### Scenario: Gate D24 catches bad tokens, archetype mismatches, and generic Atores folder
+- **GIVEN** a `PUB-AMEACAS-DE-ARTON` pack with a dragon using `demonchurl.png` under `Atores → ND 5`, a horse using a root legacy token, and an actor using distorted `wolf1.png`
+- **WHEN** `checkV3ActorTokenHygiene()` executes
+- **THEN** validation fails with 5 Gate D24 errors
+- **AND** a dragon using `teendragon1.png` under `Dragões → ND 7` passes with 0 errors

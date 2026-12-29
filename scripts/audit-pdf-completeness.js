@@ -1,0 +1,147 @@
+#!/usr/bin/env node
+/**
+ * Auditor reutilizável de completude de PDF × packs v3 (read-only via `withReadOnlyPack()`).
+ * Previne regressões em futuros processamentos de PDFs verificando:
+ *   1. Sidebars de aprimoramento de magias existentes (`+X PM:`, `usando a magia`, `novos aprimoramentos`)
+ *   2. Inventário de tabelas (`Tabela X-Y` / `Tabela A-Z`)
+ *   3. Higiene de tokens 2MTT (não-2mtt, bad-aspect, arquivo ausente, incompatibilidade nome×token)
+ *   4. Pastas genéricas `Atores` e textos residuais de deslocamento (`9m (6q)`) em `detalhes.movimento`
+ *
+ * Uso:
+ *   node scripts/audit-pdf-completeness.js --material PUB-AMEACAS-DE-ARTON [--strict]
+ */
+
+const fs = require('fs');
+const path = require('path');
+const zlib = require('zlib');
+const { withReadOnlyPack } = require('./pack-discovery');
+const { D24_STRICT_MATERIALS, checkActorTokenRules } = require('./lib/d24-token-rules');
+
+const ROOT = path.resolve(__dirname, '..');
+
+function parseArgs(argv) {
+  const matIdx = argv.indexOf('--material');
+  return {
+    material: matIdx >= 0 ? argv[matIdx + 1] : null,
+    strict: argv.includes('--strict')
+  };
+}
+
+function resolveActorPackDir(materialId) {
+  const slugMap = {
+    'PUB-AMEACAS-DE-ARTON': 'packs/publicacoes/ameacas-de-arton/pub-ameacas-art-ameacas',
+    'PUB-LIVRO-BASICO': 'packs/publicacoes/livro-basico/pub-livro-base-ameacas',
+    'PUB-DEUSES-DE-ARTON': 'packs/publicacoes/deuses-de-arton/pub-deuses-art-ameacas',
+    'PUB-HEROIS-DE-ARTON': 'packs/publicacoes/herois-de-arton/pub-herois-art-ameacas',
+    'PUB-VOZ-DAS-MARES': 'packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas'
+  };
+  if (slugMap[materialId]) return path.join(ROOT, slugMap[materialId]);
+  const pubs = path.join(ROOT, 'packs', 'publicacoes');
+  if (!fs.existsSync(pubs)) return null;
+  const needle = materialId.toLowerCase().replace(/^pub-/, '').replace(/-/g, '');
+  for (const dir of fs.readdirSync(pubs)) {
+    if (dir.replace(/-/g, '').includes(needle)) {
+      const sub = path.join(pubs, dir);
+      const am = fs.readdirSync(sub).find((d) => d.endsWith('-ameacas') && fs.existsSync(path.join(sub, d, 'CURRENT')));
+      if (am) return path.join(sub, am);
+    }
+  }
+  return null;
+}
+
+function scanPdfPages(pages) {
+  const spellSidebars = [];
+  const tables = new Map();
+  for (const p of pages) {
+    const txt = String(p.texto || '');
+    const pNum = p.pagina ?? '?';
+    if (/(?:usando a magia|novos aprimoramentos|adicione a ela os\s+seguintes aprimoramentos)/i.test(txt) || /\+\d+\s*PM\s*(?:\([^)]+\))?\s*:/.test(txt)) {
+      const pmCount = (txt.match(/\+\d+\s*PM\s*(?:\([^)]+\))?\s*:/g) || []).length;
+      if (pmCount > 0) spellSidebars.push({ pdfPage: pNum, pmBlocks: pmCount });
+    }
+    for (const m of txt.matchAll(/Tabela\s+(\d+-\d+|[A-D]-\d+)\b/gi)) {
+      const id = m[1].toUpperCase();
+      if (!tables.has(id)) tables.set(id, pNum);
+    }
+  }
+  return {
+    spellSidebars,
+    tables: [...tables.entries()].sort((a, b) => a[0].localeCompare(b[0]))
+  };
+}
+
+async function auditMaterial(materialId, { strict = false } = {}) {
+  const gzPath = path.join(ROOT, 'catalogo', 'materiais', materialId, 'extracao.json.gz');
+  const jsonPath = path.join(ROOT, 'catalogo', 'materiais', materialId, 'extracao.json');
+  let pages = [];
+  if (fs.existsSync(gzPath)) {
+    const raw = JSON.parse(zlib.gunzipSync(fs.readFileSync(gzPath)).toString('utf8'));
+    pages = raw.paginas || [];
+  } else if (fs.existsSync(jsonPath)) {
+    const raw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    pages = raw.paginas || [];
+  }
+
+  const pdfReport = scanPdfPages(pages);
+  console.log(`=== Auditoria de Completude PDF: ${materialId} (${pages.length} páginas) ===`);
+  console.log(`  Páginas com aprimoramentos "+X PM:" / sidebars de magia: ${pdfReport.spellSidebars.length}`);
+  for (const s of pdfReport.spellSidebars) {
+    console.log(`    • PDF p.${s.pdfPage} (${s.pmBlocks} blocos +X PM)`);
+  }
+  console.log(`  Tabelas referenciadas (Tabela X-Y / A-D): ${pdfReport.tables.length} (${pdfReport.tables.map(([id]) => id).join(', ')})`);
+
+  const packDir = resolveActorPackDir(materialId);
+  const issues = [];
+  if (packDir && fs.existsSync(packDir)) {
+    const docs = await withReadOnlyPack(packDir, async (db) => {
+      const out = [];
+      for await (const [k, raw] of db.iterator()) out.push([k, typeof raw === 'string' ? JSON.parse(raw) : raw]);
+      return out;
+    });
+    const folders = new Map(docs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => [d._id, d]));
+    const actors = docs.filter(([k]) => k.startsWith('!actors!')).map(([, d]) => d);
+    const isStrictMat = D24_STRICT_MATERIALS.has(materialId);
+    let redundantMov = 0;
+    let genericAtores = 0;
+    for (const a of actors) {
+      if (a.type !== 'npc' && a.type !== 'hazard') continue;
+      for (const msg of checkActorTokenRules(a.name, a.prototypeToken?.texture?.src, { strict: isStrictMat })) {
+        issues.push(`${a.name}: ${msg}`);
+      }
+      if (isStrictMat && a.type === 'npc' && a.folder) {
+        let cur = folders.get(a.folder);
+        while (cur && cur.folder) cur = folders.get(cur.folder);
+        if (cur && cur.name.trim().toLowerCase() === 'atores') {
+          genericAtores++;
+          issues.push(`${a.name}: pasta genérica "Atores"`);
+        }
+      }
+      if (a.type === 'npc' && /\b\d+m\s*\(\d+q\)/i.test(String(a.system?.detalhes?.movimento || ''))) {
+        redundantMov++;
+      }
+    }
+    console.log(`  Pack de atores: ${actors.length} atores | issues D24: ${issues.length} | pasta "Atores": ${genericAtores} | detalhes.movimento redundante: ${redundantMov}`);
+    for (const i of issues.slice(0, 20)) console.log(`    ❌ ${i}`);
+  } else {
+    console.log('  Pack de atores: (não encontrado)');
+  }
+
+  if (strict && issues.length > 0) {
+    process.exitCode = 1;
+  }
+  return { materialId, pages: pages.length, pdfReport, issues };
+}
+
+if (require.main === module) {
+  const args = parseArgs(process.argv.slice(2));
+  if (!args.material) {
+    console.error('Uso: node scripts/audit-pdf-completeness.js --material <PUB-ID> [--strict]');
+    process.exit(1);
+  }
+  auditMaterial(args.material, { strict: args.strict }).catch((err) => {
+    console.error('❌ Erro:', err.message);
+    process.exit(1);
+  });
+}
+
+module.exports = { scanPdfPages, auditMaterial };

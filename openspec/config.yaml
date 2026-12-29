@@ -191,9 +191,11 @@ context: |
       overrides PDF-verificados de defesa/saves/perícias + duplicatas *Brawar*
       e *Enxame Estirge* removidas + *Goblin de Sombrero* / *Líder Goblin de
       Sombrero* renomeados para *Sombreiro* + 56 Hazards incl. *Vagalhão
-      Kobold*, 448 itens standalone: 21 armas/armaduras, 45 itens gerais, 18
+      Kobold*, 450 itens standalone: 21 armas/armaduras, 45 itens gerais, 18
       materiais/melhorias/recursos naturais, 8 itens mágicos/artefatos, 7 novas
-      magias + `Aprimoramentos: Conjurar Mortos-vivos`, 29 `Item:race` com
+      magias + versões expandidas `Conjurar Monstro (Ameaças de Arton)` (14
+      aprimoramentos) e `Conjurar Mortos-vivos (Ameaças de Arton)` (7
+      aprimoramentos) + `Aprimoramentos: Conjurar Mortos-vivos`, 29 `Item:race` com
       `grants` `@UUID` + 187 poderes raciais, 69 parceiros/montarias/familiares
       com 200 ActiveEffects por nível `disabled: true, transfer: true`, 63
       poderes de doenças/maldições/fenômenos rubros/dádivas/regras, 32
@@ -221,6 +223,33 @@ context: |
       perícias/saves/CD, e toda publicação de bestiário exige checagem
       integral contra os Apêndices B/C (nomes canônicos, duplicatas e
       ausências).
+  38. Higiene Semântica de Tokens 2MTT & Pastas Categoria → ND (Gate D24):
+      em `PUB-AMEACAS-DE-ARTON` e `PUB-LIVRO-BASICO`, 100% dos atores/perigos
+      utilizam PNGs quadrados em `assets/tokens/2mtt/*.png` (vedado reuso de
+      tokens legados/raiz/distorcidos e incompatibilidades grosseiras de
+      arquétipo nome×token). Pastas de atores organizam-se em 2 níveis
+      (`<Categoria do Livro> → ND X`, profundidade `2 <= 3`), vedando a pasta
+      genérica `Atores` (em `PUB-AMEACAS-DE-ARTON`: 30 categorias do Cap. 1 +
+      `Doenças`/`Maldições`/`Fenômenos Rubros`/`Novos Perigos`/`Perigos
+      Complexos`; retroativamente em `PUB-LIVRO-BASICO`: 10 categorias +
+      `Perigos`/`Perigos Complexos`). Versões expandidas de magias do Livro
+      Básico em suplementos incluem texto base + todos os aprimoramentos base +
+      aprimoramentos do suplemento.
+  39. Prevenção de Regressões na Fonte (`d24-token-rules.js`, `audit:pdf`,
+      `buildHazardActor`, `detalhes.movimento`): as regras do Gate D24 vivem em
+      fonte única (`scripts/lib/d24-token-rules.js`) compartilhada entre
+      `scripts/lib/v3-pack-writer.js` (bloqueio no write-time) e
+      `scripts/validate-spec-conformance.js` (auditoria pós-build).
+      `buildHazardActor()` aceita tanto `tokenTexture` quanto o alias
+      `tokenImg` (evitando fallback silencioso para `resolveToken()`).
+      `stripRedundantSpeedText()` limpa velocidades duplicadas (`9m (6q)`) em
+      `detalhes.movimento` preservando observações narrativas (ex.: *sem
+      redução por terreno difícil natural*). Todo processamento futuro de PDF
+      deve executar `npm run audit:pdf -- --material <PUB-ID>` para varrer
+      sidebars de aprimoramento (`+X PM:` fora do capítulo de magias) e
+      tabelas `Tabela X-Y`. Nota intencional: em `PUB-LIVRO-BASICO`, `img !=
+      prototypeToken.texture.src` nos 83 NPCs preserva retratos oficiais
+      `systems/tormenta20/icons/ameacas/*.png` combinados com tokens 2MTT.
 
 rules:
   proposal:

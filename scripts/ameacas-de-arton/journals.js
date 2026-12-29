@@ -217,7 +217,7 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
         name: 'Materiais, Recursos & Magias',
         content: pageWrap(
           'Materiais Especiais, Recursos Naturais & Novas Magias',
-          'Tabelas 3-4, 3-5 e 3-6, melhorias, encanto opcional e 7 novas magias + aprimoramentos de Conjurar Mortos-vivos',
+          'Tabelas 3-4, 3-5 e 3-6, melhorias, encanto opcional e 7 novas magias + versões expandidas de Conjurar Monstro e Conjurar Mortos-vivos',
           [
             callout(
               'Extração de Recursos Naturais (CD 15 + ND)',
