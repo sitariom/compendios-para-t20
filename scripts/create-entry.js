@@ -2046,6 +2046,7 @@ function buildHazardActor({
   nd = '1',
   img = null,
   tokenTexture = null,
+  tokenImg = null,
   goal = '',
   effects = '',
   actions = '',
@@ -2053,7 +2054,7 @@ function buildHazardActor({
 }) {
   const _id = generateId();
   const finalImg = img || resolveIcon({ name, type: 'npc' });
-  const tokenSrc = tokenTexture || resolveToken({ name });
+  const tokenSrc = tokenTexture || tokenImg || resolveToken({ name });
 
   const actorDoc = {
     _id,

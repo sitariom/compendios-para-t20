@@ -1,10 +1,11 @@
 {
   "name": "compendios-para-t20",
-  "version": "3.5.0",
+  "version": "3.5.1",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20 no Foundry VTT.",
   "scripts": {
     "stats": "node scripts/stats.js",
     "audit": "node scripts/audit.js",
+    "audit:pdf": "node scripts/audit-pdf-completeness.js",
     "search": "node scripts/search.js",
     "validate:db229": "node scripts/validate-db229-compliance.js",
     "validate:db230": "node scripts/validate-db230-compliance.js",

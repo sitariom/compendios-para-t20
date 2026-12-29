@@ -498,3 +498,24 @@ Before approving any bestiary publication (`PUB-*`), the audit loop MUST cross-c
 - **GIVEN** a legacy-migrated bestiary pack audited against `extracao.json.gz`
 - **WHEN** Appendix B/C parity and isolated statblock checks run
 - **THEN** missing entries (*Oxxdon*, *Avatar de Kallyadranoch*), legacy typos (*Sombrero* → *Sombreiro*), semantic duplicates (*Enxame Estirge* × *Enxame de Estirges*), and partial save/defense wipes (*Totens*, *Voracis*, *Homens-Piranhas*, *Pteros*, *Ceratops*) are surfaced and remediated via `verified-pdf-stats.json` and `buildPdfNpcEntry()`
+
+### Requirement: Declarative v3 Quality Gate D24 (Token Hygiene, Single Source of Truth & Category Folders)
+Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-conformance.js` (post-build) SHALL enforce Gate D24 via the single shared rules module `scripts/lib/d24-token-rules.js`:
+- Reject distorted/non-square 2MTT PNGs (`clockworkdragon.png`, `dragonlich.png`, `minotaur2.png`, `orderangel.png`, `seamonster13.png`, `wolf1/2/3.png`) and gross name×token archetype mismatches across all v3 publications.
+- Enforce `assets/tokens/2mtt/*.png` strictly and prohibit the generic top-level `Atores` folder on `PUB-AMEACAS-DE-ARTON` and `PUB-LIVRO-BASICO`.
+- `buildHazardActor()` MUST honor both `tokenTexture` and `tokenImg` without silently falling back to `resolveToken()`.
+- `stripRedundantSpeedText()` removes duplicate numeric speed strings (`9m (6q)`) from `detalhes.movimento` while preserving narrative movement traits.
+
+#### Scenario: Gate D24 blocks defects at both write-time and conformance-time
+- **GIVEN** a synthetic `PUB-AMEACAS-DE-ARTON` spec with a dragon assigned `goblinrogue6.png` under `folderPath: ["Atores", "ND 5"]`
+- **WHEN** `validateSpec()` or `checkV3ActorTokenHygiene()` executes
+- **THEN** both report explicit Gate D24 errors for the archetype mismatch and the generic `Atores` folder
+- **AND** `buildHazardActor({ tokenImg })` persists the exact supplied token path
+
+### Requirement: Reusable PDF Completeness & Spell-Sidebar Audit (`npm run audit:pdf`)
+Before closing any PDF publication processing, operators SHALL run `node scripts/audit-pdf-completeness.js --material <PUB-ID> [--strict]` to scan `extracao.json.gz` for out-of-chapter `+X PM:` spell enhancement sidebars (such as *Conjurando Kobolds* p. 181 and *Conjurar Mortos-vivos* p. 405), list all `Tabela X-Y`/`A-D` references, and report token/folder/redundant-movement defects without opening LevelDB in write mode.
+
+#### Scenario: Running `audit:pdf` against `PUB-AMEACAS-DE-ARTON`
+- **GIVEN** `PUB-AMEACAS-DE-ARTON` built with 492 actors/hazards and expanded `Conjurar` spells
+- **WHEN** `node scripts/audit-pdf-completeness.js --material PUB-AMEACAS-DE-ARTON --strict` runs
+- **THEN** it reports PDF p. 183 and p. 407 spell enhancement sidebars, lists all `Tabela X-Y` / `A-D` references, reports 0 Gate D24 issues, 0 generic `Atores` folders, and 0 redundant `detalhes.movimento` speed strings

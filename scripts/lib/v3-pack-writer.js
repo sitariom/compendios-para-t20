@@ -18,6 +18,7 @@ const { ClassicLevel } = require('classic-level');
 const { registrarPack } = require('./packs');
 const { isVerifiedIconPath } = require('../icon-resolver');
 const { buildRollTable, buildJournalEntry, buildMacro } = require('../create-entry');
+const { D24_STRICT_MATERIALS, checkActorTokenRules } = require('./d24-token-rules');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const MODULE_PATH = path.join(ROOT, 'module.json');
@@ -176,6 +177,15 @@ function validateSpec(spec) {
     }
     try { assertLocalModuleAsset(doc.prototypeToken?.texture?.src, ctx); } catch (e) { errors.push(e.message); }
     try { assertIconOk(doc.img, ctx); } catch (e) { errors.push(e.message); }
+    if (doc.type === 'npc' || doc.type === 'hazard') {
+      const strictD24 = D24_STRICT_MATERIALS.has(spec.id);
+      for (const d24Msg of checkActorTokenRules(doc.name, doc.prototypeToken?.texture?.src, { strict: strictD24 })) {
+        errors.push(`[${ctx}] ${d24Msg}`);
+      }
+      if (strictD24 && doc.type === 'npc' && Array.isArray(a.folderPath) && a.folderPath[0] && String(a.folderPath[0]).trim().toLowerCase() === 'atores') {
+        errors.push(`[${ctx}] Gate D24: NPC ainda está na pasta genérica "Atores" — exige categoria temática do livro → ND X`);
+      }
+    }
     check(/^[a-zA-Z0-9]{16}$/.test(doc._id || ''), `[${ctx}] _id inválido: ${doc._id}`);
     const ndVal = String(doc.system?.attributes?.nd ?? '').trim();
     check(!/^0[.,]\d+$/.test(ndVal), `[${ctx}] ND menor que 1 deve usar fração (ex.: "1/2", "1/4"), recebido: "${ndVal}"`);

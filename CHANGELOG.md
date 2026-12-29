@@ -1,5 +1,22 @@
 # Changelog
 
+## v3.5.1 - 2026-12-29
+
+- **Revisão integral de tokens 2-Minute Tabletop (`492/492` substituídos), reorganização `Categoria → ND` em `PUB-AMEACAS-DE-ARTON` e retroativamente em `PUB-LIVRO-BASICO`, versões expandidas de `Conjurar Monstro` e `Conjurar Mortos-vivos`, **Gate D24**, `npm run audit:pdf` e evolução OpenSpec/SDD (Regras 38–39)**:
+  - **Tokens 2MTT oficiais novos (`assets/tokens/2mtt/`, `919` PNGs):** baixados **153 novos tokens PNG CC BY-NC 4.0** de `tools.2minutetabletop.com` (dragões cromáticos/metálicos/orientais `lungdragon.png`, cavalos, unicórnio, camelo, elefante, mamute, rinoceronte, leão, tigre, hiena, gnoll, bulette, quimera, mantícora, mímico, otyugh, hidra, kraken, água-viva, sapo gigante, morcego, estirge, harpia, cocatriz, dinossauros, gárgula, hobgoblin, bugbear, goblin, kobold, orc, samurai, ninja, oni, tengu, kappa, naga, treant, cubo gelatinoso, lich, múmia, sereia, pistoleiro, tarrasque, polvo, espada voadora), removidos 4 arquivos de humor/decoração e criado `scripts/ameacas-de-arton/actor-tokens.js` descartando **100%** dos tokens legados/raiz/distorcidos (`492/492` em `2mtt/`, `non-2mtt: 0 | bad-aspect: 0 | missing-file: 0 | img!=tok: 0`).
+  - **Pastas `Categoria → ND` (profundidade `2 <= 3`):**
+    - `PUB-AMEACAS-DE-ARTON`: criado `scripts/ameacas-de-arton/actor-categories.js` — **354 pastas** em **35 categorias** (30 do Sumário do Cap. 1 + `Doenças`, `Maldições`, `Fenômenos Rubros`, `Novos Perigos`, `Perigos Complexos`) subdivididas por `ND X`.
+    - `PUB-LIVRO-BASICO` (retroativo): atualizado `scripts/livro-basico/build.js` (`ACTOR_CATEGORY_MAP`) — **84 pastas** em **12 categorias** (`Animais`, `Construtos`, `Dragões`, `Duyshidakk`, `Ermos & Monstros`, `Humanoides & Bandidos`, `Mortos-Vivos`, `Perigos`, `Perigos Complexos`, `Puristas`, `Tormenta & Cultos`, `Trolls`) subdivididas por `ND X`, mantendo os 83 retratos oficiais `systems/tormenta20/icons/ameacas/*.png` pareados com tokens 2MTT.
+  - **Magias expandidas em `pub-ameacas-art-magias` (`7 → 9` magias / `448 → 450` itens standalone):**
+    - **`Conjurar Monstro (Ameaças de Arton)`:** texto base integral + `12` aprimoramentos do Livro Básico (p. 185) + `2` aprimoramentos de kobolds (*Ameaças de Arton*, p. 181) = **`14` efeitos `onuse`**.
+    - **`Conjurar Mortos-vivos (Ameaças de Arton)`:** texto base integral + `3` aprimoramentos do Livro Básico (p. 186) + *Soterrados*, *Fúrias de Tauron*, *Guerreiros Perpétuos* e *Zumbis Peçonha* (*Ameaças de Arton*, p. 405) = **`7` efeitos `onuse`**.
+    - `scripts/ameacas-de-arton/journals.js` atualizado para referenciar ambas.
+  - **Correções de causa raiz & re-auditoria completa das 436 páginas:**
+    - `scripts/create-entry.js`: `buildHazardActor()` passa a aceitar `tokenImg` além de `tokenTexture` (evita fallback silencioso para `resolveToken()`).
+    - `scripts/lib/d24-token-rules.js`: fonte única de verdade compartilhada entre `v3-pack-writer.js` (*write-time*) e `validate-spec-conformance.js` (pós-build) + `stripRedundantSpeedText()` limpando `9m (6q)` redundante nos **104 NPCs legados** de `PUB-AMEACAS-DE-ARTON` (0 residuais).
+    - Novo auditor reutilizável `scripts/audit-pdf-completeness.js` (`npm run audit:pdf`): confirmou apenas 2 sidebars `+X PM:` fora do capítulo de magias (p. 181 e p. 405 — ambas cobertas) e todas as 14 `Tabela X-Y`/`A-D`.
+  - **OpenSpec / SDD & Testes:** `openspec/config.yaml` (Regras **35, 38 e 39**), specs `publicacoes-t20-valido`, `actors-specification` e `audit-validation-remediation-loop` atualizados com cenários BDD, change `2026-12-29-v3-5-1-tokens-pastas-conjurar`, `test:v3` (**44/44 → 45/45**), `audit:pdf --strict` (**0 issues D24, 0 `"Atores"`, 0 movimento redundante**), `ci:v3` (**109.209 checagens, 0 erros**, Gate D5 **7.570 links**, Gate D12 **54/54 packs**), `openspec validate --specs` (**14/14**).
+
 ## v3.5.0 - 2026-12-28
 
 - **Processamento integral de *Tormenta 20 — Ameaças de Arton (JdA)* (`PUB-AMEACAS-DE-ARTON`), duas rodadas de re-auditoria completa das 436 páginas, Gates **D22–D23** e evolução OpenSpec/SDD (Regras 35–37)**:

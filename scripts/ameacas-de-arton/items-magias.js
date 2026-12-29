@@ -439,6 +439,186 @@ function buildMagias() {
     }),
 
     // =========================================================================
+    // CONJURAR MONSTRO (AMEAÇAS DE ARTON) — Base JdA + Aprimoramentos Kobold (p. 181)
+    // =========================================================================
+    createSpell({
+      name: 'Conjurar Monstro (Ameaças de Arton)',
+      circulo: 1,
+      tipo: 'arc',
+      escola: 'con',
+      execucao: 'full',
+      alcance: 'short',
+      efeito: '1 criatura conjurada',
+      duracao: 'sust',
+      page: 181,
+      img: 'systems/tormenta20/icons/magias/conjurar-monstro.webp',
+      paragraphs: [
+        'Você conjura um monstro Pequeno que ataca seus inimigos. Você escolhe a aparência do monstro e o tipo de dano que ele pode causar, entre corte, impacto e perfuração. No entanto, ele não é uma criatura real, e sim uma criatura feita de energia. Se for destruído, ou quando a magia acaba, desaparece com um brilho, sem deixar nada para trás. Você só pode ter um monstro conjurado por esta magia por vez. O monstro surge em um espaço desocupado a sua escolha dentro do alcance e age no início de cada um de seus turnos, a partir da próxima rodada. O monstro tem deslocamento 9m e pode fazer uma ação de movimento por rodada. Você pode gastar uma ação padrão para dar uma das seguintes ordens a ele. Mover: o monstro se movimenta o dobro do deslocamento nessa rodada. Atacar: o monstro causa 2d4+2 pontos de dano de corte, impacto ou perfuração a uma criatura adjacente. Lançar Magia: o monstro pode servir como ponto de origem para uma magia lançada por você com execução de uma ação padrão ou menor. Ele pode descarregar um Toque Chocante em um inimigo distante, ou mesmo “cuspir” uma Bola de Fogo! Você gasta PM normalmente para lançar a magia. Outros usos criativos para o monstro conjurado ficam a critério do mestre. Ele não age sem receber uma ordem. Para efeitos de jogo, o monstro conjurado tem For 2, Des 3 e todos os outros atributos nulos. Ele tem Defesa igual a sua, 20 PV, usa o seu valor em Reflexos e é imune a efeitos que pedem um teste de Fortitude ou Vontade.',
+        'Versão expandida combinando o texto integral e todos os 12 aprimoramentos do Livro Básico (JdA, p. 185) com os 2 novos aprimoramentos de kobolds de Ameaças de Arton (p. 181).'
+      ],
+      rolls: [
+        { name: 'Ataque do monstro', key: 'dano0', type: 'dano', adaptavel: '', versatil: '', parts: [['2d4+2', 'corte', '']] }
+      ],
+      aprimoramentos: [
+        {
+          custo: 1,
+          rotulo: '+1 PM',
+          descricao: 'o monstro ganha deslocamento de escalada ou natação igual ao seu deslocamento terrestre.',
+          changes: []
+        },
+        {
+          custo: 1,
+          rotulo: '+1 PM',
+          descricao: 'aumenta o deslocamento do monstro em +3m.',
+          changes: []
+        },
+        {
+          custo: 1,
+          rotulo: '+1 PM',
+          descricao: 'muda o tipo de dano do ataque do monstro para ácido, fogo, frio ou eletricidade.',
+          changes: []
+        },
+        {
+          custo: 2,
+          rotulo: '+2 PM',
+          descricao: 'aumenta os PV do monstro em +10 para cada categoria de tamanho a partir de Pequeno (+10 PV para Pequeno, +20 PV para Médio etc.).',
+          changes: []
+        },
+        {
+          custo: 2,
+          rotulo: '+2 PM',
+          descricao: 'aumenta o tamanho do monstro para Médio. Ele tem For 4, Des 3, 45 PV, deslocamento 12m e seu ataque causa 2d6+6 pontos de dano.',
+          changes: []
+        },
+        {
+          custo: 2,
+          rotulo: '+2 PM',
+          descricao: 'o monstro ganha redução 5 contra dois tipos de dano (por exemplo, corte e frio).',
+          changes: []
+        },
+        {
+          custo: 4,
+          rotulo: '+4 PM',
+          descricao: 'o monstro ganha uma nova ordem: Arma de Sopro. Para dar essa ordem você gasta 1 PM, e faz o monstro causar o dobro de seu dano de ataque em um cone de 6m a partir de si (Reflexos reduz à metade).',
+          changes: []
+        },
+        {
+          custo: 5,
+          rotulo: '+5 PM',
+          descricao: 'aumenta o tamanho do monstro para Grande. Ele tem For 7, Des 2, 75 PV, deslocamento 12m e seu ataque causa 4d6+10 pontos de dano com 3m de alcance. Requer 2º círculo.',
+          changes: []
+        },
+        {
+          custo: 9,
+          rotulo: '+9 PM',
+          descricao: 'o monstro ganha deslocamento de voo igual ao dobro do deslocamento.',
+          changes: []
+        },
+        {
+          custo: 9,
+          rotulo: '+9 PM',
+          descricao: 'o monstro ganha imunidade contra dois tipos de dano.',
+          changes: []
+        },
+        {
+          custo: 9,
+          rotulo: '+9 PM',
+          aumenta: true,
+          descricao: 'aumenta o tamanho do monstro para Enorme. Ele tem For 11, Des 1, 110 PV, deslocamento 15m e seu ataque causa 4d8+15 pontos de dano com 4,5m de alcance. Requer 4º círculo.',
+          changes: [{ key: 'dano', mode: 0, value: '4d6', priority: 20 }]
+        },
+        {
+          custo: 14,
+          rotulo: '+14 PM',
+          aumenta: true,
+          descricao: 'aumenta o tamanho do monstro para Colossal. Ele tem For 15, Des 0, 180 PV, deslocamento 15m e seu ataque causa 4d12+20 pontos de dano com 9m de alcance. Requer 5º círculo.',
+          changes: [{ key: 'dano', mode: 0, value: '6d6', priority: 20 }]
+        },
+        {
+          custo: 1,
+          rotulo: '+1 PM (Ameaças de Arton — Kobolds)',
+          aumenta: true,
+          descricao: 'em vez de um monstro, você invoca 4 kobolds Pequenos, que têm For 1, Des 1, Def 12, 1 PV cada e causam, cada um, 1d6-1 pontos de dano com uma ordem atacar. Você pode comandar todos os kobolds com a mesma ação padrão, mas eles devem receber o mesmo tipo de ordem e não podem seguir a ordem lançar magia. Você pode usar este aprimoramento mais vezes para aumentar o número de kobolds em +1, mas não pode usá-lo em conjunto com outros aprimoramentos.',
+          changes: []
+        },
+        {
+          custo: 3,
+          rotulo: '+3 PM (Ameaças de Arton — Kobolds)',
+          descricao: 'como acima, mas cada kobold tem For 4, Des 1, Def 19, 15 PV e causa 2d6+1 pontos de dano de corte com uma ordem atacar. Requer 2º círculo.',
+          changes: [{ key: 'dano', mode: 5, value: '2d6+1', priority: 20 }]
+        }
+      ]
+    }),
+
+    // =========================================================================
+    // CONJURAR MORTOS-VIVOS (AMEAÇAS DE ARTON) — Base JdA + Novos Aprimoramentos (p. 405)
+    // =========================================================================
+    createSpell({
+      name: 'Conjurar Mortos-vivos (Ameaças de Arton)',
+      circulo: 2,
+      tipo: 'uni',
+      escola: 'nec',
+      execucao: 'full',
+      alcance: 'short',
+      efeito: '6 mortos-vivos',
+      duracao: 'sust',
+      page: 405,
+      img: 'systems/tormenta20/icons/magias/conjurar-mortos-vivos.webp',
+      paragraphs: [
+        'Você conjura seis esqueletos capangas de tamanho Médio feitos de energia negativa em espaços desocupados dentro do alcance. Você pode gastar uma ação de movimento para fazer os mortos-vivos andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6+2 pontos de dano de trevas cada). Os esqueletos têm For 2, Des 2, Defesa 18 e todos os outros atributos nulos; eles têm 1 PV e falham automaticamente em qualquer teste de resistência ou oposto, mas são imunes a atordoamento, cansaço, dano não letal, doença, encantamento, frio, ilusão, paralisia, sono e veneno. Eles desaparecem quando são reduzidos a 0 PV ou no fim da cena. Os mortos-vivos não agem sem receber uma ordem. Usos criativos para capangas fora de combate ficam a critério do mestre.',
+        'Versão expandida combinando o texto integral e todos os 3 aprimoramentos do Livro Básico (JdA, p. 186) com os 4 novos aprimoramentos de Ameaças de Arton (p. 405).'
+      ],
+      rolls: [
+        { name: 'Dano', key: 'dano0', type: 'dano', adaptavel: '', versatil: '', parts: [['1d6+2', 'trevas', '']] }
+      ],
+      aprimoramentos: [
+        {
+          custo: 2,
+          rotulo: '+2 PM',
+          aumenta: true,
+          descricao: 'aumenta o número de mortos-vivos conjurados em +1.',
+          changes: []
+        },
+        {
+          custo: 3,
+          rotulo: '+3 PM',
+          descricao: 'em vez de esqueletos, conjura carniçais. Requer 3º círculo. Carniçal: como esqueletos, mas têm For 3, Des 3, Defesa 27 e causam 1d8+3 pontos de dano de trevas mais perda de 1d8 PV por veneno. Além disso, criaturas atingidas por um carniçal devem passar num teste de Fortitude ou ficam paralisadas por 1 rodada. Uma criatura que passe no teste de resistência fica imune à paralisia dos carniçais por um dia.',
+          changes: [{ key: 'dano', mode: 5, value: '1d8+3', priority: 20 }]
+        },
+        {
+          custo: 7,
+          rotulo: '+7 PM',
+          descricao: 'em vez de esqueletos, conjura sombras. Requer 4º círculo. Sombra: como esqueletos, mas têm Des 4, Defesa 35, são incorpóreas e causam 2d10 pontos de dano de trevas. Além disso, criaturas vivas atingidas por uma sombra devem passar num teste de Fortitude ou perdem 1d4 PM. Sombras perdem a habilidade incorpóreo quando expostas à luz do sol.',
+          changes: [{ key: 'dano', mode: 5, value: '2d10', priority: 20 }]
+        },
+        {
+          custo: 2,
+          rotulo: '+2 PM (Apenas Arcanos — Soterrados)',
+          descricao: 'em vez de esqueletos, conjura soterrados. Requer 3º círculo. Soterrado: como esqueletos, mas causam dano de frio. Além disso, criaturas atingidas por um soterrado devem passar num teste de Fortitude ou ficam enredadas por 1 rodada.',
+          changes: []
+        },
+        {
+          custo: 3,
+          rotulo: '+3 PM (Fúrias de Tauron)',
+          descricao: 'em vez de esqueletos, conjura fúrias de Tauron. Requer 3º círculo. Fúria de Tauron: como esqueletos, mas têm tamanho Pequeno, deslocamento de voo 12m, a habilidade incorpóreo, Des 5, Defesa 18 e causam 1d6 pontos de dano de trevas mais 1d6 pontos de dano de fogo. Além disso, criaturas vivas atingidas ficam desprevenidas por 1 rodada e em chamas (Fort CD igual à da magia evita).',
+          changes: [{ key: 'dano', mode: 5, value: '1d6', priority: 20 }]
+        },
+        {
+          custo: 3,
+          rotulo: '+3 PM (Apenas Devotos de Arsenal — Guerreiros Perpétuos)',
+          descricao: 'em vez de esqueletos, conjura guerreiros perpétuos. Requer 3º círculo. Guerreiro Perpétuo: como esqueletos, mas têm For 5, Des 4, Defesa 33, a habilidade incorpóreo e causam 3d6 pontos de dano de impacto duas vezes por ação.',
+          changes: [{ key: 'dano', mode: 5, value: '3d6', priority: 20 }]
+        },
+        {
+          custo: 3,
+          rotulo: '+3 PM (Apenas Devotos de Sszzaas — Zumbis Peçonha)',
+          descricao: 'em vez de esqueletos, conjura zumbis peçonha. Requer 3º círculo. Zumbi Peçonha: como esqueletos, mas têm For 3, Des 1, Defesa 25 e causam 1d8+1 pontos de dano de trevas mais perda de 2d6 PV por veneno. Além disso, criaturas atingidas por um zumbi peçonha ficam atordoadas por 1 rodada (apenas uma vez por cena) e depois fracas (Fort reduz para fracas por 1 rodada).',
+          changes: [{ key: 'dano', mode: 5, value: '1d8+1', priority: 20 }]
+        }
+      ]
+    }),
+
+    // =========================================================================
     // CONJURAR MORTOS-VIVOS: NOVOS APRIMORAMENTOS (p. 405)
     // =========================================================================
     makePowerEntry({

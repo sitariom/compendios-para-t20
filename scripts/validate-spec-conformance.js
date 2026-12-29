@@ -1548,6 +1548,54 @@ function checkV3NoDuplicateActors(material, packName, docs) {
   return { checked, bad };
 }
 
+/**
+ * Gate D24 — Higiene & Semântica de Tokens 2MTT e Pastas Categoria → ND (Regra 38):
+ *  - Em `PUB-AMEACAS-DE-ARTON` e `PUB-LIVRO-BASICO`, todos os atores/perigos devem usar PNGs quadrados
+ *    exclusivamente em `assets/tokens/2mtt/` (sem tokens da raiz, sem PNGs distorcidos e sem
+ *    incompatibilidades grosseiras de arquétipo nome × token).
+ *  - Nenhum NPC pode residir na pasta genérica "Atores" (exige `<Categoria> → ND X`, profundidade 2 <= 3).
+ */
+const {
+  D24_BAD_ASPECT_TOKENS,
+  D24_MISMATCH_RULES,
+  D24_STRICT_MATERIALS,
+  checkActorTokenRules
+} = require('./lib/d24-token-rules');
+
+function checkV3ActorTokenHygiene(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const strict = D24_STRICT_MATERIALS.has(material);
+  const folders = new Map();
+  for (const { key, doc } of docs) {
+    if (key.startsWith('!folders!') && doc?._id) folders.set(doc._id, doc);
+  }
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!actors!') || !doc?.name) continue;
+    if (doc.type !== 'npc' && doc.type !== 'hazard') continue;
+    ok();
+    checked++;
+    const tokSrc = String(doc.prototypeToken?.texture?.src || '');
+    for (const msg of checkActorTokenRules(doc.name, tokSrc, { strict })) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, msg);
+    }
+    if (strict && doc.type === 'npc' && doc.folder) {
+      let cur = folders.get(doc.folder);
+      const seen = new Set();
+      while (cur && cur.folder && !seen.has(cur._id)) {
+        seen.add(cur._id);
+        cur = folders.get(cur.folder);
+      }
+      if (cur && norm(cur.name) === 'atores') {
+        bad++;
+        fail(material, `${packName} → ${doc.name}`, 'Gate D24: NPC ainda está na pasta genérica "Atores" — exige categoria temática do livro → ND X');
+      }
+    }
+  }
+  return { checked, bad };
+}
+
 /* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
@@ -1589,6 +1637,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3FolderMaxDepthAndAttackRolls(materialId, packName, docs);
     checkV3NpcSaveSanity(materialId, packName, docs);
     checkV3NoDuplicateActors(materialId, packName, docs);
+    checkV3ActorTokenHygiene(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1806,6 +1855,7 @@ module.exports = {
   checkV3FolderMaxDepthAndAttackRolls,
   checkV3NpcSaveSanity,
   checkV3NoDuplicateActors,
+  checkV3ActorTokenHygiene,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

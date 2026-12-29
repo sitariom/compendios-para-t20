@@ -292,9 +292,22 @@ test('Pastas !folders! determinísticas de PUB-LIVRO-BASICO separam Condições/
       if (k.startsWith('!folders!')) amFolders.push(JSON.parse(v));
     }
   });
-  assert.equal(amFolders.length, 36);
+  assert.equal(amFolders.length, 84);
   const topAm = amFolders.filter((f) => f.folder === null).map((f) => f.name).sort();
-  assert.deepEqual(topAm, ['Atores', 'Perigos', 'Perigos Complexos']);
+  assert.deepEqual(topAm, [
+    'Animais',
+    'Construtos',
+    'Dragões',
+    'Duyshidakk',
+    'Ermos & Monstros',
+    'Humanoides & Bandidos',
+    'Mortos-Vivos',
+    'Perigos',
+    'Perigos Complexos',
+    'Puristas',
+    'Tormenta & Cultos',
+    'Trolls'
+  ]);
 
   const raceDir = path.resolve('packs/publicacoes/livro-basico/pub-livro-base-racas');
   const races = [];
@@ -947,7 +960,56 @@ test('Gate D23 bloqueia duplicatas exatas e semânticas de atores (mesmo radical
   assert.ok(wErrs.some((e) => /Gate D23/i.test(e)));
 });
 
-test('Integridade estrutural de PUB-AMEACAS-DE-ARTON (11 packs, 492 atores/perigos, 29 raças, 69 parceiros, 32 tabelas, 6 diários)', async () => {
+test('Gate D24 valida higiene de tokens 2MTT, incompatibilidade nome×token e pastas Categoria→ND', () => {
+  const { checkV3ActorTokenHygiene } = require('./validate-spec-conformance');
+  const fRoot = detId('T:d24:root');
+  const fNd = detId('T:d24:nd');
+  const a1 = detId('T:d24:a1');
+  const a2 = detId('T:d24:a2');
+  const a3 = detId('T:d24:a3');
+  const badRes = checkV3ActorTokenHygiene('PUB-AMEACAS-DE-ARTON', 'test-ameacas', [
+    { key: `!folders!${fRoot}`, doc: { _id: fRoot, name: 'Atores', folder: null } },
+    { key: `!folders!${fNd}`, doc: { _id: fNd, name: 'ND 5', folder: fRoot } },
+    { key: `!actors!${a1}`, doc: { _id: a1, name: 'Dragão Jovem do Ocaso', type: 'npc', folder: fNd, prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/2mtt/demonchurl.png' } } } },
+    { key: `!actors!${a2}`, doc: { _id: a2, name: 'Cavalo de Guerra', type: 'npc', folder: null, prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/ginete-de-troll-purista.png' } } } },
+    { key: `!actors!${a3}`, doc: { _id: a3, name: 'Gambá', type: 'npc', folder: null, prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/2mtt/wolf1.png' } } } }
+  ]);
+  // a1: pasta Atores + dragão×demonchurl (2); a2: fora 2mtt + equino×troll (2); a3: bad aspect wolf1 (1) = 5
+  assert.equal(badRes.bad, 5);
+
+  const fCat = detId('T:d24:cat');
+  const okRes = checkV3ActorTokenHygiene('PUB-AMEACAS-DE-ARTON', 'test-ameacas-ok', [
+    { key: `!folders!${fCat}`, doc: { _id: fCat, name: 'Dragões', folder: null } },
+    { key: `!folders!${fNd}`, doc: { _id: fNd, name: 'ND 7', folder: fCat } },
+    { key: `!actors!${a1}`, doc: { _id: a1, name: 'Dragão Jovem do Ocaso', type: 'npc', folder: fNd, prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/2mtt/teendragon1.png' } } } }
+  ]);
+  assert.equal(okRes.bad, 0);
+
+  // Writer-time Gate D24 parity + buildHazardActor tokenImg + stripRedundantSpeedText
+  const { buildHazardActor } = require('./create-entry');
+  const { stripRedundantSpeedText } = require('./lib/d24-token-rules');
+  const hazTok = 'modules/compendios-para-t20/assets/tokens/2mtt/koboldbarbarian2.png';
+  const haz = buildHazardActor({ name: 'Teste Perigo', nd: '5', img: hazTok, tokenImg: hazTok, goal: 'G', effects: 'E', actions: 'A' });
+  assert.equal(haz.actorDoc.prototypeToken.texture.src, hazTok);
+  assert.equal(stripRedundantSpeedText('9m (6q), voo 18m (12q)'), '');
+  assert.equal(stripRedundantSpeedText('9m (6q), sem redução por terreno difícil natural'), 'sem redução por terreno difícil natural');
+  const wErrs = validateSpec({
+    id: 'PUB-AMEACAS-DE-ARTON',
+    packPrefix: 'pub-ameacas-art',
+    basePath: 'packs/publicacoes/ameacas-de-arton',
+    actors: [
+      {
+        folderPath: ['Atores', 'ND 5'],
+        actorDoc: { _id: a1, name: 'Dragão Teste', type: 'npc', img: 'modules/compendios-para-t20/assets/tokens/2mtt/goblinrogue6.png', prototypeToken: { texture: { src: 'modules/compendios-para-t20/assets/tokens/2mtt/goblinrogue6.png' } }, items: [], system: { attributes: { nd: '5', pv: { max: 40 }, defesa: { base: 20, value: 20 }, movement: { walk: 9, burrow: 0, climb: 0, fly: 0, swim: 0 } }, atributos: { for: { base: 0, value: 0 }, des: { base: 0, value: 0 }, con: { base: 0, value: 0 }, int: { base: 0, value: 0 }, sab: { base: 0, value: 0 }, car: { base: 0, value: 0 } }, pericias: {} } },
+        embeddedDocs: []
+      }
+    ]
+  });
+  assert.ok(wErrs.some((e) => /Gate D24: dragão com token não-dracônico/.test(e)));
+  assert.ok(wErrs.some((e) => /Gate D24: NPC ainda está na pasta genérica "Atores"/.test(e)));
+});
+
+test('Integridade estrutural de PUB-AMEACAS-DE-ARTON (11 packs, 492 atores/perigos, 9 magias, 29 raças, 69 parceiros, 32 tabelas, 6 diários)', async () => {
   const pathMod = require('path');
   const { withReadOnlyPack } = require('./pack-discovery');
   const base = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'ameacas-de-arton');
@@ -962,8 +1024,13 @@ test('Integridade estrutural de PUB-AMEACAS-DE-ARTON (11 packs, 492 atores/perig
   const actorDocs = await readDocs('pub-ameacas-art-ameacas');
   const npcs = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'npc').map(([, d]) => d);
   const hazards = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'hazard').map(([, d]) => d);
+  const folders = actorDocs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => d);
   assert.equal(npcs.length, 436);
   assert.equal(hazards.length, 56);
+  assert.ok(folders.some((f) => f.name === 'Dragões' && !f.folder));
+  assert.ok(!folders.some((f) => f.name === 'Atores' && !f.folder));
+  assert.ok(npcs.every((a) => String(a.prototypeToken?.texture?.src || '').includes('/assets/tokens/2mtt/')));
+  assert.ok(hazards.every((h) => String(h.prototypeToken?.texture?.src || '').includes('/assets/tokens/2mtt/')));
   assert.ok(hazards.some((h) => h.name === 'Vagalhão Kobold'));
   assert.ok(npcs.some((a) => a.name === 'Enxame de Estirges'));
   assert.ok(!npcs.some((a) => a.name === 'Enxame Estirge'));
@@ -1004,6 +1071,16 @@ test('Integridade estrutural de PUB-AMEACAS-DE-ARTON (11 packs, 492 atores/perig
   assert.equal(ocaso.system.pericias.perc.value, 12);
   assert.equal(ocaso.system.pericias.vont.value, 15);
 
+  const magiaDocs = await readDocs('pub-ameacas-art-magias');
+  const magias = magiaDocs.filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(magias.length, 9);
+  const cm = magias.find((m) => m.name === 'Conjurar Monstro (Ameaças de Arton)');
+  assert.ok(cm);
+  assert.equal(cm.system.aprimoramentos.length, 14);
+  const cmv = magias.find((m) => m.name === 'Conjurar Mortos-vivos (Ameaças de Arton)');
+  assert.ok(cmv);
+  assert.equal(cmv.system.aprimoramentos.length, 7);
+
   const raceDocs = (await readDocs('pub-ameacas-art-racas')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
   assert.equal(raceDocs.length, 29);
   assert.ok(raceDocs.every((r) => typeof r.system?.atributosDinamicos?.description === 'string'));
@@ -1019,4 +1096,17 @@ test('Integridade estrutural de PUB-AMEACAS-DE-ARTON (11 packs, 492 atores/perig
   assert.equal(diarDocs.filter(([k]) => k.startsWith('!journal!')).length, 6);
   const macDocs = await readDocs('pub-ameacas-art-macros');
   assert.equal(macDocs.filter(([k]) => k.startsWith('!macros!')).length, 8);
+
+  const lbBase = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'livro-basico');
+  const lbDocs = await withReadOnlyPack(pathMod.join(lbBase, 'pub-livro-base-ameacas'), async (db) => {
+    const out = [];
+    for await (const [k, raw] of db.iterator()) {
+      out.push([k, typeof raw === 'string' ? JSON.parse(raw) : raw]);
+    }
+    return out;
+  });
+  const lbFolders = lbDocs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => d);
+  assert.ok(lbFolders.some((f) => f.name === 'Dragões' && !f.folder));
+  assert.ok(lbFolders.some((f) => f.name === 'Tormenta & Cultos' && !f.folder));
+  assert.ok(!lbFolders.some((f) => f.name === 'Atores' && !f.folder));
 });

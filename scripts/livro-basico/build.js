@@ -19,6 +19,103 @@ const COMPLEX_HAZARDS = new Set([
   'Tempestade em Alto Mar'
 ]);
 
+// Organização retroativa de atores por Categoria -> ND (profundidade 2 <= CONST.FOLDER_MAX_DEPTH = 3),
+// análoga a PUB-DEUSES-DE-ARTON e PUB-AMEACAS-DE-ARTON.
+const ACTOR_CATEGORY_MAP = {
+  // Animais
+  'Rato Gigante': 'Animais',
+  'Lobo': 'Animais',
+  'Lobo-das-Cavernas': 'Animais',
+  'Jiboia': 'Animais',
+  'Sucuri': 'Animais',
+  'Cascavel': 'Animais',
+  'Naja': 'Animais',
+  'Aranha Gigante': 'Animais',
+  'Gorlogg': 'Animais',
+  // Construtos
+  'Gárgula': 'Construtos',
+  'Golem de Ferro': 'Construtos',
+  'Colosso Supremo': 'Construtos',
+  // Dragões
+  'Dragão Filhote': 'Dragões',
+  'Dragão Jovem': 'Dragões',
+  'Dragão Adulto': 'Dragões',
+  'Dragão Venerável': 'Dragões',
+  'Dragão-Rei': 'Dragões',
+  // Duyshidakk
+  'Goblin Salteador': 'Duyshidakk',
+  'Goblin Engenhoqueiro': 'Duyshidakk',
+  'Engenho de Guerra Goblin': 'Duyshidakk',
+  'Hobgoblin Soldado': 'Duyshidakk',
+  'Hobgoblin Mago de Batalha': 'Duyshidakk',
+  'Orc Combatente': 'Duyshidakk',
+  'Orc Chefe': 'Duyshidakk',
+  'Orc Mutante': 'Duyshidakk',
+  'Arauto de Thwor': 'Duyshidakk',
+  'Sombra de Thwor': 'Duyshidakk',
+  // Ermos & Monstros
+  'Glop': 'Ermos & Monstros',
+  'Trog': 'Ermos & Monstros',
+  'Gnoll Saqueador': 'Ermos & Monstros',
+  'Gnoll Filibusteiro': 'Ermos & Monstros',
+  'Centauro Combatente': 'Ermos & Monstros',
+  'Centauro Xamã': 'Ermos & Monstros',
+  'Ogro': 'Ermos & Monstros',
+  'Grifo': 'Ermos & Monstros',
+  'Urso-Coruja': 'Ermos & Monstros',
+  'Basilisco': 'Ermos & Monstros',
+  'Serpe': 'Ermos & Monstros',
+  'Otyugh': 'Ermos & Monstros',
+  'Mantícora': 'Ermos & Monstros',
+  'Nagah Guardião': 'Ermos & Monstros',
+  'Nagah Mística': 'Ermos & Monstros',
+  'Centopeia-dragão': 'Ermos & Monstros',
+  'Hidra': 'Ermos & Monstros',
+  'Cão do Inferno': 'Ermos & Monstros',
+  // Humanoides & Bandidos
+  'Bandido': 'Humanoides & Bandidos',
+  'Chefe Bandido': 'Humanoides & Bandidos',
+  'Guarda de Cidade': 'Humanoides & Bandidos',
+  'Sargento da Guarda': 'Humanoides & Bandidos',
+  'Capitão-Baluarte': 'Humanoides & Bandidos',
+  'Necromante': 'Humanoides & Bandidos',
+  'Cultista de Sszzaas': 'Humanoides & Bandidos',
+  'Cavaleiro do Leopardo Sangrento': 'Humanoides & Bandidos',
+  // Mortos-Vivos
+  'Zumbi': 'Mortos-Vivos',
+  'Turba Zumbi': 'Mortos-Vivos',
+  'Esqueleto': 'Mortos-Vivos',
+  'Esqueleto de Elite': 'Mortos-Vivos',
+  'Aparição': 'Mortos-Vivos',
+  'Vampiro': 'Mortos-Vivos',
+  // Puristas
+  'Recruta Purista': 'Puristas',
+  'Soldado Purista': 'Puristas',
+  'Sargento-mor': 'Puristas',
+  'Capelão de Guerra': 'Puristas',
+  'Falange': 'Puristas',
+  'Guerreiro de Chifres': 'Puristas',
+  // Tormenta & Cultos
+  'Maníaco Lefou': 'Tormenta & Cultos',
+  'Uktril': 'Tormenta & Cultos',
+  'Ganchador': 'Tormenta & Cultos',
+  'Geraktril': 'Tormenta & Cultos',
+  'Reishid': 'Tormenta & Cultos',
+  'Devorador de Medos': 'Tormenta & Cultos',
+  'Sacerdote de Aharadak': 'Tormenta & Cultos',
+  'Tirano do Terceiro': 'Tormenta & Cultos',
+  'Lagash': 'Tormenta & Cultos',
+  'Thuwarokk': 'Tormenta & Cultos',
+  // Trolls
+  'Troll': 'Trolls',
+  'Troll Ghillanin': 'Trolls',
+  'Troll Vrakoll': 'Trolls',
+  'Troll Glacioll': 'Trolls',
+  'Troll das Cavernas': 'Trolls',
+  'Finntroll Caçador': 'Trolls',
+  'Finntroll Feitor': 'Trolls'
+};
+
 const RACE_NAME_TO_SLUG = {
   'Anão': 'anao',
   'Dahllan': 'dahllan',
@@ -248,7 +345,8 @@ function resolveLivroBaseFolder(docType, doc, entry) {
     if (doc.type === 'hazard') {
       return [COMPLEX_HAZARDS.has(doc.name) ? 'Perigos Complexos' : 'Perigos', ndFolder];
     }
-    return ['Atores', ndFolder];
+    const category = ACTOR_CATEGORY_MAP[doc.name] || 'Ermos & Monstros';
+    return [category, ndFolder];
   }
   if (docType === 'Item' && doc.type === 'magia') {
     const circ = Number(doc.system?.circulo || 1);
