@@ -478,3 +478,23 @@ For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-con
 - **GIVEN** all built publication packs under `packs/publicacoes/`
 - **WHEN** `npm run ci:v3` runs
 - **THEN** Gate D21 reports 0 errors (0 folders > depth 3, 0 doubled `type: "ataque"` rolls)
+
+### Requirement: Declarative v3 Quality Gates D22–D23 (Save Sanity, Race Schema & Semantic Actor Dedup)
+For all publication packs under `packs/publicacoes/`, `scripts/validate-spec-conformance.js` SHALL execute:
+- **Gate D22 (`checkV3NpcSaveSanity`)**: flags `ND >= 4` NPCs with all three saves (`fort`/`refl`/`vont`) wiped (`!treinado && outros === 0`) AND `ND >= 2` (`pv.max > 1`) NPCs with `>= 2` saves wiped.
+- **Gate D23 (`checkV3NoDuplicateActors`)**: flags exact normalized actor-name duplicates AND preposition/plural stem duplicates sharing identical `ND`, `PV`, and `Defesa`.
+
+`scripts/lib/v3-pack-writer.js` SHALL enforce the same actor deduplication check plus `Item:race` `atributosDinamicos.description` and `grants[].choices` validation before writing LevelDB packs.
+
+#### Scenario: Gates D22–D23 block legacy save wipes and duplicate actors before release
+- **GIVEN** all built publication packs under `packs/publicacoes/`
+- **WHEN** `npm run ci:v3` runs
+- **THEN** Gates D22 and D23 report 0 errors across all 5 v3 publications (`PUB-VOZ-DAS-MARES`, `PUB-LIVRO-BASICO`, `PUB-HEROIS-DE-ARTON`, `PUB-DEUSES-DE-ARTON`, `PUB-AMEACAS-DE-ARTON`)
+
+### Requirement: Appendix B/C and Core-Stat PDF Parity Verification
+Before approving any bestiary publication (`PUB-*`), the audit loop MUST cross-check every entry of the PDF's alphabetical and ND indices (Apêndices B/C) plus core statblock values (`def`, `pv`, `pm`, `inic`, `perc`, `fort`, `refl`, `vont`) against isolated single-creature PDF excerpts, never relying on legacy packs for defaults.
+
+#### Scenario: Detecting missing creatures, typos, and defense/save corruption
+- **GIVEN** a legacy-migrated bestiary pack audited against `extracao.json.gz`
+- **WHEN** Appendix B/C parity and isolated statblock checks run
+- **THEN** missing entries (*Oxxdon*, *Avatar de Kallyadranoch*), legacy typos (*Sombrero* → *Sombreiro*), semantic duplicates (*Enxame Estirge* × *Enxame de Estirges*), and partial save/defense wipes (*Totens*, *Voracis*, *Homens-Piranhas*, *Pteros*, *Ceratops*) are surfaced and remediated via `verified-pdf-stats.json` and `buildPdfNpcEntry()`

@@ -1,0 +1,419 @@
+{
+  "notFound": [
+    "https://lipesrpg.com.br/designer-(56).webp"
+  ],
+  "results": [
+    {
+      "name": "Complicação de Idade: Catarata",
+      "effMeta": [
+        {
+          "name": "Complicação de Idade: Catarata",
+          "transfer": true,
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.pont.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "actorEffs": [
+        {
+          "name": "Complicação de Idade: Catarata",
+          "disabled": false,
+          "active": true,
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.pont.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "allAppliedEffects": [
+        {
+          "name": "Complicação de Idade: Catarata",
+          "disabled": false,
+          "transfer": false,
+          "changes": [
+            {
+              "key": "system.pericias.perc.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.pont.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "perc": -5,
+      "percOutros": -5,
+      "pont": -5,
+      "dipl": 0,
+      "inti": 0,
+      "inic": 0,
+      "fort": 0,
+      "refl": 0,
+      "vont": 0,
+      "walkBase": 9,
+      "walkBonus": [],
+      "walkValue": 9
+    },
+    {
+      "name": "Complicação de Idade: Rabugento",
+      "effMeta": [
+        {
+          "name": "Complicação de Idade: Rabugento",
+          "transfer": true,
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.pericias.ades.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.atua.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.dipl.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.enga.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.joga.outros",
+              "mode": 2,
+              "value": "-5",
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "actorEffs": [
+        {
+          "name": "Complicação de Idade: Rabugento",
+          "disabled": false,
+          "active": true,
+          "changes": [
+            {
+              "key": "system.pericias.ades.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.atua.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.dipl.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.enga.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.joga.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "allAppliedEffects": [
+        {
+          "name": "Complicação de Idade: Rabugento",
+          "disabled": false,
+          "transfer": false,
+          "changes": [
+            {
+              "key": "system.pericias.ades.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.atua.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.dipl.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.enga.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.pericias.joga.outros",
+              "value": "-5",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "perc": 0,
+      "percOutros": 0,
+      "pont": 0,
+      "dipl": -5,
+      "inti": 0,
+      "inic": 0,
+      "fort": 0,
+      "refl": 0,
+      "vont": 0,
+      "walkBase": 9,
+      "walkBonus": [],
+      "walkValue": 9
+    },
+    {
+      "name": "Complicação de Idade: \"Devagar, Jovem!\"",
+      "effMeta": [
+        {
+          "name": "Complicação de Idade: \"Devagar, Jovem!\"",
+          "transfer": true,
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk.bonus",
+              "mode": 2,
+              "value": "-3",
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "actorEffs": [
+        {
+          "name": "Complicação de Idade: \"Devagar, Jovem!\"",
+          "disabled": false,
+          "active": true,
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk.bonus",
+              "value": "-3",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "allAppliedEffects": [
+        {
+          "name": "Complicação de Idade: \"Devagar, Jovem!\"",
+          "disabled": false,
+          "transfer": false,
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk.bonus",
+              "value": "-3",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "perc": 0,
+      "percOutros": 0,
+      "pont": 0,
+      "dipl": 0,
+      "inti": 0,
+      "inic": 0,
+      "fort": 0,
+      "refl": 0,
+      "vont": 0,
+      "walkBase": 9,
+      "walkBonus": [
+        "-3"
+      ],
+      "walkValue": 6
+    },
+    {
+      "name": "Valentia Inata",
+      "effMeta": [
+        {
+          "name": "Valentia Inata (+5 Iniciativa)",
+          "transfer": true,
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.pericias.inic.outros",
+              "mode": 2,
+              "value": "5",
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "actorEffs": [
+        {
+          "name": "Valentia Inata (+5 Iniciativa)",
+          "disabled": false,
+          "active": true,
+          "changes": [
+            {
+              "key": "system.pericias.inic.outros",
+              "value": "5",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "allAppliedEffects": [
+        {
+          "name": "Valentia Inata (+5 Iniciativa)",
+          "disabled": false,
+          "transfer": false,
+          "changes": [
+            {
+              "key": "system.pericias.inic.outros",
+              "value": "5",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "perc": 0,
+      "percOutros": 0,
+      "pont": 0,
+      "dipl": 0,
+      "inti": 0,
+      "inic": 5,
+      "fort": 0,
+      "refl": 0,
+      "vont": 0,
+      "walkBase": 9,
+      "walkBonus": [],
+      "walkValue": 9
+    },
+    {
+      "name": "Passo Postal",
+      "effMeta": [
+        {
+          "name": "Passo Postal (+3m Deslocamento / +2 Resistências)",
+          "transfer": true,
+          "disabled": false,
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk.bonus",
+              "mode": 2,
+              "value": "3",
+              "priority": 20
+            },
+            {
+              "key": "system.modificadores.pericias.resistencia",
+              "mode": 2,
+              "value": "2",
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "actorEffs": [
+        {
+          "name": "Passo Postal (+3m Deslocamento / +2 Resistências)",
+          "disabled": false,
+          "active": true,
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk.bonus",
+              "value": "3",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.modificadores.pericias.resistencia",
+              "value": "2",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "allAppliedEffects": [
+        {
+          "name": "Passo Postal (+3m Deslocamento / +2 Resistências)",
+          "disabled": false,
+          "transfer": false,
+          "changes": [
+            {
+              "key": "system.attributes.movement.walk.bonus",
+              "value": "3",
+              "mode": 2,
+              "priority": 20
+            },
+            {
+              "key": "system.modificadores.pericias.resistencia",
+              "value": "2",
+              "mode": 2,
+              "priority": 20
+            }
+          ]
+        }
+      ],
+      "perc": 0,
+      "percOutros": 0,
+      "pont": 0,
+      "dipl": 0,
+      "inti": 0,
+      "inic": 0,
+      "fort": 2,
+      "refl": 2,
+      "vont": 2,
+      "walkBase": 9,
+      "walkBonus": [
+        "3"
+      ],
+      "walkValue": 12
+    }
+  ]
+}

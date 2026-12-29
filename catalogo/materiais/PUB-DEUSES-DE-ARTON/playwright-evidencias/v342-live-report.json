@@ -1,0 +1,81 @@
+{
+  "moduleVersion": "3.4.2",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "totalPacks": 123,
+  "world": "teste-compendios-para-t20",
+  "checks": {
+    "counts": {
+      "deusesStandalone": 794,
+      "deusesPoderes": 582,
+      "deusesPartnersStandalone": 18,
+      "lbPartnersStandalone": 28,
+      "haPartnersStandalone": 1,
+      "haPoderes": 1075
+    },
+    "embeddedTraits": {
+      "lb_lobo": true,
+      "lb_gorlogg": true,
+      "lb_loboCavernas": true,
+      "lb_grifo": true,
+      "lb_cascavel": true,
+      "ha_animal": true,
+      "ha_construto": true,
+      "ha_espirito": true,
+      "ha_monstro": true,
+      "ha_mortoVivo": true,
+      "da_pegaso": true,
+      "da_diabrete": true,
+      "da_gizzehi": true
+    },
+    "hygiene": {
+      "badKeys": 0,
+      "badTax": 0,
+      "svgIcons": 0
+    },
+    "liveActor": {
+      "baseSnap": {
+        "pvMax": 69,
+        "pmMax": 120,
+        "def": 10,
+        "intu": 10,
+        "vont": 10,
+        "fly": 0
+      },
+      "afterSnap": {
+        "pvMax": 69,
+        "pmMax": 120,
+        "def": 15,
+        "intu": 12,
+        "vont": 12,
+        "fly": 15,
+        "itemsCount": 6,
+        "appliedEffects": [
+          "Montaria: Pégaso — Veterano (Voo 15m, +2 Intuição/Vontade)",
+          "Parceiro: Aspecto de Khalmyr — Veterano (+3 Defesa, imune críticos/medo)",
+          "Parceiro: Kemooz (Gênio da Terra) — Veterano (+2 Defesa)"
+        ]
+      },
+      "deltaDef": 5,
+      "deltaIntu": 2,
+      "deltaVont": 2,
+      "flyBase": 15,
+      "intuRollTotal": 28,
+      "vontRollTotal": 24,
+      "tableDraw": {
+        "total": 10,
+        "text": "<strong>Marah</strong> — <em>Deusa da Paz e do Amor</em>. Portfólio: Paz, amor, paixão, alegria, festas, beleza. Energia: <strong>Positiva</strong>. Arma preferida: <strong>Nenhuma</strong>. <em>(p. 184)</em>"
+      },
+      "pvPmHealthy": true
+    },
+    "bestiarioHasPartnersSection": true
+  },
+  "errors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": [],
+  "failed404s": [
+    "https://lipesrpg.com.br/designer-(56).webp"
+  ]
+}

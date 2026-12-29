@@ -1,0 +1,326 @@
+{
+  "moduleVersion": "3.3.0",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "totalPacks": 113,
+  "heroisPacks": {
+    "pub-herois-art-ameacas": {
+      "docs": 17,
+      "folders": 10
+    },
+    "pub-herois-art-armas": {
+      "docs": 61,
+      "folders": 3
+    },
+    "pub-herois-art-bases": {
+      "docs": 66,
+      "folders": 3
+    },
+    "pub-herois-art-classes": {
+      "docs": 15,
+      "folders": 0
+    },
+    "pub-herois-art-consumiveis": {
+      "docs": 81,
+      "folders": 12
+    },
+    "pub-herois-art-diarios": {
+      "docs": 5,
+      "folders": 0
+    },
+    "pub-herois-art-equipamentos": {
+      "docs": 280,
+      "folders": 25
+    },
+    "pub-herois-art-macros": {
+      "docs": 7,
+      "folders": 0
+    },
+    "pub-herois-art-magias": {
+      "docs": 22,
+      "folders": 17
+    },
+    "pub-herois-art-poderes": {
+      "docs": 1109,
+      "folders": 109
+    },
+    "pub-herois-art-racas": {
+      "docs": 5,
+      "folders": 0
+    },
+    "pub-herois-art-tabelas": {
+      "docs": 44,
+      "folders": 0
+    },
+    "pub-herois-art-tesouros": {
+      "docs": 65,
+      "folders": 4
+    },
+    "encantosCount": 76
+  },
+  "racesCheck": {
+    "total": 5,
+    "totalGrants": 39,
+    "brokenGrants": []
+  },
+  "basesCheck": {
+    "actorBases": 12,
+    "npcs": 5,
+    "comodos": 41,
+    "mobilias": 25,
+    "transferTrueEffects": 0,
+    "embeddedTest": {
+      "porte": "bas",
+      "rooms": 6,
+      "itemsEmbedded": 2,
+      "ok": true
+    }
+  },
+  "spellsCheck": {
+    "total": 22,
+    "onuseEffects": 58,
+    "ossosRoll": {
+      "formula": "1d6",
+      "total": 3,
+      "type": "dano"
+    }
+  },
+  "journalsCheck": {
+    "count": 5,
+    "pages": 27,
+    "pagesWithNav": 27,
+    "rawDumps": 0,
+    "watermarks": 0,
+    "uuidsChecked": 2654,
+    "brokenUuids": [],
+    "tabela36Fixed": true
+  },
+  "tablesCheck": {
+    "total": 44,
+    "draws": [
+      {
+        "name": "Templo do Conflito Eterno (Encontros Aleatórios)",
+        "total": 15,
+        "result": "Espírito Vitimado (ND —). O grupo encontra a alma de uma vítima dos clérigos da Guerra. Presa ao local de sua morte, ela vaga pela masmorra sem conseguir descansar. Se os heróis conversarem com o espírito e fizerem um ritual para libertá-lo (Religião CD 25 ou outra ideia por parte dos jogadores), uma onda de luz cura 4d8+4 PV e 2d4 PM de todos eles."
+      },
+      {
+        "name": "Tabela 4-6: Falhas Críticas",
+        "total": 68,
+        "result": "Você é tomado pela raiva da batalha e para de pensar direito. Você fica frustrado e, até o fim do seu próximo turno, não pode usar habilidades."
+      },
+      {
+        "name": "Tabela 4-13: Eventos Aleatórios de Domínio",
+        "total": 13,
+        "result": "Peste — Doença assola o domínio. Popularidade –1 cat. e perde 1d3+1 unidades."
+      }
+    ]
+  },
+  "macrosCheck": {
+    "total": 7,
+    "validSyntax": 7
+  },
+  "effectsCheck": [
+    {
+      "label": "Complicação de Idade: Catarata",
+      "before": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "after": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "delta": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 0
+      },
+      "ok": false
+    },
+    {
+      "label": "Complicação de Idade: Rabugento",
+      "before": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "after": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "delta": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 0
+      },
+      "ok": false
+    },
+    {
+      "label": "Complicação de Idade: \"Devagar, Jovem!\"",
+      "before": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "after": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "delta": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 0
+      },
+      "ok": false
+    },
+    {
+      "label": "Valentia Inata (Hynne)",
+      "before": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "after": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "delta": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 0
+      },
+      "ok": false
+    },
+    {
+      "label": "Passo Postal (Mensageiro)",
+      "before": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "after": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 9
+      },
+      "delta": {
+        "perc": 0,
+        "pont": 0,
+        "dipl": 0,
+        "inti": 0,
+        "inic": 0,
+        "fort": 0,
+        "refl": 0,
+        "vont": 0,
+        "walk": 0
+      },
+      "ok": false
+    }
+  ],
+  "rollsCheck": [
+    {
+      "label": "Melhor Amigo (Animal) — Mordida (1d20+4)",
+      "formula": "1d20 + 4",
+      "total": 17
+    },
+    {
+      "label": "Ossos de Adamante — Perda PV (Metamorfose)",
+      "formula": "1d6",
+      "total": 3
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": []
+}

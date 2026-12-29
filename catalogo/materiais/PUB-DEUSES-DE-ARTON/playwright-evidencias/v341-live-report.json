@@ -1,0 +1,375 @@
+{
+  "moduleVersion": "3.4.1",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "totalPacks": 123,
+  "world": "teste-compendios-para-t20",
+  "checks": {
+    "counts": {
+      "actors": 79,
+      "npcs": 76,
+      "hazards": 3,
+      "standaloneDeuses": 776,
+      "classes": 1,
+      "poderes": 564,
+      "distincoes": 23,
+      "marcas": 23,
+      "akzath": 19,
+      "equips": 109,
+      "indumentarias": 36,
+      "cons": 34,
+      "armas": 39,
+      "magias": 29,
+      "diarios": 7,
+      "tabelas": 12,
+      "macros": 8,
+      "lbPoderes": 820,
+      "lbPoderesFolders": 51,
+      "lbDevocoes": 60
+    },
+    "hygiene": {
+      "rawAttrValueKeys": 0,
+      "barePoolBonusKeys": 0,
+      "svgIcons": 0,
+      "badSpellRes": 0,
+      "attrMismatch": 0,
+      "cdZeroCasters": 0,
+      "uniqueQuotes": 76
+    },
+    "npcs": {
+      "lamashtu": {
+        "found": true,
+        "name": "Lamashtu, Rainha dos Massacres",
+        "nd": "S",
+        "def": 65,
+        "cd": 51,
+        "pv": 2500,
+        "pm": 126,
+        "fort": 36,
+        "refl": 28,
+        "vont": 24,
+        "inic": 23,
+        "perc": 21,
+        "luta": 58,
+        "weps": [
+          {
+            "name": "Mangual Magnífico",
+            "dano": "4d8"
+          },
+          {
+            "name": "Cimitarra Energética",
+            "dano": "6d6"
+          },
+          {
+            "name": "Tridente Venenoso",
+            "dano": "3d6"
+          },
+          {
+            "name": "Espada Longa Anticriatura",
+            "dano": "3d8"
+          },
+          {
+            "name": "Espada Bastarda Sanguinária",
+            "dano": "3d10"
+          },
+          {
+            "name": "Martelo de Guerra Lancinante",
+            "dano": "3d8"
+          }
+        ],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      },
+      "khalmyr": {
+        "found": true,
+        "name": "Avatar de Khalmyr",
+        "nd": "S",
+        "def": 66,
+        "cd": 52,
+        "pv": 2500,
+        "pm": 0,
+        "fort": 30,
+        "refl": 22,
+        "vont": 38,
+        "inic": 22,
+        "perc": 32,
+        "luta": 58,
+        "weps": [
+          {
+            "name": "Montante Mágica",
+            "dano": "6d6+40"
+          },
+          {
+            "name": "Rhumnam (À Distância)",
+            "dano": "6d6+40"
+          },
+          {
+            "name": "Rhumnam (Corpo a Corpo)",
+            "dano": "6d6+40"
+          }
+        ],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      },
+      "abahddon": {
+        "found": true,
+        "name": "Abahddon, Lorde das Profundezas",
+        "nd": "S",
+        "def": 64,
+        "cd": 51,
+        "pv": 2555,
+        "pm": 156,
+        "fort": 29,
+        "refl": 21,
+        "vont": 36,
+        "inic": 19,
+        "perc": 22,
+        "luta": 64,
+        "weps": [
+          {
+            "name": "Cauda",
+            "dano": "8d8+36"
+          },
+          {
+            "name": "Mordida",
+            "dano": "8d6+44"
+          },
+          {
+            "name": "Kazidhaan",
+            "dano": "6d12+92"
+          }
+        ],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      },
+      "arsenal": {
+        "found": true,
+        "name": "Avatar de Arsenal",
+        "nd": "18",
+        "def": 60,
+        "cd": 47,
+        "pv": 1080,
+        "pm": 0,
+        "fort": 32,
+        "refl": 17,
+        "vont": 30,
+        "inic": 23,
+        "perc": 25,
+        "luta": 49,
+        "weps": [
+          {
+            "name": "Martelo dos Trovões (Artefato)",
+            "dano": "8d8+36"
+          },
+          {
+            "name": "Holy Avenger (Artefato)",
+            "dano": "6d12+36"
+          }
+        ],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      },
+      "nimb": {
+        "found": true,
+        "name": "Avatar de Nimb",
+        "nd": "S+",
+        "def": 61,
+        "cd": 55,
+        "pv": 4777,
+        "pm": 0,
+        "fort": 27,
+        "refl": 33,
+        "vont": 39,
+        "inic": 31,
+        "perc": 21,
+        "luta": 18,
+        "weps": [],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      },
+      "giganteMaximo": {
+        "found": true,
+        "name": "Gigante Máximo",
+        "nd": "S+",
+        "def": 70,
+        "cd": 55,
+        "pv": 7000,
+        "pm": 0,
+        "fort": 38,
+        "refl": 25,
+        "vont": 33,
+        "inic": 7,
+        "perc": 16,
+        "luta": 65,
+        "weps": [
+          {
+            "name": "Tapa (Braço)",
+            "dano": "1d100"
+          }
+        ],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      },
+      "gizzehi": {
+        "found": true,
+        "name": "Gizzehi (Gênio do Fogo)",
+        "nd": "12",
+        "def": 39,
+        "cd": 35,
+        "pv": 412,
+        "pm": 85,
+        "fort": 11,
+        "refl": 27,
+        "vont": 19,
+        "inic": 13,
+        "perc": 12,
+        "luta": 27,
+        "weps": [
+          {
+            "name": "Pancada",
+            "dano": "1d3+3"
+          }
+        ],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      },
+      "aspectoLinWu": {
+        "found": true,
+        "name": "Aspecto de Lin-Wu",
+        "nd": "4",
+        "def": 22,
+        "cd": 20,
+        "pv": 158,
+        "pm": 36,
+        "fort": 12,
+        "refl": 4,
+        "vont": 16,
+        "inic": 6,
+        "perc": 12,
+        "luta": 14,
+        "weps": [
+          {
+            "name": "Duas Garras",
+            "dano": "1d6+5"
+          },
+          {
+            "name": "Mordida",
+            "dano": "1d8+7"
+          }
+        ],
+        "bioLen": 0,
+        "hasQuote": false,
+        "hasReport": false
+      }
+    },
+    "liveActor": {
+      "baseSnap": {
+        "pvMax": 69,
+        "pmMax": 120,
+        "def": 10,
+        "sabBase": 0,
+        "sabBonus": 0,
+        "sabValue": 0
+      },
+      "afterSnap": {
+        "pvMax": 69,
+        "pmMax": 120,
+        "def": 12,
+        "sabBase": 0,
+        "sabBonus": 2,
+        "sabValue": 2,
+        "itemsCount": 8
+      },
+      "deltaSabBonus": 2,
+      "deltaSabValue": 2,
+      "deltaDef": 2,
+      "appliedEffectsCount": 2,
+      "effDiag": [
+        {
+          "item": "Linhagem Abençoada: Superior",
+          "type": "poder",
+          "effects": [
+            {
+              "name": "Linhagem Abençoada: Superior (+1 Sab)",
+              "disabled": false,
+              "transfer": true,
+              "changes": [
+                {
+                  "key": "system.atributos.sab.bonus",
+                  "value": "1",
+                  "mode": 2,
+                  "priority": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "item": "A Armadura Risonha",
+          "type": "equipamento",
+          "equipado": false,
+          "equipado2": {
+            "slot": 1,
+            "type": "body"
+          },
+          "effects": [
+            {
+              "name": "Armadura: A Armadura Risonha (+14 Def)",
+              "disabled": false,
+              "transfer": true,
+              "changes": [
+                {
+                  "key": "system.attributes.defesa.outros",
+                  "value": "14",
+                  "mode": 2,
+                  "priority": 20
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "skillRollTotal": 4,
+      "spellRoll": {
+        "name": "Flecha de Luz",
+        "formula": "2d8+2",
+        "total": 13
+      },
+      "kazRoll": {
+        "name": "Kazidhaan",
+        "formula": "3d6",
+        "total": 8
+      },
+      "hazardOk": true,
+      "tableDraw": {
+        "total": 19,
+        "text": "<strong>Valkaria</strong> — <em>Deusa da Ambição e da Humanidade</em>. Portfólio: Humanos, ambição, ousadia, evolução, conquista, aventuras. Energia: <strong>Positiva</strong>. Arma preferida: <strong>Mangual</strong>. <em>(p. 220)</em>"
+      },
+      "foundItems": {
+        "frade": true,
+        "linhagemSup": true,
+        "armaduraRisonha": true,
+        "indum": "Indumentária: Druida de Megalokk",
+        "marcaDist": "Marca da Distinção: Armadura Especial",
+        "subPower": "Pose de Combate: Terror dos Injustos",
+        "kazidhaan": "Kazidhaan"
+      },
+      "pvPmHealthy": true
+    }
+  },
+  "errors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": [],
+  "failed404s": [
+    "https://lipesrpg.com.br/designer-(56).webp"
+  ]
+}

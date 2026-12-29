@@ -638,6 +638,9 @@ function parseStatblock(blockText) {
     const m = t.match(re);
     return m ? m[1] : null;
   };
+  // Ignora linhas de lacaios invocados ("tem For 1, Des 3...") e usa o último bloco completo de atributos
+  const atrMatches = [...t.matchAll(/\bfor\s+(-?\d+|—)\s*,\s*des\s+(-?\d+|—)\s*,\s*con\s+(-?\d+|—)\s*,\s*int\s+(-?\d+|—)\s*,\s*sab\s+(-?\d+|—)\s*,\s*car\s+(-?\d+|—)/g)];
+  const realAtr = atrMatches.reverse().find((m) => !/\btem\s*$/i.test(t.slice(Math.max(0, m.index - 10), m.index)));
   return {
     defesa: grab(/defesa\s+(\d+)/),
     pv: grab(/pontos de vida\s+([\d.]+)/),
@@ -647,12 +650,12 @@ function parseStatblock(blockText) {
     fort: grab(/fort\s*\+?(-?\d+)/),
     refl: grab(/ref\s*\+?(-?\d+)/),
     von: grab(/von\s*\+?(-?\d+)/),
-    for: grab(/\bfor\s+(-?\d+|—)\s*,/),
-    des: grab(/\bdes\s+(-?\d+|—)\s*,/),
-    con: grab(/\bcon\s+(-?\d+|—)\s*,/),
-    int: grab(/\bint\s+(-?\d+|—)\s*,/),
-    sab: grab(/\bsab\s+(-?\d+|—)\s*,/),
-    car: grab(/\bcar\s+(-?\d+|—)/)
+    for: realAtr ? realAtr[1] : grab(/\bfor\s+(-?\d+|—)\s*,/),
+    des: realAtr ? realAtr[2] : grab(/\bdes\s+(-?\d+|—)\s*,/),
+    con: realAtr ? realAtr[3] : grab(/\bcon\s+(-?\d+|—)\s*,/),
+    int: realAtr ? realAtr[4] : grab(/\bint\s+(-?\d+|—)\s*,/),
+    sab: realAtr ? realAtr[5] : grab(/\bsab\s+(-?\d+|—)\s*,/),
+    car: realAtr ? realAtr[6] : grab(/\bcar\s+(-?\d+|—)/)
   };
 }
 
@@ -1467,6 +1470,84 @@ function checkV3FolderMaxDepthAndAttackRolls(material, packName, docs) {
   return { checked, bad };
 }
 
+/**
+ * Gate D22 — Blindagem pós-Ameaças de Arton (Regra 36):
+ *  - Nenhum NPC não-legado com ND >= 4 pode ter Fort/Ref/Von simultaneamente sem `outros` e sem `treinado`.
+ *  - Nenhum NPC não-legado com ND >= 2 e PV > 1 pode ter >= 2 de Fort/Ref/Von simultaneamente sem `outros` e sem `treinado` (saves parcialmente zerados do legado como Aquin'ne, Mercenário de Aslothia, Chacal-Zumbi).
+ */
+function checkV3NpcSaveSanity(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!actors!') || !doc || doc.type !== 'npc') continue;
+    const ndRaw = String(doc.system?.attributes?.nd || '').trim();
+    const ndNum = /^S\+?$/i.test(ndRaw) ? 20 : (Number(ndRaw) || 0);
+    if (ndNum < 2) continue;
+    const pvMax = Number(doc.system?.attributes?.pv?.max ?? 0);
+    const p = doc.system?.pericias || {};
+    ok();
+    checked++;
+    const wipedSaves = ['fort', 'refl', 'vont'].filter(
+      (sk) => !p[sk]?.treinado && Number(p[sk]?.outros || 0) === 0
+    );
+    if (ndNum >= 4 && wipedSaves.length === 3) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D22: NPC ND ${ndRaw} com Fort/Ref/Von zerados (outros=0 e treinado=false) — conferir statblock no PDF`);
+    } else if (ndNum >= 2 && pvMax > 1 && wipedSaves.length >= 2) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D22: NPC ND ${ndRaw} (PV ${pvMax}) com ${wipedSaves.length} saves zerados [${wipedSaves.join(', ')}] (outros=0 e treinado=false) — conferir statblock no PDF`);
+    }
+  }
+  return { checked, bad };
+}
+
+/**
+ * Gate D23 — Deduplicação Semântica de Atores (Regra 37):
+ *  - Bloqueia nomes normalizados duplicados no mesmo pack.
+ *  - Bloqueia duplicatas de grafia/preposição/plural (ex.: "Enxame Estirge" × "Enxame de Estirges")
+ *    quando ambos compartilham mesmo tipo, ND, PV e Defesa.
+ */
+function actorDupStem(name) {
+  return norm(name)
+    .split(/\s+/)
+    .filter((w) => w && !['de', 'da', 'do', 'dos', 'das', 'e', 'o', 'a'].includes(w))
+    .map((w) => (w.length > 4 && w.endsWith('s') ? w.slice(0, -1) : w))
+    .join(' ');
+}
+
+function checkV3NoDuplicateActors(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const seenExact = new Map();
+  const seenStemSig = new Map();
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!actors!') || !doc?.name) continue;
+    ok();
+    checked++;
+    const nk = `${doc.type}:${norm(doc.name)}`;
+    if (seenExact.has(nk)) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, `Gate D23: ator duplicado por nome normalizado com "${seenExact.get(nk)}"`);
+    } else {
+      seenExact.set(nk, doc.name);
+    }
+    const ndRaw = String(doc.system?.attributes?.nd || '').trim().toUpperCase();
+    const pv = Number(doc.system?.attributes?.pv?.max ?? -1);
+    const def = Number(doc.system?.attributes?.defesa?.value ?? -1);
+    const stem = actorDupStem(doc.name);
+    if (stem && doc.type === 'npc' && pv > 0 && def > 0) {
+      const sig = `${stem}|${ndRaw}|${pv}|${def}`;
+      if (seenStemSig.has(sig) && seenStemSig.get(sig) !== doc.name) {
+        bad++;
+        fail(material, `${packName} → ${doc.name}`, `Gate D23: provável duplicata semântica (mesmo radical/ND/PV/Def) de "${seenStemSig.get(sig)}"`);
+      } else {
+        seenStemSig.set(sig, doc.name);
+      }
+    }
+  }
+  return { checked, bad };
+}
+
 /* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
@@ -1506,6 +1587,8 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3NpcSpellResistencia(materialId, packName, docs);
     checkV3ActorAttrAndCdIntegrity(materialId, packName, docs);
     checkV3FolderMaxDepthAndAttackRolls(materialId, packName, docs);
+    checkV3NpcSaveSanity(materialId, packName, docs);
+    checkV3NoDuplicateActors(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1721,6 +1804,8 @@ module.exports = {
   checkV3ActorAttrAndCdIntegrity,
   checkV3PartnerBidirectionalParity,
   checkV3FolderMaxDepthAndAttackRolls,
+  checkV3NpcSaveSanity,
+  checkV3NoDuplicateActors,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

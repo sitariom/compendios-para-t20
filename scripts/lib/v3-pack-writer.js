@@ -138,10 +138,42 @@ function validateSpec(spec) {
   check(spec.id && spec.packPrefix && spec.basePath, 'Metadados obrigatórios: id, packPrefix, basePath');
 
   const seenNpcQuotes = new Map();
+  const seenActorExact = new Map();
+  const seenActorStemSig = new Map();
+  const actorStemNorm = (s) => String(s || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter((w) => w && !['de', 'da', 'do', 'dos', 'das', 'e', 'o', 'a'].includes(w))
+    .map((w) => (w.length > 4 && w.endsWith('s') ? w.slice(0, -1) : w))
+    .join(' ');
   for (const a of spec.actors || []) {
     const doc = a.actorDoc || a.actor || a;
     const emb = a.embeddedDocs || a.embedded || [];
     const ctx = `${spec.id}/Actor:${doc.name}`;
+    const exactKey = `${doc.type}:${String(doc.name || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()}`;
+    if (seenActorExact.has(exactKey)) {
+      errors.push(`[${ctx}] ator duplicado por nome normalizado com "${seenActorExact.get(exactKey)}" (Gate D23)`);
+    } else {
+      seenActorExact.set(exactKey, doc.name);
+    }
+    if (doc.type === 'npc') {
+      const pvMax = Number(doc.system?.attributes?.pv?.max ?? -1);
+      const defVal = Number(doc.system?.attributes?.defesa?.value ?? -1);
+      const ndKey = String(doc.system?.attributes?.nd ?? '').trim().toUpperCase();
+      const stem = actorStemNorm(doc.name);
+      if (stem && pvMax > 0 && defVal > 0) {
+        const sig = `${stem}|${ndKey}|${pvMax}|${defVal}`;
+        if (seenActorStemSig.has(sig) && seenActorStemSig.get(sig) !== doc.name) {
+          errors.push(`[${ctx}] provável duplicata semântica (mesmo radical/ND/PV/Def) de "${seenActorStemSig.get(sig)}" (Gate D23)`);
+        } else {
+          seenActorStemSig.set(sig, doc.name);
+        }
+      }
+    }
     try { assertLocalModuleAsset(doc.prototypeToken?.texture?.src, ctx); } catch (e) { errors.push(e.message); }
     try { assertIconOk(doc.img, ctx); } catch (e) { errors.push(e.message); }
     check(/^[a-zA-Z0-9]{16}$/.test(doc._id || ''), `[${ctx}] _id inválido: ${doc._id}`);
@@ -288,6 +320,13 @@ function validateSpec(spec) {
     }
     const cleanDesc = String(doc.system?.description?.value || '').replace(/<[^>]+>/g, '').trim();
     check(!/\.\.\.$/.test(cleanDesc), `[${ctx}] descrição terminando em "..." ASCII (use "…" Unicode para reticências literárias)`);
+    if (doc.type === 'race') {
+      const dyn = doc.system?.atributosDinamicos;
+      check(dyn && typeof dyn === 'object' && typeof dyn.description === 'string', `[${ctx}] raça exige system.atributosDinamicos={ value: {}, description: "..." } (Gate D10/D22)`);
+      for (const g of doc.system?.grants || []) {
+        check(g && typeof g === 'object' && Array.isArray(g.choices), `[${ctx}] raça grants[] deve conter objetos { title, desc, type, choices: [{ uuid }] }`);
+      }
+    }
   }
 
   // Unicidade de nome entre tipos de itens standalone (necessária para {{item:Nome}} unívoco nos diários)

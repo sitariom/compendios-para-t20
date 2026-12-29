@@ -1,0 +1,81 @@
+{
+  "moduleVersion": "3.4.0",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "totalPacks": 123,
+  "world": "teste-compendios-para-t20",
+  "checks": {
+    "missingPacks": [],
+    "counts": {
+      "actors": 79,
+      "npcs": 76,
+      "hazards": 3,
+      "classes": 1,
+      "poderes": 373,
+      "distincoes": 23,
+      "marcas": 23,
+      "suraggel": 22,
+      "fundamentalistas": 36,
+      "concedidos": 78,
+      "equips": 64,
+      "cons": 33,
+      "armas": 19,
+      "magias": 29,
+      "diarios": 7,
+      "tabelas": 12,
+      "macros": 8
+    },
+    "hygiene": {
+      "rawAttrValueKeys": 0,
+      "barePoolBonusKeys": 0,
+      "svgIcons": 0,
+      "badSpellRes": 0
+    },
+    "liveActor": {
+      "baseSnap": {
+        "pvMax": 69,
+        "pmMax": 120,
+        "def": 10,
+        "sabBase": 0,
+        "sabBonus": 0,
+        "sabTotal": 0
+      },
+      "afterSnap": {
+        "pvMax": 69,
+        "pmMax": 120,
+        "def": 10,
+        "sabBase": 0,
+        "sabBonus": 0,
+        "sabTotal": 0,
+        "itemsCount": 5
+      },
+      "deltaSabBonus": 0,
+      "deltaDef": 0,
+      "skillRollTotal": 16,
+      "spellRollTotal": {
+        "formula": "2d8+2",
+        "total": 12
+      },
+      "avatarOk": true,
+      "avatarRoll": {
+        "weapon": "Montante Mágica",
+        "total": 9
+      },
+      "hazardOk": true,
+      "tableDraw": {
+        "table": "Os 20 Deuses Maiores do Panteão",
+        "total": 11,
+        "text": "<strong>Megalokk</strong> — <em>Deus dos Monstros</em>. Portfólio: Monstros, morte, fúria, destruição. Energia: <strong>Negativa</strong>. Arma preferida: <strong>Maça</strong>. <em>(p. 188)</em>"
+      },
+      "journalOk": true,
+      "sheetRendered": true,
+      "fradeEmbedded": true,
+      "pvPmHealthy": true
+    }
+  },
+  "errors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": []
+}

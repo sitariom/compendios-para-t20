@@ -1,0 +1,148 @@
+{
+  "moduleVersion": "3.3.3",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "totalPacks": 113,
+  "world": "teste-compendios-para-t20",
+  "checks": {
+    "gatesLive": {
+      "rawAttrValueKeys": 0,
+      "barePoolBonusKeys": 0,
+      "svgIcons": 0,
+      "fixedLbIcons": [
+        {
+          "name": "Pergaminho Mágico",
+          "img": "systems/tormenta20/icons/itens/gerais/organizador-de-pergaminhos.webp",
+          "ok": true
+        },
+        {
+          "name": "Magia de 1º círculo",
+          "img": "systems/tormenta20/icons/itens/gerais/organizador-de-pergaminhos.webp",
+          "ok": true
+        },
+        {
+          "name": "Magia de 2º círculo",
+          "img": "systems/tormenta20/icons/itens/gerais/livro-formulas.webp",
+          "ok": true
+        },
+        {
+          "name": "Magia de 3º círculo",
+          "img": "systems/tormenta20/icons/itens/gerais/grimorio.webp",
+          "ok": true
+        },
+        {
+          "name": "Estadia comum (por noite)",
+          "img": "systems/tormenta20/icons/itens/gerais/saco-de-dormir.webp",
+          "ok": true
+        },
+        {
+          "name": "Estadia confortável (por noite)",
+          "img": "systems/tormenta20/icons/itens/gerais/barraca.webp",
+          "ok": true
+        },
+        {
+          "name": "Estadia luxuosa (por noite)",
+          "img": "systems/tormenta20/icons/itens/gerais/traje-da-corte.webp",
+          "ok": true
+        }
+      ],
+      "allFixedLbOk": true
+    },
+    "bases": {
+      "actorBasesTotal": 15,
+      "actorPortes": 6,
+      "actorDominios": 9,
+      "tiposBaseCount": 6,
+      "tiposBaseAllZeroPrice": true,
+      "comodosCount": 152,
+      "mobiliasCount": 25,
+      "allHaveEffects": true,
+      "transferTrueCount": 0
+    },
+    "distincoes": {
+      "dists": 36,
+      "marcas": 36,
+      "distsZeroEffects": true,
+      "distsUuidLink": true,
+      "marcasSubtipoOk": true
+    },
+    "idades": {
+      "faixas": 7,
+      "tracos": 9,
+      "complicacoesIdade": 19
+    },
+    "liveBaseEmbed": {
+      "embeddedItems": 3,
+      "ok": true
+    },
+    "liveDominioEmbed": {
+      "embeddedItems": 5,
+      "ok": true
+    },
+    "liveCharacter": {
+      "before": {
+        "forVal": 0,
+        "forBase": 0,
+        "forBonus": 0,
+        "conVal": 0,
+        "sabVal": 0,
+        "carVal": 0,
+        "pvMax": 115,
+        "pmMax": 60,
+        "defVal": 10,
+        "fort": 10
+      },
+      "after": {
+        "forVal": -2,
+        "forBase": 0,
+        "forBonus": -2,
+        "conVal": -1,
+        "sabVal": -1,
+        "carVal": 1,
+        "pvMax": 118,
+        "pmMax": 60,
+        "defVal": 12,
+        "fort": 14
+      },
+      "deltas": {
+        "forVal": -2,
+        "forBase": 0,
+        "forBonus": -2,
+        "conVal": -1,
+        "sabVal": -1,
+        "carVal": 1,
+        "pvMax": 3,
+        "pmMax": 0,
+        "defVal": 2,
+        "fort": 4
+      },
+      "rolls": {
+        "clavaAtk": {
+          "formula": "1d20 + 2",
+          "total": 13
+        },
+        "clavaDmg": {
+          "formula": "1d6 + 2 + 1d6",
+          "total": 11
+        },
+        "ossosSpell": {
+          "formula": "1d6",
+          "total": 3
+        },
+        "npcMordida": {
+          "formula": "1d20 + 0",
+          "total": 17
+        },
+        "domainTable": [
+          "Nenhum evento — Um turno tranquilo no domínio."
+        ]
+      },
+      "embeddedCount": 7
+    }
+  },
+  "errors": [],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "pageErrors": []
+}
