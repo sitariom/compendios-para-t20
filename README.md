@@ -2,9 +2,9 @@
 
 Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.015`) no **Foundry VTT** (`v12–v14`), construído com pipeline declarativo v3, **OpenSpec (Spec-Driven Development)**, validação automatizada **Gates D1–D25** e testes em interface real via **Playwright**.
 
-- **Versão atual:** `v3.6.0`
-- **Total de compêndios:** **128 packs LevelDB** (`63` publicações v3 · `9` revistas · `6` acervo geral · `50` acervo legado) — **11.092 documentos principais** (`63.729` registros LevelDB)
-- **Qualidade verificada:** `111.371` checagens de conformidade (`0` erros · `7.828` links `@UUID`) · `47/47` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos · `919` tokens PNG oficiais em `assets/tokens/2mtt/`
+- **Versão atual:** `v3.6.1`
+- **Total de compêndios:** **128 packs LevelDB** (`63` publicações v3 · `9` revistas · `6` acervo geral · `50` acervo legado) — **11.092 documentos principais** (`63.730` registros LevelDB)
+- **Qualidade verificada:** `114.544` checagens de conformidade (`0` erros · `7.828` links `@UUID`) · `47/47` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos · `919` tokens PNG oficiais em `assets/tokens/2mtt/`
 
 ---
 

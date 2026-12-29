@@ -1173,25 +1173,28 @@ test('Integridade estrutural de PUB-ATLAS-DE-ARTON (9 packs, 5 perigos, 66 orige
   }
   const cativo = poderes.find((p) => p.name === 'Origem: Cativo das Fadas');
   const cativoKeys = (fxByParent.get(cativo._id) || []).flatMap((e) => (e.changes || []).map((c) => `${c.key}=${c.value}`));
-  assert.ok(cativoKeys.includes('system.tracos.resistencias.magia.bonus=2'));
+  assert.ok(cativoKeys.includes('system.modificadores.pericias.resistencia=2'));
   assert.ok(cativoKeys.includes('system.attributes.pv.bonus.total=@nivel'));
 });
 
-test('Gate D25 bloqueia Origens/Equipamentos sem ActiveEffect para PV/nível, RD ou RM e Defesa condicional sempre ativa', () => {
+test('Gate D25 bloqueia chaves inexistentes em tracos.resistencias (crash res.bonus), AEs ausentes e Defesa condicional sempre ativa', () => {
   const { checkV3OriginEffects } = require('./validate-spec-conformance');
   const i1 = detId('T:d25:cativo');
   const i2 = detId('T:d25:legion');
   const e2 = detId('T:d25:e2');
+  const eCrash = detId('T:d25:crash');
   const badRes = checkV3OriginEffects('PUB-ATLAS-DE-ARTON', 'test-poderes', [
     { key: `!items!${i1}`, doc: { _id: i1, name: 'Origem: Teste Fada', type: 'poder', system: { subtipo: 'origem', description: { value: '<p>Resistência a magia +2 e +1 PV por nível.</p>' } } } },
+    { key: `!items.effects!${i1}.${eCrash}`, doc: { _id: eCrash, name: 'Crash', disabled: true, changes: [{ key: 'system.tracos.resistencias.magia.bonus', value: '2' }] } },
     { key: `!items!${i2}`, doc: { _id: i2, name: 'Origem: Teste Escudo', type: 'poder', system: { subtipo: 'origem', description: { value: '<p>Empunhando escudo pesado, recebe +1 na Defesa.</p>' } } } },
     { key: `!items.effects!${i2}.${e2}`, doc: { _id: e2, name: 'Defesa Condicional', disabled: false, changes: [{ key: 'system.attributes.defesa.bonus', value: '1' }] } }
   ]);
-  assert.equal(badRes.bad, 3);
+  // i1: invalid tracos.resistencias.magia.bonus + miss +1 PV/nv + miss modificadores.pericias.resistencia (3); i2: always-on Def (1) = 4
+  assert.equal(badRes.bad, 4);
 
   const okRes = checkV3OriginEffects('PUB-ATLAS-DE-ARTON', 'test-poderes-ok', [
     { key: `!items!${i1}`, doc: { _id: i1, name: 'Origem: Teste Fada', type: 'poder', system: { subtipo: 'origem', description: { value: '<p>Resistência a magia +2 e +1 PV por nível.</p>' } } } },
-    { key: `!items.effects!${i1}.${e2}`, doc: { _id: e2, name: 'Fada', disabled: true, changes: [{ key: 'system.tracos.resistencias.magia.bonus', value: '2' }, { key: 'system.attributes.pv.bonus.total', value: '@nivel' }] } }
+    { key: `!items.effects!${i1}.${e2}`, doc: { _id: e2, name: 'Fada', disabled: true, changes: [{ key: 'system.modificadores.pericias.resistencia', value: '2' }, { key: 'system.attributes.pv.bonus.total', value: '@nivel' }] } }
   ]);
   assert.equal(okRes.bad, 0);
 });

@@ -235,7 +235,7 @@ function buildAventura() {
           description: 'Ative se possuir uma devoção (RD 2/mundano e resistência a magia +1).',
           changes: [
             { key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '2' },
-            { key: 'system.tracos.resistencias.magia.bonus', mode: 2, value: '1' }
+            { key: 'system.modificadores.pericias.resistencia', mode: 2, value: '1' }
           ]
         })
       ]

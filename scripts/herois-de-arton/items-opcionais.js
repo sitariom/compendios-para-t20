@@ -355,8 +355,8 @@ function buildOpcionais() {
     complicacao('Covarde', {
       page: 283,
       description: 'Seu lema é “aquele que foge hoje vive para lutar amanhã”. Claro, se puder evitar a luta de amanhã também, melhor ainda! Você sofre –5 em testes de resistência contra efeitos de medo e, no início de cada cena envolvendo qualquer tipo de risco ou perigo, deve rolar um dado. Em um resultado ímpar, você fica abalado (mesmo que seja imune a isso).',
-      changes: [addCh('system.tracos.resistencias.medo.bonus', -5)],
-      effDesc: '–5 em resistência contra medo.'
+      changes: [addCh('system.modificadores.pericias.resistencia', -5)],
+      effDesc: 'Ative em testes de resistência contra efeitos de medo (–5).'
     }),
     complicacao('Cria de Nimb', {
       page: 283,
@@ -402,8 +402,8 @@ function buildOpcionais() {
     complicacao('Expurgo de Wynna', {
       page: 284,
       description: 'Algo em você não agrada à Deusa da Magia. Você sofre –5 em testes de resistência contra efeitos mágicos.',
-      changes: [addCh('system.tracos.resistencias.magia.bonus', -5)],
-      effDesc: '–5 em resistência contra efeitos mágicos.'
+      changes: [addCh('system.modificadores.pericias.resistencia', -5)],
+      effDesc: 'Ative em testes de resistência contra efeitos mágicos (–5).'
     }),
     complicacao('Fracote', {
       page: 284,

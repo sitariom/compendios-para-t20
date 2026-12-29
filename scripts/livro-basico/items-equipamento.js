@@ -1577,7 +1577,7 @@ function buildItensGerais() {
           'Enfeite de elmo (+2 resist. medo)',
           GE_ICON('enfeite-de-elmo.webp'),
           'Ative em testes de resistência contra efeitos de medo (+2).',
-          [{ key: 'system.tracos.resistencias.medo.bonus', mode: 2, value: '2' }],
+          [{ key: 'system.modificadores.pericias.resistencia', mode: 2, value: '2' }],
           { disabled: true }
         )
       ]

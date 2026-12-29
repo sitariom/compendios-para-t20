@@ -115,8 +115,8 @@ const ORIGENS = [
         'Vigilante do Calabouço (+2 vs. Efeitos Mentais)',
         'Concede +2 em testes contra efeitos mentais. Também aplica +2 em testes opostos contra Enganação, Furtividade e Intimidação (aplicar situacionalmente).',
         'Vigilante do Calabouço',
-        [['system.tracos.resistencias.mental.bonus', 2]],
-        { disabled: false }
+        [['system.modificadores.pericias.resistencia', 2]],
+        { disabled: true }
       )
     ]
   },
@@ -390,8 +390,8 @@ const ORIGENS = [
         'Resiliência de Wynlla (Resistência a Magia +5)',
         'Concede resistência a magia +5.',
         'Resiliência de Wynlla',
-        [['system.tracos.resistencias.magia.bonus', 5]],
-        { disabled: false }
+        [['system.modificadores.pericias.resistencia', 5]],
+        { disabled: true }
       )
     ]
   },

@@ -278,8 +278,13 @@ context: |
       `PUB-LIVRO-BASICO`) que declaram `+1 PV por nível`, `redução de <tipo> N`
       ou `resistência a (magia|medo|mental) +N` possuam as chaves oficiais
       correspondentes (`system.attributes.pv.bonus.total = '@nivel'`,
-      `system.tracos.resistencias.<tipo>.bonus`), e que bônus de Defesa
-      condicionais permaneçam `disabled: true`. `audit-pdf-completeness.js`
+      `system.tracos.resistencias.<tipo>.bonus` somente nas 13 chaves válidas do
+      `tormenta20 1.5.015`: `dano`, `perda`, `acido`, `corte`, `eletricidade`,
+      `essencia`, `fogo`, `frio`, `impacto`, `luz`, `psiquico`, `perfuracao`,
+      `trevas` — **vedado** `magia`/`medo`/`mental`, que causam crash
+      `res.bonus is not iterable` em `ActorT20._safePrepareData()`, usando em
+      vez disso `system.modificadores.pericias.resistencia` com `disabled:
+      true`), e que bônus de Defesa condicionais permaneçam `disabled: true`. `audit-pdf-completeness.js`
       varre também `Efeitos em Jogo`, `Em termos de jogo`, `Preço: T$`,
       `teste estendido`, `perigo complexo` e páginas `<80` chars (mapas/capas/
       falhas de OCR).
