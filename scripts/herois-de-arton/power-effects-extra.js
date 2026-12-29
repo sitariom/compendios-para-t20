@@ -533,7 +533,7 @@ const EXTRA_EFFECTS = {
   ],
   'Postura de Combate: Quebra-Magia': (img, o) => [
     mk('Quebra-Magia (RM +2)', img, 'Ative assumindo a postura (+1 por PM adicional).', o, [
-      ['system.tracos.resistencias.magia.bonus', 2]
+      ['system.modificadores.pericias.resistencia', 2]
     ])
   ],
   'Canalizar Concentrado': (img, o) => [
@@ -643,7 +643,7 @@ const EXTRA_EFFECTS = {
   ],
   'Explicação Científica': (img, o) => [
     mk('Explicação Científica (RM = PM gastos)', img, 'Ajuste conforme PM gastos até o fim da cena (limite: Int).', o, [
-      ['system.tracos.resistencias.magia.bonus', 1]
+      ['system.modificadores.pericias.resistencia', 1]
     ])
   ],
   'Forçar a Calibragem': (img, o) => [

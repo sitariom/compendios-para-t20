@@ -945,8 +945,8 @@ function buildEncantosArmaduras() {
       effects: [effect(
         'Encanto de Armadura: Abascanto (Resistência a Magia +5)',
         `${MG}protecao-contra-magia.webp`,
-        'Fornece resistência a magia +5.',
-        [{ key: 'system.tracos.resistencias.magia.bonus', value: '5' }]
+        'Ative em testes de resistência contra magia (+5).',
+        [{ key: 'system.modificadores.pericias.resistencia', value: '5' }]
       )]
     }),
     encantoArmadura({

@@ -1,11 +1,33 @@
 /**
- * Fonte única de verdade para integridade de ActiveEffects em Origens e Itens com
- * resistências/RD/PV por nível (Gate D25 / Regra 41).
- * Compartilhado entre `scripts/lib/v3-pack-writer.js` (write-time) e
- * `scripts/validate-spec-conformance.js` (pós-build).
+ * Fonte única de verdade para integridade de ActiveEffects em Origens, Poderes e
+ * Equipamentos (Gate D25 / Regra 41), compatível com `tormenta20 1.5.015`.
+ *
+ * IMPORTANTE (validado ao vivo no Foundry VTT 13.351 + tormenta20 1.5.015):
+ * `actor.system.tracos.resistencias` possui APENAS 13 chaves válidas (cada uma com
+ * `bonus: Array`). Referenciar chaves inexistentes como `magia`, `medo` ou `mental`
+ * cria um número escalar em `res.bonus` e derruba `ActorT20._safePrepareData()`
+ * com `TypeError: res.bonus is not iterable`.
+ * Bônus situacionais de resistência a magia, medo ou efeitos mentais usam
+ * `system.modificadores.pericias.resistencia` (mode 2, `disabled: true`).
  */
 
 const D25_STRICT_MATERIALS = new Set(['PUB-ATLAS-DE-ARTON', 'PUB-LIVRO-BASICO']);
+
+const VALID_T20_RESIST_KEYS = new Set([
+  'dano',
+  'perda',
+  'acido',
+  'corte',
+  'eletricidade',
+  'essencia',
+  'fogo',
+  'frio',
+  'impacto',
+  'luz',
+  'psiquico',
+  'perfuracao',
+  'trevas'
+]);
 
 function stripHtmlAndNorm(raw) {
   return String(raw || '')
@@ -22,18 +44,46 @@ function normResistKey(word) {
 }
 
 /**
- * Valida se um Item `poder` (`subtipo === 'origem'`) ou `equipamento` com texto de
- * bônus numérico incondicional (`+1 PV por nível`, `redução de <tipo> N`,
- * `resistência a (magia|medo|mental) +N`) possui as chaves correspondentes nos ActiveEffects,
- * e impede `defesa.bonus` sempre ativo em Origens claramente condicionais.
+ * Valida se um ActiveEffect usa alguma chave inexistente em `system.tracos.resistencias.*`
+ * (bloqueado GLOBALMENTE em todos os packs v3 para evitar crash `res.bonus is not iterable`).
  *
- * @param {object} itemDoc
+ * @param {string} label
  * @param {Array<object>} effects
  * @returns {string[]}
  */
-function checkOriginAndResistanceEffects(itemDoc, effects = []) {
+function checkValidResistKeys(label, effects = []) {
+  const errs = [];
+  for (const ef of Array.isArray(effects) ? effects : []) {
+    for (const ch of ef?.changes || []) {
+      const key = String(ch?.key || '');
+      const m = key.match(/^system\.tracos\.resistencias\.([^.]+)\./);
+      if (m && !VALID_T20_RESIST_KEYS.has(m[1])) {
+        errs.push(`Gate D25: "${label}" usa "${key}" inexistente no tormenta20 1.5.015 (crash "res.bonus is not iterable") — use system.modificadores.pericias.resistencia (disabled: true)`);
+      }
+    }
+  }
+  return errs;
+}
+
+/**
+ * Valida regras de cobertura de ActiveEffects em Origens/Equipamentos (`D25_STRICT_MATERIALS`)
+ * e chaves válidas de `system.tracos.resistencias.*` (globalmente).
+ *
+ * @param {object} itemDoc
+ * @param {Array<object>} effects
+ * @param {{ strictCoverage?: boolean }} [opts]
+ * @returns {string[]}
+ */
+function checkOriginAndResistanceEffects(itemDoc, effects = [], { strictCoverage = true } = {}) {
   const errs = [];
   if (!itemDoc || !itemDoc.name) return errs;
+  const allEffects = Array.isArray(effects) ? effects : [];
+
+  // Trava global anti-crash: nenhum item v3 pode usar chave inexistente em tracos.resistencias.*
+  errs.push(...checkValidResistKeys(itemDoc.name, allEffects));
+
+  if (!strictCoverage) return errs;
+
   const isOrigin = itemDoc.type === 'poder' && (itemDoc.system?.subtipo === 'origem' || /^Origem:/i.test(itemDoc.name));
   const isEquip = itemDoc.type === 'equipamento';
   if (!isOrigin && !isEquip) return errs;
@@ -41,7 +91,6 @@ function checkOriginAndResistanceEffects(itemDoc, effects = []) {
   const txt = stripHtmlAndNorm(itemDoc.system?.description?.value);
   if (!txt) return errs;
 
-  const allEffects = Array.isArray(effects) ? effects : [];
   const keys = new Set(allEffects.flatMap((ef) => (ef?.changes || []).map((c) => String(c.key || ''))));
 
   if (isOrigin && /\+1\s+PV\s+por\s+n[íi]vel/i.test(txt) && !keys.has('system.attributes.pv.bonus.total')) {
@@ -59,10 +108,8 @@ function checkOriginAndResistanceEffects(itemDoc, effects = []) {
   }
 
   for (const m of txt.matchAll(/resist[êe]ncia\s+a\s+(?:esp[íi]ritos\s+e\s+)?(magia|medo|mental)\s+\+(\d+)/gi)) {
-    const t = normResistKey(m[1]);
-    const expected = `system.tracos.resistencias.${t}.bonus`;
-    if (!keys.has(expected)) {
-      errs.push(`Gate D25: "${itemDoc.name}" concede resistência a ${t} mas falta ActiveEffect ${expected}`);
+    if (!keys.has('system.modificadores.pericias.resistencia')) {
+      errs.push(`Gate D25: "${itemDoc.name}" concede resistência a ${normResistKey(m[1])} mas falta ActiveEffect system.modificadores.pericias.resistencia (disabled: true)`);
     }
   }
 
@@ -80,5 +127,7 @@ function checkOriginAndResistanceEffects(itemDoc, effects = []) {
 
 module.exports = {
   D25_STRICT_MATERIALS,
+  VALID_T20_RESIST_KEYS,
+  checkValidResistKeys,
   checkOriginAndResistanceEffects
 };

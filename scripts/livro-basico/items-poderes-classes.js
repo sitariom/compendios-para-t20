@@ -627,8 +627,8 @@ function buildBarbaro() {
       img: def,
       description: 'Você odeia magia, o que faz com que seja mais resistente a ela. Você recebe resistência a magia +5.',
       effects: [
-        fxOn('Superstição (+5 resistência a magia)', def, 'Concede +5 em testes de resistência contra magia.', [
-          { key: 'system.tracos.resistencias.magia.bonus', mode: 2, value: '5' }
+        fxOff('Superstição (+5 resistência a magia)', def, 'Ative em testes de resistência contra magia (+5).', [
+          { key: 'system.modificadores.pericias.resistencia', mode: 2, value: '5' }
         ])
       ]
     }),
@@ -2826,9 +2826,8 @@ function buildLutador() {
       img: def,
       description: 'Acostumado a contar apenas com seus músculos, você adquiriu certo desdém por artes mais sofisticadas. Você recebe resistência a medo e mental +5.',
       effects: [
-        fxOn('Convencido (+5 resistência medo/mental)', def, 'Concede +5 em testes de resistência contra medo e efeitos mentais.', [
-          { key: 'system.tracos.resistencias.medo.bonus', mode: 2, value: '5' },
-          { key: 'system.tracos.resistencias.mental.bonus', mode: 2, value: '5' }
+        fxOff('Convencido (+5 resistência medo/mental)', def, 'Ative em testes de resistência contra medo ou efeitos mentais (+5).', [
+          { key: 'system.modificadores.pericias.resistencia', mode: 2, value: '5' }
         ])
       ]
     }),

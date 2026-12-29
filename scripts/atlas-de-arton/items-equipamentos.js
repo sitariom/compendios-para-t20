@@ -39,7 +39,7 @@ function buildEquipamentos() {
     {
       name: 'Tatuagem Mística (Resistência a Magia +2)',
       desc: '<p>Criada pelos tatuadores tamalus de Khubar com Ofício (tatuador). Precisa estar visível para funcionar e, quando exposta, ocupa o espaço de um item vestido. Fornece <strong>resistência a magia +2</strong>. Custa T$ 1.000 × sua quantidade atual de tatuagens místicas.</p>',
-      eff: { name: 'Tatuagem Mística (RM +2)', changes: [{ key: 'system.tracos.resistencias.magia.bonus', mode: 2, value: '2', priority: 20 }] }
+      eff: { name: 'Tatuagem Mística (RM +2)', changes: [{ key: 'system.modificadores.pericias.resistencia', mode: 2, value: '2', priority: 20 }] }
     },
     {
       name: 'Tatuagem Mística (Magia de 1º Círculo)',

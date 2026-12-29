@@ -1608,7 +1608,7 @@ const {
 function checkV3OriginEffects(material, packName, docs) {
   let checked = 0;
   let bad = 0;
-  if (!D25_STRICT_MATERIALS.has(material)) return { checked, bad };
+  const strictCoverage = D25_STRICT_MATERIALS.has(material);
   const fxByParent = new Map();
   for (const { key, doc } of docs) {
     if (!key.startsWith('!items.effects!') || !doc) continue;
@@ -1618,11 +1618,11 @@ function checkV3OriginEffects(material, packName, docs) {
   }
   for (const { key, doc } of docs) {
     if (!key.startsWith('!items!') || !doc?.name) continue;
-    if (doc.type !== 'poder' && doc.type !== 'equipamento') continue;
+    if (!['poder', 'equipamento', 'arma', 'consumivel', 'tesouro', 'magia'].includes(doc.type)) continue;
     ok();
     checked++;
     const effs = fxByParent.get(doc._id) || [];
-    for (const msg of checkOriginAndResistanceEffects(doc, effs)) {
+    for (const msg of checkOriginAndResistanceEffects(doc, effs, { strictCoverage })) {
       bad++;
       fail(material, `${packName} → ${doc.name}`, msg);
     }

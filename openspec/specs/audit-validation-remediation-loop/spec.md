@@ -523,7 +523,8 @@ Before closing any PDF publication processing, operators SHALL run `node scripts
 ### Requirement: Declarative v3 Quality Gate D25 (Origin & Equipment ActiveEffect Integrity)
 Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-conformance.js` (post-build) SHALL enforce Gate D25 via the single shared rules module `scripts/lib/d25-origin-rules.js` for `PUB-ATLAS-DE-ARTON` and `PUB-LIVRO-BASICO`:
 - Any `Item:poder` (`subtipo: "origem"`) declaring `+1 PV por nível` MUST carry an `ActiveEffect` modifying `system.attributes.pv.bonus.total` (e.g., `@nivel`).
-- Any `Item:poder` (`origem`) or `Item:equipamento` declaring `redução de <tipo> N` or `resistência a (magia|medo|mental) +N` MUST carry `system.tracos.resistencias.<tipo>.bonus`.
+- Any `Item:poder` (`origem`) or `Item:equipamento` declaring `redução de <tipo> N` MUST carry `system.tracos.resistencias.<tipo>.bonus` using only the 13 valid `tormenta20 1.5.015` keys (`dano`, `perda`, `acido`, `corte`, `eletricidade`, `essencia`, `fogo`, `frio`, `impacto`, `luz`, `psiquico`, `perfuracao`, `trevas`).
+- Across **ALL** v3 item packs, nonexistent `system.tracos.resistencias.(magia|medo|mental)` keys are **strictly forbidden** (they crash `ActorT20._safePrepareData()` with `TypeError: res.bonus is not iterable`); situational magic/fear/mental save bonuses MUST use `system.modificadores.pericias.resistencia` (`mode: 2`, `disabled: true`).
 - Any `Item:poder` (`origem`) with conditional Defense (`Empunhando ... recebe` / `Caso já tenha ... aumenta em`) MUST NOT leave a `system.attributes.defesa.bonus` `ActiveEffect` with `disabled: false`.
 - `scripts/audit-pdf-completeness.js` (`v2`) MUST also report non-appendix pages with `Efeitos em Jogo`, `Em termos de jogo`, `Preço: T$`, `teste estendido`, `perigo complexo`, and pages with `< 80` extracted characters.
 

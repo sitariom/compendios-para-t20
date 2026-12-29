@@ -312,8 +312,9 @@ function validateSpec(spec) {
       }
     }
     check(!String(doc.img || '').includes('icons/svg/'), `[${ctx}] ícone genérico SVG não permitido em item v3 ("${doc.img}")`);
-    if (D25_STRICT_MATERIALS.has(spec.id)) {
-      for (const d25Msg of checkOriginAndResistanceEffects(doc, effs)) {
+    if (doc.type === 'poder' || doc.type === 'equipamento' || doc.type === 'arma' || doc.type === 'consumivel' || doc.type === 'tesouro' || doc.type === 'magia') {
+      const strictD25 = D25_STRICT_MATERIALS.has(spec.id);
+      for (const d25Msg of checkOriginAndResistanceEffects(doc, effs, { strictCoverage: strictD25 })) {
         errors.push(`[${ctx}] ${d25Msg}`);
       }
     }

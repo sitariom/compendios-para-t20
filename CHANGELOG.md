@@ -1,5 +1,16 @@
 # Changelog
 
+## v3.6.1 - 2026-12-29
+
+- **Hotfix crítico `tormenta20 1.5.015` encontrado no teste ao vivo via Playwright — eliminação de crash `res.bonus is not iterable` em 16 efeitos de 4 publicações + endurecimento global do Gate D25**:
+  - **Causa raiz (confirmada por probe ao vivo no Foundry `13.351` + `tormenta20 1.5.015`):** `actor.system.tracos.resistencias` possui apenas **13 chaves válidas** com `bonus: Array` (`dano`, `perda`, `acido`, `corte`, `eletricidade`, `essencia`, `fogo`, `frio`, `impacto`, `luz`, `psiquico`, `perfuracao`, `trevas`). As chaves inexistentes `magia`, `medo` e `mental` gravam um número escalar em `res.bonus` e derrubam `ActorT20._safePrepareData()` com `TypeError: res.bonus is not iterable`, impedindo a aplicação de *todos* os demais efeitos do ator!
+  - **Correção em todos os 4 livros afetados (16 ocorrências → `0`):** migrados para `system.modificadores.pericias.resistencia` (`mode: 2`, `disabled: true`):
+    - **`PUB-ATLAS-DE-ARTON`:** *Bandoleiro da Fortaleza*, *Cativo das Fadas* (separado em `+1 PV/nível` e `RM +2`), *Turista da Academia* e *Tatuagem Mística (Resistência a Magia +2)*.
+    - **`PUB-LIVRO-BASICO`:** *Encanto de Armadura: Abascanto*, *Enfeite de elmo*, *Superstição* e *Convencido*.
+    - **`PUB-DEUSES-DE-ARTON`:** *Patuá*.
+    - **`PUB-HEROIS-DE-ARTON`:** *Covarde*, *Expurgo de Wynna*, *Vigilante do Calabouço*, *Resiliência de Wynlla*, *Postura de Combate: Quebra-Magia* e *Explicação Científica*.
+  - **Gate D25 endurecido globalmente (`scripts/lib/d25-origin-rules.js`, `v3-pack-writer.js`, `validate-spec-conformance.js`, `test-v3-gates.js`):** agora bloqueia qualquer chave fora das 13 válidas em `system.tracos.resistencias.*` em **todos** os packs `PUB-*`.
+
 ## v3.6.0 - 2026-12-29
 
 - **Processamento integral de *Tormenta 20 — Atlas de Arton (JdA)* (`PUB-ATLAS-DE-ARTON`), re-auditoria exaustiva das 484 páginas, correções retroativas em `PUB-LIVRO-BASICO`, **Gate D25**, `audit:pdf` v2 e evolução OpenSpec/SDD (Regras 40–41)**:
