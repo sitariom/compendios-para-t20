@@ -6427,13 +6427,13 @@
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Atlas_de_Arton.pdf",
       "tamanho_bytes": 95393144,
       "modificado_em": "2023-12-19T13:55:15.000Z",
-      "hash_fonte": null,
-      "status": "REGISTRADO",
+      "hash_fonte": "sha256:3a47669968e1ff2493a16066d6c3ec1c0d9fd0449da26b99ed84c3dd3fc2fb74",
+      "status": "EM_DIGESTAO",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
-      "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-27T07:48:50.481Z",
+      "iteracoes_loop": 1,
+      "atualizado_em": "2026-12-29T05:12:12.148Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -6443,7 +6443,19 @@
         "diarios": 0,
         "tabelas": 0,
         "macros": 0,
-        "playlists": 0
+        "playlists": 0,
+        "candidatos": 165
+      },
+      "cobertura_extracao": "91% (442/484)",
+      "sistema_era": "T20",
+      "contagem_candidatos": {
+        "atores": 0,
+        "itens": 0,
+        "magias": 60,
+        "diarios": 104,
+        "tabelas": 1,
+        "macros": 0,
+        "total": 165
       }
     },
     "PUB-BESTIARIO-DE-ARTON": {

@@ -1110,3 +1110,88 @@ test('Integridade estrutural de PUB-AMEACAS-DE-ARTON (11 packs, 492 atores/perig
   assert.ok(lbFolders.some((f) => f.name === 'Tormenta & Cultos' && !f.folder));
   assert.ok(!lbFolders.some((f) => f.name === 'Atores' && !f.folder));
 });
+
+test('Integridade estrutural de PUB-ATLAS-DE-ARTON (9 packs, 5 perigos, 66 origens, 10 parceiros, 3 regras, 14 itens, 6 tabelas, 7 diários, 5 macros)', async () => {
+  const pathMod = require('path');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const base = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'atlas-de-arton');
+  const readDocs = async (packName) => withReadOnlyPack(pathMod.join(base, packName), async (db) => {
+    const out = [];
+    for await (const [k, raw] of db.iterator()) {
+      out.push([k, typeof raw === 'string' ? JSON.parse(raw) : raw]);
+    }
+    return out;
+  });
+
+  const actorDocs = await readDocs('pub-atlas-art-ameacas');
+  const hazards = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'hazard').map(([, d]) => d);
+  const aFolders = actorDocs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => d);
+  assert.equal(hazards.length, 5);
+  assert.ok(hazards.every((h) => String(h.prototypeToken?.texture?.src || '').includes('/assets/tokens/2mtt/')));
+  assert.ok(aFolders.some((f) => f.name === 'Perigos Regionais' && !f.folder));
+  assert.ok(!aFolders.some((f) => f.name === 'Atores' && !f.folder));
+
+  const podDocs = await readDocs('pub-atlas-art-poderes');
+  const poderes = podDocs.filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  const pFolders = podDocs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => d);
+  assert.equal(poderes.length, 79);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Origem: ')).length, 66);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Parceiro: Alikunhá ')).length, 6);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Parceiro: ')).length, 10);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Regra: ')).length, 3);
+  assert.ok(poderes.every((p) => !String(p.img || '').includes('icons/svg/')));
+  assert.ok(pFolders.some((f) => f.name === 'Origens Regionais' && !f.folder));
+
+  const armas = (await readDocs('pub-atlas-art-armas')).filter(([k]) => k.startsWith('!items!'));
+  const equips = (await readDocs('pub-atlas-art-equipamentos')).filter(([k]) => k.startsWith('!items!'));
+  const cons = (await readDocs('pub-atlas-art-consumiveis')).filter(([k]) => k.startsWith('!items!'));
+  const tes = (await readDocs('pub-atlas-art-tesouros')).filter(([k]) => k.startsWith('!items!'));
+  assert.equal(armas.length, 1);
+  assert.equal(equips.length, 8);
+  assert.equal(tes.length, 1);
+  assert.ok([...armas, ...equips, ...cons, ...tes].every(([, d]) => !String(d.img || '').includes('icons/svg/')));
+
+  const tabDocs = (await readDocs('pub-atlas-art-tabelas')).filter(([k]) => k.startsWith('!tables!'));
+  const diarDocs = (await readDocs('pub-atlas-art-diarios')).filter(([k]) => k.startsWith('!journal!'));
+  const macDocs = (await readDocs('pub-atlas-art-macros')).filter(([k]) => k.startsWith('!macros!'));
+  assert.equal(tabDocs.length, 6);
+  assert.equal(diarDocs.length, 7);
+  assert.equal(macDocs.length, 5);
+  assert.equal(cons.length, 4);
+  const macCons = cons.map(([, d]) => d).find((d) => d.name === 'Macarrão de Caravana');
+  assert.equal(macCons.system.preco, 5);
+  assert.ok(cons.some(([, d]) => d.name === 'Assado Deheoni' && d.system.preco === 10));
+  assert.ok(cons.some(([, d]) => d.name === 'Buquê de Thantalla' && d.system.preco === 150));
+  assert.ok(cons.some(([, d]) => d.name === 'Treckod' && d.system.preco === 50));
+
+  const fxByParent = new Map();
+  for (const [k, d] of podDocs) {
+    if (!k.startsWith('!items.effects!')) continue;
+    const pid = k.slice('!items.effects!'.length).split('.')[0];
+    if (!fxByParent.has(pid)) fxByParent.set(pid, []);
+    fxByParent.get(pid).push(d);
+  }
+  const cativo = poderes.find((p) => p.name === 'Origem: Cativo das Fadas');
+  const cativoKeys = (fxByParent.get(cativo._id) || []).flatMap((e) => (e.changes || []).map((c) => `${c.key}=${c.value}`));
+  assert.ok(cativoKeys.includes('system.tracos.resistencias.magia.bonus=2'));
+  assert.ok(cativoKeys.includes('system.attributes.pv.bonus.total=@nivel'));
+});
+
+test('Gate D25 bloqueia Origens/Equipamentos sem ActiveEffect para PV/nível, RD ou RM e Defesa condicional sempre ativa', () => {
+  const { checkV3OriginEffects } = require('./validate-spec-conformance');
+  const i1 = detId('T:d25:cativo');
+  const i2 = detId('T:d25:legion');
+  const e2 = detId('T:d25:e2');
+  const badRes = checkV3OriginEffects('PUB-ATLAS-DE-ARTON', 'test-poderes', [
+    { key: `!items!${i1}`, doc: { _id: i1, name: 'Origem: Teste Fada', type: 'poder', system: { subtipo: 'origem', description: { value: '<p>Resistência a magia +2 e +1 PV por nível.</p>' } } } },
+    { key: `!items!${i2}`, doc: { _id: i2, name: 'Origem: Teste Escudo', type: 'poder', system: { subtipo: 'origem', description: { value: '<p>Empunhando escudo pesado, recebe +1 na Defesa.</p>' } } } },
+    { key: `!items.effects!${i2}.${e2}`, doc: { _id: e2, name: 'Defesa Condicional', disabled: false, changes: [{ key: 'system.attributes.defesa.bonus', value: '1' }] } }
+  ]);
+  assert.equal(badRes.bad, 3);
+
+  const okRes = checkV3OriginEffects('PUB-ATLAS-DE-ARTON', 'test-poderes-ok', [
+    { key: `!items!${i1}`, doc: { _id: i1, name: 'Origem: Teste Fada', type: 'poder', system: { subtipo: 'origem', description: { value: '<p>Resistência a magia +2 e +1 PV por nível.</p>' } } } },
+    { key: `!items.effects!${i1}.${e2}`, doc: { _id: e2, name: 'Fada', disabled: true, changes: [{ key: 'system.tracos.resistencias.magia.bonus', value: '2' }, { key: 'system.attributes.pv.bonus.total', value: '@nivel' }] } }
+  ]);
+  assert.equal(okRes.bad, 0);
+});

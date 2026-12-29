@@ -1597,6 +1597,40 @@ function checkV3ActorTokenHygiene(material, packName, docs) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Gate D25: Integridade de ActiveEffects em Origens e Itens (Regra 41)
+ * ------------------------------------------------------------------ */
+
+const {
+  D25_STRICT_MATERIALS,
+  checkOriginAndResistanceEffects
+} = require('./lib/d25-origin-rules');
+
+function checkV3OriginEffects(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  if (!D25_STRICT_MATERIALS.has(material)) return { checked, bad };
+  const fxByParent = new Map();
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items.effects!') || !doc) continue;
+    const parentId = key.slice('!items.effects!'.length).split('.')[0];
+    if (!fxByParent.has(parentId)) fxByParent.set(parentId, []);
+    fxByParent.get(parentId).push(doc);
+  }
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!items!') || !doc?.name) continue;
+    if (doc.type !== 'poder' && doc.type !== 'equipamento') continue;
+    ok();
+    checked++;
+    const effs = fxByParent.get(doc._id) || [];
+    for (const msg of checkOriginAndResistanceEffects(doc, effs)) {
+      bad++;
+      fail(material, `${packName} → ${doc.name}`, msg);
+    }
+  }
+  return { checked, bad };
+}
+
+/* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
 
@@ -1638,6 +1672,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3NpcSaveSanity(materialId, packName, docs);
     checkV3NoDuplicateActors(materialId, packName, docs);
     checkV3ActorTokenHygiene(materialId, packName, docs);
+    checkV3OriginEffects(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1856,6 +1891,7 @@ module.exports = {
   checkV3NpcSaveSanity,
   checkV3NoDuplicateActors,
   checkV3ActorTokenHygiene,
+  checkV3OriginEffects,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

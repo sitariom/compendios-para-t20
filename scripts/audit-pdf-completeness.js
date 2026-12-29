@@ -3,9 +3,11 @@
  * Auditor reutilizável de completude de PDF × packs v3 (read-only via `withReadOnlyPack()`).
  * Previne regressões em futuros processamentos de PDFs verificando:
  *   1. Sidebars de aprimoramento de magias existentes (`+X PM:`, `usando a magia`, `novos aprimoramentos`)
- *   2. Inventário de tabelas (`Tabela X-Y` / `Tabela A-Z`)
- *   3. Higiene de tokens 2MTT (não-2mtt, bad-aspect, arquivo ausente, incompatibilidade nome×token)
- *   4. Pastas genéricas `Atores` e textos residuais de deslocamento (`9m (6q)`) em `detalhes.movimento`
+ *   2. Quadros/regras/itens fora do apêndice (`Efeitos em Jogo`, `Em termos de jogo`, `Preço: T$`, `teste estendido`, `perigo complexo`)
+ *   3. Páginas com texto reduzido (`< 80` chars — mapas, capas ou falhas de OCR)
+ *   4. Inventário de tabelas (`Tabela X-Y` / `Tabela A-Z`)
+ *   5. Higiene de tokens 2MTT (não-2mtt, bad-aspect, arquivo ausente, incompatibilidade nome×token)
+ *   6. Pastas genéricas `Atores` e textos residuais de deslocamento (`9m (6q)`) em `detalhes.movimento`
  *
  * Uso:
  *   node scripts/audit-pdf-completeness.js --material PUB-AMEACAS-DE-ARTON [--strict]
@@ -30,6 +32,7 @@ function parseArgs(argv) {
 function resolveActorPackDir(materialId) {
   const slugMap = {
     'PUB-AMEACAS-DE-ARTON': 'packs/publicacoes/ameacas-de-arton/pub-ameacas-art-ameacas',
+    'PUB-ATLAS-DE-ARTON': 'packs/publicacoes/atlas-de-arton/pub-atlas-art-ameacas',
     'PUB-LIVRO-BASICO': 'packs/publicacoes/livro-basico/pub-livro-base-ameacas',
     'PUB-DEUSES-DE-ARTON': 'packs/publicacoes/deuses-de-arton/pub-deuses-art-ameacas',
     'PUB-HEROIS-DE-ARTON': 'packs/publicacoes/herois-de-arton/pub-herois-art-ameacas',
@@ -51,13 +54,25 @@ function resolveActorPackDir(materialId) {
 
 function scanPdfPages(pages) {
   const spellSidebars = [];
+  const gameEffectPages = [];
+  const lowTextPages = [];
   const tables = new Map();
   for (const p of pages) {
     const txt = String(p.texto || '');
     const pNum = p.pagina ?? '?';
+    if (txt.trim().length < 80) {
+      lowTextPages.push(pNum);
+    }
     if (/(?:usando a magia|novos aprimoramentos|adicione a ela os\s+seguintes aprimoramentos)/i.test(txt) || /\+\d+\s*PM\s*(?:\([^)]+\))?\s*:/.test(txt)) {
-      const pmCount = (txt.match(/\+\d+\s*PM\s*(?:\([^)]+\))?\s*:/g) || []).length;
+      const pmCount = (txt.match(/\+\d+\s*PM\s*(?:\([^)]+\))?\s*:/.g) || []).length;
       if (pmCount > 0) spellSidebars.push({ pdfPage: pNum, pmBlocks: pmCount });
+    }
+    const effectMatches = txt.match(/\b(?:Efeitos\s+em\s+Jogo|Em\s+termos\s+de\s+jogo|Pre[çc]o:\s*T\$|teste\s+estendido|perigo\s+complexo|Benef[íi]cio\.)\b/gi) || [];
+    if (effectMatches.length > 0) {
+      gameEffectPages.push({
+        pdfPage: pNum,
+        hits: [...new Set(effectMatches.map((m) => m.replace(/\s+/g, ' ').trim()))]
+      });
     }
     for (const m of txt.matchAll(/Tabela\s+(\d+-\d+|[A-D]-\d+)\b/gi)) {
       const id = m[1].toUpperCase();
@@ -66,6 +81,8 @@ function scanPdfPages(pages) {
   }
   return {
     spellSidebars,
+    gameEffectPages,
+    lowTextPages,
     tables: [...tables.entries()].sort((a, b) => a[0].localeCompare(b[0]))
   };
 }
@@ -89,6 +106,12 @@ async function auditMaterial(materialId, { strict = false } = {}) {
     console.log(`    • PDF p.${s.pdfPage} (${s.pmBlocks} blocos +X PM)`);
   }
   console.log(`  Tabelas referenciadas (Tabela X-Y / A-D): ${pdfReport.tables.length} (${pdfReport.tables.map(([id]) => id).join(', ')})`);
+  console.log(`  Páginas com texto reduzido (<80 chars, mapas/capas/OCR): ${pdfReport.lowTextPages.length}`);
+  const nonAppendixEffects = pdfReport.gameEffectPages.filter((e) => !e.hits.every((h) => /^benef[íi]cio\.$/i.test(h)));
+  console.log(`  Páginas com quadros/regras/itens ("Efeitos em Jogo", "Preço: T$", "teste estendido", "perigo complexo"): ${nonAppendixEffects.length}`);
+  for (const e of nonAppendixEffects.slice(0, 15)) {
+    console.log(`    • PDF p.${e.pdfPage} (${e.hits.join(', ')})`);
+  }
 
   const packDir = resolveActorPackDir(materialId);
   const issues = [];

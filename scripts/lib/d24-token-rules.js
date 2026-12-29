@@ -27,7 +27,7 @@ const D24_MISMATCH_RULES = [
   { nameRx: /\b(capivara|hiena)\b/i, nameExclude: null, tokBadRx: /(dragonborn|bouldergolem|humanbanditcaptain)/i, label: 'animal com token incompatível' }
 ];
 
-const D24_STRICT_MATERIALS = new Set(['PUB-AMEACAS-DE-ARTON', 'PUB-LIVRO-BASICO']);
+const D24_STRICT_MATERIALS = new Set(['PUB-AMEACAS-DE-ARTON', 'PUB-LIVRO-BASICO', 'PUB-ATLAS-DE-ARTON']);
 
 /**
  * Remove trechos redundantes de velocidade (`9m (6q), voo 18m (12q)`) de `detalhes.movimento`
