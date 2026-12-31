@@ -101,6 +101,8 @@ function buildItens() {
       qtd: 1,
       espacos: 1,
       preco: 0,
+      equipado: false,
+      equipado2: { slot: 0, type: 'body' },
       source: sourceLabel(147),
       tags: ['Bestiário de Arton', 'JdA', 'Item Mágico', 'Acessório Maior', 'Neruíte']
     }
@@ -120,8 +122,26 @@ function buildItens() {
     folderPath: ['Acessórios Mágicos']
   });
 
+  const armaQuebradica = buildWeaponItem({
+    name: 'Arma Quebradiça (Mercadoria Falsificada)',
+    img: safeIcon(ICONS.espadaCurta, ICONS.espada),
+    description: '<p><strong>Qualidade Falsa (Mercador Desonesto):</strong> Esta arma certeira custa metade do preço. Entretanto, com um acerto crítico, ela se estilhaça além de qualquer conserto.</p>',
+    dano: '1d6',
+    tipoDano: 'corte',
+    criticoMargem: 19,
+    criticoMultiplicador: 2,
+    proposito: 'corpo-a-corpo',
+    empunhadura: 'uma-mao',
+    proficiencia: 'marcial',
+    preco: 0,
+    espacos: 1
+  });
+  armaQuebradica.system.source = sourceLabel(129);
+  armaQuebradica.system.tags = ['Bestiário de Arton', 'JdA', 'Falsificação', 'Mercador Desonesto'];
+  armaQuebradica.effects = [];
+  out.push({ item: armaQuebradica, effects: [], folderPath: ['Mercadorias Falsificadas'] });
+
   const falsEquip = [
-    ['Arma Quebradiça (Mercadoria Falsificada)', 'arma', ICONS.espadaCurta, '<p><strong>Qualidade Falsa (Mercador Desonesto):</strong> Esta arma certeira custa metade do preço. Entretanto, com um acerto crítico, ela se estilhaça além de qualquer conserto.</p>'],
     ['Armadura de Papelão (Mercadoria Falsificada)', 'leve', ICONS.armaduraCouro, '<p><strong>Qualidade Falsa (Mercador Desonesto):</strong> Réplica perfeita de uma armadura delicada, feita com materiais de terceira qualidade. Vendida pela metade do preço, desmancha ao ser imersa em qualquer líquido ou sob chuva forte.</p>'],
     ['Ferramenta de Brinquedo (Mercadoria Falsificada)', 'ferramenta', ICONS.ferramenta, '<p><strong>Qualidade Falsa (Mercador Desonesto):</strong> Ferramentas aprimoradas originalmente produzidas para crianças e pintadas como o item real. Vendidas pela metade do preço, quebram além de conserto se o usuário falhar em um teste com elas por 5 ou mais (ou rolar 1 natural).</p>']
   ];
@@ -147,7 +167,7 @@ function buildItens() {
   // =========================================================================
   // CONSUMÍVEIS (pub-best-art-consumiveis)
   // =========================================================================
-  out.push(mkConsumivel({
+  const vOsseo = mkConsumivel({
     name: 'Veneno Ósseo',
     page: 61,
     img: ICONS.veneno,
@@ -157,9 +177,11 @@ function buildItens() {
     folder: 'Venenos',
     tags: ['Drigg', 'Veneno'],
     description: '<p>Pó de osso tratado fabricado apenas por driggs com habilidades inatas (não pode ser produzido por outros alquimistas). A poeira fina corrói as fossas nasais e provoca sangramento severo.</p><p><strong>Efeito em Jogo:</strong> Inalação, perde <strong>4d4 PV</strong> e fica <strong>sangrando</strong> (perde 2d4 PV por rodada).</p>'
-  }));
+  });
+  vOsseo.item.system.rolls = [{ name: 'Perda de PV (Inalação)', key: 'dano0', type: 'dano', parts: [['4d4', 'perda', '']], versatil: '', adaptavel: '' }];
+  out.push(vOsseo);
 
-  out.push(mkConsumivel({
+  const bOssea = mkConsumivel({
     name: 'Bomba Óssea',
     page: 'bau2',
     img: ICONS.bomba,
@@ -169,7 +191,12 @@ function buildItens() {
     folder: 'Venenos',
     tags: ['Drigg', 'Veneno', 'Baú Secreto'],
     description: '<p>Frasco contendo mistura de veneno e farelo de osso fabricado apenas por driggs com o poder <em>Artesão de Ossos</em>.</p><p><strong>Efeito em Jogo:</strong> Ação padrão, arremessar em ponto em alcance curto. Criaturas a até 3m perdem <strong>4d4 PV por veneno</strong> e ficam <strong>sangrando</strong> (Fortitude CD Des reduz à metade e evita a condição).</p>'
-  }));
+  });
+  bOssea.item.system.ativacao = { execucao: 'action', custo: 0, qtd: '', condicao: '', especial: '' };
+  bOssea.item.system.alcance = 'short';
+  bOssea.item.system.resistencia = { txt: 'Fortitude CD Des reduz à metade e evita sangramento', pericia: 'fort', atributo: 'des', bonus: 0 };
+  bOssea.item.system.rolls = [{ name: 'Dano de Veneno (3m)', key: 'dano0', type: 'dano', parts: [['4d4', 'perda', '']], versatil: '', adaptavel: '' }];
+  out.push(bOssea);
 
   out.push(mkConsumivel({
     name: 'Mel de Abelha-Grifo',

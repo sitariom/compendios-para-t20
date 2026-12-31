@@ -1199,7 +1199,7 @@ test('Gate D25 bloqueia chaves inexistentes em tracos.resistencias (crash res.bo
   assert.equal(okRes.bad, 0);
 });
 
-test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/perigo, 7 raças, 103 poderes, 2 magias, 2 armas, 4 equip, 7 cons, 23 tes, 10 tab, 7 diários, 7 macros, Errata p. 190)', async () => {
+test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/perigo, 7 raças, 103 poderes, 2 magias, 3 armas, 3 equip, 7 cons, 23 tes, 10 tab, 7 diários, 7 macros, Errata p. 190)', async () => {
   const pathMod = require('path');
   const { withReadOnlyPack } = require('./pack-discovery');
   const base = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'bestiario-de-arton');
@@ -1235,6 +1235,18 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/per
   const loboF = npcs.find((a) => a.name === 'Lobisomem Fidalgo');
   assert.ok(loboB && actorDocs.filter(([k, d]) => k.startsWith(`!actors.items!${loboB._id}.`) && d.type === 'arma').length >= 3);
   assert.ok(loboF && actorDocs.filter(([k, d]) => k.startsWith(`!actors.items!${loboF._id}.`) && d.type === 'arma').length >= 3);
+  // Perícias canônicas (Regra 4: outros = target - meionivel - atr - treino)
+  assert.equal(loboB.system.pericias.fort.value, 17);
+  assert.equal(loboB.system.pericias.fort.outros, 8);
+  assert.equal(loboB.system.pericias.refl.value, 11);
+  assert.equal(loboB.system.pericias.refl.outros, 6);
+  // Poderes atômicos (zero blob), magias embutidas e resistências estruturadas
+  const blobCount = actorDocs.filter(([k, d]) => k.startsWith('!actors.items!') && d.type === 'poder' && /^Habilidades\s+de\s+/i.test(d.name)).length;
+  assert.equal(blobCount, 0, 'ZERO poderes blob "Habilidades de <Nome>"');
+  assert.ok(actorDocs.filter(([k, d]) => k.startsWith('!actors.items!') && d.type === 'magia').length >= 10, 'Conjuradores devem possuir magias embutidas');
+  assert.ok(npcs.filter((a) => Object.values(a.system?.tracos?.resistencias || {}).some((r) => Number(r?.base || 0) > 0 || r?.imunidade || r?.vulnerabilidade)).length >= 80);
+  assert.ok(!embeddedWeapons.some((w) => w.system?.proposito === 'ataque-a-distancia'));
+  assert.ok(!npcs.some((a) => /surge no horizonte \(ND\s/i.test(a.system?.detalhes?.biography?.value || '')));
   // Errata p. 190 spot-checks
   assert.equal(npcs.find((a) => a.name === 'Grifilho').system.detalhes.tipo, 'ani');
   assert.equal(npcs.find((a) => a.name === 'Nogg').system.detalhes.tipo, 'con');
@@ -1266,12 +1278,13 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/per
   assert.equal(poderes.filter((p) => p.name.includes('(Lobisomem)')).length, 7);
 
   const armas = (await readDocs('pub-best-art-armas')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
-  assert.equal(armas.length, 2);
+  assert.equal(armas.length, 3);
   assert.ok(armas.some((w) => w.name === 'Machado de Lenha'));
   assert.ok(armas.some((w) => w.name === 'Gládio'));
+  assert.ok(armas.some((w) => w.name.startsWith('Arma Quebradiça')));
 
   const equip = (await readDocs('pub-best-art-equipamentos')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
-  assert.equal(equip.length, 4);
+  assert.equal(equip.length, 3);
   assert.ok(equip.some((e) => e.name === 'Amuleto de Neruíte'));
 
   assert.equal((await readDocs('pub-best-art-consumiveis')).filter(([k]) => k.startsWith('!items!')).length, 7);
@@ -1307,4 +1320,23 @@ test('Gate D26 bloqueia conjunções em nomes de arma, palavras duplicadas, íco
   assert.equal(scan.multiFormPages.length, 1);
   assert.equal(scan.specialSubsystems.length, 1);
   assert.ok(scan.tables.some(([id]) => id === '1'));
+});
+
+test('Gate D27 bloqueia poder blob, proposito inválido, voz genérica, resistência não estruturada e custo>0 passivo', () => {
+  const { checkPackD27Fidelity } = require('./lib/d27-actor-fidelity-rules');
+  const bad = [
+    { key: '!actors.items!a1.p1', doc: { type: 'poder', name: 'Habilidades de Teste' } },
+    { key: '!actors.items!a1.w1', doc: { type: 'arma', name: 'Arco Teste', system: { proposito: 'ataque-a-distancia' } } },
+    { key: '!actors!a1', doc: { type: 'npc', name: 'NPC Teste', system: { detalhes: { resistencias: 'redução de fogo 10', biography: { value: '<p>surge no horizonte (ND 5) Registro de campo referente a NPC Teste</p>' } }, tracos: { resistencias: {} } } } },
+    { key: '!items!p2', doc: { type: 'poder', name: 'Poder Teste', system: { ativacao: { custo: 2, execucao: 'passive' } } } },
+    { key: '!items!e1', doc: { type: 'equipamento', name: 'Arma Falsa', system: { tipo: 'arma' } } }
+  ];
+  const errs = checkPackD27Fidelity(bad, { strict: true });
+  assert.ok(errs.some((e) => e.message.includes('blob')));
+  assert.ok(errs.some((e) => e.message.includes('proposito')));
+  assert.ok(errs.some((e) => e.message.includes('genérica')));
+  assert.ok(errs.some((e) => e.message.includes('genérico')));
+  assert.ok(errs.some((e) => e.message.includes('não está estruturado')));
+  assert.ok(errs.some((e) => e.message.includes('execucao="passive"')));
+  assert.ok(errs.some((e) => e.message.includes('system.tipo="arma"')));
 });

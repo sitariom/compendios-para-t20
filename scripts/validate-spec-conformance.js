@@ -1654,6 +1654,28 @@ function checkV3D26Hygiene(material, packName, docs) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Gate D27: Fidelidade de Atores, Poderes Atômicos, Vozes & Itens (Regra 44)
+ * ------------------------------------------------------------------ */
+
+const {
+  D27_STRICT_MATERIALS,
+  checkPackD27Fidelity
+} = require('./lib/d27-actor-fidelity-rules');
+
+function checkV3D27Fidelity(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const strict = D27_STRICT_MATERIALS.has(material);
+  ok();
+  checked++;
+  for (const err of checkPackD27Fidelity(docs, { strict })) {
+    bad++;
+    fail(material, `${packName} → ${err.where}`, err.message);
+  }
+  return { checked, bad };
+}
+
+/* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
 
@@ -1697,6 +1719,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3ActorTokenHygiene(materialId, packName, docs);
     checkV3OriginEffects(materialId, packName, docs);
     checkV3D26Hygiene(materialId, packName, docs);
+    checkV3D27Fidelity(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1917,6 +1940,7 @@ module.exports = {
   checkV3ActorTokenHygiene,
   checkV3OriginEffects,
   checkV3D26Hygiene,
+  checkV3D27Fidelity,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

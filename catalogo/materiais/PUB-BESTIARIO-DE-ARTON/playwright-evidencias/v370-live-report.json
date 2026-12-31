@@ -1,0 +1,133 @@
+{
+  "versionExpected": "3.7.0",
+  "startedAt": "2026-12-31T01:19:47.516Z",
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "The Actor nfnwZNZKsoUumAuV does not exist in actors "
+  ],
+  "pageErrors": [
+    "The Actor nfnwZNZKsoUumAuV does not exist in actors"
+  ],
+  "checks": {
+    "module": {
+      "foundry": "13.351",
+      "system": "tormenta20",
+      "systemVersion": "1.5.015",
+      "moduleActive": true,
+      "moduleVersion": "3.7.0",
+      "totalModulePacks": 139,
+      "bestPackNames": [
+        "pub-best-art-ameacas",
+        "pub-best-art-armas",
+        "pub-best-art-consumiveis",
+        "pub-best-art-diarios",
+        "pub-best-art-equipamentos",
+        "pub-best-art-macros",
+        "pub-best-art-magias",
+        "pub-best-art-poderes",
+        "pub-best-art-racas",
+        "pub-best-art-tabelas",
+        "pub-best-art-tesouros"
+      ]
+    },
+    "counts": {
+      "counts": {
+        "pub-best-art-ameacas": 183,
+        "pub-best-art-racas": 7,
+        "pub-best-art-poderes": 103,
+        "pub-best-art-magias": 2,
+        "pub-best-art-armas": 2,
+        "pub-best-art-equipamentos": 4,
+        "pub-best-art-consumiveis": 7,
+        "pub-best-art-tesouros": 23,
+        "pub-best-art-tabelas": 10,
+        "pub-best-art-diarios": 7,
+        "pub-best-art-macros": 7
+      },
+      "bestFolders": [
+        {
+          "name": "Tormenta 20 — Bestiário de Arton (JdA)",
+          "depth": 2,
+          "parent": "Tormenta 20 — Livros & Aventuras"
+        }
+      ]
+    },
+    "actors": {
+      "totalActors": 183,
+      "brokenTokens": 0,
+      "boss": {
+        "pv": 1520,
+        "pm": 171,
+        "nd": "18"
+      },
+      "rodro": {
+        "tesouro": "Âmbar dourado (CD 32 para extrair, vale 1 PM para fabricar um item mágico que forneça bônus em Constituição ou cure pontos de vida).",
+        "mordida": "<p>Ataque corpo a corpo de Rodrocentar: <strong>+47</strong> (6d20+90 mais 8d8 impacto).</p>"
+      },
+      "saedius": {
+        "hasDup": false,
+        "weapons": [
+          "Gládio",
+          "Chifres"
+        ]
+      },
+      "loboBWeapons": [
+        "Machado de batalha",
+        "Garra",
+        "Mordida"
+      ],
+      "loboFWeapons": [
+        "Espada bastarda",
+        "Garra",
+        "Mordida"
+      ],
+      "brigaType": "hazard",
+      "errata": {
+        "grifilho": "ani",
+        "nogg": "con",
+        "salamandra": "esp",
+        "khelk": "khelk’kar"
+      }
+    },
+    "effects": {
+      "errMsg": null,
+      "res": {
+        "itemsAdded": 7,
+        "walk": 9,
+        "psiquicoRD": "",
+        "frioRD": "",
+        "fogoRD": "",
+        "percOutros": 0,
+        "intuOutros": 0,
+        "desTotal": 0,
+        "sabTotal": 0,
+        "intTotal": 0,
+        "racesCheck": {
+          "manotauroSab": -1,
+          "vampiroDyn": "+1 em dois atributos à sua escolha (exceto Constituição)."
+        }
+      }
+    },
+    "tables": {
+      "total": 10,
+      "ok": 10,
+      "failed": []
+    },
+    "journals": {
+      "journals": 7,
+      "totalLinks": 360,
+      "brokenCount": 0,
+      "brokenSample": []
+    },
+    "macrosAndRoll": {
+      "macroCount": 7,
+      "executed": [
+        "Gerador de Quimera Zumbi (3 Cabeças)",
+        "Sortear Parceiro ou Familiar (Tabela A-2)"
+      ],
+      "newChatCount": 3,
+      "rollTotal": 49
+    }
+  },
+  "finishedAt": "2026-12-31T01:20:45.066Z"
+}

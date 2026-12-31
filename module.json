@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.7.0",
+  "version": "3.8.0",
   "authors": [
     {
       "name": "sitariom",
@@ -1558,16 +1558,16 @@
           "sorting": "m",
           "packs": [
             "pub-best-art-ameacas",
-            "pub-best-art-racas",
-            "pub-best-art-poderes",
-            "pub-best-art-magias",
+            "pub-best-art-armas",
+            "pub-best-art-equipamentos",
             "pub-best-art-consumiveis",
             "pub-best-art-tesouros",
+            "pub-best-art-magias",
+            "pub-best-art-poderes",
+            "pub-best-art-racas",
             "pub-best-art-diarios",
             "pub-best-art-tabelas",
-            "pub-best-art-macros",
-            "pub-best-art-armas",
-            "pub-best-art-equipamentos"
+            "pub-best-art-macros"
           ]
         }
       ]

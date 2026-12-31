@@ -339,6 +339,26 @@ context: |
       `(Material Especial)` / `(Veneno)` / `(Catalisador)` / `(Acessório)`,
       `Corpo a Corpo Conforme`, `Errata:`, `Baú Secreto`, `Personagens <Tipo>`
       e `Tabela N:` (dígito único).
+  44. Gate D27 (`scripts/lib/d27-actor-fidelity-rules.js`) & Unificação de
+      `packFolders` ao Vivo (`scripts/unify-foundry-folders.js`):
+      garante fidelidade profunda de atores, itens e organização no Foundry:
+      (a) ZERO poderes blob `"Habilidades de <Nome>"` (exige habilidades
+      atômicas individuais com `execucao`, `custo`, `cd`, `resistencia` e
+      `rolls[]`);
+      (b) ZERO armas com `proposito: "ataque-a-distancia"` (use apenas
+      `corpo-a-corpo`, `disparo` ou `arremesso`);
+      (c) ZERO `equipamento` com `system.tipo: "arma"` (deve ser `Item:arma`);
+      (d) ZERO citações/reportes genéricos de template na biografia (exige
+      dupla voz única + lore completa extraída do PDF sem dump de statblock);
+      (e) resistências/imunidades/vulnerabilidades estruturadas em
+      `system.tracos.resistencias` (13 chaves) e `system.tracos.ic`, e perícias
+      exatas via `outros = target - meionivel - atr - treino`;
+      (f) poderes com `ativacao.custo > 0` DEVEM definir `execucao` ativa
+      (`action`/`move`/`free`/`full`/`reaction`), nunca `"passive"`.
+      Sempre que novos packs forem adicionados ou renomeados em `module.json`,
+      executar `node scripts/unify-foundry-folders.js --apply` no mundo Foundry
+      existente para sincronizar `core.compendiumConfiguration` e remover
+      pastas vazias/órfãs.
 
 rules:
   proposal:

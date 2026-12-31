@@ -546,3 +546,15 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **WHEN** `checkPackD26Hygiene(docs, { strict: true })` runs
 - **THEN** all 4 defect classes are reported as errors
 - **AND** `scanPdfPages()` v3 detects `CD X para extrair`, item spec pages, parenthetical definitions, multiform statblocks, special subsystems, and single-digit `Tabela 1:` headers
+
+### Requirement: Declarative v3 Quality Gate D27 (Deep Actor Fidelity, Atomic Powers, Embedded Spells & Live Folder Sync)
+`scripts/validate-spec-conformance.js` SHALL enforce Gate D27 via `scripts/lib/d27-actor-fidelity-rules.js`:
+- Weapon items (`!actors.items!` and `!items!` of type `arma`) MUST use canonical `proposito` (`corpo-a-corpo`, `disparo`, `arremesso`), never `"ataque-a-distancia"`.
+- Equipment items (`type: "equipamento"`) MUST NOT use `system.tipo: "arma"` (weapons belong in `Item:arma`).
+- In `D27_STRICT_MATERIALS` (`PUB-BESTIARIO-DE-ARTON`), embedded blob powers named `"Habilidades de <Nome>"`, boilerplate template quotes/Grunk notes, unstructured resistance text, and standalone powers with `custo > 0` and `execucao: "passive"` are strictly rejected.
+- `scripts/unify-foundry-folders.js` synchronizes live Foundry `core.compendiumConfiguration` with `module.json` `packFolders` and removes empty orphan Compendium folders after upgrades.
+
+#### Scenario: Gate D27 catches blob powers, invalid ranged purpose, boilerplate voices, unstructured resistances, and passive PM costs
+- **GIVEN** synthetic documents containing each of the 6 defect classes
+- **WHEN** `checkPackD27Fidelity(docs, { strict: true })` runs
+- **THEN** every defect is reported explicitly and exits non-zero until remediated

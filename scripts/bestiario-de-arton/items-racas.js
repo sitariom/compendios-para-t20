@@ -223,6 +223,7 @@ function buildRacas() {
       img: ICONS.racaTrog,
       tags: ['Raça', 'Salamandra'],
       folderPath: ['Racial', 'Salamandra'],
+      execucao: 'free',
       custo: 2,
       description: 'Você recebe +2 em Ofício (ferreiro) e pode gastar 2 PM para causar +1d6 pontos de dano de fogo com seus ataques até o fim da cena.'
     }),
@@ -294,19 +295,19 @@ function buildRacas() {
   ];
 
   const bencaos = [
-    ['Cura Acelerada', 'No início de cada um dos seus turnos, você pode gastar 1 PM para recuperar 5 PV (10 PV por PM a partir do 11º nível).', 1],
-    ['Dominação Vampírica', 'Ação completa e 3 PM: um humanoide em alcance curto fica confuso, enfeitiçado ou fascinado até o fim da cena ou perde memórias da última hora (Vontade CD Car evita). Pré-requisito: Presença Majestosa.', 3],
-    ['Drenar Sangue', 'Ação padrão: drena sangue de criatura viva agarrada, causando 2d6 de perfuração por patamar e recuperando a mesma quantidade de PV. Não conta como alimentação.', 0],
-    ['Forma de Lobo', 'Ação padrão e 3 PM: transforma-se em lobo (como Forma Selvagem Feroz, tamanho Médio, +3m deslocamento e mordida 1d6).', 3],
-    ['Forma de Morcego', 'Ação padrão e 3 PM: transforma-se em morcego Minúsculo (deslocamento 3m, voo 12m, sem arma natural). Termina ao atacar, lançar magia ou sofrer dano.', 3],
-    ['Garras', 'Suas mãos são duas armas naturais de garras (1d6, crítico x2, corte). 1×/rodada, ao agredir com outra arma, gaste 1 PM para atacar com uma garra livre.', 1],
-    ['Manto das Sombras', 'Você pode lançar Invisibilidade (apenas em você; –1 PM se aprender novamente). Pré-requisito: 5º nível.', 0],
-    ['Passo Vampírico', 'Você recebe +3m em seu deslocamento e deslocamento de escalada igual ao padrão.', 0],
-    ['Predador Sorrateiro', 'Você recebe +5 em Furtividade e não sofre penalidade de armadura nesta perícia.', 0],
-    ['Presença Majestosa', 'Você recebe a habilidade Presença Aristocrática (ou –1 PM e +2 CD se já possuir).', 0],
-    ['Resiliência Sombria', 'Você recebe redução de dano 5/luz. Pré-requisito: Presença Majestosa, 5º nível.', 0]
+    ['Cura Acelerada', 'No início de cada um dos seus turnos, você pode gastar 1 PM para recuperar 5 PV (10 PV por PM a partir do 11º nível).', 1, 'free'],
+    ['Dominação Vampírica', 'Ação completa e 3 PM: um humanoide em alcance curto fica confuso, enfeitiçado ou fascinado até o fim da cena ou perde memórias da última hora (Vontade CD Car evita). Pré-requisito: Presença Majestosa.', 3, 'full'],
+    ['Drenar Sangue', 'Ação padrão: drena sangue de criatura viva agarrada, causando 2d6 de perfuração por patamar e recuperando a mesma quantidade de PV. Não conta como alimentação.', 0, 'action'],
+    ['Forma de Lobo', 'Ação padrão e 3 PM: transforma-se em lobo (como Forma Selvagem Feroz, tamanho Médio, +3m deslocamento e mordida 1d6).', 3, 'action'],
+    ['Forma de Morcego', 'Ação padrão e 3 PM: transforma-se em morcego Minúsculo (deslocamento 3m, voo 12m, sem arma natural). Termina ao atacar, lançar magia ou sofrer dano.', 3, 'action'],
+    ['Garras', 'Suas mãos são duas armas naturais de garras (1d6, crítico x2, corte). 1×/rodada, ao agredir com outra arma, gaste 1 PM para atacar com uma garra livre.', 1, 'free'],
+    ['Manto das Sombras', 'Você pode lançar Invisibilidade (apenas em você; –1 PM se aprender novamente). Pré-requisito: 5º nível.', 0, 'passive'],
+    ['Passo Vampírico', 'Você recebe +3m em seu deslocamento e deslocamento de escalada igual ao padrão.', 0, 'passive'],
+    ['Predador Sorrateiro', 'Você recebe +5 em Furtividade e não sofre penalidade de armadura nesta perícia.', 0, 'passive'],
+    ['Presença Majestosa', 'Você recebe a habilidade Presença Aristocrática (ou –1 PM e +2 CD se já possuir).', 0, 'passive'],
+    ['Resiliência Sombria', 'Você recebe redução de dano 5/luz. Pré-requisito: Presença Majestosa, 5º nível.', 0, 'passive']
   ];
-  for (const [bName, bDesc, bCusto] of bencaos) {
+  for (const [bName, bDesc, bCusto, bExec] of bencaos) {
     const effects = [];
     if (bName === 'Predador Sorrateiro') {
       effects.push({ name: 'Predador Sorrateiro (+5 Furtividade)', disabled: false, changes: [{ key: 'system.pericias.furt.outros', mode: 2, value: '5', priority: 20 }] });
@@ -318,6 +319,7 @@ function buildRacas() {
       subtipo: 'racial',
       page: 162,
       img: ICONS.trevas,
+      execucao: bExec,
       custo: bCusto,
       tags: ['Raça', 'Vampiro', 'Bênção Vampírica'],
       folderPath: ['Racial', 'Vampiro'],
@@ -416,22 +418,23 @@ function buildRacas() {
 
   // --- 9 NOVOS PODERES DE RAÇA (Alma da Fornalha p. 151 + 8 Baú Secreto p. 3) ---
   const novosPoderesRaca = [
-    ['Alma da Fornalha', 'Salamandra', 151, 'Sua redução de fogo se torna imunidade a fogo e, ao usar Calor Natural, pode pagar +2 PM para aumentar o dano de fogo para +2d6. Pré-requisito: 7º nível.', 2],
-    ['Artesão de Ossos', 'Drigg', null, 'Você sabe empregar as técnicas de artesanato de ossos dos driggs em qualquer item que consiga fabricar (habilita Bomba Óssea e Osso Entalhado).', 0],
-    ['Braços Mutantes', 'Khelk’kar', null, 'Você desenvolveu dois braços extras com mãos funcionais que empunham itens normalmente (não fornecem ações ou ataques extras).', 0],
-    ['Cauda Preênsil', 'Nagah, Salamandra', null, 'Sua cauda funciona como um braço adicional para empunhar um objeto (sem ações extras). Se empunhar arma leve, pode substituir o ataque de cauda por ela.', 0],
-    ['Chifrada Revidante', 'Várias', null, '1×/rodada, ao sofrer dano corpo a corpo em fúria, gaste 1 PM para um ataque de chifres contra o atacante. Pré-requisitos: Fúria ou Fúria Divina, chifres naturais raciais.', 1],
-    ['Galope Atropelador', 'Várias', null, '2 PM e ação completa: percorra até o dobro do deslocamento atravessando inimigos menores. Causa dano igual aos cascos e deixa caído (Reflexos CD For reduz à metade e evita). Pré-requisito: cascos naturais raciais.', 2],
-    ['Magia Sedutora', 'Lâmia, Nagah', null, 'Criaturas que possam se sentir fisicamente atraídas por você sofrem –2 em testes de resistência contra suas magias. Pré-requisito: Car 1.', 0],
-    ['Marca de Beluhga', 'Elfo-do-Gelo', null, '1 PM: cria camada de gelo em um item até o fim da cena, concedendo os benefícios de gelo eterno (cumulativo com outros materiais especiais).', 1],
-    ['Pressionar', 'Khelk’kar', null, 'Se agarrar criatura com suas pinças, no início de cada turno causa automaticamente o dano das pinças, com dados explosivos no resultado máximo (limite = valor máximo do dado).', 0]
+    ['Alma da Fornalha', 'Salamandra', 151, 'Sua redução de fogo se torna imunidade a fogo e, ao usar Calor Natural, pode pagar +2 PM para aumentar o dano de fogo para +2d6. Pré-requisito: 7º nível.', 2, 'free'],
+    ['Artesão de Ossos', 'Drigg', null, 'Você sabe empregar as técnicas de artesanato de ossos dos driggs em qualquer item que consiga fabricar (habilita Bomba Óssea e Osso Entalhado).', 0, 'passive'],
+    ['Braços Mutantes', 'Khelk’kar', null, 'Você desenvolveu dois braços extras com mãos funcionais que empunham itens normalmente (não fornecem ações ou ataques extras).', 0, 'passive'],
+    ['Cauda Preênsil', 'Nagah, Salamandra', null, 'Sua cauda funciona como um braço adicional para empunhar um objeto (sem ações extras). Se empunhar arma leve, pode substituir o ataque de cauda por ela.', 0, 'passive'],
+    ['Chifrada Revidante', 'Várias', null, '1×/rodada, ao sofrer dano corpo a corpo em fúria, gaste 1 PM para um ataque de chifres contra o atacante. Pré-requisitos: Fúria ou Fúria Divina, chifres naturais raciais.', 1, 'reaction'],
+    ['Galope Atropelador', 'Várias', null, '2 PM e ação completa: percorra até o dobro do deslocamento atravessando inimigos menores. Causa dano igual aos cascos e deixa caído (Reflexos CD For reduz à metade e evita). Pré-requisito: cascos naturais raciais.', 2, 'full'],
+    ['Magia Sedutora', 'Lâmia, Nagah', null, 'Criaturas que possam se sentir fisicamente atraídas por você sofrem –2 em testes de resistência contra suas magias. Pré-requisito: Car 1.', 0, 'passive'],
+    ['Marca de Beluhga', 'Elfo-do-Gelo', null, '1 PM: cria camada de gelo em um item até o fim da cena, concedendo os benefícios de gelo eterno (cumulativo com outros materiais especiais).', 1, 'action'],
+    ['Pressionar', 'Khelk’kar', null, 'Se agarrar criatura com suas pinças, no início de cada turno causa automaticamente o dano das pinças, com dados explosivos no resultado máximo (limite = valor máximo do dado).', 0, 'passive']
   ];
-  for (const [nm, raca, pg, desc, custo] of novosPoderesRaca) {
+  for (const [nm, raca, pg, desc, custo, exec] of novosPoderesRaca) {
     addP({
       name: `${nm} (Poder de Raça)`,
       subtipo: 'racial',
       page: pg,
       img: ICONS.combate,
+      execucao: exec,
       custo,
       tags: ['Poder de Raça', raca, ...(pg ? [] : ['Baú Secreto'])],
       folderPath: ['Poderes de Raça'],
