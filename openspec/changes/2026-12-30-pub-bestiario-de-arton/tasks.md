@@ -1,0 +1,21 @@
+# Tasks: PUB-BESTIARIO-DE-ARTON
+
+- [x] Extrair `Tormenta_20_JdA_Bestiario_de_Arton.pdf` para `catalogo/materiais/PUB-BESTIARIO-DE-ARTON/extracao.json.gz` (194 páginas)
+- [x] Auditar sumário, Apêndices A/B, quadros ocultos, *Baú Secreto* e *Errata* p. 190
+- [x] Implementar builders modulares iniciais em `scripts/bestiario-de-arton/` (9 packs)
+- [x] Re-auditar integralmente as 194 páginas do PDF e corrigir todas as lacunas encontradas:
+  - [x] *Rodrocentar* (`6d20+90 mais 8d8 impacto` + *Âmbar dourado*) e limpeza de 115 nomes de armas embutidas com prefixo `E `/`Ou `
+  - [x] Novos packs `pub-best-art-armas` (*Machado de Lenha*, *Gládio*) e `pub-best-art-equipamentos` (*Amuleto de Neruíte*, 3 *Mercadorias Falsificadas*)
+  - [x] Consumíveis (+5 → 7) e Tesouros/Materiais/Reagentes (+21 → 23)
+  - [x] *Licantropia / Lobisomem* (*Controlar Licantropia* + 7 habilidades/formas → 103 poderes)
+  - [x] RollTables (+4 → 10), Diários (+1 → 7, 100% `@UUID`) e Macros (+2 → 7, Foundry v13-safe)
+- [x] Executar `node scripts/bestiario-de-arton/build.js --apply` (11 packs gravados, `module.json` `128 → 139` packs)
+- [x] Atualizar `scripts/test-v3-gates.js`, `openspec/config.yaml` (Regra 42) e `openspec/specs/publicacoes-t20-valido/spec.md`
+- [x] Executar `audit:pdf --strict`, `npm run ci:v3` e `openspec validate --specs`
+- [x] 2ª re-auditoria exaustiva PDF × 183 atores:
+  - [x] Corrigir duplicação `gládio gládio certeiro` em *Saedius Caecilianus*
+  - [x] Adicionar ataques multiforma explícitos de *Lobisomem Bárbaro* e *Lobisomem Fidalgo* (`verified-fixes.json`)
+  - [x] Criar Gate D26 (`scripts/lib/d26-hygiene-rules.js`) e evoluir `scripts/audit-pdf-completeness.js` para v3
+  - [x] Atualizar OpenSpec (`config.yaml` Regra 43, `audit-validation-remediation-loop/spec.md`, `publicacoes-t20-valido/spec.md`) e `scripts/test-v3-gates.js`
+- [x] Reconstruir `PUB-BESTIARIO-DE-ARTON` e validar `ci:v3`, `audit:pdf --strict` e `openspec validate --specs` (incl. limpeza de 37 duplicações de legenda sombra do PDF via `sanitizeText()` + Gate D26)
+- [x] Persistir aprendizados na memória (Engram) e apresentar resumo + opções de release/Playwright ao usuário

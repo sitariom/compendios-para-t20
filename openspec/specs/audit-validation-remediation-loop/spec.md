@@ -532,3 +532,17 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **GIVEN** a synthetic `PUB-ATLAS-DE-ARTON` origin stating `Resistência a magia +2 e +1 PV por nível` with no `ActiveEffects`, and a conditional-Defense origin with `disabled: false`
 - **WHEN** `checkV3OriginEffects()` runs
 - **THEN** it reports all 3 Gate D25 errors and passes with 0 errors once the canonical effects are attached and conditional Defense stays `disabled: true`
+
+### Requirement: Declarative v3 Quality Gate D26 (Weapon Hygiene, Duplicate-Word Patches, Verified Icons & Multiform NPCs)
+`scripts/validate-spec-conformance.js` SHALL enforce Gate D26 via the single shared rules module `scripts/lib/d26-hygiene-rules.js`:
+- Weapon names (`!actors.items!` and `!items!` of type `arma`) MUST NOT start with leading conjunctions/punctuation (`"E "`, `"Ou "`, `"Mais "`, `","`, `"."`), contain double spaces, or have length `< 2`.
+- In `D26_STRICT_MATERIALS` (`PUB-BESTIARIO-DE-ARTON`), NPC biographies MUST NOT contain duplicated consecutive nouns caused by blind errata regexes (e.g., `"gládio gládio"`).
+- In `D26_STRICT_MATERIALS`, `Item`, `RollTable`, and `Macro` documents MUST reference only verified `systems/tormenta20/icons/*` `.webp` assets (no `icons/svg/*`, no broken paths).
+- In `D26_STRICT_MATERIALS`, multiform NPCs (`Mudança de Forma` + `Forma Híbrida`) MUST possess embedded `arma` items rather than silently importing 0 attacks.
+- `scripts/audit-pdf-completeness.js` (`v3`) MUST additionally scan PDFs for `CD X para extrair` reagents, item definitions combining type + `T$`/`espaço`, parenthetical definitions (`(Poder de ...)`, `(Material Especial)`, `(Veneno)`, `(Catalisador)`, `(Acessório)`), `Corpo a Corpo Conforme`, `Errata:`, `Baú Secreto`, `Personagens <Tipo>`, and single-digit `Tabela N:` headers.
+
+#### Scenario: Gate D26 blocks malformed weapons, duplicate words, broken table icons, and weaponless multiform NPCs
+- **GIVEN** synthetic docs with weapon `"E chifres"`, biography `"gládio gládio certeiro"`, a `RollTable` pointing at `concedidos-morte.webp`, and a `Lobisomem` with `Forma Híbrida` and 0 weapons
+- **WHEN** `checkPackD26Hygiene(docs, { strict: true })` runs
+- **THEN** all 4 defect classes are reported as errors
+- **AND** `scanPdfPages()` v3 detects `CD X para extrair`, item spec pages, parenthetical definitions, multiform statblocks, special subsystems, and single-digit `Tabela 1:` headers

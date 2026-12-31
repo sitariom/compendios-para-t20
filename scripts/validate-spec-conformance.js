@@ -633,7 +633,8 @@ function findStatblock(extraction, actorName) {
 }
 
 function parseStatblock(blockText) {
-  const t = blockText;
+  const inicPos = blockText.indexOf('iniciativa ');
+  const t = inicPos > 0 ? blockText.slice(inicPos) : blockText;
   const grab = (re) => {
     const m = t.match(re);
     return m ? m[1] : null;
@@ -1631,6 +1632,28 @@ function checkV3OriginEffects(material, packName, docs) {
 }
 
 /* ------------------------------------------------------------------ *
+ * Gate D26: Higiene de Armas, Duplicação Léxica, Ícones & Multiforma (Regra 43)
+ * ------------------------------------------------------------------ */
+
+const {
+  D26_STRICT_MATERIALS,
+  checkPackD26Hygiene
+} = require('./lib/d26-hygiene-rules');
+
+function checkV3D26Hygiene(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  const strict = D26_STRICT_MATERIALS.has(material);
+  ok();
+  checked++;
+  for (const err of checkPackD26Hygiene(docs, { strict })) {
+    bad++;
+    fail(material, `${packName} → ${err.where}`, err.message);
+  }
+  return { checked, bad };
+}
+
+/* ------------------------------------------------------------------ *
  * Execução
  * ------------------------------------------------------------------ */
 
@@ -1673,6 +1696,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3NoDuplicateActors(materialId, packName, docs);
     checkV3ActorTokenHygiene(materialId, packName, docs);
     checkV3OriginEffects(materialId, packName, docs);
+    checkV3D26Hygiene(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1892,6 +1916,7 @@ module.exports = {
   checkV3NoDuplicateActors,
   checkV3ActorTokenHygiene,
   checkV3OriginEffects,
+  checkV3D26Hygiene,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

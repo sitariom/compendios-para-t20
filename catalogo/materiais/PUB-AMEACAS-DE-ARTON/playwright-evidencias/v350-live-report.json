@@ -1,0 +1,669 @@
+{
+  "moduleVersion": "3.5.0",
+  "foundryVersion": "13.351",
+  "systemVersion": "tormenta20 1.5.015",
+  "world": "teste-compendios-para-t20",
+  "updateResult": null,
+  "checks": {
+    "meta": {
+      "moduleVersion": "3.5.0",
+      "moduleActive": true,
+      "foundryVersion": "13.351",
+      "systemVersion": "tormenta20 1.5.015",
+      "world": "teste-compendios-para-t20",
+      "totalModPacks": 119,
+      "ameacasPacks": [
+        "pub-ameacas-art-ameacas",
+        "pub-ameacas-art-armas",
+        "pub-ameacas-art-consumiveis",
+        "pub-ameacas-art-diarios",
+        "pub-ameacas-art-equipamentos",
+        "pub-ameacas-art-macros",
+        "pub-ameacas-art-magias",
+        "pub-ameacas-art-poderes",
+        "pub-ameacas-art-racas",
+        "pub-ameacas-art-tabelas",
+        "pub-ameacas-art-tesouros"
+      ],
+      "folderDepths": {
+        "pub-ameacas-art-ameacas": {
+          "totalFolders": 52,
+          "maxDepth": 2,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-armas": {
+          "totalFolders": 8,
+          "maxDepth": 2,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-consumiveis": {
+          "totalFolders": 5,
+          "maxDepth": 2,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-diarios": {
+          "totalFolders": 0,
+          "maxDepth": 0,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-equipamentos": {
+          "totalFolders": 12,
+          "maxDepth": 2,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-macros": {
+          "totalFolders": 0,
+          "maxDepth": 0,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-magias": {
+          "totalFolders": 9,
+          "maxDepth": 2,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-poderes": {
+          "totalFolders": 42,
+          "maxDepth": 3,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-racas": {
+          "totalFolders": 1,
+          "maxDepth": 1,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-tabelas": {
+          "totalFolders": 0,
+          "maxDepth": 0,
+          "deepCount": 0
+        },
+        "pub-ameacas-art-tesouros": {
+          "totalFolders": 3,
+          "maxDepth": 1,
+          "deepCount": 0
+        }
+      }
+    },
+    "actors": {
+      "npcCount": 436,
+      "hazardCount": 56,
+      "forbiddenNames": [],
+      "keyActors": {
+        "Sckhar, Dragão-Rei do Fogo": {
+          "found": true,
+          "name": "Sckhar, Dragão-Rei do Fogo",
+          "type": "npc",
+          "nd": "S+",
+          "def": 71,
+          "pv": 4000,
+          "cd": 55,
+          "inic": 23,
+          "perc": 34,
+          "fort": 38,
+          "refl": 25,
+          "vont": 33,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/golddragonborncleric2.png",
+          "itemsCount": 29
+        },
+        "Arquilich Ferren Asloth": {
+          "found": true,
+          "name": "Arquilich Ferren Asloth",
+          "type": "npc",
+          "nd": "S",
+          "def": 66,
+          "pv": 2418,
+          "cd": 55,
+          "inic": 27,
+          "perc": 22,
+          "fort": 31,
+          "refl": 27,
+          "vont": 39,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/legendarywizard1.png",
+          "itemsCount": 28
+        },
+        "Oxxdon": {
+          "found": true,
+          "name": "Oxxdon",
+          "type": "npc",
+          "nd": "2",
+          "def": 20,
+          "pv": 72,
+          "cd": 17,
+          "inic": 7,
+          "perc": 4,
+          "fort": 7,
+          "refl": 9,
+          "vont": 4,
+          "token": "modules/compendios-para-t20/assets/tokens/oxxdon.png",
+          "itemsCount": 3
+        },
+        "Avatar de Kallyadranoch": {
+          "found": true,
+          "name": "Avatar de Kallyadranoch",
+          "type": "npc",
+          "nd": "S",
+          "def": 65,
+          "pv": 2500,
+          "cd": 51,
+          "inic": 25,
+          "perc": 32,
+          "fort": 36,
+          "refl": 22,
+          "vont": 30,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/solardragon2.png",
+          "itemsCount": 10
+        },
+        "Totem de Sarana": {
+          "found": true,
+          "name": "Totem de Sarana",
+          "type": "npc",
+          "nd": "10",
+          "def": 34,
+          "pv": 420,
+          "cd": 32,
+          "inic": 21,
+          "perc": 17,
+          "fort": 10,
+          "refl": 16,
+          "vont": 24,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/wildfireelemental.png",
+          "itemsCount": 6
+        },
+        "Totem da Divina Serpente": {
+          "found": true,
+          "name": "Totem da Divina Serpente",
+          "type": "npc",
+          "nd": "14",
+          "def": 42,
+          "pv": 700,
+          "cd": 40,
+          "inic": 20,
+          "perc": 24,
+          "fort": 27,
+          "refl": 20,
+          "vont": 15,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/wyvernwyrmling1.png",
+          "itemsCount": 13
+        },
+        "Totem do Pai-de-Tudo": {
+          "found": true,
+          "name": "Totem do Pai-de-Tudo",
+          "type": "npc",
+          "nd": "12",
+          "def": 41,
+          "pv": 700,
+          "cd": 33,
+          "inic": 16,
+          "perc": 21,
+          "fort": 26,
+          "refl": 10,
+          "vont": 22,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/fleshballgolem1.png",
+          "itemsCount": 6
+        },
+        "Totem do Rei-Tirano": {
+          "found": true,
+          "name": "Totem do Rei-Tirano",
+          "type": "npc",
+          "nd": "15",
+          "def": 50,
+          "pv": 750,
+          "cd": 40,
+          "inic": 16,
+          "perc": 17,
+          "fort": 28,
+          "refl": 22,
+          "vont": 15,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/trollmonk2.png",
+          "itemsCount": 7
+        },
+        "Goblin de Sombreiro": {
+          "found": true,
+          "name": "Goblin de Sombreiro",
+          "type": "npc",
+          "nd": "2",
+          "def": 18,
+          "pv": 16,
+          "cd": 13,
+          "inic": 9,
+          "perc": 3,
+          "fort": 9,
+          "refl": 11,
+          "vont": 4,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/slingshotgoblin.png",
+          "itemsCount": 7
+        },
+        "Líder Goblin de Sombreiro": {
+          "found": true,
+          "name": "Líder Goblin de Sombreiro",
+          "type": "npc",
+          "nd": "6",
+          "def": 28,
+          "pv": 190,
+          "cd": 16,
+          "inic": 12,
+          "perc": 5,
+          "fort": 13,
+          "refl": 18,
+          "vont": 7,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/goblinrogue6.png",
+          "itemsCount": 7
+        },
+        "Enxame de Estirges": {
+          "found": true,
+          "name": "Enxame de Estirges",
+          "type": "npc",
+          "nd": "5",
+          "def": 23,
+          "pv": 40,
+          "cd": 20,
+          "inic": 9,
+          "perc": 4,
+          "fort": 6,
+          "refl": 16,
+          "vont": 11,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/swarmofinsects.png",
+          "itemsCount": 4
+        },
+        "Górgona Matriarca": {
+          "found": true,
+          "name": "Górgona Matriarca",
+          "type": "npc",
+          "nd": "14",
+          "def": 43,
+          "pv": 498,
+          "cd": 38,
+          "inic": 22,
+          "perc": 19,
+          "fort": 14,
+          "refl": 25,
+          "vont": 25,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/aztecmedusa.png",
+          "itemsCount": 9
+        },
+        "Voracis Rainha": {
+          "found": true,
+          "name": "Voracis Rainha",
+          "type": "npc",
+          "nd": "11",
+          "def": 41,
+          "pv": 530,
+          "cd": 31,
+          "inic": 16,
+          "perc": 11,
+          "fort": 18,
+          "refl": 24,
+          "vont": 11,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/goblinwizard3.png",
+          "itemsCount": 10
+        },
+        "Mímico": {
+          "found": true,
+          "name": "Mímico",
+          "type": "npc",
+          "nd": "6",
+          "def": 26,
+          "pv": 220,
+          "cd": 22,
+          "inic": 9,
+          "perc": 8,
+          "fort": 18,
+          "refl": 12,
+          "vont": 6,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/giftgolem1.png",
+          "itemsCount": 6
+        },
+        "Harpia Saqueadora": {
+          "found": true,
+          "name": "Harpia Saqueadora",
+          "type": "npc",
+          "nd": "4",
+          "def": 18,
+          "pv": 32,
+          "cd": 18,
+          "inic": 13,
+          "perc": 7,
+          "fort": 10,
+          "refl": 15,
+          "vont": 5,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/demonharpy.png",
+          "itemsCount": 4
+        },
+        "Tigre-de-Hyninn Primordial": {
+          "found": true,
+          "name": "Tigre-de-Hyninn Primordial",
+          "type": "npc",
+          "nd": "11",
+          "def": 42,
+          "pv": 480,
+          "cd": 31,
+          "inic": 17,
+          "perc": 12,
+          "fort": 14,
+          "refl": 29,
+          "vont": 10,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/bigcat2.png",
+          "itemsCount": 9
+        },
+        "Dragão Jovem do Ocaso": {
+          "found": true,
+          "name": "Dragão Jovem do Ocaso",
+          "type": "npc",
+          "nd": "7",
+          "def": 31,
+          "pv": 320,
+          "cd": 0,
+          "inic": 11,
+          "perc": 12,
+          "fort": 20,
+          "refl": 9,
+          "vont": 15,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/demonchurl.png",
+          "itemsCount": 8
+        },
+        "Vagalhão Kobold": {
+          "found": true,
+          "name": "Vagalhão Kobold",
+          "type": "hazard",
+          "nd": "17",
+          "goal": true,
+          "effects": true,
+          "actions": true,
+          "token": "modules/compendios-para-t20/assets/tokens/2mtt/banditoscarecow1.png"
+        }
+      },
+      "sheetChecks": {
+        "Oxxdon": {
+          "ok": false,
+          "rollInfo": {
+            "weapon": "Antena",
+            "formula": "1d20 + 12",
+            "total": 24
+          }
+        },
+        "Avatar de Kallyadranoch": {
+          "ok": true,
+          "rollInfo": {
+            "weapon": "Garras",
+            "formula": "1d20 + 58",
+            "total": 65
+          }
+        },
+        "Sckhar, Dragão-Rei do Fogo": {
+          "ok": true,
+          "rollInfo": {
+            "weapon": "Garras",
+            "formula": "1d20 + 80",
+            "total": 81
+          }
+        },
+        "Górgona Matriarca": {
+          "ok": true,
+          "rollInfo": {
+            "weapon": "Espada Curta Certeira",
+            "formula": "1d20 + 36",
+            "total": 55
+          }
+        },
+        "Vagalhão Kobold": {
+          "ok": true,
+          "rollInfo": null
+        },
+        "Goblin de Sombreiro": {
+          "ok": true,
+          "rollInfo": {
+            "weapon": "Traque",
+            "formula": "1d20 + 14",
+            "total": 19
+          }
+        }
+      }
+    },
+    "itemsAndEffects": {
+      "counts": {},
+      "sheetTests": {
+        "armas:Açoite Finntroll": {
+          "ok": true,
+          "effects": 0,
+          "extra": null
+        },
+        "armas:Espada de Coral": {
+          "ok": true,
+          "effects": 0,
+          "extra": null
+        },
+        "equipamentos:Armadura de Quitina": {
+          "ok": true,
+          "effects": 0,
+          "extra": null
+        },
+        "equipamentos:Fragmento de Filactério": {
+          "ok": true,
+          "effects": 1,
+          "extra": null
+        },
+        "consumiveis:Algravia": {
+          "ok": true,
+          "effects": 1,
+          "extra": null
+        },
+        "tesouros:Casco de Monstro": {
+          "ok": true,
+          "effects": 0,
+          "extra": null
+        },
+        "magias:Açoite Flamejante": {
+          "ok": true,
+          "effects": 3,
+          "extra": {
+            "onuseEffects": 3,
+            "rolls": 1
+          }
+        },
+        "racas:Bugbear": {
+          "ok": true,
+          "effects": 0,
+          "extra": {
+            "grantsCount": 1,
+            "choicesCount": 3,
+            "dynDescType": "string"
+          }
+        },
+        "racas:Golem": {
+          "ok": true,
+          "effects": 0,
+          "extra": {
+            "grantsCount": 1,
+            "choicesCount": 20,
+            "dynDescType": "string"
+          }
+        },
+        "poderes:Familiar: Aquin'ne": {
+          "ok": true,
+          "effects": 1,
+          "extra": null
+        },
+        "poderes:Rinite Feérica": {
+          "ok": false,
+          "err": "not found"
+        },
+        "poderes:Aprimoramentos: Conjurar Mortos-vivos": {
+          "ok": true,
+          "effects": 0,
+          "extra": null
+        }
+      },
+      "effectToggleResults": {
+        "embeddedCount": 3,
+        "totalEffectsOnPc": 3,
+        "basePm": 0,
+        "afterPm": 0,
+        "pmDelta": 0,
+        "baseSwim": 0,
+        "afterSwim": 0,
+        "swimDelta": 0,
+        "baseDipl": 1,
+        "afterDipl": 1,
+        "diplDelta": 0,
+        "chatMessageId": "phTOEqTW1Jrcq7mz"
+      },
+      "tableTests": {
+        "Terreno: Floresta": {
+          "formula": "1d210",
+          "results": 1,
+          "sampleText": "4 dragões veneráveis* (elementos variados) lutando entre si"
+        },
+        "Dádivas de Aharadak": {
+          "formula": "1d5",
+          "results": 1,
+          "sampleText": "<strong>Olhos do Devorador</strong> (\"visorg\", T$ 34.000) — Ocupa 1 espaço de it"
+        },
+        "Recursos Naturais — Construto": {
+          "formula": "1d6",
+          "results": 1,
+          "sampleText": "<strong>Carapaça</strong> — Matéria-prima para armaduras médias/pesadas e escudo"
+        }
+      },
+      "journalTests": {
+        "Ameaças de Arton — Perigos, Doenças & Maldições": {
+          "ok": true,
+          "pages": 1
+        },
+        "Ameaças de Arton — Raças Jogáveis & Parceiros": {
+          "ok": true,
+          "pages": 2
+        }
+      },
+      "macroTests": [
+        {
+          "name": "Rolador de Dádivas de Aharadak",
+          "syntaxOk": true
+        },
+        {
+          "name": "Extração de Recursos Naturais (CD 15 + ND)",
+          "syntaxOk": true
+        },
+        {
+          "name": "Calculadora de Parâmetros de Ameaça (Tabelas 2-3 A/B/C)",
+          "syntaxOk": true
+        },
+        {
+          "name": "Aplicador de Parceiro, Montaria ou Familiar",
+          "syntaxOk": true
+        },
+        {
+          "name": "Aplicador de Doenças, Maldições & Fenômenos Rubros",
+          "syntaxOk": true
+        },
+        {
+          "name": "Gerador de Encontro — Chefe Final / Arena",
+          "syntaxOk": true
+        },
+        {
+          "name": "Gerador de Encontro Aleatório (Ameaças de Arton)",
+          "syntaxOk": true
+        },
+        {
+          "name": "Buscador Rápido — Ameaças de Arton",
+          "syntaxOk": true
+        }
+      ]
+    }
+  },
+  "failures": [
+    {
+      "label": "ficha renderizou OK: Oxxdon",
+      "detail": {
+        "ok": false,
+        "rollInfo": {
+          "weapon": "Antena",
+          "formula": "1d20 + 12",
+          "total": 24
+        }
+      }
+    },
+    {
+      "label": "29 raças",
+      "detail": null
+    },
+    {
+      "label": "7 magias",
+      "detail": null
+    },
+    {
+      "label": "32 tabelas",
+      "detail": null
+    },
+    {
+      "label": "6 diários",
+      "detail": null
+    },
+    {
+      "label": "8 macros",
+      "detail": null
+    },
+    {
+      "label": "item sheet renderizou OK: poderes:Rinite Feérica",
+      "detail": {
+        "ok": false,
+        "err": "not found"
+      }
+    },
+    {
+      "label": "Fragmento de Filactério +20 PM (sem crash prepareData!)",
+      "detail": {
+        "embeddedCount": 3,
+        "totalEffectsOnPc": 3,
+        "basePm": 0,
+        "afterPm": 0,
+        "pmDelta": 0,
+        "baseSwim": 0,
+        "afterSwim": 0,
+        "swimDelta": 0,
+        "baseDipl": 1,
+        "afterDipl": 1,
+        "diplDelta": 0,
+        "chatMessageId": "phTOEqTW1Jrcq7mz"
+      }
+    },
+    {
+      "label": "Familiar: Aquin'ne natação 9m",
+      "detail": {
+        "embeddedCount": 3,
+        "totalEffectsOnPc": 3,
+        "basePm": 0,
+        "afterPm": 0,
+        "pmDelta": 0,
+        "baseSwim": 0,
+        "afterSwim": 0,
+        "swimDelta": 0,
+        "baseDipl": 1,
+        "afterDipl": 1,
+        "diplDelta": 0,
+        "chatMessageId": "phTOEqTW1Jrcq7mz"
+      }
+    },
+    {
+      "label": "Algravia +1 Diplomacia (Carisma)",
+      "detail": {
+        "embeddedCount": 3,
+        "totalEffectsOnPc": 3,
+        "basePm": 0,
+        "afterPm": 0,
+        "pmDelta": 0,
+        "baseSwim": 0,
+        "afterSwim": 0,
+        "swimDelta": 0,
+        "baseDipl": 1,
+        "afterDipl": 1,
+        "diplDelta": 0,
+        "chatMessageId": "phTOEqTW1Jrcq7mz"
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [
+    "Cannot set properties of null (setting 'hidden')"
+  ],
+  "failed404s": [],
+  "timestamp": "2026-12-29T00:39:55.446Z"
+}

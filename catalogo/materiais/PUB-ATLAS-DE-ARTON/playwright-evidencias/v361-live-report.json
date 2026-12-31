@@ -1,0 +1,832 @@
+{
+  "version": "3.6.1",
+  "totalPacks": 128,
+  "base": {
+    "pv": 26,
+    "fort": 5,
+    "refl": 5,
+    "vont": 5,
+    "res": 0,
+    "frio": 0,
+    "fogo": 0,
+    "trevas": 0
+  },
+  "results": [
+    {
+      "name": "Origem: Cativo das Fadas",
+      "found": true,
+      "itemFxCount": 2,
+      "itemFxDisabled": [
+        false,
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.attributes.pv.bonus.total=@nivel",
+        "system.modificadores.pericias.resistencia=2"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Origem: Insurgente Tapistano",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.pericias.fort.outros=1",
+        "system.pericias.refl.outros=1",
+        "system.pericias.vont.outros=1",
+        "system.attributes.pv.bonus.total=2 + @nivel"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Origem: Querido Filho",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.tracos.resistencias.frio.bonus=5",
+        "system.tracos.resistencias.trevas.bonus=5"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Origem: Recruta da Fênix",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.attributes.pv.bonus.total=@nivel",
+        "system.tracos.resistencias.fogo.bonus=5"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Origem: Bandoleiro da Fortaleza",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.modificadores.pericias.resistencia=5"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Tatuagem Mística (Resistência a Magia +2)",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.modificadores.pericias.resistencia=2"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Encanto de Armadura: Abascanto",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.modificadores.pericias.resistencia=5"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Enfeite de elmo",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.modificadores.pericias.resistencia=2"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Superstição",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.modificadores.pericias.resistencia=5"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "name": "Convencido",
+      "found": true,
+      "itemFxCount": 1,
+      "itemFxDisabled": [
+        false
+      ],
+      "appliedCount": 0,
+      "changes": [
+        "system.modificadores.pericias.resistencia=5"
+      ],
+      "delta": {
+        "dPv": 0,
+        "dFort": 0,
+        "dRes": 0,
+        "resArr": [],
+        "dFrio": 0,
+        "dFogo": 0,
+        "dTrevas": 0
+      }
+    }
+  ],
+  "consIcons": [
+    {
+      "name": "Assado Deheoni",
+      "img": "systems/tormenta20/icons/itens/gerais/racao-viagem.webp",
+      "httpStatus": 200,
+      "contentType": "image/webp"
+    },
+    {
+      "name": "Macarrão de Caravana",
+      "img": "systems/tormenta20/icons/itens/gerais/racao-viagem.webp",
+      "httpStatus": 200,
+      "contentType": "image/webp"
+    },
+    {
+      "name": "Buquê de Thantalla",
+      "img": "systems/tormenta20/icons/itens/gerais/racao-viagem.webp",
+      "httpStatus": 200,
+      "contentType": "image/webp"
+    },
+    {
+      "name": "Treckod",
+      "img": "systems/tormenta20/icons/itens/gerais/racao-viagem.webp",
+      "httpStatus": 200,
+      "contentType": "image/webp"
+    }
+  ],
+  "journalNames": [
+    {
+      "_id": "5v5SJ40eP8r4DsQb",
+      "name": "Atlas de Arton — Índice Completo & Origens Regionais"
+    },
+    {
+      "_id": "CMcJUQdwBbDiz5g0",
+      "name": "Atlas de Arton — Capítulo 1: O Reinado"
+    },
+    {
+      "_id": "E6CtaFLMuw9w3VJb",
+      "name": "Atlas de Arton — Capítulo 4: Organizações"
+    },
+    {
+      "_id": "WmM1VgfHykraFguk",
+      "name": "Atlas de Arton — Capítulo 3: Além de Arton"
+    },
+    {
+      "_id": "vMnewyznmDuM6mfO",
+      "name": "Atlas de Arton — Introdução, História & Calendário"
+    },
+    {
+      "_id": "whwvhXEolTjBU05R",
+      "name": "Atlas de Arton — Capítulo 5: Vida em Arton & Vigintílogo"
+    },
+    {
+      "_id": "ydOhkKc7HJkVVDla",
+      "name": "Atlas de Arton — Capítulo 2: Além do Reinado"
+    }
+  ],
+  "rolls": [
+    {
+      "name": "Mercado de Vectora — Busca de Itens (CD Investigação)",
+      "formula": "1d6",
+      "total": 2,
+      "text": "Itens superiores (1 ou 2 melhorias) — CD 25 (demora 1d4+1 horas)"
+    },
+    {
+      "name": "Elementos de Alikunhá (Ubani)",
+      "formula": "1d6",
+      "total": 1,
+      "text": "Ar — Parceiro iniciante: assassino, perseguidor ou vigilante"
+    },
+    {
+      "name": "Regiões de Arton (Sorteio de Viagem / Origem)",
+      "formula": "1d39",
+      "total": 7,
+      "text": "Deheon"
+    },
+    {
+      "name": "Efeitos Colaterais — Área de Caos Arcano",
+      "formula": "1d8",
+      "total": 7,
+      "text": "A magia recebe um aprimoramento aleatório, sem custo extra, se aplicáv"
+    },
+    {
+      "name": "Origens Regionais de Arton (Aleatória)",
+      "formula": "1d66",
+      "total": 36,
+      "text": "Guardião Glacial (Montanhas Uivantes, p. 475)"
+    },
+    {
+      "name": "Meses do Calendário Artoniano",
+      "formula": "1d12",
+      "total": 3,
+      "text": "3º Mês — Keenvia (Primavera) · Época em que exércitos marcham"
+    }
+  ],
+  "imgDecodeChecks": [
+    {
+      "file": "v361-macarrao-icon-check.png",
+      "found": true,
+      "name": "Macarrão de Caravana",
+      "imgs": [
+        {
+          "src": "gerais/racao-viagem.webp",
+          "complete": true,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        }
+      ]
+    },
+    {
+      "file": "v361-vigintilogo.png",
+      "found": true,
+      "name": "Atlas de Arton — Capítulo 5: Vida em Arton & Vigintílogo",
+      "imgs": []
+    },
+    {
+      "file": "v361-tatuagem-rm2.png",
+      "found": true,
+      "name": "Tatuagem Mística (Resistência a Magia +2)",
+      "imgs": [
+        {
+          "src": "gerais/simbolo-sagrado.webp",
+          "complete": true,
+          "w": 256,
+          "h": 256
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "lipesrpg.com.br/game",
+          "complete": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "gerais/simbolo-sagrado.webp",
+          "complete": true,
+          "w": 256,
+          "h": 256
+        }
+      ]
+    },
+    {
+      "file": "v361-indice.png",
+      "found": true,
+      "name": "Atlas de Arton — Índice Completo & Origens Regionais",
+      "imgs": []
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failed404s": []
+}

@@ -1,0 +1,147 @@
+{
+  "Alghari": {
+    "typeLabel": "Monstro", "size": "lg", "inic": 6, "perc": 6, "def": 23,
+    "fort": 15, "refl": 3, "vont": 9, "pv": 140, "pm": 0,
+    "movimentoRaw": "12m (8q), natação 12m (8q)",
+    "resistText": "redução de ácido, fogo e frio 10, vulnerabilidade a eletricidade",
+    "cacRaw": "Chifres +16 (1d8+6) e cascos +16 (2d6+6)."
+  },
+  "Mantícora Zumbi": {
+    "typeLabel": "Morto-vivo", "size": "lg", "inic": 4, "perc": 3, "def": 20,
+    "fort": 14, "refl": 4, "vont": 9, "pv": 28, "pm": 0,
+    "movimentoRaw": "6m (4q), voo 9m (6q)",
+    "cacRaw": "Duas garras +16 (1d8+8).",
+    "atributos": { "for": 6, "des": 0, "con": 4, "int": -5, "sab": -1, "car": 0 }
+  },
+  "Quimera Zumbi": {
+    "typeLabel": "Morto-vivo", "size": "lg", "inic": 4, "perc": 3, "def": 23,
+    "fort": 16, "refl": 6, "vont": 11, "pv": 48, "pm": 0,
+    "movimentoRaw": "6m (4q), voo 9m (6q)",
+    "cacRaw": "Três mordidas +20 (3d6+10).",
+    "atributos": { "for": 4, "des": 0, "con": 2, "int": -5, "sab": -1, "car": 0 }
+  },
+  "Legionário Retornado": {
+    "typeLabel": "Morto-vivo", "size": "med", "inic": 6, "perc": 6, "def": 28,
+    "fort": 18, "refl": 8, "vont": 12, "pv": 75, "pm": 0,
+    "movimentoRaw": "6m (4q)",
+    "resistText": "redução de corte, frio e perfuração 5",
+    "cacRaw": "Gládio +24 (1d8+12, 19/x3, mais 2d8 trevas) e chifres +24 (1d6+12 mais 2d8 trevas).",
+    "distRaw": "Azagaia +24 (1d6+6 mais 2d8 trevas).",
+    "atributos": { "for": 4, "des": 0, "con": 2, "int": 0, "sab": -1, "car": -1 }
+  },
+  "Decúria Retornada": {
+    "typeLabel": "Morto-vivo", "size": "lg", "inic": 10, "perc": 8, "def": 39,
+    "fort": 23, "refl": 13, "vont": 17, "pv": 165, "pm": 0,
+    "movimentoRaw": "6m (4q)",
+    "resistText": "redução de corte, frio e perfuração 5",
+    "cacRaw": "Gládio +36 (4d6+24, 19/x3, mais 4d8 trevas) e chifres +36 (4d6+24 mais 4d8 trevas).",
+    "distRaw": "Azagaia +36 (4d6+10 mais 4d8 trevas).",
+    "atributos": { "for": 5, "des": 0, "con": 2, "int": 1, "sab": -1, "car": 0 }
+  },
+  "Centurião Retornado": {
+    "typeLabel": "Morto-vivo", "size": "med", "inic": 12, "perc": 12, "def": 45,
+    "fort": 26, "refl": 14, "vont": 19, "pv": 810, "pm": 0,
+    "movimentoRaw": "6m (4q)",
+    "resistText": "imunidade a encantamento, redução de dano 5, redução de corte, frio e perfuração 5",
+    "cacRaw": "Gládio +36 (2d12+20, 19/x3, mais 4d8 trevas) e chifres +36 (2d12+20 mais 4d8 trevas).",
+    "distRaw": "Azagaia +36 (2d8+20 mais 4d8 trevas).",
+    "atributos": { "for": 7, "des": 0, "con": 4, "int": 3, "sab": 0, "car": 1 },
+    "skills": { "atle": 19, "guer": 15, "inti": 13, "sobr": 12 }
+  },
+  "Elfo-do-Gelo Campeão da Neve": {
+    "typeLabel": "Humanoide", "size": "med", "inic": 14, "perc": 12, "def": 39,
+    "fort": 21, "refl": 24, "vont": 15, "pv": 440, "pm": 0,
+    "movimentoRaw": "12m (8q), sem redução por terreno difícil natural",
+    "resistText": "redução de frio 10",
+    "cacRaw": "Machado de batalha +32 (1d8+18, x3, mais 2d6 frio) e espada curta +32 (1d6+15, 19, mais 1d4 frio).",
+    "distRaw": "Arco longo +32 (1d8+14, x3, mais 2d6 frio).",
+    "atributos": { "for": 2, "des": 5, "con": 2, "int": 0, "sab": 3, "car": 1 },
+    "skills": { "acro": 14, "atle": 11, "furt": 14, "guer": 9, "sobr": 16 }
+  },
+  "Drachnir": {
+    "typeLabel": "Morto-vivo", "size": "med", "inic": 14, "perc": 12, "def": 39,
+    "fort": 12, "refl": 21, "vont": 21, "pv": 390, "pm": 0,
+    "movimentoRaw": "voo 18m (12q)",
+    "resistText": "incorpóreo",
+    "cacRaw": "Toque espectral +31 (6d8+35 trevas).",
+    "atributos": { "for": 0, "des": 4, "con": 1, "int": 2, "sab": 2, "car": 5 },
+    "skills": { "furt": 16, "inti": 17 }
+  },
+  "Barcaça de Mercadores Rancorosos": {
+    "typeLabel": "Morto-vivo", "size": "huge", "inic": 13, "perc": 15, "def": 41,
+    "fort": 12, "refl": 20, "vont": 26, "pv": 300, "pm": 0,
+    "movimentoRaw": "natação 12m (8q)",
+    "resistText": "imunidade a efeitos mentais e de movimento, incorpóreo",
+    "distRaw": "Balestra +34 (3d12+15 trevas mais 3d12+15 frio, x3).",
+    "atributos": { "for": 0, "des": 3, "con": 1, "int": 2, "sab": 3, "car": 5 },
+    "skills": { "inti": 17, "pilo": 23 }
+  },
+  "Veleiro de Piratas Condenados": {
+    "typeLabel": "Morto-vivo", "size": "grg", "inic": 15, "perc": 19, "def": 48,
+    "fort": 22, "refl": 15, "vont": 28, "pv": 450, "pm": 0,
+    "movimentoRaw": "natação 15m (10q)",
+    "resistText": "imunidade a efeitos mentais e de movimento, incorpóreo",
+    "distRaw": "Canhões espectrais +41 (4d12+20 trevas, x3).",
+    "atributos": { "for": 0, "des": 3, "con": 2, "int": 2, "sab": 4, "car": 5 },
+    "skills": { "inti": 20, "pilo": 26 }
+  },
+  "Príncipe Centauro": {
+    "typeLabel": "Humanoide", "size": "lg", "inic": 16, "perc": 20, "def": 53,
+    "fort": 30, "refl": 16, "vont": 24, "pv": 790, "pm": 78,
+    "movimentoRaw": "15m (10q), sem redução por terreno difícil natural",
+    "resistText": "imunidade a medo e veneno, redução de dano 10",
+    "cacRaw": "Gadanho +46 (4d12+30, 19/x5, mais 4d8 luz) e cascos +46 (2d12+30, 18, mais 4d8 luz).",
+    "atributos": { "for": 6, "des": 2, "con": 5, "int": 2, "sab": 6, "car": 4 }
+  },
+  "Vampiro Príncipe da Noite": {
+    "typeLabel": "Morto-vivo", "size": "med", "inic": 17, "perc": 15, "def": 54,
+    "fort": 16, "refl": 30, "vont": 24, "pv": 750, "pm": 0,
+    "movimentoRaw": "18m (12q), escalar 18m (12q)",
+    "resistText": "cura acelerada 10, redução de dano 10/luz",
+    "cacRaw": "Espada longa +46 (2d8+25, 17, mais 2d10 trevas) e garra +46 (2d6+25 mais 2d10 trevas).",
+    "atributos": { "for": 6, "des": 5, "con": 4, "int": 3, "sab": 3, "car": 6 }
+  },
+  "Rodrocentar": {
+    "typeLabel": "Animal", "size": "huge", "inic": 15, "perc": 16, "def": 52,
+    "fort": 30, "refl": 17, "vont": 24, "pv": 1000, "pm": 0,
+    "movimentoRaw": "6m (4q), natação 18m (12q)",
+    "resistText": "redução de dano 10, redução de ácido e frio 10",
+    "cacRaw": "Mordida +47 (6d20+90 mais 8d8 impacto).",
+    "tesouroRaw": "Âmbar dourado (CD 32 para extrair, vale 1 PM para fabricar um item mágico que forneça bônus em Constituição ou cure pontos de vida).",
+    "atributos": { "for": 6, "des": 1, "con": 5, "int": -4, "sab": 2, "car": -2 },
+    "skills": { "atle": 20 }
+  },
+  "Pileus Mago (estágio três)": {
+    "typeLabel": "Morto-vivo", "size": "med", "inic": 26, "perc": 21, "def": 60,
+    "fort": 21, "refl": 28, "vont": 33, "pv": 840, "pm": 170,
+    "movimentoRaw": "voo 18m (12q)",
+    "resistText": "imunidade a eletricidade e metamorfose, incorpóreo, redução de dano 10, resistência a magia +5",
+    "cacRaw": "Toque sombrio +55 (10d6+10 trevas).",
+    "atributos": { "for": 2, "des": 4, "con": 4, "int": 8, "sab": 5, "car": 6 }
+  },
+  "O Profano": {
+    "typeLabel": "Morto-vivo", "size": "grg", "inic": 22, "perc": 26, "def": 63,
+    "fort": 22, "refl": 30, "vont": 36, "pv": 2000, "pm": 0,
+    "movimentoRaw": "natação 18m (12q)",
+    "resistText": "imunidade a efeitos mentais e de movimento, incorpóreo, redução de dano 20",
+    "distRaw": "Canhões do Profano +58 (6d12+30 trevas mais 6d12+30 frio, x3).",
+    "atributos": { "for": 0, "des": 5, "con": 3, "int": 4, "sab": 5, "car": 7 }
+  },
+  "Grifilho": { "typeLabel": "Animal" },
+  "Nogg": { "typeLabel": "Construto" },
+  "Bhargaal": { "inic": 18, "perc": 19 },
+  "Alto Ceifeiro Sombrio": { "movimentoRaw": "9m (6q)" },
+  "Bugbear Conquistador": { "movimentoRaw": "12m (8q)" },
+  "Canifado": { "movimentoRaw": "9m (6q), voo 9m (6q)" },
+  "Ankhenaten, a Rainha de Antylia": { "movimentoRaw": "12m (8q)" },
+  "Lobisomem Bárbaro": {
+    "cacRaw": "Machado de batalha +18 (2d12+12, x3), garra +20 (2d6+8) e mordida +20 (2d6+8).",
+    "equipamentoRaw": "Machado de batalha.",
+    "skills": { "ades": 4, "atle": 11, "sobr": 7 }
+  },
+  "Lobisomem Fidalgo": {
+    "cacRaw": "Espada bastarda +36 (4d10+16, 19), garra +38 (3d12+18) e mordida +38 (3d12+18).",
+    "equipamentoRaw": "Couraça banhada a ouro, espada bastarda de batalha certeira.",
+    "skills": { "ades": 15, "atle": 13, "dipl": 19, "enga": 17, "inti": 17, "intu": 10, "nobr": 14 }
+  }
+}

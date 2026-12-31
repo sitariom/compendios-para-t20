@@ -1,10 +1,10 @@
 # Compêndios para T20
 
-Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.015`) no **Foundry VTT** (`v12–v14`), construído com pipeline declarativo v3, **OpenSpec (Spec-Driven Development)**, validação automatizada **Gates D1–D25** e testes em interface real via **Playwright**.
+Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.015`) no **Foundry VTT** (`v12–v14`), construído com pipeline declarativo v3, **OpenSpec (Spec-Driven Development)**, validação automatizada **Gates D1–D26** e testes em interface real via **Playwright**.
 
-- **Versão atual:** `v3.6.1`
-- **Total de compêndios:** **128 packs LevelDB** (`63` publicações v3 · `9` revistas · `6` acervo geral · `50` acervo legado) — **11.092 documentos principais** (`63.730` registros LevelDB)
-- **Qualidade verificada:** `114.544` checagens de conformidade (`0` erros · `7.828` links `@UUID`) · `47/47` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos · `919` tokens PNG oficiais em `assets/tokens/2mtt/`
+- **Versão atual:** `v3.7.0`
+- **Total de compêndios:** **139 packs LevelDB** (`74` publicações v3 · `9` revistas · `6` acervo geral · `50` acervo legado) — **11.447 documentos principais** (`64.935` registros LevelDB)
+- **Qualidade verificada:** `124.276` checagens de conformidade (`0` erros · `8.188` links `@UUID`) · `49/49` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos · `919` tokens PNG oficiais em `assets/tokens/2mtt/`
 
 ---
 
@@ -17,6 +17,7 @@ Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.01
 | `PUB-DEUSES-DE-ARTON` | **Tormenta 20 — Deuses de Arton (JdA)** | `pub-deuses-art-*` | 10 | 76 NPCs (20 Avatares, 6 Aspectos, 10 Abissais, 12 Celestiais, 12 Fadas, 6 Gênios, 10 Gigantes; citações, reportes e CDs fiéis ao PDF) + 3 Perigos Complexos (ND 3/5/17), **794 itens standalone** (**Frade** + `Proteção Sagrada`/`Cólera Divina`, **36 Dogmas Fundamentalistas**, **120 poderes** de Devoção/Crenças/Obrigações/Clero, **36 Indumentárias**, **19 poderes** do subsistema de Deuses Menores, **18 poderes** `Parceiro:`/`Montaria:`/`Familiar:` espelhando as fichas, **22 Heranças Suraggel**, **78 Poderes Concedidos**, **23 `Distinção:` × 23 `Marca da Distinção:`** + **16** *Exegeta do Akzath* + **36** sub-poderes multi-uso, 35 Itens Litúrgicos, **30 artefatos/armas** extraídos de atores, 29 magias / `96` `onuse`), 12 tabelas, 7 diários, 8 macros |
 | `PUB-AMEACAS-DE-ARTON` | **Tormenta 20 — Ameaças de Arton (JdA)** | `pub-ameacas-art-*` | 11 | **492 atores/perigos** (`436` NPCs de `ND ?` a `ND S+`, incl. `9` criados direto do PDF [*Slark*, *Cavaleiro Finntroll*, *Coletor de Arsenal*, *Coruja Druida*, *Finntroll Senhor de Estábulo*, *Enxame de Estirges*, *Górgona Matriarca*, *Oxxdon* ND 2 e *Avatar de Kallyadranoch* ND S] + `159` overrides PDF-verificados de defesa/PV/PM/saves/perícias + `56` Hazards incl. *Vagalhão Kobold*, `0` duplicatas, `Sombreiro` corrigido, **492/492 tokens `2mtt/` quadrados novos** e **354 pastas `Categoria → ND`** [35 categorias raiz do Sumário/Perigos], `0` `detalhes.movimento` redundante), **450 itens standalone** (`92` itens de Bazar/Mágicos/Artefatos/Materiais/Recursos, **9 magias** incl. **`Conjurar Monstro (Ameaças de Arton)`** [14 `onuse`] e **`Conjurar Mortos-vivos (Ameaças de Arton)`** [7 `onuse`] + `Aprimoramentos: Conjurar Mortos-vivos`, `29` `Item:race` + `187` poderes raciais, `69` `Parceiro:`/`Montaria:`/`Familiar:` com `200` efeitos por nível, `63` poderes de doenças/maldições/fenômenos rubros/dádivas/regras), `32` tabelas (incl. `18` `1d210` Apêndice D), `6` diários (`1.585` links `@UUID`), `8` macros |
 | `PUB-ATLAS-DE-ARTON` | **Tormenta 20 — Atlas de Arton (JdA)** | `pub-atlas-art-*` | 9 | Gazetteer integral (484 págs., 0 NPCs, 0 magias novas): **5 perigos ambientais/regionais** (`Actor:hazard`, `Perigos Regionais → ND X`, 100% PNGs quadrados `2mtt/`), **79 poderes** (**66 Origens Regionais** únicas em `Origens Regionais → <Região>` com paridade 1-a-1 à `Tabela: Origens Regionais` p. 473 e ActiveEffects canônicos `@nivel`/RD/RM, **6** `Parceiro: Alikunhá`, **4** parceiros regionais, **3** regras em quadro), **14 itens standalone** (*Ferramenta Agrícola*, 3 *Tatuagem Mística* incl. `RM +2`, *Aparato Mágico*, *Lupa*, *Títulos de Terras Expirados*, *Fragmento de Estandarte*, *Tatuagem de Tripulação*, *Macarrão de Caravana* T$ 5, *Assado Deheoni* T$ 10, *Buquê de Thantalla* T$ 150, *Treckod* T$ 50, *Fardo de Madeira Tollon*), **6** RollTables contínuas `1..max`, **7** diários cartográficos (incl. *O Vigintílogo* completo e *Calendário Artoniano*, 100% links `@UUID`) e **5** macros Foundry v13 |
+| `PUB-BESTIARIO-DE-ARTON` | **Tormenta 20 — Bestiário de Arton (JdA)** | `pub-best-art-*` | 11 | Bestiário integral (194 págs. + *Baú Secreto* pp. 1–4 + **10/10 correções da Errata p. 190**): **183 atores** (**181** NPCs do Apêndice B de `ND 1/4` a `ND S`, incl. *Rodrocentar* `6d20+90 mais 8d8`, *Saedius Caecilianus* dedupado e ataques multiforma de *Lobisomem Bárbaro/Fidalgo* + *Ankhenaten Chefe Final — Mestra da Fonte* PV `1520`/PM `171` + `Briga de Taverna` `Actor:hazard`), pastas `Categoria → ND`, 100% PNGs quadrados `2mtt/`, **148 itens standalone** (**7** `Item:race` incl. *Drigg*/*Khelk’kar*, **103** poderes incl. 11 *Bênçãos Vampíricas*, 9 poderes de raça, 2 chassis de Golem, 26 parceiros *Tabela A-2*, 6 *Fontes*, 4 *Emanações*, 12 *Partes Modulares*, *Controlar Licantropia* + 7 habilidades/formas de *Lobisomem*, **2** magias [*Megalon* Transmutação, *Conjurar Noggs*], **2** armas [*Machado de Lenha*, *Gládio*], **4** equipamentos [*Amuleto de Neruíte* RD psíquico 20 + 3 *Mercadorias Falsificadas*], **7** consumíveis, **23** tesouros/materiais/reagentes extraíveis), **10** RollTables contínuas `1..max`, **7** diários (100% `@UUID`) e **7** macros Foundry v13 |
 | `PUB-VOZ-DAS-MARES` | **A Voz das Mares** | `pub-voz-mares-*` | 8 | 9 atores com tokens 2MTT, equipamentos, consumíveis, armas, tesouros, diário, 3 tabelas e macro |
 
 Além das publicações v3, o módulo inclui:
@@ -42,7 +43,7 @@ https://github.com/sitariom/compendios-para-t20/releases/latest/download/module.
 
 ## 🏗️ Arquitetura & Garantia de Qualidade
 
-O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yaml`, Regras 1–41) e uma suíte automatizada de **25 Quality Gates (`D1–D25`)**:
+O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yaml`, Regras 1–43) e uma suíte automatizada de **26 Quality Gates (`D1–D26`)**:
 
 - **Pipeline declarativo v3:** `scripts/lib/v3-pack-writer.js` com IDs determinísticos (`detId`), pastas `!folders!` limitadas a **profundidade ≤ 3** (`CONST.FOLDER_MAX_DEPTH = 3`), tokens **2-Minute Tabletop** obrigatórios (`assets/tokens/2mtt/` — **919 PNGs**), zero `icons/svg/*` em itens v3 e travas fail-fast.
 - **Regras de `ActiveEffects` (`tormenta20 1.5.015`):**
@@ -51,30 +52,31 @@ O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yam
   - Itens de base/domínio (`comodo`/`mobilia`): `transfer: false` e `preco: 0` + `Não Ocupa Limite` para Tipos de Base.
 - **Separação canônica & granularidade:** `Origem:` × poder exclusivo, `Distinção:` (0 efeitos + `@UUID`) × `Marca da Distinção:` independente, `Condição` × `Doença`, poderes multi-uso de Distinção desdobrados em itens arrastáveis independentes, artefatos/armas nomeados de atores extraídos como itens standalone e paridade bidirecional **Parceiro / Montaria / Familiar** (ficha ↔ poder independente).
 - **Segurança LevelDB:** leituras sempre via `withReadOnlyPack()` (cópia em `os.tmpdir()` — Regra 13), nunca rotacionando arquivos em `packs/`.
-- **Gates D1–D25 (`scripts/validate-spec-conformance.js` + `scripts/lib/d24-token-rules.js` + `scripts/lib/d25-origin-rules.js`):** ND fracionário, perícia de ataque treinada, `chatFlavor` imersivo, biografia dupla voz (`≥ 180` chars, sem travessão no reporte), resolução de `@UUID` em diários (`7.828` links), `ActiveEffect.origin` UUID, integridade `onuse`, taxonomia de poderes, chaves oficiais, `grants` de raças (`atributosDinamicos.description`), diários sem dump bruto, sincronismo `PUB-*` (`63` packs), `comodo`/`mobilia`, faixas de `RollTable`, `Distinção×Marca`, Bases/Domínios, Idades/SVG, `resistencia.{pericia,atributo}` em magias embutidas de NPCs, **Gate D19** (`attr.base === attr.value`, `cd > 0` para conjuradores e citações únicas entre NPCs), **Gate D20** (paridade bidirecional `Parceiro`/`Montaria`/`Familiar`), **Gate D21** (`depth <= 3`, zero rolls `type: "ataque"` com soma dupla e `outros > -10` em perícias treinadas), **Gate D22** (`checkV3NpcSaveSanity`), **Gate D23** (`checkV3NoDuplicateActors`), **Gate D24** (`checkV3ActorTokenHygiene` + fonte única `scripts/lib/d24-token-rules.js` espelhada em `v3-pack-writer.js` write-time: 100% PNGs quadrados `2mtt/`, zero incompatibilidades nome×token e pastas `Categoria → ND` sem `Atores` genérico) e **Gate D25** (`checkV3OriginEffects` + fonte única `scripts/lib/d25-origin-rules.js` espelhada em `v3-pack-writer.js` write-time: garante ActiveEffects canônicos de `+1 PV/nível`, RD e RM em Origens e Equipamentos e Defesa condicional `disabled: true`).
+- **Gates D1–D26 (`scripts/validate-spec-conformance.js` + `scripts/lib/d24-token-rules.js` + `scripts/lib/d25-origin-rules.js` + `scripts/lib/d26-hygiene-rules.js`):** ND fracionário, perícia de ataque treinada, `chatFlavor` imersivo, biografia dupla voz (`≥ 180` chars, sem travessão no reporte), resolução de `@UUID` em diários (`8.188` links), `ActiveEffect.origin` UUID, integridade `onuse`, taxonomia de poderes, chaves oficiais, `grants` de raças (`atributosDinamicos.description`), diários sem dump bruto, sincronismo `PUB-*` (`74` packs), `comodo`/`mobilia`, faixas de `RollTable`, `Distinção×Marca`, Bases/Domínios, Idades/SVG, `resistencia.{pericia,atributo}` em magias embutidas de NPCs, **Gate D19** (`attr.base === attr.value`, `cd > 0` para conjuradores e citações únicas entre NPCs), **Gate D20** (paridade bidirecional `Parceiro`/`Montaria`/`Familiar`), **Gate D21** (`depth <= 3`, zero rolls `type: "ataque"` com soma dupla e `outros > -10` em perícias treinadas), **Gate D22** (`checkV3NpcSaveSanity`), **Gate D23** (`checkV3NoDuplicateActors`), **Gate D24** (`checkV3ActorTokenHygiene` + `scripts/lib/d24-token-rules.js`: 100% PNGs quadrados `2mtt/`, zero incompatibilidades nome×token e pastas `Categoria → ND` sem `Atores` genérico), **Gate D25** (`checkV3OriginEffects` + `scripts/lib/d25-origin-rules.js`: ActiveEffects canônicos de `+1 PV/nível`, RD e RM, trava global anti-crash `res.bonus` e Defesa condicional `disabled: true`) e **Gate D26** (`checkV3D26Hygiene` + `scripts/lib/d26-hygiene-rules.js`: nomes de arma sem conjunções/pontuação iniciais, zero palavras duplicadas por errata/legenda-sombra do PDF, ícones verificados em `Item`/`RollTable`/`Macro` e NPCs multiforma com armas embutidas).
 
 ---
 
 ## 🧪 Comandos de Desenvolvimento e Validação
 
 ```bash
-# Suíte completa v3 (testes unitários + auditoria LevelDB + Gates D1–D25)
+# Suíte completa v3 (testes unitários + auditoria LevelDB + Gates D1–D26)
 npm run ci:v3
 
-# Apenas testes unitários e estruturais (47 testes)
+# Apenas testes unitários e estruturais (49 testes)
 npm run test:v3
 
-# Auditoria estrutural de todos os 128 packs
+# Auditoria estrutural de todos os 139 packs
 npm run audit
 
-# Auditoria reutilizável de completude de PDF (sidebars +X PM, quadros/regras/itens, páginas <80 chars, tabelas, Gate D24)
-npm run audit:pdf -- --material PUB-ATLAS-DE-ARTON --strict
+# Auditoria reutilizável de completude de PDF v3 (sidebars +X PM, reagentes, itens, parentéticos, multiforma, Errata, D24)
+npm run audit:pdf -- --material PUB-BESTIARIO-DE-ARTON --strict
 
-# Conformidade de spec (Gates A/A2/B/C/D1–D25)
+# Conformidade de spec (Gates A/A2/B/C/D1–D26)
 npm run validate:conformance
 
 # Reconstruir uma publicação declarativa (dry-run / aplicar)
-node scripts/atlas-de-arton/build.js
+node scripts/bestiario-de-arton/build.js
+node scripts/bestiario-de-arton/build.js --apply
 node scripts/atlas-de-arton/build.js --apply
 node scripts/ameacas-de-arton/build.js --apply
 node scripts/deuses-de-arton/build.js --apply
@@ -88,4 +90,4 @@ openspec validate --specs
 npm run validate:playwright:smoke
 ```
 
-Consulte [CHANGELOG.md](CHANGELOG.md) para o histórico completo de versões e [openspec/config.yaml](openspec/config.yaml) para as 41 regras arquiteturais.
+Consulte [CHANGELOG.md](CHANGELOG.md) para o histórico completo de versões e [openspec/config.yaml](openspec/config.yaml) para as 43 regras arquiteturais.
