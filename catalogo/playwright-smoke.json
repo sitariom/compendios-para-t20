@@ -1,14 +1,14 @@
 {
   "modo": "SMOKE",
-  "executado_em": "2026-12-29T04:38:58.481Z",
+  "executado_em": "2026-12-31T01:16:41.168Z",
   "url": "https://lipesrpg.com.br",
   "module_update": {
     "triggered": true,
     "mode": "updatePackage",
     "moduleId": "compendios-para-t20",
-    "versionBefore": "3.5.0",
+    "versionBefore": "3.6.1",
     "confirmedDialog": false,
-    "versionAfter": "3.5.1",
+    "versionAfter": "3.7.0",
     "notifications": [
       {
         "msg": "SETUP.InstallSuccess",
@@ -31,10 +31,10 @@
     "module": {
       "id": "compendios-para-t20",
       "title": "Compêndios para T20",
-      "version": "3.5.1",
+      "version": "3.7.0",
       "active": true
     },
-    "packsCount": 119,
+    "packsCount": 139,
     "packs": [
       {
         "collection": "compendios-para-t20.Ameacas_T20",
@@ -573,6 +573,166 @@
         "indexSize": 18
       },
       {
+        "collection": "compendios-para-t20.pub-atlas-art-ameacas",
+        "name": "pub-atlas-art-ameacas",
+        "label": "Ameaças (Atlas de Arton)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-armas",
+        "name": "pub-atlas-art-armas",
+        "label": "Armas (Atlas de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-consumiveis",
+        "name": "pub-atlas-art-consumiveis",
+        "label": "Consumíveis (Atlas de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-diarios",
+        "name": "pub-atlas-art-diarios",
+        "label": "Diários (Atlas de Arton)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-equipamentos",
+        "name": "pub-atlas-art-equipamentos",
+        "label": "Equipamentos (Atlas de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 8
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-macros",
+        "name": "pub-atlas-art-macros",
+        "label": "Macros (Atlas de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 5
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-poderes",
+        "name": "pub-atlas-art-poderes",
+        "label": "Poderes (Atlas de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 79
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-tabelas",
+        "name": "pub-atlas-art-tabelas",
+        "label": "Tabelas (Atlas de Arton)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 6
+      },
+      {
+        "collection": "compendios-para-t20.pub-atlas-art-tesouros",
+        "name": "pub-atlas-art-tesouros",
+        "label": "Tesouros (Atlas de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 1
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-ameacas",
+        "name": "pub-best-art-ameacas",
+        "label": "Ameaças (Bestiário de Arton)",
+        "type": "Actor",
+        "locked": true,
+        "indexSize": 183
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-armas",
+        "name": "pub-best-art-armas",
+        "label": "Armas (Bestiário de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-consumiveis",
+        "name": "pub-best-art-consumiveis",
+        "label": "Consumíveis (Bestiário de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-diarios",
+        "name": "pub-best-art-diarios",
+        "label": "Diários (Bestiário de Arton)",
+        "type": "JournalEntry",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-equipamentos",
+        "name": "pub-best-art-equipamentos",
+        "label": "Equipamentos (Bestiário de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 4
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-macros",
+        "name": "pub-best-art-macros",
+        "label": "Macros (Bestiário de Arton)",
+        "type": "Macro",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-magias",
+        "name": "pub-best-art-magias",
+        "label": "Magias (Bestiário de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 2
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-poderes",
+        "name": "pub-best-art-poderes",
+        "label": "Poderes (Bestiário de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 103
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-racas",
+        "name": "pub-best-art-racas",
+        "label": "Raças (Bestiário de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 7
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-tabelas",
+        "name": "pub-best-art-tabelas",
+        "label": "Tabelas (Bestiário de Arton)",
+        "type": "RollTable",
+        "locked": true,
+        "indexSize": 10
+      },
+      {
+        "collection": "compendios-para-t20.pub-best-art-tesouros",
+        "name": "pub-best-art-tesouros",
+        "label": "Tesouros (Bestiário de Arton)",
+        "type": "Item",
+        "locked": true,
+        "indexSize": 23
+      },
+      {
         "collection": "compendios-para-t20.pub-deuses-art-ameacas",
         "name": "pub-deuses-art-ameacas",
         "label": "Ameaças (Deuses de Arton)",
@@ -989,11 +1149,11 @@
         "indexSize": 1
       }
     ],
-    "packFoldersCount": 288
+    "packFoldersCount": 69
   },
   "local_manifest": {
-    "version": "3.5.1",
-    "packsCount": 119
+    "version": "3.7.0",
+    "packsCount": 139
   },
   "pack_sync_match": true,
   "sample_doc_check": {

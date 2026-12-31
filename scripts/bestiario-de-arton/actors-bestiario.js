@@ -1,17 +1,18 @@
 #!/usr/bin/env node
 /**
- * Constrói todos os 183 atores de PUB-BESTIARIO-DE-ARTON:
+ * Constrói todos os 183 atores canônicos de PUB-BESTIARIO-DE-ARTON (v3.8.0):
  *   - 181 criaturas do Apêndice B (ND 1/4 a ND S), com overrides PDF-verificados e Errata p. 190
  *   - 1 variante Chefe Final: Ankhenaten (Chefe Final — Mestra da Fonte) (Baú Secreto, p. 1)
  *   - 1 Perigo Complexo (Actor:hazard): Briga de Taverna (p. 130)
  *
- * Regras estritas (Gates D1–D25):
- *   - Pastas Categoria → ND X (depth 2 <= 3, nunca "Atores").
- *   - Tokens 100% PNGs quadrados em assets/tokens/2mtt/.
- *   - Biografia dupla voz (#800000 citação única + #006400 sem travessão + body >= 180 chars + Fonte).
- *   - `attr.base === attr.value`, `defesa.base + des === defesa.value`, `stripRedundantSpeedText`.
- *   - Armas com perícia `luta`/`pont` marcada `treinado: true` e `chatFlavor` em `<blockquote>`.
- *   - Zero SVG em ícones.
+ * Total conformidade com OpenSpec (Regras 1–44, Gates D1–D27) & `tormenta20 1.5.015`:
+ *   - Perícias: `outros = target - meionivel - atr - (treinado ? treino : 0)` (Regra 4)
+ *   - Resistências & Imunidades estruturadas em `system.tracos.resistencias` (13 chaves) + `ic.value`
+ *   - Armas via `buildWeaponAttack()` c/ `bonusDano`, `extraDano`, `ataques`, `proposito` (`corpo-a-corpo`/`disparo`/`arremesso`)
+ *   - Habilidades atômicas individuais (`Item:poder`) — ZERO blobs `"Habilidades de <Nome>"`
+ *   - Magias canônicas embutidas (`Item:magia`) via `spell-library.js` (Gate D18 limpo)
+ *   - Biografias dupla voz 100% únicas (#800000 + #006400 sem travessão + lore completa do PDF + Fonte:)
+ *   - Pastas `<Categoria> → ND X` (`depth 2 <= 3`) e tokens PNG quadrados `2mtt/` (Gate D24 estrito)
  */
 
 const fs = require('fs');
@@ -24,15 +25,27 @@ const {
   sanitizeText,
   escapeHtml,
   sourceLabel,
+  loadExtracao,
   stripRedundantSpeedText,
   buildNpcActor,
   buildHazardActor,
-  buildWeaponItem,
   buildItem,
   buildCanonicalBiography
 } = require('./helpers');
 const { resolveBestiarioToken } = require('./actor-tokens');
 const { PARCEIROS_A2 } = require('./items-parceiros-chefes');
+const {
+  ndToNumber,
+  treinoByNd,
+  calcNpcSkill,
+  parseResistancesAndIc,
+  parseAttacksCanonical,
+  splitAtomicAbilities,
+  extractEmbeddedSpells,
+  extractCompleteLore,
+  makeFlavorHtml
+} = require('./parse-bestiario-utils');
+const { getActorVoice } = require('./actor-voices');
 
 const MATERIAL_ID = 'PUB-BESTIARIO-DE-ARTON';
 
@@ -48,16 +61,7 @@ const PARCEIRO_BY_NAME = new Map(
   PARCEIROS_A2.map((p) => [p.name.toLowerCase().replace(/[’']/g, "'"), p])
 );
 
-function ndToNumber(nd) {
-  const s = String(nd || '1').trim().toUpperCase();
-  if (s === 'S' || s === 'S+') return 21;
-  if (s.includes('/')) {
-    const [a, b] = s.split('/').map(Number);
-    return b ? a / b : 0.5;
-  }
-  const n = Number(s);
-  return Number.isFinite(n) ? n : 1;
-}
+const INTRINSIC_SKILLS = new Set(['inic', 'perc', 'fort', 'refl', 'vont']);
 
 function parseMovement(raw) {
   const s = String(raw || '9m').toLowerCase();
@@ -97,116 +101,7 @@ function mapSystemType(typeLabel) {
   return 'mon';
 }
 
-function parseDamageParts(dmgRaw) {
-  const s = String(dmgRaw || '1d6').toLowerCase();
-  const diceMatch = s.match(/(\d+d\d+(?:\s*[+\-−–]\s*\d+)?)/);
-  const baseDice = diceMatch ? diceMatch[1].replace(/[\u2013\u2014\u2212]/g, '-').replace(/\s+/g, '') : '1d6';
-  let tipo = 'impacto';
-  if (/cort/.test(s)) tipo = 'corte';
-  else if (/perf|mord|chifr|ferr|garra|espada|azagaia|flecha|lan[çc]|adaga|funda/.test(s)) tipo = 'perfuracao';
-  else if (/trev/.test(s)) tipo = 'trevas';
-  else if (/ps[íi]q/.test(s)) tipo = 'psiquico';
-  else if (/fogo|cham/.test(s)) tipo = 'fogo';
-  else if (/frio|gel/.test(s)) tipo = 'frio';
-  else if (/eletr/.test(s)) tipo = 'eletricidade';
-  else if (/ácid|acid/.test(s)) tipo = 'acido';
-  else if (/luz/.test(s)) tipo = 'luz';
-  const critM = s.match(/\b(1[5-9])\s*(?:\/\s*x([2-5]))?/i);
-  const multM = s.match(/x([2-5])\b/i);
-  const critMargem = critM ? Number(critM[1]) : 20;
-  const critMult = critM?.[2] ? Number(critM[2]) : (multM ? Number(multM[1]) : 2);
-  return { baseDice, tipo, critMargem, critMult };
-}
-
-function parseAttacks(raw, isRanged, actorName, atkAtrBonus) {
-  const s = sanitizeText(raw || '');
-  if (!s) return [];
-  const items = [];
-  // Match patterns like "Espada longa +24 (1d8+12, 19/x3)" or "Duas garras +16 (1d8+8)"
-  const rx = /([A-ZÀ-Úa-zà-ú0-9'\u2019\- ]{2,42}?)\s*(?:x\d+\s*)?\+\s*(\d+)\s*\(([^)]+)\)/g;
-  let m;
-  let idx = 0;
-  while ((m = rx.exec(s)) !== null && idx < 4) {
-    let wName = m[1]
-      .replace(/^[\s,.;]+/, '')
-      .replace(/^(?:e|ou|mais)\s+/i, '')
-      .trim();
-    if (!wName || wName.length < 2 || /^(?:mais|com|para|contra)$/i.test(wName)) continue;
-    wName = wName.charAt(0).toUpperCase() + wName.slice(1);
-    const atkBonus = Number(m[2]);
-    const dmgInfo = parseDamageParts(m[3]);
-    const skillKey = isRanged ? 'pont' : 'luta';
-    const wImg = safeIcon(isRanged ? ICONS.arco : (/mordid/i.test(wName) ? ICONS.mordida : (/espada|gl[áa]dio|cimitarra|machado|gadanho|lan[çc]|adaga|tacape|bord[ãa]o/i.test(wName) ? ICONS.espada : ICONS.garra)));
-    const item = buildWeaponItem({
-      name: wName,
-      img: wImg,
-      description: `<p>Ataque ${isRanged ? 'à distância' : 'corpo a corpo'} de ${escapeHtml(actorName)}: <strong>+${atkBonus}</strong> (${escapeHtml(m[3])}).</p>`,
-      dano: dmgInfo.baseDice,
-      tipoDano: dmgInfo.tipo,
-      criticoMargem: dmgInfo.critMargem,
-      criticoMultiplicador: dmgInfo.critMult,
-      proposito: isRanged ? 'ataque-a-distancia' : 'corpo-a-corpo',
-      alcance: isRanged ? 'medium' : ''
-    });
-    item.system.rolls = [
-      {
-        name: 'Ataque',
-        key: 'ataque0',
-        type: 'ataque',
-        parts: [['1d20', '', ''], [skillKey, '', ''], [String(0), '', '']],
-        adaptavel: '',
-        versatil: ''
-      },
-      {
-        name: 'Dano',
-        key: 'dano0',
-        type: 'dano',
-        parts: [[dmgInfo.baseDice, dmgInfo.tipo, '']],
-        adaptavel: '',
-        versatil: ''
-      }
-    ];
-    item.system.chatFlavor = `<blockquote>${escapeHtml(isRanged ? 'O ar corta com um disparo certeiro vindouro das sombras.' : 'O impacto bruto faz o chão tremer sob os pés dos combatentes.')}</blockquote>`;
-    item.system.source = sourceLabel();
-    item.effects = [];
-    items.push({ doc: item, atkBonus, skillKey, atkAtrBonus });
-    idx++;
-  }
-  return items;
-}
-
-function buildNpcBio(entry, typeLabel, subtype, isBoss) {
-  const { name, nd, bookPage, loreHint, abilitiesRaw, resistText, tesouroRaw, equipamentoRaw } = entry;
-  const srcText = isBoss
-    ? 'Tormenta 20 — Bestiário de Arton (JdA), Baú Secreto, p. 1'
-    : sourceLabel(bookPage);
-  const fullType = subtype ? `${typeLabel} (${subtype})` : typeLabel;
-  const cleanQuote = `Quando ${name} surge no horizonte (ND ${nd}), até veteranos experientes seguram a respiração e conferem suas lâminas.`;
-  const obs = `Registro de campo referente a ${name.replace(/\u2014/g, '-')}, classificado como ${fullType} de patamar ND ${nd}, catalogado a partir das anotações do Bestiário de Arton.`;
-  const rawLore = sanitizeText(loreHint || '').replace(/\u2014/g, ',');
-  const lead = rawLore.length >= 90
-    ? rawLore.replace(new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s+`, 'i'), '')
-    : `é uma ameaça do tipo ${fullType} encontrada nos ermos, ruínas e domínios sombrios de Arton, exigindo preparo tático e coordenação entre os membros do grupo (ND ${nd}).`;
-  const extras = [
-    resistText ? `Resistências e traços especiais: ${sanitizeText(resistText)}.` : '',
-    equipamentoRaw ? `Equipamento: ${sanitizeText(equipamentoRaw)}.` : '',
-    tesouroRaw ? `Tesouro: ${sanitizeText(tesouroRaw)}.` : '',
-    abilitiesRaw ? `Resumo de capacidades: ${sanitizeText(abilitiesRaw).slice(0, 700)}${String(abilitiesRaw).length > 700 ? '…' : ''}` : ''
-  ].filter(Boolean);
-
-  return buildCanonicalBiography({
-    nome: name,
-    citacao: escapeHtml(cleanQuote),
-    citacaoAutor: name,
-    observador: escapeHtml(obs),
-    observadorAutor: 'Grunk Ferroforja',
-    observadorCargo: 'Goblin Escriba',
-    descricao: [lead, ...extras].join('\n\n'),
-    fonte: escapeHtml(srcText)
-  });
-}
-
-function buildOneNpc(entry, { isBoss = false } = {}) {
+function buildOneNpc(entry, pagesByNum, { isBoss = false } = {}) {
   let typeLabel = entry.typeLabel || 'Monstro';
   let subtype = '';
   for (const [rx, tFix, subFix] of ERRATA_SUBTYPE) {
@@ -215,8 +110,12 @@ function buildOneNpc(entry, { isBoss = false } = {}) {
       if (subFix) subtype = subFix;
     }
   }
+  const sysType = mapSystemType(typeLabel);
   const ndStr = String(entry.nd || '1').trim();
   const ndNum = ndToNumber(ndStr);
+  const meionivel = Math.floor(ndNum / 2);
+  const treino = treinoByNd(ndNum);
+
   const atr = {
     for: Number(entry.atributos?.for ?? 2),
     des: Number(entry.atributos?.des ?? 1),
@@ -228,23 +127,51 @@ function buildOneNpc(entry, { isBoss = false } = {}) {
   const defTotal = Number(entry.def ?? Math.max(12, 12 + Math.round(ndNum * 2)));
   const pv = Math.max(1, Number(entry.pv ?? Math.round(10 + ndNum * 15)));
   const pm = Math.max(0, Number(entry.pm ?? 0));
-  const fort = Number(entry.fort ?? Math.round(ndNum));
-  const refl = Number(entry.refl ?? Math.round(ndNum));
-  const vont = Number(entry.vont ?? Math.round(ndNum));
-  const inic = Number(entry.inic ?? atr.des + Math.floor(ndNum / 2));
-  const perc = Number(entry.perc ?? atr.sab + Math.floor(ndNum / 2));
+  const fort = Number(entry.fort ?? Math.round(meionivel + atr.con + treino));
+  const refl = Number(entry.refl ?? Math.round(meionivel + atr.des + treino));
+  const vont = Number(entry.vont ?? Math.round(meionivel + atr.sab + treino));
+  const inic = Number(entry.inic ?? (meionivel + atr.des + treino));
+  const perc = Number(entry.perc ?? (meionivel + atr.sab + treino));
   const mov = parseMovement(entry.movimentoRaw);
   const movNote = stripRedundantSpeedText(entry.movimentoRaw || '');
   const tokRel = resolveBestiarioToken(entry.name, typeLabel);
   const tokImg = T(tokRel);
+
+  const casterAtr = (atr.int >= atr.sab && atr.int >= atr.car)
+    ? 'int'
+    : (atr.sab >= atr.car ? 'sab' : 'car');
   const bestMental = Math.max(atr.int, atr.sab, atr.car, 0);
-  const cd = pm > 0 ? Math.max(12, 10 + Math.floor(ndNum) + bestMental) : 0;
+
+  // Tenta extrair a CD real do texto das habilidades; fallback canônico para conjuradores
+  const cdTextM = String(entry.abilitiesRaw || '').match(/\bCD\s+(\d{2})\b/);
+  const cd = cdTextM ? Number(cdTextM[1]) : (pm > 0 ? Math.max(12, 10 + Math.floor(ndNum) + bestMental) : 0);
+
+  // Resistências e Imunidades estruturadas + verbatim
+  const resistTextClean = sanitizeText(entry.resistText || '');
+  const { resistencias: resistStruct, icValue } = parseResistancesAndIc(resistTextClean);
 
   const equipText = /saedius caecilianus/i.test(entry.name)
     ? String(entry.equipamentoRaw || '').replace(/(?<!gl[áa]dio\s)\bcerteiro\b/i, 'gládio certeiro')
     : (entry.equipamentoRaw || '');
 
-  const bio = buildNpcBio({ ...entry, equipamentoRaw: equipText }, typeLabel, subtype, isBoss);
+  // Dupla voz 100% única + lore completa re-extraída do PDF (ZERO statblock dump)
+  const { quote, obs } = getActorVoice(entry, typeLabel, sysType, subtype);
+  const loreText = extractCompleteLore(entry, pagesByNum) ||
+    `${entry.name} é uma ameaça do tipo ${subtype ? `${typeLabel} (${subtype})` : typeLabel} descrita no Bestiário de Arton (ND ${ndStr}), conhecida por desafiar aventureiros com sua presença marcante e estilo próprio de combate em Arton.`;
+  const srcText = isBoss
+    ? 'Tormenta 20 — Bestiário de Arton (JdA), Baú Secreto, p. 1'
+    : sourceLabel(entry.bookPage);
+
+  const bio = buildCanonicalBiography({
+    nome: entry.name,
+    citacao: escapeHtml(quote),
+    citacaoAutor: entry.name,
+    observador: escapeHtml(obs),
+    observadorAutor: 'Grunk Ferroforja',
+    observadorCargo: 'Goblin Escriba',
+    descricao: loreText,
+    fonte: escapeHtml(srcText)
+  });
 
   const built = buildNpcActor({
     name: entry.name,
@@ -252,7 +179,7 @@ function buildOneNpc(entry, { isBoss = false } = {}) {
     img: tokImg,
     tokenTexture: tokImg,
     tamanho: entry.size || 'med',
-    tipoMonstro: mapSystemType(typeLabel),
+    tipoMonstro: sysType,
     raca: subtype || typeLabel,
     attributes: {
       pv: { value: pv, max: pv },
@@ -261,18 +188,21 @@ function buildOneNpc(entry, { isBoss = false } = {}) {
     },
     cd,
     atributos: atr,
-    resistenciasTexto: entry.resistText || '',
+    resistenciasTexto: resistTextClean,
     sentidos: entry.senses || '',
-    tesouro: entry.tesouroRaw || '',
+    tesouro: entry.tesouroRaw || 'Nenhum',
+    equipamento: sanitizeText(equipText),
     biography: bio
   });
 
   const doc = built.actorDoc;
   doc._id = detId(`${MATERIAL_ID}:actor:${entry.name}`);
-  doc.system.detalhes.source = isBoss ? `${sourceLabel()} (Baú Secreto, p. 1)` : sourceLabel(entry.bookPage);
-  doc.system.detalhes.tipo = mapSystemType(typeLabel);
+  doc.system.detalhes.source = srcText;
+  doc.system.detalhes.tipo = sysType;
   doc.system.detalhes.raca = subtype || typeLabel;
   doc.system.detalhes.movimento = movNote;
+  doc.system.detalhes.resistencias = resistTextClean;
+  doc.system.detalhes.equipamento = sanitizeText(equipText);
   doc.system.detalhes.biography = { value: bio, public: '' };
   doc.system.attributes.movement = mov;
   doc.prototypeToken.texture.src = tokImg;
@@ -280,45 +210,89 @@ function buildOneNpc(entry, { isBoss = false } = {}) {
   doc.system.attributes.cd = cd;
   doc.system.attributes.defesa.value = defTotal;
   doc.system.attributes.defesa.base = defTotal - atr.des;
+  doc.system.attributes.defesa.outros = 0;
+
   for (const ak of ['for', 'des', 'con', 'int', 'sab', 'car']) {
     doc.system.atributos[ak].value = atr[ak];
     doc.system.atributos[ak].base = atr[ak];
   }
 
-  // Ensure skill entries exist & mark saves/inic/perc
-  const setSkill = (key, total, treinado = false) => {
-    if (!doc.system.pericias[key]) return;
-    doc.system.pericias[key].treinado = treinado;
-    const baseBonus = Number(doc.system.pericias[key].value || 0) - Number(doc.system.pericias[key].outros || 0);
-    doc.system.pericias[key].value = total;
-    doc.system.pericias[key].outros = total - baseBonus;
+  // Resistências e imunidades estruturadas (13 chaves oficiais, Gate D25 limpo)
+  doc.system.tracos.resistencias = resistStruct;
+  doc.system.tracos.ic = {
+    value: icValue,
+    custom: ''
   };
-  setSkill('inic', inic, true);
-  setSkill('perc', perc, true);
-  setSkill('fort', fort, true);
-  setSkill('refl', refl, true);
-  setSkill('vont', vont, true);
+
+  // Armas embutidas canônicas (`buildWeaponAttack`)
+  const melee = parseAttacksCanonical(entry.cacRaw, false, entry.name, quote);
+  const ranged = parseAttacksCanonical(entry.distRaw, true, entry.name, quote);
+  const allAtks = [...melee, ...ranged];
+
+  // Perícias canônicas (Regra 4: outros = target - meionivel - atr - treino)
+  const trainedSkillTargets = new Map();
+  trainedSkillTargets.set('inic', inic);
+  trainedSkillTargets.set('perc', perc);
+  trainedSkillTargets.set('fort', fort);
+  trainedSkillTargets.set('refl', refl);
+  trainedSkillTargets.set('vont', vont);
+  for (const a of allAtks) {
+    trainedSkillTargets.set(a.skillKey, a.atkBonus);
+  }
   if (entry.skills && typeof entry.skills === 'object') {
     for (const [sk, val] of Object.entries(entry.skills)) {
-      if (Number.isFinite(Number(val))) setSkill(sk, Number(val), true);
+      if (Number.isFinite(Number(val))) trainedSkillTargets.set(sk, Number(val));
     }
   }
 
-  // Embedded weapons
-  const melee = parseAttacks(entry.cacRaw, false, entry.name, atr.for);
-  const ranged = parseAttacks(entry.distRaw, true, entry.name, atr.des);
-  const allAtks = [...melee, ...ranged];
-  const embedded = [];
-  const itemIds = [];
-
-  for (const a of allAtks) {
-    a.doc._id = detId(`${MATERIAL_ID}:actor:${entry.name}:item:${a.doc.name}:${itemIds.length}`);
-    setSkill(a.skillKey, a.atkBonus, true);
-    itemIds.push(a.doc._id);
-    embedded.push({ typePath: '!actors.items!', key: `!actors.items!${doc._id}.${a.doc._id}`, doc: a.doc });
+  for (const [sk, skObj] of Object.entries(doc.system.pericias || {})) {
+    if (!skObj || typeof skObj !== 'object') continue;
+    const atrKey = skObj.atributo || 'des';
+    const atrVal = Number(doc.system.atributos?.[atrKey]?.value ?? 0);
+    if (trainedSkillTargets.has(sk)) {
+      const calc = calcNpcSkill(trainedSkillTargets.get(sk), meionivel, atrVal, true, treino);
+      skObj.treinado = true;
+      skObj.value = calc.value;
+      skObj.outros = calc.outros;
+    } else if (INTRINSIC_SKILLS.has(sk)) {
+      const calc = calcNpcSkill(skObj.value ?? (meionivel + atrVal + treino), meionivel, atrVal, true, treino);
+      skObj.treinado = true;
+      skObj.value = calc.value;
+      skObj.outros = calc.outros;
+    } else {
+      skObj.treinado = false;
+      skObj.outros = 0;
+      skObj.value = meionivel + atrVal;
+    }
   }
 
-  // Partner trait embedded item (Tabela A-2 parity!)
+  const embedded = [];
+  const itemIds = [];
+  const addEmbedded = (itemDoc, keySuffix, rawEffects = []) => {
+    itemDoc._id = detId(`${MATERIAL_ID}:actor:${entry.name}:item:${keySuffix}:${itemIds.length}`);
+    const effIds = [];
+    for (const ef of rawEffects) {
+      const effId = detId(`${MATERIAL_ID}:actor:${entry.name}:eff:${itemDoc._id}:${ef.name}:${effIds.length}`);
+      ef._id = effId;
+      ef.origin = `Actor.${doc._id}.Item.${itemDoc._id}`;
+      effIds.push(effId);
+      embedded.push({
+        typePath: '!actors.items.effects!',
+        key: `!actors.items.effects!${doc._id}.${itemDoc._id}.${effId}`,
+        doc: ef
+      });
+    }
+    itemDoc.effects = effIds;
+    itemIds.push(itemDoc._id);
+    embedded.push({ typePath: '!actors.items!', key: `!actors.items!${doc._id}.${itemDoc._id}`, doc: itemDoc });
+  };
+
+  for (const a of allAtks) {
+    a.doc.system.source = srcText;
+    addEmbedded(a.doc, a.doc.name);
+  }
+
+  // Traço Parceiro / Montaria / Familiar (paridade bidirecional Gate D20)
   const pMatch = PARCEIRO_BY_NAME.get(entry.name.toLowerCase().replace(/[’']/g, "'"));
   if (pMatch) {
     const pItem = buildItem({
@@ -330,37 +304,26 @@ function buildOneNpc(entry, { isBoss = false } = {}) {
         tipo: 'geral',
         subtipo: 'geral',
         ativacao: { execucao: 'passive', custo: 0, qtd: '', condicao: '', especial: '' },
-        chatFlavor: '<blockquote>Companheiro leal preparado para acompanhar aventureiros nas jornadas de Arton.</blockquote>',
+        chatFlavor: makeFlavorHtml(quote, `${entry.name} oferece seus benefícios como parceiro.`),
         tags: ['Bestiário de Arton', 'Parceiro', 'Tabela A-2'],
         source: sourceLabel(pMatch.page)
       }
     });
-    pItem._id = detId(`${MATERIAL_ID}:actor:${entry.name}:parceiro`);
-    pItem.effects = [];
-    itemIds.push(pItem._id);
-    embedded.push({ typePath: '!actors.items!', key: `!actors.items!${doc._id}.${pItem._id}`, doc: pItem });
+    addEmbedded(pItem, 'parceiro');
   }
 
-  // Embedded abilities summary power (so abilities & boss traits appear in sheet)
-  if (entry.abilitiesRaw && sanitizeText(entry.abilitiesRaw).length > 10) {
-    const abItem = buildItem({
-      name: isBoss ? 'Traços de Chefe Final (Mestra da Fonte)' : `Habilidades de ${entry.name}`,
-      type: 'poder',
-      img: safeIcon(isBoss ? ICONS.tormenta : ICONS.monstros),
-      description: `<p>${escapeHtml(sanitizeText(entry.abilitiesRaw).slice(0, 1600))}</p>`,
-      system: {
-        tipo: 'geral',
-        subtipo: 'geral',
-        ativacao: { execucao: 'passive', custo: 0, qtd: '', condicao: '', especial: '' },
-        chatFlavor: '<blockquote>A ameaça revela todo o alcance de suas capacidades especiais em combate.</blockquote>',
-        tags: ['Bestiário de Arton', ...(isBoss ? ['Chefe Final'] : [])],
-        source: isBoss ? `${sourceLabel()} (Baú Secreto, p. 1)` : sourceLabel(entry.bookPage)
-      }
-    });
-    abItem._id = detId(`${MATERIAL_ID}:actor:${entry.name}:habilidades`);
-    abItem.effects = [];
-    itemIds.push(abItem._id);
-    embedded.push({ typePath: '!actors.items!', key: `!actors.items!${doc._id}.${abItem._id}`, doc: abItem });
+  // Habilidades atômicas individuais (ZERO blob "Habilidades de <Nome>")
+  const atomicPowers = splitAtomicAbilities(entry.abilitiesRaw, entry.name, quote);
+  for (const pDoc of atomicPowers) {
+    pDoc.system.source = srcText;
+    addEmbedded(pDoc, `poder:${pDoc.name}`);
+  }
+
+  // Magias canônicas embutidas via spell-library.js (Gate D18 limpo + ActiveEffects/onuse)
+  const embeddedSpells = extractEmbeddedSpells(entry.abilitiesRaw, entry.name, casterAtr, quote);
+  for (const { doc: sDoc, effects: sEffects } of embeddedSpells) {
+    sDoc.system.source = srcText;
+    addEmbedded(sDoc, `magia:${sDoc.name}`, sEffects);
   }
 
   doc.items = itemIds;
@@ -375,6 +338,8 @@ function buildOneNpc(entry, { isBoss = false } = {}) {
 function buildActors() {
   const parsed = JSON.parse(fs.readFileSync(path.join(__dirname, 'parsed-creatures.json'), 'utf8'));
   const fixes = JSON.parse(fs.readFileSync(path.join(__dirname, 'verified-fixes.json'), 'utf8'));
+  const extracao = loadExtracao();
+  const pagesByNum = new Map((extracao?.paginas || []).map((p) => [p.pagina, p.texto || '']));
 
   const out = [];
   let ankhenatenBase = null;
@@ -385,12 +350,12 @@ function buildActors() {
       ...raw,
       ...fix,
       atributos: { ...(raw.atributos || {}), ...(fix.atributos || {}) },
-      skills: { ...(raw.skills || {}), ...(fix.skills || {}) }
+      skills: fix.replaceSkills ? { ...(fix.skills || {}) } : { ...(raw.skills || {}), ...(fix.skills || {}) }
     };
     if (/^ankhenaten, a rainha de antylia$/i.test(merged.name)) {
       ankhenatenBase = merged;
     }
-    out.push(buildOneNpc(merged));
+    out.push(buildOneNpc(merged, pagesByNum));
   }
 
   // Chefe Final variant: Ankhenaten (Baú Secreto, p. 1)
@@ -401,9 +366,9 @@ function buildActors() {
       pv: 1520,
       pm: 171,
       resistText: 'imunidade a atordoamento e efeitos mentais, redução de dano 20, redução de psíquico 10, resistência a magia +5',
-      abilitiesRaw: 'Maior que a Morte (imune a morte instantânea enquanto tiver >= 50% PV). ND +2 apenas para XP e tesouro. Fonte de Poder: Labirinto da Mente (Sarcófago dos Condenados, CD 35). Emanação: Vórtice de Mana (PM -1 nos custos, cada inimigo perde 2d4 PM/turno e cada 4 recupera 10 PV dela; Estágios 1–3 Misticismo/Vontade CD 35). ' + (ankhenatenBase.abilitiesRaw || '')
+      abilitiesRaw: 'Maior que a Morte A rainha é imune a efeitos de morte instantânea enquanto estiver acima de metade dos PV. Fonte de Poder: Labirinto da Mente O Sarcófago dos Condenados (CD 35, 3 sucessos em Diplomacia ou Intuição) sustenta o poder mental da rainha. Emanação: Vórtice de Mana (Livre) O custo em PM das habilidades de Ankhenaten é reduzido em –1 e cada personagem perde 2d4 PM no início do turno dela (cada 4 recupera 10 PV). Estágios 1–3 exigem Misticismo ou Vontade (CD 35). ' + (ankhenatenBase.abilitiesRaw || '')
     };
-    out.push(buildOneNpc(boss, { isBoss: true }));
+    out.push(buildOneNpc(boss, pagesByNum, { isBoss: true }));
   }
 
   // Hazard: Briga de Taverna (p. 130)
