@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.6.1",
+  "version": "3.7.0",
   "authors": [
     {
       "name": "sitariom",
@@ -547,6 +547,83 @@
       "name": "pub-atlas-art-tesouros",
       "label": "Tesouros (Atlas de Arton)",
       "path": "packs/publicacoes/atlas-de-arton/pub-atlas-art-tesouros",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-ameacas",
+      "label": "Ameaças (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-armas",
+      "label": "Armas (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-consumiveis",
+      "label": "Consumíveis (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-consumiveis",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-diarios",
+      "label": "Diários (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-equipamentos",
+      "label": "Equipamentos (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-macros",
+      "label": "Macros (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-magias",
+      "label": "Magias (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-poderes",
+      "label": "Poderes (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-racas",
+      "label": "Raças (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-racas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-tabelas",
+      "label": "Tabelas (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-best-art-tesouros",
+      "label": "Tesouros (Bestiário de Arton)",
+      "path": "packs/publicacoes/bestiario-de-arton/pub-best-art-tesouros",
       "type": "Item",
       "system": "tormenta20"
     },
@@ -1474,6 +1551,23 @@
             "pub-atlas-art-diarios",
             "pub-atlas-art-tabelas",
             "pub-atlas-art-macros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Bestiário de Arton (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-best-art-ameacas",
+            "pub-best-art-racas",
+            "pub-best-art-poderes",
+            "pub-best-art-magias",
+            "pub-best-art-consumiveis",
+            "pub-best-art-tesouros",
+            "pub-best-art-diarios",
+            "pub-best-art-tabelas",
+            "pub-best-art-macros",
+            "pub-best-art-armas",
+            "pub-best-art-equipamentos"
           ]
         }
       ]

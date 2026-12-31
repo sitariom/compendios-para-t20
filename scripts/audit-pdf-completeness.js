@@ -4,10 +4,11 @@
  * Previne regressões em futuros processamentos de PDFs verificando:
  *   1. Sidebars de aprimoramento de magias existentes (`+X PM:`, `usando a magia`, `novos aprimoramentos`)
  *   2. Quadros/regras/itens fora do apêndice (`Efeitos em Jogo`, `Em termos de jogo`, `Preço: T$`, `teste estendido`, `perigo complexo`)
- *   3. Páginas com texto reduzido (`< 80` chars — mapas, capas ou falhas de OCR)
- *   4. Inventário de tabelas (`Tabela X-Y` / `Tabela A-Z`)
- *   5. Higiene de tokens 2MTT (não-2mtt, bad-aspect, arquivo ausente, incompatibilidade nome×token)
- *   6. Pastas genéricas `Atores` e textos residuais de deslocamento (`9m (6q)`) em `detalhes.movimento`
+ *   3. Definições parentéticas / ocultas (`(Poder de ...)`, `(Material Especial)`, `T$ + Espaço`, `CD X para extrair`, `Errata`, `Personagens <Tipo>`)
+ *   4. NPCs multiforma (`Corpo a Corpo: Conforme sua forma`) que enganam parsers regex
+ *   5. Páginas com texto reduzido (`< 80` chars — mapas, capas ou falhas de OCR)
+ *   6. Inventário de tabelas (`Tabela X-Y`, `Tabela A-Z` e `Tabela N:`)
+ *   7. Higiene de tokens 2MTT (D24), pastas genéricas `Atores`, movimento redundante e higiene D26
  *
  * Uso:
  *   node scripts/audit-pdf-completeness.js --material PUB-AMEACAS-DE-ARTON [--strict]
@@ -33,6 +34,7 @@ function resolveActorPackDir(materialId) {
   const slugMap = {
     'PUB-AMEACAS-DE-ARTON': 'packs/publicacoes/ameacas-de-arton/pub-ameacas-art-ameacas',
     'PUB-ATLAS-DE-ARTON': 'packs/publicacoes/atlas-de-arton/pub-atlas-art-ameacas',
+    'PUB-BESTIARIO-DE-ARTON': 'packs/publicacoes/bestiario-de-arton/pub-best-art-ameacas',
     'PUB-LIVRO-BASICO': 'packs/publicacoes/livro-basico/pub-livro-base-ameacas',
     'PUB-DEUSES-DE-ARTON': 'packs/publicacoes/deuses-de-arton/pub-deuses-art-ameacas',
     'PUB-HEROIS-DE-ARTON': 'packs/publicacoes/herois-de-arton/pub-herois-art-ameacas',
@@ -56,6 +58,11 @@ function scanPdfPages(pages) {
   const spellSidebars = [];
   const gameEffectPages = [];
   const lowTextPages = [];
+  const extractablePages = [];
+  const itemSpecPages = [];
+  const parentheticalDefs = [];
+  const multiFormPages = [];
+  const specialSubsystems = [];
   const tables = new Map();
   for (const p of pages) {
     const txt = String(p.texto || '');
@@ -74,7 +81,25 @@ function scanPdfPages(pages) {
         hits: [...new Set(effectMatches.map((m) => m.replace(/\s+/g, ' ').trim()))]
       });
     }
-    for (const m of txt.matchAll(/Tabela\s+(\d+-\d+|[A-D]-\d+)\b/gi)) {
+    const extMatches = txt.match(/CD\s*\d+\s*para\s+extrair/gi) || [];
+    if (extMatches.length > 0) {
+      extractablePages.push({ pdfPage: pNum, count: extMatches.length });
+    }
+    if (/\b(?:Material\s+especial|Catalisador|Alimenta[çc][ãa]o|Acess[óo]rio\s+(?:menor|m[ée]dio|maior)|Arma\s+(?:Simples|Marcial|Ex[óo]tica))\b/i.test(txt) && /(?:T\$\s*\d|\d+(?:[.,]\d+)?\s*[Ee]spa[çc]os?)/i.test(txt)) {
+      itemSpecPages.push(pNum);
+    }
+    const parenMatches = txt.match(/[^\n]{2,55}\((?:Poder\s+de\s+[^)]+|Material\s+Especial|Veneno|Catalisador|Acess[óo]rio[^)]*)\)/gi) || [];
+    if (parenMatches.length > 0) {
+      parentheticalDefs.push({ pdfPage: pNum, defs: parenMatches.map((s) => s.trim().replace(/\s+/g, ' ')) });
+    }
+    if (/Corpo\s+a\s+Corpo\s+Conforme/i.test(txt)) {
+      multiFormPages.push(pNum);
+    }
+    const subMatches = txt.match(/\b(?:Errata:|Ba[úu]\s+Secreto|Personagens\s+(?:Licantropos|Vampiros|Lobisomens|Golens))/gi) || [];
+    if (subMatches.length > 0) {
+      specialSubsystems.push({ pdfPage: pNum, hits: [...new Set(subMatches.map((s) => s.replace(/\s+/g, ' ').trim()))] });
+    }
+    for (const m of txt.matchAll(/Tabela\s+(\d+-\d+|[A-D]-\d+|\d+(?=:))\b/gi)) {
       const id = m[1].toUpperCase();
       if (!tables.has(id)) tables.set(id, pNum);
     }
@@ -83,6 +108,11 @@ function scanPdfPages(pages) {
     spellSidebars,
     gameEffectPages,
     lowTextPages,
+    extractablePages,
+    itemSpecPages,
+    parentheticalDefs,
+    multiFormPages,
+    specialSubsystems,
     tables: [...tables.entries()].sort((a, b) => a[0].localeCompare(b[0]))
   };
 }
@@ -111,6 +141,17 @@ async function auditMaterial(materialId, { strict = false } = {}) {
   console.log(`  Páginas com quadros/regras/itens ("Efeitos em Jogo", "Preço: T$", "teste estendido", "perigo complexo"): ${nonAppendixEffects.length}`);
   for (const e of nonAppendixEffects.slice(0, 15)) {
     console.log(`    • PDF p.${e.pdfPage} (${e.hits.join(', ')})`);
+  }
+  console.log(`  Reagentes extraíveis ("CD X para extrair"): ${pdfReport.extractablePages.length} páginas | Itens c/ tipo+preço/espaço: ${pdfReport.itemSpecPages.length} páginas (${pdfReport.itemSpecPages.join(', ') || 'nenhuma'})`);
+  console.log(`  Definições parentéticas "(Poder de / Material / Veneno / Catalisador / Acessório)": ${pdfReport.parentheticalDefs.length} páginas`);
+  for (const d of pdfReport.parentheticalDefs) {
+    console.log(`    • PDF p.${d.pdfPage}: ${d.defs.join(' | ')}`);
+  }
+  if (pdfReport.multiFormPages.length) {
+    console.log(`  ⚠ NPCs multiforma ("Corpo a Corpo Conforme"): PDF pp. ${pdfReport.multiFormPages.join(', ')}`);
+  }
+  if (pdfReport.specialSubsystems.length) {
+    console.log(`  Subsistemas especiais / Errata / Encartes: ${pdfReport.specialSubsystems.map((s) => `p.${s.pdfPage}(${s.hits.join('/')})`).join(', ')}`);
   }
 
   const packDir = resolveActorPackDir(materialId);

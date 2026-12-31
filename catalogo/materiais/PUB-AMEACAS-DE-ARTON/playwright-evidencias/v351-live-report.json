@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "moduleVersion": "3.5.1",
+    "moduleActive": true,
+    "foundryVersion": "13.351",
+    "systemVersion": "tormenta20 1.5.015",
+    "totalModPacks": 119,
+    "ameacasFolders": {
+      "totalFolders": 354,
+      "maxDepth": 2,
+      "deepCount": 0,
+      "topCount": 35,
+      "top": [
+        "Áreas de Tormenta",
+        "Brutos & Indomáveis",
+        "Capangas & Bandoleiros",
+        "Culto de Aharadak",
+        "Doenças",
+        "Dragões",
+        "Duyshidakk",
+        "Elementais",
+        "Ermos",
+        "Fenômenos Rubros",
+        "Gnolls",
+        "Golens",
+        "Igreja de Arsenal",
+        "Igreja de Kallyadranoch",
+        "Império de Jade",
+        "Império de Tauron",
+        "Kobolds",
+        "Maldições",
+        "Mascotes & Familiares",
+        "Masmorras",
+        "Montarias",
+        "Mortos-Vivos",
+        "Mundo Perdido",
+        "Novos Perigos",
+        "Perigos Complexos",
+        "Piratas & Pistoleiros",
+        "Povos-Trovão",
+        "Puristas",
+        "Reino dos Mortos",
+        "Reinos de Moreania",
+        "Sanguinárias",
+        "Sob as Ondas",
+        "Sszzaazitas",
+        "Trolls Nobres",
+        "Uivantes"
+      ]
+    },
+    "lbFolders": {
+      "totalFolders": 84,
+      "maxDepth": 2,
+      "deepCount": 0,
+      "topCount": 12,
+      "top": [
+        "Animais",
+        "Construtos",
+        "Dragões",
+        "Duyshidakk",
+        "Ermos & Monstros",
+        "Humanoides & Bandidos",
+        "Mortos-Vivos",
+        "Perigos",
+        "Perigos Complexos",
+        "Puristas",
+        "Tormenta & Cultos",
+        "Trolls"
+      ]
+    }
+  },
+  "actors": {
+    "total": 492,
+    "bad2mttCount": 0,
+    "residualMovCount": 0,
+    "samples": [
+      {
+        "name": "Avatar de Kallyadranoch",
+        "found": true,
+        "type": "npc",
+        "token": "solardragon2.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Oxxdon",
+        "found": true,
+        "type": "npc",
+        "token": "giantspider3.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Sckhar, Dragão-Rei do Fogo",
+        "found": true,
+        "type": "npc",
+        "token": "reddragon.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Unicórnio",
+        "found": true,
+        "type": "npc",
+        "token": "unicorn4.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Cavalo de Guerra",
+        "found": true,
+        "type": "npc",
+        "token": "warhorse.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Mamute",
+        "found": true,
+        "type": "npc",
+        "token": "mammoth.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Rinoceronte",
+        "found": true,
+        "type": "npc",
+        "token": "rhinoceros.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Dragão Jovem do Ocaso",
+        "found": true,
+        "type": "npc",
+        "token": "teendragon1.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "DRAGÃO CELESTIAL VENERÁVEL",
+        "found": true,
+        "type": "npc",
+        "token": "lungdragon.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Vagalhão Kobold",
+        "found": true,
+        "type": "hazard",
+        "token": "koboldbarbarian2.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Gambá",
+        "found": true,
+        "type": "npc",
+        "token": "badger.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Capivara",
+        "found": true,
+        "type": "npc",
+        "token": "beaver.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Kaiju",
+        "found": true,
+        "type": "npc",
+        "token": "tarrasque.png",
+        "httpOk": true,
+        "detMov": "mais um tipo"
+      },
+      {
+        "name": "Quimera",
+        "found": true,
+        "type": "npc",
+        "token": "chimera.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Mantícora",
+        "found": true,
+        "type": "npc",
+        "token": "manticore.png",
+        "httpOk": true,
+        "detMov": ""
+      },
+      {
+        "name": "Goblin de Sombreiro",
+        "found": true,
+        "type": "npc",
+        "token": "slingshotgoblin.png",
+        "httpOk": true,
+        "detMov": ""
+      }
+    ],
+    "rolls": {
+      "Oxxdon": {
+        "fort": 21,
+        "atkName": "Antena",
+        "atkTotal": 31
+      },
+      "Avatar de Kallyadranoch": {
+        "fort": 49,
+        "atkName": "Garras",
+        "atkTotal": 59
+      }
+    }
+  },
+  "spells": {
+    "totalSpells": 9,
+    "out": {
+      "Conjurar Monstro (Ameaças de Arton)": {
+        "found": true,
+        "id": "yHreZ0WLJdm11Avr",
+        "circulo": 1,
+        "aprCount": 0,
+        "effectsCount": 14,
+        "onuseCount": 14,
+        "dmgFormula": "2d4+2",
+        "dmgTotal": 6,
+        "hasBaseText": true
+      },
+      "Conjurar Mortos-vivos (Ameaças de Arton)": {
+        "found": true,
+        "id": "4PjHChhsesHreLCJ",
+        "circulo": 2,
+        "aprCount": 0,
+        "effectsCount": 7,
+        "onuseCount": 7,
+        "dmgFormula": "1d6+2",
+        "dmgTotal": 6,
+        "hasBaseText": true
+      }
+    }
+  },
+  "systems": {
+    "tableDrawn": true,
+    "tableSample": "1 dragão venerável* (veneno)",
+    "hasConjurarLinks": true,
+    "aePmDelta": 0,
+    "aeSwimAfter": 9,
+    "aeSwimDelta": 9
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failed404s": [],
+  "failures": [
+    {
+      "label": "ActiveEffect pm.bonus.total +20",
+      "detail": 0
+    }
+  ]
+}

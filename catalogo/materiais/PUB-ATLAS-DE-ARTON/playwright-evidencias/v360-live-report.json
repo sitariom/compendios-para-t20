@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "moduleVersion": "3.6.1",
+    "moduleActive": true,
+    "foundryVersion": "13.351",
+    "systemVersion": "tormenta20 1.5.015",
+    "totalModPacks": 128,
+    "atlasPacks": [
+      {
+        "name": "pub-atlas-art-ameacas",
+        "type": "Actor",
+        "size": 5
+      },
+      {
+        "name": "pub-atlas-art-armas",
+        "type": "Item",
+        "size": 1
+      },
+      {
+        "name": "pub-atlas-art-consumiveis",
+        "type": "Item",
+        "size": 4
+      },
+      {
+        "name": "pub-atlas-art-diarios",
+        "type": "JournalEntry",
+        "size": 7
+      },
+      {
+        "name": "pub-atlas-art-equipamentos",
+        "type": "Item",
+        "size": 8
+      },
+      {
+        "name": "pub-atlas-art-macros",
+        "type": "Macro",
+        "size": 5
+      },
+      {
+        "name": "pub-atlas-art-poderes",
+        "type": "Item",
+        "size": 79
+      },
+      {
+        "name": "pub-atlas-art-tabelas",
+        "type": "RollTable",
+        "size": 6
+      },
+      {
+        "name": "pub-atlas-art-tesouros",
+        "type": "Item",
+        "size": 1
+      }
+    ],
+    "ameacasFolders": {
+      "count": 5,
+      "maxDepth": 2,
+      "deepCount": 0,
+      "hasAtores": false
+    },
+    "poderesFolders": {
+      "count": 43,
+      "maxDepth": 2,
+      "deepCount": 0,
+      "hasAtores": false
+    }
+  },
+  "content": {
+    "hazards": [
+      {
+        "name": "Extração de Madeira Tollon",
+        "type": "hazard",
+        "nd": "8",
+        "token": "treegolem1.png",
+        "ok2mtt": true,
+        "httpOk": true
+      },
+      {
+        "name": "Fiscalização da Milícia de Vectora",
+        "type": "hazard",
+        "nd": "3",
+        "token": "heavycrownsguard1.png",
+        "ok2mtt": true,
+        "httpOk": true
+      },
+      {
+        "name": "Área de Caos Arcano",
+        "type": "hazard",
+        "nd": "6",
+        "token": "atomicelemental1.png",
+        "ok2mtt": true,
+        "httpOk": true
+      },
+      {
+        "name": "Campo de Energia Positiva de Galrasia",
+        "type": "hazard",
+        "nd": "5",
+        "token": "arborealregent1.png",
+        "ok2mtt": true,
+        "httpOk": true
+      },
+      {
+        "name": "Campo de Restrição de Vectora",
+        "type": "hazard",
+        "nd": "5",
+        "token": "airatronach.png",
+        "ok2mtt": true,
+        "httpOk": true
+      }
+    ],
+    "consDocs": [
+      {
+        "name": "Assado Deheoni",
+        "preco": 10
+      },
+      {
+        "name": "Macarrão de Caravana",
+        "preco": 5
+      },
+      {
+        "name": "Buquê de Thantalla",
+        "preco": 150
+      },
+      {
+        "name": "Treckod",
+        "preco": 50
+      }
+    ],
+    "armasCount": 1,
+    "equipsCount": 8,
+    "tesCount": 1,
+    "poderesTotal": 79,
+    "origensCount": 66,
+    "alikunhaCount": 6
+  },
+  "activeEffects": {
+    "base": {
+      "basePv": 26,
+      "baseFort": 5,
+      "baseResSum": 0,
+      "baseResModLen": 0,
+      "baseFrio": 0,
+      "baseFogo": 0,
+      "baseTrevas": 0
+    },
+    "results": [
+      {
+        "name": "Origem: Cativo das Fadas",
+        "found": true,
+        "fxCount": 2,
+        "delta": {
+          "dPv": 0,
+          "dRes": 0
+        }
+      },
+      {
+        "name": "Origem: Insurgente Tapistano",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dPv": 0,
+          "dFort": 0
+        }
+      },
+      {
+        "name": "Origem: Querido Filho",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dFrio": 0,
+          "dTrevas": 0
+        }
+      },
+      {
+        "name": "Origem: Recruta da Fênix",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dPv": 0,
+          "dFogo": 0
+        }
+      },
+      {
+        "name": "Origem: Bandoleiro da Fortaleza",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dRes": 0
+        }
+      },
+      {
+        "name": "Tatuagem Mística (Resistência a Magia +2)",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dRes": 0
+        }
+      },
+      {
+        "name": "Encanto de Armadura: Abascanto",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dRes": 0
+        }
+      },
+      {
+        "name": "Enfeite de elmo",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dRes": 0
+        }
+      },
+      {
+        "name": "Superstição",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dRes": 0
+        }
+      },
+      {
+        "name": "Convencido",
+        "found": true,
+        "fxCount": 1,
+        "delta": {
+          "dRes": 0
+        }
+      }
+    ]
+  },
+  "tablesJournalsMacros": {
+    "tables": [
+      {
+        "name": "Mercado de Vectora — Busca de Itens (CD Investigação)",
+        "formula": "1d6",
+        "resultsCount": 6,
+        "rolled": 4,
+        "drawnText": "Itens mágicos médios — CD 35 (demora 1d4+1 horas)"
+      },
+      {
+        "name": "Elementos de Alikunhá (Ubani)",
+        "formula": "1d6",
+        "resultsCount": 6,
+        "rolled": 5,
+        "drawnText": "Luz — Parceiro iniciante: guardião, médico ou vigilante"
+      },
+      {
+        "name": "Regiões de Arton (Sorteio de Viagem / Origem)",
+        "formula": "1d39",
+        "resultsCount": 39,
+        "rolled": 33,
+        "drawnText": "Tamu-ra"
+      },
+      {
+        "name": "Efeitos Colaterais — Área de Caos Arcano",
+        "formula": "1d8",
+        "resultsCount": 8,
+        "rolled": 6,
+        "drawnText": "A magia falha. Uma explosão causa 4d6 pontos de dano de essência por círculo da "
+      },
+      {
+        "name": "Origens Regionais de Arton (Aleatória)",
+        "formula": "1d66",
+        "resultsCount": 66,
+        "rolled": 7,
+        "drawnText": "Aprendiz de Drogadora (Galrasia, p. 470)"
+      },
+      {
+        "name": "Meses do Calendário Artoniano",
+        "formula": "1d12",
+        "resultsCount": 12,
+        "rolled": 10,
+        "drawnText": "10º Mês — Pharstyth (Inverno) · Chegada dos ventos frios"
+      }
+    ],
+    "journalCount": 7,
+    "uuidChecked": 258,
+    "uuidBroken": [],
+    "macros": [
+      {
+        "name": "Área de Caos Arcano (Teste + Tabela 1d8)",
+        "type": "script",
+        "syntaxOk": true,
+        "err": null
+      },
+      {
+        "name": "Calendário Artoniano (Gerador de Data & Estação)",
+        "type": "script",
+        "syntaxOk": true,
+        "err": null
+      },
+      {
+        "name": "Extração de Madeira Tollon (Teste Estendido CD 30)",
+        "type": "script",
+        "syntaxOk": true,
+        "err": null
+      },
+      {
+        "name": "Gerador de Origem Regional (Atlas de Arton)",
+        "type": "script",
+        "syntaxOk": true,
+        "err": null
+      },
+      {
+        "name": "Mercado de Vectora — Busca de Itens (CD Investigação)",
+        "type": "script",
+        "syntaxOk": true,
+        "err": null
+      }
+    ],
+    "caosRoll": 5
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failed404s": [],
+  "failures": [
+    {
+      "label": "Cativo das Fadas +10 PV / +2 Res",
+      "detail": {
+        "dPv": 0,
+        "dRes": 0
+      }
+    },
+    {
+      "label": "Insurgente Tapistano +12 PV / +1 Fort",
+      "detail": {
+        "dPv": 0,
+        "dFort": 0
+      }
+    },
+    {
+      "label": "Querido Filho +5 Frio / +5 Trevas",
+      "detail": {
+        "dFrio": 0,
+        "dTrevas": 0
+      }
+    },
+    {
+      "label": "Recruta da Fênix +10 PV / +5 Fogo",
+      "detail": {
+        "dPv": 0,
+        "dFogo": 0
+      }
+    },
+    {
+      "label": "Bandoleiro da Fortaleza +5 Res",
+      "detail": {
+        "dRes": 0
+      }
+    },
+    {
+      "label": "Tatuagem Mística +2 Res",
+      "detail": {
+        "dRes": 0
+      }
+    },
+    {
+      "label": "Abascanto (Livro Básico) +5 Res",
+      "detail": {
+        "dRes": 0
+      }
+    },
+    {
+      "label": "Enfeite de elmo (Livro Básico) +2 Res",
+      "detail": {
+        "dRes": 0
+      }
+    },
+    {
+      "label": "Superstição (Livro Básico) +5 Res",
+      "detail": {
+        "dRes": 0
+      }
+    },
+    {
+      "label": "Convencido (Livro Básico) +5 Res",
+      "detail": {
+        "dRes": 0
+      }
+    }
+  ]
+}

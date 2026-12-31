@@ -288,6 +288,57 @@ context: |
       varre também `Efeitos em Jogo`, `Em termos de jogo`, `Preço: T$`,
       `teste estendido`, `perigo complexo` e páginas `<80` chars (mapas/capas/
       falhas de OCR).
+  42. Taxonomia `PUB-BESTIARIO-DE-ARTON`, Errata Oficial (p. 190) & `Baú
+      Secreto dos Monstros`: publicado em
+      `packs/publicacoes/bestiario-de-arton/pub-best-art-*` (11 packs:
+      `ameacas`, `racas`, `poderes`, `magias`, `armas`, `equipamentos`,
+      `consumiveis`, `tesouros`, `tabelas`, `diarios`, `macros`). O PDF (194
+      páginas, `PDF = livro + 4`) gera **183** atores (**181** criaturas do
+      Apêndice B de `ND 1/4` a `ND S` com overrides PDF-verificados — incl.
+      *Rodrocentar* `6d20+90 mais 8d8 impacto` e `Âmbar dourado` — + **1** chefe
+      final `Ankhenaten (Chefe Final — Mestra da Fonte)` PV `1520` / PM `171`
+      [*Baú Secreto*, p. 1] + **1** `Actor:hazard` `Briga de Taverna` p. 130),
+      sob Gate D24 estrito (100% PNGs quadrados `2mtt/`, pastas `<Categoria> →
+      ND X`, `depth <= 3`), **7** `Item:race` (5 *Tabela A-1* + *Drigg* e
+      *Khelk'kar* do *Baú Secreto* p. 2), **103** poderes (47 traços/poderes raciais incl.
+      **11** *Bênçãos Vampíricas*, **9** poderes de raça incl. *Alma da Fornalha*
+      p. 151 e 8 do *Baú Secreto* p. 3, **2** chassis de Golem [*Palha* e
+      *Topiaria*], **26** parceiros/engenhômatos/familiares da *Tabela A-2*,
+      **6** *Fontes de Poder*, **4** *Emanações*, **12** *Partes do Vilão
+      Modular*, **1** *Controlar Licantropia* + **7** habilidades/formas de
+      *Lobisomem* pp. 109–111), **2** magias (*Megalon* Transmutação + *Conjurar
+      Noggs* Convocação), **2** armas (*Machado de Lenha* p. 71, *Gládio*
+      p. 105), **4** equipamentos (*Amuleto de Neruíte* p. 147 c/ RD psíquico
+      20 + 3 *Mercadorias Falsificadas*), **7** consumíveis (*Veneno Ósseo*,
+      *Bomba Óssea*, *Mel de Abelha-Grifo*, *Língua Amaldiçoada*, *Pena de
+      Fênix*, *Pergaminho com Erros Gramaticais*, *Poção Aguada*), **23**
+      tesouros/materiais especiais/reagentes extraíveis (*Carapaça de Ankthyr*,
+      *Osso Entalhado*, *Cera de Abelha-Grifo* + 20 reagentes/larva), **10**
+      RollTables contínuas `1..max`, **7** diários com 100% de `@UUID` e **7**
+      macros Foundry v13. Aplica todas as 10 correções da Errata p. 190
+      (*Grifilho*→Animal, *Khelk'kar*→Monstro (khelk'kar), *Lâmias*→Monstro
+      (lâmia), *Saedius Caecilianus*→gládio certeiro, *Manotauro*→Sab -1,
+      *Megalon*→Transmutação, *Nogg*→Construto, *Salamandras*→Espírito
+      (salamandra), *Vampiro*→+1 em dois atributos exceto Con, *Chacal*→Montaria
+      Pequeno). *Lobisomem Bárbaro* e *Lobisomem Fidalgo* trazem ataques de
+      forma humanoide/híbrida explícitos em `verified-fixes.json`, e *Saedius
+      Caecilianus* evita duplicação `gládio gládio`.
+  43. Gate D26 (`scripts/lib/d26-hygiene-rules.js`) & `audit:pdf` v3:
+      impede regressões descobertas na re-auditoria de `PUB-BESTIARIO-DE-ARTON`:
+      (a) nomes de armas (`!actors.items!` e `!items!`) com conjunção ou
+      pontuação inicial (`"E chifres"`, `"Ou cascos"`) ou espaços duplos;
+      (b) palavras duplicadas em biografias por patches/erratas cegas
+      (`"gládio gládio"`);
+      (c) ícones `systems/tormenta20/icons/*` não verificados ou `icons/svg/*`
+      em `Item`, `RollTable` e `Macro` (todo builder de tabela/macro DEVE usar
+      `safeIcon()`);
+      (d) NPCs multiforma (`Mudança de Forma` + `Forma Híbrida`) sem nenhuma
+      arma embutida.
+      `scripts/audit-pdf-completeness.js` v3 também varre `CD X para extrair`,
+      itens com tipo+`T$`/`espaço`, definições parentéticas `(Poder de ...)` /
+      `(Material Especial)` / `(Veneno)` / `(Catalisador)` / `(Acessório)`,
+      `Corpo a Corpo Conforme`, `Errata:`, `Baú Secreto`, `Personagens <Tipo>`
+      e `Tabela N:` (dígito único).
 
 rules:
   proposal:

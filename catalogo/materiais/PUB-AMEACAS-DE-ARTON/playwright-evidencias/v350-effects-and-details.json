@@ -1,0 +1,161 @@
+{
+  "counts": {
+    "ameacas": 492,
+    "armas": 20,
+    "equipamentos": 30,
+    "consumiveis": 24,
+    "tesouros": 18,
+    "magias": 7,
+    "racas": 29,
+    "poderes": 320,
+    "tabelas": 32,
+    "diarios": 6,
+    "macros": 8
+  },
+  "riniteMatches": [
+    "Doença: Rinite Feérica"
+  ],
+  "riniteSheetOk": true,
+  "oxxRendered": true,
+  "effRes": {
+    "before": {
+      "pmMax": 0,
+      "swim": 0,
+      "dipl": 1
+    },
+    "after": {
+      "pmMax": 0,
+      "swim": 0,
+      "dipl": 1,
+      "allEffects": [
+        {
+          "name": "Fragmento de Filactério (+20 PM)",
+          "disabled": true,
+          "origin": "Actor.FfnsgIJn1RzisyJI.Item.bfn1UWX7EvGNBVHZ"
+        },
+        {
+          "name": "Familiar: Aquin'ne — Familiar (natação 9m, respirar/conjurar na água)",
+          "disabled": true,
+          "origin": "Actor.FfnsgIJn1RzisyJI.Item.ogxOv37e1OuG2HN6"
+        },
+        {
+          "name": "Algravia (+1 perícias de Carisma)",
+          "disabled": true,
+          "origin": "Actor.FfnsgIJn1RzisyJI.Item.PA6qb01RdJ9ARtOp"
+        }
+      ]
+    },
+    "deltas": {
+      "pm": 0,
+      "swim": 0,
+      "dipl": 0
+    },
+    "itemDebug": [
+      {
+        "name": "Fragmento de Filactério",
+        "type": "equipamento",
+        "effs": [
+          {
+            "name": "Fragmento de Filactério (+20 PM)",
+            "disabled": false,
+            "transfer": true,
+            "changes": [
+              {
+                "key": "system.attributes.pm.bonus.total",
+                "value": "20",
+                "mode": 2,
+                "priority": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Familiar: Aquin'ne",
+        "type": "poder",
+        "effs": [
+          {
+            "name": "Familiar: Aquin'ne — Familiar (natação 9m, respirar/conjurar na água)",
+            "disabled": false,
+            "transfer": true,
+            "changes": [
+              {
+                "key": "system.attributes.movement.swim.base",
+                "value": "9",
+                "mode": 5,
+                "priority": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Algravia",
+        "type": "consumivel",
+        "effs": [
+          {
+            "name": "Algravia (+1 perícias de Carisma)",
+            "disabled": false,
+            "transfer": true,
+            "changes": [
+              {
+                "key": "system.pericias.ades.outros",
+                "value": "1",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.pericias.atua.outros",
+                "value": "1",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.pericias.dipl.outros",
+                "value": "1",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.pericias.enga.outros",
+                "value": "1",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.pericias.inti.outros",
+                "value": "1",
+                "mode": 2,
+                "priority": 20
+              },
+              {
+                "key": "system.pericias.joga.outros",
+                "value": "1",
+                "mode": 2,
+                "priority": 20
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "spellTest": {
+    "name": "Miasma Mefítico",
+    "resAttr": "sab",
+    "resPer": "",
+    "resTxt": "Fortitude (veja texto)",
+    "rollFormula": "5d6",
+    "dmgTotal": 16
+  },
+  "journalUuidCheck": {
+    "sampled": 15,
+    "ok": 15,
+    "broken": 0
+  },
+  "pageErrors": [
+    "NetworkError: Failed to execute 'importScripts' on 'WorkerGlobalScope': The script at 'https://lipesrpg.com.br/scripts/workers/image-compressor.js' failed to load.\n    at _handleInitializeWorker (https://lipesrpg.com.br/scripts/worker.js:71:18)\n    at onmessage (https://lipesrpg.com.br/scripts/worker.js:41:24)"
+  ],
+  "consoleErrors": [],
+  "timestamp": "2026-12-29T00:51:33.257Z"
+}

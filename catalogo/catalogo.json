@@ -6473,13 +6473,13 @@
       "arquivo_fonte": "C:\\Users\\simoe\\OneDrive\\Documentos\\t20\\T20\\T20_valido\\Tormenta_20_JdA_Bestiario_de_Arton.pdf",
       "tamanho_bytes": 84397091,
       "modificado_em": "2026-12-05T05:01:21.440Z",
-      "hash_fonte": null,
-      "status": "REGISTRADO",
+      "hash_fonte": "sha256:4dc0c064d58c338b6bd6075fa0d90c33c0a57e01f8959123db80bcef81aad71c",
+      "status": "EM_DIGESTAO",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
-      "iteracoes_loop": 0,
-      "atualizado_em": "2026-12-27T07:48:50.481Z",
+      "iteracoes_loop": 1,
+      "atualizado_em": "2026-12-30T13:41:41.582Z",
       "contagem": {
         "total": 0,
         "atores": 0,
@@ -6489,7 +6489,19 @@
         "diarios": 0,
         "tabelas": 0,
         "macros": 0,
-        "playlists": 0
+        "playlists": 0,
+        "candidatos": 273
+      },
+      "cobertura_extracao": "94% (183/194)",
+      "sistema_era": "T20",
+      "contagem_candidatos": {
+        "atores": 99,
+        "itens": 0,
+        "magias": 93,
+        "diarios": 26,
+        "tabelas": 55,
+        "macros": 0,
+        "total": 273
       }
     },
     "PUB-BESTIARIO-FOLCLORE": {

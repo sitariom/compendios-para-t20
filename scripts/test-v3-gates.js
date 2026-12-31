@@ -1198,3 +1198,113 @@ test('Gate D25 bloqueia chaves inexistentes em tracos.resistencias (crash res.bo
   ]);
   assert.equal(okRes.bad, 0);
 });
+
+test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/perigo, 7 raças, 103 poderes, 2 magias, 2 armas, 4 equip, 7 cons, 23 tes, 10 tab, 7 diários, 7 macros, Errata p. 190)', async () => {
+  const pathMod = require('path');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const base = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'bestiario-de-arton');
+  const readDocs = async (packName) => withReadOnlyPack(pathMod.join(base, packName), async (db) => {
+    const out = [];
+    for await (const [k, raw] of db.iterator()) {
+      out.push([k, typeof raw === 'string' ? JSON.parse(raw) : raw]);
+    }
+    return out;
+  });
+
+  const actorDocs = await readDocs('pub-best-art-ameacas');
+  const npcs = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'npc').map(([, d]) => d);
+  const hazards = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'hazard').map(([, d]) => d);
+  const aFolders = actorDocs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => d);
+  const embeddedWeapons = actorDocs.filter(([k, d]) => k.startsWith('!actors.items!') && d.type === 'arma').map(([, d]) => d);
+  assert.equal(npcs.length, 182);
+  assert.equal(hazards.length, 1);
+  assert.ok(npcs.every((a) => String(a.prototypeToken?.texture?.src || '').includes('/assets/tokens/2mtt/')));
+  assert.ok(!aFolders.some((f) => f.name === 'Atores' && !f.folder));
+  assert.ok(!embeddedWeapons.some((w) => /^(e|ou|mais)\s+/i.test(w.name)), 'Nenhuma arma embutida deve iniciar com E/Ou/Mais');
+  const boss = npcs.find((a) => a.name === 'Ankhenaten (Chefe Final — Mestra da Fonte)');
+  assert.ok(boss);
+  assert.equal(boss.system.attributes.pv.max, 1520);
+  assert.equal(boss.system.attributes.pm.max, 171);
+  const rodro = npcs.find((a) => a.name === 'Rodrocentar');
+  assert.ok(rodro && /Âmbar dourado/i.test(rodro.system.detalhes.tesouro || ''));
+  const rodroMordida = actorDocs.find(([k, d]) => k.startsWith(`!actors.items!${rodro._id}.`) && d.name === 'Mordida')?.[1];
+  assert.ok(rodroMordida && /6d20\+90/.test(rodroMordida.system?.description?.value || ''));
+  const saedius = npcs.find((a) => a.name === 'Saedius Caecilianus');
+  assert.ok(saedius && !/gl[áa]dio\s+gl[áa]dio/i.test(saedius.system?.detalhes?.biography?.value || ''));
+  const loboB = npcs.find((a) => a.name === 'Lobisomem Bárbaro');
+  const loboF = npcs.find((a) => a.name === 'Lobisomem Fidalgo');
+  assert.ok(loboB && actorDocs.filter(([k, d]) => k.startsWith(`!actors.items!${loboB._id}.`) && d.type === 'arma').length >= 3);
+  assert.ok(loboF && actorDocs.filter(([k, d]) => k.startsWith(`!actors.items!${loboF._id}.`) && d.type === 'arma').length >= 3);
+  // Errata p. 190 spot-checks
+  assert.equal(npcs.find((a) => a.name === 'Grifilho').system.detalhes.tipo, 'ani');
+  assert.equal(npcs.find((a) => a.name === 'Nogg').system.detalhes.tipo, 'con');
+  assert.equal(npcs.find((a) => a.name === 'Salamandra Plebeia').system.detalhes.tipo, 'esp');
+  assert.ok(npcs.find((a) => a.name === 'Khelk’kar Bruto').system.detalhes.raca.includes('khelk'));
+
+  const races = (await readDocs('pub-best-art-racas')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(races.length, 7);
+  assert.equal(races.find((r) => r.name === 'Manotauro').system.atributos.sab, -1);
+  assert.ok(races.find((r) => r.name === 'Vampiro').system.atributosDinamicos.description.includes('+1 em dois'));
+  assert.ok(races.every((r) => Array.isArray(r.system?.grants) && r.system.grants[0]?.choices?.length > 0));
+
+  const magias = (await readDocs('pub-best-art-magias')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(magias.length, 2);
+  assert.equal(magias.find((m) => m.name === 'Megalon').system.escola, 'tra');
+  assert.equal(magias.find((m) => m.name === 'Conjurar Noggs').system.escola, 'con');
+
+  const poderes = (await readDocs('pub-best-art-poderes')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(poderes.length, 103);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Parceiro: ')).length, 26);
+  assert.ok(/montaria \(pequeno\)/i.test(poderes.find((p) => p.name === 'Parceiro: Chacal').system.description.value));
+  assert.equal(poderes.filter((p) => p.name.startsWith('Bênção Vampírica: ')).length, 11);
+  assert.ok(poderes.some((p) => p.name === 'Alma da Fornalha (Poder de Raça)'));
+  assert.equal(poderes.filter((p) => p.name.startsWith('Chassi de Golem: ')).length, 2);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Fonte de Poder: ')).length, 6);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Emanação: ')).length, 4);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Parte Modular: ')).length, 12);
+  assert.ok(poderes.some((p) => p.name === 'Controlar Licantropia' && p.system.subtipo === 'destino'));
+  assert.equal(poderes.filter((p) => p.name.includes('(Lobisomem)')).length, 7);
+
+  const armas = (await readDocs('pub-best-art-armas')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(armas.length, 2);
+  assert.ok(armas.some((w) => w.name === 'Machado de Lenha'));
+  assert.ok(armas.some((w) => w.name === 'Gládio'));
+
+  const equip = (await readDocs('pub-best-art-equipamentos')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(equip.length, 4);
+  assert.ok(equip.some((e) => e.name === 'Amuleto de Neruíte'));
+
+  assert.equal((await readDocs('pub-best-art-consumiveis')).filter(([k]) => k.startsWith('!items!')).length, 7);
+  assert.equal((await readDocs('pub-best-art-tesouros')).filter(([k]) => k.startsWith('!items!')).length, 23);
+  assert.equal((await readDocs('pub-best-art-tabelas')).filter(([k]) => k.startsWith('!tables!')).length, 10);
+  assert.equal((await readDocs('pub-best-art-diarios')).filter(([k]) => k.startsWith('!journal!')).length, 7);
+  assert.equal((await readDocs('pub-best-art-macros')).filter(([k]) => k.startsWith('!macros!')).length, 7);
+});
+
+test('Gate D26 bloqueia conjunções em nomes de arma, palavras duplicadas, ícones quebrados e multiforma sem arma', () => {
+  const { checkPackD26Hygiene } = require('./lib/d26-hygiene-rules');
+  const { scanPdfPages } = require('./audit-pdf-completeness');
+
+  const badDocs = [
+    { key: '!actors!a1', doc: { _id: 'a1', type: 'npc', name: 'Saedius Teste', system: { detalhes: { biography: { value: '<p>Equipamento: gládio gládio certeiro.</p>' } } } } },
+    { key: '!actors!a2', doc: { _id: 'a2', type: 'npc', name: 'Lobisomem Teste', system: { detalhes: { biography: { value: '<p>Mudança de Forma: Forma Híbrida.</p>' } } } } },
+    { key: '!actors.items!a1.w1', doc: { _id: 'w1', type: 'arma', name: 'E chifres' } },
+    { key: '!tables!t1', doc: { _id: 't1', name: 'Tabela Teste', img: 'systems/tormenta20/icons/poderes/concedidos-morte.webp' } }
+  ];
+  const errs = checkPackD26Hygiene(badDocs, { strict: true });
+  assert.ok(errs.some((e) => e.message.includes('conjunção/pontuação')));
+  assert.ok(errs.some((e) => e.message.includes('gládio gládio')));
+  assert.ok(errs.some((e) => e.message.includes('não verificado/quebrado')));
+  assert.ok(errs.some((e) => e.message.includes('multiforma')));
+
+  const scan = scanPdfPages([{
+    pagina: 1,
+    texto: 'Controlar Licantropia (Poder de Destino)\nCorpo a Corpo Conforme sua forma.\nTesouro: CD 32 para extrair.\nMaterial Especial T$ 300 0,5 espaço\nTabela 1: Poderes de Raça\nErrata: Bestiário de Arton'
+  }]);
+  assert.equal(scan.extractablePages.length, 1);
+  assert.equal(scan.itemSpecPages.length, 1);
+  assert.equal(scan.parentheticalDefs.length, 1);
+  assert.equal(scan.multiFormPages.length, 1);
+  assert.equal(scan.specialSubsystems.length, 1);
+  assert.ok(scan.tables.some(([id]) => id === '1'));
+});
