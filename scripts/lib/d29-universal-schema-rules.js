@@ -89,9 +89,14 @@ function checkUniversalPackRules(docs, { strict = false } = {}) {
         if (/catalogad[ao]\s+no\s+Besti[áa]rio\s+de\s+Arton|conhecida\s+nos\s+relatos\s+de\s+exploradores|desafiar\s+grupos\s+inteiros\s+com\s+sua\s+presen[çc]a\s+marcante/i.test(bioBody)) {
           err(name, 'Gate D31 [npc]: biografia genérica (boilerplate) proibida — use descrição narrativa do PDF');
         }
-        const abLeak = bioBody.match(/\b(?:Agarrar\s+Aprimorado|Parceiro\s+(?:O|A|Um)\s|Ela\s+aumenta\s+o\s+tamanho|Habilidades\s+dos\s+|Pistoleiro\s+mec[âa]nico|Grifo-rei\s+Grifo-rei|Aranha-[óo]ssea\s+Aranha-[óo]ssea)\b|\((?:Livre|Rea[çc][ãa]o|Padr[ãa]o|Completa|Movimento)\)/i);
+        const abLeak = bioBody.match(/\b(?:Agarrar\s+Aprimorado|Parceiro\s+(?:O|A|Um)\s|Ela\s+aumenta\s+o\s+tamanho|Habilidades\s+dos\s+|Pistoleiro\s+mec[âa]nico|Grifo-rei\s+Grifo-rei|Aranha-[óo]ssea\s+Aranha-[óo]ssea|Falsa\s+vidente\s+Falsa\s+vidente|Grifo\s+celestial\s+Grifo\s+celestial)\b|\((?:Livre|Rea[çc][ãa]o|Padr[ãa]o|Completa|Movimento)(?:[,)\s])/i);
         if (abLeak && !/^Pistoleiro Mec[âa]nico$/i.test(name)) {
           err(name, `Gate D31 [npc]: vazamento de habilidade/parceiro/cabeçalho na biografia ("${abLeak[0]}")`);
+        }
+        // Gate D31 v3: bloqueia bullets de magia/poder, custos PM, fragmentos de regra e início truncado (ex.: Mestre da Feitiçaria Rubra, Falso Vidente)
+        const bioRuleLeak = bioBody.match(/•|\b\d+\s*PM\b|\b\d+d\d+(?:\s*[+\-]\s*\d+)?\b|pontos\s+de\s+dano|\bCD\s+\d+\b|vendid[oa]s?\s+com|\d+%\s+de\s+desconto|Pontos\s+de\s+Vida\.\s*\d|\bMestre:\s+seu\s+deslocamento|\bSe\s+falhar,\s+pelas\s+pr[óo]ximas|\bSe\s+houver\s+uma\s+parede\s+ou\s+outro|\bSe\s+acumular\s+uma\s+penalidade/i);
+        if (bioRuleLeak && !/^Melhor Amigo\b/i.test(name) && !/^Armadilhas Vivas$/i.test(name)) {
+          err(name, `Gate D31 [npc]: bloco de regra/magia/fragmento vazado na biografia ("${bioRuleLeak[0]}")`);
         }
       }
       const resKeys = Object.keys(doc.system?.tracos?.resistencias || {});

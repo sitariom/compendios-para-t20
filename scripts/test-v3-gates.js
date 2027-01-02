@@ -1696,4 +1696,23 @@ test('Gate D25 bloqueia chaves inválidas em !actors.items.effects! e Gate D31 b
   ], { strict: true });
   assert.ok(d31Errs.some((e) => e.message.includes('sentidos.custom')));
   assert.ok(d31Errs.some((e) => e.message.includes('poder embutido')));
+
+  // Gate D31 v3: bullets/PM/fragmentos de regra (Mestre da Feitiçaria Rubra, Falso Vidente)
+  const v3Errs = checkUniversalPackRules([
+    {
+      key: '!actors!r1',
+      doc: {
+        _id: 'r1', type: 'npc', name: 'Mestre Rubro Teste',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: 'T', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>• Flecha Ácida (Padrão, 4 PM) causa 4d6 pontos de dano.</p>' } } }
+      }
+    },
+    {
+      key: '!actors!r2',
+      doc: {
+        _id: 'r2', type: 'npc', name: 'Falso Vidente Teste',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: 'T', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>º ou 2º círculo são vendidos com 20% de desconto.</p>' } } }
+      }
+    }
+  ], { strict: true });
+  assert.ok(v3Errs.filter((e) => e.message.includes('bloco de regra')).length >= 2);
 });

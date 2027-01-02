@@ -37,7 +37,8 @@
       "int": -5,
       "sab": -1,
       "car": 0
-    }
+    },
+    "cleanLore": "Monstros zumbis surgem da prática de necromantes experientes ou de cadáveres de feras poderosas abandonados em regiões maculadas por energias profanas. A mantícora zumbi preserva o corpo descomunal e as asas coriáceas da fera original, agora putrefatas e movidas por fome incansável sob o comando silencioso de seu criador ou de instintos sombrios."
   },
   "Quimera Zumbi": {
     "typeLabel": "Morto-vivo",
@@ -185,7 +186,8 @@
       "furt": 14,
       "guer": 9,
       "sobr": 16
-    }
+    },
+    "cleanLore": "Elfos-do-gelo são descendentes de elfos que migraram para as Montanhas Uivantes após a queda de Glórienn, em busca de uma terra e de uma divindade que pudessem protegê-los. Lá encontraram o amparo de Beluhga, a Dragoa-Rainha do Gelo, e ao longo dos séculos sofreram transformações que os adaptaram ao ambiente inóspito. Ainda existem poucos elfos-do-gelo em Arton, vivendo em pequenas aldeias independentes defendidas por campeões veteranos."
   },
   "Drachnir": {
     "typeLabel": "Morto-vivo",
@@ -578,7 +580,8 @@
       "ades": 4,
       "atle": 11,
       "sobr": 7
-    }
+    },
+    "cleanLore": "Lobisomens são humanoides capazes de se transformar em feras animalescas, carregando o que muitos consideram uma dádiva sombria mas que, na verdade, é uma maldição criada por Megalokk. Aqueles que decidem se isolar da civilização costumam procurar outros seres acometidos pela mesma praga, formando bandos de homens-fera ferozes que vagam pelos ermos sob o luar."
   },
   "Lobisomem Fidalgo": {
     "cacRaw": "Espada bastarda +36 (4d10+16, 19), garra +38 (3d12+18) e mordida +38 (3d12+18).",
@@ -829,7 +832,8 @@
       "intu": 21,
       "mist": 20,
       "reli": 21
-    }
+    },
+    "cleanLore": "Vultos noturnos são feitos da essência das trevas: sua pele é completamente negra, lisa e sem pelos, como se estivessem banhados em um visco sombrio capaz de absorver a luz ao redor. Vivem em lugares abandonados e protegidos do sol, como necrópoles, templos antigos e cemitérios subterrâneos. Inteligentes e pacientes, tramam igualmente contra os vivos e os não vivos com planos complexos e implacáveis."
   },
   "Rhayrachay": {
     "typeLabel": "Espírito",
@@ -899,7 +903,8 @@
       "inti": 12,
       "mist": 9,
       "reli": 12
-    }
+    },
+    "cleanLore": "Longe de ser impotente em combate, ceifeiros sombrios são mestres absolutos no uso da foice de guerra, arma que adquire poderes sobrenaturais em suas mãos. Criaturas de trevas e silêncio, surgem como arautos implacáveis da morte, completamente indiferentes à dor e à súplica."
   },
   "Elfo-do-Gelo Acólito da Geada": {
     "typeLabel": "Humanoide",
@@ -1210,5 +1215,41 @@
   },
   "Saedius Caecilianus": {
     "abilitiesRaw": "Bloqueio com Escudo (Reação) Quando sofre dano pela primeira vez em cada rodada, Saedius Caecilianus recebe redução de dano 20 contra esse dano. Ele só pode usar esta habilidade se estiver empunhando um escudo. Falange (Movimento) Se Caecilianus estiver usando um escudo e estiver adjacente a um aliado com esta habilidade, pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência. Gládio Sanguinário Uma criatura viva atingida pelo gládio de Caecilianus fica sangrando. Essa perda de PV é cumulativa — uma criatura atingida duas vezes perde 2d6 PV por sangramento por rodada. Legado Condenado Caecilianus emana uma aura de energia negativa com 30m de raio. Dentro dessa área, dano de trevas e PV curados por trevas são maximizados, e, quando um membro da Legião faz um teste, rola dois dados e usa o melhor resultado. Resoluto (Livre) Uma vez por rodada, Caecilianus refaz um teste de resistência contra uma condição (como enfeitiçado, paralisado etc.) que o esteja afetando. O segundo teste recebe um bônus de +5 e, se ele passar, cancela o efeito. Caecilianus só pode usar esta habilidade uma vez por efeito."
+  },
+  "Catóblepa": {
+    "cleanLore": "Com um comportamento tão amalgamado quanto sua aparência, os bizarros catóblepas são, ao mesmo tempo, onívoros pacatos e predadores selvagens. Geralmente alimentam-se apenas de plantas e carniça, mas, quando experimentam carne fresca, despertam um apetite voraz e agressivo. Habitam pântanos e áreas alagadiças, mantendo covis ocultos pela vegetação. Seu olhar mortal e seu mugido hipnótico tornam mesmo os indivíduos mais calmos terrivelmente perigosos."
+  },
+  "Devolvido Predador": {
+    "cleanLore": "Os camponeses de andar trôpego e cobertos de lama se aproximam de forma ameaçadora. O cheiro pungente de terra úmida, os restos de raízes pendendo de seus corpos e a expressão facial desprovida de vida indicam que não são pessoas comuns, mas algo que já cruzou a fronteira da morte. Nem todos os mortos-vivos são resultado de energias necromânticas: às vezes, a própria terra rejeita aqueles que a tomam como último descanso, condenando seus cadáveres a uma tenebrosa não vida."
+  },
+  "Empalhado Serviçal": {
+    "cleanLore": "Empalhados são mortos-vivos criados a partir da combinação de taxidermia e necromancia. Toda a carne do cadáver é removida, preservando apenas esqueleto e pele preenchidos com palha seca, enquanto os olhos são substituídos por contas de vidro ou pedras translúcidas. Comuns nos ermos sob serviço de conjuradores rurais, costumam ser empregados como guardas e serviçais."
+  },
+  "Falso Vidente": {
+    "cleanLore": "Nas tavernas mais movimentadas de Arton, uma variedade de trambiqueiros, golpistas e encrenqueiros aguarda oportunidades de obter alguns tibares de forma ilícita ou extorquir informações. O falso vidente é um elfo astuto de sorriso inofensivo que lê cartas e palmas para clientes crédulos, inventando presságios sombrios e vendendo conselhos inúteis. Se desmascarado, prefere safar-se através da lábia ou de uma fuga ousada."
+  },
+  "Guardião de Palha": {
+    "cleanLore": "O que à primeira vista parece ser um espantalho ainda sem roupas subitamente começa a se mexer. Do tamanho de um humano adulto, a criatura é feita de longos feixes de vime e capim seco, unidos com tiras de cipó e vinhas. Seus braços terminam em dedos secos que se fecham na forma de punhos. Guardiões de palha são construtos simples encontrados nos ermos mais distantes, criados com materiais vegetais e animados magicamente para proteger plantações e refúgios rurais."
+  },
+  "Inumano General": {
+    "cleanLore": "Os guerreiros de aparência cadavérica têm a pele pálida e áspera, parecendo forçosamente esticada sobre os ossos, cabelos cinzentos e olhos amarelados. Suas armas e armaduras parecem ter pertencido a um campo de batalha de um passado longínquo. Por vezes confundidos com zumbis, inumanos são mortos-vivos inteligentes surgidos de combatentes cruéis que não foram reanimados por necromantes, mas por seu próprio ódio e brutalidade."
+  },
+  "Mestre da Feitiçaria Rubra": {
+    "cleanLore": "Como muitos lefou, o indivíduo exibe mutações marcantes causadas pela Tormenta, mas a influência da Tempestade Rubra não se limita ao corpo: quando profere as primeiras palavras arcanas, fica claro que a corrupção também domina sua magia. Feiticeiros rubros cujo sangue foi corrompido abraçam profundamente esse poder, encarando as transformações do corpo e da mente não como um preço a pagar, mas como uma dádiva devastadora."
+  },
+  "Pileus Colosso (estágio um)": {
+    "cleanLore": "Pileus são mortos-vivos astutos e inteligentes cuja existência é motivada pela busca incessante por poder. Alguns lideram grandes exércitos para conquistar territórios, enquanto outros dedicam-se a pesquisas arcanas e rituais proibidos semelhantes à transformação em liches. Em comum, todos compartilham ambição desmedida, crueldade ilimitada e a singular capacidade de transitar entre estágios distintos ao serem derrotados."
+  },
+  "Salamandra Guerreira": {
+    "cleanLore": "Salamandras são espíritos ligados ao fogo e às chamas — seus corpos exalam um calor intenso que irrompe em labaredas quando necessário, e mesmo em repouso emanam um suave brilho flamejante. Capazes de adentrar as mais intensas fornalhas, moldam metais em brasa com as próprias mãos, forjando armas e armaduras de qualidade capaz de rivalizar com a dos anões. Suas guerreiras protegem essas oficinas ígneas com disciplina implacável."
+  },
+  "Vampiro Caçador da Neve": {
+    "cleanLore": "Vampiros são filhos das trevas encontrados em diversas partes de Arton, frequentemente adaptados à cultura e à geografia local. Enquanto os fidalgos de Aslothia vivem sob um verniz de aristocracia, caçadores que espreitam as terras geladas adaptaram-se ao frio extremo, sobrevivendo em cavernas e ruínas isoladas nas montanhas para emboscar viajantes durante as longas noites de inverno."
+  },
+  "Anão Brigão": {
+    "cleanLore": "Nas tavernas mais agitadas de Arton, nem todo frequentador busca descanso ou boas histórias. O anão brigão é um encrenqueiro veterano movido a cerveja forte e orgulho ferido, sempre pronto a transformar uma encarada ou piada mal contada em confusão generalizada com mesas voando e punhos fechados."
+  },
+  "Limpa-Túneis": {
+    "cleanLore": "Em um primeiro momento, ecoam rangidos metálicos e o bater ritmado de engrenagens pelos corredores subterrâneos, até que uma grande geringonça metálica preenche toda a largura do túnel. Projetado originalmente por anões em parceria inesperada com engenhoqueiros goblins para lidar com detritos, o limpa-túneis passou a ser empregado também como defesa contra limos, invasores e aventureiros indesejados."
   }
 }

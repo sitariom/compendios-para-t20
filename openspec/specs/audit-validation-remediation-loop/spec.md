@@ -612,3 +612,8 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
 - **THEN** Gate D31 v2 reports both defects explicitly and exits non-zero
 
+#### Scenario: Gate D31 v3 blocks bullets, PM, dice, CD, and rule fragments in NPC biographies
+- **GIVEN** an NPC actor whose narrative biography contains `(Padrão, 4 PM)`, `•`, `4d6 pontos de dano`, `CD 20`, or `20% de desconto`
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
+- **THEN** Gate D31 v3 fails explicitly while preserving narrative prose such as `"Cada ponto de dano"`
+

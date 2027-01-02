@@ -565,3 +565,8 @@ Every `npc` actor biography body outside the two canonical `<blockquote>` elemen
 - **GIVEN** an NPC actor with `system.attributes.sentidos.custom` containing `Defesa 53, Fort +30` or an embedded `Item:poder` containing a PDF footer such as `173 Criaturas 174`
 - **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
 - **THEN** Gate D31 v2 reports both defects explicitly and exits non-zero until cleaned at the source
+
+#### Scenario: Gate D31 v3 rejects bulleted spells, PM costs, dice, CD, and rule fragments in biographies
+- **GIVEN** an NPC actor whose narrative biography contains `• Flecha Ácida (Padrão, 4 PM) causa 4d6 pontos de dano` or `º ou 2º círculo são vendidos com 20% de desconto`
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
+- **THEN** Gate D31 v3 reports each leaked rule block explicitly and exits non-zero until replaced with clean PDF lore
