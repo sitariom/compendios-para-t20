@@ -35,25 +35,38 @@ function checkPackD27Fidelity(docs, { strict = false } = {}) {
 
     if (!strict) continue;
 
-    // Em modo estrito: nenhum item de arma pode usar proposito inválido "ataque-a-distancia" / "distancia"
+    // Em modo estrito: nenhum item de arma pode usar proposito inválido "ataque-a-distancia" / "distancia" nem empunhadura "uma-mao"
     if ((key.startsWith('!actors.items!') || key.startsWith('!items!')) && doc.type === 'arma') {
       const prop = String(doc.system?.proposito || '');
       if (prop === 'ataque-a-distancia' || (prop && !VALID_PROPOSITOS.has(prop))) {
         errs.push({ where: doc.name, message: `Gate D27: arma usa proposito inválido "${prop}" (use "corpo-a-corpo", "disparo" ou "arremesso")` });
       }
+      if (doc.system?.empunhadura === 'uma-mao') {
+        errs.push({ where: doc.name, message: 'Gate D27: arma usa empunhadura "uma-mao" (use "uma", "duas" ou "leve")' });
+      }
     }
 
-    if (key.startsWith('!actors.items!') && doc.type === 'poder' && /^Habilidades\s+de\s+/i.test(doc.name)) {
-      errs.push({ where: doc.name, message: 'Gate D27: poder blob "Habilidades de <Nome>" proibido — separe em poderes atômicos individuais' });
+    // Em modo estrito: poderes embutidos não podem ser blobs nem lixo de parser de statblock
+    if (key.startsWith('!actors.items!') && doc.type === 'poder') {
+      if (/^Habilidades\s+de\s+/i.test(doc.name)) {
+        errs.push({ where: doc.name, message: 'Gate D27: poder blob "Habilidades de <Nome>" proibido — separe em poderes atômicos individuais' });
+      }
+      if (/^(Corpo\s+a\s+Corpo|À\s+Dist[âa]ncia|Deslocamento|M[ée]di[oa]|Grande|Enorme|Colossal|Pequen[oa]|Min[úu]scul[oa]|Até|Dano|Magias|Magia|Ataque|Olhar)$/i.test(doc.name.trim())) {
+        errs.push({ where: doc.name, message: `Gate D27: poder embutido com nome inválido/truncado "${doc.name}"` });
+      }
     }
 
     if (key.startsWith('!actors!') && doc.type === 'npc') {
       const bio = String(doc.system?.detalhes?.biography?.value || '');
-      if (/surge no horizonte \(ND\s/i.test(bio)) {
+      if (/surge no horizonte \(ND\s|N[ãa]o confunda o sil[êe]ncio de|Meu nome ecoa como|Cada viajante que atravessa o caminho de|Pague o respeito devido a|Os mapas velhos erram quando ignoram|Voc[êe]s ouviram boatos de taverna sobre|Se vieram negociar com/i.test(bio)) {
         errs.push({ where: doc.name, message: 'Gate D27: citação genérica de template detectada na biografia' });
       }
-      if (/Registro de campo referente a\s/i.test(bio)) {
+      if (/Registro de campo referente a\s|Um sobrevivente jurou me pagar uma caneca|Comparei tr[êe]s relatos antigos sobre|Entre poeira e tinta borrada, registrei|Se um editor perguntar por que manchei|Anotei no caderno da Gazeta que|Os veteranos de Valkaria trocam olhares|Guardei esta ficha com clipe duplo/i.test(bio)) {
         errs.push({ where: doc.name, message: 'Gate D27: reporte genérico de Grunk detectado na biografia' });
+      }
+      const walk = doc.system?.attributes?.movement?.walk;
+      if (typeof walk !== 'object' || walk === null || typeof walk.base !== 'number') {
+        errs.push({ where: doc.name, message: 'Gate D27: system.attributes.movement.walk deve ser objeto { base: number, bonus: [] }' });
       }
       const resTxt = String(doc.system?.detalhes?.resistencias || '');
       if (/(?:redu[çc][ãa]o\s+de|imunidade\s+a\s+(?:[áa]cido|corte|eletricidade|ess[êe]ncia|fogo|frio|impacto|luz|ps[íi]quico|perfura[çc][ãa]o|trevas)|vulnerabilidade\s+a)/i.test(resTxt)) {
@@ -65,11 +78,18 @@ function checkPackD27Fidelity(docs, { strict = false } = {}) {
       }
     }
 
+    if (key.startsWith('!items!') && doc.type === 'equipamento' && doc.system?.equipado === true) {
+      errs.push({ where: doc.name, message: 'Gate D27: equipamento de compêndio não deve vir com equipado=true' });
+    }
+
     if (key.startsWith('!items!') && doc.type === 'poder') {
       const custo = Number(doc.system?.ativacao?.custo || 0);
       const exec = String(doc.system?.ativacao?.execucao || 'passive');
       if (custo > 0 && exec === 'passive') {
         errs.push({ where: doc.name, message: `Gate D27: poder tem custo=${custo} PM mas execucao="passive" (defina action/move/free/full/reaction)` });
+      }
+      if (/^Parceiro:\s+/i.test(doc.name) && (!Array.isArray(doc.effects) || doc.effects.length === 0)) {
+        errs.push({ where: doc.name, message: 'Gate D27: item Parceiro sem ActiveEffects por nível (disabled: true, transfer: true)' });
       }
     }
   }

@@ -19,6 +19,7 @@ const path = require('path');
 const zlib = require('zlib');
 const { withReadOnlyPack } = require('./pack-discovery');
 const { D24_STRICT_MATERIALS, checkActorTokenRules } = require('./lib/d24-token-rules');
+const { D27_STRICT_MATERIALS, checkPackD27Fidelity } = require('./lib/d27-actor-fidelity-rules');
 
 const ROOT = path.resolve(__dirname, '..');
 
@@ -62,13 +63,24 @@ function scanPdfPages(pages) {
   const itemSpecPages = [];
   const parentheticalDefs = [];
   const multiFormPages = [];
+  const swappedColPages = [];
+  const multiHitWeapons = [];
   const specialSubsystems = [];
   const tables = new Map();
   for (const p of pages) {
     const txt = String(p.texto || '');
+    const flat = txt.replace(/\r?\n/g, ' ');
     const pNum = p.pagina ?? '?';
     if (txt.trim().length < 80) {
       lowTextPages.push(pNum);
+    }
+    const iDef = flat.search(/Defesa\s+\d+/i);
+    const iFor = flat.search(/For\s+[+\-−–—\d]+\s*,\s*Des\s+[+\-−–—\d]+\s*,\s*Con/i);
+    if (iFor >= 0 && iDef >= 0 && iFor < iDef) {
+      swappedColPages.push(pNum);
+    }
+    for (const wm of flat.matchAll(/([A-Za-zÀ-ú'’\- ]{2,35})\s+x([2-6])\s+\+\d+/gi)) {
+      multiHitWeapons.push({ pdfPage: pNum, label: `${wm[1].trim()} x${wm[2]}` });
     }
     if (/(?:usando a magia|novos aprimoramentos|adicione a ela os\s+seguintes aprimoramentos)/i.test(txt) || /\+\d+\s*PM\s*(?:\([^)]+\))?\s*:/.test(txt)) {
       const pmCount = (txt.match(/\+\d+\s*PM\s*(?:\([^)]+\))?\s*:/.g) || []).length;
@@ -112,6 +124,8 @@ function scanPdfPages(pages) {
     itemSpecPages,
     parentheticalDefs,
     multiFormPages,
+    swappedColPages,
+    multiHitWeapons,
     specialSubsystems,
     tables: [...tables.entries()].sort((a, b) => a[0].localeCompare(b[0]))
   };
@@ -150,6 +164,12 @@ async function auditMaterial(materialId, { strict = false } = {}) {
   if (pdfReport.multiFormPages.length) {
     console.log(`  ⚠ NPCs multiforma ("Corpo a Corpo Conforme"): PDF pp. ${pdfReport.multiFormPages.join(', ')}`);
   }
+  if (pdfReport.swappedColPages.length) {
+    console.log(`  ⚠ Páginas 2-colunas invertidas (For/Des antes de Defesa): ${pdfReport.swappedColPages.length} (${pdfReport.swappedColPages.join(', ')})`);
+  }
+  if (pdfReport.multiHitWeapons.length) {
+    console.log(`  Armas multi-ataque (xN antes de +atk): ${pdfReport.multiHitWeapons.length}`);
+  }
   if (pdfReport.specialSubsystems.length) {
     console.log(`  Subsistemas especiais / Errata / Encartes: ${pdfReport.specialSubsystems.map((s) => `p.${s.pdfPage}(${s.hits.join('/')})`).join(', ')}`);
   }
@@ -184,7 +204,10 @@ async function auditMaterial(materialId, { strict = false } = {}) {
         redundantMov++;
       }
     }
-    console.log(`  Pack de atores: ${actors.length} atores | issues D24: ${issues.length} | pasta "Atores": ${genericAtores} | detalhes.movimento redundante: ${redundantMov}`);
+    const isStrictD27 = D27_STRICT_MATERIALS.has(materialId);
+    const d27Errs = checkPackD27Fidelity(docs.map(([key, doc]) => ({ key, doc })), { strict: isStrictD27 });
+    for (const e of d27Errs) issues.push(`${e.where}: ${e.message}`);
+    console.log(`  Pack de atores: ${actors.length} atores | issues D24/D27: ${issues.length} | pasta "Atores": ${genericAtores} | detalhes.movimento redundante: ${redundantMov}`);
     for (const i of issues.slice(0, 20)) console.log(`    ❌ ${i}`);
   } else {
     console.log('  Pack de atores: (não encontrado)');

@@ -19,3 +19,11 @@
   - [x] Atualizar OpenSpec (`config.yaml` Regra 43, `audit-validation-remediation-loop/spec.md`, `publicacoes-t20-valido/spec.md`) e `scripts/test-v3-gates.js`
 - [x] Reconstruir `PUB-BESTIARIO-DE-ARTON` e validar `ci:v3`, `audit:pdf --strict` e `openspec validate --specs` (incl. limpeza de 37 duplicações de legenda sombra do PDF via `sanitizeText()` + Gate D26)
 - [x] Persistir aprendizados na memória (Engram) e apresentar resumo + opções de release/Playwright ao usuário
+- [x] 3ª re-auditoria exaustiva PDF × 183 atores × 148 itens (pós-v3.8.0):
+  - [x] Reescrever `actor-voices.js` com **182/182** vozes e reportes de Grunk únicos (0 templates, 0 travessão)
+  - [x] Corrigir `system.attributes.movement` para `{ base, bonus: [] }`, captura `x2`–`x4` em ataques (**97** multi-hit), `tipo` e `empunhadura: "uma"`, e `equipado: false`
+  - [x] Corrigir `splitAtomicAbilities()` (`Congelar as Trevas`, `Rogar Maldição (Habilidade)`, `Magia Acelerada`, zero dumps `Magias`/lixo, trait `Conjuração`, rolls `1d20+X` de manobra)
+  - [x] Atualizar `verified-fixes.json` (`27 → 34` overrides PDF-verificados, eliminando swaps de 2 colunas e `abLen=0`)
+  - [x] Adicionar ActiveEffects por nível em **26/26 `Parceiro:`** e corrigir `execucao` em *Fontes de Poder* / *Emanações* / *Partes Modulares*
+  - [x] Endurecer **Gate D27 v2** (`d27-actor-fidelity-rules.js` + `v3-pack-writer.js`), evoluir **`audit:pdf` v4** (`swappedColPages` + `multiHitWeapons` + reuso de D27), atualizar `config.yaml` (Regra 45), specs (`actors-specification`, `audit-validation-remediation-loop`, `publicacoes-t20-valido`) e `test-v3-gates.js`
+  - [x] Reconstruir e validar `npm run ci:v3`, `audit:pdf --strict` e `openspec validate --specs`

@@ -1243,10 +1243,25 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/per
   // Poderes atômicos (zero blob), magias embutidas e resistências estruturadas
   const blobCount = actorDocs.filter(([k, d]) => k.startsWith('!actors.items!') && d.type === 'poder' && /^Habilidades\s+de\s+/i.test(d.name)).length;
   assert.equal(blobCount, 0, 'ZERO poderes blob "Habilidades de <Nome>"');
+  const rawMagiasCount = actorDocs.filter(([k, d]) => k.startsWith('!actors.items!') && d.type === 'poder' && /^Magias$/i.test(d.name)).length;
+  assert.equal(rawMagiasCount, 0, 'ZERO poderes dump "Magias"');
   assert.ok(actorDocs.filter(([k, d]) => k.startsWith('!actors.items!') && d.type === 'magia').length >= 10, 'Conjuradores devem possuir magias embutidas');
   assert.ok(npcs.filter((a) => Object.values(a.system?.tracos?.resistencias || {}).some((r) => Number(r?.base || 0) > 0 || r?.imunidade || r?.vulnerabilidade)).length >= 80);
+  assert.ok(npcs.every((a) => typeof a.system?.attributes?.movement?.walk?.base === 'number'), 'Todos os NPCs devem ter movement.walk.base canônico');
   assert.ok(!embeddedWeapons.some((w) => w.system?.proposito === 'ataque-a-distancia'));
-  assert.ok(!npcs.some((a) => /surge no horizonte \(ND\s/i.test(a.system?.detalhes?.biography?.value || '')));
+  assert.ok(!embeddedWeapons.some((w) => w.system?.empunhadura === 'uma-mao'));
+  assert.ok(!npcs.some((a) => /surge no horizonte \(ND\s|N[ãa]o confunda o sil[êe]ncio de|Um sobrevivente jurou me pagar uma caneca/i.test(a.system?.detalhes?.biography?.value || '')));
+  // Regressões críticas corrigidas do PDF (2 colunas, xN, habilidades perdidas)
+  const bhargaal = npcs.find((a) => a.name === 'Bhargaal');
+  const bhItems = actorDocs.filter(([k]) => k.startsWith(`!actors.items!${bhargaal._id}.`)).map(([, d]) => d);
+  assert.ok(bhItems.some((i) => i.name === 'Congelar as Trevas'), 'Bhargaal deve possuir Congelar as Trevas');
+  assert.equal(bhItems.find((i) => i.name === 'Espada de sombras')?.system?.ataques, 3);
+  const fera = npcs.find((a) => a.name === 'Fera-da-Desgraça');
+  assert.ok(actorDocs.some(([k, d]) => k.startsWith(`!actors.items!${fera._id}.`) && /^Rogar Maldição\b/.test(d.name)), 'Fera-da-Desgraça deve possuir Rogar Maldição');
+  const megapeia = npcs.find((a) => a.name === 'Megapeia');
+  const megaItems = actorDocs.filter(([k]) => k.startsWith(`!actors.items!${megapeia._id}.`)).map(([, d]) => d);
+  assert.ok(megaItems.some((i) => i.name === 'Atropelamento'));
+  assert.ok(!megaItems.some((i) => /Nagah/i.test(i.name)), 'Megapeia não pode conter vazamento de Nagah Pugilista');
   // Errata p. 190 spot-checks
   assert.equal(npcs.find((a) => a.name === 'Grifilho').system.detalhes.tipo, 'ani');
   assert.equal(npcs.find((a) => a.name === 'Nogg').system.detalhes.tipo, 'con');
@@ -1266,7 +1281,9 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/per
 
   const poderes = (await readDocs('pub-best-art-poderes')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
   assert.equal(poderes.length, 103);
-  assert.equal(poderes.filter((p) => p.name.startsWith('Parceiro: ')).length, 26);
+  const parceiros = poderes.filter((p) => p.name.startsWith('Parceiro: '));
+  assert.equal(parceiros.length, 26);
+  assert.ok(parceiros.every((p) => Array.isArray(p.effects) && p.effects.length > 0), 'Todos os 26 Parceiros devem ter ActiveEffects');
   assert.ok(/montaria \(pequeno\)/i.test(poderes.find((p) => p.name === 'Parceiro: Chacal').system.description.value));
   assert.equal(poderes.filter((p) => p.name.startsWith('Bênção Vampírica: ')).length, 11);
   assert.ok(poderes.some((p) => p.name === 'Alma da Fornalha (Poder de Raça)'));
@@ -1312,31 +1329,40 @@ test('Gate D26 bloqueia conjunções em nomes de arma, palavras duplicadas, íco
 
   const scan = scanPdfPages([{
     pagina: 1,
-    texto: 'Controlar Licantropia (Poder de Destino)\nCorpo a Corpo Conforme sua forma.\nTesouro: CD 32 para extrair.\nMaterial Especial T$ 300 0,5 espaço\nTabela 1: Poderes de Raça\nErrata: Bestiário de Arton'
+    texto: 'Controlar Licantropia (Poder de Destino)\nCorpo a Corpo Conforme sua forma.\nTesouro: CD 32 para extrair.\nMaterial Especial T$ 300 0,5 espaço\nTabela 1: Poderes de Raça\nErrata: Bestiário de Arton\nFor 7, Des 2, Con 4, Int -5\nDefesa 52, Fort +30\nEspada de sombras x3 +52 (4d12+10)'
   }]);
   assert.equal(scan.extractablePages.length, 1);
   assert.equal(scan.itemSpecPages.length, 1);
   assert.equal(scan.parentheticalDefs.length, 1);
   assert.equal(scan.multiFormPages.length, 1);
+  assert.equal(scan.swappedColPages.length, 1);
+  assert.equal(scan.multiHitWeapons.length, 1);
   assert.equal(scan.specialSubsystems.length, 1);
   assert.ok(scan.tables.some(([id]) => id === '1'));
 });
 
-test('Gate D27 bloqueia poder blob, proposito inválido, voz genérica, resistência não estruturada e custo>0 passivo', () => {
+test('Gate D27 bloqueia poder blob/lixo, empunhadura uma-mao, proposito inválido, voz genérica, movement plano, parceiro sem AE, equipado=true e custo>0 passivo', () => {
   const { checkPackD27Fidelity } = require('./lib/d27-actor-fidelity-rules');
   const bad = [
     { key: '!actors.items!a1.p1', doc: { type: 'poder', name: 'Habilidades de Teste' } },
-    { key: '!actors.items!a1.w1', doc: { type: 'arma', name: 'Arco Teste', system: { proposito: 'ataque-a-distancia' } } },
-    { key: '!actors!a1', doc: { type: 'npc', name: 'NPC Teste', system: { detalhes: { resistencias: 'redução de fogo 10', biography: { value: '<p>surge no horizonte (ND 5) Registro de campo referente a NPC Teste</p>' } }, tracos: { resistencias: {} } } } },
+    { key: '!actors.items!a1.p2', doc: { type: 'poder', name: 'Deslocamento' } },
+    { key: '!actors.items!a1.w1', doc: { type: 'arma', name: 'Arco Teste', system: { proposito: 'ataque-a-distancia', empunhadura: 'uma-mao' } } },
+    { key: '!actors!a1', doc: { type: 'npc', name: 'NPC Teste', system: { attributes: { movement: { walk: 9 } }, detalhes: { resistencias: 'redução de fogo 10', biography: { value: '<p>surge no horizonte (ND 5) Registro de campo referente a NPC Teste</p>' } }, tracos: { resistencias: {} } } } },
     { key: '!items!p2', doc: { type: 'poder', name: 'Poder Teste', system: { ativacao: { custo: 2, execucao: 'passive' } } } },
-    { key: '!items!e1', doc: { type: 'equipamento', name: 'Arma Falsa', system: { tipo: 'arma' } } }
+    { key: '!items!p3', doc: { type: 'poder', name: 'Parceiro: Teste Sem AE', effects: [] } },
+    { key: '!items!e1', doc: { type: 'equipamento', name: 'Arma Falsa', system: { tipo: 'arma', equipado: true } } }
   ];
   const errs = checkPackD27Fidelity(bad, { strict: true });
   assert.ok(errs.some((e) => e.message.includes('blob')));
+  assert.ok(errs.some((e) => e.message.includes('inválido/truncado')));
   assert.ok(errs.some((e) => e.message.includes('proposito')));
+  assert.ok(errs.some((e) => e.message.includes('uma-mao')));
+  assert.ok(errs.some((e) => e.message.includes('movement.walk')));
   assert.ok(errs.some((e) => e.message.includes('genérica')));
   assert.ok(errs.some((e) => e.message.includes('genérico')));
   assert.ok(errs.some((e) => e.message.includes('não está estruturado')));
   assert.ok(errs.some((e) => e.message.includes('execucao="passive"')));
+  assert.ok(errs.some((e) => e.message.includes('Parceiro sem ActiveEffects')));
+  assert.ok(errs.some((e) => e.message.includes('equipado=true')));
   assert.ok(errs.some((e) => e.message.includes('system.tipo="arma"')));
 });

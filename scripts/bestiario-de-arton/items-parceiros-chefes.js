@@ -17,7 +17,12 @@ const PARCEIROS_A2 = [
     page: 19,
     img: ICONS.natureza,
     tags: ['Montaria'],
-    desc: '<p>Parceiro <strong>montaria (Grande)</strong>.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 15m e recebe escalada 15m.</li><li><strong>Veterano:</strong> como acima, mais +2 em testes de agarrar e deslocamento de voo 15m.</li><li><strong>Mestre:</strong> deslocamentos fornecidos aumentam para 18m e você recebe uma ação de movimento extra por turno (apenas para se deslocar).</li></ul>'
+    desc: '<p>Parceiro <strong>montaria (Grande)</strong>.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 15m e recebe escalada 15m.</li><li><strong>Veterano:</strong> como acima, mais +2 em testes de agarrar e deslocamento de voo 15m.</li><li><strong>Mestre:</strong> deslocamentos fornecidos aumentam para 18m e você recebe uma ação de movimento extra por turno (apenas para se deslocar).</li></ul>',
+    effects: [
+      { name: 'Parceiro: Abelha-Grifo — Iniciante (15m, escalada 15m)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '15', priority: 20 }, { key: 'system.attributes.movement.climb.base', mode: 5, value: '15', priority: 20 }] },
+      { name: 'Parceiro: Abelha-Grifo — Veterano (+2 agarrar, voo 15m)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '15', priority: 20 }, { key: 'system.attributes.movement.climb.base', mode: 5, value: '15', priority: 20 }, { key: 'system.attributes.movement.fly.base', mode: 5, value: '15', priority: 20 }] },
+      { name: 'Parceiro: Abelha-Grifo — Mestre (18m, ação mov extra)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '18', priority: 20 }, { key: 'system.attributes.movement.climb.base', mode: 5, value: '18', priority: 20 }, { key: 'system.attributes.movement.fly.base', mode: 5, value: '18', priority: 20 }] }
+    ]
   },
   {
     name: 'Alce',
@@ -25,7 +30,12 @@ const PARCEIROS_A2 = [
     page: 21,
     img: ICONS.natureza,
     tags: ['Montaria'],
-    desc: '<p>Parceiro <strong>montaria (Grande)</strong>.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m e +2 em testes de ataque ao fazer investidas.</li><li><strong>Veterano:</strong> 1×/rodada, recebe +1d6 em uma rolagem de dano corpo a corpo (+2d6 em investida).</li><li><strong>Mestre:</strong> ao fazer uma investida, pode usar <em>Ataque Pesado</em>.</li></ul>'
+    desc: '<p>Parceiro <strong>montaria (Grande)</strong>.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m e +2 em testes de ataque ao fazer investidas.</li><li><strong>Veterano:</strong> 1×/rodada, recebe +1d6 em uma rolagem de dano corpo a corpo (+2d6 em investida).</li><li><strong>Mestre:</strong> ao fazer uma investida, pode usar <em>Ataque Pesado</em>.</li></ul>',
+    effects: [
+      { name: 'Parceiro: Alce — Iniciante (12m, +2 ataque em investida)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }] },
+      { name: 'Parceiro: Alce — Veterano (+1d6 dano / +2d6 investida)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }] },
+      { name: 'Parceiro: Alce — Mestre (Ataque Pesado em investida)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }] }
+    ]
   },
   {
     name: 'Aranha Engenhoca',
@@ -33,7 +43,10 @@ const PARCEIROS_A2 = [
     page: 67,
     img: ICONS.destino,
     tags: ['Engenhômato'],
-    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como uma engenhoca de <em>Teia</em> e aumenta em <strong>+1</strong> a CD dos testes de Reflexos para resistir às suas engenhocas.</p>'
+    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como uma engenhoca de <em>Teia</em> e aumenta em <strong>+1</strong> a CD dos testes de Reflexos para resistir às suas engenhocas.</p>',
+    effects: [
+      { name: 'Parceiro: Aranha Engenhoca (Teia, +1 CD Reflexos)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Aspecto de Azgher',
@@ -73,7 +86,10 @@ const PARCEIROS_A2 = [
     page: 28,
     img: ICONS.monstros,
     tags: ['Aspecto Divino'],
-    desc: '<p>Parceiro <strong>veterano</strong> exclusivo para devotos de Megalokk. Concede os benefícios de 4 parceiros iniciantes diferentes (exceto montaria), usando 2 por vez (troca livre no início do turno), e permite rolar 2 dados em testes de Percepção.</p>'
+    desc: '<p>Parceiro <strong>veterano</strong> exclusivo para devotos de Megalokk. Concede os benefícios de 4 parceiros iniciantes diferentes (exceto montaria), usando 2 por vez (troca livre no início do turno), e permite rolar 2 dados em testes de Percepção.</p>',
+    effects: [
+      { name: 'Parceiro: Aspecto de Megalokk — Veterano (4 iniciantes, 2× Percepção)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Aspecto de Sszzaas',
@@ -81,7 +97,10 @@ const PARCEIROS_A2 = [
     page: 32,
     img: ICONS.tormenta,
     tags: ['Aspecto Divino'],
-    desc: '<p>Parceiro <strong>veterano</strong> que pode agir como um falso amigo veterano de qualquer tipo (ver <em>Ameaças de Arton</em>, p. 327). Quando usa <em>Mudar Forma</em>, recebe +10 em Enganação.</p>'
+    desc: '<p>Parceiro <strong>veterano</strong> que pode agir como um falso amigo veterano de qualquer tipo (ver <em>Ameaças de Arton</em>, p. 327). Quando usa <em>Mudar Forma</em>, recebe +10 em Enganação.</p>',
+    effects: [
+      { name: 'Parceiro: Aspecto de Sszzaas — Veterano (Falso Amigo, +10 Enganação)', disabled: true, transfer: true, changes: [{ key: 'system.pericias.enga.outros', mode: 2, value: '10', priority: 20 }] }
+    ]
   },
   {
     name: 'Aspecto de Tenebra',
@@ -89,7 +108,10 @@ const PARCEIROS_A2 = [
     page: 33,
     img: ICONS.trevas,
     tags: ['Aspecto Divino', 'Familiar'],
-    desc: '<p>Parceiro <strong>veterano</strong> exclusivo para devotos de Tenebra. Atua como familiar gato e permite lançar <em>Escuridão</em> e <em>Toque Vampírico</em> (se já conhecer, custo –1 PM cumulativo).</p>'
+    desc: '<p>Parceiro <strong>veterano</strong> exclusivo para devotos de Tenebra. Atua como familiar gato e permite lançar <em>Escuridão</em> e <em>Toque Vampírico</em> (se já conhecer, custo –1 PM cumulativo).</p>',
+    effects: [
+      { name: 'Parceiro: Aspecto de Tenebra — Familiar / Veterano (Escuridão, Toque Vampírico)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Aspecto de Thwor',
@@ -124,7 +146,10 @@ const PARCEIROS_A2 = [
     page: 68,
     img: ICONS.destino,
     tags: ['Engenhômato'],
-    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como uma engenhoca de <em>Arma Espiritual</em> e fornece <strong>+1 em testes de ataque corpo a corpo</strong>.</p>'
+    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como uma engenhoca de <em>Arma Espiritual</em> e fornece <strong>+1 em testes de ataque corpo a corpo</strong>.</p>',
+    effects: [
+      { name: 'Parceiro: Cão Engenhoca (Arma Espiritual, +1 ataque corpo a corpo)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Chacal',
@@ -132,7 +157,12 @@ const PARCEIROS_A2 = [
     page: 47,
     img: ICONS.natureza,
     tags: ['Montaria', 'Errata'],
-    desc: '<p>Parceiro <strong>montaria (Pequeno)</strong> (<em>Errata p. 190</em>).</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m e recebe uma ação de movimento extra por turno (apenas deslocar).</li><li><strong>Veterano:</strong> como acima, mais +2 em Furtividade e +1d6 em dano corpo a corpo (1×/rodada).</li><li><strong>Mestre:</strong> como acima, mais 1×/rodada ao acertar corpo a corpo pode usar <em>Derrubar</em> (livre).</li></ul>'
+    desc: '<p>Parceiro <strong>montaria (Pequeno)</strong> (<em>Errata p. 190</em>).</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m e recebe uma ação de movimento extra por turno (apenas deslocar).</li><li><strong>Veterano:</strong> como acima, mais +2 em Furtividade e +1d6 em dano corpo a corpo (1×/rodada).</li><li><strong>Mestre:</strong> como acima, mais 1×/rodada ao acertar corpo a corpo pode usar <em>Derrubar</em> (livre).</li></ul>',
+    effects: [
+      { name: 'Parceiro: Chacal — Iniciante (12m, ação mov extra)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }] },
+      { name: 'Parceiro: Chacal — Veterano (+2 Furtividade, +1d6 dano)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }, { key: 'system.pericias.furt.outros', mode: 2, value: '2', priority: 20 }] },
+      { name: 'Parceiro: Chacal — Mestre (Derrubar livre 1×/rodada)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }, { key: 'system.pericias.furt.outros', mode: 2, value: '2', priority: 20 }] }
+    ]
   },
   {
     name: 'Corcel das Trevas',
@@ -140,7 +170,12 @@ const PARCEIROS_A2 = [
     page: 51,
     img: ICONS.trevas,
     tags: ['Montaria'],
-    desc: '<p>Parceiro <strong>montaria (Grande)</strong> exclusivo para devotos de Tenebra.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m e recebe uma ação de movimento extra por turno (apenas deslocar).</li><li><strong>Veterano:</strong> deslocamento muda para voo 15m e +1d6 de dano de frio (1×/rodada).</li><li><strong>Mestre:</strong> recebe redução de frio 10 e o dano de frio sobe para +1d8.</li></ul>'
+    desc: '<p>Parceiro <strong>montaria (Grande)</strong> exclusivo para devotos de Tenebra.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m e recebe uma ação de movimento extra por turno (apenas deslocar).</li><li><strong>Veterano:</strong> deslocamento muda para voo 15m e +1d6 de dano de frio (1×/rodada).</li><li><strong>Mestre:</strong> recebe redução de frio 10 e o dano de frio sobe para +1d8.</li></ul>',
+    effects: [
+      { name: 'Parceiro: Corcel das Trevas — Iniciante (12m, ação mov extra)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }] },
+      { name: 'Parceiro: Corcel das Trevas — Veterano (voo 15m, +1d6 frio)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.fly.base', mode: 5, value: '15', priority: 20 }] },
+      { name: 'Parceiro: Corcel das Trevas — Mestre (RD frio 10, +1d8 frio)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.fly.base', mode: 5, value: '15', priority: 20 }, { key: 'system.tracos.resistencias.frio.bonus', mode: 2, value: '10', priority: 20 }] }
+    ]
   },
   {
     name: 'Coruja Engenhoca',
@@ -148,7 +183,10 @@ const PARCEIROS_A2 = [
     page: 67,
     img: ICONS.destino,
     tags: ['Engenhômato'],
-    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como engenhoca de <em>Orientação</em> e fornece <strong>+2</strong> em uma perícia originalmente baseada em Sabedoria.</p>'
+    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como engenhoca de <em>Orientação</em> e fornece <strong>+2</strong> em uma perícia originalmente baseada em Sabedoria.</p>',
+    effects: [
+      { name: 'Parceiro: Coruja Engenhoca (Orientação, +2 perícia Sab)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Coruja-Gigante',
@@ -175,7 +213,12 @@ const PARCEIROS_A2 = [
     page: 87,
     img: ICONS.natureza,
     tags: ['Combate'],
-    desc: '<p>Parceiro <strong>especial (combatente)</strong>.</p><ul><li><strong>Iniciante:</strong> 1×/rodada, recebe +1d8 em uma rolagem de dano corpo a corpo.</li><li><strong>Veterano:</strong> pode usar <em>Ímpeto</em> (ou deslocamento +9m se já possuir).</li><li><strong>Mestre:</strong> 1×/rodada, gasta 1 PM para emitir um raio sônico em criatura em alcance curto.</li></ul>'
+    desc: '<p>Parceiro <strong>especial (combatente)</strong>.</p><ul><li><strong>Iniciante:</strong> 1×/rodada, recebe +1d8 em uma rolagem de dano corpo a corpo.</li><li><strong>Veterano:</strong> pode usar <em>Ímpeto</em> (ou deslocamento +9m se já possuir).</li><li><strong>Mestre:</strong> 1×/rodada, gasta 1 PM para emitir um raio sônico em criatura em alcance curto.</li></ul>',
+    effects: [
+      { name: 'Parceiro: Golfinho — Iniciante (+1d8 dano corpo a corpo)', disabled: true, transfer: true, changes: [] },
+      { name: 'Parceiro: Golfinho — Veterano (Ímpeto / +9m)', disabled: true, transfer: true, changes: [] },
+      { name: 'Parceiro: Golfinho — Mestre (1 PM: raio sônico)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Grifilho',
@@ -198,7 +241,12 @@ const PARCEIROS_A2 = [
     page: 89,
     img: ICONS.luz,
     tags: ['Montaria'],
-    desc: '<p>Parceiro <strong>montaria (Enorme)</strong> exclusivo para devotos de Allihanna.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m (terrestre e voo).</li><li><strong>Veterano:</strong> recebe ação de movimento extra por turno (deslocar) e +1d6 em dano corpo a corpo (1×/rodada).</li><li><strong>Mestre:</strong> deslocamento (terrestre e voo) muda para 18m e dano adicional sobe para +2d6.</li></ul>'
+    desc: '<p>Parceiro <strong>montaria (Enorme)</strong> exclusivo para devotos de Allihanna.</p><ul><li><strong>Iniciante:</strong> deslocamento muda para 12m (terrestre e voo).</li><li><strong>Veterano:</strong> recebe ação de movimento extra por turno (deslocar) e +1d6 em dano corpo a corpo (1×/rodada).</li><li><strong>Mestre:</strong> deslocamento (terrestre e voo) muda para 18m e dano adicional sobe para +2d6.</li></ul>',
+    effects: [
+      { name: 'Parceiro: Grifo Celestial — Iniciante (12m / voo 12m)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }, { key: 'system.attributes.movement.fly.base', mode: 5, value: '12', priority: 20 }] },
+      { name: 'Parceiro: Grifo Celestial — Veterano (ação mov extra, +1d6 dano)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }, { key: 'system.attributes.movement.fly.base', mode: 5, value: '12', priority: 20 }] },
+      { name: 'Parceiro: Grifo Celestial — Mestre (18m / voo 18m, +2d6 dano)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '18', priority: 20 }, { key: 'system.attributes.movement.fly.base', mode: 5, value: '18', priority: 20 }] }
+    ]
   },
   {
     name: 'Hipogrifo',
@@ -222,7 +270,10 @@ const PARCEIROS_A2 = [
     page: 95,
     img: ICONS.magia,
     tags: ['Montaria'],
-    desc: '<p>Parceiro <strong>montaria (Grande)</strong> que escolhe quem pode montá-lo. Muda deslocamento para 18m (voo 36m), concede ação de movimento extra (apenas deslocar) e permite lançar <em>Sussurros Insanos</em> (–1 PM se já conhecer).</p>'
+    desc: '<p>Parceiro <strong>montaria (Grande)</strong> que escolhe quem pode montá-lo. Muda deslocamento para 18m (voo 36m), concede ação de movimento extra (apenas deslocar) e permite lançar <em>Sussurros Insanos</em> (–1 PM se já conhecer).</p>',
+    effects: [
+      { name: 'Parceiro: Hipogrifo de Nimb (18m / voo 36m, Sussurros Insanos)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '18', priority: 20 }, { key: 'system.attributes.movement.fly.base', mode: 5, value: '36', priority: 20 }] }
+    ]
   },
   {
     name: 'Lagarto-Elétrico',
@@ -230,7 +281,12 @@ const PARCEIROS_A2 = [
     page: 100,
     img: ICONS.magia,
     tags: ['Familiar'],
-    desc: '<p><strong>Familiar:</strong> fornece +1 PM para aprimoramentos ao lançar magias de eletricidade.</p><p><strong>Parceiro especial (destruidor):</strong></p><ul><li><strong>Iniciante:</strong> 1×/rodada, gaste 1 PM para causar 2d6 de eletricidade em alcance curto.</li><li><strong>Veterano:</strong> pode lançar <em>Toque Chocante</em> (–1 PM se já conhecer).</li><li><strong>Mestre:</strong> recebe redução de eletricidade 20.</li></ul>'
+    desc: '<p><strong>Familiar:</strong> fornece +1 PM para aprimoramentos ao lançar magias de eletricidade.</p><p><strong>Parceiro especial (destruidor):</strong></p><ul><li><strong>Iniciante:</strong> 1×/rodada, gaste 1 PM para causar 2d6 de eletricidade em alcance curto.</li><li><strong>Veterano:</strong> pode lançar <em>Toque Chocante</em> (–1 PM se já conhecer).</li><li><strong>Mestre:</strong> recebe redução de eletricidade 20.</li></ul>',
+    effects: [
+      { name: 'Parceiro: Lagarto-Elétrico — Iniciante (1 PM: 2d6 eletricidade)', disabled: true, transfer: true, changes: [] },
+      { name: 'Parceiro: Lagarto-Elétrico — Veterano (Toque Chocante)', disabled: true, transfer: true, changes: [] },
+      { name: 'Parceiro: Lagarto-Elétrico — Mestre (RD eletricidade 20)', disabled: true, transfer: true, changes: [{ key: 'system.tracos.resistencias.eletricidade.bonus', mode: 2, value: '20', priority: 20 }] }
+    ]
   },
   {
     name: 'Texugo',
@@ -238,7 +294,12 @@ const PARCEIROS_A2 = [
     page: 156,
     img: ICONS.combate,
     tags: ['Combate'],
-    desc: '<p>Parceiro <strong>especial (combatente)</strong>.</p><ul><li><strong>Iniciante:</strong> 1×/rodada, +1d4 em um teste de ataque corpo a corpo.</li><li><strong>Veterano:</strong> margem de ameaça corpo a corpo aumenta em +1.</li><li><strong>Mestre:</strong> quando sofre dano, recebe +2 em ataques e dano até o fim do próximo turno.</li></ul>'
+    desc: '<p>Parceiro <strong>especial (combatente)</strong>.</p><ul><li><strong>Iniciante:</strong> 1×/rodada, +1d4 em um teste de ataque corpo a corpo.</li><li><strong>Veterano:</strong> margem de ameaça corpo a corpo aumenta em +1.</li><li><strong>Mestre:</strong> quando sofre dano, recebe +2 em ataques e dano até o fim do próximo turno.</li></ul>',
+    effects: [
+      { name: 'Parceiro: Texugo — Iniciante (+1d4 ataque 1×/rodada)', disabled: true, transfer: true, changes: [] },
+      { name: 'Parceiro: Texugo — Veterano (+1 margem de ameaça)', disabled: true, transfer: true, changes: [] },
+      { name: 'Parceiro: Texugo — Mestre (+2 ataque/dano ao sofrer dano)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Urso Engenhoca',
@@ -246,7 +307,10 @@ const PARCEIROS_A2 = [
     page: 68,
     img: ICONS.destino,
     tags: ['Engenhômato', 'Montaria'],
-    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como engenhoca de <em>Salto Dimensional</em> e como <strong>montaria (Grande)</strong> que muda seu deslocamento para 12m.</p>'
+    desc: '<p>Parceiro <strong>engenhômato</strong> (requer poder <em>Autômato</em>). Conta como engenhoca de <em>Salto Dimensional</em> e como <strong>montaria (Grande)</strong> que muda seu deslocamento para 12m.</p>',
+    effects: [
+      { name: 'Parceiro: Urso Engenhoca (Salto Dimensional, 12m)', disabled: true, transfer: true, changes: [{ key: 'system.attributes.movement.walk.base', mode: 5, value: '12', priority: 20 }] }
+    ]
   },
   {
     name: 'Vestígio da Encruzilhada',
@@ -254,7 +318,10 @@ const PARCEIROS_A2 = [
     page: 167,
     img: ICONS.magia,
     tags: ['Familiar'],
-    desc: '<p><strong>Familiar:</strong> reduz em <strong>–1 PM</strong> o custo de habilidades que permitem rolar dois dados e usar o melhor resultado (como <em>Orientação</em>).</p>'
+    desc: '<p><strong>Familiar:</strong> reduz em <strong>–1 PM</strong> o custo de habilidades que permitem rolar dois dados e usar o melhor resultado (como <em>Orientação</em>).</p>',
+    effects: [
+      { name: 'Parceiro: Vestígio da Encruzilhada (–1 PM vantagem em rolagens)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Vestígio da Transformação',
@@ -262,7 +329,10 @@ const PARCEIROS_A2 = [
     page: 167,
     img: ICONS.magia,
     tags: ['Familiar'],
-    desc: '<p><strong>Familiar:</strong> reduz em <strong>–1 PM</strong> o custo de habilidades com efeitos de metamorfose (como <em>Forma Selvagem</em> ou <em>Metamorfose</em>).</p>'
+    desc: '<p><strong>Familiar:</strong> reduz em <strong>–1 PM</strong> o custo de habilidades com efeitos de metamorfose (como <em>Forma Selvagem</em> ou <em>Metamorfose</em>).</p>',
+    effects: [
+      { name: 'Parceiro: Vestígio da Transformação (–1 PM metamorfose)', disabled: true, transfer: true, changes: [] }
+    ]
   },
   {
     name: 'Vestígio do Limiar',
@@ -270,7 +340,10 @@ const PARCEIROS_A2 = [
     page: 167,
     img: ICONS.magia,
     tags: ['Familiar'],
-    desc: '<p><strong>Familiar:</strong> quando uma habilidade causar ao menos dois tipos de dano, aumenta o dano de dois desses tipos em <strong>+2 pontos cada</strong>.</p>'
+    desc: '<p><strong>Familiar:</strong> quando uma habilidade causar ao menos dois tipos de dano, aumenta o dano de dois desses tipos em <strong>+2 pontos cada</strong>.</p>',
+    effects: [
+      { name: 'Parceiro: Vestígio do Limiar (+2 em dois tipos de dano)', disabled: true, transfer: true, changes: [] }
+    ]
   }
 ];
 
@@ -357,6 +430,7 @@ function buildParceirosEChefes() {
       subtipo: 'geral',
       page: 176,
       img: ICONS.magia,
+      execucao: 'full',
       tags: ['Chefe Final', 'Mestre da Fonte'],
       folderPath: ['Chefes Finais', 'Fontes de Poder'],
       description: f.desc
@@ -369,6 +443,7 @@ function buildParceirosEChefes() {
       subtipo: 'geral',
       page: 177,
       img: ICONS.tormenta,
+      execucao: 'free',
       tags: ['Chefe Final', 'Mestre da Fonte'],
       folderPath: ['Chefes Finais', 'Emanações'],
       description: e.desc
@@ -376,11 +451,13 @@ function buildParceirosEChefes() {
   }
 
   for (const [nm, desc] of PARTES_MODULARES) {
+    const exec = /Padrão/.test(desc) ? 'action' : (/Mov\)/.test(desc) ? 'move' : (/Reação/.test(desc) ? 'reaction' : (/Comp/.test(desc) ? 'full' : 'passive')));
     out.push(makePowerEntry({
       name: `Parte Modular: ${nm}`,
       subtipo: 'geral',
       page: 180,
       img: ICONS.combate,
+      execucao: exec,
       tags: ['Chefe Final', 'Vilão Modular'],
       folderPath: ['Chefes Finais', 'Vilão Modular'],
       description: `<p>${desc}</p>`

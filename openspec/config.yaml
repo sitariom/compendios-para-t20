@@ -359,6 +359,31 @@ context: |
       executar `node scripts/unify-foundry-folders.js --apply` no mundo Foundry
       existente para sincronizar `core.compendiumConfiguration` e remover
       pastas vazias/órfãs.
+  45. Gate D27 v2, `audit:pdf` v4, Movimento Canônico, Ataques `xN` & Vozes
+      Únicas (pós-reconstrução `PUB-BESTIARIO-DE-ARTON`):
+      (a) `system.attributes.movement.{walk,burrow,climb,fly,swim}` em NPCs
+      DEVEM ser objetos `{ base: number, bonus: [] }` (com `hover`, `unit: "m"`,
+      `tags: []`) — nunca números planos (validado em `v3-pack-writer.js` e
+      Gate D27);
+      (b) Parsers de ataque DEVEM capturar multiplicadores `x2`–`x6` antes de
+      `+atk` (ex.: `Espada de sombras x3 +52` → `ataques: 3`), gravar
+      `system.tipo` (`corpo-a-corpo`/`distancia`) e `empunhadura: "uma"` (nunca
+      `"uma-mao"`);
+      (c) `splitAtomicAbilities()` deve rejeitar ruídos de statblock
+      (`Deslocamento`, `Corpo a Corpo`, `Médio`, `Até`, `Magias` bruto),
+      preservar habilidades próprias homônimas a magias com sufixo
+      `(Habilidade)` (Gate D1), resumir blocos `Magias Como um ...` em trait
+      `Conjuração` sem duplicar bullets, e gerar `rolls[]` de manobra (`1d20+X`)
+      quando houver `teste +X`;
+      (d) Citações `#800000` e reportes de Grunk `#006400` DEVEM ser 100%
+      autorais e únicos (Gate D27 bloqueia templates Mad-Libs conhecidos);
+      (e) Itens standalone `equipamento` em compêndios usam `equipado: false`,
+      e todo poder `Parceiro:` em `D27_STRICT_MATERIALS` possui ActiveEffects
+      por nível (`disabled: true, transfer: true`);
+      (f) `scripts/audit-pdf-completeness.js` **v4** detecta páginas PDF com
+      colunas invertidas (`For/Des/Con` antes de `Defesa`), conta armas
+      multi-ataque `xN` antes de `+atk`, e reutiliza `checkPackD27Fidelity()`
+      em modo `--strict`.
 
 rules:
   proposal:

@@ -536,3 +536,11 @@ In `PUB-AMEACAS-DE-ARTON` and `PUB-LIVRO-BASICO`, 100% of actors (`npc` and `haz
 - **WHEN** `checkV3ActorTokenHygiene()` executes
 - **THEN** validation fails with 5 Gate D24 errors
 - **AND** a dragon using `teendragon1.png` under `Dragões → ND 7` passes with 0 errors
+
+### Requirement: Canonical Movement Object, Multi-Attack xN, Bespoke Voices & Two-Column PDF Safety (Gate D27 v2)
+Every `npc` actor in `D27_STRICT_MATERIALS` SHALL store `system.attributes.movement.{walk,burrow,climb,fly,swim}` as `{ base: number, bonus: [] }` (with `hover`, `unit: "m"`, `tags: []`) rather than flat numbers. Attack parsers MUST capture pre-bonus multi-attack counts (`x2`–`x6` before `+atk`) into `system.ataques` and use canonical `empunhadura` (`uma`/`duas`/`leve`, never `uma-mao`) and `tipo` (`corpo-a-corpo`/`distancia`). Creature abilities colliding with canonical spell names MUST be preserved with `(Habilidade)` suffix (never silently dropped nor colliding with Gate D1), spellcasting headers summarized in a clean `Conjuração` trait (no raw `Magias` dumps), and maneuver tests (`teste +X`) emitted as `type: "formula"` rolls (`1d20+X`). Dual-voice biographies MUST be 100% bespoke and unique (zero Mad-Libs templates), and PDF parsers MUST guard against two-column swapped pages (`For/Des/Con` before `Defesa`).
+
+#### Scenario: Gate D27 v2 protects NPCs from flat movement, uma-mao weapons, garbage powers, and template voices
+- **GIVEN** synthetic docs with flat `movement.walk: 9`, weapon `empunhadura: "uma-mao"`, embedded power named `Deslocamento`, and a boilerplate quote/report
+- **WHEN** `checkPackD27Fidelity(docs, { strict: true })` runs
+- **THEN** every defect is reported explicitly and exits non-zero until remediated
