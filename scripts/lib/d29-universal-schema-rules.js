@@ -93,6 +93,11 @@ function checkUniversalPackRules(docs, { strict = false } = {}) {
         if (abLeak && !/^Pistoleiro Mec[âa]nico$/i.test(name)) {
           err(name, `Gate D31 [npc]: vazamento de habilidade/parceiro/cabeçalho na biografia ("${abLeak[0]}")`);
         }
+        // Gate D31 v3: bloqueia cabeçalho-sombra duplicado genérico (ex.: "Salamandra plebeia Salamandra plebeia", "Vestígio da Vestígio da")
+        const dupHeader = bioBody.match(/([A-ZÀ-Ú][a-zà-ú]+(?:\s+[a-zà-ú]+){1,2})\s+\1\b/);
+        if (dupHeader) {
+          err(name, `Gate D31 [npc]: cabeçalho duplicado na biografia ("${dupHeader[0]}")`);
+        }
         // Gate D31 v3: bloqueia bullets de magia/poder, custos PM, fragmentos de regra e início truncado (ex.: Mestre da Feitiçaria Rubra, Falso Vidente)
         const bioRuleLeak = bioBody.match(/•|\b\d+\s*PM\b|\b\d+d\d+(?:\s*[+\-]\s*\d+)?\b|pontos\s+de\s+dano|\bCD\s+\d+\b|vendid[oa]s?\s+com|\d+%\s+de\s+desconto|Pontos\s+de\s+Vida\.\s*\d|\bMestre:\s+seu\s+deslocamento|\bSe\s+falhar,\s+pelas\s+pr[óo]ximas|\bSe\s+houver\s+uma\s+parede\s+ou\s+outro|\bSe\s+acumular\s+uma\s+penalidade/i);
         if (bioRuleLeak && !/^Melhor Amigo\b/i.test(name) && !/^Armadilhas Vivas$/i.test(name)) {
@@ -157,8 +162,12 @@ function checkUniversalPackRules(docs, { strict = false } = {}) {
       if (isRootItem) {
         const preco = Number(doc.system?.preco ?? 0);
         const espacos = Number(doc.system?.espacos ?? 0);
+        const armPen = Number(doc.system?.armadura?.penalidade ?? 0);
         if (!Number.isFinite(preco) || preco < 0) err(name, `Gate D29 [equipamento]: preço inválido (${doc.system?.preco})`);
         if (!Number.isFinite(espacos) || espacos < 0) err(name, `Gate D29 [equipamento]: espaços inválido (${doc.system?.espacos})`);
+        if (doc.system?.armadura && Number.isFinite(armPen) && armPen > 0) {
+          err(name, `Gate D29 [equipamento]: system.armadura.penalidade deve ser <= 0 (negativa), recebeu ${armPen}`);
+        }
         if (doc.system?.equipado === true) {
           warn(name, 'Gate D29 [equipamento]: equipamento standalone com equipado=true');
         }

@@ -400,6 +400,7 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
     .replace(/\s+(?:e\s+)?ND\s+(?:\d+\/\d+|\d+|S\+?)\s+\d{1,3}\s+Criaturas\b/gi, ' ')
     .replace(/\b\d{1,3}\s+Criaturas(?:\s+\d{1,3})?\b/g, ' ')
     .replace(/\bND\s+(?:\d+\/\d+|\d+|S\+?)\b/gi, ' ')
+    .replace(/([.!?])\s+e\s+(?=[A-ZÀ-Ú])/g, '$1 ')
     .replace(/\s+/g, ' ')
     .trim();
 
@@ -426,7 +427,7 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
   const PREP = '(?:de|da|do|das|dos|e|a|as|o|os|à|às|ao|aos|em|na|nas|no|nos|com|sem|para|por|pelo|pela|pelos|pelas)';
   const ACTION_PAREN = '\\(((?:(?:Padr[ãa]o|Movimento|Livre|Completa|Rea[çc][ãa]o)(?:\\s*,\\s*\\+?\\d+\\s*PM)?(?:\\s*,?\\s*sustentada)?)|\\+\\d+\\s*PM)\\)';
   const headingRx = new RegExp(
-    `(?:^|(?<=[.!?)]\\s+))([A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+(?:\\s+(?:${PREP}|[A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+)){0,5})(?:\\s*${ACTION_PAREN})?\\s+(?=[A-ZÀ-Ú0-9“"•+]|Se\\b|Uma\\b|Um\\b|O\\b|A\\b|Os\\b|As\\b|Quando\\b|Enquanto\\b|No\\b|Na\\b|Em\\b|Cada\\b|Qualquer\\b|Todas\\b|Todos\\b|Garra\\b|Mordida\\b|Tent[áa]culo\\b|Chifres\\b|Cauda\\b|Pin[çc]as\\b|L[íi]ngua\\b|Pancada\\b|Pe[çc]onha\\b|Veneno\\b|Duas\\b|Tr[êe]s\\b|Quatro\\b|Até\\b)`,
+    `(?:^|(?<=[.!?)]\\s+))([A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+[,!]?(?:\\s+(?:${PREP}|[A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+[,!]?)){0,5})(?:\\s*${ACTION_PAREN})?\\s+(?=[A-ZÀ-Ú0-9“"•+]|Se\\b|Uma\\b|Um\\b|O\\b|A\\b|Os\\b|As\\b|Quando\\b|Enquanto\\b|No\\b|Na\\b|Em\\b|Cada\\b|Qualquer\\b|Todas\\b|Todos\\b|Garra\\b|Mordida\\b|Tent[áa]culo\\b|Chifres\\b|Cauda\\b|Pin[çc]as\\b|L[íi]ngua\\b|Pancada\\b|Pe[çc]onha\\b|Veneno\\b|Duas\\b|Tr[êe]s\\b|Quatro\\b|Até\\b)`,
     'g'
   );
 

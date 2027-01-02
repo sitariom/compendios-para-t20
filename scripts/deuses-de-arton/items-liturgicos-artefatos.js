@@ -424,7 +424,7 @@ function buildLiturgicos() {
       isShield: false,
       tipo: 'pesada',
       defesa: 11,
-      penalidade: 4,
+      penalidade: -4,
       espacos: 5,
       preco: 54000,
       img: IM('armadura-da-luz.webp'),

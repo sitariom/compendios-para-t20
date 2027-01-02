@@ -515,6 +515,21 @@ context: |
       `Falso Vidente`, `Vulto Rastejante`, `Catóblepa`, etc.) + `3` caudas de
       fronteira (`Anão Brigão`, `Ceifeiro Sombrio`, `Limpa-Túneis`) em
       `PUB-BESTIARIO-DE-ARTON`, zerando `0/186` ocorrências.
+  55. Cabeçalhos-Sombra Genéricos, Split de Glifos `. e ` & Penalidade de
+      Armadura Negativa (`v3.9.4` — Gates D29/D31 & `audit:pdf` v6):
+      (a) **Gate D31** (`d29-universal-schema-rules.js`) bloqueia cabeçalhos-sombra
+      duplicados genéricos (`/([A-ZÀ-Ú][a-zà-ú]+(?:\s+[a-zà-ú]+){1,2})\s+\1\b/`)
+      em biografias narrativas (`Saqueador Pugilista`, `Vestígio da Encruzilhada`);
+      (b) `splitAtomicAbilities()` (`parse-bestiario-utils.js`) limpa o glifo de
+      fonte PDF `([.!?])\s+e\s+(?=[A-ZÀ-Ú])` e aceita `,`/`!` em tokens `+[,!]?`
+      (`Catóblepa :: Olhar Letal`, `Anão Brigão :: Parô, Paró!`, `Hipogrifo de
+      Nimb :: Sorte dos Loucos` — **`+19`** poderes atômicos em
+      `PUB-BESTIARIO-DE-ARTON`);
+      (c) **Gate D29 `[equipamento]`** exige `system.armadura.penalidade <= 0`
+      (corrigidos `11` itens em `PUB-HEROIS-DE-ARTON` e `2` em
+      `PUB-DEUSES-DE-ARTON`; `POS_PENALIDADE_COUNT: 0` em todas as `7` `PUB-*`);
+      (d) `scripts/audit-pdf-completeness.js` (`v6`) reporta glifos `. e `,
+      cabeçalhos-sombra duplicados e ações fundidas em poderes embutidos.
 
 rules:
   proposal:

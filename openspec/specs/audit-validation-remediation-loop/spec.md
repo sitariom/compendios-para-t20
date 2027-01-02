@@ -613,7 +613,15 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **THEN** Gate D31 v2 reports both defects explicitly and exits non-zero
 
 #### Scenario: Gate D31 v3 blocks bullets, PM, dice, CD, and rule fragments in NPC biographies
-- **GIVEN** an NPC actor whose narrative biography contains `(Padrão, 4 PM)`, `•`, `4d6 pontos de dano`, `CD 20`, or `20% de desconto`
+- **GIVEN** an actor whose narrative biography contains `(Padrão, 4 PM)`, `•`, `4d6 pontos de dano`, `CD 20`, or `20% de desconto`
 - **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
 - **THEN** Gate D31 v3 fails explicitly while preserving narrative prose such as `"Cada ponto de dano"`
+
+### Requirement: Generic Duplicate Shadow Headers, Glyph-Separated Power Splits & Armor Penalty Audit (`audit:pdf` v6)
+`scripts/lib/d29-universal-schema-rules.js` SHALL reject any generic repeated 2–3 word shadow header in NPC biographies (Gate D31) and any positive `system.armadura.penalidade > 0` on standalone equipment (Gate D29). `scripts/audit-pdf-completeness.js` (`v6`) SHALL also count stray `. e [A-Z]` PDF icon glyphs and fused `(Padrão|Movimento|Livre|Completa|Reação)` action headers inside embedded `!actors.items!` power descriptions so future publication ingestions surface them immediately.
+
+#### Scenario: `audit:pdf` v6 surfaces stray `. e ` glyphs and fused embedded power actions
+- **GIVEN** a built `*-ameacas` pack containing an embedded `Item:poder` with `. e Olhar Letal` or `Sorte dos loucos (Livre, 1 PM)` in its body
+- **WHEN** `auditMaterial(materialId, { strict: true })` runs
+- **THEN** the audit reports the exact count of `dotEGlyphs` and `fusedPowerActions` alongside D24/D27/D31 checks
 

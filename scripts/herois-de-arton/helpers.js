@@ -216,7 +216,7 @@ function makeArmorEntry({
     img: chosenImg,
     description: description || `<p>${name}.</p>`,
     defesa,
-    penalidade,
+    penalidade: penalidade > 0 ? -penalidade : penalidade,
     espacos,
     preco
   });
