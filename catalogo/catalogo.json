@@ -7146,7 +7146,7 @@
       "tamanho_bytes": 19104514,
       "modificado_em": "2024-05-26T18:27:39.000Z",
       "hash_fonte": null,
-      "status": "REGISTRADO",
+      "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
@@ -7162,6 +7162,32 @@
         "tabelas": 0,
         "macros": 0,
         "playlists": 0
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-GUIA-DE-NPCS/extracao-universal.json.gz",
+        "total_paginas": 83,
+        "completeness_score": 97.6,
+        "col_counts": {
+          "1": 4,
+          "2": 77,
+          "3": 2
+        },
+        "swapped_raw": 9,
+        "swapped_layout": 3,
+        "statblocks": 1,
+        "tabelas": 0,
+        "low_text": 2
+      },
+      "contagem_packs": {
+        "packs": 9,
+        "actors": 97,
+        "items": 43,
+        "journals": 6,
+        "tables": 7,
+        "macros": 6,
+        "effects": 461,
+        "keys": 1344
       }
     },
     "PUB-HEROIS-DE-ARTON": {

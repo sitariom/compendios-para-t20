@@ -1739,3 +1739,69 @@ test('Gate D25 bloqueia chaves inválidas em !actors.items.effects! e Gate D31 b
   const anaoNames = splitAtomicAbilities('Puxar Briga (Completa) Incita uma briga na taverna. Uma vez por cena. Parô, Paró! (Reação) Finge rendição dramática.', 'Anão Brigão', 'Ei!').map((i) => i.name);
   assert.ok(anaoNames.includes('Puxar Briga') && anaoNames.includes('Parô, Paró!'), `Anão Brigão split falhou: ${anaoNames}`);
 });
+
+test('Integridade estrutural de PUB-GUIA-DE-NPCS (9 packs, 97 atores, 43 itens, 7 tabelas, 6 diários, 6 macros), small-caps universal e Gate D32', async () => {
+  const pathMod = require('path');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const { normalizeSmallCaps, detectSmallCapsLeak } = require('./lib/smallcaps-normalizer');
+  const { checkUniversalPackRules } = require('./lib/d29-universal-schema-rules');
+
+  const norm = normalizeSmallCaps('Defesa66, fort+22, ref+36, von+30 Vontade PontosDe vIDa2.400 corPoa corPoMordida À DIstâncIaArco for 0, Des –1, con 1, Int 1, sab 1, car 4');
+  assert.ok(norm.includes('Defesa 66') && norm.includes('Vontade') && !norm.includes('Von tade') && norm.includes('Pontos de Vida 2.400') && norm.includes('Corpo a Corpo') && norm.includes('À Distância') && norm.includes('For 0, Des –1'));
+  assert.equal(detectSmallCapsLeak('Vontade 15 e Defesas do Templo'), null);
+  assert.ok(detectSmallCapsLeak('InIcIatIva +10'));
+
+  const d32Errs = checkUniversalPackRules([
+    {
+      key: '!actors!g1',
+      doc: { _id: 'g1', type: 'npc', name: 'Teste D32', system: { attributes: { movement: { walk: { base: 6, bonus: [] } } }, detalhes: { source: 'T', movimento: '6m (4q) Povo de Arton', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Lore limpa.</p>' } } } }
+    },
+    {
+      key: '!actors.items!g1.p1',
+      doc: { _id: 'p1', type: 'poder', name: 'À DIstâncIa Arco', system: { ativacao: { execucao: 'passive', custo: 0 }, description: { value: '<p>InIcIatIva +10</p>' } } }
+    }
+  ], { strict: true });
+  assert.ok(d32Errs.some((e) => e.message.includes('Gate D32') && e.message.includes('cabeçalho corrido')));
+  assert.ok(d32Errs.some((e) => e.message.includes('Gate D32') && e.message.includes('small-caps')));
+
+  const base = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'guia-de-npcs');
+  const readDocs = async (pn) => withReadOnlyPack(pathMod.join(base, pn), async (db) => {
+    const out = [];
+    for await (const [k, raw] of db.iterator()) out.push([k, typeof raw === 'string' ? JSON.parse(raw) : raw]);
+    return out;
+  });
+
+  const actorDocs = await readDocs('pub-guia-npcs-ameacas');
+  const actors = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'npc').map(([, d]) => d);
+  assert.equal(actors.length, 97);
+  assert.ok(actors.every((a) => String(a.prototypeToken?.texture?.src || '').includes('/assets/tokens/2mtt/')));
+  for (const minion of ['Guarda-Costas de Elite', 'Sapo de Batalha', 'Capanga da Irmandade', 'Capanga (Mercador Desonesto)']) {
+    assert.ok(actors.some((a) => a.name === minion), `Lacaio ausente: ${minion}`);
+  }
+
+  const podDocs = await readDocs('pub-guia-npcs-poderes');
+  const poderes = podDocs.filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
+  assert.equal(poderes.length, 18);
+  assert.equal(poderes.filter((p) => p.system?.subtipo === 'concedido').length, 4);
+  assert.ok(poderes.some((p) => p.name === 'Ginete Altivo'), 'Ginete Altivo (Hippion, p. 20) ausente');
+  assert.ok(poderes.some((p) => p.name === 'Salto Anurídeo'), 'Salto Anurídeo (Inghlblhpholtsgt, p. 23) ausente');
+  assert.equal(poderes.filter((p) => /^(Parceiro|Montaria):/.test(p.name)).length, 8);
+  assert.equal(poderes.filter((p) => p.name.startsWith('Truque Mercenário:')).length, 6);
+
+  const magDocs = await readDocs('pub-guia-npcs-magias');
+  assert.equal(magDocs.filter(([k]) => k.startsWith('!items!')).length, 1);
+  assert.ok(magDocs.some(([k, d]) => k.startsWith('!items.effects!') && d.flags?.tormenta20?.onuse && String(d.description || '').trim().length > 10));
+
+  const armas = (await readDocs('pub-guia-npcs-armas')).filter(([k]) => k.startsWith('!items!'));
+  const equips = (await readDocs('pub-guia-npcs-equipamentos')).filter(([k]) => k.startsWith('!items!'));
+  const tes = (await readDocs('pub-guia-npcs-tesouros')).filter(([k]) => k.startsWith('!items!'));
+  assert.equal(armas.length, 13);
+  assert.ok(armas.some(([, d]) => d.name === 'Pistola-Tambor' && d.system?.preco === 2100));
+  assert.equal(equips.length, 9);
+  assert.equal(tes.length, 2);
+  assert.ok(equips.every(([, d]) => d.system?.equipado === false && Number(d.system?.armadura?.penalidade || 0) <= 0));
+
+  assert.equal((await readDocs('pub-guia-npcs-tabelas')).filter(([k]) => k.startsWith('!tables!')).length, 7);
+  assert.equal((await readDocs('pub-guia-npcs-diarios')).filter(([k]) => k.startsWith('!journal!')).length, 6);
+  assert.equal((await readDocs('pub-guia-npcs-macros')).filter(([k]) => k.startsWith('!macros!')).length, 6);
+});

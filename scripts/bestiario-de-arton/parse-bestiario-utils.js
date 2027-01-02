@@ -457,18 +457,24 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
         matchLen += ext[0].length;
       }
     } else if (/^Ataque$/i.test(cand) && /^Furtivo\b/i.test(afterText)) {
-      const ext = afterText.match(/^(Furtivo)\s+/i);
-      cand = `Ataque ${ext[1]}`;
-      matchLen += ext[0].length;
+      const ext = afterText.match(/^(Furtivo)(?:\s+|(?=[+\-]))/i);
+      if (ext) {
+        cand = `Ataque ${ext[1]}`;
+        matchLen += ext[0].length;
+      }
     } else if (/^Magia$/i.test(cand) && /^(Acelerada|Ilus[óo]ria|Rápida)\b/i.test(afterText)) {
       const ext = afterText.match(/^(Acelerada|Ilus[óo]ria|Rápida)(?:\s*\(([^)]+)\))?\s+/i);
-      cand = `Magia ${ext[1]}`;
-      matchLen += ext[0].length;
-      actionParen = ext[2] || actionParen;
+      if (ext) {
+        cand = `Magia ${ext[1]}`;
+        matchLen += ext[0].length;
+        actionParen = ext[2] || actionParen;
+      }
     } else if (/^Olhar$/i.test(cand) && /^[A-ZÀ-Ú][a-zà-ú]+\./.test(afterText)) {
       const ext = afterText.match(/^([A-ZÀ-Ú][a-zà-ú]+)\.\s*/);
-      cand = `Olhar ${ext[1]}`;
-      matchLen += ext[0].length;
+      if (ext) {
+        cand = `Olhar ${ext[1]}`;
+        matchLen += ext[0].length;
+      }
     }
     if (BANNED_TITLES.test(cand)) continue;
     if (cand.length < 3 || cand.length > 52) continue;

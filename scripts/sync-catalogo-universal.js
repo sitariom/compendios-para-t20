@@ -23,7 +23,8 @@ const PUB_SLUG_MAP = {
   'PUB-DEUSES-DE-ARTON': 'deuses-de-arton',
   'PUB-AMEACAS-DE-ARTON': 'ameacas-de-arton',
   'PUB-ATLAS-DE-ARTON': 'atlas-de-arton',
-  'PUB-BESTIARIO-DE-ARTON': 'bestiario-de-arton'
+  'PUB-BESTIARIO-DE-ARTON': 'bestiario-de-arton',
+  'PUB-GUIA-DE-NPCS': 'guia-de-npcs'
 };
 
 async function countPubDocs(slug) {

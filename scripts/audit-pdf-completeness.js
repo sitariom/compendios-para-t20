@@ -20,6 +20,7 @@ const zlib = require('zlib');
 const { withReadOnlyPack } = require('./pack-discovery');
 const { D24_STRICT_MATERIALS, checkActorTokenRules } = require('./lib/d24-token-rules');
 const { D27_STRICT_MATERIALS, checkPackD27Fidelity } = require('./lib/d27-actor-fidelity-rules');
+const { detectSmallCapsLeak } = require('./lib/smallcaps-normalizer');
 
 const ROOT = path.resolve(__dirname, '..');
 
@@ -39,6 +40,7 @@ function resolveActorPackDir(materialId) {
     'PUB-LIVRO-BASICO': 'packs/publicacoes/livro-basico/pub-livro-base-ameacas',
     'PUB-DEUSES-DE-ARTON': 'packs/publicacoes/deuses-de-arton/pub-deuses-art-ameacas',
     'PUB-HEROIS-DE-ARTON': 'packs/publicacoes/herois-de-arton/pub-herois-art-ameacas',
+    'PUB-GUIA-DE-NPCS': 'packs/publicacoes/guia-de-npcs/pub-guia-npcs-ameacas',
     'PUB-VOZ-DAS-MARES': 'packs/publicacoes/a-voz-das-mares/pub-voz-mares-ameacas'
   };
   if (slugMap[materialId]) return path.join(ROOT, slugMap[materialId]);
@@ -238,10 +240,12 @@ async function auditMaterial(materialId, { strict = false } = {}) {
     const isStrictD27 = D27_STRICT_MATERIALS.has(materialId);
     const d27Errs = checkPackD27Fidelity(docs.map(([key, doc]) => ({ key, doc })), { strict: isStrictD27 });
     for (const e of d27Errs) issues.push(`${e.where}: ${e.message}`);
-    // audit:pdf v6: detecta glifos `. e [A-Z]`, cabeçalhos-sombra duplicados e ações fundidas em poderes embutidos
+    // audit:pdf v7: detecta glifos `. e [A-Z]`, cabeçalhos-sombra duplicados, ações fundidas, vazamentos small-caps e `Traço Especial (`
     let dotEGlyphs = 0;
     let dupShadowHeaders = 0;
     let fusedPowerActions = 0;
+    let smallCapsLeaks = 0;
+    let tracoEspecialCount = 0;
     for (const [k, d] of docs) {
       if (k.startsWith('!actors!') && d.type === 'npc') {
         const body = String(d.system?.detalhes?.biography?.value || '').replace(/<blockquote[\s\S]*?<\/blockquote>/gi, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -249,16 +253,19 @@ async function auditMaterial(materialId, { strict = false } = {}) {
           dupShadowHeaders++;
           issues.push(`${d.name}: cabeçalho-sombra duplicado na biografia`);
         }
+        if (detectSmallCapsLeak(d.system?.detalhes?.movimento || '')) smallCapsLeaks++;
       } else if (k.startsWith('!actors.items!') && d.type === 'poder') {
         const desc = String(d.system?.description?.value || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
         if (/([.!?])\s+e\s+[A-ZÀ-Ú][a-zà-ú]+/.test(desc)) dotEGlyphs++;
+        if (/^Tra[çc]o\s+Especial\s*\(/i.test(String(d.name || ''))) tracoEspecialCount++;
+        if (detectSmallCapsLeak(d.name || '') || detectSmallCapsLeak(desc)) smallCapsLeaks++;
         const fm = desc.match(/[A-ZÀ-Ú][a-zà-úA-ZÀ-Ú,!\- ]{2,35}\((?:Padr[ãa]o|Movimento|Livre|Completa|Rea[çc][ãa]o)(?:,\s*\+?\d+\s*PM)?\)/);
         if (fm && !/Sub-op[çc][ãa]o de|Recarga \(movimento\)/i.test(desc.slice(Math.max(0, fm.index - 12), fm.index + fm[0].length))) {
           fusedPowerActions++;
         }
       }
     }
-    console.log(`  Pack de atores: ${actors.length} atores | issues D24/D27/D31: ${issues.length} | dupShadowHeaders: ${dupShadowHeaders} | dotEGlyphs: ${dotEGlyphs} | fusedPowerActions: ${fusedPowerActions} | pasta "Atores": ${genericAtores} | detalhes.movimento redundante: ${redundantMov}`);
+    console.log(`  Pack de atores: ${actors.length} atores | issues D24/D27/D31/D32: ${issues.length} | dupShadowHeaders: ${dupShadowHeaders} | dotEGlyphs: ${dotEGlyphs} | smallCapsLeaks: ${smallCapsLeaks} | tracoEspecial: ${tracoEspecialCount} | fusedPowerActions: ${fusedPowerActions} | pasta "Atores": ${genericAtores} | detalhes.movimento redundante: ${redundantMov}`);
     for (const i of issues.slice(0, 20)) console.log(`    ❌ ${i}`);
   } else {
     console.log('  Pack de atores: (não encontrado)');

@@ -2,7 +2,7 @@
   "id": "compendios-para-t20",
   "title": "Compêndios para T20",
   "description": "Compêndios de Itens, Ameaças, Macros, Tabelas, Diários e Playlists para o sistema Tormenta20.",
-  "version": "3.9.5",
+  "version": "3.10.0",
   "authors": [
     {
       "name": "sitariom",
@@ -695,6 +695,69 @@
       "label": "Tabelas (Deuses de Arton)",
       "path": "packs/publicacoes/deuses-de-arton/pub-deuses-art-tabelas",
       "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-ameacas",
+      "label": "Ameaças (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-ameacas",
+      "type": "Actor",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-armas",
+      "label": "Armas (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-armas",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-diarios",
+      "label": "Diários (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-diarios",
+      "type": "JournalEntry",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-equipamentos",
+      "label": "Equipamentos (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-equipamentos",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-macros",
+      "label": "Macros (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-macros",
+      "type": "Macro",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-magias",
+      "label": "Magias (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-magias",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-poderes",
+      "label": "Poderes (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-poderes",
+      "type": "Item",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-tabelas",
+      "label": "Tabelas (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-tabelas",
+      "type": "RollTable",
+      "system": "tormenta20"
+    },
+    {
+      "name": "pub-guia-npcs-tesouros",
+      "label": "Tesouros (Guia de NPCs)",
+      "path": "packs/publicacoes/guia-de-npcs/pub-guia-npcs-tesouros",
+      "type": "Item",
       "system": "tormenta20"
     },
     {
@@ -1568,6 +1631,21 @@
             "pub-best-art-diarios",
             "pub-best-art-tabelas",
             "pub-best-art-macros"
+          ]
+        },
+        {
+          "name": "Tormenta 20 — Guia de NPCs (JdA)",
+          "sorting": "m",
+          "packs": [
+            "pub-guia-npcs-ameacas",
+            "pub-guia-npcs-poderes",
+            "pub-guia-npcs-magias",
+            "pub-guia-npcs-armas",
+            "pub-guia-npcs-equipamentos",
+            "pub-guia-npcs-tesouros",
+            "pub-guia-npcs-diarios",
+            "pub-guia-npcs-tabelas",
+            "pub-guia-npcs-macros"
           ]
         }
       ]

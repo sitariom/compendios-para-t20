@@ -13,6 +13,8 @@
  * em modo `strict` para remediação progressiva sem silenciar erros.
  */
 
+const { detectSmallCapsLeak, RUNNING_HEADERS_RX } = require('./smallcaps-normalizer');
+
 const VALID_PROPOSITOS = new Set([
   '', 'corpo-a-corpo', 'corpo-a-corpo-arremesso', 'disparo', 'arremesso',
   'adaptavel', 'dupla', 'agil', 'alongada', 'desarmar', 'derrubar', 'versatil'
@@ -271,6 +273,28 @@ function checkUniversalPackRules(docs, { strict = false } = {}) {
     const rolls = Array.isArray(doc.system?.rolls) ? doc.system.rolls : [];
     if (rolls.length === 0 && inferDamageAndHealRolls(doc).length > 0) {
       warn(String(doc.name || '(sem nome)'), 'Gate D30 [consumivel]: descrição possui dano/cura/perda em dados mas system.rolls[] está vazio');
+    }
+  }
+
+  // Gate D32: higiene small-caps (Jambô PDFs sem espaço) e cabeçalhos corridos em `detalhes.movimento`
+  for (const { key, doc } of docs || []) {
+    if (!doc) continue;
+    const nm = String(doc.name || '(sem nome)');
+    if (key.startsWith('!actors!') && doc.type === 'npc') {
+      const movTxt = String(doc.system?.detalhes?.movimento || '');
+      if (RUNNING_HEADERS_RX.test(movTxt)) {
+        RUNNING_HEADERS_RX.lastIndex = 0;
+        err(nm, `Gate D32 [npc]: cabeçalho corrido vazado em detalhes.movimento ("${movTxt.slice(0, 60)}")`);
+      }
+      RUNNING_HEADERS_RX.lastIndex = 0;
+      const scMov = detectSmallCapsLeak(movTxt);
+      if (scMov) err(nm, `Gate D32 [npc]: vazamento small-caps em detalhes.movimento ("${scMov}")`);
+    } else if (key.startsWith('!actors.items!') && doc.type === 'poder') {
+      const scName = detectSmallCapsLeak(nm);
+      if (scName) err(nm, `Gate D32 [poder embutido]: vazamento small-caps no nome ("${scName}")`);
+      const plainDesc = String(doc.system?.description?.value || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      const scDesc = detectSmallCapsLeak(plainDesc);
+      if (scDesc) warn(nm, `Gate D32 [poder embutido]: vazamento small-caps na descrição ("${scDesc}")`);
     }
   }
 

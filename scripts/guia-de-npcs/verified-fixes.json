@@ -1,0 +1,43 @@
+{
+  "Rainha Euphana": {
+    "nd": "3",
+    "typeLine": "Humanoide (humana) Média",
+    "iniciativa": 4,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 21,
+    "fort": 10,
+    "ref": 3,
+    "von": 15,
+    "resistencias": "redução de corte, frio e perfuração 5",
+    "pv": 70,
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "melee": "Bisturi x2 +15 (2d8+5 corte, 17)",
+    "ranged": "",
+    "abilitiesRaw": "Medicina Ancestral (Completa) Euphana cura 6d6 PV e uma condição prejudicial de uma criatura adjacente. Ela pode usar esta habilidade apenas uma vez por dia em cada criatura. Parceiro Euphana é uma parceira veterana que fornece +2 em Cura e permite que, uma vez por rodada, você gaste 2 PM para curar 4d6 PV e uma condição prejudicial de uma criatura adjacente.",
+    "attrs": { "for": 0, "des": 1, "con": 3, "int": 5, "sab": 5, "car": 3 },
+    "skillsRaw": "Conhecimento +13, Cura +18, Nobreza +8",
+    "equipamento": "Bisturi (conta como uma adaga precisa e atroz), maleta de medicamentos aprimorada",
+    "tesouro": "Nenhum.",
+    "cleanLore": "A Rainha Euphana governa com sabedoria e mãos experientes tanto na corte quanto na tenda médica. Respeitada por nobres e curandeiros, mantém sempre consigo seu bisturi cirúrgico de precisão e uma maleta completa de medicamentos, colocando a vida de seus súditos e aliados acima das vaidades políticas."
+  },
+  "Golem guardião": {
+    "melee": "Duas pancadas +25 (2d10+15 mais 2d8 eletricidade)"
+  },
+  "Senhor Porrada": {
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "visão no escuro (+13 Percepção em subterrâneo)"
+  },
+  "Ingram Brassbones": {
+    "iniciativa": 21,
+    "percepcao": 16,
+    "sentidos": "visão no escuro (+18 Percepção em subterrâneo)"
+  },
+  "Urazyel": {
+    "iniciativa": 14,
+    "percepcao": 23,
+    "sentidos": "percepção perfeita (+33 Percepção em seu interior)"
+  }
+}
