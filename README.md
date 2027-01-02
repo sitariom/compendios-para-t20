@@ -2,9 +2,9 @@
 
 Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.015`) no **Foundry VTT** (`v12–v14`), construído com pipeline declarativo v3, **OpenSpec (Spec-Driven Development)**, validação automatizada **Gates D1–D27** e testes em interface real via **Playwright**.
 
-- **Versão atual:** `v3.8.0`
+- **Versão atual:** `v3.8.1`
 - **Total de compêndios:** **139 packs LevelDB** (`74` publicações v3 · `9` revistas · `6` acervo geral · `50` acervo legado)
-- **Qualidade verificada:** `129.387` checagens de conformidade (`0` erros · `8.188` links `@UUID`) · `50/50` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos · `919` tokens PNG oficiais em `assets/tokens/2mtt/`
+- **Qualidade verificada:** `129.868` checagens de conformidade (`0` erros · `8.188` links `@UUID`) · `50/50` testes unitários/estruturais (`npm run test:v3`) · `14/14` specs OpenSpec válidos · `919` tokens PNG oficiais em `assets/tokens/2mtt/`
 
 ---
 
@@ -17,7 +17,7 @@ Módulo de compêndios de alta fidelidade para o sistema **Tormenta20** (`1.5.01
 | `PUB-DEUSES-DE-ARTON` | **Tormenta 20 — Deuses de Arton (JdA)** | `pub-deuses-art-*` | 10 | 76 NPCs (20 Avatares, 6 Aspectos, 10 Abissais, 12 Celestiais, 12 Fadas, 6 Gênios, 10 Gigantes; citações, reportes e CDs fiéis ao PDF) + 3 Perigos Complexos (ND 3/5/17), **794 itens standalone** (**Frade** + `Proteção Sagrada`/`Cólera Divina`, **36 Dogmas Fundamentalistas**, **120 poderes** de Devoção/Crenças/Obrigações/Clero, **36 Indumentárias**, **19 poderes** do subsistema de Deuses Menores, **18 poderes** `Parceiro:`/`Montaria:`/`Familiar:` espelhando as fichas, **22 Heranças Suraggel**, **78 Poderes Concedidos**, **23 `Distinção:` × 23 `Marca da Distinção:`** + **16** *Exegeta do Akzath* + **36** sub-poderes multi-uso, 35 Itens Litúrgicos, **30 artefatos/armas** extraídos de atores, 29 magias / `96` `onuse`), 12 tabelas, 7 diários, 8 macros |
 | `PUB-AMEACAS-DE-ARTON` | **Tormenta 20 — Ameaças de Arton (JdA)** | `pub-ameacas-art-*` | 11 | **492 atores/perigos** (`436` NPCs de `ND ?` a `ND S+`, incl. `9` criados direto do PDF [*Slark*, *Cavaleiro Finntroll*, *Coletor de Arsenal*, *Coruja Druida*, *Finntroll Senhor de Estábulo*, *Enxame de Estirges*, *Górgona Matriarca*, *Oxxdon* ND 2 e *Avatar de Kallyadranoch* ND S] + `159` overrides PDF-verificados de defesa/PV/PM/saves/perícias + `56` Hazards incl. *Vagalhão Kobold*, `0` duplicatas, `Sombreiro` corrigido, **492/492 tokens `2mtt/` quadrados novos** e **354 pastas `Categoria → ND`** [35 categorias raiz do Sumário/Perigos], `0` `detalhes.movimento` redundante), **450 itens standalone** (`92` itens de Bazar/Mágicos/Artefatos/Materiais/Recursos, **9 magias** incl. **`Conjurar Monstro (Ameaças de Arton)`** [14 `onuse`] e **`Conjurar Mortos-vivos (Ameaças de Arton)`** [7 `onuse`] + `Aprimoramentos: Conjurar Mortos-vivos`, `29` `Item:race` + `187` poderes raciais, `69` `Parceiro:`/`Montaria:`/`Familiar:` com `200` efeitos por nível, `63` poderes de doenças/maldições/fenômenos rubros/dádivas/regras), `32` tabelas (incl. `18` `1d210` Apêndice D), `6` diários (`1.585` links `@UUID`), `8` macros |
 | `PUB-ATLAS-DE-ARTON` | **Tormenta 20 — Atlas de Arton (JdA)** | `pub-atlas-art-*` | 9 | Gazetteer integral (484 págs., 0 NPCs, 0 magias novas): **5 perigos ambientais/regionais** (`Actor:hazard`, `Perigos Regionais → ND X`, 100% PNGs quadrados `2mtt/`), **79 poderes** (**66 Origens Regionais** únicas em `Origens Regionais → <Região>` com paridade 1-a-1 à `Tabela: Origens Regionais` p. 473 e ActiveEffects canônicos `@nivel`/RD/RM, **6** `Parceiro: Alikunhá`, **4** parceiros regionais, **3** regras em quadro), **14 itens standalone** (*Ferramenta Agrícola*, 3 *Tatuagem Mística* incl. `RM +2`, *Aparato Mágico*, *Lupa*, *Títulos de Terras Expirados*, *Fragmento de Estandarte*, *Tatuagem de Tripulação*, *Macarrão de Caravana* T$ 5, *Assado Deheoni* T$ 10, *Buquê de Thantalla* T$ 150, *Treckod* T$ 50, *Fardo de Madeira Tollon*), **6** RollTables contínuas `1..max`, **7** diários cartográficos (incl. *O Vigintílogo* completo e *Calendário Artoniano*, 100% links `@UUID`) e **5** macros Foundry v13 |
-| `PUB-BESTIARIO-DE-ARTON` | **Tormenta 20 — Bestiário de Arton (JdA)** | `pub-best-art-*` | 11 | Bestiário integral (194 págs. + *Baú Secreto* pp. 1–4 + **10/10 correções da Errata p. 190**): **183 atores** (`1.822` chaves LevelDB; **181** NPCs Apêndice B de `ND 1/4` a `ND S` + *Ankhenaten Chefe Final* + `Briga de Taverna` `Actor:hazard`), perícias canônicas Regra 4, **577** poderes atômicos (`0` blobs), **122** magias embutidas (`540` ActiveEffects/`onuse`), **135** fichas com resistências estruturadas/`ic`, **279** armas (`0` `'ataque-a-distancia'`), **182/182** citações e notas de campo únicas (zero travessão), 8 vazamentos de statblock restaurados do PDF, pastas `Categoria → ND`, 100% PNGs quadrados `2mtt/`, **148 itens standalone** (**7** `Item:race`, **103** poderes, **2** magias [*Megalon*, *Conjurar Noggs*], **3** armas [*Machado de Lenha*, *Gládio*, *Arma Quebradiça*], **3** equipamentos [*Amuleto de Neruíte* + 2 *Mercadorias Falsificadas*], **7** consumíveis c/ `rolls[]`, **23** tesouros/reagentes), **10** RollTables, **7** diários (`@UUID`) e **7** macros Foundry v13 |
+| `PUB-BESTIARIO-DE-ARTON` | **Tormenta 20 — Bestiário de Arton (JdA)** | `pub-best-art-*` | 11 | Bestiário integral (194 págs. + *Baú Secreto* pp. 1–4 + **10/10 correções da Errata p. 190**, 3ª re-auditoria PDF × packs): **183 atores** (`1.899` chaves LevelDB; **181** NPCs Apêndice B de `ND 1/4` a `ND S` + *Ankhenaten Chefe Final* + `Briga de Taverna` `Actor:hazard`), `movement.{walk,fly,...}.{base,bonus}` canônico, perícias Regra 4, **577+** poderes atômicos (`0` blobs, `0` dumps `Magias`, trait `Conjuração`, `(Habilidade)` Gate D1, `rolls[]` `1d20+X` de manobra), magias embutidas (`spell-library.js`, Gate D18), **135** fichas com resistências estruturadas/`ic`, **280** armas (**97** multi-hit `x2`–`x4`, `tipo`, `empunhadura: "uma"`, `0` `'ataque-a-distancia'`), **182/182** citações e reportes de Grunk autorais únicos (0 templates, 0 travessão), **34** overrides PDF-verificados (0 swaps de 2 colunas), pastas `Categoria → ND`, 100% PNGs quadrados `2mtt/`, **148 itens standalone** (**7** `Item:race`, **103** poderes / `178` chaves LevelDB incl. **26/26 `Parceiro:`** c/ ActiveEffects por nível, **2** magias [*Megalon*, *Conjurar Noggs*], **3** armas [`uma`, `corpo-a-corpo`], **3** equipamentos [*Amuleto de Neruíte* + 2 *Mercadorias Falsificadas* `equipado: false`], **7** consumíveis c/ `rolls[]`, **23** tesouros/reagentes), **10** RollTables, **7** diários (`360` `@UUID`) e **7** macros Foundry v13 |
 | `PUB-VOZ-DAS-MARES` | **A Voz das Mares** | `pub-voz-mares-*` | 8 | 9 atores com tokens 2MTT, equipamentos, consumíveis, armas, tesouros, diário, 3 tabelas e macro |
 
 Além das publicações v3, o módulo inclui:
@@ -43,7 +43,7 @@ https://github.com/sitariom/compendios-para-t20/releases/latest/download/module.
 
 ## 🏗️ Arquitetura & Garantia de Qualidade
 
-O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yaml`, Regras 1–44) e uma suíte automatizada de **27 Quality Gates (`D1–D27`)**:
+O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yaml`, Regras 1–45) e uma suíte automatizada de **27 Quality Gates (`D1–D27 v2`)**:
 
 - **Pipeline declarativo v3:** `scripts/lib/v3-pack-writer.js` com IDs determinísticos (`detId`), pastas `!folders!` limitadas a **profundidade ≤ 3** (`CONST.FOLDER_MAX_DEPTH = 3`), tokens **2-Minute Tabletop** obrigatórios (`assets/tokens/2mtt/` — **919 PNGs**), zero `icons/svg/*` em itens v3 e travas fail-fast.
 - **Regras de `ActiveEffects` (`tormenta20 1.5.015`):**
@@ -59,19 +59,19 @@ O projeto segue **OpenSpec Spec-Driven Development (SDD)** (`openspec/config.yam
 ## 🧪 Comandos de Desenvolvimento e Validação
 
 ```bash
-# Suíte completa v3 (testes unitários + auditoria LevelDB + Gates D1–D26)
+# Suíte completa v3 (testes unitários + auditoria LevelDB + Gates D1–D27 v2)
 npm run ci:v3
 
-# Apenas testes unitários e estruturais (49 testes)
+# Apenas testes unitários e estruturais (50 testes)
 npm run test:v3
 
 # Auditoria estrutural de todos os 139 packs
 npm run audit
 
-# Auditoria reutilizável de completude de PDF v3 (sidebars +X PM, reagentes, itens, parentéticos, multiforma, Errata, D24)
+# Auditoria reutilizável de completude de PDF v4 (sidebars +X PM, reagentes, itens, parentéticos, multiforma, 2-col invertidas, armas xN, Errata, D24/D27)
 npm run audit:pdf -- --material PUB-BESTIARIO-DE-ARTON --strict
 
-# Conformidade de spec (Gates A/A2/B/C/D1–D26)
+# Conformidade de spec (Gates A/A2/B/C/D1–D27 v2)
 npm run validate:conformance
 
 # Reconstruir uma publicação declarativa (dry-run / aplicar)

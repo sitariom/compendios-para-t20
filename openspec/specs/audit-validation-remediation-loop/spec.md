@@ -547,14 +547,15 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **THEN** all 4 defect classes are reported as errors
 - **AND** `scanPdfPages()` v3 detects `CD X para extrair`, item spec pages, parenthetical definitions, multiform statblocks, special subsystems, and single-digit `Tabela 1:` headers
 
-### Requirement: Declarative v3 Quality Gate D27 (Deep Actor Fidelity, Atomic Powers, Embedded Spells & Live Folder Sync)
-`scripts/validate-spec-conformance.js` SHALL enforce Gate D27 via `scripts/lib/d27-actor-fidelity-rules.js`:
-- Weapon items (`!actors.items!` and `!items!` of type `arma`) MUST use canonical `proposito` (`corpo-a-corpo`, `disparo`, `arremesso`), never `"ataque-a-distancia"`.
-- Equipment items (`type: "equipamento"`) MUST NOT use `system.tipo: "arma"` (weapons belong in `Item:arma`).
-- In `D27_STRICT_MATERIALS` (`PUB-BESTIARIO-DE-ARTON`), embedded blob powers named `"Habilidades de <Nome>"`, boilerplate template quotes/Grunk notes, unstructured resistance text, and standalone powers with `custo > 0` and `execucao: "passive"` are strictly rejected.
+### Requirement: Declarative v3 Quality Gate D27 v2 (Deep Actor Fidelity, Atomic Powers, Multi-Attack, Voices & `audit:pdf` v4)
+`scripts/validate-spec-conformance.js`, `scripts/audit-pdf-completeness.js` (`v4`), and `scripts/lib/v3-pack-writer.js` SHALL enforce Gate D27 via `scripts/lib/d27-actor-fidelity-rules.js`:
+- Weapon items (`!actors.items!` and `!items!` of type `arma`) MUST use canonical `proposito` (`corpo-a-corpo`, `disparo`, `arremesso`), never `"ataque-a-distancia"`, and canonical `empunhadura` (`uma`/`duas`/`leve`, never `"uma-mao"` in strict mode).
+- Equipment items (`type: "equipamento"`) MUST NOT use `system.tipo: "arma"` (global) and MUST keep `system.equipado: false` in compendiums (`D27_STRICT_MATERIALS`).
+- In `D27_STRICT_MATERIALS` (`PUB-BESTIARIO-DE-ARTON`), `system.attributes.movement.walk` MUST be an object `{ base: number, bonus: [] }`, embedded blob powers `"Habilidades de <Nome>"` and garbage/truncated names (`Corpo a Corpo`, `Deslocamento`, `Médio`, `Até`, `Magias` raw dump, `Ataque`, `Olhar`, `Dano`) are blocked, Mad-Libs template quotes/Grunk notes are blocked, unstructured resistance text is blocked, standalone powers with `custo > 0` and `execucao: "passive"` are blocked, and every `Parceiro:` item MUST carry tiered `ActiveEffects` (`disabled: true, transfer: true`).
+- `scripts/audit-pdf-completeness.js` (`v4`) MUST detect two-column swapped PDF pages (`For/Des/Con` before `Defesa`), count `xN` multi-attack weapons before `+atk`, and run `checkPackD27Fidelity()` directly in `--strict` mode.
 - `scripts/unify-foundry-folders.js` synchronizes live Foundry `core.compendiumConfiguration` with `module.json` `packFolders` and removes empty orphan Compendium folders after upgrades.
 
-#### Scenario: Gate D27 catches blob powers, invalid ranged purpose, boilerplate voices, unstructured resistances, and passive PM costs
-- **GIVEN** synthetic documents containing each of the 6 defect classes
-- **WHEN** `checkPackD27Fidelity(docs, { strict: true })` runs
-- **THEN** every defect is reported explicitly and exits non-zero until remediated
+#### Scenario: Gate D27 v2 and `audit:pdf` v4 catch structural defects and PDF column swaps
+- **GIVEN** synthetic documents containing flat movement, `uma-mao`, garbage power names, blob powers, invalid ranged purpose, boilerplate voices, unstructured resistances, `Parceiro:` without ActiveEffects, `equipado: true`, and passive PM costs
+- **WHEN** `checkPackD27Fidelity(docs, { strict: true })` and `scanPdfPages()` v4 run
+- **THEN** every defect is reported explicitly, `swappedColPages` and `multiHitWeapons` are surfaced accurately, and validation exits non-zero until remediated

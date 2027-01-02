@@ -214,16 +214,42 @@ function makeFlavorHtml(phrase, action) {
   return `<div style="font-family: Arial, sans-serif; line-height: 1.5; margin-bottom: 8px;">${p ? `<blockquote style="background-color: #f0f0f0; border-left: 5px solid #800000; padding: 8px 10px; margin-bottom: 8px; font-style: italic;">"${escapeHtml(p)}"</blockquote>` : ''}${a ? `<p style="margin:0;">${escapeHtml(a)}</p>` : ''}</div>`;
 }
 
+function parseMovementObject(raw) {
+  const s = String(raw || '9m').toLowerCase();
+  const grab = (rx) => {
+    const m = s.match(rx);
+    return m ? Number(String(m[1]).replace(',', '.')) : 0;
+  };
+  const walkMatch = s.match(/(?:^|[,;]\s*)(\d+(?:[.,]\d+)?)\s*m/);
+  const burrow = grab(/escava(?:ção|r)?\s*(\d+(?:[.,]\d+)?)\s*m/);
+  const climb = grab(/escala(?:da|r)?\s*(\d+(?:[.,]\d+)?)\s*m/);
+  const fly = grab(/vo(?:o|ar)\s*(\d+(?:[.,]\d+)?)\s*m/);
+  const swim = grab(/nata(?:ção|r)?\s*(\d+(?:[.,]\d+)?)\s*m/);
+  const walk = walkMatch ? Number(String(walkMatch[1]).replace(',', '.')) : ((burrow || climb || fly || swim) ? 0 : 9);
+  const hover = fly > 0 && /pairar|incorp[óo]reo|flutu/i.test(s);
+  return {
+    burrow: { base: burrow, bonus: [] },
+    climb: { base: climb, bonus: [] },
+    fly: { base: fly, bonus: [] },
+    swim: { base: swim, bonus: [] },
+    walk: { base: walk, bonus: [] },
+    hover,
+    unit: 'm',
+    tags: []
+  };
+}
+
 /**
  * Analisa ataques corpo a corpo ou à distância gerando documentos `Item:arma`
- * canônicos via `buildWeaponAttack()`, com `bonusDano`, `extraDano`, `ataques`,
+ * canônicos via `buildWeaponAttack()`, com `bonusDano`, `extraDano`, `ataques`
+ * (incluindo multiplicadores `x2`/`x3`/`x4` antes de `+atk`), `tipo` (`corpo-a-corpo`/`distancia`),
  * `proposito` (`corpo-a-corpo`, `disparo` ou `arremesso`) e `chatFlavor` único.
  */
 function parseAttacksCanonical(raw, isRanged, actorName, flavorPhrase) {
   const s = sanitizeText(raw || '');
   if (!s) return [];
   const items = [];
-  const rx = /([A-ZÀ-Úa-zà-ú0-9'\u2019\- ]{2,44}?)\s*(?:x\d+\s*)?\+\s*(\d+)\s*\(([^)]+)\)/g;
+  const rx = /([A-ZÀ-Úa-zà-ú0-9'\u2019\- ]{2,44}?)\s*(?:x(\d+)\s*)?\+\s*(\d+)\s*\(([^)]+)\)/g;
   let m;
   let idx = 0;
   while ((m = rx.exec(s)) !== null && idx < 5) {
@@ -233,11 +259,12 @@ function parseAttacksCanonical(raw, isRanged, actorName, flavorPhrase) {
       .trim();
     if (!wName || wName.length < 2 || /^(?:mais|com|para|contra|bando)$/i.test(wName)) continue;
     wName = wName.charAt(0).toUpperCase() + wName.slice(1);
-    const atkBonus = Number(m[2]);
-    const paren = m[3].trim();
+    const xMult = m[2] ? Math.max(1, Number(m[2])) : 1;
+    const atkBonus = Number(m[3]);
+    const paren = m[4].trim();
 
-    // Multi-ataques pelo nome (ex.: "Duas garras" -> 2)
-    const ataques = parseAtaquesCount(wName);
+    // Multi-ataques pelo nome ("Duas garras" -> 2) ou sufixo explícito ("x3" -> 3)
+    const ataques = Math.max(parseAtaquesCount(wName), xMult);
 
     // Dano principal + bônus fixo
     const primaryMatch = paren.match(/(\d+d\d+)(?:\s*([+\-−–])\s*(\d+))?/);
@@ -292,10 +319,12 @@ function parseAttacksCanonical(raw, isRanged, actorName, flavorPhrase) {
       alcance: isRanged ? 'short' : '',
       proposito,
       ataques,
-      description: `<p>Ataque ${isRanged ? (isThrown ? 'à distância (arremesso)' : 'à distância (disparo)') : 'corpo a corpo'} de <strong>${escapeHtml(actorName)}</strong>: <strong>+${atkBonus}</strong> (${escapeHtml(paren)}).</p>`,
+      description: `<p>Ataque ${isRanged ? (isThrown ? 'à distância (arremesso)' : 'à distância (disparo)') : 'corpo a corpo'} de <strong>${escapeHtml(actorName)}</strong>: ${ataques > 1 ? `<strong>${ataques}×</strong> ` : ''}<strong>+${atkBonus}</strong> (${escapeHtml(paren)}).</p>`,
       flavorPhrase,
       flavorAction: actionText
     });
+    doc.system.tipo = isRanged ? 'distancia' : 'corpo-a-corpo';
+    doc.system.empunhadura = 'uma';
 
     items.push({ doc, atkBonus, skillKey });
     idx++;
@@ -332,37 +361,105 @@ function extractDamageRolls(text) {
 }
 
 /**
+ * Extrai rolagens de manobra (Agarrar/Derrubar/Desarmar/Empurrar) `teste +X`.
+ */
+function extractManeuverRolls(name, body) {
+  const m = String(body || '').match(/teste\s*\+\s*(\d+)/i);
+  if (!m) return [];
+  const bonus = Number(m[1]);
+  return [{
+    name: `Manobra (${name})`,
+    key: 'formula0',
+    type: 'formula',
+    parts: [[`1d20+${bonus}`, '', '']],
+    versatil: '',
+    adaptavel: ''
+  }];
+}
+
+/**
  * Divide `abilitiesRaw` em poderes atômicos individuais (`Item:poder`),
- * eliminando totalmente blobs `"Habilidades de <Nome>"`.
+ * eliminando totalmente blobs `"Habilidades de <Nome>"`, ruídos de cabeçalho
+ * (`Corpo a Corpo`, `Deslocamento`, `Médio`, `Magias` bruto) e perdas silenciosas
+ * (`Congelar as Trevas`, `Rogar Maldição`, `Magia Acelerada`, etc.).
  */
 function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
-  const raw = sanitizeText(abilitiesRaw || '')
+  let raw = sanitizeText(abilitiesRaw || '')
     .replace(/\s+e\s*$/i, '')
     .replace(/\.{3}/g, '…')
     .trim();
   if (!raw || raw.length < 8) return [];
 
-  // Ignora bullets que já serão capturados como magias (mas preserva habilidades que citam "pode lançar X")
-  // Padrão de início de habilidade T20: Título Capitalizado (1–5 palavras) opcionalmente seguido de (Padrão/Movimento/Livre/Completa/Reação[, X PM])
-  const headingRx = /(?:^|(?<=[.!?)]\s+))([A-ZÀ-Ú][a-zà-ú0-9'\u2019-]+(?:\s+(?:de|da|do|das|dos|e|a|o|à|às|ao|aos|em|na|no|com|sem|para|por|[A-ZÀ-Ú][a-zà-ú0-9'\u2019-]+)){0,4})(?:\s*\(((?:Padr[ãa]o|Movimento|Livre|Completa|Rea[çc][ãa]o)(?:\s*,\s*\d+\s*PM)?)\))?\s+(?=[A-ZÀ-Ú0-9“"•]|Se\b|Uma\b|Um\b|O\b|A\b|Os\b|As\b|Quando\b|Enquanto\b|No\b|Na\b|Em\b|Cada\b|Qualquer\b|Todas\b|Todos\b|Garra\b|Mordida\b|Tent[áa]culo\b|Chifres\b|Cauda\b|As\b|Ao\b|A\s+criatura)/g;
+  // Remove prefixo de página / deslocamento / corpo a corpo vazado do PDF 2-colunas
+  raw = raw
+    .replace(/^\d{1,3}\s+(?=[A-ZÀ-Ú])/, '')
+    .replace(/^(?:Deslocamento\s+[^A-ZÀ-Ú]*?(?:m\s*\(\d+q\)(?:\s*,\s*(?:voo|nata[çc][ãa]o|escala(?:da|r)?|escava[çc][ãa]o)\s+\d+(?:[.,]\d+)?m\s*\(\d+q\))*)(?:,\s*sem\s+redu[çc][ãa]o\s+por\s+terreno\s+dif[íi]cil(?:\s+natural)?)?)\s*/i, '')
+    .replace(/^Corpo a Corpo\s+[^.]*\.\s*/i, '')
+    .replace(/^À Dist[âa]ncia\s+[^.]*\.\s*/i, '')
+    .replace(/\bND\s+(?:\d+\/\d+|\d+|S\+?)\b/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  // Separa bloco "Magias Como um ..." em uma trait resumida "Conjuração",
+  // evitando despejar bullets de magias como poderes "Magias" / "Até".
+  let conjuracaoSummary = '';
+  const magIdx = raw.search(/(?:^|\.\s+)Magias\s+Como\s+um/i);
+  if (magIdx >= 0) {
+    const magChunk = raw.slice(magIdx).replace(/^[.\s]+/, '');
+    const sentMatch = magChunk.match(/^Magias\s+(Como\s+[^•]+?)(?=\s*•|\s+For\s+|$)/i);
+    if (sentMatch) {
+      conjuracaoSummary = sentMatch[1].trim();
+    }
+    raw = raw.slice(0, magIdx).trim();
+  }
+
+  // Corta qualquer vazamento posterior de ficha vizinha (bloco completo de 6 atributos / Tesouro / Iniciativa / Defesa / Médio Iniciativa)
+  const leakCut = raw.search(/\s+(?:For\s+[+\-−–—\d]+\s*,\s*Des\s+[+\-−–—\d]+\s*,\s*Con\s+|Per[íi]cias\s+[A-ZÀ-Ú]|Tesouro\s+(?:Padr[ãa]o|Metade|Dobro|Nenhum|\d)|(?:Min[úu]scul[oa]|Pequen[oa]|M[ée]di[oa]|Grande|Enorme|Colossal)\s+Iniciativa\s+[+\-−–]?\d+|Iniciativa\s+[+\-−–]?\d+\s*,\s*Percep[çc][ãa]o)/i);
+  if (leakCut > 0) {
+    raw = raw.slice(0, leakCut).trim();
+  }
+
+  // Preposições/artigos permitidos dentro de títulos de habilidades T20 (inclui `as`, `os`, `ao`, `às`, etc.)
+  const PREP = '(?:de|da|do|das|dos|e|a|as|o|os|à|às|ao|aos|em|na|nas|no|nos|com|sem|para|por|pelo|pela|pelos|pelas)';
+  const ACTION_PAREN = '\\(((?:Padr[ãa]o|Movimento|Livre|Completa|Rea[çc][ãa]o)(?:\\s*,\\s*\\+?\\d+\\s*PM)?(?:\\s*,?\\s*sustentada)?)\\)';
+  const headingRx = new RegExp(
+    `(?:^|(?<=[.!?)]\\s+))([A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+(?:\\s+(?:${PREP}|[A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+)){0,5})(?:\\s*${ACTION_PAREN})?\\s+(?=[A-ZÀ-Ú0-9“"•+]|Se\\b|Uma\\b|Um\\b|O\\b|A\\b|Os\\b|As\\b|Quando\\b|Enquanto\\b|No\\b|Na\\b|Em\\b|Cada\\b|Qualquer\\b|Todas\\b|Todos\\b|Garra\\b|Mordida\\b|Tent[áa]culo\\b|Chifres\\b|Cauda\\b|Pin[çc]as\\b|L[íi]ngua\\b|Pancada\\b|Pe[çc]onha\\b|Veneno\\b|Duas\\b|Tr[êe]s\\b|Quatro\\b|Até\\b)`,
+    'g'
+  );
+
+  const BANNED_TITLES = /^(Se|No|Na|Em|Ao|Aos|Uma|Um|Os|As|O|A|Para|Como|Por|Quando|Enquanto|Cada|Qualquer|Todas|Todos|Esse|Essa|Este|Esta|Isso|Ele|Ela|Eles|Elas|Recarga|Vontade|Fortitude|Reflexos|Per[íi]cias|Tesouro|Equipamento|For|Des|Con|Int|Sab|Car|Defesa|Pontos|Iniciativa|Metabolismo|Maldi[çc][ãa]o|Forma|Além|Entretanto|Contudo|Alternativamente|Neste|Nessa|Corpo\s+a\s+Corpo|À\s+Dist[âa]ncia|Deslocamento|M[ée]di[oa]|Grande|Enorme|Colossal|Pequen[oa]|Min[úu]scul[oa]|Até|Dano|Magias|Magia|Ataque|Olhar|Contra-atacar|Escapar|Debilidade|Doen[çc]a|Fraqueza|Isolamento|Cauda-[a-zà-ú]+|Basta|Nunca|Sempre|Apenas|Também|Ainda|Mas|Porém|Então|Depois|Antes|Primeiro|Segundo|Terceiro)$/i;
 
   const matches = [];
   let m;
   while ((m = headingRx.exec(raw)) !== null) {
-    const cand = m[1].trim();
-    // Evita falsos positivos comuns no meio de frases
-    if (/^(Se|No|Na|Em|Ao|Uma|Um|Os|As|O|A|Para|Como|Por|Quando|Enquanto|Cada|Qualquer|Todas|Todos|Esse|Essa|Este|Esta|Isso|Ele|Ela|Eles|Elas|Recarga|Vontade|Fortitude|Reflexos|Per[íi]cias|Tesouro|Equipamento|For|Des|Con|Int|Sab|Car|Defesa|Pontos|Iniciativa|Metabolismo|Maldi[çc][ãa]o|Forma|Além|Entretanto|Contudo|Alternativamente|Neste|Nessa)$/i.test(cand)) {
-      continue;
+    // Nunca quebra imediatamente após um bullet "• "
+    const prevSlice = raw.slice(Math.max(0, m.index - 4), m.index);
+    if (/•\s*$/.test(prevSlice)) continue;
+    let cand = m[1].trim();
+    // Caso o regex corte antes de um modificador conhecido como "Furtivo", "Acelerada", "Enervante"
+    const afterText = raw.slice(m.index + m[0].length);
+    if (/^Ataque$/i.test(cand) && /^Furtivo\b/i.test(afterText)) {
+      const ext = afterText.match(/^(Furtivo)\s+/i);
+      cand = `Ataque ${ext[1]}`;
+      m = { index: m.index, 0: m[0] + ext[0], 2: m[2] };
+    } else if (/^Magia$/i.test(cand) && /^(Acelerada|Ilus[óo]ria|Rápida)\b/i.test(afterText)) {
+      const ext = afterText.match(/^(Acelerada|Ilus[óo]ria|Rápida)(?:\s*\(([^)]+)\))?\s+/i);
+      cand = `Magia ${ext[1]}`;
+      m = { index: m.index, 0: m[0] + ext[0], 2: ext[2] || m[2] };
+    } else if (/^Olhar$/i.test(cand) && /^[A-ZÀ-Ú][a-zà-ú]+\./.test(afterText)) {
+      const ext = afterText.match(/^([A-ZÀ-Ú][a-zà-ú]+)\.\s*/);
+      cand = `Olhar ${ext[1]}`;
+      m = { index: m.index, 0: m[0] + ext[0], 2: m[2] };
     }
-    if (cand.length < 3 || cand.length > 48) continue;
+    if (BANNED_TITLES.test(cand)) continue;
+    if (cand.length < 3 || cand.length > 52) continue;
     matches.push({ idx: m.index, name: cand, actionParen: m[2] || '', bodyStart: m.index + m[0].length });
   }
 
   const out = [];
   const usedNames = new Set();
 
-  if (matches.length === 0) {
-    // Fallback único ainda com nome limpo da habilidade (não "Habilidades de ...")
+  if (matches.length === 0 && raw.length >= 12) {
     const firstWords = raw.split(/\s+/).slice(0, 3).join(' ').replace(/[.,;:]+$/, '');
     out.push(buildSpecialPower({
       name: `Traço Especial (${firstWords || actorName})`,
@@ -376,19 +473,20 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
       flavorAction: `${actorName} manifesta uma habilidade especial.`,
       rolls: extractDamageRolls(raw)
     }));
-    return out;
   }
 
   for (let i = 0; i < matches.length; i++) {
     const cur = matches[i];
     const end = i + 1 < matches.length ? matches[i + 1].idx : raw.length;
     const body = raw.slice(cur.bodyStart, end).replace(/^[.\s]+/, '').trim();
-    if (!body || body.length < 8) continue;
+    if (!body || body.length < 3) continue;
 
     let name = cur.name.replace(/\s+/g, ' ').trim();
+    // Gate D1 (magia × poder): preserva habilidades próprias de criatura cujo nome coincide com uma magia canônica
+    if (findSpell(name)) {
+      name = `${name} (Habilidade)`;
+    }
     if (usedNames.has(name.toLowerCase())) continue;
-    // Se o título coincide exatamente com uma magia canônica de T20, pertence a `extractEmbeddedSpells`
-    if (findSpell(name)) continue;
     usedNames.add(name.toLowerCase());
 
     let execucao = 'passive';
@@ -417,10 +515,13 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
     }
 
     const pImg = safeIcon(
-      /sopro|fogo|chama|raio|energia|magia|aura|rajada|pulso|v[óo]rtice|tempestade/i.test(name)
+      /sopro|fogo|chama|raio|energia|magia|aura|rajada|pulso|v[óo]rtice|tempestade|maldi[çc]/i.test(name)
         ? ICONS.magia
-        : (/agarrar|derrubar|investida|mordida|garra|pancada|f[úu]ria|atropelar|dilacerar/i.test(name) ? ICONS.combate : ICONS.monstros)
+        : (/agarrar|derrubar|investida|mordida|garra|pancada|f[úu]ria|atropelar|dilacerar|ataque|bote|varrer|segar|coice/i.test(name) ? ICONS.combate : ICONS.monstros)
     );
+
+    const dmgRolls = extractDamageRolls(body);
+    const manRolls = extractManeuverRolls(name, body);
 
     const pDoc = buildSpecialPower({
       name,
@@ -434,9 +535,24 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
       description: `<p>${escapeHtml(body)}</p>`,
       flavorPhrase,
       flavorAction: `${actorName} ativa ${name}.`,
-      rolls: extractDamageRolls(body)
+      rolls: [...manRolls, ...dmgRolls]
     });
     out.push(pDoc);
+  }
+
+  // Adiciona trait limpa "Conjuração" se a criatura tinha bloco "Magias Como um ..."
+  if (conjuracaoSummary) {
+    out.push(buildSpecialPower({
+      name: 'Conjuração',
+      img: safeIcon(ICONS.magia),
+      tipo: 'geral',
+      subtipo: 'ameaca',
+      execucao: 'passive',
+      custo: 0,
+      description: `<p>${escapeHtml(conjuracaoSummary)}. As magias individuais encontram-se embutidas nesta ficha.</p>`,
+      flavorPhrase,
+      flavorAction: `${actorName} canaliza sua tradição mágica.`
+    }));
   }
 
   return out;
@@ -586,6 +702,7 @@ module.exports = {
   ndToNumber,
   treinoByNd,
   calcNpcSkill,
+  parseMovementObject,
   parseResistancesAndIc,
   parseAttacksCanonical,
   splitAtomicAbilities,

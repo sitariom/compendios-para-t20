@@ -38,6 +38,7 @@ const {
   ndToNumber,
   treinoByNd,
   calcNpcSkill,
+  parseMovementObject,
   parseResistancesAndIc,
   parseAttacksCanonical,
   splitAtomicAbilities,
@@ -63,22 +64,6 @@ const PARCEIRO_BY_NAME = new Map(
 
 const INTRINSIC_SKILLS = new Set(['inic', 'perc', 'fort', 'refl', 'vont']);
 
-function parseMovement(raw) {
-  const s = String(raw || '9m').toLowerCase();
-  const grab = (rx) => {
-    const m = s.match(rx);
-    return m ? Number(String(m[1]).replace(',', '.')) : 0;
-  };
-  const walkMatch = s.match(/(?:^|[,;]\s*)(\d+(?:[.,]\d+)?)\s*m/);
-  const walk = walkMatch ? Number(String(walkMatch[1]).replace(',', '.')) : 0;
-  return {
-    walk: walk || (grab(/voo|nata|escala|escava/) ? 0 : 9),
-    burrow: grab(/escava(?:ção|r)?\s*(\d+(?:[.,]\d+)?)\s*m/),
-    climb: grab(/escala(?:da|r)?\s*(\d+(?:[.,]\d+)?)\s*m/),
-    fly: grab(/vo(?:o|ar)\s*(\d+(?:[.,]\d+)?)\s*m/),
-    swim: grab(/nata(?:ção|r)\s*(\d+(?:[.,]\d+)?)\s*m/)
-  };
-}
 
 function resolveCategory(name, typeLabel, isBoss = false) {
   if (isBoss) return 'Chefes Finais';
@@ -132,7 +117,8 @@ function buildOneNpc(entry, pagesByNum, { isBoss = false } = {}) {
   const vont = Number(entry.vont ?? Math.round(meionivel + atr.sab + treino));
   const inic = Number(entry.inic ?? (meionivel + atr.des + treino));
   const perc = Number(entry.perc ?? (meionivel + atr.sab + treino));
-  const mov = parseMovement(entry.movimentoRaw);
+  const mov = parseMovementObject(entry.movimentoRaw);
+  if (/incorp[óo]reo/i.test(entry.resistText || '') && mov.fly.base > 0) mov.hover = true;
   const movNote = stripRedundantSpeedText(entry.movimentoRaw || '');
   const tokRel = resolveBestiarioToken(entry.name, typeLabel);
   const tokImg = T(tokRel);

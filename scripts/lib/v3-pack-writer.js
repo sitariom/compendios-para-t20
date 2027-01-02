@@ -20,6 +20,7 @@ const { isVerifiedIconPath } = require('../icon-resolver');
 const { buildRollTable, buildJournalEntry, buildMacro } = require('../create-entry');
 const { D24_STRICT_MATERIALS, checkActorTokenRules } = require('./d24-token-rules');
 const { D25_STRICT_MATERIALS, checkOriginAndResistanceEffects } = require('./d25-origin-rules');
+const { D27_STRICT_MATERIALS } = require('./d27-actor-fidelity-rules');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const MODULE_PATH = path.join(ROOT, 'module.json');
@@ -222,6 +223,9 @@ function validateSpec(spec) {
       check(Object.keys(doc.system?.pericias || {}).length >= 34, `[${ctx}] < 34 perícias`);
       const mov = doc.system?.attributes?.movement;
       check(mov && ['walk', 'burrow', 'climb', 'fly', 'swim'].every((k) => mov[k] !== undefined), `[${ctx}] movimento incompleto`);
+      if (D27_STRICT_MATERIALS.has(spec.id)) {
+        check(typeof mov?.walk === 'object' && mov.walk !== null && typeof mov.walk.base === 'number', `[${ctx}] Gate D27: movement.walk deve ser objeto { base: number, bonus: [] }`);
+      }
       check(Array.isArray(doc.items) && doc.items.every((x) => typeof x === 'string'), `[${ctx}] actor.items deve conter apenas IDs string`);
 
       const subItems = emb.filter((e) => e.typePath === '!actors.items!');

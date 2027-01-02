@@ -59,7 +59,8 @@ function buildItens() {
     criticoMargem: 20,
     criticoMultiplicador: 3,
     proposito: 'corpo-a-corpo',
-    empunhadura: 'uma-mao',
+    tipo: 'corpo-a-corpo',
+    empunhadura: 'uma',
     proficiencia: 'simples',
     preco: 15,
     espacos: 1
@@ -78,7 +79,8 @@ function buildItens() {
     criticoMargem: 19,
     criticoMultiplicador: 3,
     proposito: 'corpo-a-corpo',
-    empunhadura: 'uma-mao',
+    tipo: 'corpo-a-corpo',
+    empunhadura: 'uma',
     proficiencia: 'marcial',
     preco: 12,
     espacos: 1
@@ -131,7 +133,8 @@ function buildItens() {
     criticoMargem: 19,
     criticoMultiplicador: 2,
     proposito: 'corpo-a-corpo',
-    empunhadura: 'uma-mao',
+    tipo: 'corpo-a-corpo',
+    empunhadura: 'uma',
     proficiencia: 'marcial',
     preco: 0,
     espacos: 1
@@ -156,6 +159,8 @@ function buildItens() {
         qtd: 1,
         espacos: 1,
         preco: 0,
+        equipado: false,
+        equipado2: { slot: 0, type: tipoEq === 'ferramenta' ? 'hand' : 'body' },
         source: sourceLabel(129),
         tags: ['Bestiário de Arton', 'JdA', 'Falsificação', 'Mercador Desonesto']
       }
