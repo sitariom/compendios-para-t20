@@ -625,3 +625,11 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **WHEN** `auditMaterial(materialId, { strict: true })` runs
 - **THEN** the audit reports the exact count of `dotEGlyphs` and `fusedPowerActions` alongside D24/D27/D31 checks
 
+### Requirement: Small-Caps Hygiene Gate (**Gate D32**) & `audit:pdf` v7
+`scripts/lib/d29-universal-schema-rules.js` (**Gate D32**) SHALL reject running headers (`Lendas de Arton`, `Povo de Arton`) leaked into `system.detalhes.movimento` and unnormalized small-caps tokens (`InIcIatIva`, `PontosDe`, `corPoa`, `À DIstâncIa`, `Von tade`, `Defesa s do`) in actor movement fields and embedded `!actors.items!` power names/descriptions. `scripts/audit-pdf-completeness.js` (`v7`) SHALL include explicit pack resolution for `PUB-GUIA-DE-NPCS` and report `smallCapsLeaks` and `tracoEspecial` counts alongside `dupShadowHeaders`, `dotEGlyphs`, and `fusedPowerActions`.
+
+#### Scenario: `audit:pdf` v7 reports small-caps leaks and `Traço Especial` fallback titles
+- **GIVEN** a built `*-ameacas` pack derived from a small-caps PDF
+- **WHEN** `auditMaterial(materialId, { strict: true })` runs
+- **THEN** it prints `smallCapsLeaks` and `tracoEspecial` counts and exits non-zero if Gate D32 detects errors
+

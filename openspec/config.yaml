@@ -530,6 +530,39 @@ context: |
       `PUB-DEUSES-DE-ARTON`; `POS_PENALIDADE_COUNT: 0` em todas as `7` `PUB-*`);
       (d) `scripts/audit-pdf-completeness.js` (`v6`) reporta glifos `. e `,
       cabeçalhos-sombra duplicados e ações fundidas em poderes embutidos.
+  56. Taxonomia `PUB-GUIA-DE-NPCS` & Normalização Small-Caps PDF (`v3.10.0`):
+      (a) Publicado em `packs/publicacoes/guia-de-npcs/pub-guia-npcs-*` (9 packs,
+      **93** atores [*Lendas de Arton*, *Bônus: Goblin do Cantinho*, *Povo de
+      Arton* e *Mascotes & Parceiros* de `ND 1/4` a `ND S+`], **412** itens
+      embutidos [135 armas, 163 poderes, 114 magias], **42** itens standalone
+      [4 Poderes Concedidos de deuses menores, 8 `Parceiro:`/`Montaria:` c/ AEs
+      (Gate D20), 6 *Truques Mercenários*, `Preparação de Batalha` (Universal 2,
+      Convocação, `onuse` `+1 PM`), 12 armas, 9 equipamentos/artefatos com
+      `equipado=false`/`penalidade<=0`, 2 tesouros/reagentes], **7** RollTables
+      contínuas `1..max`, **6** diários [242 `@UUID`], **6** macros v13-safe);
+      (b) PDFs com fonte small-caps sem espaços (`Defesa66`, `PontosDe vIDa2.400`,
+      `corPoa corPo`, `À DIstâncIa`, `for 0, Des 1` — incluindo lookbehind
+      Unicode-safe para `À` e travessão en-dash `–` em atributos) são
+      normalizados por `scripts/guia-de-npcs/normalize-smallcaps.js` antes de
+      reutilizar `parse-bestiario-utils.js` (com null-guards seguros em
+      `splitAtomicAbilities()` para `Ataque Furtivo`, `Magia Acelerada` e `Olhar`).
+  57. 2ª Re-auditoria `PUB-GUIA-DE-NPCS`, Normalizador Small-Caps Universal,
+      **Gate D32** & `audit:pdf` v7 (`v3.10.0`):
+      (a) `scripts/lib/smallcaps-normalizer.js` promovido a biblioteca universal
+      (re-exportado por `scripts/guia-de-npcs/normalize-smallcaps.js`), corrigindo
+      `Von tade` → `Vontade`, `Defesa s do Templo` → `Defesas do Templo`,
+      cabeçalhos corridos `Povo de Arton`/`Lendas de Arton` e +25 cabeçalhos
+      small-caps colados;
+      (b) `PUB-GUIA-DE-NPCS` atualizado após diff contra o pack legado (99
+      atores) e 2ª varredura integral das 83 págs.: **`97` atores** (+4 lacaios
+      explícitos: *Guarda-Costas de Elite*, *Sapo de Batalha*, *Capanga da
+      Irmandade*, *Capanga (Mercador Desonesto)*), **`43` itens standalone**
+      (+*Pistola-Tambor* base `T$ 2.100`, `Ginete Altivo` [Hippion] e `Salto
+      Anurídeo` [Inghlblhpholtsgt] corrigidos para nomes oficiais do PDF);
+      (c) **Gate D32** (`scripts/lib/d29-universal-schema-rules.js`) bloqueia
+      cabeçalhos corridos em `detalhes.movimento` e vazamentos small-caps em
+      nomes/campos/descrições; `scripts/audit-pdf-completeness.js` (`v7`) inclui
+      `PUB-GUIA-DE-NPCS` em `slugMap` e reporta `smallCapsLeaks` e `tracoEspecial`.
 
 rules:
   proposal:

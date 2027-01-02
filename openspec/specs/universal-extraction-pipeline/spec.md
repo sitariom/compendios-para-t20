@@ -49,3 +49,16 @@ O pipeline de extração PDF (`scripts/extract-pdf-universal.py`, acionado por `
 - **GIVEN** um NPC renderizado com `Perícias Atletismo +9` na biografia ou um `Item:equipamento` com `system.tipo: "arma"` ou `system.tracos.resistencias.magia`
 - **WHEN** `evaluateUniversalLiveIntegrity()` executa em `screen-audit.js`
 - **THEN** a amostra é reprovada com diagnóstico claro antes da promoção da publicação
+
+### Requirement: Normalização Small-Caps Universal (`scripts/lib/smallcaps-normalizer.js`) e Gate D32
+Qualquer PDF da Jambô Editora que codifique rótulos de statblock em fonte small-caps sem espaços (`Defesa66`, `PontosDe vIDa2.400`, `corPoa corPo`, `À DIstâncIa`, `for 0, Des 1` com travessão en-dash `–`) SHALL ser normalizado via `scripts/lib/smallcaps-normalizer.js` **antes** do parsing de statblocks, ataques ou habilidades — separando rótulos apenas diante de dígitos/sinais/maiúsculas iniciais para nunca quebrar palavras reais (`Vontade` ≠ `Von tade`, `Defesas` ≠ `Defesa s`). O **Gate D32** em `scripts/lib/d29-universal-schema-rules.js` e `scripts/audit-pdf-completeness.js` (`v7`) SHALL bloquear cabeçalhos corridos (`Lendas de Arton`, `Povo de Arton`) em `detalhes.movimento` e vazamentos residuais de small-caps em nomes, movimentos ou descrições.
+
+#### Scenario: Normalização small-caps preserva palavras reais e recupera atributos com en-dash
+- **GIVEN** uma string PDF contendo `"Defesa66, fort+22, Von tade, Vontade, PontosDe vIDa2.400 corPoa corPoMordida À DIstâncIaArco for 0, Des –1, con 1, Int 1, sab 1, car 4"`
+- **WHEN** `normalizeSmallCaps()` processa a entrada
+- **THEN** retorna `Defesa 66`, `Fort +22`, `Vontade`, `Pontos de Vida 2.400`, `Corpo a Corpo`, `À Distância` e `For 0, Des –1` sem corromper palavras existentes
+
+#### Scenario: Gate D32 detecta cabeçalho corrido e small-caps residual
+- **GIVEN** um NPC com `detalhes.movimento: "6m (4q) Povo de Arton"` e um poder embutido com `"InIcIatIva +10"`
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` executa
+- **THEN** ambos são reportados como erros `Gate D32`
