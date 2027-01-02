@@ -714,7 +714,7 @@ function extractEmbeddedSpells(abilitiesRaw, actorName, casterAtr = 'car', flavo
   return out;
 }
 
-const BIO_STAT_LEAK_RX = /\b(?:Iniciativa\s+[+\-−–]?\d|Percep[çc][ãa]o\s+[+\-−–]?\d|Defesa\s+\d+\s*,|Pontos\s+de\s+Vida\s+\d|Pontos\s+de\s+Mana\s+\d|Deslocamento\s+\d+m|Corpo\s+a\s+Corpo\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|À\s+Dist[âa]ncia\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|For\s+[+\-−–—\d]+\s*,\s*Des\s+|Per[íi]cias\s+[A-ZÀ-Úa-zà-ú]+\s+[+\-−–]\d|Equipamento\s+[A-ZÀ-Ú]|Tesouro\s+(?:Padr|Metad|Dobr|Nenhum|\d)|Fort\s+[+\-−–]?\d+\s*,?\s*Ref|ND\s+(?:\d+\/\d+|\d+|S\+?)\b|CD\s+\d+\s*(?:evita|reduz|para\s+extrair)|a[çc][ãa]o\s+(?:padr[ãa]o|movimento|completa|livre)|recuperar\s+seu\s+sonho|Sonho\s+de\s+Destrui)/i;
+const BIO_STAT_LEAK_RX = /\b(?:Iniciativa\s+[+\-−–]?\d|Percep[çc][ãa]o\s+[+\-−–]?\d|Defesa\s+\d+\s*,|Pontos\s+de\s+Vida\s+\d|Pontos\s+de\s+Mana\s+\d|Deslocamento\s+\d+m|Corpo\s+a\s+Corpo\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|À\s+Dist[âa]ncia\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|For\s+[+\-−–—\d]+\s*,\s*Des\s+|Per[íi]cias\s+[A-ZÀ-Úa-zà-ú]+\s+[+\-−–]\d|Equipamento\s+[A-ZÀ-Ú]|Tesouro\s+(?:Padr|Metad|Dobr|Nenhum|\d)|Fort\s+[+\-−–]?\d+\s*,?\s*Ref|ND\s+(?:\d+\/\d+|\d+|S\+?)\b|CD\s+\d+\s*(?:evita|reduz|para\s+extrair)|a[çc][ãa]o\s+(?:padr[ãa]o|movimento|completa|livre|de\s+movimento)|Agarrar\s+Aprimorado|Parceiro\s+(?:O|A|Um)\s|\((?:Livre|Rea[çc][ãa]o|Padr[ãa]o|Completa|Movimento)\)|recuperar\s+seu\s+sonho|Sonho\s+de\s+Destrui)/i;
 
 function cleanLoreText(raw, creatureName) {
   let s = sanitizeText(String(raw || ''))

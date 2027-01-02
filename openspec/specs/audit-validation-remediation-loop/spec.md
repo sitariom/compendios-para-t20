@@ -580,3 +580,22 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **GIVEN** any processed `PUB-*` material containing `extracao-universal.json.gz`
 - **WHEN** `node scripts/audit-pdf-completeness.js --material <PUB-ID> --strict` runs
 - **THEN** it reads the full page count from `extracao-universal.json.gz`, reports any `Nova Magia:` headers, and exits 0 only when D24/D27/D28 invariants pass
+
+### Requirement: Cross-Pack Race-Grant UUID Integrity (Gate D10 v2) & Biography Hygiene (Gate D31)
+`scripts/validate-spec-conformance.js` SHALL enforce **Gate D10 v2** inside `checkV3RaceGrants()` by accepting `validItemIdsByPack` and verifying that every `system.grants[].choices[].uuid` (`Compendium.<module>.<pack>.Item.<id>`) resolves to an existing `Item` document inside the target pack, and `scripts/lib/v3-pack-writer.js` SHALL perform the same check at write-time inside `validateSpec()` against `spec.items`, preventing `detId()` seed mismatches such as `:Item:` vs `:item:poder:`. Additionally, `scripts/lib/d29-universal-schema-rules.js` (invoked by both `v3-pack-writer.js` and `validate-spec-conformance.js` in strict mode) SHALL enforce **Gate D31**, rejecting boilerplate fallback biographies, leaked ability/partner/action-tag/adjacent-entry headers, and truncated `system.detalhes.tesouro` strings (`T$ \d{1,3}.` or unclosed parentheses) across all non-legacy NPC actors. `scripts/audit-pdf-completeness.js` (`v5`) SHALL detect `Tesouro Especial / veja ...` references so referenced special treasures and tables are materialized as standalone documents.
+
+#### Scenario: Gate D10 v2 catches a broken cross-pack race-grant UUID
+- **GIVEN** a non-legacy `Item:race` whose `system.grants[].choices[].uuid` matches the canonical UUID format but points to an ID absent from the target `*-poderes` pack
+- **WHEN** `checkV3RaceGrants(docs, { validItemIdsByPack })` or `validateSpec(spec)` executes
+- **THEN** Gate D10 v2 reports the broken cross-pack reference explicitly and exits non-zero
+
+#### Scenario: Gate D31 blocks boilerplate, leaked headers, and truncated treasures
+- **GIVEN** a non-legacy NPC actor whose narrative biography contains `catalogada no Bestiário de Arton` or `Pistoleiro mecânico` (on an actor not named `Pistoleiro Mecânico`), or whose `detalhes.tesouro` is truncated at a Portuguese thousands dot (`vale T$ 4.`)
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
+- **THEN** Gate D31 reports each defect explicitly and exits non-zero
+
+#### Scenario: `audit:pdf` v5 flags special treasure references
+- **GIVEN** a PDF page declaring `Tesouro Especial (veja Ninho de Rocas).`
+- **WHEN** `scanPdfPages(pages)` executes
+- **THEN** `specialTreasures` records the page and text so the referenced treasure item and RollTables can be verified
+

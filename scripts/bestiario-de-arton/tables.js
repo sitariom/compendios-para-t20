@@ -118,6 +118,34 @@ function buildTables({ actors = [] } = {}) {
       ICONS.tormenta
     ),
     mkContinuous(
+      'Ninho de Rocas: Habitantes (Bestiário de Arton)',
+      [
+        'Orc mutante (Tormenta20, p. 286) — ND 5',
+        'Serpe (Tormenta20, p. 293) — ND 5',
+        'Enlouquecido rubro (p. 69) — ND 6',
+        'Urso coruja x2 (Tormenta20, p. 293) — ND 6',
+        'Amálgama esqueleto (p. 74) — ND 7',
+        'Ameba gigante (p. 22) — ND 7',
+        'Mantícora x2 (Tormenta20, p. 287) — ND 8',
+        'Ankthyr (p. 24) — ND 8'
+      ],
+      'Determina quais criaturas menores habitam um ninho de roca (Bestiário de Arton, p. 149 / PDF p. 153).',
+      ICONS.monstros
+    ),
+    {
+      name: 'Ninho de Rocas: Tesouro (Bestiário de Arton)',
+      description: 'Determina o tipo de tesouro encontrado em um ninho de roca (Bestiário de Arton, p. 149 / PDF p. 153).',
+      img: safeIcon(ICONS.material),
+      formula: '1d6',
+      results: [
+        { range: [1, 1], text: 'Metade' },
+        { range: [2, 3], text: 'Padrão' },
+        { range: [4, 4], text: 'Dobro de dinheiro e padrão para itens' },
+        { range: [5, 5], text: 'Padrão de dinheiro e dobro para itens' },
+        { range: [6, 6], text: 'Dobro' }
+      ]
+    },
+    mkContinuous(
       'Cabeças da Quimera Zumbi (Bestiário de Arton)',
       CABECAS_QUIMERA_ZUMBI,
       'Sorteia uma das 10 opções de cabeça para compor uma Quimera Zumbi (Bestiário de Arton, p. 173).',

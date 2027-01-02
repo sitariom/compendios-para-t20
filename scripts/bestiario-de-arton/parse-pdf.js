@@ -114,8 +114,8 @@ function parseStatblockFromWindow(entry, windowText) {
   const rawSize = mHead[2].toLowerCase();
   const afterHead = flat.slice(startIdx + mHead[0].length, startIdx + mHead[0].length + 4200);
 
-  // Stop at next creature header or "Tesouro ..."
-  const tesMatch = afterHead.match(/Tesouro\s+[^.]+\./i);
+  // Stop at next creature header or "Tesouro ..." (preserve Portuguese thousands dots like T$ 1.000)
+  const tesMatch = afterHead.match(/Tesouro\s+(?:[^.]|\.(?=\d))+\./i);
   const stopIdx = tesMatch ? tesMatch.index + tesMatch[0].length : Math.min(afterHead.length, 3200);
   const block = afterHead.slice(0, stopIdx);
 
@@ -132,8 +132,8 @@ function parseStatblockFromWindow(entry, windowText) {
   const perM = block.match(/Per[íi]cias\s+([^.]+\.)/i);
   const resLineM = block.match(/Defesa\s+\d+\s*,\s*Fort\s+[+\-\u2013\u2212]?\d+\s*,\s*Ref\s+[+\-\u2013\u2212]?\d+\s*,\s*Von\s+[+\-\u2013\u2212]?\d+\s*,?\s*([^.]*?)(?=\s+Pontos de Vida)/i);
   const sensesM = block.match(/Percep[çc][ãa]o\s+[+\-\u2013\u2212]?\d+\s*,?\s*(.*?)(?=\s+Defesa\s+\d+)/i);
-  const eqM = block.match(/Equipamento\s+([^.]+\.)/i);
-  const tesM = block.match(/Tesouro\s+([^.]+\.)/i);
+  const eqM = block.match(/Equipamento\s+((?:[^.]|\.(?=\d))+\.)/i);
+  const tesM = block.match(/Tesouro\s+((?:[^.]|\.(?=\d))+\.)/i);
 
   const skills = {};
   if (perM) {

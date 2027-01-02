@@ -1707,17 +1707,22 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
   let actors = 0;
   const actorPackDocs = [];
   const powerPackDocs = [];
+  const racePackDocs = [];
+  const validItemIdsByPack = new Map();
 
   for (const packName of packs) {
     const docs = await readPack(path.join(pubDir, packName));
     if (packName.endsWith('-ameacas')) actorPackDocs.push(...docs);
     if (packName.endsWith('-poderes')) powerPackDocs.push(...docs);
+    if (packName.endsWith('-racas')) racePackDocs.push({ packName, docs });
+    const ids = new Set();
+    for (const { key, doc } of docs) if (key.startsWith('!items!') && doc?._id) ids.add(doc._id);
+    if (ids.size > 0) validItemIdsByPack.set(packName, ids);
     checkV3NpcSubdocsAndLore(materialId, packName, docs);
     checkV3ActiveEffectOrigins(materialId, packName, docs);
     checkV3SpellOnUse(materialId, packName, docs);
     checkV3PowerTaxonomy(materialId, packName, docs);
     checkV3EffectKeys(materialId, packName, docs);
-    checkV3RaceGrants(materialId, packName, docs);
     checkV3JournalQuality(materialId, packName, docs);
     checkV3BaseItems(materialId, packName, docs);
     checkV3DistinctionSeparation(materialId, packName, docs);
@@ -1750,6 +1755,10 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
         }
       }
     }
+  }
+
+  for (const { packName, docs } of racePackDocs) {
+    checkV3RaceGrants(materialId, packName, docs, validItemIdsByPack);
   }
 
   if (actorPackDocs.length && powerPackDocs.length) {

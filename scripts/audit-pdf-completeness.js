@@ -66,6 +66,7 @@ function scanPdfPages(pages) {
   const swappedColPages = [];
   const multiHitWeapons = [];
   const specialSubsystems = [];
+  const specialTreasures = [];
   const newSpells = [];
   const tables = new Map();
   for (const p of pages) {
@@ -118,6 +119,9 @@ function scanPdfPages(pages) {
         newSpells.push({ pdfPage: pNum, name: sName });
       }
     }
+    for (const st of flat.matchAll(/Tesouro\s+((?:[^.]|\.(?=\d)){0,120}(?:especial|veja|tabela)(?:[^.]|\.(?=\d))*\.?)/gi)) {
+      specialTreasures.push({ pdfPage: pNum, text: st[1].replace(/\s+/g, ' ').trim() });
+    }
     for (const m of txt.matchAll(/Tabela\s+(\d+-\d+|[A-D]-\d+|\d+(?=:))\b/gi)) {
       const id = m[1].toUpperCase();
       if (!tables.has(id)) tables.set(id, pNum);
@@ -134,6 +138,7 @@ function scanPdfPages(pages) {
     swappedColPages,
     multiHitWeapons,
     specialSubsystems,
+    specialTreasures,
     newSpells,
     tables: [...tables.entries()].sort((a, b) => a[0].localeCompare(b[0]))
   };
@@ -192,6 +197,12 @@ async function auditMaterial(materialId, { strict = false } = {}) {
   }
   if (pdfReport.newSpells.length) {
     console.log(`  "Nova Magia:" detectadas no PDF: ${pdfReport.newSpells.map((s) => `${s.name} (p.${s.pdfPage})`).join(', ')}`);
+  }
+  if (pdfReport.specialTreasures.length) {
+    console.log(`  Tesouros especiais / referências ("veja ..."): ${pdfReport.specialTreasures.length}`);
+    for (const st of pdfReport.specialTreasures) {
+      console.log(`    • PDF p.${st.pdfPage}: ${st.text}`);
+    }
   }
 
   const packDir = resolveActorPackDir(materialId);

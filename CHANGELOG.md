@@ -1,5 +1,22 @@
 # Changelog
 
+## v3.9.1 - 2027-01-02
+
+- **Integridade Cross-Pack de Raças (**Gate D10 v2**), Higiene Narrativa & Tesouros (**Gate D31**), `audit:pdf` v5, reconstrução de `Príncipe Centauro`/`Roca`/`Ninho de Roca`/`Veleiro`/`O Profano` e 2 correções pós-Playwright `v3.9.0` (Regras 51–52)**:
+  - **Raças × Poderes Raciais (`58/58` auditadas — `0` UUIDs quebrados):** corrigida a causa raiz em `scripts/bestiario-de-arton/items-racas.js` (`detId('${MATERIAL_ID}:Item:${pName}')` → `:item:poder:`), restaurando **25/25** vínculos `grants[].choices[].uuid` das 7 raças do Bestiário (*Elfo-do-Gelo*, *Khelk’kar*, *Vampiro*, *Manotauro*, *Lâmia*, *Drigg*, *Salamandra*).
+  - **`Príncipe Centauro` (PDF pp. 139–140) reconstruído integralmente:** `int: 0`, `car: 1`, `pv: 790`, `pm: 78`, `defesa: 53` (`base: 51`), perícias completas (`ades: 20`, `atle: 20`, `fort: 30`, `inic: 16`, `inti: 15`, `luta: 46`, `perc: 20`, `refl: 16`, `reli: 20`, `sobr: 22`, `vont: 24`), `Equipamento`, `Tesouro: Nenhum.`, `Medo de Altura`, `Conjuração` e as **6 magias** (*Coluna de Chamas*, *Comunhão com a Natureza*, *Concentração de Combate*, *Curar Ferimentos*, *Pele de Pedra*, *Primor Atlético*), além da lore narrativa completa da p. 139.
+  - **`Roca` & `Ninho de Roca` (PDF pp. 149/152–153):** biografia boilerplate da `Roca` substituída pela lore verbatim; criado o item standalone `Item:tesouro` **`Ninho de Roca`** (`pub-best-art-tesouros`: `23 → 24` itens / `27` chaves) e **2 RollTables** (`Ninho de Rocas: Habitantes` `1d8` e `Ninho de Rocas: Tesouro` `1d6`; `pub-best-art-tabelas`: `10 → 12` tabelas / `206` chaves).
+  - **2ª Re-auditoria do PDF (`194` pp., `10` páginas de continuação / 2-col invertidas + `912` atores dos `7` `PUB-*`):**
+    - **`Veleiro de Piratas Condenados` (PDF p. 125):** atributos corrigidos (`for: 0, des: 2, con: 3, int: 3, sab: 4, car: 6`, `defesa.base: 46`, `Intimidação +21`, `Pilotagem +25`, `Canhão +41 (4d12+15 trevas mais 4d12+15 frio, 19/x3, alcance longo)`).
+    - **`O Profano` (PDF p. 127):** corrigidos `inic: 17`, `perc: 21`, atributos (`for: 0, des: 1, con: 4, int: 4, sab: 3, car: 8`), `defesa.base: 62`, `Intimidação +26`, `Pilotagem +30`, `Dois canhões +55` e resistências canônicas (removido `RD 20` ausente no PDF).
+    - **4 `detalhes.tesouro` truncados em ponto de milhar (`parse-pdf.js`):** corrigido regex `[^.]+\.` → `(?:[^.]|\.(?=\d))+\.` e restaurados `Pistoleiro Mecânico` (`T$ 1.000`), `Campeão de Mitral` (`T$ 4.000`), `Lagarto-de-Megalon` (`T$ 2.560`) e `Mecanófago` (`T$ 3.000`). Confirmados apenas `Ankthyr` e `Roca` com `Tesouro Especial / veja ...` nos 912 atores.
+  - **Biografias limpas (`+80` criaturas do Bestiário, `verified-fixes.json`: `114` entradas):** eliminados todos os textos boilerplate e vazamentos de habilidades/parceiros/tags/cabeçalhos adjacentes.
+  - **2 ajustes pós-Playwright ao vivo `v3.9.0`:**
+    - `Essência de mana` (`PUB-LIVRO-BASICO`): regex em `inferDamageAndHealRolls()` corrigida para gerar **`curapm`** em vez de `curapv`.
+    - `Calor Natural` (`Salamandra`, `PUB-BESTIARIO-DE-ARTON`): `ActiveEffect` marcado como `disabled: true` com nota indicando o slot `ofi0..ofi9` do personagem (evitando a chave genérica `ofic`).
+  - **OpenSpec, SDD & Gates (`Regras 51–52`):** nova change `openspec/changes/2027-01-02-v3-9-1-race-grants-bio-integrity-continuations/`, **Gate D10 v2** (write-time em `v3-pack-writer.js` + cross-pack em `validate-spec-conformance.js`), **Gate D31** (boilerplate, vazamentos de habilidades/parceiros/cabeçalhos e `detalhes.tesouro` truncado em `d29-universal-schema-rules.js`), **`audit:pdf` v5** (`specialTreasures`) e regressões em `test-v3-gates.js`.
+  - **Verificação:** `npm run ci:v3` (**`131.451` checagens | `0` erros** · `test:v3`: **`56/56`** · `audit`: **`139`** packs / `0` erros · `Gate D5`: **`8.201`** `@UUID`), `audit:pdf` v5 (**`exit 0`**), `openspec validate --specs` (**`15/15`**), `codegraph sync` (**`45`** arquivos / **`773`** nós), `qmd update` (**`10/10`** coleções).
+
 ## v3.9.0 - 2027-01-02
 
 - **Extração PDF Universal ciente de colunas, saneamento global das 7 publicações `PUB-*` (`2.197` páginas / `74` packs v3 / `21.114` chaves), **Gates D28–D30** (`strict: true` global), correção integral de magias (`Conjurar Noggs`, `Megalon`, `544` `onuse` do *Livro Básico*), rolagens automáticas, **`Presente de Wynlla`** (*Atlas de Arton*, PDF p. 113) e **Regras 46–50** (OpenSpec/SDD)**:

@@ -552,3 +552,11 @@ Every `npc` actor biography body outside the two canonical `<blockquote>` elemen
 - **GIVEN** an NPC actor whose narrative biography body after the second `</blockquote>` contains `Perícias Atletismo +9` or `Equipamento Armadura`, or an embedded power named `Aspecto de Aspecto` or `Pesadelo de`
 - **WHEN** `checkPackD27Fidelity(docs, { strict: true })` runs
 - **THEN** every leaked biography and corrupted power title is reported explicitly as a Gate D28 error and exits non-zero
+
+### Requirement: Clean Narrative Lore & Zero Boilerplate or Ability Leaks (Gate D31)
+Every `npc` actor biography body outside the two canonical `<blockquote>` elements and the `Fonte:` footer SHALL contain genuine narrative lore grounded in the source PDF, with zero boilerplate fallbacks (`catalogada no Bestiário de Arton`, `conhecida nos relatos de exploradores`, `desafiar grupos inteiros com sua presença marcante`) and zero leaked ability, partner, action-tag, or adjacent-entry headers (`Agarrar Aprimorado`, `Parceiro O/A/Um`, `Ela aumenta o tamanho`, `Habilidades dos`, `(Livre)/(Reação)/(Padrão)/(Completa)/(Movimento)`, or duplicate/adjacent headers such as `Pistoleiro mecânico` outside `Pistoleiro Mecânico`). Creatures whose statblock spans pages (e.g. `Príncipe Centauro`, pp. 139–140) MUST incorporate all attributes, skills, gear, spells, and traits from every continuation page, and referenced special treasures/tables (e.g. `Ninho de Roca` + its two `RollTable`s) MUST be materialized as standalone compendium documents.
+
+#### Scenario: Gate D31 rejects boilerplate and ability/partner leaks in biographies
+- **GIVEN** an NPC actor whose narrative biography contains boilerplate fallback text or leaked statblock/partner phrases such as `Parceiro A montaria` or `Agarrar Aprimorado`
+- **WHEN** `checkPackD29UniversalSchema(docs, { strict: true })` executes
+- **THEN** Gate D31 reports each offending actor explicitly and exits non-zero until replaced with clean PDF lore

@@ -296,6 +296,17 @@ function buildItens() {
     description: '<p>Material especial obtido em colmeias de abelhas-grifo (não pode ser produzido). Pode ser empregado em <strong>armaduras leves e escudos</strong>: itens feitos desta cera <strong>não aplicam sua penalidade de armadura em Furtividade</strong>. Material especial, <strong>+T$ 1.500</strong>.</p>'
   }));
 
+  out.push(mkTesouro({
+    name: 'Ninho de Roca',
+    page: 149,
+    preco: 0,
+    espacos: 0,
+    folder: 'Tesouros Especiais',
+    tags: ['Roca', 'Tesouro Especial', 'Local'],
+    img: ICONS.natureza,
+    description: '<p>Embora uma roca seja um desafio para aventureiros muito experientes, explorar seu ninho (principalmente quando a criatura está distante) pode ser um objetivo para aventureiros não tão veteranos.</p><p>Um típico ninho de roca é semelhante a um ninho de passarinho comum, uma grande “cesta” de galhos e folhagens entrelaçadas. A diferença é que ele é gigantesco, podendo ocupar a área de um pequeno castelo. Suas paredes são formadas por troncos, vinhas grossas e destroços de carroças, barcos e até pequenas casas, e seu interior é marcado por ossadas, pedaços de couro e carapaças, enormes bolas de pelo e pilhas de destroços não utilizados. Verdadeiras galerias e corredores se formam pela estrutura do ninho, muitas vezes habitadas por criaturas menores que vivem em comunhão com a roca.</p><p><strong>Habitantes (1d8):</strong> 1 — Orc mutante (ND 5); 2 — Serpe (ND 5); 3 — Enlouquecido rubro (ND 6); 4 — Urso coruja x2 (ND 6); 5 — Amálgama esqueleto (ND 7); 6 — Ameba gigante (ND 7); 7 — Mantícora x2 (ND 8); 8 — Ankthyr (ND 8).</p><p><strong>Tesouro (1d6):</strong> 1 — Metade; 2–3 — Padrão; 4 — Dobro de dinheiro e padrão para itens; 5 — Padrão de dinheiro e dobro para itens; 6 — Dobro.</p><p><em>Use as tabelas de rolagem <strong>Ninho de Rocas: Habitantes</strong> e <strong>Ninho de Rocas: Tesouro</strong> para sortear o conteúdo durante a exploração.</em></p>'
+  }));
+
   const reagentes = [
     ['Cinzas de Fênix', 78, 0, ICONS.gemaElem, 'Extraída de uma fênix (<strong>CD 25</strong>). Vale <strong>1 PM</strong> para fabricar um item mágico relacionado a fogo (como uma arma <em>flamejante</em> ou <em>besta explosiva</em>).'],
     ['Liga Drolem', 59, 0, ICONS.material, 'Extraída do Dragão-de-Aço (<strong>CD 32</strong>). Reduz em <strong>1 PM</strong> o custo para fabricar um item mágico.'],
