@@ -19,6 +19,7 @@ const CATALOGO_PATH = path.join(CATALOGO_DIR, 'catalogo.json');
 const ARTEFATOS_PATH = path.join(CATALOGO_DIR, 'artefatos.json');
 const MATERIAIS_DIR = path.join(CATALOGO_DIR, 'materiais');
 const EXTRACT_PY = path.join(ROOT_DIR, 'scripts', 'extract-db.py');
+const EXTRACT_UNIVERSAL_PY = path.join(ROOT_DIR, 'scripts', 'extract-pdf-universal.py');
 
 function normText(s) {
   return String(s || '')
@@ -100,30 +101,68 @@ function runExtract(options = {}) {
     }
 
     if (!extracao) {
-      console.log(`📄 [${matId}] Extraindo PDF: ${path.basename(mat.arquivo_fonte)}...`);
-      const stdout = execFileSync(resolverPython(), [EXTRACT_PY, mat.arquivo_fonte], {
-        cwd: ROOT_DIR,
-        encoding: 'utf8',
-        maxBuffer: 50 * 1024 * 1024
-      });
-      const parsed = JSON.parse(stdout);
-      extracao = {
-        material_id: matId,
-        titulo: mat.titulo,
-        serie: mat.serie,
-        campanha: mat.campanha,
-        edicao: mat.edicao,
-        arquivo_fonte: mat.arquivo_fonte,
-        hash_fonte: mat.hash_fonte,
-        total_paginas: parsed.totalPages,
-        status_extracao: 'EXTRAIDO_PDF_COMPLETO',
-        extraido_em: new Date().toISOString(),
-        paginas: parsed.pages.map(p => ({
-          pagina: p.page,
-          texto: p.text,
-          texto_norm: normText(p.text)
-        }))
-      };
+      console.log(`📄 [${matId}] Extraindo PDF (column-aware 1/2/3 col): ${path.basename(mat.arquivo_fonte)}...`);
+      const universalGz = path.join(matDir, 'extracao-universal.json.gz');
+      if (fs.existsSync(EXTRACT_UNIVERSAL_PY)) {
+        try {
+          execFileSync(resolverPython(), [EXTRACT_UNIVERSAL_PY, mat.arquivo_fonte, '--material', matId, '--out', universalGz], {
+            cwd: ROOT_DIR,
+            encoding: 'utf8',
+            stdio: ['ignore', 'ignore', 'inherit']
+          });
+          const zlib = require('zlib');
+          const parsedU = JSON.parse(zlib.gunzipSync(fs.readFileSync(universalGz)).toString('utf8'));
+          extracao = {
+            material_id: matId,
+            titulo: mat.titulo,
+            serie: mat.serie,
+            campanha: mat.campanha,
+            edicao: mat.edicao,
+            arquivo_fonte: mat.arquivo_fonte,
+            hash_fonte: mat.hash_fonte,
+            total_paginas: parsedU.total_paginas,
+            layout: true,
+            schema: parsedU.schema,
+            relatorio_extracao: parsedU.relatorio_extracao,
+            status_extracao: 'EXTRAIDO_PDF_UNIVERSAL',
+            extraido_em: new Date().toISOString(),
+            paginas: parsedU.paginas.map((p) => ({
+              pagina: p.pagina,
+              colunas: p.colunas,
+              texto: p.texto_layout || p.texto,
+              texto_layout: p.texto_layout || p.texto,
+              texto_norm: normText(p.texto_layout || p.texto)
+            }))
+          };
+        } catch (err) {
+          console.warn(`  ⚠ [${matId}] Fallback para extract-db.py: ${err.message}`);
+        }
+      }
+      if (!extracao) {
+        const stdout = execFileSync(resolverPython(), [EXTRACT_PY, mat.arquivo_fonte], {
+          cwd: ROOT_DIR,
+          encoding: 'utf8',
+          maxBuffer: 50 * 1024 * 1024
+        });
+        const parsed = JSON.parse(stdout);
+        extracao = {
+          material_id: matId,
+          titulo: mat.titulo,
+          serie: mat.serie,
+          campanha: mat.campanha,
+          edicao: mat.edicao,
+          arquivo_fonte: mat.arquivo_fonte,
+          hash_fonte: mat.hash_fonte,
+          total_paginas: parsed.totalPages,
+          status_extracao: 'EXTRAIDO_PDF_COMPLETO',
+          extraido_em: new Date().toISOString(),
+          paginas: parsed.pages.map(p => ({
+            pagina: p.page,
+            texto: p.text,
+            texto_norm: normText(p.text)
+          }))
+        };
+      }
       fs.writeFileSync(extracaoPath, JSON.stringify(extracao, null, 2), 'utf8');
       extractedCount++;
     }

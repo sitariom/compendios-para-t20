@@ -666,7 +666,7 @@ function sanitizeEffects(spellName, rawEffects, fallbackImg, validIcons) {
     if (count > 0) {
       efName = `${efName} (${count + 1})`;
     }
-    const efDesc = normalizeTextNoCd(ef.description || '');
+    const efDesc = normalizeTextNoCd(ef.description || '') || (isOnUse ? efName : '');
     const efImg = validIcons.has(ef.img) ? ef.img : fallbackImg;
 
     // Normaliza changes conhecidos com typo, valor vazio ou placeholder zero

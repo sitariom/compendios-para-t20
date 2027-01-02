@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { buildAndWriteMaterial, detId } = require('../lib/v3-pack-writer');
+const { inferPowerExecucao } = require('../lib/d29-universal-schema-rules');
 
 const MATERIAL_ID = 'PUB-HEROIS-DE-ARTON';
 const PACK_PREFIX = 'pub-herois-art';
@@ -364,6 +365,12 @@ async function main() {
   ].map(normalizeAndTagPower);
 
   const items = linkRacesAndOrigins(deduplicateItems(rawItems));
+  for (const entry of items) {
+    const sys = entry.item?.system;
+    if (entry.item?.type === 'poder' && Number(sys?.ativacao?.custo || 0) > 0 && (!sys?.ativacao?.execucao || sys.ativacao.execucao === 'passive')) {
+      sys.ativacao = { ...(sys.ativacao || {}), execucao: inferPowerExecucao(sys.description?.value) };
+    }
+  }
 
   const tables = loadModule('./tables.js');
   const macros = loadModule('./macros.js');

@@ -502,3 +502,11 @@ Every `magia` embedded in an NPC actor MUST define `system.resistencia.pericia =
 - **GIVEN** an NPC actor containing an embedded `magia` with `resistencia.pericia: "refl"` or `resistencia.atributo: ""`
 - **WHEN** `validateSpec` or Gate D18 (`checkV3NpcSpellResistencia`) executes
 - **THEN** validation fails reporting the actor/spell name and offending `resistencia` field
+
+### Requirement: Verbatim Spell Integrity, Enhancement Effects, and Automatic Rolls (Gate D30)
+Every standalone `magia` (`!items!`) carrying enhancements (`+X PM:` / `Truque:`) MUST preserve the full verbatim PDF text in `description.value` (including the enhancement block), keep `system.aprimoramentos[]` synchronized, store non-empty verbatim `description` on every `onuse` `ActiveEffect`, set `flags.tormenta20.aumenta = true` for cumulative enhancements, and NEVER nest `flags.tormenta20.tormenta20`. Standalone `consumivel` items and embedded NPC `poder` items whose official text describes actionable damage, healing, or PV/PM loss/recovery dice MUST carry canonical `tormenta20 1.5.015` `system.rolls[]` (`curapv`, `curapm`, `perda`, `dano`, `formula`) via `inferDamageAndHealRolls()`. Specific magic weapons already encoding attack/damage bonuses in `system.rolls[]` MUST NOT duplicate them with global `system.modificadores.ataque.geral` effects.
+
+#### Scenario: Gate D30 rejects missing enhancement descriptions, nested flags, missing consumable rolls, and missing actor source
+- **GIVEN** synthetic docs with a spell having empty `system.aprimoramentos`, an `onuse` effect with empty `description` and nested `flags.tormenta20.tormenta20`, a healing consumable with `rolls: []`, and an NPC with blank `system.detalhes.source`
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
+- **THEN** Gate D30 reports all 5 defects explicitly until remediated

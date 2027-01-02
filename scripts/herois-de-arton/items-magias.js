@@ -939,6 +939,7 @@ const SPELL_DEFS = [
       {
         custo: 2,
         rotulo: '+2 PM',
+        aumenta: true,
         descricao: 'a margem de ameaça da arma aumenta em +1. Requer 2º círculo.',
         changes: [
           { key: 'criticoM', mode: 2, value: '1', priority: 20 }

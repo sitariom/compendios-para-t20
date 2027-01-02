@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { buildAndWriteMaterial, detId } = require('../lib/v3-pack-writer');
+const { inferPowerExecucao } = require('../lib/d29-universal-schema-rules');
 
 const COMPLEX_HAZARDS = new Set([
   'Avalanche',
@@ -380,6 +381,19 @@ async function main() {
     ...loadModule('./items-doencas.js'),
     ...loadModule('./items-magias.js')
   ].map(normalizeAndTagPower));
+  for (const entry of items) {
+    const sys = entry.item?.system;
+    if (entry.item?.type === 'poder' && Number(sys?.ativacao?.custo || 0) > 0 && (!sys?.ativacao?.execucao || sys.ativacao.execucao === 'passive')) {
+      sys.ativacao = { ...(sys.ativacao || {}), execucao: inferPowerExecucao(sys.description?.value) };
+    }
+  }
+  for (const a of actors) {
+    for (const emb of (a.embeddedDocs || a.embedded || [])) {
+      if (emb.typePath === '!actors.items!' && emb.doc?.type === 'poder' && /^Magias$/i.test(String(emb.doc.name || '').trim())) {
+        emb.doc.name = 'Conjuração';
+      }
+    }
+  }
 
   const tables = loadModule('./tables.js');
   const macros = loadModule('./macros.js');

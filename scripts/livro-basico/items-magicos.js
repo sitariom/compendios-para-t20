@@ -1229,7 +1229,13 @@ function buildItemsMagicos() {
       preco: 21000,
       img: `${IM}faixas-do-pugilista.webp`,
       page: 344,
-      description: '<p>Estas faixas surradas são amarradas nos punhos, braços ou testa. Você recebe +2 em testes de ataque e rolagens de dano com ataques desarmados (cumulativo com outros itens).</p>'
+      description: '<p>Estas faixas surradas são amarradas nos punhos, braços ou testa. Você recebe +2 em testes de ataque e rolagens de dano com ataques desarmados (cumulativo com outros itens).</p>',
+      changes: [
+        { key: 'system.modificadores.ataque.geral', mode: 2, value: '2' },
+        { key: 'system.modificadores.dano.cac', mode: 2, value: '2' }
+      ],
+      effectDesc: 'Ative ao realizar ataques desarmados (+2 em testes de ataque e rolagens de dano).',
+      effectDisabled: true
     }),
     acessorio({
       name: 'Manto da Aranha',
@@ -1237,7 +1243,12 @@ function buildItemsMagicos() {
       preco: 21000,
       img: `${IM}manto-da-aranha.webp`,
       page: 344,
-      description: '<p>Feito de seda negra com fios de prata bordados. Você recebe deslocamento de escalada igual ao terrestre, +5 em testes de resistência contra venenos e imunidade a teias mundanas ou mágicas. Além disso, pode lançar <em>Teia</em> (CD Des); caso já a conheça, o custo diminui em –1 PM.</p>'
+      description: '<p>Feito de seda negra com fios de prata bordados. Você recebe deslocamento de escalada igual ao terrestre, +5 em testes de resistência contra venenos e imunidade a teias mundanas ou mágicas. Além disso, pode lançar <em>Teia</em> (CD Des); caso já a conheça, o custo diminui em –1 PM.</p>',
+      changes: [
+        { key: 'system.attributes.movement.climb.base', mode: 4, value: '9' }
+      ],
+      effectDesc: 'Deslocamento de escalada igual ao terrestre (9m padrão). Também concede +5 contra venenos e imunidade a teias.',
+      effectDisabled: false
     }),
     acessorio({
       name: 'Vassoura Voadora',
@@ -1497,7 +1508,13 @@ function buildItemsMagicos() {
       preco: 90000,
       img: `${IM}robe-do-arquimago.webp`,
       page: 345,
-      description: '<p>Se você for um conjurador arcano, recebe um bônus na Defesa igual a 5 + o círculo de magia mais alto que puder lançar e um bônus em testes de resistência igual à metade do bônus na Defesa (ex.: um arcanista de 9º nível, capaz de lançar 3º círculo, recebe +8 na Defesa e +4 em resistências).</p>'
+      description: '<p>Se você for um conjurador arcano, recebe um bônus na Defesa igual a 5 + o círculo de magia mais alto que puder lançar e um bônus em testes de resistência igual à metade do bônus na Defesa (ex.: um arcanista de 9º nível, capaz de lançar 3º círculo, recebe +8 na Defesa e +4 em resistências).</p>',
+      changes: [
+        { key: 'system.attributes.defesa.bonus', mode: 2, value: '8' },
+        { key: 'system.modificadores.pericias.resistencia', mode: 2, value: '4' }
+      ],
+      effectDesc: 'Base exemplo para conjurador arcano de 3º círculo (+8 na Defesa e +4 em resistências). Ajuste para 5 + seu maior círculo arcano.',
+      effectDisabled: true
     }),
     acessorio({
       name: 'Orbe das Tempestades',

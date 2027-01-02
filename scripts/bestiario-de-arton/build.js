@@ -14,6 +14,7 @@ const { buildAndWriteMaterial } = require('../lib/v3-pack-writer');
 const buildActors = require('./actors-bestiario');
 const buildRacas = require('./items-racas');
 const { buildParceirosEChefes } = require('./items-parceiros-chefes');
+const { buildPesadeloStandalonePowers } = require('./pesadelos-data');
 const buildLicantropia = require('./items-licantropia');
 const buildMagias = require('./items-magias');
 const buildItens = require('./items-itens');
@@ -38,6 +39,7 @@ async function main() {
   const items = [
     ...buildRacas(),
     ...buildParceirosEChefes(),
+    ...buildPesadeloStandalonePowers(),
     ...buildLicantropia(),
     ...buildMagias(),
     ...buildItens()

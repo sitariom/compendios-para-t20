@@ -760,6 +760,22 @@ const ACTOR_VOICES = {
     quote: 'Vocês acreditam que estão acordados? Que doce ilusão. Eu mesma costurei cada sombra desta sala.',
     obs: 'Judara molda o Reino dos Pesadelos como uma tecelã paciente, e seus tentáculos oníricos atravessam escudos como se fossem névoa.'
   },
+  'Arquean, Mestre do Pesadelo do Desastre': {
+    quote: 'Eu já vi esta torre desabar em mil sonhos alheios antes mesmo de vocês cruzarem a porta. Agora deixem a ruína cumprir seu curso.',
+    obs: 'Foi Arquean quem corrompeu os sonhos da jovem Judara em Sambúrdia e abriu a primeira fenda para Arton. Sua mordida e garras semeiam pura confusão.'
+  },
+  'Zulfahar, Mestre do Pesadelo do Fracasso': {
+    quote: 'Todo plano heroico termina com mãos vazias e lâminas quebradas. Permitam que eu antecipe esse sabor amargo.',
+    obs: 'Zulfahar esmaga tanto a resistência quanto o ânimo dos combatentes, drenando energia mágica e deixando até veteranos esmorecidos.'
+  },
+  'Daennya, Mestra do Pesadelo da Perseguição': {
+    quote: 'Corram. Olhem para trás. Agora me digam qual dos seus amigos ainda merece as suas costas desprotegidas.',
+    obs: 'Daennya transforma confiança em paranoia no meio da luta; quando ela acerta o bote, até aliados de longa data viram alvos uns dos outros.'
+  },
+  'Tolzir, Mestre do Pesadelo da Morte': {
+    quote: 'Nenhuma prece, bálsamo ou milagre devolve fôlego a quem eu já marquei para o fim. Deitem-se e aceitem o frio.',
+    obs: 'Tolzir anula curas por uma rodada inteira a cada mordida ou garra, e suas caudas necromecânicas não dão trégua a curandeiros.'
+  },
 
   // === ND 20 ===
   'Pileus Assassino (estágio dois)': {

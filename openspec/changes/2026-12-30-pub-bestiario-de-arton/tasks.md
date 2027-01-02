@@ -27,3 +27,10 @@
   - [x] Adicionar ActiveEffects por nível em **26/26 `Parceiro:`** e corrigir `execucao` em *Fontes de Poder* / *Emanações* / *Partes Modulares*
   - [x] Endurecer **Gate D27 v2** (`d27-actor-fidelity-rules.js` + `v3-pack-writer.js`), evoluir **`audit:pdf` v4** (`swappedColPages` + `multiHitWeapons` + reuso de D27), atualizar `config.yaml` (Regra 45), specs (`actors-specification`, `audit-validation-remediation-loop`, `publicacoes-t20-valido`) e `test-v3-gates.js`
   - [x] Reconstruir e validar `npm run ci:v3`, `audit:pdf --strict` e `openspec validate --specs`
+- [x] 4ª auditoria pós-`v3.8.1` (biografias limpas, poderes multi-opção, Pesadelos & *Judara*, *Rhayrachay*):
+  - [x] Eliminar **70** vazamentos estatísticos em `biography.value` via `BIO_STAT_LEAK_RX` + `cleanLoreText()` (`0/186` NPCs)
+  - [x] Estender `splitAtomicAbilities()` para manter poder pai e criar subpoderes atômicos para cada bullet `• <Sub>. <Corpo>`
+  - [x] Criar `scripts/bestiario-de-arton/pesadelos-data.js`: `Pesadelo Primordial`, 4 `Natureza do Pesadelo` (standalone + embutidos), 4 Mestres nomeados (*Arquean*, *Zulfahar*, *Daennya*, *Tolzir*) + genérico com 4 caudas independentes + 4 armas roláveis, e reconstruir *Judara, Soberana dos Pesadelos* (23 itens: `Vilã Modular`, 3 `Parte:`, 8 subpoderes, `Epítome do Pesadelo`)
+  - [x] Adicionar/corrigir overrides PDF-verificados (`verified-fixes.json`: `34 → 42`, incl. *Rhayrachay* c/ `Sopro` e *Javali* limpo) e vozes únicas dos 4 novos Mestres
+  - [x] Implementar **Gate D28** (`d27-actor-fidelity-rules.js`), unit test em `test-v3-gates.js`, Regra 46 em `openspec/config.yaml` e atualizar specs (`actors-specification`, `audit-validation-remediation-loop`, `publicacoes-t20-valido`)
+  - [x] Validar `npm run ci:v3`, `audit:pdf --strict` e `openspec validate --specs` (131.128 checagens / 0 erros, 14/14 specs, Gate D24/D27/D28 0 issues)

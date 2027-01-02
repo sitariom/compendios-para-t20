@@ -16,6 +16,7 @@ const {
   planejarAmostragem,
   tiposDescobertos,
   vereditoAmostra,
+  evaluateUniversalLiveIntegrity,
   resumirCobertura
 } = require('./lib/screen-audit');
 
@@ -148,4 +149,41 @@ test('resumirCobertura conta por tipo e soma aprovadas', () => {
   assert.strictEqual(resumo.amostras_por_tipo['Playlist:doc'], 1);
   assert.strictEqual(resumo.aprovadas, 2);
   assert.strictEqual(resumo.reprovadas, 1);
+});
+
+test('evaluateUniversalLiveIntegrity valida todos os subtipos e reprova vereditoAmostra', () => {
+  const npcBad = {
+    documentName: 'Actor',
+    type: 'npc',
+    name: 'NPC Ruim',
+    system: {
+      attributes: { movement: { walk: 9 } },
+      tracos: { resistencias: { magia: {} } },
+      detalhes: { biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Equipamento Armadura completa.</p>' } }
+    },
+    effects: [{ changes: [{ key: 'system.tracos.resistencias.medo.bonus', value: '2' }] }]
+  };
+  const rBad = evaluateUniversalLiveIntegrity(npcBad);
+  assert.strictEqual(rBad.ok, false);
+  assert.ok(rBad.falhas.some((f) => f.includes('movement.walk')));
+  assert.ok(rBad.falhas.some((f) => f.includes('vazamento')));
+  assert.ok(rBad.falhas.some((f) => f.includes('magia')));
+  assert.ok(rBad.falhas.some((f) => f.includes('medo')));
+  assert.strictEqual(vereditoAmostra({ integridade_universal: rBad }), false);
+
+  const eqBad = { documentName: 'Item', type: 'equipamento', name: 'Falsa', img: 'systems/tormenta20/icons/svg/sword.svg', system: { tipo: 'arma' } };
+  assert.strictEqual(evaluateUniversalLiveIntegrity(eqBad).ok, false);
+
+  const npcOk = {
+    documentName: 'Actor',
+    type: 'npc',
+    name: 'NPC Limpo',
+    system: {
+      attributes: { movement: { walk: { base: 9, bonus: [] } } },
+      tracos: { resistencias: { dano: { base: 5 } } },
+      detalhes: { biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>No combate corpo a corpo se destaca.</p>' } }
+    },
+    effects: []
+  };
+  assert.strictEqual(evaluateUniversalLiveIntegrity(npcOk).ok, true);
 });

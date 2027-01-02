@@ -11,6 +11,7 @@
  */
 
 const { findSpell } = require('../spell-library');
+const { detectBioStatLeak, BIO_STAT_LEAK_GLOBAL_RX } = require('../lib/d29-universal-schema-rules');
 const {
   ICONS,
   safeIcon,
@@ -408,7 +409,7 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
     const magChunk = raw.slice(magIdx).replace(/^[.\s]+/, '');
     const sentMatch = magChunk.match(/^Magias\s+(Como\s+[^•]+?)(?=\s*•|\s+For\s+|$)/i);
     if (sentMatch) {
-      conjuracaoSummary = sentMatch[1].trim();
+      conjuracaoSummary = sentMatch[1].replace(/[.]+$/, '').trim();
     }
     raw = raw.slice(0, magIdx).trim();
   }
@@ -421,39 +422,54 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
 
   // Preposições/artigos permitidos dentro de títulos de habilidades T20 (inclui `as`, `os`, `ao`, `às`, etc.)
   const PREP = '(?:de|da|do|das|dos|e|a|as|o|os|à|às|ao|aos|em|na|nas|no|nos|com|sem|para|por|pelo|pela|pelos|pelas)';
-  const ACTION_PAREN = '\\(((?:Padr[ãa]o|Movimento|Livre|Completa|Rea[çc][ãa]o)(?:\\s*,\\s*\\+?\\d+\\s*PM)?(?:\\s*,?\\s*sustentada)?)\\)';
+  const ACTION_PAREN = '\\(((?:(?:Padr[ãa]o|Movimento|Livre|Completa|Rea[çc][ãa]o)(?:\\s*,\\s*\\+?\\d+\\s*PM)?(?:\\s*,?\\s*sustentada)?)|\\+\\d+\\s*PM)\\)';
   const headingRx = new RegExp(
     `(?:^|(?<=[.!?)]\\s+))([A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+(?:\\s+(?:${PREP}|[A-ZÀ-Ú][a-zà-ú0-9'\\u2019-]+)){0,5})(?:\\s*${ACTION_PAREN})?\\s+(?=[A-ZÀ-Ú0-9“"•+]|Se\\b|Uma\\b|Um\\b|O\\b|A\\b|Os\\b|As\\b|Quando\\b|Enquanto\\b|No\\b|Na\\b|Em\\b|Cada\\b|Qualquer\\b|Todas\\b|Todos\\b|Garra\\b|Mordida\\b|Tent[áa]culo\\b|Chifres\\b|Cauda\\b|Pin[çc]as\\b|L[íi]ngua\\b|Pancada\\b|Pe[çc]onha\\b|Veneno\\b|Duas\\b|Tr[êe]s\\b|Quatro\\b|Até\\b)`,
     'g'
   );
 
-  const BANNED_TITLES = /^(Se|No|Na|Em|Ao|Aos|Uma|Um|Os|As|O|A|Para|Como|Por|Quando|Enquanto|Cada|Qualquer|Todas|Todos|Esse|Essa|Este|Esta|Isso|Ele|Ela|Eles|Elas|Recarga|Vontade|Fortitude|Reflexos|Per[íi]cias|Tesouro|Equipamento|For|Des|Con|Int|Sab|Car|Defesa|Pontos|Iniciativa|Metabolismo|Maldi[çc][ãa]o|Forma|Além|Entretanto|Contudo|Alternativamente|Neste|Nessa|Corpo\s+a\s+Corpo|À\s+Dist[âa]ncia|Deslocamento|M[ée]di[oa]|Grande|Enorme|Colossal|Pequen[oa]|Min[úu]scul[oa]|Até|Dano|Magias|Magia|Ataque|Olhar|Contra-atacar|Escapar|Debilidade|Doen[çc]a|Fraqueza|Isolamento|Cauda-[a-zà-ú]+|Basta|Nunca|Sempre|Apenas|Também|Ainda|Mas|Porém|Então|Depois|Antes|Primeiro|Segundo|Terceiro)$/i;
+  const BANNED_TITLES = /^(Se|No|Na|Em|Ao|Aos|Uma|Um|Os|As|O|A|Para|Como|Por|Quando|Enquanto|Cada|Qualquer|Todas|Todos|Esse|Essa|Este|Esta|Isso|Ele|Ela|Eles|Elas|Recarga|Vontade|Fortitude|Reflexos|Per[íi]cias|Tesouro|Equipamento|For|Des|Con|Int|Sab|Car|Defesa|Pontos|Iniciativa|Metabolismo|Maldi[çc][ãa]o|Forma|Além|Entretanto|Contudo|Alternativamente|Neste|Nessa|Corpo\s+a\s+Corpo|À\s+Dist[âa]ncia|Deslocamento|M[ée]di[oa]|Grande|Enorme|Colossal|Pequen[oa]|Min[úu]scul[oa]|Até|Dano|Magias|Magia|Ataque|Olhar|Contra-atacar|Escapar|Debilidade|Doen[çc]a|Fraqueza|Isolamento|Cauda-[a-zà-ú]+|Basta|Nunca|Sempre|Apenas|Também|Ainda|Mas|Porém|Então|Depois|Antes|Primeiro|Segundo|Terceiro|Est[áa]gios|Perde)$/i;
 
   const matches = [];
   let m;
   while ((m = headingRx.exec(raw)) !== null) {
-    // Nunca quebra imediatamente após um bullet "• "
-    const prevSlice = raw.slice(Math.max(0, m.index - 4), m.index);
-    if (/•\s*$/.test(prevSlice)) continue;
+    // Nunca quebra imediatamente após um bullet "• " ou logo após "• Cabeçalho. "
+    const prevSlice = raw.slice(Math.max(0, m.index - 52), m.index);
+    if (/•\s*(?:[^.•]{1,42}\.\s*)?$/.test(prevSlice)) continue;
     let cand = m[1].trim();
+    let matchLen = m[0].length;
+    let actionParen = m[2] || '';
+    // Se capturou conjunção condicional no fim do título (ex.: "Liga Drolem Se o", "Imortal Caso o"), devolve para o corpo
+    const condTail = cand.match(/\s+((?:Se|Quando|Caso|Enquanto)\s+(?:o|a|os|as|um|uma))$/i);
+    if (condTail && !actionParen) {
+      cand = cand.slice(0, cand.length - condTail[0].length).trim();
+      matchLen = m[0].indexOf(condTail[1]);
+    }
     // Caso o regex corte antes de um modificador conhecido como "Furtivo", "Acelerada", "Enervante"
-    const afterText = raw.slice(m.index + m[0].length);
-    if (/^Ataque$/i.test(cand) && /^Furtivo\b/i.test(afterText)) {
+    const afterText = raw.slice(m.index + matchLen);
+    if (/^Fonte\s+de$/i.test(cand) && /^Poder:\s*/i.test(afterText)) {
+      const ext = afterText.match(/^(Poder:\s*[A-ZÀ-Ú][a-zà-ú0-9'\u2019-]+(?:\s+(?:de|da|do|das|dos|[A-ZÀ-Ú][a-zà-ú0-9'\u2019-]+)){0,4})\s+/);
+      if (ext) {
+        cand = `Fonte de ${ext[1]}`;
+        matchLen += ext[0].length;
+      }
+    } else if (/^Ataque$/i.test(cand) && /^Furtivo\b/i.test(afterText)) {
       const ext = afterText.match(/^(Furtivo)\s+/i);
       cand = `Ataque ${ext[1]}`;
-      m = { index: m.index, 0: m[0] + ext[0], 2: m[2] };
+      matchLen += ext[0].length;
     } else if (/^Magia$/i.test(cand) && /^(Acelerada|Ilus[óo]ria|Rápida)\b/i.test(afterText)) {
       const ext = afterText.match(/^(Acelerada|Ilus[óo]ria|Rápida)(?:\s*\(([^)]+)\))?\s+/i);
       cand = `Magia ${ext[1]}`;
-      m = { index: m.index, 0: m[0] + ext[0], 2: ext[2] || m[2] };
+      matchLen += ext[0].length;
+      actionParen = ext[2] || actionParen;
     } else if (/^Olhar$/i.test(cand) && /^[A-ZÀ-Ú][a-zà-ú]+\./.test(afterText)) {
       const ext = afterText.match(/^([A-ZÀ-Ú][a-zà-ú]+)\.\s*/);
       cand = `Olhar ${ext[1]}`;
-      m = { index: m.index, 0: m[0] + ext[0], 2: m[2] };
+      matchLen += ext[0].length;
     }
     if (BANNED_TITLES.test(cand)) continue;
     if (cand.length < 3 || cand.length > 52) continue;
-    matches.push({ idx: m.index, name: cand, actionParen: m[2] || '', bodyStart: m.index + m[0].length });
+    matches.push({ idx: m.index, name: cand, actionParen, bodyStart: m.index + matchLen });
   }
 
   const out = [];
@@ -482,6 +498,8 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
     if (!body || body.length < 3) continue;
 
     let name = cur.name.replace(/\s+/g, ' ').trim();
+    // Ignora cabeçalhos corrompidos por drop-shadow/bullets do PDF
+    if (/^Aspecto\s+de\s+Aspecto/i.test(name) || /^Elfa-do-gelo\s+Elfa-do-gelo/i.test(name) || /^Pesadelo\s+de$/i.test(name)) continue;
     // Gate D1 (magia × poder): preserva habilidades próprias de criatura cujo nome coincide com uma magia canônica
     if (findSpell(name)) {
       name = `${name} (Habilidade)`;
@@ -538,6 +556,61 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
       rolls: [...manRolls, ...dmgRolls]
     });
     out.push(pDoc);
+
+    // Poderes multi-opção (`• Opção. Descrição`): mantém o poder principal E cria
+    // um poder atômico independente para cada sub-opção/cauda/cabeça/efeito!
+    if (body.includes('•') && !/^Conjura[çc][ãa]o$/i.test(name)) {
+      const bulletChunks = body.split(/\s*•\s*/).slice(1);
+      for (const ch of bulletChunks) {
+        const bm = ch.match(/^([A-ZÀ-Úa-zà-ú0-9'\u2019\- ]{2,42}?)(?:\s*\(([^)]+)\))?\.\s+([\s\S]{6,})$/);
+        if (!bm) continue;
+        let subName = bm[1].trim();
+        const subParen = bm[2] || '';
+        const subBody = bm[3].trim();
+        if (!subName || subName.length < 2) continue;
+        // Evita duplicar se uma magia canônica escorreu para dentro do bullet
+        if (findSpell(subName) && /\bPM\b/i.test(subParen)) continue;
+        const fullSubName = findSpell(subName) ? `${subName} (Habilidade)` : subName;
+        if (usedNames.has(fullSubName.toLowerCase())) continue;
+        usedNames.add(fullSubName.toLowerCase());
+        let subExec = 'passive';
+        let subCusto = 0;
+        if (subParen) {
+          for (const [rx, code] of EXEC_MAP) {
+            if (rx.test(subParen)) { subExec = code; break; }
+          }
+          const pmM = subParen.match(/(\d+)\s*PM/i);
+          if (pmM) subCusto = Number(pmM[1]);
+        }
+        let subRes = null;
+        let subCd = null;
+        const sCdM = subBody.match(/\b(Fort(?:itude)?|Ref(?:l|lexos)?|Von(?:t|tade)?)\s+CD\s+(\d+)/i);
+        if (sCdM) {
+          const sk = sCdM[1].toLowerCase();
+          subCd = Number(sCdM[2]);
+          subRes = {
+            txt: `${sCdM[1]} CD ${sCdM[2]}`,
+            pericia: sk.startsWith('fort') ? 'fort' : (sk.startsWith('ref') ? 'refl' : 'vont'),
+            atributo: sk.startsWith('fort') ? 'con' : (sk.startsWith('ref') ? 'des' : 'sab'),
+            bonus: 0
+          };
+        }
+        out.push(buildSpecialPower({
+          name: fullSubName,
+          img: pImg,
+          tipo: 'geral',
+          subtipo: 'ameaca',
+          execucao: subExec,
+          custo: subCusto,
+          cd: subCd,
+          resistencia: subRes,
+          description: `<p><em>Sub-opção de ${escapeHtml(name)}.</em> ${escapeHtml(subBody)}</p>`,
+          flavorPhrase,
+          flavorAction: `${actorName} usa ${subName}.`,
+          rolls: [...extractManeuverRolls(subName, subBody), ...extractDamageRolls(subBody)]
+        }));
+      }
+    }
   }
 
   // Adiciona trait limpa "Conjuração" se a criatura tinha bloco "Magias Como um ..."
@@ -641,10 +714,87 @@ function extractEmbeddedSpells(abilitiesRaw, actorName, casterAtr = 'car', flavo
   return out;
 }
 
+const BIO_STAT_LEAK_RX = /\b(?:Iniciativa\s+[+\-−–]?\d|Percep[çc][ãa]o\s+[+\-−–]?\d|Defesa\s+\d+\s*,|Pontos\s+de\s+Vida\s+\d|Pontos\s+de\s+Mana\s+\d|Deslocamento\s+\d+m|Corpo\s+a\s+Corpo\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|À\s+Dist[âa]ncia\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|For\s+[+\-−–—\d]+\s*,\s*Des\s+|Per[íi]cias\s+[A-ZÀ-Úa-zà-ú]+\s+[+\-−–]\d|Equipamento\s+[A-ZÀ-Ú]|Tesouro\s+(?:Padr|Metad|Dobr|Nenhum|\d)|Fort\s+[+\-−–]?\d+\s*,?\s*Ref|ND\s+(?:\d+\/\d+|\d+|S\+?)\b|CD\s+\d+\s*(?:evita|reduz|para\s+extrair)|a[çc][ãa]o\s+(?:padr[ãa]o|movimento|completa|livre)|recuperar\s+seu\s+sonho|Sonho\s+de\s+Destrui)/i;
+
+function cleanLoreText(raw, creatureName) {
+  let s = sanitizeText(String(raw || ''))
+    .replace(/-\s*\r?\n\s*/g, '')
+    .replace(/\r?\n/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*\u2014\s*/g, ', ')
+    .replace(/,\s*,+/g, ',')
+    .replace(/\s+([,;:.!?])/g, '$1')
+    .replace(/\b\d{1,3}\s+Criaturas\b/gi, ' ')
+    .trim();
+  if (!s) return '';
+
+  // Corta TUDO antes do último marcador de statblock (Tesouro, Perícias, Equipamento, ND X, Defesa, Corpo a Corpo, À Distância, For/Des, "Criaturas")
+  const statEndPatterns = [
+    /Tesouro\s+(?:Padr[ãa]o|Metade|Dobro|Nenhum|Especial|\d)[^.]*\./gi,
+    /Equipamento\s+[^.]*\./gi,
+    /Per[íi]cias\s+[^.]*\./gi,
+    /Corpo\s+a\s+Corpo\s+[^.]*\./gi,
+    /À\s+Dist[âa]ncia\s+[^.]*\./gi,
+    /For\s+[+\-−–—\d]+\s*,\s*Des\s+[+\-−–—\d]+\s*,\s*Con\s+[+\-−–—\d]+[^.]*?(?:\.|$)/gi,
+    /\bND\s+(?:\d+\/\d+|\d+|S\+?)\b/gi,
+    /\bCriaturas\b/gi
+  ];
+  for (const rx of statEndPatterns) {
+    const matches = [...s.matchAll(rx)];
+    if (matches.length > 0) {
+      const last = matches[matches.length - 1];
+      if (last.index + last[0].length < s.length - 60) {
+        s = s.slice(last.index + last[0].length).trim();
+      } else {
+        s = s.slice(0, last.index).trim();
+      }
+    }
+  }
+
+  // Remove título/drop-shadow repetido da criatura no início
+  const shortName = String(creatureName || '').replace(/\s*\([^)]*\)/g, '').split(',')[0].trim();
+  if (shortName) {
+    const esc = shortName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['\u2019`]?");
+    const shortWords = shortName.split(/\s+/).filter((w) => w.length >= 4);
+    const escLast = shortWords.length > 0 ? shortWords[shortWords.length - 1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') : '';
+    for (let i = 0; i < 3; i++) {
+      s = s.replace(new RegExp(`^${esc}\\s+`, 'i'), '').trim();
+      if (escLast) s = s.replace(new RegExp(`^${escLast}\\s+`, 'i'), '').trim();
+    }
+  }
+
+  // Remove lixo inicial minúsculo / pontuação / números de página
+  s = s.replace(/^\d+\s+/, '').replace(/^[.,;:)\]\s]+/, '').trim();
+  if (/^[a-zà-ú]/.test(s)) {
+    const nextDot = s.indexOf('. ');
+    if (nextDot > 0 && s.length - nextDot > 120) {
+      s = s.slice(nextDot + 2).trim();
+    }
+  }
+
+  // Se ainda houver frase com vazamento de statblock, descarta frases poluídas individualmente
+  const sentences = s.split(/(?<=[.!?])\s+/).filter((sent) => {
+    const t = sent.trim();
+    if (t.length < 15) return false;
+    if (BIO_STAT_LEAK_RX.test(t) || BIO_STAT_LEAK_GLOBAL_RX.test(t)) return false;
+    if (/^[+\-−–]?\d+\s*,/.test(t)) return false;
+    return true;
+  });
+  s = sentences.join(' ').replace(/\b([a-zà-ú]{5,})\s+\1\b/gi, '$1').trim();
+  if (s.length > 900) {
+    const cut = s.lastIndexOf('.', 900);
+    if (cut > 200) s = s.slice(0, cut + 1);
+  }
+  return s;
+}
+
 /**
- * Re-extrai parágrafo completo de lore do PDF (evitando cortes no meio de palavra).
+ * Re-extrai parágrafo completo e limpo de lore do PDF (ZERO vazamento de statblock).
  */
 function extractCompleteLore(entry, pagesByNum) {
+  if (entry.cleanLore && String(entry.cleanLore).length >= 120 && !BIO_STAT_LEAK_RX.test(entry.cleanLore)) {
+    return String(entry.cleanLore).replace(/\u2014/g, ',').trim();
+  }
   const pNum = Number(entry.pdfPage || (entry.bookPage ? entry.bookPage + 4 : 0));
   if (pNum && pagesByNum.has(pNum)) {
     const prev = sanitizeText(pagesByNum.get(pNum - 1) || '');
@@ -656,43 +806,17 @@ function extractCompleteLore(entry, pagesByNum) {
     const shortName = entry.name.replace(/\s*\([^)]*\)/g, '').split(',')[0].trim();
     const esc = shortName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['\u2019`]?");
     const headMatch = combo.match(new RegExp(`${esc}\\s+(?:Animal|Construto|Esp[íi]rito|Humanoide|Monstro|Morto-vivo)`, 'i'));
-    if (headMatch && headMatch.index > 160) {
-      let before = combo.slice(Math.max(0, headMatch.index - 1100), headMatch.index).trim();
-      // Corta após o último "Tesouro ..." ou "ND X" para não misturar criatura anterior
-      const prevCut = [...before.matchAll(/(?:Tesouro\s+[^.]+\.|ND\s+(?:\d+(?:\/\d+)?|S\+?))/gi)].pop();
-      if (prevCut) before = before.slice(prevCut.index + prevCut[0].length).trim();
-      // Remove título repetido no início e garante início em letra maiúscula de frase
-      const firstCap = before.search(/[A-ZÀ-Ú][a-zà-ú]/);
-      if (firstCap > 0 && firstCap < 120) before = before.slice(firstCap).trim();
-      // Remove prefixo do próprio nome da criatura ou última palavra (drop-shadow de cabeçalho no PDF)
-      const shortWords = shortName.split(/\s+/).filter((w) => w.length >= 4);
-      const escLast = shortWords.length > 0 ? shortWords[shortWords.length - 1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&') : '';
-      before = before
-        .replace(new RegExp(`^${esc}\\s+`, 'i'), '')
-        .replace(escLast ? new RegExp(`^${escLast}\\s+`, 'i') : /$^/, '')
-        .trim();
-      if (before.length >= 180) {
-        // Corta na última frase completa se passar de 900 chars
-        if (before.length > 900) {
-          const cut = before.lastIndexOf('.', 900);
-          if (cut > 200) before = before.slice(0, cut + 1);
-        }
-        return before
-          .replace(/\u2014/g, ',')
-          .replace(/\b([a-zà-ú]{5,})\s+\1\b/gi, '$1');
+    if (headMatch && headMatch.index > 100) {
+      const before = combo.slice(Math.max(0, headMatch.index - 1400), headMatch.index).trim();
+      const cleaned = cleanLoreText(before, entry.name);
+      if (cleaned.length >= 200 && !BIO_STAT_LEAK_RX.test(cleaned) && !detectBioStatLeak(cleaned)) {
+        return cleaned;
       }
     }
   }
-  const fallback = sanitizeText(entry.loreHint || '').replace(/\u2014/g, ',');
-  if (fallback.length >= 120) {
-    // Avança para o início da próxima frase completa se começar com minúscula
-    if (/^[a-zà-ú]/.test(fallback)) {
-      const nextDot = fallback.indexOf('. ');
-      if (nextDot > 0 && fallback.length - nextDot > 150) {
-        return fallback.slice(nextDot + 2).trim().replace(/\b([a-zà-ú]{5,})\s+\1\b/gi, '$1');
-      }
-    }
-    return fallback.replace(/\b([a-zà-ú]{5,})\s+\1\b/gi, '$1');
+  const fallback = cleanLoreText(entry.loreHint || '', entry.name);
+  if (fallback.length >= 200 && !BIO_STAT_LEAK_RX.test(fallback) && !detectBioStatLeak(fallback)) {
+    return fallback;
   }
   return '';
 }

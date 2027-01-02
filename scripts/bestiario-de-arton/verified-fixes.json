@@ -327,6 +327,7 @@
     "size": "huge",
     "inic": 15,
     "perc": 16,
+    "senses": "percepção às cegas (longo, apenas dentro d’água), visão na penumbra",
     "def": 52,
     "fort": 30,
     "refl": 17,
@@ -336,6 +337,7 @@
     "movimentoRaw": "6m (4q), natação 18m (12q)",
     "resistText": "redução de dano 10, redução de ácido e frio 10",
     "cacRaw": "Mordida +47 (6d20+90 mais 8d8 impacto).",
+    "abilitiesRaw": "Agarrar Aprimorado Mordida (teste +52). Emergir (Completa) O rodrocentar emerge à superfície da água, atingindo todas as criaturas em um quadrado de 6m imediatamente acima dele. Criaturas nessa área sofrem 6d12 pontos de dano de impacto e são arremessadas 1d4 x 1,5m em direção oposta ao peixe (Fort CD 44 reduz à metade e evita o arremesso). Cada vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada. Engolir (Padrão) No início de cada um dos turnos do rodrocentar, a criatura engolida sofre 6d6+25 pontos de dano de impacto mais 6d6+25 pontos de dano de ácido. Ela pode escapar causando um total de 200 pontos de dano a ele (Defesa 25, redução de dano 0). Soçobrar (Padrão) O rodrocentar atira seu corpanzil contra uma embarcação (ou outro objeto semelhante), fazendo com que ele balance violentamente. Todas as criaturas na embarcação sofrem 6d10+20 pontos de dano de impacto e ficam atordoadas por 1 rodada e caídas (Ref CD 44 reduz o dano à metade e evita as condições). Uma criatura só pode ser atordoada dessa forma uma vez por cena. Táticas de Caça Quando flanqueia um inimigo, o rodrocentar causa +2d8 pontos de dano de impacto com sua mordida.",
     "tesouroRaw": "Âmbar dourado (CD 32 para extrair, vale 1 PM para fabricar um item mágico que forneça bônus em Constituição ou cure pontos de vida).",
     "atributos": {
       "for": 6,
@@ -347,7 +349,8 @@
     },
     "skills": {
       "atle": 20
-    }
+    },
+    "cleanLore": "Galrasia, o paraíso selvagem impregnado pela vida, é o berço de diversas criaturas exuberantes e poderosas. Um rodrocentar é um grande mamífero aquático nativo das águas ao redor de Galrasia. Parente das baleias, possui pequenas pernas com nadadeiras entre os dedos, capazes de carregá-lo por terra por curtos períodos de tempo, e um focinho alongado repleto de dentes serrilhados. Carnívoros inteligentes como orcas, podem se reunir para afundar embarcações quando há poucas presas."
   },
   "Pileus Mago (estágio três)": {
     "typeLabel": "Morto-vivo",
@@ -455,7 +458,8 @@
     "movimentoRaw": "9m (6q)",
     "distRaw": "",
     "abilitiesRaw": "Armadura de Ossos (Movimento, 2 PM) O alto ceifeiro sombrio recebe +2 na Defesa e em Intimidação, e redução de corte e frio 5 até o fim da cena. Conjuração Inabalável Quando faz um teste de Vontade para manter a concentração em uma magia, o alto ceifeiro rola dois dados e usa o melhor resultado. Fúria Diabólica (Livre) Uma vez por cena, o alto ceifeiro entra em fúria. Ele recebe +4 em testes de ataque, na CD de suas magias e em suas rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade), mas pode lançar magias. A fúria termina se, ao fim da rodada, ele não tiver atacado, lançado uma magia ou sido alvo de um efeito hostil. Gadanho da Morte Nas mãos do alto ceifeiro, seu gadanho conta como um gadanho formidável lancinante que causa +6d8 pontos de dano de frio (já contabilizados). Magia Acelerada (Livre, +4 PM) Uma vez por rodada, quando lança uma magia com execução de ação de movimento, padrão ou completa, o alto ceifeiro muda a execução desta ação para livre. Segadura das Trevas (Livre) Quando o alto ceifeiro faz um ataque corpo a corpo com seu gadanho e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro de seu alcance. Visão nas Trevas O alto ceifeiro enxerga perfeitamente no escuro, incluindo em magias de escuridão. Magias Como um clérigo de Tenebra de 12º nível (CD 35, –1 PM para Escuridão). • Curar Ferimentos (Padrão, 12 PM) Uma criatura adjacente cura 13d8+13 PV. • Escudo da Fé (Reação, 8 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe camuflagem contra ataques à distância e +5 na Defesa até seu próximo turno. • Escuridão (Padrão, 4 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 9m, bloqueando a visão na área e através dela. • Manto de Sombras (Padrão, 6 PM, sustentada) O alto ceifeiro se torna incorpóreo. Ele pode gastar uma ação de movimento e 1 PM para entrar em uma sombra de seu tamanho ou maior e se teletransportar para outra sombra, também de seu tamanho ou maior, em alcance médio. Além disso, torna-se vulnerável a luz direta: se for exposto a uma fonte de luz, sofre 1 ponto de dano por rodada. • Toque Vampírico (Padrão, 9 PM) O ceifeiro faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado.",
-    "equipamentoRaw": "Gadanho macabro maciço, símbolo sagrado de Tenebra."
+    "equipamentoRaw": "Gadanho macabro maciço, símbolo sagrado de Tenebra.",
+    "cleanLore": "Ceifeiros sombrios se reúnem em pequenas e restritas sociedades secretas para praticar rituais de tortura, flagelação e invocação de seres abissais. Mestres absolutos no uso da foice de guerra, que adquire poderes sobrenaturais em suas mãos, parecem imunes a todo tipo de dor devido a seus constantes rituais de autoflagelação."
   },
   "Bugbear Conquistador": {
     "movimentoRaw": "12m (8q)",
@@ -514,10 +518,12 @@
     "skills": {
       "atle": 16,
       "furt": 12
-    }
+    },
+    "cleanLore": "A fera assemelha-se a um grande urso das cavernas, com presas longas marcadas por finas linhas negras e orelhas alongadas e pontudas. Seu corpo peludo é marcado por dezenas de bocas de vários tamanhos e formatos. São monstruosidades impregnadas por magia amaldiçoada que habitam grandes florestas e regiões rochosas, como as Montanhas Sanguinárias e a Floresta de Tollon, demonstrando predileção por presas envoltas em magia."
   },
   "Pesadelo Polivalente": {
-    "abilitiesRaw": "Mente Alienígena Quando uma criatura usa um efeito mental ou de encantamento contra o pesadelo polivalente, ela é atingida por um terrível choque de retorno. A criatura sofre 8d6 pontos de dano psíquico e fica atordoada por 1 rodada e abalada (Von CD 30 reduz à metade e evita as condições). Múltiplas Caudas O pesadelo possui quatro caudas diferentes. Quando faz a ação agredir, ele pode atacar uma vez com cada uma de suas caudas e uma vez com sua mordida. • Cauda-espinho. Dano 2d4+10 perfuração, alcance curto. • Cauda-ferrão. Dano 2d4+5, perfuração, mais peçonha concentrada (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 30 reduz para 1 rodada). • Cauda-lâmina. Dano 2d6+10, 18/x3, corte. • Cauda-tentáculo. Dano 1d6+5, esmagamento, mais agarrar aprimorado (teste +33). Pesadelo Combinado O pesadelo recebe duas habilidades de Natureza do Pesadelo."
+    "abilitiesRaw": "Mente Alienígena Quando uma criatura usa um efeito mental ou de encantamento contra o pesadelo polivalente, ela é atingida por um terrível choque de retorno. A criatura sofre 8d6 pontos de dano psíquico e fica atordoada por 1 rodada e abalada (Von CD 30 reduz à metade e evita as condições). Múltiplas Caudas O pesadelo possui quatro caudas diferentes. Quando faz a ação agredir, ele pode atacar uma vez com cada uma de suas caudas e uma vez com sua mordida. • Cauda-espinho. Dano 2d4+10 perfuração, alcance curto. • Cauda-ferrão. Dano 2d4+5, perfuração, mais peçonha concentrada (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 30 reduz para 1 rodada). • Cauda-lâmina. Dano 2d6+10, 18/x3, corte. • Cauda-tentáculo. Dano 1d6+5, esmagamento, mais agarrar aprimorado (teste +33). Pesadelo Combinado O pesadelo recebe duas habilidades de Natureza do Pesadelo.",
+    "cleanLore": "Os polivalentes são os brutamontes das tropas do Reino dos Pesadelos. Grandes como cavalos, ostentam esqueletos de aspecto metálico sob carne translúcida e quatro caudas distintas, cada uma equipada com uma das funções dos zangões. Costumam acompanhar grupos de zangões sob a liderança de um ceifador, ou vigiar estruturas do Reino dos Pesadelos."
   },
   "Entessombra": {
     "abilitiesRaw": "Drenar Vitalidade Uma criatura viva atingida por uma pancada gélida do entessombra deve fazer um teste de Fortitude (CD 38). Se falhar, fica fraca e o entessombra recebe 30 PV temporários cumulativos. Pastor dos Mortos (Completa) O entessombra invoca mãos espectrais que se projetam do chão em um raio de 30m. Quando esta habilidade é usada, e no início de cada turno do ente, todas as criaturas na área em contato com o solo sofrem 4d8 pontos de dano de corte e 4d8 pontos de dano de trevas e ficam enredadas por 1 rodada (Ref CD 38 reduz à metade e evita a condição). As mãos permanecem na área até o fim da cena ou até o entessombra usar esta habilidade novamente. Recarga (movimento). Travessia Sombria (Completa) O entessombra percorre até o dobro do seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atravessadas desta forma sofrem 4d8+10 pontos de dano de frio, mais 4d8+10 pontos de dano de trevas, e ficam abaladas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento). Fraqueza Solar Enquanto estiver exposto à luz solar natural, o entessombra fica debilitado."
@@ -548,7 +554,8 @@
       "inti": 17,
       "intu": 10,
       "nobr": 14
-    }
+    },
+    "cleanLore": "Licantropo nobre que encara sua maldição sob a fachada elegante da corte. Enquanto outros escondem seus surtos sob isolamento, um lobisomem fidalgo combina etiqueta, influência e violência brutal, transformando-se em híbrido de humano e lobo ao cair da noite quando a fúria desperta."
   },
   "Megapeia": {
     "typeLabel": "Monstro",
@@ -784,5 +791,166 @@
       "mist": 20,
       "reli": 21
     }
+  },
+  "Rhayrachay": {
+    "typeLabel": "Espírito",
+    "size": "lg",
+    "inic": 12,
+    "perc": 10,
+    "senses": "faro, visão no escuro",
+    "def": 41,
+    "fort": 20,
+    "refl": 18,
+    "vont": 15,
+    "pv": 535,
+    "pm": 0,
+    "movimentoRaw": "12m (8q)",
+    "resistText": "imunidade a fogo, redução de dano 10/mágico, vulnerabilidade a frio",
+    "cacRaw": "Duas mordidas +34 (6d6+23 mais 6d6 fogo).",
+    "distRaw": "",
+    "abilitiesRaw": "Armadura Espinhosa Se o rhayrachay agarrar ou for agarrado por uma criatura enquanto estiver trajando sua armadura, ele causa dano igual a sua Força (7) na criatura envolvida na manobra. Esse dano é causado quando a manobra é feita e no início de cada turno do rhayrachay, enquanto ela for mantida. Saliva Incendiária Uma criatura atingida pela mordida do rhayrachay fica em chamas. Se a criatura já está em chamas, em vez disso o dado de dano da condição aumenta em um passo. Sopro (Padrão) O rhayrachay cospe fogo em um cone de 6m. Criaturas na área sofrem 12d6+12 pontos de dano de fogo (Ref CD 31 reduz à metade). Recarga (movimento).",
+    "equipamentoRaw": "Cota de malha espinhosa.",
+    "tesouroRaw": "2d4 doses de essência abissal (CD 26 para extrair).",
+    "atributos": {
+      "for": 7,
+      "des": 3,
+      "con": 5,
+      "int": -2,
+      "sab": 1,
+      "car": -2
+    },
+    "replaceSkills": true,
+    "skills": {
+      "atle": 15
+    },
+    "cleanLore": "As criaturas que guardam o portão abissal são uma espécie de cães infernais, enormes e musculosos, de pelagem castanho-avermelhada como ferrugem e presas, garras e língua negras como carvão. Trajam cotas de malha negra cobertas por espinhos e símbolos diabólicos. Resultado do cruzamento de inúmeras gerações de cães do inferno, os rhayrachay possuem profundo instinto de combate, aprimorado por adestramento de guerra rigoroso com táticas de matilha."
+  },
+  "Javali": {
+    "cleanLore": "O javali é um porco selvagem de corpo robusto e peludo, com cabeça grande e presas proeminentes e afiadas. Adapta-se facilmente a praticamente qualquer região de Arton. No Reinado, é uma das caças mais tradicionais da nobreza, mas sua ferocidade faz com que, às vezes, o dia seja da caça e não do caçador."
+  },
+  "Ceifeiro Sombrio": {
+    "typeLabel": "Humanoide",
+    "size": "med",
+    "inic": 7,
+    "perc": 13,
+    "senses": "visão no escuro",
+    "def": 25,
+    "fort": 14,
+    "refl": 7,
+    "vont": 20,
+    "pv": 170,
+    "pm": 44,
+    "movimentoRaw": "9m (6q)",
+    "resistText": "imunidade a efeitos de metabolismo e trevas, redução de dano 5",
+    "cacRaw": "Gadanho profano +20 (4d4+4, x4, mais 4d8 frio).",
+    "distRaw": "",
+    "abilitiesRaw": "Conjuração Inabalável Quando faz um teste de Vontade para manter a concentração em uma magia, o ceifeiro sombrio rola dois dados e usa o melhor resultado. Fúria Diabólica (Livre) Uma vez por cena, o ceifeiro entra em fúria. Ele recebe +3 em testes de ataque, na CD de suas magias e em suas rolagens de dano. Nesse estado não pode fazer ações que exijam calma e concentração, mas pode lançar magias. Gadanho Profano Nas mãos do ceifeiro, seu gadanho conta como um gadanho formidável que causa +4d8 pontos de dano de frio (já contabilizados). Segadura de Sangue (Livre) Uma vez por rodada, quando reduz os PV de um alvo a 0 ou menos com seu gadanho, pode realizar um ataque adicional contra outra criatura em alcance. Visão nas Trevas O ceifeiro enxerga perfeitamente no escuro, incluindo em magias de escuridão. Magias Como um clérigo de Tenebra de 7º nível (CD 26, –1 PM para Escuridão). • Curar Ferimentos (Padrão, 7 PM) • Escudo da Fé (Reação, 6 PM) • Escuridão (Padrão, 4 PM) • Toque Vampírico (Padrão, 7 PM)",
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 2,
+      "int": 2,
+      "sab": 6,
+      "car": 3
+    },
+    "replaceSkills": true,
+    "skills": {
+      "conh": 9,
+      "enga": 12,
+      "inti": 12,
+      "mist": 9,
+      "reli": 12
+    }
+  },
+  "Elfo-do-Gelo Acólito da Geada": {
+    "typeLabel": "Humanoide",
+    "size": "med",
+    "inic": 7,
+    "perc": 12,
+    "senses": "visão na penumbra",
+    "def": 22,
+    "fort": 11,
+    "refl": 5,
+    "vont": 17,
+    "pv": 120,
+    "pm": 38,
+    "movimentoRaw": "12m (8q), sem redução por terreno difícil natural",
+    "resistText": "evasão, redução de frio 15",
+    "cacRaw": "Machado de batalha x2 +15 (1d12+5, x3, mais 2d6+2 frio).",
+    "abilitiesRaw": "Bênção do Frio Se o elfo-do-gelo acólito da geada terminar seu turno adjacente a um ou mais inimigos, eles ficam enredados por cristais de gelo por 1 rodada. Se já estavam enredados dessa forma, ficam imóveis por 1 rodada (Fort CD 22 evita a condição imóvel). Prece de Combate (+2 PM) Quando lança uma magia com tempo de conjuração de uma ação padrão em si mesmo, o elfo-do-gelo pode lançá-la como uma ação de movimento. Magias Como um clérigo de Beluhga de 5º nível (CD 22). • Arma Espiritual (Padrão, 5 PM sustentada) • Curar Ferimentos (Padrão, 5 PM) • Escudo da Fé (Reação, 1 PM) • Físico Divino (Padrão, 3 PM) • Sopro das Uivantes (Padrão, 5 PM)",
+    "equipamentoRaw": "Escudo leve, essência de mana x2, machado de batalha, símbolo sagrado de Beluhga.",
+    "tesouroRaw": "Metade.",
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": 6,
+      "car": 2
+    },
+    "replaceSkills": true,
+    "skills": {
+      "cura": 10,
+      "mist": 4,
+      "reli": 10,
+      "sobr": 12
+    }
+  },
+  "Protetor das Matas": {
+    "typeLabel": "Espírito",
+    "size": "med",
+    "inic": 19,
+    "perc": 13,
+    "senses": "visão na penumbra",
+    "def": 50,
+    "fort": 17,
+    "refl": 28,
+    "vont": 22,
+    "pv": 750,
+    "pm": 0,
+    "movimentoRaw": "12m (8q), sem redução por terreno difícil natural",
+    "resistText": "evasão, imunidade a confusão, redução de dano 10/mágico",
+    "cacRaw": "Espada longa x2 +44 (6d8+16, 19, mais 6d6 psíquico) e marrada +42 (6d6+16 mais 6d6 psíquico).",
+    "abilitiesRaw": "Aura de Vinhas O protetor das matas emana uma aura que anima a vegetação em um raio de 9m. Nessa área, terreno natural se torna difícil. Instrumentista Mágico (Padrão) O protetor lança uma magia entre Amedrontar, Enfeitiçar, Hipnotismo e Sono sem gastar PM (CD 40, limite de PM 15). Ele pode lançar cada uma dessas magias uma vez por cena. Lança Natural (Padrão) O protetor cria uma lança de vinhas e a arremessa contra uma criatura em alcance curto. O alvo sofre 8d12+16 pontos de dano de perfuração e fica enredado (Ref CD 40 reduz à metade e evita a condição). Montaria Feérica O protetor cavalga um alce, um parceiro montaria (Grande) que não reduz sua Furtividade. Enquanto está montado, recebe +1d6 em rolagens de dano corpo a corpo e, em investida, +2 no teste de ataque e pode usar derrubar ou empurrar (livre, teste +49). Passo da Floresta (Movimento) O protetor (e sua montaria) se teleporta para um espaço desocupado em alcance médio em terrenos naturais. Recarga (movimento). Vozes da Pondsmânia (Reação) Na primeira vez em cada cena em que é reduzido a 375 PV ou menos, todos os inimigos em alcance médio perdem 2d8 PM e ficam confusos (Von CD 40 reduz à metade e evita). Magias Como um druida de Allihanna de 16º nível (CD 42). • Coluna de Chamas (Padrão, 16 PM) • Comunhão com a Natureza (Completa, 6 PM) • Concentração de Combate (Padrão, 8 PM) • Curar Ferimentos (Padrão, 16 PM) • Pele de Pedra (Padrão, 10 PM) • Primor Atlético (Padrão, 4 PM)",
+    "equipamentoRaw": "Couraça delicada sob medida, escudo leve ajustado, espada longa formidável, instrumento musical (flauta) aprimorado.",
+    "tesouroRaw": "Metade.",
+    "atributos": {
+      "for": 2,
+      "des": 6,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": 6
+    },
+    "replaceSkills": true,
+    "skills": {
+      "ades": 19,
+      "atle": 19,
+      "atua": 22,
+      "cava": 21,
+      "enga": 19,
+      "furt": 16,
+      "sobr": 13
+    },
+    "cleanLore": "Representação da conexão profunda do mundo feérico com as forças naturais e a magia de Arton, os protetores das matas são cavaleiros feéricos dedicados a guardar santuários e encruzilhadas importantes. Campeões tanto da nobre Corte da Rainha Thantalla-Dhaedelin quanto da sombria Sylarwy-Ciuthnach, podem enfrentar até mesmo aventureiros bondosos que ameacem seus domínios."
+  },
+  "Aspecto de Megalokk": {
+    "abilitiesRaw": "Mente Quádrupla Quando faz um teste de Percepção ou Vontade, o aspecto de Megalokk joga quatro dados e usa o melhor resultado. Cabeças Monstruosas As cabeças do aspecto manifestam habilidades de monstros de Arton. • Bulette. Ao acertar mordida, pode usar a manobra agarrar (livre, teste +20). • Cocatriz. A vítima sofre penalidade de –1 na Defesa (Fort CD 20 evita). • Dragão. Troca uma mordida por sopro de 4d6 de energia em cone 6m (Ref CD 20 metade). • Hidra. O aspecto ganha cura acelerada 20/ácido ou fogo. • Mycotann. Troca uma mordida por nuvem de esporos em alcance curto (Fort CD 20 evita enjoo). • Razza’kham. Sempre que rola resultado máximo em dado de dano, rola um dado extra do mesmo tipo. • Sapo Atroz. Perde 1d12 PV e fica paralisada por 1 rodada (Fort CD 20 evita paralisia e reduz para 1d6). • Verme do Gelo. Imunidade a frio e +1d6 de dano de frio com esta cabeça. • Warg. Ao acertar mordida, pode usar derrubar como ação livre (teste +20)."
+  },
+  "Couatl da Luz": {
+    "abilitiesRaw": "Telepatia O couatl pode se comunicar telepaticamente com qualquer criatura inteligente em alcance longo. Magias Como um clérigo de Azgher de 12º nível (CD 35). • Coluna de Chamas (Padrão, 12 PM) • Compreensão (Padrão, 4 PM) • Concentração de Combate (Padrão, 8 PM) • Controlar Fogo (Padrão, 3 PM) • Curar Ferimentos (Padrão, 12 PM) • Dispersar as Trevas (Padrão, 6 PM) • Escudo da Fé (Reação, 5 PM) • Libertação (Padrão, 10 PM) • Luz (Padrão, 1 PM) • Purificação (Padrão, 3 PM) • Resistência a Energia (Padrão, 3 PM)",
+    "cleanLore": "Imensa serpente emplumada cujas asas facilmente fariam sombra a um bazar. Dizem as lendas que, quando Tenebra e Azgher duelaram pelo domínio de Arton, os couatl foram os generais de seus exércitos. Quase todos permanecem adormecidos em seus covis, mas alguns despertam para atuar como guardiões de grandes templos ou intervir em conflitos entre devotos da luz e das trevas."
+  },
+  "Aspecto de Hyninn": {
+    "cleanLore": "Dos vários aspectos que Hyninn pode manifestar, um de seus preferidos assume a forma de armadilhas animadas disfarçadas como objetos cotidianos: um armário em um depósito, um cofre em um castelo ou uma arca no porão de um navio. Quando abertos por curiosos ou exploradores, revelam uma sequência surpreendente de lâminas, laços e frascos de veneno."
+  },
+  "Mercador Desonesto": {
+    "cleanLore": "Um golpista mais interessado em obter alguns tibares de forma ilícita do que em se envolver em combates mortais. Atua em tavernas movimentadas vendendo falsificações convincentes e, quando desmascarado, tenta se safar pela lábia ou por uma fuga ousada antes de recorrer à violência apenas como último recurso."
+  },
+  "Zangão do Pesadelo": {
+    "cleanLore": "Construto de aspecto metálico e carne translúcida que compõe a infantaria dos Soldados do Pesadelo. Cada zangão carrega uma cauda especializada conforme sua função no bando: espinho, ferrão, lâmina ou tentáculo. Atuam em incursões raras vindas do Reino dos Pesadelos sob comando de criaturas superiores."
+  },
+  "Mestre do Pesadelo": {
+    "cleanLore": "Os quatro Mestres do Pesadelo foram as primeiras criaturas a surgir no Reino dos Pesadelos: Arquean (Desastre), Zulfahar (Fracasso), Daennya (Perseguição) e Tolzir (Morte). Cada um é um ser humanoide enorme de esqueleto metálico coberto por carne translúcida de energia onírica, com dois braços longos, quatro caudas especializadas e grande astúcia."
   }
 }

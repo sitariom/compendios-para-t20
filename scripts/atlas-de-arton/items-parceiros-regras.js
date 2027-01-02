@@ -22,7 +22,15 @@ function buildParceirosERegras() {
       img: a.img,
       tags: ['Parceiro', 'Ubani', 'Alikunhá'],
       folderPath: ['Parceiros Regionais', 'Alikunhá (Ubani)'],
-      description: `<p>Espírito elemental de <strong>${a.el}</strong> que acompanha os ubaneri. Conta como um <strong>parceiro iniciante</strong> de um tipo à sua escolha entre <strong>${a.tipos}</strong>. Concedido por <em>Andarilho Ubaneri</em> ou <em>Emissário Ubaneri</em>, não conta em seu limite de parceiros.</p>`
+      description: `<p>Espírito elemental de <strong>${a.el}</strong> que acompanha os ubaneri. Conta como um <strong>parceiro iniciante</strong> de um tipo à sua escolha entre <strong>${a.tipos}</strong>. Concedido por <em>Andarilho Ubaneri</em> ou <em>Emissário Ubaneri</em>, não conta em seu limite de parceiros.</p>`,
+      effects: [
+        {
+          name: `Alikunhá (${a.el}) — Iniciante (${a.tipos})`,
+          disabled: true,
+          transfer: true,
+          changes: []
+        }
+      ]
     })
   );
 
@@ -49,7 +57,15 @@ function buildParceirosERegras() {
       img: ICONS.concedido,
       tags: ['Parceiro', 'Tamu-ra'],
       folderPath: ['Parceiros Regionais'],
-      description: '<p>Espírito divino incorpóreo e invisível de Tamu-ra (não conta em seu limite de parceiros). Permite ver criaturas incorpóreas invisíveis e tratar ataques/habilidades como mágicos. 1×/rodada, gaste <strong>1 PM</strong> para manipular um objeto solto em alcance curto (ação de movimento). Se destruído, retorna na próxima cena.</p>'
+      description: '<p>Espírito divino incorpóreo e invisível de Tamu-ra (não conta em seu limite de parceiros). Permite ver criaturas incorpóreas invisíveis e tratar ataques/habilidades como mágicos. 1×/rodada, gaste <strong>1 PM</strong> para manipular um objeto solto em alcance curto (ação de movimento). Se destruído, retorna na próxima cena.</p>',
+      effects: [
+        {
+          name: 'Kami Incorpóreo — Ver Incorpóreos & Ataques Mágicos',
+          disabled: true,
+          transfer: true,
+          changes: []
+        }
+      ]
     }),
     makePowerEntry({
       name: 'Parceiro: Animal Convocado (Dama Altiva)',
@@ -58,7 +74,15 @@ function buildParceirosERegras() {
       img: ICONS.natureza,
       tags: ['Parceiro', 'Moreania'],
       folderPath: ['Parceiros Regionais'],
-      description: '<p>Animal Minúsculo convocado em Moreania (1 minuto e <strong>1 PM</strong>), como um falcão ou gato. Fornece <strong>+2 em testes de uma perícia específica</strong> adequada às suas capacidades até o fim da cena. Máximo simultâneo igual à sua Sabedoria (mínimo 1).</p>'
+      description: '<p>Animal Minúsculo convocado em Moreania (1 minuto e <strong>1 PM</strong>), como um falcão ou gato. Fornece <strong>+2 em testes de uma perícia específica</strong> adequada às suas capacidades até o fim da cena. Máximo simultâneo igual à sua Sabedoria (mínimo 1).</p>',
+      effects: [
+        {
+          name: 'Animal Convocado (+2 perícia escolhida)',
+          disabled: true,
+          transfer: true,
+          changes: []
+        }
+      ]
     }),
     makePowerEntry({
       name: 'Parceiro: Povo Comum (Rebelde Agitador)',
@@ -67,7 +91,15 @@ function buildParceirosERegras() {
       img: ICONS.origem,
       tags: ['Parceiro', 'Sckharshantallas'],
       folderPath: ['Parceiros Regionais'],
-      description: '<p>Uma vez por aventura (gastando 1 dia), teste Diplomacia (CD 10) para convencer pessoas comuns (+1 a cada 10 pontos acima da CD). Cada uma atua como parceiro iniciante à escolha por uma cena sem contar no limite.</p>'
+      description: '<p>Uma vez por aventura (gastando 1 dia), teste Diplomacia (CD 10) para convencer pessoas comuns (+1 a cada 10 pontos acima da CD). Cada uma atua como parceiro iniciante à escolha por uma cena sem contar no limite.</p>',
+      effects: [
+        {
+          name: 'Povo Comum — Aliados Iniciantes por Cena',
+          disabled: true,
+          transfer: true,
+          changes: []
+        }
+      ]
     })
   ];
 
@@ -98,6 +130,23 @@ function buildParceirosERegras() {
       tags: ['Regra', 'Supremacia Purista'],
       folderPath: ['Regras Regionais'],
       description: '<p>Puristas não são uma opção jogável de personagem, pois representam vilões absolutos e uma cultura de ódio. A única maneira de interpretar um nativo da Supremacia Purista é escolhendo a origem regional <strong>Desertor da Supremacia</strong>.</p>'
+    }),
+    makePowerEntry({
+      name: 'Presente de Wynlla',
+      subtipo: 'magia',
+      page: 113,
+      img: ICONS.magia,
+      tags: ['Poder de Magia', 'Wynlla', 'Atlas de Arton'],
+      folderPath: ['Poderes Regionais', 'Wynlla'],
+      description: '<p>Escolha uma magia arcana de 1º círculo que você saiba lançar. Quando lança esta magia, o custo total de seus aprimoramentos é reduzido em –1 PM. Quando está em Wynlla, em vez disso o custo em PM total dos aprimoramentos de suas magias arcanas é reduzido em um valor igual ao seu atributo-chave para magias arcanas. Estes efeitos são cumulativos com reduções no custo básico da magia. <strong>Pré-requisito:</strong> lançar magia arcana.</p>',
+      effects: [
+        {
+          name: 'Presente de Wynlla (–1 PM em aprimoramentos)',
+          disabled: true,
+          transfer: true,
+          changes: []
+        }
+      ]
     })
   ];
 
