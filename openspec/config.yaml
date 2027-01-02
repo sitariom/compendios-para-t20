@@ -505,6 +505,16 @@ context: |
       vazamentos de rodapé/próxima criatura em `description.value` de poderes
       embutidos `!actors.items!` (limpos os 8 poderes afetados em
       `PUB-BESTIARIO-DE-ARTON`).
+  54. Gate D31 v3 — Zero Bullets, PM, Dados, CD & Fragmentos de Regra em
+      Biografias (`v3.9.3`):
+      (a) **Gate D31 v3** (`d29-universal-schema-rules.js`) e `BIO_STAT_LEAK_RX`
+      (`parse-bestiario-utils.js`) bloqueiam bullets `•`, custos `X PM`, dados
+      `XdY`, `pontos de dano` (plural), `CD N`, `(Padrão|Movimento|Livre|Completa|Reação[,)\s])`,
+      regras de desconto/itens e fragmentos de regra em biografias narrativas;
+      (b) Corrigidas `14` biografias irregulares (`Mestre da Feitiçaria Rubra`,
+      `Falso Vidente`, `Vulto Rastejante`, `Catóblepa`, etc.) + `3` caudas de
+      fronteira (`Anão Brigão`, `Ceifeiro Sombrio`, `Limpa-Túneis`) em
+      `PUB-BESTIARIO-DE-ARTON`, zerando `0/186` ocorrências.
 
 rules:
   proposal:

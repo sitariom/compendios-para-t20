@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.9.3 - 2027-01-02
+
+- **Auditoria brutal de todas as `794` biografias de NPCs nas `7` publicações `PUB-*`, correção das `17` biografias irregulares/caudas finais de `PUB-BESTIARIO-DE-ARTON`, **Gate D31 v3** (regras/PM/dados/CD/ações/descontos/cabeçalhos duplicados), sincronismo do parser `BIO_STAT_LEAK_RX` e **Regra 54** (OpenSpec/SDD)**:
+  - **`PUB-BESTIARIO-DE-ARTON` — `14` biografias com vazamento de regras/statblock corrigidas verbatim do PDF (`verified-fixes.json`: `128` chaves):** `Mestre da Feitiçaria Rubra`, `Falso Vidente`, `Vulto Rastejante`, `Salamandra Guerreira`, `Guardião de Palha`, `Devolvido Predador`, `Empalhado Serviçal`, `Catóblepa`, `Vampiro Caçador da Neve`, `Lobisomem Bárbaro`, `Elfo-do-Gelo Campeão da Neve`, `Inumano General`, `Pileus Colosso (estágio um)` e `Mantícora Zumbi`.
+  - **`PUB-BESTIARIO-DE-ARTON` — `3` caudas finais de fronteira/legenda-sombra corrigidas:** `Anão Brigão`, `Ceifeiro Sombrio` e `Limpa-Túneis` (`BESTIARIO BIO BOUNDARY/RULE HITS: 0`).
+  - **Gate D31 v3 (`scripts/lib/d29-universal-schema-rules.js`):** endurecido para bloquear marcadores `•`, `\b\d+\s*PM\b`, `\b\d+d\d+(?:\s*[+\-]\s*\d+)?\b`, `pontos de dano` (plural — evitando falso positivo em *Enxame de Estirges* `"Cada ponto de dano..."`), `\bCD\s+\d+\b`, `\((?:Livre|Reação|Padrão|Completa|Movimento)[,)\s]`, `vendidos com`, `\d+% de desconto`, `Pontos de Vida.\s*\d`, cabeçalhos duplicados (`Falsa vidente Falsa vidente`, `Grifo celestial Grifo celestial`) e fragmentos de regra (`Mestre: seu deslocamento`, `Se falhar, pelas próximas`, `Se houver uma parede ou outro`, `Se acumular uma penalidade`).
+  - **Parser sincronizado (`scripts/bestiario-de-arton/parse-bestiario-utils.js`):** `BIO_STAT_LEAK_RX` alinhado exatamente com o Gate D31 v3.
+  - **OpenSpec, SDD & Regressões (`Regra 54`):** nova change `openspec/changes/2027-01-02-v3-9-3-gate-d31-v3-bio-rule-leaks/`, specs atualizados (`actors-specification`, `audit-validation-remediation-loop`) e testes de regressão em `scripts/test-v3-gates.js` (`Mestre Rubro Teste` + `Falso Vidente Teste`).
+  - **Verificação:** `validate-spec-conformance.js` (**`133.741` checagens | `0` erros** · `Gate D5`: **`8.201`** `@UUID` · `Gate D12`: **`74`** packs `PUB-*`), `npm run test:v3` (**`57/57`**), `openspec validate --specs` (**`15/15`**), `BESTIARIO BIO BOUNDARY/RULE HITS: 0`, `codegraph sync` (**`4`** arquivos / **`51`** nós), `qmd update` (**`10/10`** coleções).
+
 ## v3.9.2 - 2027-01-02
 
 - **Correção dos 3 bugs reais mapeados na varredura 100% ao vivo + local (`v3.9.1`), **Gate D25 v2** (`!actors.items.effects!`), **Gate D31 v2** (`sentidos.custom` + poderes embutidos `!actors.items!`), endurecimento do parser contra rodapés PDF e **Regra 53** (OpenSpec/SDD)**:
