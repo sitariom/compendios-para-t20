@@ -1331,10 +1331,30 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 187 atores/per
   assert.ok(equip.some((e) => e.name === 'Amuleto de Neruíte'));
 
   assert.equal((await readDocs('pub-best-art-consumiveis')).filter(([k]) => k.startsWith('!items!')).length, 7);
-  assert.equal((await readDocs('pub-best-art-tesouros')).filter(([k]) => k.startsWith('!items!')).length, 23);
-  assert.equal((await readDocs('pub-best-art-tabelas')).filter(([k]) => k.startsWith('!tables!')).length, 10);
+  assert.equal((await readDocs('pub-best-art-tesouros')).filter(([k]) => k.startsWith('!items!')).length, 24);
+  assert.equal((await readDocs('pub-best-art-tabelas')).filter(([k]) => k.startsWith('!tables!')).length, 12);
   assert.equal((await readDocs('pub-best-art-diarios')).filter(([k]) => k.startsWith('!journal!')).length, 7);
   assert.equal((await readDocs('pub-best-art-macros')).filter(([k]) => k.startsWith('!macros!')).length, 7);
+
+  // Regressões v3.9.1: race grants UUID reais, Roca + Ninho de Roca, Príncipe Centauro completo
+  const validPowerIds = new Set(poderes.map((p) => p._id));
+  for (const r of races) {
+    for (const g of r.system?.grants || []) {
+      for (const ch of g?.choices || []) {
+        const pid = String(ch.uuid || '').split('.').pop();
+        assert.ok(validPowerIds.has(pid), `Race "${r.name}" grant UUID quebrado: ${ch.uuid}`);
+      }
+    }
+  }
+  const roca = npcs.find((a) => a.name === 'Roca');
+  assert.ok(roca && !/catalogad[ao] no Besti/i.test(roca.system.detalhes.biography.value), 'Roca deve ter lore real do PDF');
+  const pc = npcs.find((a) => a.name === 'Príncipe Centauro');
+  assert.ok(pc && pc.system.atributos.int.value === 0 && pc.system.atributos.car.value === 1, 'Príncipe Centauro Int=0, Car=1');
+  assert.equal(pc.system.pericias.sobr.value, 22);
+  assert.ok(!/Pistoleiro mec/i.test(pc.system.detalhes.biography.value), 'Príncipe Centauro sem vazamento de Pistoleiro mecânico');
+  const pcItems = actorDocs.filter(([k]) => k.startsWith(`!actors.items!${pc._id}.`)).map(([, d]) => d);
+  assert.ok(pcItems.some((i) => i.type === 'magia' && i.name === 'Coluna de Chamas'), 'Príncipe Centauro deve possuir magias');
+  assert.ok(pcItems.some((i) => i.name === 'Medo de Altura'), 'Príncipe Centauro deve possuir Medo de Altura');
 });
 
 test('Gate D26 bloqueia conjunções em nomes de arma, palavras duplicadas, ícones quebrados e multiforma sem arma', () => {
@@ -1464,7 +1484,7 @@ test('stripRedundantSpeedText preserva vírgula decimal e inferDamageAndHealRoll
   assert.equal(heal[0].parts[0][0], '2d8+2');
   assert.equal(heal[0].parts[0][1], 'curapv');
 
-  const pmRec = inferDamageAndHealRolls({ type: 'consumivel', name: 'Essência de mana', system: { description: { value: '<p>Você recupera 1d4 PM.</p>' } } });
+  const pmRec = inferDamageAndHealRolls({ type: 'consumivel', name: 'Essência de mana', system: { description: { value: '<p>Você recupera 1d4 pontos de mana.</p>' } } });
   assert.equal(pmRec.length, 1);
   assert.equal(pmRec[0].parts[0][1], 'curapm');
 
@@ -1525,4 +1545,124 @@ test('Gate D30 valida integridade integral de magias e efeitos onuse (aprimorame
   assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('aninhado')));
   assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('[consumivel]')));
   assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('source ausente')));
+});
+
+test('Gate D31 bloqueia biografia boilerplate e vazamento de habilidades/parceiros', () => {
+  const { checkUniversalPackRules } = require('./lib/d29-universal-schema-rules');
+  const bad = [
+    {
+      key: '!actors!b1',
+      doc: {
+        _id: 'b1', type: 'npc', name: 'Roca Teste',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: 'T', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Roca é uma ameaça do tipo Animal catalogada no Bestiário de Arton (ND 11).</p>' } } }
+      }
+    },
+    {
+      key: '!actors!b2',
+      doc: {
+        _id: 'b2', type: 'npc', name: 'Centauro Teste',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: 'T', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Agarrar Aprimorado (Livre) Cauda teste.</p>' } } }
+      }
+    }
+  ];
+  const errs = checkUniversalPackRules(bad, { strict: true });
+  assert.ok(errs.some((e) => e.message.includes('Gate D31') && e.message.includes('boilerplate')));
+  assert.ok(errs.some((e) => e.message.includes('Gate D31') && e.message.includes('vazamento')));
+});
+
+test('Gate D31 bloqueia tesouro truncado, validateSpec bloqueia race grant UUID quebrado e audit:pdf v5 detecta Tesouro Especial', async () => {
+  const { checkUniversalPackRules } = require('./lib/d29-universal-schema-rules');
+  const { scanPdfPages } = require('./audit-pdf-completeness');
+  const { withReadOnlyPack } = require('./pack-discovery');
+  const path = require('path');
+
+  // 1. Tesouro truncado em ponto de milhar ou parêntese aberto
+  const truncErrs = checkUniversalPackRules([
+    {
+      key: '!actors!t1',
+      doc: {
+        _id: 't1', type: 'npc', name: 'Truncado Milhar',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: 'T', tesouro: 'Lascas (CD 31, vale T$ 4.', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Lore limpa.</p>' } } }
+      }
+    }
+  ], { strict: true });
+  assert.ok(truncErrs.some((e) => e.message.includes('Gate D31') && e.message.includes('tesouro truncado')));
+
+  // 2. Write-time Gate D10 v2 em validateSpec
+  const raceId = detId('T:d10v2:race');
+  const podId = detId('T:d10v2:poder-real');
+  const badUuid = `Compendium.compendios-para-t20.test-poderes.Item.${detId('T:d10v2:errado')}`;
+  const raceErrs = validateSpec({
+    id: 'TEST-D10V2',
+    packPrefix: 'test',
+    basePath: 'packs/test',
+    items: [
+      {
+        item: {
+          _id: podId, name: 'Poder Real', type: 'poder',
+          img: 'systems/tormenta20/icons/poderes/gerais/combate.webp',
+          effects: [],
+          system: { tipo: 'racial', subtipo: 'elfo', ativacao: { execucao: 'passive', custo: 0 }, description: { value: '<p>Ok.</p>' } }
+        },
+        effects: []
+      },
+      {
+        item: {
+          _id: raceId, name: 'Raça Teste', type: 'race',
+          img: 'systems/tormenta20/icons/racas/elfo.webp',
+          effects: [],
+          system: {
+            atributosDinamicos: { value: {}, description: '' },
+            grants: [{ title: 'Habilidades', desc: '', type: 'items', choices: [{ uuid: badUuid }] }]
+          }
+        },
+        effects: []
+      }
+    ]
+  });
+  assert.ok(raceErrs.some((e) => e.includes('Gate D10 v2') && e.includes('grant UUID inexistente')));
+
+  // 3. audit:pdf v5 detecta Tesouro Especial (veja ...)
+  const pdfRep = scanPdfPages([{ pagina: 153, texto: 'Roca ND 11\nTesouro Especial (veja Ninho de Rocas).\n' }]);
+  assert.equal(pdfRep.specialTreasures.length, 1);
+  assert.match(pdfRep.specialTreasures[0].text, /Ninho de Rocas/i);
+
+  // 4. Regressão real em PUB-BESTIARIO-DE-ARTON (navios fantasmas pp. 125/127 + 4 tesouros)
+  const amDir = path.resolve(__dirname, '..', 'packs/publicacoes/bestiario-de-arton/pub-best-art-ameacas');
+  const byName = new Map();
+  await withReadOnlyPack(amDir, async (db) => {
+    for await (const [k, raw] of db.iterator()) {
+      if (!k.startsWith('!actors!')) continue;
+      const d = JSON.parse(raw);
+      byName.set(d.name, d);
+    }
+  });
+  const vel = byName.get('Veleiro de Piratas Condenados');
+  assert.equal(vel.system.atributos.des.value, 2);
+  assert.equal(vel.system.atributos.con.value, 3);
+  assert.equal(vel.system.atributos.int.value, 3);
+  assert.equal(vel.system.atributos.car.value, 6);
+  assert.equal(vel.system.attributes.defesa.base, 46);
+  assert.equal(vel.system.pericias.inti.value, 21);
+  assert.equal(vel.system.pericias.pilo.value, 25);
+
+  const prof = byName.get('O Profano');
+  assert.equal(prof.system.atributos.des.value, 1);
+  assert.equal(prof.system.atributos.con.value, 4);
+  assert.equal(prof.system.atributos.sab.value, 3);
+  assert.equal(prof.system.atributos.car.value, 8);
+  assert.equal(prof.system.attributes.defesa.base, 62);
+  assert.equal(prof.system.pericias.inic.value, 17);
+  assert.equal(prof.system.pericias.perc.value, 21);
+  assert.equal(prof.system.pericias.inti.value, 26);
+  assert.equal(prof.system.pericias.pilo.value, 30);
+
+  for (const [nm, expected] of [
+    ['Pistoleiro Mecânico', 'T$ 1.000'],
+    ['Campeão de Mitral', 'T$ 4.000'],
+    ['Lagarto-de-Megalon', 'T$ 2.560'],
+    ['Mecanófago', 'T$ 3.000']
+  ]) {
+    assert.ok(String(byName.get(nm)?.system?.detalhes?.tesouro || '').includes(expected), `${nm} deve conter ${expected}`);
+  }
 });

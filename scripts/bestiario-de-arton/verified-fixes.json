@@ -59,7 +59,8 @@
       "int": -5,
       "sab": -1,
       "car": 0
-    }
+    },
+    "cleanLore": "Aberração necromântica formada pela animação de uma quimera morta, combinando partes putrefatas de múltiplas feras em um único corpo descomunal. Erguida por necromantes ambiciosos como arma de guerra, mantém ferocidade instintiva mesmo após a morte e fornece órgãos raros procurados por alquimistas."
   },
   "Legionário Retornado": {
     "typeLabel": "Morto-vivo",
@@ -87,7 +88,8 @@
       "int": 1,
       "sab": -1,
       "car": 0
-    }
+    },
+    "cleanLore": "A história da Legio Precita começa em 1414, nos dias anteriores à queda do Império de Tauron, quando a Legio XIII Predestinada marchou até Tiberus e sucumbiu à maldição que a ergueu como uma legião de mortos-vivos. Os legionários retornados marcham e lutam com a mesma disciplina férrea que possuíam em vida, incapazes de encontrar descanso."
   },
   "Decúria Retornada": {
     "typeLabel": "Morto-vivo",
@@ -115,7 +117,8 @@
       "int": 1,
       "sab": -1,
       "car": 0
-    }
+    },
+    "cleanLore": "Mesmo após caírem em desgraça e retornarem como mortos-vivos, os soldados da Legio XIII mantêm armas, armaduras e formações em excelentes condições. Uma decúria retornada atua como uma unidade tática coesa e implacável, erguendo acampamentos organizados com tendas e torres de vigia ainda que já não precisem dormir ou comer."
   },
   "Centurião Retornado": {
     "typeLabel": "Morto-vivo",
@@ -149,7 +152,8 @@
       "guer": 15,
       "inti": 13,
       "sobr": 12
-    }
+    },
+    "cleanLore": "Oficial amaldiçoado da Legio Precita que continua comandando suas tropas mortas-vivas com rigor militar impecável. Mesmo sem uma base fixa, coordena armas de cerco e manobras de flanqueio com ferro obtido de inimigos derrotados, pois os condenados da XIII sempre voltam na noite seguinte à derrota."
   },
   "Elfo-do-Gelo Campeão da Neve": {
     "typeLabel": "Humanoide",
@@ -207,7 +211,8 @@
     "skills": {
       "furt": 16,
       "inti": 17
-    }
+    },
+    "cleanLore": "O espírito tem a forma de uma mulher de delicados traços feéricos, longos cabelos negros e olhos avermelhados sombreados, emitindo um lamento soluçante de melancolia sobrenatural. Drachnirs são fantasmas feéricos nascidos quando uma fada sofre uma morte trágica, vagando pelos ermos à noite atraídas pela iminência de novas tragédias."
   },
   "Barcaça de Mercadores Rancorosos": {
     "typeLabel": "Morto-vivo",
@@ -249,19 +254,23 @@
     "pm": 0,
     "movimentoRaw": "natação 15m (10q)",
     "resistText": "imunidade a efeitos mentais e de movimento, incorpóreo",
-    "distRaw": "Canhões espectrais +41 (4d12+20 trevas, x3).",
+    "distRaw": "Canhão +41 (4d12+15 trevas mais 4d12+15 frio, 19/x3, alcance longo).",
     "atributos": {
       "for": 0,
-      "des": 3,
-      "con": 2,
-      "int": 2,
+      "des": 2,
+      "con": 3,
+      "int": 3,
       "sab": 4,
-      "car": 5
+      "car": 6
     },
     "skills": {
-      "inti": 20,
-      "pilo": 26
-    }
+      "inti": 21,
+      "pilo": 25
+    },
+    "cleanLore": "Embarcação fantasmagórica que corta mares sombrios sob velas rasgadas e névoa gélida. Tripulada por marujos mortos-vivos aprisionados a uma antiga maldição, persegue navios mercantes para arrastá-los às profundezas.",
+    "cd": 42,
+    "replaceSkills": true,
+    "tesouroRaw": "Dobro."
   },
   "Príncipe Centauro": {
     "typeLabel": "Humanoide",
@@ -277,15 +286,27 @@
     "movimentoRaw": "15m (10q), sem redução por terreno difícil natural",
     "resistText": "imunidade a medo e veneno, redução de dano 10",
     "cacRaw": "Gadanho x2 +46 (4d12+30, 19/x5, mais 4d8 luz) e cascos +46 (2d12+30, 18, mais 4d8 luz).",
+    "distRaw": "",
     "atributos": {
       "for": 6,
       "des": 2,
       "con": 5,
-      "int": 2,
+      "int": 0,
       "sab": 6,
-      "car": 4
+      "car": 1
     },
-    "abilitiesRaw": "Coice Oportuno (Reação) Uma vez por rodada, quando uma criatura erra um ataque corpo a corpo contra o príncipe centauro por 5 ou mais, ele faz um ataque de cascos contra essa criatura. Conjuração Rocinante (Reação, 1 PM) Uma vez por rodada, quando lança uma magia, o príncipe faz um ataque de cascos. Liberdade da Pradaria (Reação, 1 PM) Quando lança uma magia ao ar livre, o príncipe aumenta o alcance dela em um passo (de toque para curto, de curto para médio ou de médio para longo). Segar (Completa) O príncipe faz um único ataque de gadanho e o compara com a Defesa de cada inimigo adjacente a ele. Cada criatura atingida sofre o dano do ataque e fica caída e sangrando. Recarga (movimento). Voz da Natureza O príncipe pode falar com animais (como o efeito da magia Voz Divina)."
+    "replaceSkills": true,
+    "skills": {
+      "ades": 20,
+      "atle": 20,
+      "inti": 15,
+      "reli": 20,
+      "sobr": 22
+    },
+    "equipamentoRaw": "Gadanho maciço ameaçador dilacerante formidável aumentado, símbolo sagrado de Allihanna.",
+    "tesouroRaw": "Nenhum.",
+    "cleanLore": "Ainda que tenha a aparência de um centauro normal, nada poderia estar mais distante da verdade. Seu corpo musculoso irradia luz brilhante, divina, como o sol entre as copas das árvores. Empunha uma foice imensa, tão grande que poderia decapitar o maior dos dragões. Uma profecia diz que um centauro já nascido adulto, portador de uma foice mágica miraculosa, governaria todas as tribos do mundo. Quinze anos atrás, um poderoso e selvagem centauro chamado Trebane, que também seria aliado de Orion Drake, um dos maiores cavaleiros de Arton, recusou esse posto, preferindo seguir ao lado do amigo humano. Até hoje, nenhum outro príncipe teria se revelado. Clérigos de Allihanna suspeitam que, caso ele exista, encontra-se percorrendo o mundo em segredo, atuando para enfrentar os mais poderosos inimigos dos centauros, ou mesmo planejando o fim da civilização como conhecemos. Existe a crença de que, quando um grande perigo ameaça uma aldeia (sejam vilões ou aventureiros poderosos, mas arrogantes), um xamã será capaz de celebrar um ritual e invocar o príncipe para destruir os intrusos.",
+    "abilitiesRaw": "Coice Oportuno (Reação) Uma vez por rodada, quando uma criatura erra um ataque corpo a corpo contra o príncipe centauro por 5 ou mais, ele faz um ataque de cascos contra essa criatura. Conjuração Rocinante (Reação, 1 PM) Uma vez por rodada, quando lança uma magia, o príncipe faz um ataque de cascos. Liberdade da Pradaria (Reação, 1 PM) Quando lança uma magia ao ar livre, o príncipe aumenta o alcance dela em um passo (de toque para curto, de curto para médio ou de médio para longo). Medo de Altura Se estiver adjacente a uma queda de 3m ou mais de altura, o príncipe fica abalado. Segar (Completa) O príncipe faz um único ataque de gadanho e o compara com a Defesa de cada inimigo adjacente a ele. Cada criatura atingida sofre o dano do ataque e fica caída e sangrando. Recarga (movimento). Voz da Natureza O príncipe pode falar com animais (como o efeito da magia Voz Divina). Magias Como um druida de Allihanna de 16º nível (CD 42). • Coluna de Chamas (Padrão, 16 PM) • Comunhão com a Natureza (Completa, 6 PM) • Concentração de Combate (Padrão, 8 PM) • Curar Ferimentos (Padrão, 16 PM) • Pele de Pedra (Padrão, 10 PM) • Primor Atlético (Padrão, 4 PM)"
   },
   "Vampiro Príncipe da Noite": {
     "typeLabel": "Morto-vivo",
@@ -320,7 +341,8 @@
       "enga": 19,
       "furt": 27,
       "nobr": 15
-    }
+    },
+    "cleanLore": "Lorde ancestral entre os vampiros de Arton, trajando armadura primorosa e cercado por uma aura de majestade opressora. Comandando séquitos inteiros de vampiros fidalgos das sombras de castelos remotos, encarna tanto o requinte nobre quanto o horror eterno da noite."
   },
   "Rodrocentar": {
     "typeLabel": "Animal",
@@ -350,7 +372,7 @@
     "skills": {
       "atle": 20
     },
-    "cleanLore": "Galrasia, o paraíso selvagem impregnado pela vida, é o berço de diversas criaturas exuberantes e poderosas. Um rodrocentar é um grande mamífero aquático nativo das águas ao redor de Galrasia. Parente das baleias, possui pequenas pernas com nadadeiras entre os dedos, capazes de carregá-lo por terra por curtos períodos de tempo, e um focinho alongado repleto de dentes serrilhados. Carnívoros inteligentes como orcas, podem se reunir para afundar embarcações quando há poucas presas."
+    "cleanLore": "Galrasia, o paraíso selvagem impregnado pela vida, é o berço de criaturas exuberantes e poderosas, e sua força vital alcança até as águas ao redor. O rodrocentar é um enorme mamífero aquático parente das baleias, com pequenas nadadeiras capazes de carregá-lo brevemente por terra, cauda achatada veloz e focinho serrilhado. Vive em pequenas manadas que se banham ao sol."
   },
   "Pileus Mago (estágio três)": {
     "typeLabel": "Morto-vivo",
@@ -386,13 +408,14 @@
       "intu": 23,
       "mist": 28,
       "reli": 23
-    }
+    },
+    "cleanLore": "Terceira e última encarnação do terrível morto-vivo Pileus, revelada após a queda de sua forma de assassino. Despido da força bruta inicial, concentra toda sua essência necrótica em conjuração arcana avassaladora para exterminar qualquer inimigo que ainda permaneça de pé."
   },
   "O Profano": {
     "typeLabel": "Morto-vivo",
     "size": "grg",
-    "inic": 22,
-    "perc": 26,
+    "inic": 17,
+    "perc": 21,
     "def": 63,
     "fort": 22,
     "refl": 30,
@@ -400,22 +423,31 @@
     "pv": 2000,
     "pm": 0,
     "movimentoRaw": "natação 18m (12q)",
-    "resistText": "imunidade a efeitos mentais e de movimento, incorpóreo, redução de dano 20",
-    "distRaw": "Canhões do Profano +58 (6d12+30 trevas mais 6d12+30 frio, x3).",
+    "resistText": "imunidade a efeitos mentais e de movimento, incorpóreo",
+    "distRaw": "Dois canhões +55 (4d12+15 trevas mais 4d12+15 frio, 19/x3, alcance longo).",
     "atributos": {
       "for": 0,
-      "des": 5,
-      "con": 3,
+      "des": 1,
+      "con": 4,
       "int": 4,
-      "sab": 5,
-      "car": 7
-    }
+      "sab": 3,
+      "car": 8
+    },
+    "cd": 55,
+    "skills": {
+      "inti": 26,
+      "pilo": 30
+    },
+    "replaceSkills": true,
+    "tesouroRaw": "Dobro mais essência espectral (vale 3 PM para fabricar itens mágicos)."
   },
   "Grifilho": {
-    "typeLabel": "Animal"
+    "typeLabel": "Animal",
+    "cleanLore": "Inicialmente, a simpática criaturinha parece um filhote de grifo. Observando com mais atenção, porém, fica claro que se trata de outra espécie: corpo e patas traseiras de gato doméstico com asas, patas dianteiras e cabeça de corujinha curiosa. Menos agressivos e mais brincalhões que grifos comuns, podem adotar residências como caçadores de pequenas pragas."
   },
   "Nogg": {
-    "typeLabel": "Construto"
+    "typeLabel": "Construto",
+    "cleanLore": "Humanoides baixinhos e atarracados de pele terrosa, chifres de pedra recurvados e cauda rochosa, nascidos de antigos rituais de invocação arcana. Seja em liberdade ou servindo a conjuradores, valem-se da força dos números para sobrepujar inimigos."
   },
   "Bhargaal": {
     "typeLabel": "Espírito",
@@ -452,7 +484,8 @@
       "inti": 23,
       "intu": 21,
       "mist": 22
-    }
+    },
+    "cleanLore": "Imenso espírito abissal de presença glacial envolto em sombras que devoram a luz e sufocam chamas comuns. Brandindo uma gigantesca espada de sombras, combina terror sobrenatural, frio absoluto e disciplina implacável em batalhas nos planos mais sombrios e nas regiões amaldiçoadas de Arton."
   },
   "Alto Ceifeiro Sombrio": {
     "movimentoRaw": "9m (6q)",
@@ -526,7 +559,8 @@
     "cleanLore": "Os polivalentes são os brutamontes das tropas do Reino dos Pesadelos. Grandes como cavalos, ostentam esqueletos de aspecto metálico sob carne translúcida e quatro caudas distintas, cada uma equipada com uma das funções dos zangões. Costumam acompanhar grupos de zangões sob a liderança de um ceifador, ou vigiar estruturas do Reino dos Pesadelos."
   },
   "Entessombra": {
-    "abilitiesRaw": "Drenar Vitalidade Uma criatura viva atingida por uma pancada gélida do entessombra deve fazer um teste de Fortitude (CD 38). Se falhar, fica fraca e o entessombra recebe 30 PV temporários cumulativos. Pastor dos Mortos (Completa) O entessombra invoca mãos espectrais que se projetam do chão em um raio de 30m. Quando esta habilidade é usada, e no início de cada turno do ente, todas as criaturas na área em contato com o solo sofrem 4d8 pontos de dano de corte e 4d8 pontos de dano de trevas e ficam enredadas por 1 rodada (Ref CD 38 reduz à metade e evita a condição). As mãos permanecem na área até o fim da cena ou até o entessombra usar esta habilidade novamente. Recarga (movimento). Travessia Sombria (Completa) O entessombra percorre até o dobro do seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atravessadas desta forma sofrem 4d8+10 pontos de dano de frio, mais 4d8+10 pontos de dano de trevas, e ficam abaladas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento). Fraqueza Solar Enquanto estiver exposto à luz solar natural, o entessombra fica debilitado."
+    "abilitiesRaw": "Drenar Vitalidade Uma criatura viva atingida por uma pancada gélida do entessombra deve fazer um teste de Fortitude (CD 38). Se falhar, fica fraca e o entessombra recebe 30 PV temporários cumulativos. Pastor dos Mortos (Completa) O entessombra invoca mãos espectrais que se projetam do chão em um raio de 30m. Quando esta habilidade é usada, e no início de cada turno do ente, todas as criaturas na área em contato com o solo sofrem 4d8 pontos de dano de corte e 4d8 pontos de dano de trevas e ficam enredadas por 1 rodada (Ref CD 38 reduz à metade e evita a condição). As mãos permanecem na área até o fim da cena ou até o entessombra usar esta habilidade novamente. Recarga (movimento). Travessia Sombria (Completa) O entessombra percorre até o dobro do seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atravessadas desta forma sofrem 4d8+10 pontos de dano de frio, mais 4d8+10 pontos de dano de trevas, e ficam abaladas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento). Fraqueza Solar Enquanto estiver exposto à luz solar natural, o entessombra fica debilitado.",
+    "cleanLore": "Versão antiga e aterradora de um ente corrompido pela energia negativa. Ergue-se como uma árvore gigantesca e sombria que manipula mãos espectrais e frio tumular para proteger florestas mortas e cemitérios esquecidos, enfraquecendo apenas sob luz solar direta."
   },
   "Ankhenaten, a Rainha de Antylia": {
     "movimentoRaw": "12m (8q)",
@@ -587,7 +621,8 @@
     "replaceSkills": true,
     "skills": {
       "atle": 26
-    }
+    },
+    "cleanLore": "De trás da montanha surge uma centopeia colossal de mais de 30 metros, formada por dezenas de segmentos inchados protegidos por carapaças alaranjadas, centenas de patas e um par de espinhos na extremidade posterior. Suas quelíceras afiadas movem-se em busca incessante de presas enquanto antenas independentes rastreiam qualquer rastro, predando desde camponeses até elefantes."
   },
   "Enxame Taturana": {
     "typeLabel": "Monstro",
@@ -649,7 +684,8 @@
       "furt": 8,
       "ofic": 4,
       "sobr": 3
-    }
+    },
+    "cleanLore": "Entre os driggs ribeirinhos de pele cor de argila e cabelos espetados, os artesãos dominam o tratamento ritualístico de ossos e venenos naturais. Transformam restos de presas em ferramentas, armaduras leves e armas venenosas que sustentam a sobrevivência e a ferocidade de suas aldeias camufladas."
   },
   "Aspecto de Sszzaas": {
     "typeLabel": "Humanoide",
@@ -894,7 +930,8 @@
       "mist": 4,
       "reli": 10,
       "sobr": 12
-    }
+    },
+    "cleanLore": "Descendentes de elfos que migraram para as Montanhas Uivantes após a queda de Glórienn, os elfos-do-gelo encontraram proteção sob o legado glacial de Beluhga. Seus acólitos da geada canalizam essa fé gélida em milagres divinos e combate corpo a corpo, preservando tradições antigas entre nevascas eternas."
   },
   "Protetor das Matas": {
     "typeLabel": "Espírito",
@@ -952,5 +989,214 @@
   },
   "Mestre do Pesadelo": {
     "cleanLore": "Os quatro Mestres do Pesadelo foram as primeiras criaturas a surgir no Reino dos Pesadelos: Arquean (Desastre), Zulfahar (Fracasso), Daennya (Perseguição) e Tolzir (Morte). Cada um é um ser humanoide enorme de esqueleto metálico coberto por carne translúcida de energia onírica, com dois braços longos, quatro caudas especializadas e grande astúcia."
+  },
+  "Roca": {
+    "cleanLore": "A ave que desponta no horizonte é gigantesca, com a aparência de uma enorme águia de penas castanhas e vermelhas. Seus dedos poderosos terminam em garras longas e afiadas que certamente parecem capazes de erguer presas tão grandes quanto um elefante. Rocas são aves de rapina capazes de predar praticamente qualquer tipo de criatura, incluindo gado, cavalos, elefantes e até baleias e pequenas embarcações no litoral. Todas as presas são carregadas até seus ninhos nos picos mais altos, como as Sanguinárias, repletos de ossadas, destroços de carroças e barcos e restos de criaturas menores."
+  },
+  "Orquídea-Carnívora": {
+    "cleanLore": "Orquídeas-carnívoras são plantas predadoras cuja flor é uma bocarra capaz de desferir mordidas destruidoras e expelir pólen em descargas elementais devastadoras. Embora extraiam nutrientes do solo e do sol, possuem forte predileção por carne e permanecem imóveis para atrair presas, erguendo-se à noite para procurar melhores locais de caça ou atacar acampamentos. Existem três variedades, identificadas pela cor de suas pétalas: vermelha, azul e verde, cada qual com suas próprias afinidades elementais."
+  },
+  "Vestígio da Transformação": {
+    "cleanLore": "Vestígios são fadas nascidas de lugares onde elementos do mundo sofrem uma mudança significativa, como um pomar onde a terra vira fruto, um vulcão onde a rocha vira fogo ou uma escola onde a curiosidade vira conhecimento. Expressam a natureza multifacetada das fadas por meio de seus poderes de metamorfose. Como a maioria das fadas, não são inerentemente bons ou maus, mas sobretudo curiosos sobre o mundo, podendo ser agressivos com invasores ou abertos à amizade e conselhos."
+  },
+  "Vestígio do Limiar": {
+    "cleanLore": "Vestígios do limiar são fadas curiosas ligadas a fronteiras, encruzilhadas e pontos de passagem onde o mundo material se aproxima do reino feérico. Não são inerentemente bons ou maus, guiados principalmente pela curiosidade; podem repelir invasores agressivos ou oferecer orientação e segredos das cercanias a viajantes que os tratem com respeito."
+  },
+  "Matriarca Euríade": {
+    "cleanLore": "As matriarcas são as governantes antigas e letais das euríades, monstruosidades ofídicas capazes de petrificar intrusos com o olhar e cuspir jatos de veneno corrosivo. Em seus covis remotos, guardam ninhadas raras e ovos valiosos enquanto defendem ferozmente seu território contra invasores."
+  },
+  "Lula-Gigante": {
+    "cleanLore": "O animal que emerge das águas em tudo lembra uma lula marinha, exceto por seu tamanho colossal, capaz de rivalizar com uma embarcação inteira enquanto seus dez longos tentáculos vasculham ao redor. Encontrada nas profundezas de mares e grandes lagos de Arton, é na verdade um predador relativamente dócil que raramente sobe à superfície, mas quando o faz protagoniza terríveis relatos de pescadores sobre navios arrastados para o abismo."
+  },
+  "Lâmia Mercadora de Futuros": {
+    "cleanLore": "Apesar de toda a sua crueldade e imenso apetite por carne, há uma coisa que uma lâmia mercadora de futuros valoriza ainda mais: um vislumbre do futuro de outras pessoas, sobretudo aquelas propensas a grandes feitos. Assim, podem ser persuadidas a barganhar uma fração de seus poderes de adivinhação em troca de fragmentos do destino de um aventureiro."
+  },
+  "Ankthyr": {
+    "cleanLore": "Predador subterrâneo responsável por desaparecimentos misteriosos em comunidades de Arton. O corpo de um ankthyr secreta uma substância semelhante à saliva que adere às paredes dos túneis que ele escava, tornando-os rígidos e resistentes. Por isso, seus túneis costumam permanecer abertos servindo de passagem a outras criaturas, enquanto sua carapaça é muito valorizada por caçadores para a fabricação de armaduras e escudos."
+  },
+  "Crocodilo Esqueleto": {
+    "cleanLore": "Esqueletos estão entre os primeiros mortos-vivos que um necromante aprende a erguer, exigindo apenas uma ossada funcional, componentes místicos e energia negativa. Dominada essa técnica básica, conjuradores mais ousados passam a animar os ossos de predadores maiores e mais perigosos, como crocodilos gigantes, criando guardiões incansáveis para pântanos e masmorras."
+  },
+  "Amálgama Esqueleto": {
+    "cleanLore": "Ao adentrar a caverna, depara-se com uma estranha escultura feita de centenas de ossos oriundos de criaturas distintas. Vagamente humanoide, parece apenas uma obra macabra até suas órbitas se iluminarem e seus braços brandirem armas. Os amálgamas esqueléticos são construídos por necromantes habilidosos que combinam as partes mais úteis de múltiplas ossadas."
+  },
+  "Serpe Esqueleto": {
+    "cleanLore": "Ossada reanimada de uma serpe por meio de energia negativa e componentes místicos. Mantém a estrutura alada e a mandíbula letal da criatura original, servindo como sentinela aérea e predador implacável sob o comando de necromantes poderosos."
+  },
+  "Grifo-Rei": {
+    "cleanLore": "O majestoso soberano entre os grifos, um predador alado colossal de plumagem reluzente e olhar imperial que inspira reverência e temor até em guerreiros veteranos. Dominando os picos mais elevados acima dos ninhos comuns, sua presença impõe respeito absoluto sobre outras aves e bestas aladas de seu território."
+  },
+  "Elfo-do-Gelo Caçador": {
+    "cleanLore": "Descendentes de elfos adaptados às Montanhas Uivantes sob o legado de Beluhga, os caçadores percorrem florestas congeladas e encostas íngremes com silêncio e precisão impecáveis. Rastreiam presas e intrusos com a paciência do inverno eterno, protegendo suas aldeias glaciais."
+  },
+  "Pileus Assassino (estágio dois)": {
+    "cleanLore": "Segunda forma assumida pelo implacável morto-vivo Pileus quando seu corpo colosso é destruído. Mais esguio e veloz que a encarnação inicial, manifesta-se como um assassino sombrio envolto em energia negativa, armado com duas lâminas escuras e capaz de se deslocar pelas sombras antes de evoluir para seu estágio final."
+  },
+  "Elfo Espadachim Legionário": {
+    "cleanLore": "Combinando antigas táticas élficas com a disciplina incorporada por anos a serviço do Império de Tauron, estes elfos combatentes são encontrados protegendo caravanas, defendendo fortalezas e executando missões para qualquer contratante disposto a pagar seu preço."
+  },
+  "Lagarto-Elétrico": {
+    "cleanLore": "Às margens do pântano vivem diminutos lagartos de coloração azul vibrante, cabeças triangulares como serpentes e pequenos chifres voltados para trás. Predadores furtivos capazes de gerar poderosas descargas elétricas, habitam pântanos, cavernas alagadas e esgotos úmidos. Não são naturalmente agressivos, preferindo abater presas pequenas e evitar criaturas maiores a menos que estejam famintos."
+  },
+  "Tempestade de Lagartos": {
+    "cleanLore": "Agrupamento frenético de dezenas de lagartos-elétricos reunidos em ambientes úmidos e alagados. Embora cada indivíduo seja cauteloso e tímido, quando reunidos em bando formam uma massa vibrante de escamas azuis e faíscas contínuas capaz de sobrepujar até aventureiros preparados."
+  },
+  "Ferani Miragem": {
+    "cleanLore": "Caçadores reptilianos das areias escaldantes, os ferani miragem dominam táticas de emboscada e escaramuça no deserto. Movendo-se rapidamente por entre dunas e tempestades de poeira, atingem alvos desavisados com lanças e arcos curtos antes de desaparecer na neblina quente do horizonte."
+  },
+  "Drigg Caçador": {
+    "cleanLore": "Os driggs têm o porte esguio de crianças humanas e pele cor de argila, cabeças grandes com cabelos espetados e dentes pontiagudos, vestindo trapos e fibras vegetais. Seres ribeirinhos distantes das fadas, vivem em aldeias camufladas de junco e palha. Territorialistas e cruéis, os caçadores abatem presas às margens dos rios aproveitando seu domínio sobre ossos e venenos."
+  },
+  "Tirano Ocular": {
+    "cleanLore": "Tiranos oculares são seres inteligentes marcados por grande crueldade e sadismo. Embora seu egoísmo instintivo geralmente impeça alianças, alguns superam esses impulsos para deixar Collen e se tornar líderes em outras regiões, subjugando ou convencendo outras criaturas a servi-los como lacaios devotados."
+  },
+  "Gárgula de Topiária Média": {
+    "cleanLore": "Escultura viva de arbustos e vinhas podadas com precisão aristocrática, criada para vigiar jardins nobres e pátios fechados. Imóvel durante o dia, confunde-se perfeitamente com ornamentação de jardim até se erguer para emboscar invasores desavisados."
+  },
+  "Gárgula de Topiária Grande": {
+    "cleanLore": "Versão monumental das gárgulas de topiária, moldada a partir de troncos retorcidos e folhagem densa para guardar portões e alamedas inteiras. Sua aparência vegetal disfarça uma força esmagadora capaz de surpreender grupos inteiros em emboscadas silenciosas."
+  },
+  "Tausideros": {
+    "cleanLore": "Monstruosidade territorial e colossal encontrada em terrenos rochosos e ruínas antigas. Os tausideros lançam toda sua força contra qualquer intruso e demonstram especial predileção por petrificar invasores, deixando seus corpos eternamente em pedra como aviso macabro para os próximos viajantes."
+  },
+  "Cão Engenhoca": {
+    "cleanLore": "Engenhômato avançado que combina características de engenhocas e autômatos, moldado à imagem de um cão de guarda mecânico. Construído apenas por inventores especializados, serve como companheiro fiel, vigia incansável e catalisador móvel de efeitos arcanos."
+  },
+  "Urso Engenhoca": {
+    "cleanLore": "Engenhômato robusto inspirado em um urso blindado, projetado por inventores mestres para unir resistência mecânica e magia aplicada. Capaz de proteger seu criador na linha de frente, combina força física de autômato com a engenhosidade de dispositivos complexos."
+  },
+  "Coruja Engenhoca": {
+    "cleanLore": "Engenhômato delicado e engenhoso esculpido na forma de uma coruja mecânica. Atua como batedor silencioso e auxiliar arcano para inventores especializados, unindo engrenagens precisas à elegância de um autômato alado."
+  },
+  "Ogro das Sanguinárias": {
+    "cleanLore": "O ogro que se revela diante dos viajantes traja peles apropriadas para o clima gélido das montanhas e empunha um pesado machado de duas mãos. Com expressão ainda mais embrutecida e feroz que a de outros ogros, é um legítimo filho das Sanguinárias forjado pelo frio e pelos monstros da região."
+  },
+  "Cipó Assassino": {
+    "cleanLore": "O arbusto aparenta ser apenas um emaranhado de vinhas grossas e fibrosas sobre um caule áspero, mas esconde um predador vegetal astuto. Produz frutinhas doces e aromáticas para atrair animais e humanoides incautos antes de envolvê-los em suas vinhas e absorver seus nutrientes com as raízes. Move-se lentamente para escolher os melhores pontos de emboscada."
+  },
+  "Alcateia de Chacais": {
+    "cleanLore": "Parentes menores dos lobos, os chacais partilham de sua astúcia, coragem e instinto de caça, compensando o porte com trabalho em equipe notável. Habitam savanas, descampados acidentados e partes de Halak-Tûr, sendo audaciosos o bastante para invadir fazendas à noite, embora possam ser treinados como mascotes ou pequenas montarias."
+  },
+  "Ceifador do Pesadelo": {
+    "cleanLore": "Líder brutal entre os soldados do Reino dos Pesadelos, o ceifador comanda grupos de zangões e polivalentes com crueldade fria. Seu corpo de esqueleto metálico sob carne translúcida drena sonhos de suas presas enquanto suas lâminas e cauda mantêm o inimigo sob domínio constante."
+  },
+  "Coletor do Pesadelo": {
+    "cleanLore": "Construto esguio e predador do Reino dos Pesadelos, de carne translúcida sobre armação metálica. Move-se com agilidade silenciosa usando faro e percepção aguçada para capturar vítimas com sua cauda-tentáculo e drenar seus sonhos até deixá-las exaustas."
+  },
+  "Tigre-Rei": {
+    "cleanLore": "Predador felino colossal e soberano das planícies e selvas remotas. Imponente em porte e fúria, caça com velocidade fulminante e ferocidade territorial, desafiando até os mais experientes caçadores de Arton que ousem invadir seus domínios."
+  },
+  "Pistoleiro Mecânico": {
+    "cleanLore": "O forasteiro lembra muitos andarilhos de Smokestone, com chapéu de aba larga, casacão longo e cartucheiras de pólvora ao redor do corpo. Seu caminhar é seguro, quase mecânico, e em suas mãos brilham duas pistolas prontas para disparar. Fruto dos laboratórios bélicos da Guerra Artoniana, combina invenção mecânica e disciplina implacável.",
+    "tesouroRaw": "Duas pistolas certeiras precisas (CD 26 para extrair) e peças reaproveitáveis (valem T$ 1.000 para fabricar engenhocas)."
+  },
+  "Mastim-de-Megalon": {
+    "cleanLore": "Fera canina gigantesca transformada pela antiga magia selvagem de Megalon em uma monstruosidade implacável. Seu corpo musculoso de presas imensas e pele solta resiste a cortes e ao frio, tornando-o um caçador feroz nos ermos e nas Montanhas Sanguinárias."
+  },
+  "Lagarto-de-Megalon": {
+    "cleanLore": "Réptil outrora mundano ampliado e enfurecido pela antiga magia selvagem de Megalon. Predador monstruoso que habita as Sanguinárias e regiões selvagens, é considerado por muitos um arauto da fúria de Megalokk contra a civilização.",
+    "tesouroRaw": "Padrão mais glândula salivar monstruosa (CD para extrair 31, vale T$ 2.560 para fabricar poções de magias de transmutação)."
+  },
+  "Aspecto de Thwor": {
+    "cleanLore": "Manifestação espiritual ligada à força implacável de Thwor, combinando fúria avassaladora e presença imponente. Surge como um combatente de tamanho descomunal movido pelo ímpeto guerreiro e pela vontade inabalável da divindade."
+  },
+  "Vulto Andarilho": {
+    "cleanLore": "Gigantesco morto-vivo sombrio que vagueia pelos ermos mergulhado em escuridão antinatural. Onde caminha, atrai sombras menores e espalha o frio da morte, castigando os vivos com golpes titânicos e necromancia avassaladora."
+  },
+  "Hipogrifo Abissal": {
+    "cleanLore": "Versão corrompida e feroz do majestoso hipogrifo, marcada por traços infernais e temperamento impetuoso. Assim como seus primos comuns, alia velocidade aérea impressionante à agressividade implacável em combate."
+  },
+  "Fobossuco": {
+    "cleanLore": "A calma do lago é interrompida por uma criatura reptiliana de quase 15 metros, semelhante a um crocodilo primitivo coberto por protuberâncias ósseas e dentes capazes de destroçar embarcações. Cria de Megalokk originária da Era dos Monstros, nada grandes distâncias entre Lamnor, Galrasia, Khubar e o Mar do Dragão-Rei."
+  },
+  "Aspecto de Azgher": {
+    "cleanLore": "O guerreiro sar-allan traja vestes de algodão e couro ornamentadas em ouro, com um lenço elaborado cobrindo o rosto e revelando apenas olhos castanhos que cintilam como o sol. Sempre apresentando-se como habitante de Halak-Tûr, manifesta a sabedoria, bondade e exigência implacável de Azgher."
+  },
+  "Grifo Celestial": {
+    "cleanLore": "Fera alada de origem abençoada e porte majestoso, combinando a nobreza da águia e a coragem do leão com serenidade luminosa. Atua como guardião de lugares sagrados e aliado raro daqueles que defendem causas justas nos céus de Arton."
+  },
+  "Saqueador Líder de Bando": {
+    "cleanLore": "Os guerreiros descem as Montanhas Sanguinárias com roupas leves, tatuagens e o olhar decidido de caçadores habituados ao perigo. Liderando bandos nômades ou assentados em aldeias agrestes, valorizam a força e sobrevivem de caça, extração de recursos e saques ousados."
+  },
+  "Salamandra Plebeia": {
+    "cleanLore": "Habitantes comuns das regiões vulcânicas e fornalhas ligadas ao fogo, as salamandras plebeias unem corpo ágil de escamas quentes ao manejo prático de lanças e ferramentas de ferreiro. Apesar de modestas perante seus nobres, são guerreiras resilientes em seu elemento."
+  },
+  "Khelk’kar Chefe": {
+    "cleanLore": "Líder brutal e experiente das feras escorpioides conhecidas como khelk’kar. Protegido por carapaça espessa e armado com alabarda colossal, pinças esmagadoras e ferrão venenoso, comanda seu bando com violência implacável nas Montanhas Sanguinárias."
+  },
+  "Hipopótamo": {
+    "cleanLore": "Grande mamífero semi-aquático de corpo robusto, mandíbula descomunal e temperamento surpreendentemente territorial. Apesar da aparência tranquila quando submerso nos rios e lagoas de Arton, defende seu espaço com investidas furiosas capazes de virar embarcações."
+  },
+  "Couatl das Trevas": {
+    "cleanLore": "Imensa serpente emplumada de asas negras com leve reluzir púrpura e olhos prateados como a lua. Dizem as lendas que, na guerra entre Tenebra e Azgher, os couatl foram os generais de seus exércitos. Quase todos permanecem adormecidos em covis ocultos, despertando apenas para intervir em conflitos divinos ou guardar templos antigos."
+  },
+  "Agelfeld": {
+    "cleanLore": "Colossal e temível predador alado associado às colmeias e ermos selvagens, conhecido por proteger territórios naturais com ferocidade incansável. Raramente permite aproximação pacífica, atacando qualquer intruso que ameace seu bando ou suas fontes de alimento."
+  },
+  "Aranha-Óssea": {
+    "cleanLore": "O grande amontoado de ossos move-se de maneira inesperadamente silenciosa entre tumbas e cavernas antigas. Criatura assustadora de múltiplas pernas esqueléticas, embosca aventureiros desavisados antes que percebam que os restos mortais no chão ganharam vida."
+  },
+  "Ameba Gigante": {
+    "cleanLore": "A estratégia básica de predação da ameba gigante é se camuflar em meio à água parada, lama ou detritos de masmorras e pântanos. Quando uma presa se aproxima, o corpo gelatinoso avança silenciosamente para envolvê-la e digeri-la por inteiro."
+  },
+  "Come-Sonhos": {
+    "cleanLore": "Pequenas fadas travessas que descobriram nas grandes cidades uma concentração farta de sonhadores. Habitando sótãos, becos e alamedas silenciosas, aproximam-se à noite para saborear sonhos e pesadelos enquanto seus anfitriões dormem."
+  },
+  "Lâmia": {
+    "cleanLore": "Embora muitos acreditem que existam apenas lâmias fêmeas, o nascimento de machos é apenas extremamente raro. Seres táuricos de torso humanoide e corpo leonino típicos dos desertos de Ubani e Halak-Tûr, combinam beleza intrigante, astúcia e instinto predador."
+  },
+  "Camaleão Feral": {
+    "cleanLore": "Encontrado em regiões de selva fechada e quente, como Galrasia e partes das Montanhas Sanguinárias, este predador reptiliano camufla suas escamas quase perfeitamente entre a folhagem antes de atacar com língua rápida e garras afiadas."
+  },
+  "Necro-Hidra": {
+    "cleanLore": "Horrenda versão morta-viva de uma hidra gigante, erguida por magia necromântica em mares sombrios e pântanos malditos. Cada cabeça esquelética ou putrefata se move de modo independente, ameaçando frotas inteiras com fúria implacável."
+  },
+  "Giralon": {
+    "cleanLore": "Primatas selvagens descomunais que não toleram nenhuma outra criatura de grande porte em seu território de caça; mesmo outros giralons são expulsos sem hesitação. Seus múltiplos braços musculosos os tornam oponentes temíveis nas florestas fechadas."
+  },
+  "Crocodilo": {
+    "cleanLore": "Predador paciente dos rios e pântanos de Arton. Quando uma vítima se aproxima da margem, o crocodilo a agarra com sua mordida poderosa e tenta arrastá-la para o fundo da água para vencê-la pela força e pelo afogamento."
+  },
+  "Corcel das Trevas": {
+    "cleanLore": "Todo corcel das trevas é criado com um propósito claro: servir a um mestre designado por Tenebra. Montaria sombria de olhos incandescentes e pelagem como a noite, cavalga incansável sob as estrelas ao lado de campeões da Deusa da Noite."
+  },
+  "Grick": {
+    "cleanLore": "Não são poucos os grupos de aventureiros inexperientes que subestimaram a inteligência dos gricks, apenas para serem emboscados nas cavernas subterrâneas onde esses predadores aguardam silenciosamente em meio às rochas."
+  },
+  "Fênix": {
+    "cleanLore": "Embora sejam campeãs do bem ligadas às chamas puras da renovação, fênix são perseguidas por caçadores inescrupulosos motivados pelo valor mágico de suas penas e cinzas. Quando derrotadas em combate, irrompem em explosão solar dando origem a novos filhotes com todas as suas lembranças."
+  },
+  "Saqueador Bruto": {
+    "cleanLore": "Combatente feroz dos bandos das Montanhas Sanguinárias, marcado por tatuagens tribais, peles leves e cicatrizes de caçadas contra monstros. Guiado pela força e pela sobrevivência nas encostas hostis, avança sem hesitação sobre qualquer presa ou caravana que atravesse seu território."
+  },
+  "Suíno Ensandecido": {
+    "cleanLore": "Fera domesticada corrompida por fúria antinatural, maldições ou energia sombria. Mais violento, resistente e imprevisível que um animal comum de fazenda, investe cegamente contra tudo ao redor até ser contido ou abatido."
+  },
+  "Bovino Ensandecido": {
+    "cleanLore": "Grande animal de criação tomado por frenesi selvagem e força descomunal. Atropela cercas, carroças e qualquer criatura em seu caminho, exigindo coragem e técnica dos que tentam sobreviver à sua investida."
+  },
+  "Elfo Lanceiro Arcano": {
+    "cleanLore": "Unindo a agilidade das antigas linhagens élficas à disciplina arcana aprendida em longos anos de serviço, o lanceiro arcano empunha sua lança como foco místico. Atua tanto na linha de frente quanto na proteção de caravanas e fortalezas em Arton."
+  },
+  "Salamandra Nobre": {
+    "cleanLore": "Pertencente à casta elevada dos espíritos de fogo ligados às fornalhas e terras vulcânicas, a salamandra nobre combina autoridade ancestral, maestria marcial e domínio incandescente das chamas para liderar seu povo e intimidar forasteiros."
+  },
+  "Vampiro Fidalgo": {
+    "cleanLore": "Membro refinado e perigoso da aristocracia noturna dos vampiros. Escondendo sua natureza predadora sob etiquetas impecáveis e luxo sombrio, manipula mortais e governa propriedades isoladas até revelar sua fúria quando a noite cai."
+  },
+  "Elfo Arqueiro Foragido": {
+    "cleanLore": "Veterano exilado das antigas legiões que carrega o arco com precisão implacável. Habituado a sobreviver longe dos salões élficos e das leis imperiais, vende sua pontaria letal ou defende os ermos contra quem cruze seu caminho."
+  },
+  "Elefante-Rei": {
+    "cleanLore": "O maior e mais antigo dos elefantes das savanas de Arton, um colosso venerado até por povos selvagens. Sua pele espessa, força titânica e bramido retumbante dominam manadas inteiras e esmagam ameaças que ousem desafiar seu território."
+  },
+  "Hipogrifo de Nimb": {
+    "cleanLore": "Criatura planar singular nascida sob o capricho caótico de Nimb. Exibindo comportamento imprevisível e aparência capaz de se metamorfosear em viajante de vestes coloridas, testa a sanidade e o senso de humor de quem cruza seu caminho."
+  },
+  "Campeão de Mitral": {
+    "tesouroRaw": "Lascas de mitral (CD 31 para extrair, vale T$ 4.000 para fabricar itens de mitral)."
+  },
+  "Mecanófago": {
+    "tesouroRaw": "Destroços recicláveis (CD 29, valem T$ 3.000 para fabricar armas e armaduras superiores)."
   }
 }

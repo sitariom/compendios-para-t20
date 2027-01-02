@@ -464,6 +464,36 @@ context: |
       Re-auditoria dos 7 PDFs (`2.197` páginas) confirmou 0 `Nova Magia:`
       ausentes e localizou/incluiu `Presente de Wynlla` (Poder de Magia,
       `PUB-ATLAS-DE-ARTON`, PDF p. 113).
+  51. Integridade Cross-Pack de Raças (Gate D10 v2) & Zero Boilerplate/Vazamento
+      de Habilidades em Biografias (Gate D31):
+      (a) `checkV3RaceGrants()` (`scripts/validate-spec-conformance.js`) valida
+      existência real de **todos** os UUIDs `grants[].choices[].uuid` dentro do
+      pack alvo (corrigindo os 25 UUIDs quebrados em `PUB-BESTIARIO-DE-ARTON`
+      causados por seed `detId(':Item:')` em vez de `:item:poder:`);
+      (b) Gate D31 (`scripts/lib/d29-universal-schema-rules.js`) bloqueia
+      biografias genéricas (boilerplate `"catalogada no Bestiário de Arton"`) e
+      vazamentos de habilidades/parceiros/tags (`Agarrar Aprimorado`, `Parceiro
+      O/A`, `(Livre)/(Reação)/(Padrão)/(Completa)/(Movimento)`, cabeçalhos
+      adjacentes como `Pistoleiro mecânico`), exigindo reconstrução integral do
+      ator quando o statblock cruza páginas (`Príncipe Centauro`, pp. 139–140)
+      e criação de tesouros/tabelas especiais referenciados (`Ninho de Roca` +
+      2 RollTables em `PUB-BESTIARIO-DE-ARTON`).
+  52. Blindagem Write-Time de Raças, Tesouros Truncados & `audit:pdf` v5:
+      (a) `validateSpec()` (`scripts/lib/v3-pack-writer.js`) valida no
+      write-time que todo UUID `grants[].choices[].uuid` de `Item:race`
+      apontando para packs do próprio material (`${packPrefix}-*.Item.<id>`)
+      exista em `spec.items` (bloqueando divergências como `detId(':Item:')`
+      vs `:item:poder:` antes de gravar no LevelDB);
+      (b) Gate D31 (`scripts/lib/d29-universal-schema-rules.js`) rejeita
+      `system.detalhes.tesouro` truncado em ponto de milhar (`T$ 1.`, `T$ 4.`,
+      `T$ 2.`, `T$ 3.`) ou com parêntese aberto, e `parse-pdf.js` preserva
+      pontos de milhar via `(?:[^.]|\.(?=\d))+\.`;
+      (c) `scripts/audit-pdf-completeness.js` **v5** reporta referências
+      `Tesouro Especial / veja ...` (auditando 100% dos 912 atores dos 7
+      `PUB-*`: apenas `Ankthyr` e `Roca`), garantindo materialização de
+      tesouros e RollTables especiais e re-auditoria de estatísticas de
+      continuação (`Veleiro de Piratas Condenados` p. 125 e `O Profano`
+      p. 127 corrigidos).
 
 rules:
   proposal:

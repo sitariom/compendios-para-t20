@@ -85,12 +85,25 @@ function checkUniversalPackRules(docs, { strict = false } = {}) {
           // Só erro em modo estrito (evita falso positivo raro de prosa enfática fora do escopo)
           warn(name, `Gate D29 [npc]: palavra duplicada na biografia ("${dupWord[0]}")`);
         }
+        // Gate D31: bloqueia biografias genéricas (boilerplate) e vazamentos de habilidades/parceiros
+        if (/catalogad[ao]\s+no\s+Besti[áa]rio\s+de\s+Arton|conhecida\s+nos\s+relatos\s+de\s+exploradores|desafiar\s+grupos\s+inteiros\s+com\s+sua\s+presen[çc]a\s+marcante/i.test(bioBody)) {
+          err(name, 'Gate D31 [npc]: biografia genérica (boilerplate) proibida — use descrição narrativa do PDF');
+        }
+        const abLeak = bioBody.match(/\b(?:Agarrar\s+Aprimorado|Parceiro\s+(?:O|A|Um)\s|Ela\s+aumenta\s+o\s+tamanho|Habilidades\s+dos\s+|Pistoleiro\s+mec[âa]nico|Grifo-rei\s+Grifo-rei|Aranha-[óo]ssea\s+Aranha-[óo]ssea)\b|\((?:Livre|Rea[çc][ãa]o|Padr[ãa]o|Completa|Movimento)\)/i);
+        if (abLeak && !/^Pistoleiro Mec[âa]nico$/i.test(name)) {
+          err(name, `Gate D31 [npc]: vazamento de habilidade/parceiro/cabeçalho na biografia ("${abLeak[0]}")`);
+        }
       }
       const resKeys = Object.keys(doc.system?.tracos?.resistencias || {});
       for (const rk of resKeys) {
         if (!VALID_RESIST_KEYS.has(rk)) {
           err(name, `Gate D29 [npc]: chave inválida em tracos.resistencias ("${rk}")`);
         }
+      }
+      // Gate D31: bloqueia detalhes.tesouro truncado em ponto de milhar (ex.: "valem T$ 1.") ou parêntese aberto
+      const tesStr = String(doc.system?.detalhes?.tesouro || '').trim();
+      if (tesStr && (/T\$\s*\d{1,3}\.$/.test(tesStr) || /\b(?:vale|valem|CD)\s*$/i.test(tesStr) || ((tesStr.match(/\(/g) || []).length > (tesStr.match(/\)/g) || []).length))) {
+        err(name, `Gate D31 [npc]: detalhes.tesouro truncado ("${tesStr}")`);
       }
     }
 
@@ -316,7 +329,7 @@ function inferDamageAndHealRolls(doc) {
   };
 
   // Poções / cura / recuperação de PV ou PM
-  for (const m of plain.matchAll(/(?:cura(?:m|r)?|recupera(?:m|r)?|restaura(?:m|r)?)\s+(\+?\d+d\d+(?:\s*\+\s*\d+)?)\s*(?:pontos?\s+de\s+)?(PV|pontos?\s+de\s+vida|PM|pontos?\s+de\s+mana)?/gi)) {
+  for (const m of plain.matchAll(/(?:cura(?:m|r)?|recupera(?:m|r)?|restaura(?:m|r)?)\s+(\+?\d+d\d+(?:\s*\+\s*\d+)?)\s*(pontos?\s+de\s+mana|pontos?\s+de\s+vida|\bPM\b|\bPV\b)?/gi)) {
     const unit = String(m[2] || '').toLowerCase();
     const isPm = /\bpm\b|mana/.test(unit);
     if (isPm) pushUnique('Recuperação de PM', m[1], 'dano', 'curapm');

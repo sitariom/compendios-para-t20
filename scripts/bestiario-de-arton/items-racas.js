@@ -21,7 +21,7 @@ function makeRace({ name, page, img, atributos, dynDesc = '', size = 'med', disp
     desc: '',
     type: 'Item',
     choices: [{
-      uuid: `Compendium.${PACK_PODERES}.Item.${detId(`${MATERIAL_ID}:Item:${pName}`)}`
+      uuid: `Compendium.${PACK_PODERES}.Item.${detId(`${MATERIAL_ID}:item:poder:${pName}`)}`
     }]
   }));
 
@@ -227,8 +227,9 @@ function buildRacas() {
       custo: 2,
       description: 'Você recebe +2 em Ofício (ferreiro) e pode gastar 2 PM para causar +1d6 pontos de dano de fogo com seus ataques até o fim da cena.',
       effects: [{
-        name: 'Calor Natural (+2 Ofício ferreiro)',
-        disabled: false,
+        name: 'Calor Natural (+2 Ofício ferreiro — ajuste ofi0..ofi9)',
+        disabled: true,
+        description: 'Ative e direcione para o slot específico de Ofício (ferreiro) do personagem (ofi0..ofi9 no Tormenta20 1.5.015).',
         changes: [{ key: 'system.pericias.ofic.outros', mode: 2, value: '2', priority: 20 }]
       }]
     }),

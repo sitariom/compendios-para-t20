@@ -351,6 +351,35 @@ function validateSpec(spec) {
     }
   }
 
+  // Gate D10 v2 (write-time): valida que UUIDs de grants[] de Item:race apontando para packs do próprio material existam em spec.items
+  if (Array.isArray(spec.items) && spec.items.length > 0 && spec.packPrefix) {
+    const ownItemIds = new Map();
+    for (const it of spec.items) {
+      const d = it.item || it;
+      if (!d || !d._id) continue;
+      const slug = DOC_TYPE_TO_SLUG.Item(d.type);
+      const pn = `${spec.packPrefix}-${slug}`;
+      if (!ownItemIds.has(pn)) ownItemIds.set(pn, new Set());
+      ownItemIds.get(pn).add(d._id);
+    }
+    const ownUuidRx = new RegExp(`^Compendium\\.compendios-para-t20\\.(${spec.packPrefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}-[a-z0-9-]+)\\.Item\\.([a-zA-Z0-9]{16})$`);
+    for (const it of spec.items) {
+      const d = it.item || it;
+      if (!d || d.type !== 'race') continue;
+      for (const g of d.system?.grants || []) {
+        for (const ch of g?.choices || []) {
+          const u = String(ch?.uuid || '');
+          const m = u.match(ownUuidRx);
+          if (!m) continue;
+          const set = ownItemIds.get(m[1]);
+          if (set && !set.has(m[2])) {
+            errors.push(`[${spec.id}/Item:${d.name}] grant UUID inexistente em ${m[1]}: "${u}" (Gate D10 v2 — verifique detId(':item:poder:'))`);
+          }
+        }
+      }
+    }
+  }
+
   // Unicidade de nome entre tipos de itens standalone (necessária para {{item:Nome}} unívoco nos diários)
   const seenItemNames = new Map();
   for (const it of spec.items || []) {
