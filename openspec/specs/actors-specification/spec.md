@@ -570,3 +570,8 @@ Every `npc` actor biography body outside the two canonical `<blockquote>` elemen
 - **GIVEN** an NPC actor whose narrative biography contains `• Flecha Ácida (Padrão, 4 PM) causa 4d6 pontos de dano` or `º ou 2º círculo são vendidos com 20% de desconto`
 - **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
 - **THEN** Gate D31 v3 reports each leaked rule block explicitly and exits non-zero until replaced with clean PDF lore
+
+#### Scenario: Gate D31 catches generic duplicate shadow headers and PDF icon-glyph splits
+- **GIVEN** an NPC biography containing a repeated 2–3 word shadow header (e.g., `Salamandra plebeia Salamandra plebeia`, `Vestígio da Vestígio da`) or an ability block separated by a stray PDF icon glyph (`. e Olhar Letal`) or punctuated title (`Parô, Paró! (Reação)`)
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` and `splitAtomicAbilities()` execute
+- **THEN** Gate D31 flags the duplicate header and `splitAtomicAbilities()` emits independent atomic powers (`Olhar Letal`, `Parô, Paró!`, `Sorte dos Loucos`) without truncating valid titles (`+[,!]?`, never `*`)

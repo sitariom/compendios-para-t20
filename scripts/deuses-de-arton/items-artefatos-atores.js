@@ -69,7 +69,7 @@ function buildArtefatosDivinos() {
       isShield: false,
       tipo: 'pesada',
       defesa: 15,
-      penalidade: 4,
+      penalidade: -4,
       espacos: 4,
       preco: 0,
       img: IM('armadura-da-luz.webp'),

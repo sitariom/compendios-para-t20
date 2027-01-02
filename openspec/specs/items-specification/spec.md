@@ -510,3 +510,11 @@ Every standalone `magia` (`!items!`) carrying enhancements (`+X PM:` / `Truque:`
 - **GIVEN** synthetic docs with a spell having empty `system.aprimoramentos`, an `onuse` effect with empty `description` and nested `flags.tormenta20.tormenta20`, a healing consumable with `rolls: []`, and an NPC with blank `system.detalhes.source`
 - **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
 - **THEN** Gate D30 reports all 5 defects explicitly until remediated
+
+### Requirement: Non-Positive Armor Penalty Convention (`system.armadura.penalidade <= 0`)
+Every standalone armor or shield (`Item:equipamento` with `system.armadura`) across all `PUB-*` publications SHALL store `system.armadura.penalidade` as `<= 0` (matching *Livro Básico* and `tormenta20 1.5.015`). Builders accepting positive penalty values MUST negate them before persisting, and Gate D29 (`checkUniversalPackRules()`) SHALL reject any positive `system.armadura.penalidade`.
+
+#### Scenario: Gate D29 rejects positive armor penalty
+- **GIVEN** a standalone armor item with `system.armadura.penalidade: 5`
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` runs
+- **THEN** Gate D29 reports `system.armadura.penalidade deve ser <= 0 (negativa), recebeu 5` and exits non-zero

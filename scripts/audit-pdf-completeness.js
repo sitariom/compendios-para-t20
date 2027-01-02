@@ -238,7 +238,27 @@ async function auditMaterial(materialId, { strict = false } = {}) {
     const isStrictD27 = D27_STRICT_MATERIALS.has(materialId);
     const d27Errs = checkPackD27Fidelity(docs.map(([key, doc]) => ({ key, doc })), { strict: isStrictD27 });
     for (const e of d27Errs) issues.push(`${e.where}: ${e.message}`);
-    console.log(`  Pack de atores: ${actors.length} atores | issues D24/D27: ${issues.length} | pasta "Atores": ${genericAtores} | detalhes.movimento redundante: ${redundantMov}`);
+    // audit:pdf v6: detecta glifos `. e [A-Z]`, cabeçalhos-sombra duplicados e ações fundidas em poderes embutidos
+    let dotEGlyphs = 0;
+    let dupShadowHeaders = 0;
+    let fusedPowerActions = 0;
+    for (const [k, d] of docs) {
+      if (k.startsWith('!actors!') && d.type === 'npc') {
+        const body = String(d.system?.detalhes?.biography?.value || '').replace(/<blockquote[\s\S]*?<\/blockquote>/gi, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        if (/([A-ZÀ-Ú][a-zà-ú]+(?:\s+[a-zà-ú]+){1,2})\s+\1\b/.test(body)) {
+          dupShadowHeaders++;
+          issues.push(`${d.name}: cabeçalho-sombra duplicado na biografia`);
+        }
+      } else if (k.startsWith('!actors.items!') && d.type === 'poder') {
+        const desc = String(d.system?.description?.value || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        if (/([.!?])\s+e\s+[A-ZÀ-Ú][a-zà-ú]+/.test(desc)) dotEGlyphs++;
+        const fm = desc.match(/[A-ZÀ-Ú][a-zà-úA-ZÀ-Ú,!\- ]{2,35}\((?:Padr[ãa]o|Movimento|Livre|Completa|Rea[çc][ãa]o)(?:,\s*\+?\d+\s*PM)?\)/);
+        if (fm && !/Sub-op[çc][ãa]o de|Recarga \(movimento\)/i.test(desc.slice(Math.max(0, fm.index - 12), fm.index + fm[0].length))) {
+          fusedPowerActions++;
+        }
+      }
+    }
+    console.log(`  Pack de atores: ${actors.length} atores | issues D24/D27/D31: ${issues.length} | dupShadowHeaders: ${dupShadowHeaders} | dotEGlyphs: ${dotEGlyphs} | fusedPowerActions: ${fusedPowerActions} | pasta "Atores": ${genericAtores} | detalhes.movimento redundante: ${redundantMov}`);
     for (const i of issues.slice(0, 20)) console.log(`    ❌ ${i}`);
   } else {
     console.log('  Pack de atores: (não encontrado)');

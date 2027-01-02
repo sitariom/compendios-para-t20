@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.9.4 - 2027-01-02
+
+- **Cabeçalhos-sombra genéricos (**Gate D31**), limpeza de glifos `. e [A-Z]` + **`+19` poderes atômicos** no Bestiário, **`system.armadura.penalidade <= 0`** (**Gate D29**), **`audit:pdf` v6** e **Regra 55** (OpenSpec/SDD)**:
+  - **`PUB-BESTIARIO-DE-ARTON` — `2` cabeçalhos-sombra duplicados corrigidos (`verified-fixes.json`: `130` chaves):** `Saqueador Pugilista` (PDF p. 157, removido `"Salamandra plebeia Salamandra plebeia"`) e `Vestígio da Encruzilhada` (PDF pp. 170–171, removido quadro lateral e `"Vestígio da Vestígio da encruzilhada"`).
+  - **`PUB-BESTIARIO-DE-ARTON` — `19` habilidades atômicas separadas (`pub-best-art-ameacas`: `2.075 → 2.094` chaves, `1.360 → 1.379` itens):** `splitAtomicAbilities()` (`scripts/bestiario-de-arton/parse-bestiario-utils.js`) agora remove o glifo de fonte PDF `([.!?])\s+e\s+(?=[A-ZÀ-Ú])` → `$1 ` e aceita `+[,!]?` em tokens de título (mantendo `+` para nunca truncar artigos isolados como `O`), separando **`Catóblepa :: Olhar Letal`**, **`Anão Brigão :: Parô, Paró!`**, **`Vestígio da Encruzilhada :: Vislumbrar as Ramificações`**, **`Hipogrifo de Nimb :: Sorte dos Loucos`** (corrigida em `verified-fixes.json`) e mais `15` habilidades.
+  - **`PUB-HEROIS-DE-ARTON` (`11` itens) e `PUB-DEUSES-DE-ARTON` (`2` itens) — `system.armadura.penalidade <= 0`:** corrigida `makeArmorEntry()` em `scripts/herois-de-arton/helpers.js` (`penalidade: penalidade > 0 ? -penalidade : penalidade`) e `penalidade: -4` em `Armadura do Julgamento` e `Armadura de Arsenal` (`POS_PENALIDADE_COUNT: 0` em todas as `7` publicações `PUB-*`).
+  - **Gates endurecidos & `audit:pdf` v6:** `scripts/lib/d29-universal-schema-rules.js` agora bloqueia cabeçalho-sombra duplicado genérico (2–3 palavras repetidas, Gate D31) e `system.armadura.penalidade > 0` (Gate D29). `scripts/audit-pdf-completeness.js` (`v6`) passa a reportar `dupShadowHeaders`, `dotEGlyphs` e `fusedPowerActions`.
+  - **OpenSpec & Regressões (`Regra 55`):** nova change `openspec/changes/2027-01-02-v3-9-4-dup-headers-glyph-split-armor-penalidade/`, specs atualizados (`actors-specification`, `items-specification`, `audit-validation-remediation-loop`) e regressões em `scripts/test-v3-gates.js`.
+  - **Verificação:** `validate-spec-conformance.js` (**`133.836` checagens | `0` erros** · `Gate D5`: **`8.201`** `@UUID` · `Gate D12`: **`74`** packs `PUB-*`), `npm run test:v3` (**`57/57`**), `node scripts/audit.js` (**`100%` / `139` packs**), `audit:pdf` v6 `--strict` (**`issues D24/D27/D31: 0 | dupShadowHeaders: 0 | dotEGlyphs: 0 | fusedPowerActions: 3`** [apenas as 3 `Parte:` modulares de *Judara*]), `openspec validate --specs` (**`15/15`**), `codegraph sync` (**`8`** arquivos / **`113`** nós), `qmd update` (**`10/10`** coleções).
+
 ## v3.9.3 - 2027-01-02
 
 - **Auditoria brutal de todas as `794` biografias de NPCs nas `7` publicações `PUB-*`, correção das `17` biografias irregulares/caudas finais de `PUB-BESTIARIO-DE-ARTON`, **Gate D31 v3** (regras/PM/dados/CD/ações/descontos/cabeçalhos duplicados), sincronismo do parser `BIO_STAT_LEAK_RX` e **Regra 54** (OpenSpec/SDD)**:

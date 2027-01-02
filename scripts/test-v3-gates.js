@@ -1712,7 +1712,30 @@ test('Gate D25 bloqueia chaves inválidas em !actors.items.effects! e Gate D31 b
         _id: 'r2', type: 'npc', name: 'Falso Vidente Teste',
         system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: 'T', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>º ou 2º círculo são vendidos com 20% de desconto.</p>' } } }
       }
+    },
+    {
+      key: '!actors!r3',
+      doc: {
+        _id: 'r3', type: 'npc', name: 'Saqueador Teste',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: 'T', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Salamandra plebeia Salamandra plebeia guerreiros das Sanguinárias.</p>' } } }
+      }
+    },
+    {
+      key: '!items!a1',
+      doc: {
+        _id: 'a1', type: 'equipamento', name: 'Armadura Penalidade Positiva',
+        system: { tipo: 'pesada', preco: 100, espacos: 5, armadura: { value: 6, penalidade: 5, maxAtr: 4 } }
+      }
     }
   ], { strict: true });
   assert.ok(v3Errs.filter((e) => e.message.includes('bloco de regra')).length >= 2);
+  assert.ok(v3Errs.some((e) => e.message.includes('cabeçalho duplicado')));
+  assert.ok(v3Errs.some((e) => e.message.includes('armadura.penalidade')));
+
+  // Regressão splitAtomicAbilities: glifo PDF ". e " (Catóblepa -> Olhar Letal) e pontuação em título (Anão Brigão -> Parô, Paró!)
+  const { splitAtomicAbilities } = require('./bestiario-de-arton/parse-bestiario-utils');
+  const catNames = splitAtomicAbilities('Mugido Enganador (Movimento) Atrai criaturas em 30m. Encantamento. e Olhar Letal No início do turno, teste de Reflexos.', 'Catóblepa', 'Muuu.').map((i) => i.name);
+  assert.ok(catNames.includes('Mugido Enganador') && catNames.includes('Olhar Letal'), `Catóblepa split falhou: ${catNames}`);
+  const anaoNames = splitAtomicAbilities('Puxar Briga (Completa) Incita uma briga na taverna. Uma vez por cena. Parô, Paró! (Reação) Finge rendição dramática.', 'Anão Brigão', 'Ei!').map((i) => i.name);
+  assert.ok(anaoNames.includes('Puxar Briga') && anaoNames.includes('Parô, Paró!'), `Anão Brigão split falhou: ${anaoNames}`);
 });
