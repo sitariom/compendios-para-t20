@@ -1661,6 +1661,19 @@ const {
   D27_STRICT_MATERIALS,
   checkPackD27Fidelity
 } = require('./lib/d27-actor-fidelity-rules');
+const { checkUniversalPackRules } = require('./lib/d29-universal-schema-rules');
+
+function checkV3UniversalSchema(material, packName, docs) {
+  let checked = 0;
+  let bad = 0;
+  ok();
+  checked++;
+  for (const iss of checkUniversalPackRules(docs, { strict: true })) {
+    bad++;
+    fail(material, `${packName} → ${iss.where}`, iss.message);
+  }
+  return { checked, bad, warns: 0 };
+}
 
 function checkV3D27Fidelity(material, packName, docs) {
   let checked = 0;
@@ -1720,6 +1733,7 @@ async function validateMaterial(materialId, slug, { statblock = true } = {}) {
     checkV3OriginEffects(materialId, packName, docs);
     checkV3D26Hygiene(materialId, packName, docs);
     checkV3D27Fidelity(materialId, packName, docs);
+    checkV3UniversalSchema(materialId, packName, docs);
     for (const { doc } of docs) {
       if (doc.type === 'npc' || doc.type === 'hazard') {
         actors++;
@@ -1941,6 +1955,7 @@ module.exports = {
   checkV3OriginEffects,
   checkV3D26Hygiene,
   checkV3D27Fidelity,
+  checkV3UniversalSchema,
   SIGN_OBSERVADOR,
   BIO_MARKERS
 };

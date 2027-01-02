@@ -75,7 +75,7 @@ const ICONS = {
   oleo: 'systems/tormenta20/icons/itens/gerais/oleo.webp',
   veneno: 'systems/tormenta20/icons/itens/gerais/veneno.webp',
   pocao: 'systems/tormenta20/icons/itens/itens-magicos/pocao-oleo.webp',
-  pergaminho: 'systems/tormenta20/icons/svg/scroll-unfurled.svg',
+  pergaminho: 'systems/tormenta20/icons/itens/gerais/organizador-de-pergaminhos.webp',
   amuleto: 'systems/tormenta20/icons/itens/itens-magicos/amuleto.webp',
   anel: 'systems/tormenta20/icons/itens/itens-magicos/anel.webp',
   botas: 'systems/tormenta20/icons/itens/itens-magicos/botas-velozes.webp',
@@ -103,12 +103,12 @@ const ICONS = {
   furtivo: 'systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp',
   venenoPoder: 'systems/tormenta20/icons/poderes/ameacas/veneno.webp',
   visao: 'systems/tormenta20/icons/poderes/ameacas/visao-ampla.webp',
-  // SVG seguros do sistema (fallback verificado)
-  svgSkills: 'systems/tormenta20/icons/svg/skills.svg',
+  // Fallbacks verificados em .webp (zero SVG em macros/tabelas/itens v3)
+  svgSkills: 'systems/tormenta20/icons/poderes/destino.webp',
   svgArmor: 'systems/tormenta20/icons/svg/armor-vest.svg',
   svgPotion: 'systems/tormenta20/icons/svg/potion-ball.svg',
-  svgScroll: 'systems/tormenta20/icons/svg/scroll-unfurled.svg',
-  svgChair: 'systems/tormenta20/icons/svg/armchair.svg'
+  svgScroll: 'systems/tormenta20/icons/itens/gerais/organizador-de-pergaminhos.webp',
+  svgChair: 'systems/tormenta20/icons/itens/gerais/colecao-de-livros.webp'
 };
 
 // Índice em cache de todos os ícones verificados do sistema

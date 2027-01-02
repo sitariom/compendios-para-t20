@@ -225,7 +225,12 @@ function buildRacas() {
       folderPath: ['Racial', 'Salamandra'],
       execucao: 'free',
       custo: 2,
-      description: 'Você recebe +2 em Ofício (ferreiro) e pode gastar 2 PM para causar +1d6 pontos de dano de fogo com seus ataques até o fim da cena.'
+      description: 'Você recebe +2 em Ofício (ferreiro) e pode gastar 2 PM para causar +1d6 pontos de dano de fogo com seus ataques até o fim da cena.',
+      effects: [{
+        name: 'Calor Natural (+2 Ofício ferreiro)',
+        disabled: false,
+        changes: [{ key: 'system.pericias.ofic.outros', mode: 2, value: '2', priority: 20 }]
+      }]
     }),
     addP({
       name: 'Cauda (Salamandra)',
@@ -313,6 +318,8 @@ function buildRacas() {
       effects.push({ name: 'Predador Sorrateiro (+5 Furtividade)', disabled: false, changes: [{ key: 'system.pericias.furt.outros', mode: 2, value: '5', priority: 20 }] });
     } else if (bName === 'Passo Vampírico') {
       effects.push({ name: 'Passo Vampírico (+3m)', disabled: false, changes: [{ key: 'system.attributes.movement.walk.base', mode: 2, value: '3', priority: 20 }] });
+    } else if (bName === 'Resiliência Sombria') {
+      effects.push({ name: 'Resiliência Sombria (RD 5/luz)', disabled: false, changes: [{ key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '5', priority: 20 }] });
     }
     addP({
       name: `Bênção Vampírica: ${bName}`,

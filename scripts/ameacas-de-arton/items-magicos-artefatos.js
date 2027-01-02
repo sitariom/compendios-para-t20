@@ -149,7 +149,7 @@ function buildMagicosArtefatos() {
         criticoMargem: 17,
         criticoMultiplicador: 3,
         alcance: 'curto',
-        proposito: 'distancia',
+        proposito: 'disparo',
         proficiencia: 'fogo',
         preco: 72250,
         espacos: 1,

@@ -18,9 +18,10 @@ const { ClassicLevel } = require('classic-level');
 const { registrarPack } = require('./packs');
 const { isVerifiedIconPath } = require('../icon-resolver');
 const { buildRollTable, buildJournalEntry, buildMacro } = require('../create-entry');
-const { D24_STRICT_MATERIALS, checkActorTokenRules } = require('./d24-token-rules');
+const { D24_STRICT_MATERIALS, checkActorTokenRules, stripRedundantSpeedText } = require('./d24-token-rules');
 const { D25_STRICT_MATERIALS, checkOriginAndResistanceEffects } = require('./d25-origin-rules');
 const { D27_STRICT_MATERIALS } = require('./d27-actor-fidelity-rules');
+const { checkUniversalPackRules, inferDamageAndHealRolls } = require('./d29-universal-schema-rules');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const MODULE_PATH = path.join(ROOT, 'module.json');
@@ -371,6 +372,27 @@ function validateSpec(spec) {
     }
   }
 
+  // Gate D29: contrato universal multi-tipo (atores + todos os subtipos de item)
+  const d29Docs = [];
+  for (const a of spec.actors || []) {
+    const doc = a.actorDoc || a.actor || a;
+    d29Docs.push({ key: `!actors!${doc._id || 'x'}`, doc });
+    for (const si of (a.embeddedDocs || a.embedded || [])) {
+      if (si.typePath === '!actors.items!') d29Docs.push({ key: `!actors.items!${doc._id || 'x'}.${si.doc?._id || 'y'}`, doc: si.doc });
+    }
+  }
+  for (const it of spec.items || []) {
+    const doc = it.item || it;
+    const itemId = doc._id || 'x';
+    d29Docs.push({ key: `!items!${itemId}`, doc });
+    for (const ef of (it.effects || [])) {
+      d29Docs.push({ key: `!items.effects!${itemId}.${ef._id || 'e'}`, doc: ef });
+    }
+  }
+  for (const iss of checkUniversalPackRules(d29Docs, { strict: true })) {
+    if (iss.severity === 'error') errors.push(`[${spec.id}/${iss.where}] ${iss.message}`);
+  }
+
   return errors;
 }
 
@@ -465,6 +487,26 @@ async function buildAndWriteMaterial(spec, { apply = false } = {}) {
   for (const entry of spec.actors || []) {
     const doc = entry.actorDoc || entry.actor || entry;
     const embedded = entry.embeddedDocs || entry.embedded || [];
+    doc.system = doc.system || {};
+    doc.system.detalhes = doc.system.detalhes || {};
+    if (!String(doc.system.detalhes.source || '').trim() && spec.titulo) {
+      doc.system.detalhes.source = spec.titulo;
+    }
+    if (doc.type === 'npc' && doc.system.detalhes.movimento) {
+      doc.system.detalhes.movimento = stripRedundantSpeedText(doc.system.detalhes.movimento);
+    }
+    for (const sub of embedded) {
+      if (sub.typePath === '!actors.items!' && sub.doc?.type === 'poder') {
+        const curRolls = Array.isArray(sub.doc.system?.rolls) ? sub.doc.system.rolls : [];
+        if (curRolls.length === 0) {
+          const inferred = inferDamageAndHealRolls(sub.doc);
+          if (inferred.length > 0) {
+            sub.doc.system = sub.doc.system || {};
+            sub.doc.system.rolls = inferred;
+          }
+        }
+      }
+    }
     doc.folder = resolveDocFolder('Actor', doc, entry);
     assignDeterministicSubIds(spec.id, 'actor', doc, embedded);
     push('Actor', doc.type, `!actors!${doc._id}`, doc);
@@ -477,6 +519,19 @@ async function buildAndWriteMaterial(spec, { apply = false } = {}) {
   for (const entry of spec.items || []) {
     const doc = entry.item;
     const effs = entry.effects || [];
+    if (doc.type === 'equipamento' && doc.system) {
+      doc.system.equipado = false;
+    }
+    if (doc.type === 'consumivel') {
+      const curRolls = Array.isArray(doc.system?.rolls) ? doc.system.rolls : [];
+      if (curRolls.length === 0) {
+        const inferred = inferDamageAndHealRolls(doc);
+        if (inferred.length > 0) {
+          doc.system = doc.system || {};
+          doc.system.rolls = inferred;
+        }
+      }
+    }
     doc.folder = resolveDocFolder('Item', doc, entry);
     doc._id = detId(`${spec.id}:item:${doc.type}:${doc.name}`);
     const effIds = [];

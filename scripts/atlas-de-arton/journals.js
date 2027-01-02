@@ -21,7 +21,7 @@ function buildJournals({ actors = [], items = [], tables = [], macros = [] }) {
   const itemDocs = items.map((e) => e.item);
   const origens = items.filter((e) => e.item.system?.subtipo === 'origem').map((e) => e.item);
   const parceiros = items.filter((e) => e.item.name.startsWith('Parceiro:')).map((e) => e.item);
-  const regras = items.filter((e) => e.item.name.startsWith('Regra:')).map((e) => e.item);
+  const regras = items.filter((e) => e.item.name.startsWith('Regra:') || e.item.name === 'Presente de Wynlla').map((e) => e.item);
   const equip = itemDocs.filter((i) => ['arma', 'equipamento', 'consumivel', 'tesouro'].includes(i.type));
 
   const regiaoMap = new Map();

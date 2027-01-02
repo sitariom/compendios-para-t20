@@ -774,7 +774,18 @@ function buildPoderesGerais() {
       img: 'systems/tormenta20/icons/poderes/ameacas/taticas-alcateia.webp',
       folderPath: ['Geral', 'Geral', 'Parceiros'],
       tags: ['Heróis de Arton', 'Parceiro', 'Treinador'],
-      description: '<p><strong>Parceiro Especial (Treinador, pp. 20–21):</strong> O melhor amigo é um parceiro especial com ficha própria (<em>Animal</em>, <em>Construto</em>, <em>Espírito</em>, <em>Monstro</em> ou <em>Morto-Vivo</em>; porte Pequeno, Médio ou Grande). Age em alcance curto, começa com <strong>2 truques</strong> e recebe +1 truque a cada 3 níveis do treinador (4º, 7º, 10º, 13º, 16º e 19º). Se morrer, você fica atordoado por 1d4 rodadas e precisa de 1 mês de trabalho para treinar um novo.</p>'
+      description: '<p><strong>Parceiro Especial (Treinador, pp. 20–21):</strong> O melhor amigo é um parceiro especial com ficha própria (<em>Animal</em>, <em>Construto</em>, <em>Espírito</em>, <em>Monstro</em> ou <em>Morto-Vivo</em>; porte Pequeno, Médio ou Grande). Age em alcance curto, começa com <strong>2 truques</strong> e recebe +1 truque a cada 3 níveis do treinador (4º, 7º, 10º, 13º, 16º e 19º). Se morrer, você ficou atordoado por 1d4 rodadas e precisa de 1 mês de trabalho para treinar um novo.</p>',
+      effects: [
+        buildActiveEffect({
+          name: 'Parceiro: Melhor Amigo — Especial (Treinador)',
+          img: 'systems/tormenta20/icons/poderes/ameacas/taticas-alcateia.webp',
+          disabled: true,
+          transfer: true,
+          origin: 'Parceiro: Melhor Amigo',
+          description: 'Ative para lembrar que seu Melhor Amigo atua em alcance curto (2 truques iniciais, +1 a cada 3 níveis).',
+          changes: []
+        })
+      ]
     })
   ];
 }

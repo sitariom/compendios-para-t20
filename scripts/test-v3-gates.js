@@ -23,6 +23,7 @@ function makeValidNpc(overrides = {}) {
     pericias: { luta: 7, inic: 4, perc: 3, fort: 4, refl: 4, vont: 3 },
     tokenTexture: TOK,
     img: TOK,
+    source: 'Teste, p. 1',
     biography: buildCanonicalBiography({
       nome: 'Guardiã Teste',
       citacao: 'Nenhum intruso cruza esta soleira!',
@@ -64,6 +65,7 @@ function makeValidNpc(overrides = {}) {
 test('v3-pack-writer exige chatFlavor imersivo e biografia >= 180 chars por padrão', () => {
   const okActor = makeValidNpc();
   okActor.actorDoc._id = detId('TEST:actor:Guardiã Teste');
+  okActor.actorDoc.system.detalhes.source = 'Teste, p. 1';
   assert.deepEqual(
     validateSpec({ id: 'TEST', packPrefix: 'test', basePath: 'packs/test', actors: [okActor] }),
     []
@@ -1134,11 +1136,12 @@ test('Integridade estrutural de PUB-ATLAS-DE-ARTON (9 packs, 5 perigos, 66 orige
   const podDocs = await readDocs('pub-atlas-art-poderes');
   const poderes = podDocs.filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
   const pFolders = podDocs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => d);
-  assert.equal(poderes.length, 79);
+  assert.equal(poderes.length, 80);
   assert.equal(poderes.filter((p) => p.name.startsWith('Origem: ')).length, 66);
   assert.equal(poderes.filter((p) => p.name.startsWith('Parceiro: Alikunhá ')).length, 6);
   assert.equal(poderes.filter((p) => p.name.startsWith('Parceiro: ')).length, 10);
   assert.equal(poderes.filter((p) => p.name.startsWith('Regra: ')).length, 3);
+  assert.ok(poderes.some((p) => p.name === 'Presente de Wynlla'), 'Presente de Wynlla (PDF p. 113) deve existir em pub-atlas-art-poderes');
   assert.ok(poderes.every((p) => !String(p.img || '').includes('icons/svg/')));
   assert.ok(pFolders.some((f) => f.name === 'Origens Regionais' && !f.folder));
 
@@ -1199,7 +1202,7 @@ test('Gate D25 bloqueia chaves inexistentes em tracos.resistencias (crash res.bo
   assert.equal(okRes.bad, 0);
 });
 
-test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/perigo, 7 raças, 103 poderes, 2 magias, 3 armas, 3 equip, 7 cons, 23 tes, 10 tab, 7 diários, 7 macros, Errata p. 190)', async () => {
+test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 187 atores/perigo, 7 raças, 108 poderes, 2 magias, 3 armas, 3 equip, 7 cons, 23 tes, 10 tab, 7 diários, 7 macros, Errata p. 190)', async () => {
   const pathMod = require('path');
   const { withReadOnlyPack } = require('./pack-discovery');
   const base = pathMod.join(__dirname, '..', 'packs', 'publicacoes', 'bestiario-de-arton');
@@ -1216,7 +1219,7 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/per
   const hazards = actorDocs.filter(([k, d]) => k.startsWith('!actors!') && d.type === 'hazard').map(([, d]) => d);
   const aFolders = actorDocs.filter(([k]) => k.startsWith('!folders!')).map(([, d]) => d);
   const embeddedWeapons = actorDocs.filter(([k, d]) => k.startsWith('!actors.items!') && d.type === 'arma').map(([, d]) => d);
-  assert.equal(npcs.length, 182);
+  assert.equal(npcs.length, 186);
   assert.equal(hazards.length, 1);
   assert.ok(npcs.every((a) => String(a.prototypeToken?.texture?.src || '').includes('/assets/tokens/2mtt/')));
   assert.ok(!aFolders.some((f) => f.name === 'Atores' && !f.folder));
@@ -1262,6 +1265,27 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/per
   const megaItems = actorDocs.filter(([k]) => k.startsWith(`!actors.items!${megapeia._id}.`)).map(([, d]) => d);
   assert.ok(megaItems.some((i) => i.name === 'Atropelamento'));
   assert.ok(!megaItems.some((i) => /Nagah/i.test(i.name)), 'Megapeia não pode conter vazamento de Nagah Pugilista');
+  // Pesadelos completos (Judara, 4 Mestres conhecidos + genérico, Pesadelo Primordial, caudas independentes) + Rhayrachay + Javali limpo
+  for (const mName of ['Mestre do Pesadelo', 'Arquean, Mestre do Pesadelo do Desastre', 'Zulfahar, Mestre do Pesadelo do Fracasso', 'Daennya, Mestra do Pesadelo da Perseguição', 'Tolzir, Mestre do Pesadelo da Morte']) {
+    const mAct = npcs.find((a) => a.name === mName);
+    assert.ok(mAct, `Mestre ausente: ${mName}`);
+    const mItems = actorDocs.filter(([k]) => k.startsWith(`!actors.items!${mAct._id}.`)).map(([, d]) => d);
+    assert.ok(mItems.some((i) => i.name === 'Pesadelo Primordial'), `${mName} deve ter Pesadelo Primordial`);
+    for (const tail of ['Cauda-espinho', 'Cauda-ferrão', 'Cauda-lâmina', 'Cauda-tentáculo']) {
+      assert.ok(mItems.some((i) => i.type === 'poder' && i.name === tail), `${mName} deve ter poder ${tail}`);
+      assert.ok(mItems.some((i) => i.type === 'arma' && i.name === tail), `${mName} deve ter arma ${tail}`);
+    }
+  }
+  const judara = npcs.find((a) => a.name === 'Judara, Soberana dos Pesadelos');
+  const jItems = actorDocs.filter(([k]) => k.startsWith(`!actors.items!${judara._id}.`)).map(([, d]) => d);
+  assert.ok(jItems.some((i) => i.name === 'Epítome do Pesadelo'));
+  assert.ok(jItems.some((i) => i.name === 'Vilã Modular'));
+  assert.equal(jItems.filter((i) => i.name.startsWith('Parte: ')).length, 3);
+  assert.equal(jItems.filter((i) => i.name.startsWith('Pesadelo de ')).length, 4);
+  const rhay = npcs.find((a) => a.name === 'Rhayrachay');
+  assert.ok(actorDocs.some(([k, d]) => k.startsWith(`!actors.items!${rhay._id}.`) && d.name === 'Sopro'));
+  const javali = npcs.find((a) => a.name === 'Javali');
+  assert.ok(!/Per[íi]cias\s+Atletismo|Equipamento\s+Armadura/i.test(javali.system?.detalhes?.biography?.value || ''));
   // Errata p. 190 spot-checks
   assert.equal(npcs.find((a) => a.name === 'Grifilho').system.detalhes.tipo, 'ani');
   assert.equal(npcs.find((a) => a.name === 'Nogg').system.detalhes.tipo, 'con');
@@ -1280,7 +1304,9 @@ test('Integridade estrutural de PUB-BESTIARIO-DE-ARTON (11 packs, 183 atores/per
   assert.equal(magias.find((m) => m.name === 'Conjurar Noggs').system.escola, 'con');
 
   const poderes = (await readDocs('pub-best-art-poderes')).filter(([k]) => k.startsWith('!items!')).map(([, d]) => d);
-  assert.equal(poderes.length, 103);
+  assert.equal(poderes.length, 108);
+  assert.ok(poderes.some((p) => p.name === 'Pesadelo Primordial'));
+  assert.equal(poderes.filter((p) => /^Pesadelo de (Desastre|Fracasso|Perseguição|Morte)$/.test(p.name)).length, 4);
   const parceiros = poderes.filter((p) => p.name.startsWith('Parceiro: '));
   assert.equal(parceiros.length, 26);
   assert.ok(parceiros.every((p) => Array.isArray(p.effects) && p.effects.length > 0), 'Todos os 26 Parceiros devem ter ActiveEffects');
@@ -1365,4 +1391,138 @@ test('Gate D27 bloqueia poder blob/lixo, empunhadura uma-mao, proposito inválid
   assert.ok(errs.some((e) => e.message.includes('Parceiro sem ActiveEffects')));
   assert.ok(errs.some((e) => e.message.includes('equipado=true')));
   assert.ok(errs.some((e) => e.message.includes('system.tipo="arma"')));
+});
+
+test('Gate D28 bloqueia vazamento de statblock na biografia e títulos corrompidos de poderes', () => {
+  const { checkPackD27Fidelity } = require('./lib/d27-actor-fidelity-rules');
+  const leakedBio = [
+    '<blockquote style="border-left:5px solid #800000">"Fala única."</blockquote>',
+    '<blockquote style="border-left:5px solid #006400">"Reporte único."</blockquote>',
+    '<p>Descrição inicial. Perícias Atletismo +9, Furtividade +4. Equipamento Armadura de couro.</p>',
+    '<p>Fonte: Bestiário de Arton, p. 10</p>'
+  ].join('');
+  const bad = [
+    { key: '!actors!a1', doc: { type: 'npc', name: 'Javali Teste', system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { resistencias: '', biography: { value: leakedBio } } } } },
+    { key: '!actors.items!a1.p1', doc: { type: 'poder', name: 'Aspecto de Aspecto de Megalokk' } },
+    { key: '!actors.items!a1.p2', doc: { type: 'poder', name: 'Elfa-do-gelo Elfa-do-gelo' } },
+    { key: '!actors.items!a1.p3', doc: { type: 'poder', name: 'Traço Especial (• Cauda)' } },
+    { key: '!actors.items!a1.p4', doc: { type: 'poder', name: 'Pesadelo de' } }
+  ];
+  const errs = checkPackD27Fidelity(bad, { strict: true });
+  assert.ok(errs.some((e) => e.message.includes('Gate D28') && e.message.includes('Perícias')), 'Deve bloquear vazamento de Perícias na bio');
+  assert.ok(errs.filter((e) => e.message.includes('título corrompido')).length === 4, 'Deve bloquear os 4 títulos corrompidos');
+});
+
+test('Gate D29 valida todos os subtipos (npc, hazard, arma, equipamento, consumivel, tesouro, magia, poder, classe, race, comodo) sem falso positivo', () => {
+  const { checkUniversalPackRules } = require('./lib/d29-universal-schema-rules');
+  const okProse = [
+    {
+      key: '!actors!a0',
+      doc: {
+        type: 'npc',
+        name: 'Guerreiro Teste',
+        system: {
+          attributes: { movement: { walk: { base: 9, bonus: [] } } },
+          tracos: { resistencias: { dano: { base: 5 } } },
+          detalhes: { source: 'Teste, p. 1', biography: { value: '<blockquote>"Lute!"</blockquote><blockquote>"Relato."</blockquote><p>No combate corpo a corpo se destaca pela bravura.</p><p>Fonte: Teste, p. 1</p>' } }
+        }
+      }
+    },
+    { key: '!items!c1', doc: { type: 'classe', name: 'Frade Teste', system: { pvPorNivel: 3, pmPorNivel: 6 } } }
+  ];
+  assert.equal(checkUniversalPackRules(okProse, { strict: true }).length, 0, 'Prosa "combate corpo a corpo se" não deve gerar falso positivo');
+
+  const badDocs = [
+    { key: '!actors!a1', doc: { type: 'npc', name: 'NPC Plano', system: { attributes: { movement: { walk: 9 } }, tracos: { resistencias: { magia: {} } }, detalhes: { biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Perícias Atletismo +9.</p>' } } } } },
+    { key: '!actors!h1', doc: { type: 'hazard', name: 'Perigo Vazio', system: { detalhes: {} } } },
+    { key: '!items!w1', doc: { type: 'arma', name: 'E Espada', system: { proposito: 'ataque-a-distancia', empunhadura: 'uma-mao', dano: '', preco: -1, espacos: 1 } } },
+    { key: '!items!e1', doc: { type: 'equipamento', name: 'Eq Ruim', system: { tipo: 'arma', preco: 10, espacos: 1 } } },
+    { key: '!items!cn1', doc: { type: 'consumivel', name: 'Poção Zero', system: { preco: -5, qtd: 0, espacos: 1 } } },
+    { key: '!items!t1', doc: { type: 'tesouro', name: 'Gema', system: { preco: 100, espacos: 0, description: { value: '' } } } },
+    { key: '!items!m1', doc: { type: 'magia', name: 'Magia Inválida', system: { circulo: 9, tipo: 'xyz', escola: 'zzz' } } },
+    { key: '!actors.items!a1.p1', doc: { type: 'poder', name: 'Prece de' } },
+    { key: '!items!cl1', doc: { type: 'classe', name: 'Classe Inválida', system: {} } },
+    { key: '!items!r1', doc: { type: 'race', name: 'Raça Inválida', system: {} } },
+    { key: '!items!cm1', doc: { type: 'comodo', name: 'Cômodo Negativo', system: { preco: -10 } } }
+  ];
+  const errs = checkUniversalPackRules(badDocs, { strict: true }).filter((i) => i.severity === 'error');
+  for (const tag of ['[npc]', '[hazard]', '[arma]', '[equipamento]', '[consumivel]', '[tesouro]', '[magia]', '[poder]', '[classe]', '[race]', '[comodo]']) {
+    assert.ok(errs.some((e) => e.message.includes(tag)), `Gate D29 deve reportar erro para ${tag}`);
+  }
+});
+
+test('stripRedundantSpeedText preserva vírgula decimal e inferDamageAndHealRolls infere rolagens canônicas sem falsos positivos', () => {
+  const { stripRedundantSpeedText } = require('./lib/d24-token-rules');
+  const { inferDamageAndHealRolls } = require('./lib/d29-universal-schema-rules');
+
+  assert.equal(stripRedundantSpeedText('1,5m (1q), natação 3m (2q)'), '');
+  assert.equal(stripRedundantSpeedText('9m (6q), sem redução por terreno difícil'), 'sem redução por terreno difícil');
+  assert.equal(stripRedundantSpeedText('6m (4q), voo 12m (8q)'), '');
+
+  const heal = inferDamageAndHealRolls({ type: 'consumivel', name: 'Poção', system: { description: { value: '<p>Cura 2d8+2 PV.</p>' } } });
+  assert.equal(heal.length, 1);
+  assert.equal(heal[0].parts[0][0], '2d8+2');
+  assert.equal(heal[0].parts[0][1], 'curapv');
+
+  const pmRec = inferDamageAndHealRolls({ type: 'consumivel', name: 'Essência de mana', system: { description: { value: '<p>Você recupera 1d4 PM.</p>' } } });
+  assert.equal(pmRec.length, 1);
+  assert.equal(pmRec[0].parts[0][1], 'curapm');
+
+  const poison = inferDamageAndHealRolls({ type: 'consumivel', name: 'Peçonha comum', system: { description: { value: '<p>A vítima perde 1d12 pontos de vida.</p>' } } });
+  assert.equal(poison.length, 1);
+  assert.equal(poison[0].parts[0][1], 'perda');
+
+  const pmLoss = inferDamageAndHealRolls({ type: 'poder', name: 'Pesadelo de Fracasso', system: { description: { value: '<p>A criatura perde 1d6 PM.</p>' } } });
+  assert.equal(pmLoss.length, 1);
+  assert.equal(pmLoss[0].type, 'formula');
+
+  const fire = inferDamageAndHealRolls({ type: 'consumivel', name: 'Bomba', system: { description: { value: '<p>Criaturas sofrem 6d6 pontos de dano de fogo.</p>' } } });
+  assert.equal(fire.length, 1);
+  assert.equal(fire[0].parts[0][1], 'fogo');
+
+  // Negativos: Parceiro, redução de dano de queda, duração em dias, invocação
+  assert.equal(inferDamageAndHealRolls({ type: 'poder', name: 'Parceiro: Grifilho', system: { description: { value: '<p>Causa 2d6 pontos de dano de fogo.</p>' } } }).length, 0);
+  assert.equal(inferDamageAndHealRolls({ type: 'consumivel', name: 'Baga Celeste Cozida', system: { description: { value: '<p>O dano de queda que você sofre é reduzido em –1d6.</p>' } } }).length, 0);
+  assert.equal(inferDamageAndHealRolls({ type: 'poder', name: 'Filactério', system: { description: { value: '<p>Retorna recuperado em 1d10 dias.</p>' } } }).length, 0);
+  assert.equal(inferDamageAndHealRolls({ type: 'poder', name: 'Crias', system: { description: { value: '<p>Cospe 2d6 serpentes em alcance curto.</p>' } } }).length, 0);
+});
+
+test('Gate D30 valida integridade integral de magias e efeitos onuse (aprimoramentos + description)', () => {
+  const { checkUniversalPackRules } = require('./lib/d29-universal-schema-rules');
+  const badSpell = [
+    {
+      key: '!items!sp1',
+      doc: {
+        _id: 'sp1',
+        type: 'magia',
+        name: 'Conjurar Teste',
+        system: {
+          circulo: 2, tipo: 'arc', escola: 'con',
+          aprimoramentos: [],
+          description: { value: '<p>Efeito base.</p><p><strong>+2 PM:</strong> aumenta em +1.</p>' }
+        }
+      }
+    },
+    {
+      key: '!items.effects!sp1.ef1',
+      doc: { _id: 'ef1', name: '+2 PM: +1', description: '', flags: { tormenta20: { onuse: true, custo: '2', tormenta20: { aumenta: true } } } }
+    },
+    {
+      key: '!items!cn2',
+      doc: { _id: 'cn2', type: 'consumivel', name: 'Poção Sem Roll', system: { preco: 30, qtd: 1, espacos: 0.5, description: { value: '<p>Cura 2d8+2 PV.</p>' }, rolls: [] } }
+    },
+    {
+      key: '!actors!aNoSrc',
+      doc: {
+        _id: 'aNoSrc', type: 'npc', name: 'NPC Sem Fonte',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } } }, detalhes: { source: '', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Texto limpo.</p>' } } }
+      }
+    }
+  ];
+  const errs = checkUniversalPackRules(badSpell, { strict: true });
+  assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('aprimoramentos está vazio')));
+  assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('sem e.description')));
+  assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('aninhado')));
+  assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('[consumivel]')));
+  assert.ok(errs.some((e) => e.message.includes('Gate D30') && e.message.includes('source ausente')));
 });

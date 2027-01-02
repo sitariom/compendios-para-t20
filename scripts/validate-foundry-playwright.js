@@ -217,7 +217,7 @@ async function launchChromium(pw, headless = true) {
  * moram as magias e os poderes das fichas — a classe de defeito que passou batida no
  * Playwright até a v2.4.3. Amostra os subtipos pedidos de cada ator amostrado.
  */
-async function embeddedSamplesFromPacks(actorSamples, subtipos = ['magia', 'poder']) {
+async function embeddedSamplesFromPacks(actorSamples, subtipos = ['arma', 'equipamento', 'magia', 'poder']) {
   const { ClassicLevel } = require('classic-level');
   const colecoes = new Map();
   for (const ator of actorSamples) {
@@ -651,6 +651,24 @@ async function runSmokeValidation(page, contextInfo) {
   const localPacksCount = Array.isArray(localMod?.packs) ? localMod.packs.length : null;
   const packSyncMatch = localPacksCount === null || runtime.packsCount === localPacksCount;
 
+  // Verifica hierarquia de pastas ao vivo: nenhum pack atribuído a packFolders deve ficar solto em (raiz).
+  const expectedGrouped = new Set();
+  const collectGrouped = (arr) => {
+    for (const f of arr || []) {
+      for (const pn of f.packs || []) expectedGrouped.add(`compendios-para-t20.${pn}`);
+      if (f.folders) collectGrouped(f.folders);
+    }
+  };
+  collectGrouped(localMod?.packFolders || []);
+  const ungroupedPacks = await page.evaluate((expected) => {
+    const cfg = game.settings.get('core', 'compendiumConfiguration') || {};
+    return expected.filter((col) => {
+      const p = game.packs.get(col);
+      return p && !cfg[col]?.folder && !p.folder;
+    });
+  }, [...expectedGrouped]);
+  const foldersAligned = ungroupedPacks.length === 0;
+
   // Compêndio travado recusa escrita por design; o smoke sonda e a recusa não é defeito de conteúdo
   // (mesma separação do gate profundo). Sem separar, o smoke reprovava por artefato do próprio teste.
   const textoDoErro = (e) => (typeof e === 'string' ? e : e?.text || e?.url || '');
@@ -672,6 +690,8 @@ async function runSmokeValidation(page, contextInfo) {
     runtime,
     local_manifest: localMod ? { version: localMod.version, packsCount: localPacksCount } : null,
     pack_sync_match: packSyncMatch,
+    folders_aligned: foldersAligned,
+    ungrouped_packs: ungroupedPacks,
     sample_doc_check: sampleDocCheck,
     pregame_errors: pregameErrors,
     console_errors: consoleErrors,
@@ -680,7 +700,7 @@ async function runSmokeValidation(page, contextInfo) {
     ui_errors: uiErrors,
     avisos_acesso: avisosAcesso,
     screenshot: shotPath,
-    status: (consoleSepSmoke.relevantes.length === 0 && pageSepSmoke.relevantes.length === 0 && networkErrors.length === 0 && uiSepSmoke.relevantes.length === 0 && (!sampleDocCheck || sampleDocCheck.ok))
+    status: (consoleSepSmoke.relevantes.length === 0 && pageSepSmoke.relevantes.length === 0 && networkErrors.length === 0 && uiSepSmoke.relevantes.length === 0 && foldersAligned && (!sampleDocCheck || sampleDocCheck.ok))
       ? 'APROVADO'
       : 'REPROVADO'
   };
@@ -1075,6 +1095,7 @@ async function validateMaterialInPage(page, { materialId, catalogo, artefatos, w
       abas: deepRes?.abas || null,
       rolagens: deepRes?.rolagens || null,
       efeitos: deepRes?.efeitos || null,
+      integridade_universal: deepRes?.integridade_universal || null,
       paginas: deepRes?.paginas || null,
       tabela: deepRes?.tabela || null,
       macro: deepRes?.macro || null,

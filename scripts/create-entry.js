@@ -670,7 +670,7 @@ function buildItem({
       normalizedEquipado = Number(system.equipado ?? 1);
     }
   } else {
-    normalizedEquipado = system.equipado === undefined ? true : Boolean(system.equipado);
+    normalizedEquipado = system.equipado === undefined ? false : Boolean(system.equipado);
   }
 
   const validPowerTypes = ['ability', 'classe', 'concedido', 'geral', 'origem', 'racial', 'distincao', 'complicacao'];

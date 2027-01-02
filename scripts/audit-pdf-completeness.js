@@ -66,6 +66,7 @@ function scanPdfPages(pages) {
   const swappedColPages = [];
   const multiHitWeapons = [];
   const specialSubsystems = [];
+  const newSpells = [];
   const tables = new Map();
   for (const p of pages) {
     const txt = String(p.texto || '');
@@ -111,6 +112,12 @@ function scanPdfPages(pages) {
     if (subMatches.length > 0) {
       specialSubsystems.push({ pdfPage: pNum, hits: [...new Set(subMatches.map((s) => s.replace(/\s+/g, ' ').trim()))] });
     }
+    for (const nm of txt.matchAll(/Nova\s+Magia:\s*([^\n]{3,45})/gi)) {
+      const sName = nm[1].replace(/\(.*$/, '').trim();
+      if (sName.length >= 3 && !/^(arcana|divina|universal|execu[çc][ãa]o|p\.?\s*\d)/i.test(sName)) {
+        newSpells.push({ pdfPage: pNum, name: sName });
+      }
+    }
     for (const m of txt.matchAll(/Tabela\s+(\d+-\d+|[A-D]-\d+|\d+(?=:))\b/gi)) {
       const id = m[1].toUpperCase();
       if (!tables.has(id)) tables.set(id, pNum);
@@ -127,24 +134,34 @@ function scanPdfPages(pages) {
     swappedColPages,
     multiHitWeapons,
     specialSubsystems,
+    newSpells,
     tables: [...tables.entries()].sort((a, b) => a[0].localeCompare(b[0]))
   };
 }
 
 async function auditMaterial(materialId, { strict = false } = {}) {
-  const gzPath = path.join(ROOT, 'catalogo', 'materiais', materialId, 'extracao.json.gz');
-  const jsonPath = path.join(ROOT, 'catalogo', 'materiais', materialId, 'extracao.json');
+  const matDir = path.join(ROOT, 'catalogo', 'materiais', materialId);
+  const univGzPath = path.join(matDir, 'extracao-universal.json.gz');
+  const gzPath = path.join(matDir, 'extracao.json.gz');
+  const jsonPath = path.join(matDir, 'extracao.json');
   let pages = [];
-  if (fs.existsSync(gzPath)) {
+  let sourceLabel = '(nenhuma extração)';
+  if (fs.existsSync(univGzPath)) {
+    const raw = JSON.parse(zlib.gunzipSync(fs.readFileSync(univGzPath)).toString('utf8'));
+    pages = raw.paginas || [];
+    sourceLabel = 'extracao-universal.json.gz';
+  } else if (fs.existsSync(gzPath)) {
     const raw = JSON.parse(zlib.gunzipSync(fs.readFileSync(gzPath)).toString('utf8'));
     pages = raw.paginas || [];
+    sourceLabel = 'extracao.json.gz';
   } else if (fs.existsSync(jsonPath)) {
     const raw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
     pages = raw.paginas || [];
+    sourceLabel = 'extracao.json';
   }
 
   const pdfReport = scanPdfPages(pages);
-  console.log(`=== Auditoria de Completude PDF: ${materialId} (${pages.length} páginas) ===`);
+  console.log(`=== Auditoria de Completude PDF: ${materialId} (${pages.length} páginas — ${sourceLabel}) ===`);
   console.log(`  Páginas com aprimoramentos "+X PM:" / sidebars de magia: ${pdfReport.spellSidebars.length}`);
   for (const s of pdfReport.spellSidebars) {
     console.log(`    • PDF p.${s.pdfPage} (${s.pmBlocks} blocos +X PM)`);
@@ -172,6 +189,9 @@ async function auditMaterial(materialId, { strict = false } = {}) {
   }
   if (pdfReport.specialSubsystems.length) {
     console.log(`  Subsistemas especiais / Errata / Encartes: ${pdfReport.specialSubsystems.map((s) => `p.${s.pdfPage}(${s.hits.join('/')})`).join(', ')}`);
+  }
+  if (pdfReport.newSpells.length) {
+    console.log(`  "Nova Magia:" detectadas no PDF: ${pdfReport.newSpells.map((s) => `${s.name} (p.${s.pdfPage})`).join(', ')}`);
   }
 
   const packDir = resolveActorPackDir(materialId);

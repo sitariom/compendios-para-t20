@@ -559,3 +559,24 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **GIVEN** synthetic documents containing flat movement, `uma-mao`, garbage power names, blob powers, invalid ranged purpose, boilerplate voices, unstructured resistances, `Parceiro:` without ActiveEffects, `equipado: true`, and passive PM costs
 - **WHEN** `checkPackD27Fidelity(docs, { strict: true })` and `scanPdfPages()` v4 run
 - **THEN** every defect is reported explicitly, `swappedColPages` and `multiHitWeapons` are surfaced accurately, and validation exits non-zero until remediated
+
+### Requirement: Declarative v3 Quality Gate D28 (Biography Leak Hygiene & Multi-Option Sub-Powers)
+`scripts/lib/d27-actor-fidelity-rules.js` (invoked by `scripts/validate-spec-conformance.js` and `scripts/audit-pdf-completeness.js --strict`) SHALL enforce **Gate D28** in `D27_STRICT_MATERIALS` (`PUB-BESTIARIO-DE-ARTON`):
+- Reject any NPC `biography.value` whose narrative text (after the 2nd `</blockquote>` and before `Fonte:`) contains statblock leaks (`Iniciativa`, `Percepção`, `Defesa`, `Pontos de Vida`, `Pontos de Mana`, `Deslocamento`, `Corpo a Corpo`, `À Distância`, `For/Des/Con`, `Perícias`, `Equipamento`, `Tesouro`, `Fort/Ref`, `CD N evita/reduz/para extrair`).
+- Reject embedded `Item:poder` documents with corrupted parser titles (`Aspecto de Aspecto*`, `Elfa-do-gelo Elfa-do-gelo*`, `Traço Especial (•*`, `Pesadelo de`).
+
+#### Scenario: Gate D28 catches leaked statblock biographies and corrupted power titles
+- **GIVEN** synthetic strict-mode docs with an NPC biography containing `Equipamento Armadura completa.` after the second `</blockquote>` and embedded powers named `Aspecto de Aspecto de Megalokk`, `Elfa-do-gelo Elfa-do-gelo`, `Traço Especial (• Cauda)`, and `Pesadelo de`
+- **WHEN** `checkPackD27Fidelity(docs, { strict: true })` executes
+- **THEN** Gate D28 reports all 5 defects explicitly and fails validation until remediated
+
+### Requirement: Declarative v3 Quality Gates D29 & D30 and Universal PDF Re-Audit
+`scripts/validate-spec-conformance.js`, `scripts/lib/v3-pack-writer.js`, and `scripts/audit-pdf-completeness.js` SHALL enforce Gates **D29** and **D30** in `strict: true` mode across ALL `PUB-*` packs (via `scripts/lib/d29-universal-schema-rules.js`):
+- `scripts/audit-pdf-completeness.js` prefers `extracao-universal.json.gz` (falling back to `extracao.json.gz` → `extracao.json`) and surfaces `Nova Magia:` headers alongside statblocks, tables, reagents, parenthetical definitions, and swapped 2-column pages.
+- `v3-pack-writer.js` validates `!items.effects!` together with `!items!` and `!actors!`, defaults `system.detalhes.source = spec.titulo`, cleans `detalhes.movimento` with decimal-safe `stripRedundantSpeedText()`, and infers canonical `rolls[]` for consumables and embedded powers via `inferDamageAndHealRolls()`.
+- Gate D30 verifies `system.detalhes.source` on NPCs, `system.aprimoramentos[]` and `onuse` `e.description` integrity on standalone spells, absence of nested `flags.tormenta20.tormenta20`, and presence of `rolls[]` on consumables with actionable damage/healing/loss dice.
+
+#### Scenario: Running strict PDF completeness audit with universal extraction
+- **GIVEN** any processed `PUB-*` material containing `extracao-universal.json.gz`
+- **WHEN** `node scripts/audit-pdf-completeness.js --material <PUB-ID> --strict` runs
+- **THEN** it reads the full page count from `extracao-universal.json.gz`, reports any `Nova Magia:` headers, and exits 0 only when D24/D27/D28 invariants pass

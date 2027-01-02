@@ -1075,7 +1075,7 @@ function buildPdfNpcEntry({
       criticoMargem: w.criticoMargem || 20,
       criticoMultiplicador: w.criticoMultiplicador || 2,
       alcance: w.alcance || '',
-      proposito: sk === 'pont' ? 'distancia' : 'corpo-a-corpo',
+      proposito: sk === 'pont' ? 'disparo' : 'corpo-a-corpo',
       tipo: sk === 'pont' ? 'distancia' : 'corpo-a-corpo'
     });
     it.system.rolls = [

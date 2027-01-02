@@ -544,3 +544,11 @@ Every `npc` actor in `D27_STRICT_MATERIALS` SHALL store `system.attributes.movem
 - **GIVEN** synthetic docs with flat `movement.walk: 9`, weapon `empunhadura: "uma-mao"`, embedded power named `Deslocamento`, and a boilerplate quote/report
 - **WHEN** `checkPackD27Fidelity(docs, { strict: true })` runs
 - **THEN** every defect is reported explicitly and exits non-zero until remediated
+
+### Requirement: Clean Narrative Biographies & Multi-Option Power Decomposition (Gate D28)
+Every `npc` actor biography body outside the two canonical `<blockquote>` elements and the `Fonte:` footer MUST contain strictly clean narrative lore, with zero leaked statblock fragments (`Iniciativa`, `Percepção`, `Defesa`, `Pontos de Vida`, `Pontos de Mana`, `Deslocamento`, `Corpo a Corpo`, `À Distância`, `For/Des/Con`, `Perícias`, `Equipamento`, `Tesouro`, `Fort/Ref`, `CD X evita/reduz/para extrair`). Embedded power names MUST NOT contain duplicated/corrupted parser artifacts (`Aspecto de Aspecto`, `Elfa-do-gelo Elfa-do-gelo`, `Traço Especial (•`, `Pesadelo de`). Whenever a creature power presents multiple bulleted options (`• <Nome>. <Efeito>`), such as `Múltiplas Caudas` (`Cauda-espinho`, `Cauda-ferrão`, `Cauda-lâmina`, `Cauda-tentáculo`), `Natureza do Pesadelo` (`Desastre`, `Fracasso`, `Perseguição`, `Morte`), or `Vilã Modular`, the actor SHALL retain the main parent power AND expose independent atomic sub-powers (plus rollable tail/natural weapons where applicable) for each option.
+
+#### Scenario: Gate D28 rejects leaked statblocks in biographies and corrupted power titles
+- **GIVEN** an NPC actor whose narrative biography body after the second `</blockquote>` contains `Perícias Atletismo +9` or `Equipamento Armadura`, or an embedded power named `Aspecto de Aspecto` or `Pesadelo de`
+- **WHEN** `checkPackD27Fidelity(docs, { strict: true })` runs
+- **THEN** every leaked biography and corrupted power title is reported explicitly as a Gate D28 error and exits non-zero

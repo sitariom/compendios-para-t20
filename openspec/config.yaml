@@ -384,6 +384,86 @@ context: |
       colunas invertidas (`For/Des/Con` antes de `Defesa`), conta armas
       multi-ataque `xN` antes de `+atk`, e reutiliza `checkPackD27Fidelity()`
       em modo `--strict`.
+  46. Gate D28 (Higiene Narrativa de Biografias & Decomposição de Poderes
+      Multi-Opção / Pesadelos):
+      (a) O corpo narrativo da biografia de NPC (após a 2ª `<blockquote>` e
+      antes de `Fonte:`) NÃO pode conter vazamento de dados estatísticos
+      (`Iniciativa +`, `Percepção +`, `Defesa N,`, `Pontos de Vida`, `For/Des`,
+      `Perícias`, `Equipamento`, `Tesouro`, `CD N evita/reduz`);
+      (b) Poderes multi-opção com bullets (`• Opção. Descrição`, ex.:
+      *Múltiplas Caudas*, *Cauda Especializada*, *Rogar Maldição*, *Três
+      Cabeças Zumbificadas*, *Armadilha Animada*, *Triolhos Místicos*, *Vilã
+      Modular*) DEVEM manter o poder principal **e** gerar poderes atômicos
+      independentes para cada sub-opção (com armas roláveis quando forem
+      ataques distintos como *Cauda-espinho* `disparo`, *Cauda-ferrão*,
+      *Cauda-lâmina* e *Cauda-tentáculo*);
+      (c) Subgrupos nomeados no lore do livro (ex.: *Arquean*, *Zulfahar*,
+      *Daennya* e *Tolzir* + `Mestre do Pesadelo` genérico) e seus poderes
+      fundamentais (*Pesadelo Primordial* + 4 *Natureza do Pesadelo*) são
+      criados como atores e poderes standalone completos.
+  47. Extração Universal Ciente de Colunas, Contrato Multi-Tipo (Gate D29) e
+      Auditoria Profunda Playwright (ver `specs/universal-extraction-pipeline`):
+      (a) `scripts/extract-pdf-universal.py` (acionado por `catalogo-extract.js`)
+      extrai qualquer PDF (1, 2 ou 3 colunas) em ordem visual real por bandas
+      horizontais, preservando `lead` tipográfico e gerando `relatorio_extracao`
+      (`completeness_score`, `low_text_pages`, `swapped_raw_pages`,
+      `detected_statblocks`, `detected_tables`, `detected_items`,
+      `detected_sidebars`);
+      (b) `scripts/lib/d29-universal-schema-rules.js` (Gate D29) é fonte única
+      compartilhada entre `v3-pack-writer.js` (write-time) e
+      `validate-spec-conformance.js` (pós-build) para **todos** os packs v3,
+      cobrindo `npc`, `hazard`, `arma`, `equipamento`, `consumivel`, `tesouro`,
+      `magia`, `poder`, `classe` (`pvPorNivel`/`pmPorNivel`), `race`, `comodo` e
+      `mobilia`, com guarda *case-sensitive* de vazamento estatístico na
+      biografia (evitando falso positivo em `"combate corpo a corpo se..."`);
+      (c) `scripts/lib/screen-audit.js` (`evaluateUniversalLiveIntegrity`) e
+      `scripts/validate-foundry-playwright.js` amostram itens embutidos
+      `['arma','equipamento','magia','poder']`, checam integridade universal
+      ao vivo em tela e validam alinhamento de `packFolders` no `--smoke`.
+  48. Saneamento Global das 7 Publicações `PUB-*` & Gate D29 Estrito Universal:
+      todas as 7 publicações processadas (`2.197` páginas em
+      `extracao-universal.json.gz`: `PUB-VOZ-DAS-MARES`, `PUB-LIVRO-BASICO`,
+      `PUB-HEROIS-DE-ARTON`, `PUB-DEUSES-DE-ARTON`, `PUB-AMEACAS-DE-ARTON`,
+      `PUB-ATLAS-DE-ARTON`, `PUB-BESTIARIO-DE-ARTON`) operam com **Gate D29 em
+      modo `strict: true` global** no `v3-pack-writer.js` e no
+      `validate-spec-conformance.js`: 0 equipamentos standalone/embutidos com
+      `equipado=true`, 0 poderes com `custo > 0` e `execucao="passive"`, 0
+      `Parceiro:` sem ActiveEffects, 0 macros/tabelas/itens v3 com ícones SVG,
+      0 poderes brutos `"Magias"` (padronizados como `Conjuração`), 0 palavras
+      duplicadas em biografias e `catalogo/catalogo.json` sincronizado via
+      `scripts/sync-catalogo-universal.js`.
+  49. Completude Operacional & Rolagens Automáticas nas 7 Publicações:
+      (a) `scripts/lib/v3-pack-writer.js` garante `system.detalhes.source = spec.titulo`
+      quando vazio, limpa `system.detalhes.movimento` via
+      `stripRedundantSpeedText()` (agora preservando vírgula decimal como
+      `1,5m (1q)` com split `/,(?!\d)\s*/`) e preenche `system.rolls[]`
+      canônicos (`curapv`, `curapm`, `perda`, `dano`, `formula`) em consumíveis
+      standalone e poderes embutidos vazios via `inferDamageAndHealRolls()`
+      (fonte única em `scripts/lib/d29-universal-schema-rules.js`, ignorando
+      `Parceiro:`, durações, invocações e reduções de dano de queda);
+      (b) `scripts/audit-pdf-completeness.js` prioriza
+      `extracao-universal.json.gz` (com fallback para `extracao.json.gz` →
+      `extracao.json`), eliminando pontos cegos como `PUB-VOZ-DAS-MARES`.
+  50. Integridade Integral de Magias, Aprimoramentos e Efeitos Automatizados
+      (Gate D30): toda magia standalone (`type: "magia"`) com aprimoramentos
+      (`+X PM:` / `Truque:`) SHALL manter: (a) o texto integral verbatim do PDF
+      no corpo `description.value` (incluindo o bloco de aprimoramentos);
+      (b) `system.aprimoramentos[]` estruturado e sincronizado;
+      (c) cada efeito `onuse` em `!items.effects!` com `description` integral
+      (nunca vazia ou resumida apenas no título) e `flags.tormenta20.aumenta=true`
+      quando cumulativo; (d) `ActiveEffects` com `changes[]` canônicos
+      `tormenta20 1.5.015` em todos os itens/poderes/magias cujo efeito
+      mecânico seja representável sem dupla contagem (ex.: `Megalon`, `Toque de
+      Megalokk`, `Manto da Aranha`, `Faixas do Pugilista`, `Robe do Arquimago`,
+      `Arsenal do Oceano`, `Sangue Orc`, `Feroz`, `Calor Natural`, `Resiliência
+      Sombria`). Validação garantida em write-time (`v3-pack-writer.js`) e
+      pós-build (`d29-universal-schema-rules.js`), incluindo bloqueio estrito de
+      `flags.tormenta20.tormenta20` aninhado, `system.detalhes.source` ausente
+      em NPCs e consumíveis com dados acionáveis sem `rolls[]`, além da detecção
+      de `Nova Magia:` em `scripts/audit-pdf-completeness.js`.
+      Re-auditoria dos 7 PDFs (`2.197` páginas) confirmou 0 `Nova Magia:`
+      ausentes e localizou/incluiu `Presente de Wynlla` (Poder de Magia,
+      `PUB-ATLAS-DE-ARTON`, PDF p. 113).
 
 rules:
   proposal:

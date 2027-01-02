@@ -37,7 +37,7 @@ function stripRedundantSpeedText(rawMov) {
   const s = String(rawMov || '').trim();
   if (!s) return '';
   const cleaned = s
-    .split(/,\s*/)
+    .split(/,(?!\d)\s*/)
     .map((part) => part.trim())
     .filter((part) => {
       if (!part) return false;

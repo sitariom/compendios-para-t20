@@ -11,6 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const { buildAndWriteMaterial, detId } = require('../lib/v3-pack-writer');
+const { inferPowerExecucao } = require('../lib/d29-universal-schema-rules');
 
 const MATERIAL_ID = 'PUB-DEUSES-DE-ARTON';
 const PACK_PREFIX = 'pub-deuses-art';
@@ -97,6 +98,9 @@ function normalizeAndTagPower(entry) {
     }
   }
 
+  if (Number(sys.ativacao?.custo || 0) > 0 && (!sys.ativacao?.execucao || sys.ativacao.execucao === 'passive')) {
+    sys.ativacao = { ...(sys.ativacao || {}), execucao: inferPowerExecucao(sys.description?.value) };
+  }
   sys.tags = tags;
   item.system = sys;
   return entry;

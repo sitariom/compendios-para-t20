@@ -1311,6 +1311,7 @@ const SPELL_DEFS = [
       {
         custo: 1,
         rotulo: '+1 PM',
+        aumenta: true,
         descricao: 'a margem de ameaça de suas armas naturais aumenta em +1.',
         changes: [
           { key: 'criticoM', mode: 2, value: '1', priority: 20 }
@@ -1326,7 +1327,9 @@ const SPELL_DEFS = [
         custo: 5,
         rotulo: '+5 PM (Apenas Devotos de Megalokk)',
         descricao: 'além do normal, você recebe redução de dano 5. Requer 2º círculo.',
-        changes: []
+        changes: [
+          { key: 'system.tracos.resistencias.dano.bonus', mode: 2, value: '5', priority: 20 }
+        ]
       }
     ]
   },

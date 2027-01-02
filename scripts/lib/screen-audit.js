@@ -165,12 +165,90 @@ function tiposDescobertos(artefatos, plano, materialId) {
  * Veredito de uma amostra a partir do que a página devolveu.
  * Regra única para todas as amostras: qualquer bloco reprovado reprova a amostra.
  */
+function evaluateUniversalLiveIntegrity(doc) {
+  const falhas = [];
+  if (!doc) return { ok: false, falhas: ['documento nulo'] };
+  const docName = doc.documentName || (doc.items ? 'Actor' : 'Item');
+  const sys = doc.system || {};
+  const VALID_RESIST = new Set([
+    'dano', 'perda', 'acido', 'corte', 'eletricidade', 'essencia',
+    'fogo', 'frio', 'impacto', 'luz', 'psiquico', 'perfuracao', 'trevas'
+  ]);
+  const BIO_LEAK_RX = /(?:^|[\s.;])(?:Iniciativa\s+[+\-−–]?\d|Percep[çc][ãa]o\s+[+\-−–]?\d|Defesa\s+\d+\s*,|Pontos\s+de\s+Vida\s+\d|Pontos\s+de\s+Mana\s+\d|Deslocamento\s+\d+m|Corpo\s+a\s+Corpo\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|À\s+Dist[âa]ncia\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|For\s+[+\-−–—\d]+\s*,\s*Des\s+[+\-−–—\d]+\s*,\s*Con\s+|Per[íi]cias\s+[A-ZÀ-Úa-zà-ú]+\s+[+\-−–]\d|Equipamento\s+[A-ZÀ-Ú]|Tesouro\s+(?:Padr|Metad|Dobr|Nenhum|\d)|Fort\s+[+\-−–]?\d+\s*,?\s*Ref|CD\s+\d+\s*(?:evita|reduz|para\s+extrair))/;
+  const TRUNC_TITLE_RX = /\s+(?:Se|Quando|Caso|Enquanto)\s+(?:o|a|os|as|um|uma)$|\s+(?:de|da|do|das|dos)$|^Aspecto\s+de\s+Aspecto|^Elfa-do-gelo\s+Elfa-do-gelo|^Tra[çc]o\s+Especial\s*\(•|^Pesadelo\s+de$|^(?:Perde|Est[áa]gios|Fonte\s+de|Corpo\s+a\s+Corpo|À\s+Dist[âa]ncia|Deslocamento|Magias|Magia|Ataque|Olhar)$/i;
+
+  if (docName === 'Actor' && doc.type === 'npc') {
+    const walk = sys.attributes?.movement?.walk;
+    if (typeof walk !== 'object' || walk === null || typeof walk.base !== 'number' || !Number.isFinite(walk.base)) {
+      falhas.push('npc: movement.walk deve ser objeto { base: number, bonus: [] }');
+    }
+    const bio = String(sys.detalhes?.biography?.value || '');
+    const parts = bio.split(/<\/blockquote>/i);
+    const body = (parts.length >= 3 ? parts.slice(2).join('') : bio.replace(/<blockquote[\s\S]*?<\/blockquote>/gi, ''))
+      .replace(/<p[^>]*>\s*Fonte:[\s\S]*$/i, '')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const lm = body.match(BIO_LEAK_RX);
+    if (lm) falhas.push(`npc: vazamento estatístico na biografia ("${lm[0].trim()}")`);
+    for (const rk of Object.keys(sys.tracos?.resistencias || {})) {
+      if (!VALID_RESIST.has(rk)) falhas.push(`npc: chave inválida em tracos.resistencias ("${rk}")`);
+    }
+  } else if (docName === 'Item') {
+    const embedded = Boolean(doc.parent);
+    if (String(doc.img || '').includes('icons/svg/')) falhas.push(`item: ícone SVG genérico (${doc.img})`);
+    if (doc.type === 'arma') {
+      const prop = String(sys.proposito || '');
+      if (prop === 'ataque-a-distancia') falhas.push('arma: proposito inválido "ataque-a-distancia"');
+      if (String(sys.empunhadura || '') === 'uma-mao') falhas.push('arma: empunhadura inválida "uma-mao"');
+      if (!embedded && (!Number.isFinite(Number(sys.preco ?? 0)) || Number(sys.preco ?? 0) < 0)) falhas.push('arma: preço inválido');
+      if (!embedded && (!Number.isFinite(Number(sys.espacos ?? 0)) || Number(sys.espacos ?? 0) < 0)) falhas.push('arma: espaços inválido');
+    } else if (doc.type === 'equipamento') {
+      if (sys.tipo === 'arma') falhas.push('equipamento: system.tipo="arma" proibido');
+      if (embedded && sys.equipado === true) falhas.push('equipamento embutido: equipado deve ser false');
+    } else if (doc.type === 'consumivel' && !embedded) {
+      if (Number(sys.preco ?? 0) < 0) falhas.push('consumivel: preço negativo');
+      if (Number(sys.qtd ?? 1) < 1) falhas.push('consumivel: qtd < 1');
+    } else if (doc.type === 'tesouro' && !embedded) {
+      if (Number(sys.preco ?? 0) < 0) falhas.push('tesouro: preço negativo');
+      const dLen = String(sys.description?.value || '').replace(/<[^>]+>/g, '').trim().length;
+      if (dLen < 10) falhas.push(`tesouro: descrição curta (${dLen} chars)`);
+    } else if (doc.type === 'magia') {
+      const c = Number(sys.circulo);
+      if (!Number.isFinite(c) || c < 1 || c > 5) falhas.push(`magia: círculo inválido (${sys.circulo})`);
+      if (/\bCD\s*\d+/i.test(`${sys.resistencia?.txt || ''} ${sys.description?.value || ''}`)) falhas.push('magia: CD numérica fixa');
+    } else if (doc.type === 'poder' && embedded) {
+      if (/^Habilidades\s+de\s+/i.test(String(doc.name || ''))) falhas.push('poder: blob "Habilidades de <Nome>"');
+      if (TRUNC_TITLE_RX.test(String(doc.name || '').trim())) falhas.push(`poder: título truncado ("${doc.name}")`);
+    } else if (doc.type === 'classe' && !embedded) {
+      if (!Number.isFinite(Number(sys.pvPorNivel)) || !Number.isFinite(Number(sys.pmPorNivel))) falhas.push('classe: pvPorNivel/pmPorNivel ausentes');
+    } else if (doc.type === 'race' && !embedded) {
+      if (!sys.atributosDinamicos || typeof sys.atributosDinamicos !== 'object') falhas.push('race: atributosDinamicos inválido');
+    } else if ((doc.type === 'comodo' || doc.type === 'mobilia') && !embedded) {
+      if (Number(sys.preco ?? 0) < 0) falhas.push(`${doc.type}: preço negativo`);
+    }
+  }
+
+  const effList = doc.effects?.contents ? [...doc.effects.contents] : (Array.isArray(doc.effects) ? doc.effects : []);
+  for (const ef of effList) {
+    for (const ch of ef?.changes || []) {
+      const ck = String(ch?.key || '');
+      if (/^system\.tracos\.resistencias\.(magia|medo|mental)\./i.test(ck)) {
+        falhas.push(`efeito: chave proibida que causa crash res.bonus ("${ck}")`);
+      }
+    }
+  }
+
+  return { ok: falhas.length === 0, falhas };
+}
+
 function vereditoAmostra(resultado) {
   if (!resultado || resultado.erro) return false;
   if ((resultado.campos?.faltando || []).length) return false;
   if ((resultado.campos?.divergencias || []).length) return false;
   if ((resultado.rolagens || []).some((r) => !r.ok)) return false;
   if (resultado.efeitos && resultado.efeitos.ok === false) return false;
+  if (resultado.integridade_universal && resultado.integridade_universal.ok === false) return false;
   if (resultado.macro && resultado.macro.erro) return false;
   if (resultado.playlist && !(resultado.playlist.sons > 0)) return false;
   if (resultado.paginas && resultado.paginas.some((p) => !p.chars)) return false;
@@ -254,6 +332,53 @@ async function auditarDocumentoNaPagina({ uuid, canonicos }) {
   }
   await espera(350);
   res.rendered = true;
+
+  /* ---- integridade universal do documento (atores & todos os subtipos de item) ---- */
+  try {
+    const falhasUniv = [];
+    const VALID_RESIST = new Set([
+      'dano', 'perda', 'acido', 'corte', 'eletricidade', 'essencia',
+      'fogo', 'frio', 'impacto', 'luz', 'psiquico', 'perfuracao', 'trevas'
+    ]);
+    const BIO_LEAK_RX = /(?:^|[\s.;])(?:Iniciativa\s+[+\-−–]?\d|Percep[çc][ãa]o\s+[+\-−–]?\d|Defesa\s+\d+\s*,|Pontos\s+de\s+Vida\s+\d|Pontos\s+de\s+Mana\s+\d|Deslocamento\s+\d+m|Corpo\s+a\s+Corpo\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|À\s+Dist[âa]ncia\s+[A-ZÀ-Ú][^\n.]{0,40}\+\d|For\s+[+\-−–—\d]+\s*,\s*Des\s+[+\-−–—\d]+\s*,\s*Con\s+|Per[íi]cias\s+[A-ZÀ-Úa-zà-ú]+\s+[+\-−–]\d|Equipamento\s+[A-ZÀ-Ú]|Tesouro\s+(?:Padr|Metad|Dobr|Nenhum|\d)|Fort\s+[+\-−–]?\d+\s*,?\s*Ref|CD\s+\d+\s*(?:evita|reduz|para\s+extrair))/;
+    const sys = doc.system || {};
+    if (doc.documentName === 'Actor' && doc.type === 'npc') {
+      const walk = sys.attributes?.movement?.walk;
+      if (typeof walk !== 'object' || walk === null || typeof walk.base !== 'number') {
+        falhasUniv.push('npc: movement.walk deve ser objeto { base: number, bonus: [] }');
+      }
+      const bio = String(sys.detalhes?.biography?.value || '');
+      const parts = bio.split(/<\/blockquote>/i);
+      const body = (parts.length >= 3 ? parts.slice(2).join('') : bio.replace(/<blockquote[\s\S]*?<\/blockquote>/gi, ''))
+        .replace(/<p[^>]*>\s*Fonte:[\s\S]*$/i, '')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      const lm = body.match(BIO_LEAK_RX);
+      if (lm) falhasUniv.push(`npc: vazamento estatístico na biografia ("${lm[0].trim()}")`);
+      for (const rk of Object.keys(sys.tracos?.resistencias || {})) {
+        if (!VALID_RESIST.has(rk)) falhasUniv.push(`npc: chave inválida em tracos.resistencias ("${rk}")`);
+      }
+    } else if (doc.documentName === 'Item') {
+      const embedded = Boolean(doc.parent);
+      if (String(doc.img || '').includes('icons/svg/')) falhasUniv.push(`item: ícone SVG genérico (${doc.img})`);
+      if (doc.type === 'arma' && String(sys.proposito || '') === 'ataque-a-distancia') falhasUniv.push('arma: proposito inválido');
+      if (doc.type === 'arma' && String(sys.empunhadura || '') === 'uma-mao') falhasUniv.push('arma: empunhadura inválida');
+      if (doc.type === 'equipamento' && sys.tipo === 'arma') falhasUniv.push('equipamento: tipo="arma" proibido');
+      if (doc.type === 'equipamento' && embedded && sys.equipado === true) falhasUniv.push('equipamento embutido: equipado deve ser false');
+      if (doc.type === 'magia' && /\bCD\s*\d+/i.test(`${sys.resistencia?.txt || ''} ${sys.description?.value || ''}`)) falhasUniv.push('magia: CD numérica fixa');
+    }
+    for (const ef of lista(doc.effects)) {
+      for (const ch of ef?.changes || []) {
+        if (/^system\.tracos\.resistencias\.(magia|medo|mental)\./i.test(String(ch?.key || ''))) {
+          falhasUniv.push(`efeito: chave proibida "${ch.key}"`);
+        }
+      }
+    }
+    res.integridade_universal = { ok: falhasUniv.length === 0, falhas: falhasUniv };
+  } catch (e) {
+    res.integridade_universal = { ok: false, falhas: [String(e?.message || e)] };
+  }
 
   const raiz = () => {
     const el = doc.sheet?.element;
@@ -818,6 +943,7 @@ module.exports = {
   planejarAmostragem,
   tiposDescobertos,
   vereditoAmostra,
+  evaluateUniversalLiveIntegrity,
   resumirCobertura,
   auditarDocumentoNaPagina
 };

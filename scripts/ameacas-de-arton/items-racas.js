@@ -281,7 +281,16 @@ const elfoDoMarPowers = [
     page: 316,
     img: ICONS.tridente,
     description:
-      '<p>Você recebe proficiência em arpão, rede e tridente e +2 em testes de ataque com essas armas. Se receber proficiência em uma dessas armas novamente, pode considerá-la uma arma leve.</p>'
+      '<p>Você recebe proficiência em arpão, rede e tridente e +2 em testes de ataque com essas armas. Se receber proficiência em uma dessas armas novamente, pode considerá-la uma arma leve.</p>',
+    effects: [
+      racialEffect({
+        name: 'Arsenal do Oceano (+2 ataque: arpão/rede/tridente)',
+        img: ICONS.tridente,
+        disabled: true,
+        changes: [{ key: 'system.modificadores.ataque.geral', mode: 2, value: 2 }],
+        description: 'Ative ao atacar com arpão, rede ou tridente.'
+      })
+    ]
   }),
   rp({
     race: 'Elfo-do-mar',
@@ -1317,7 +1326,16 @@ const meioOrcPowers = [
     page: 31,
     img: ICONS.combate,
     description:
-      '<p>Você recebe +1 em rolagens de dano com armas corpo a corpo e de arremesso e é considerado um orc para efeitos relacionados a raça.</p>'
+      '<p>Você recebe +1 em rolagens de dano com armas corpo a corpo e de arremesso e é considerado um orc para efeitos relacionados a raça.</p>',
+    effects: [
+      racialEffect({
+        name: 'Sangue Orc (+1 dano corpo a corpo)',
+        img: ICONS.combate,
+        disabled: false,
+        changes: [{ key: 'system.modificadores.dano.cac', mode: 2, value: 1 }],
+        description: '+1 em rolagens de dano com armas corpo a corpo e de arremesso.'
+      })
+    ]
   })
 ];
 
@@ -2262,7 +2280,23 @@ const orcPowers = [
     page: 33,
     img: P_ICON.odioPuro,
     description:
-      '<p>Você recebe +2 em rolagens de dano com armas corpo a corpo e de arremesso. Quando sofre dano de um inimigo, esse bônus se torna +4 até o fim de seu próximo turno.</p>'
+      '<p>Você recebe +2 em rolagens de dano com armas corpo a corpo e de arremesso. Quando sofre dano de um inimigo, esse bônus se torna +4 até o fim de seu próximo turno.</p>',
+    effects: [
+      racialEffect({
+        name: 'Feroz (+2 dano corpo a corpo)',
+        img: P_ICON.odioPuro,
+        disabled: false,
+        changes: [{ key: 'system.modificadores.dano.cac', mode: 2, value: 2 }],
+        description: '+2 em rolagens de dano com armas corpo a corpo e de arremesso.'
+      }),
+      racialEffect({
+        name: 'Feroz (Ferido: +2 adicional, total +4)',
+        img: P_ICON.odioPuro,
+        disabled: true,
+        changes: [{ key: 'system.modificadores.dano.cac', mode: 2, value: 2 }],
+        description: 'Ative até o fim do seu próximo turno após sofrer dano de um inimigo.'
+      })
+    ]
   }),
   rp({
     race: 'Orc',

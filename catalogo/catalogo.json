@@ -6394,7 +6394,7 @@
       "tamanho_bytes": 89894152,
       "modificado_em": "2023-12-19T13:55:19.000Z",
       "hash_fonte": null,
-      "status": "REGISTRADO",
+      "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
@@ -6410,6 +6410,32 @@
         "tabelas": 0,
         "macros": 0,
         "playlists": 0
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-AMEACAS-DE-ARTON/extracao-universal.json.gz",
+        "total_paginas": 436,
+        "completeness_score": 96.1,
+        "col_counts": {
+          "1": 55,
+          "2": 362,
+          "3": 19
+        },
+        "swapped_raw": 40,
+        "swapped_layout": 37,
+        "statblocks": 261,
+        "tabelas": 21,
+        "low_text": 17
+      },
+      "contagem_packs": {
+        "packs": 11,
+        "actors": 492,
+        "items": 450,
+        "journals": 6,
+        "tables": 32,
+        "macros": 8,
+        "effects": 1846,
+        "keys": 7024
       }
     },
     "PUB-ATLAS-DE-ARTON": {
@@ -6428,7 +6454,7 @@
       "tamanho_bytes": 95393144,
       "modificado_em": "2023-12-19T13:55:15.000Z",
       "hash_fonte": "sha256:3a47669968e1ff2493a16066d6c3ec1c0d9fd0449da26b99ed84c3dd3fc2fb74",
-      "status": "EM_DIGESTAO",
+      "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
@@ -6456,6 +6482,32 @@
         "tabelas": 1,
         "macros": 0,
         "total": 165
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-ATLAS-DE-ARTON/extracao-universal.json.gz",
+        "total_paginas": 484,
+        "completeness_score": 91.5,
+        "col_counts": {
+          "1": 54,
+          "2": 419,
+          "3": 11
+        },
+        "swapped_raw": 0,
+        "swapped_layout": 0,
+        "statblocks": 0,
+        "tabelas": 1,
+        "low_text": 41
+      },
+      "contagem_packs": {
+        "packs": 9,
+        "actors": 5,
+        "items": 94,
+        "journals": 7,
+        "tables": 6,
+        "macros": 5,
+        "effects": 44,
+        "keys": 363
       }
     },
     "PUB-BESTIARIO-DE-ARTON": {
@@ -6474,7 +6526,7 @@
       "tamanho_bytes": 84397091,
       "modificado_em": "2026-12-05T05:01:21.440Z",
       "hash_fonte": "sha256:4dc0c064d58c338b6bd6075fa0d90c33c0a57e01f8959123db80bcef81aad71c",
-      "status": "EM_DIGESTAO",
+      "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
@@ -6502,6 +6554,32 @@
         "tabelas": 55,
         "macros": 0,
         "total": 273
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-BESTIARIO-DE-ARTON/extracao-universal.json.gz",
+        "total_paginas": 194,
+        "completeness_score": 94.8,
+        "col_counts": {
+          "1": 17,
+          "2": 174,
+          "3": 3
+        },
+        "swapped_raw": 15,
+        "swapped_layout": 10,
+        "statblocks": 125,
+        "tabelas": 5,
+        "low_text": 10
+      },
+      "contagem_packs": {
+        "packs": 11,
+        "actors": 187,
+        "items": 153,
+        "journals": 7,
+        "tables": 10,
+        "macros": 7,
+        "effects": 661,
+        "keys": 2579
       }
     },
     "PUB-BESTIARIO-FOLCLORE": {
@@ -6622,7 +6700,7 @@
       "tamanho_bytes": 100070893,
       "modificado_em": "2025-05-21T23:38:46.000Z",
       "hash_fonte": "sha256:ac45446da85c4ed1d1792c9221265bfca859d972c2bc393538f9c08da531a23a",
-      "status": "EM_DIGESTAO",
+      "status": "PROCESSADO_VALIDACAO_PENDENTE",
       "auditoria_cega": "PENDENTE",
       "playwright_status": "PENDENTE",
       "cobertura_pdf": "0%",
@@ -6650,6 +6728,32 @@
         "tabelas": 26,
         "macros": 0,
         "total": 240
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-DEUSES-DE-ARTON/extracao-universal.json.gz",
+        "total_paginas": 324,
+        "completeness_score": 95.7,
+        "col_counts": {
+          "1": 31,
+          "2": 283,
+          "3": 10
+        },
+        "swapped_raw": 7,
+        "swapped_layout": 0,
+        "statblocks": 2,
+        "tabelas": 7,
+        "low_text": 14
+      },
+      "contagem_packs": {
+        "packs": 10,
+        "actors": 79,
+        "items": 794,
+        "journals": 7,
+        "tables": 12,
+        "macros": 8,
+        "effects": 662,
+        "keys": 2637
       }
     },
     "PUB-DUELO-DE-DRAGOES": {
@@ -7092,6 +7196,32 @@
         "tabelas": 44,
         "macros": 7,
         "playlists": 0
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-HEROIS-DE-ARTON/extracao-universal.json.gz",
+        "total_paginas": 332,
+        "completeness_score": 96.4,
+        "col_counts": {
+          "1": 20,
+          "2": 288,
+          "3": 24
+        },
+        "swapped_raw": 0,
+        "swapped_layout": 0,
+        "statblocks": 0,
+        "tabelas": 59,
+        "low_text": 12
+      },
+      "contagem_packs": {
+        "packs": 13,
+        "actors": 20,
+        "items": 1781,
+        "journals": 5,
+        "tables": 44,
+        "macros": 7,
+        "effects": 990,
+        "keys": 4127
       }
     },
     "PUB-LIVRO-BASICO": {
@@ -7126,6 +7256,32 @@
         "tabelas": 29,
         "macros": 4,
         "playlists": 0
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-LIVRO-BASICO/extracao-universal.json.gz",
+        "total_paginas": 407,
+        "completeness_score": 95.6,
+        "col_counts": {
+          "1": 36,
+          "2": 310,
+          "3": 61
+        },
+        "swapped_raw": 8,
+        "swapped_layout": 7,
+        "statblocks": 31,
+        "tabelas": 67,
+        "low_text": 18
+      },
+      "contagem_packs": {
+        "packs": 12,
+        "actors": 120,
+        "items": 1454,
+        "journals": 4,
+        "tables": 29,
+        "macros": 4,
+        "effects": 1521,
+        "keys": 4272
       }
     },
     "PUB-SKYFALL-RPG": {
@@ -7295,6 +7451,32 @@
         "tabelas": 3,
         "macros": 1,
         "playlists": 0
+      },
+      "extracao_universal": {
+        "schema": "t20-extracao-universal/v1",
+        "arquivo": "catalogo/materiais/PUB-VOZ-DAS-MARES/extracao-universal.json.gz",
+        "total_paginas": 20,
+        "completeness_score": 90,
+        "col_counts": {
+          "1": 2,
+          "2": 18,
+          "3": 0
+        },
+        "swapped_raw": 1,
+        "swapped_layout": 1,
+        "statblocks": 3,
+        "tabelas": 3,
+        "low_text": 2
+      },
+      "contagem_packs": {
+        "packs": 8,
+        "actors": 9,
+        "items": 20,
+        "journals": 1,
+        "tables": 3,
+        "macros": 1,
+        "effects": 18,
+        "keys": 112
       }
     },
     "RT20-021": {

@@ -273,7 +273,7 @@ const CURATED_BIOS = {
   'Avatar de Hyninn': {
     citacao: 'Se você notou que a bolsa sumiu, meu querido, é porque ainda falta descobrir o que realmente valia a pena.',
     observador: 'Juro que anotei seis parágrafos inteiros sobre este encontro. Quando abri o livro na taverna, havia só um desenho de galinha e nenhuma moeda no bolso.',
-    descricao: 'Hyninn aprecia caminhar disfarçado como mendigo, mercador atrapalhado ou jovem ladrão de vila para testar a índole e a esperteza de aventureiros poderosos. Quando revela sua forma verdadeira, surge como um hynne ágil de sorriso irônico e mãos impossivelmente velozes, pronto para aplicar peças que podem durar décadas inteiras. Aqueles que abusam de fracos e inocentes acabam presos em uma sucessão interminável de mentiras, sumiços e trocas impossíveis tecidas nas sombras pelo Deus da Trapaça.'
+    descricao: 'O Deus da Trapaça aprecia caminhar disfarçado como mendigo, mercador atrapalhado ou jovem ladrão de vila para testar a índole e a esperteza de aventureiros poderosos. Quando revela sua forma verdadeira, surge como um hynne ágil de sorriso irônico e mãos impossivelmente velozes, pronto para aplicar peças que podem durar décadas inteiras. Aqueles que abusam de fracos e inocentes acabam presos em uma sucessão interminável de mentiras, sumiços e trocas impossíveis tecidas nas sombras pelo Deus da Trapaça.'
   },
   'Avatar de Kallyadranoch': {
     citacao: 'Ajoelhem-se diante do primeiro fogo do mundo, ou descubram quão curto é o espaço entre o orgulho e a cinza.',

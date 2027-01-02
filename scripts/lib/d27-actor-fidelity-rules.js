@@ -14,8 +14,9 @@
  */
 
 const D27_STRICT_MATERIALS = new Set(['PUB-BESTIARIO-DE-ARTON']);
+const { detectBioStatLeak } = require('./d29-universal-schema-rules');
 
-const VALID_PROPOSITOS = new Set(['', 'corpo-a-corpo', 'disparo', 'arremesso', 'adaptavel', 'dupla', 'agil', 'alongada', 'desarmar', 'derrubar', 'versatil']);
+const VALID_PROPOSITOS = new Set(['', 'corpo-a-corpo', 'corpo-a-corpo-arremesso', 'disparo', 'arremesso', 'adaptavel', 'dupla', 'agil', 'alongada', 'desarmar', 'derrubar', 'versatil']);
 
 /**
  * Executa verificações Gate D27 sobre os documentos de um pack.
@@ -54,6 +55,9 @@ function checkPackD27Fidelity(docs, { strict = false } = {}) {
       if (/^(Corpo\s+a\s+Corpo|À\s+Dist[âa]ncia|Deslocamento|M[ée]di[oa]|Grande|Enorme|Colossal|Pequen[oa]|Min[úu]scul[oa]|Até|Dano|Magias|Magia|Ataque|Olhar)$/i.test(doc.name.trim())) {
         errs.push({ where: doc.name, message: `Gate D27: poder embutido com nome inválido/truncado "${doc.name}"` });
       }
+      if (/^Aspecto\s+de\s+Aspecto|^Elfa-do-gelo\s+Elfa-do-gelo|^Tra[çc]o\s+Especial\s*\(•|^Pesadelo\s+de$/i.test(doc.name.trim())) {
+        errs.push({ where: doc.name, message: `Gate D27/D28: poder embutido com título corrompido "${doc.name}"` });
+      }
     }
 
     if (key.startsWith('!actors!') && doc.type === 'npc') {
@@ -63,6 +67,11 @@ function checkPackD27Fidelity(docs, { strict = false } = {}) {
       }
       if (/Registro de campo referente a\s|Um sobrevivente jurou me pagar uma caneca|Comparei tr[êe]s relatos antigos sobre|Entre poeira e tinta borrada, registrei|Se um editor perguntar por que manchei|Anotei no caderno da Gazeta que|Os veteranos de Valkaria trocam olhares|Guardei esta ficha com clipe duplo/i.test(bio)) {
         errs.push({ where: doc.name, message: 'Gate D27: reporte genérico de Grunk detectado na biografia' });
+      }
+      // Gate D28: bloqueia vazamento de dados estatísticos no corpo narrativo da biografia (fonte única em D29)
+      const leakTxt = detectBioStatLeak(bio);
+      if (leakTxt) {
+        errs.push({ where: doc.name, message: `Gate D28: dado estatístico vazado na biografia ("${leakTxt}")` });
       }
       const walk = doc.system?.attributes?.movement?.walk;
       if (typeof walk !== 'object' || walk === null || typeof walk.base !== 'number') {

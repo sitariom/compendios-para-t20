@@ -117,6 +117,13 @@ async function main() {
     ...(await loadModule('./actors-npcs.js')),
     ...(await loadModule('./actors-hazards.js'))
   ];
+  for (const a of actors) {
+    for (const emb of (a.embeddedDocs || a.embedded || [])) {
+      if (emb.typePath === '!actors.items!' && emb.doc?.type === 'poder' && /^Magias$/i.test(String(emb.doc.name || '').trim())) {
+        emb.doc.name = 'Conjuração';
+      }
+    }
+  }
 
   const rawItems = [
     ...(await loadModule('./items-armas-armaduras.js')),
