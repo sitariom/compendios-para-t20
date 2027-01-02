@@ -69,7 +69,7 @@ function buildTables({ actors = [] } = {}) {
     .map((a) => a.actorDoc || a)
     .filter((d) => d && d.type === 'npc');
 
-  const encounterRows = npcs.slice(0, 100).map((d) => `${d.name} (ND ${d.system?.attributes?.nd || '?'})`);
+  const encounterRows = npcs.map((d) => `${d.name} (ND ${d.system?.attributes?.nd || '?'})`);
   if (encounterRows.length === 0) {
     encounterRows.push('Consulte o pack Ameaças (Bestiário de Arton) para o sorteio completo por ND.');
   }

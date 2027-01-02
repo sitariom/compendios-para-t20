@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.9.5 - 2027-01-02
+
+- **Cobertura integral da tabela `Encontro Aleatório — Bestiário de Arton` (`1d100 → 1d186`), sincronização real de `catalogo/catalogo.json` e verificação exaustiva pré-release:**
+  - **`PUB-BESTIARIO-DE-ARTON` (`pub-best-art-tabelas`: `206 → 292` chaves):** removida a limitação `npcs.slice(0, 100)` em `scripts/bestiario-de-arton/tables.js`, incluindo **100% dos `186` NPCs** do Bestiário (de `ND 1/4` a `ND S`, incl. *Ankhenaten Chefe Final* e os *4 Mestres do Pesadelo* nomeados) na tabela `Encontro Aleatório — Bestiário de Arton`.
+  - **Sincronização real do catálogo (`scripts/sync-catalogo-universal.js --apply`):** `catalogo/catalogo.json` atualizado com as contagens verificadas direto dos 74 packs LevelDB (`21.198` chaves totais, `5.705` efeitos, `PUB-BESTIARIO-DE-ARTON`: `2.663` chaves / `624` efeitos) e métricas de `extracao-universal.json.gz`.
+  - **Validação local completa:** `npm run ci:v3` (**`133.836` checagens | `0` erros** · `test:v3`: **`57/57`** · `audit`: **`139` packs / `100%`** · `Gate D5`: **`8.201`** `@UUID` · `Gate D12`: **`74`** packs `PUB-*`), `audit:pdf` v6 `--strict` (**`exit 0`** · `issues D24/D27/D31: 0` · `dupShadowHeaders: 0` · `dotEGlyphs: 0` · `fusedPowerActions: 3` [apenas as 3 `Parte:` modulares de *Judara*]), `test-screen-audit + test-playwright-biography` (**`31/31`**).
+
 ## v3.9.4 - 2027-01-02
 
 - **Cabeçalhos-sombra genéricos (**Gate D31**), limpeza de glifos `. e [A-Z]` + **`+19` poderes atômicos** no Bestiário, **`system.armadura.penalidade <= 0`** (**Gate D29**), **`audit:pdf` v6** e **Regra 55** (OpenSpec/SDD)**:
