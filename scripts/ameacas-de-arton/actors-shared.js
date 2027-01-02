@@ -465,6 +465,9 @@ function sanitizeEffectChanges(changes = []) {
     if (/^system\.attributes\.(pv|pm)\.bonus$/i.test(key)) {
       return { ...ch, key: `${key}.total` };
     }
+    if (/^system\.tracos\.resistencias\.(magia|medo|mental)\.bonus$/i.test(key)) {
+      return { ...ch, key: 'system.modificadores.pericias.resistencia' };
+    }
     return { ...ch };
   });
 }

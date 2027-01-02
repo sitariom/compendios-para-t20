@@ -401,13 +401,19 @@ function validateSpec(spec) {
     }
   }
 
-  // Gate D29: contrato universal multi-tipo (atores + todos os subtipos de item)
+  // Gate D29: contrato universal multi-tipo (atores + todos os subtipos de item) + Gate D25 em !actors.items.effects!
   const d29Docs = [];
   for (const a of spec.actors || []) {
     const doc = a.actorDoc || a.actor || a;
     d29Docs.push({ key: `!actors!${doc._id || 'x'}`, doc });
     for (const si of (a.embeddedDocs || a.embedded || [])) {
-      if (si.typePath === '!actors.items!') d29Docs.push({ key: `!actors.items!${doc._id || 'x'}.${si.doc?._id || 'y'}`, doc: si.doc });
+      if (si.typePath === '!actors.items!') {
+        d29Docs.push({ key: `!actors.items!${doc._id || 'x'}.${si.doc?._id || 'y'}`, doc: si.doc });
+      } else if (si.typePath === '!actors.items.effects!' && si.doc) {
+        for (const msg of checkOriginAndResistanceEffects({ name: si.doc.name || 'efeito', type: 'poder' }, [si.doc], { strictCoverage: false })) {
+          errors.push(`[${spec.id}/${doc.name}/AE:${si.doc.name}] ${msg}`);
+        }
+      }
     }
   }
   for (const it of spec.items || []) {

@@ -599,3 +599,16 @@ Both `scripts/lib/v3-pack-writer.js` (write-time) and `scripts/validate-spec-con
 - **WHEN** `scanPdfPages(pages)` executes
 - **THEN** `specialTreasures` records the page and text so the referenced treasure item and RollTables can be verified
 
+### Requirement: Embedded Actor Effect Keys (Gate D25 v2) & Subdocument Hygiene (Gate D31 v2)
+`scripts/validate-spec-conformance.js` (`checkV3OriginEffects()`) and `scripts/lib/v3-pack-writer.js` (`validateSpec()`) SHALL enforce **Gate D25 v2** across `!actors.items.effects!` in addition to `!items.effects!`, rejecting any key outside the 13 valid `tormenta20 1.5.015` `system.tracos.resistencias.*` keys (`magia`/`medo`/`mental` crash `ActorT20._safePrepareData()` with `TypeError: res.bonus is not iterable`). `scripts/lib/d29-universal-schema-rules.js` SHALL enforce **Gate D31 v2**, blocking statblock leaks in `system.attributes.sentidos.custom` and PDF page-footer/next-entry leaks (`NN Criaturas`, `e ND X`, `Defesa N, Fort`, `Iniciativa +N, Percep`, `Pontos de Vida N`) inside embedded `!actors.items!` power descriptions.
+
+#### Scenario: Gate D25 v2 catches invalid resistance key in embedded actor effect
+- **GIVEN** an actor pack containing `!actors.items.effects!<actor>.<item>.<eff>` with `system.tracos.resistencias.magia.bonus`
+- **WHEN** `checkV3OriginEffects()` or `validateSpec()` executes
+- **THEN** Gate D25 v2 fails explicitly identifying the offending key
+
+#### Scenario: Gate D31 v2 catches senses and embedded-power footer leaks
+- **GIVEN** an NPC actor with `sentidos.custom: "Defesa 53, Fort +30"` and an embedded `Item:poder` containing `"173 Criaturas 174"`
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
+- **THEN** Gate D31 v2 reports both defects explicitly and exits non-zero
+

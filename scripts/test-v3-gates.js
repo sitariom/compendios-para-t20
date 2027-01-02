@@ -1666,3 +1666,34 @@ test('Gate D31 bloqueia tesouro truncado, validateSpec bloqueia race grant UUID 
     assert.ok(String(byName.get(nm)?.system?.detalhes?.tesouro || '').includes(expected), `${nm} deve conter ${expected}`);
   }
 });
+
+test('Gate D25 bloqueia chaves inválidas em !actors.items.effects! e Gate D31 bloqueia sentidos.custom/poder embutido vazado', () => {
+  const { checkV3OriginEffects } = require('./validate-spec-conformance');
+  const { checkUniversalPackRules } = require('./lib/d29-universal-schema-rules');
+  const aId = detId('T:d25emb:a');
+  const iId = detId('T:d25emb:i');
+  const eId = detId('T:d25emb:e');
+  const d25Res = checkV3OriginEffects('PUB-AMEACAS-DE-ARTON', 'test-ameacas', [
+    {
+      key: `!actors.items.effects!${aId}.${iId}.${eId}`,
+      doc: { _id: eId, name: 'Determinação Primal', changes: [{ key: 'system.tracos.resistencias.magia.bonus', mode: 2, value: '5' }] }
+    }
+  ]);
+  assert.equal(d25Res.bad, 1);
+
+  const d31Errs = checkUniversalPackRules([
+    {
+      key: '!actors!s1',
+      doc: {
+        _id: 's1', type: 'npc', name: 'Centauro Sentidos Vazados',
+        system: { attributes: { movement: { walk: { base: 9, bonus: [] } }, sentidos: { custom: 'Defesa 53, Fort +30, Ref +16' } }, detalhes: { source: 'T', biography: { value: '<blockquote>"a"</blockquote><blockquote>"b"</blockquote><p>Lore limpa.</p>' } } }
+      }
+    },
+    {
+      key: '!actors.items!s1.p1',
+      doc: { _id: 'p1', type: 'poder', name: 'Poder Com Rodapé', system: { description: { value: '<p>Texto válido. 173 Criaturas 174</p>' } } }
+    }
+  ], { strict: true });
+  assert.ok(d31Errs.some((e) => e.message.includes('sentidos.custom')));
+  assert.ok(d31Errs.some((e) => e.message.includes('poder embutido')));
+});

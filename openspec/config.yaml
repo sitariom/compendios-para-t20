@@ -494,6 +494,17 @@ context: |
       tesouros e RollTables especiais e re-auditoria de estatísticas de
       continuação (`Veleiro de Piratas Condenados` p. 125 e `O Profano`
       p. 127 corrigidos).
+  53. Endurecimento pós-varredura 100% (`v3.9.2` — Gates D25 & D31 em
+      subdocumentos de atores):
+      (a) **Gate D25** (`validate-spec-conformance.js` + `v3-pack-writer.js`)
+      passa a validar também `!actors.items.effects!` contra chaves inexistentes
+      em `system.tracos.resistencias.*` (`Ceratops Chefe da Tribo ::
+      Determinação Primal` migrado para `system.modificadores.pericias.resistencia`);
+      (b) **Gate D31** (`d29-universal-schema-rules.js`) bloqueia vazamentos de
+      statblock em `system.attributes.sentidos.custom` (`Príncipe Centauro`) e
+      vazamentos de rodapé/próxima criatura em `description.value` de poderes
+      embutidos `!actors.items!` (limpos os 8 poderes afetados em
+      `PUB-BESTIARIO-DE-ARTON`).
 
 rules:
   proposal:

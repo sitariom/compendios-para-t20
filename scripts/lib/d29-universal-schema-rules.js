@@ -105,6 +105,11 @@ function checkUniversalPackRules(docs, { strict = false } = {}) {
       if (tesStr && (/T\$\s*\d{1,3}\.$/.test(tesStr) || /\b(?:vale|valem|CD)\s*$/i.test(tesStr) || ((tesStr.match(/\(/g) || []).length > (tesStr.match(/\)/g) || []).length))) {
         err(name, `Gate D31 [npc]: detalhes.tesouro truncado ("${tesStr}")`);
       }
+      // Gate D31: bloqueia vazamento de statblock em attributes.sentidos.custom (ex.: Príncipe Centauro)
+      const sentCustom = String(doc.system?.attributes?.sentidos?.custom || '').trim();
+      if (sentCustom && /Defesa\s+\d+|Pontos\s+de\s+Vida|Corpo\s+a\s+Corpo|ND\s+\d+|\bCriaturas\b/i.test(sentCustom)) {
+        err(name, `Gate D31 [npc]: vazamento de statblock em sentidos.custom ("${sentCustom.slice(0, 80)}")`);
+      }
     }
 
     if (isHazard) {
@@ -181,6 +186,13 @@ function checkUniversalPackRules(docs, { strict = false } = {}) {
       }
       if (isEmbeddedItem && /^Magias$/i.test(name.trim()) && (strict || String(doc.system?.description?.value || '').includes('•'))) {
         err(name, 'Gate D29 [poder]: poder bruto "Magias" proibido (use Conjuração + magias individuais)');
+      }
+      if (isEmbeddedItem) {
+        const embPlain = String(doc.system?.description?.value || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        const fLeak = embPlain.match(/\b\d{1,3}\s+Criaturas\b|\be\s+ND\s+\d+|\bDefesa\s+\d+\s*,\s*Fort|\bIniciativa\s+[+\-−–]?\d+\s*,\s*Percep|\bPontos\s+de\s+Vida\s+\d+/);
+        if (fLeak) {
+          err(name, `Gate D31 [poder embutido]: vazamento de rodapé/statblock na descrição ("${fLeak[0]}")`);
+        }
       }
       if (isRootItem) {
         const custo = Number(doc.system?.ativacao?.custo || 0);

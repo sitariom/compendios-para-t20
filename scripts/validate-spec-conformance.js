@@ -1603,6 +1603,7 @@ function checkV3ActorTokenHygiene(material, packName, docs) {
 
 const {
   D25_STRICT_MATERIALS,
+  checkValidResistKeys,
   checkOriginAndResistanceEffects
 } = require('./lib/d25-origin-rules');
 
@@ -1626,6 +1627,16 @@ function checkV3OriginEffects(material, packName, docs) {
     for (const msg of checkOriginAndResistanceEffects(doc, effs, { strictCoverage })) {
       bad++;
       fail(material, `${packName} → ${doc.name}`, msg);
+    }
+  }
+  // Trava global anti-crash também em !actors.items.effects! (evita res.bonus is not iterable em atores)
+  for (const { key, doc } of docs) {
+    if (!key.startsWith('!actors.items.effects!') || !doc) continue;
+    ok();
+    checked++;
+    for (const msg of checkValidResistKeys(doc.name || key, [doc])) {
+      bad++;
+      fail(material, `${packName} → ${key}`, msg);
     }
   }
   return { checked, bad };

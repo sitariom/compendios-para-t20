@@ -560,3 +560,8 @@ Every `npc` actor biography body outside the two canonical `<blockquote>` elemen
 - **GIVEN** an NPC actor whose narrative biography contains boilerplate fallback text or leaked statblock/partner phrases such as `Parceiro A montaria` or `Agarrar Aprimorado`
 - **WHEN** `checkPackD29UniversalSchema(docs, { strict: true })` executes
 - **THEN** Gate D31 reports each offending actor explicitly and exits non-zero until replaced with clean PDF lore
+
+#### Scenario: Gate D31 v2 rejects leaked statblocks in `sentidos.custom` and embedded powers
+- **GIVEN** an NPC actor with `system.attributes.sentidos.custom` containing `Defesa 53, Fort +30` or an embedded `Item:poder` containing a PDF footer such as `173 Criaturas 174`
+- **WHEN** `checkUniversalPackRules(docs, { strict: true })` executes
+- **THEN** Gate D31 v2 reports both defects explicitly and exits non-zero until cleaned at the source
