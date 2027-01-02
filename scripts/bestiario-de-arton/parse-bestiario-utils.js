@@ -391,12 +391,14 @@ function splitAtomicAbilities(abilitiesRaw, actorName, flavorPhrase) {
     .trim();
   if (!raw || raw.length < 8) return [];
 
-  // Remove prefixo de página / deslocamento / corpo a corpo vazado do PDF 2-colunas
+  // Remove prefixo de página / deslocamento / corpo a corpo / rodapés "NN Criaturas" vazados do PDF 2-colunas
   raw = raw
     .replace(/^\d{1,3}\s+(?=[A-ZÀ-Ú])/, '')
     .replace(/^(?:Deslocamento\s+[^A-ZÀ-Ú]*?(?:m\s*\(\d+q\)(?:\s*,\s*(?:voo|nata[çc][ãa]o|escala(?:da|r)?|escava[çc][ãa]o)\s+\d+(?:[.,]\d+)?m\s*\(\d+q\))*)(?:,\s*sem\s+redu[çc][ãa]o\s+por\s+terreno\s+dif[íi]cil(?:\s+natural)?)?)\s*/i, '')
     .replace(/^Corpo a Corpo\s+[^.]*\.\s*/i, '')
     .replace(/^À Dist[âa]ncia\s+[^.]*\.\s*/i, '')
+    .replace(/\s+(?:e\s+)?ND\s+(?:\d+\/\d+|\d+|S\+?)\s+\d{1,3}\s+Criaturas\b/gi, ' ')
+    .replace(/\b\d{1,3}\s+Criaturas(?:\s+\d{1,3})?\b/g, ' ')
     .replace(/\bND\s+(?:\d+\/\d+|\d+|S\+?)\b/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();

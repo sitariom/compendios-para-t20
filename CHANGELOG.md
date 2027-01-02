@@ -1,5 +1,16 @@
 # Changelog
 
+## v3.9.2 - 2027-01-02
+
+- **Correção dos 3 bugs reais mapeados na varredura 100% ao vivo + local (`v3.9.1`), **Gate D25 v2** (`!actors.items.effects!`), **Gate D31 v2** (`sentidos.custom` + poderes embutidos `!actors.items!`), endurecimento do parser contra rodapés PDF e **Regra 53** (OpenSpec/SDD)**:
+  - **`PUB-AMEACAS-DE-ARTON` — `Ceratops Chefe da Tribo :: Determinação Primal` (crash `res.bonus is not iterable`):** migrado `system.tracos.resistencias.magia.bonus` → `system.modificadores.pericias.resistencia` em `scripts/ameacas-de-arton/actors-shared.js` (`sanitizeEffectChanges()`).
+  - **Gate D25 v2 (`scripts/validate-spec-conformance.js`, `scripts/lib/v3-pack-writer.js`):** estendido para validar **também `!actors.items.effects!`** contra chaves inexistentes em `system.tracos.resistencias.*` (`+2.290` novas checagens no `ci:v3`).
+  - **`PUB-BESTIARIO-DE-ARTON` — `Príncipe Centauro` (`sentidos.custom`):** limpo de `2.323` chars (statblock vazado de *Protetor das Matas*) para **`"visão no escuro"`**.
+  - **`PUB-BESTIARIO-DE-ARTON` — `8` poderes embutidos com rodapé/próxima criatura (`Quimera Zumbi` ×2, `Entessombra Broto`, `Corcel das Trevas` ×2, `Drachnir`, `Grifo Celestial`, `Saedius Caecilianus`, `Couatl das Trevas`):** `abilitiesRaw` limpo em `verified-fixes.json` (preservando todas as habilidades reais e removendo `3` sub-poderes lixo: `Entessombra`, `Drachnir`, `Grifilho`), e `splitAtomicAbilities()` (`scripts/bestiario-de-arton/parse-bestiario-utils.js`) endurecido para remover rodapés `"NN Criaturas [NN]"` e `"(e) ND X NN Criaturas"` na raiz.
+  - **Gate D31 v2 (`scripts/lib/d29-universal-schema-rules.js`):** agora bloqueia vazamentos de statblock em `system.attributes.sentidos.custom` e vazamentos de rodapé/statblock em `description.value` de poderes embutidos `!actors.items!`.
+  - **OpenSpec & Auditoria (`Regra 53`):** nova change `openspec/changes/2027-01-02-v3-9-2-subdoc-effects-senses-embedded-leaks/`, specs atualizados (`actors-specification`, `audit-validation-remediation-loop`), regressões adicionadas em `scripts/test-v3-gates.js`. Confirmado via `audit:pdf` v5 que **`Adaga da Tormenta`** e **`Ingredientes para Soro Supremo`** já existem em `pub-ameacas-art-ameacas`, e **`rt20-025-ameacas`** possui `0` ocorrências.
+  - **Verificação:** `npm run ci:v3` (**`133.741` checagens | `0` erros** · `test:v3`: **`57/57`** · `audit`: **`139`** packs / `0` erros), `openspec validate --specs` (**`15/15`**), `audit:pdf` v5 (**`0`** issues D24/D27 em Bestiário e Ameaças), re-varredura local 100% (**`0`** bugs reais nos `74` packs v3), `codegraph sync` (**`7`** arquivos / **`190`** nós), `qmd update` (**`10/10`** coleções).
+
 ## v3.9.1 - 2027-01-02
 
 - **Integridade Cross-Pack de Raças (**Gate D10 v2**), Higiene Narrativa & Tesouros (**Gate D31**), `audit:pdf` v5, reconstrução de `Príncipe Centauro`/`Roca`/`Ninho de Roca`/`Veleiro`/`O Profano` e 2 correções pós-Playwright `v3.9.0` (Regras 51–52)**:
